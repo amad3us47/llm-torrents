@@ -1,0 +1,76 @@
+{
+  "source_url": "https://pirateface.co/xling-latent-intervention/latent-intervention-qwen3-8b",
+  "owner": "xling-latent-intervention",
+  "model": "latent-intervention-qwen3-8b",
+  "fetched_at": "2026-12-13T10:02:43.613673+00:00",
+  "detail": {
+    "model": {
+      "id": "xling-latent-intervention/latent-intervention-qwen3-8b",
+      "name": "latent-intervention-qwen3-8b",
+      "seed": 0,
+      "task": "",
+      "type": "llm",
+      "files": [
+        {
+          "path": "best_model.pth",
+          "size": 177509557,
+          "sha256": "1a6ded9c738a309b87c3502ffa734fdbbc0ed269bce9dd7f9f313cf9e3ee1b12",
+          "sizeLabel": "169 MiB",
+          "webSeedUrl": "https://huggingface.co/xling-latent-intervention/latent-intervention-qwen3-8b/resolve/1d7ddadf94ec5b045043acebbbfb8ff4b11aed8e/best_model.pth"
+        },
+        {
+          "path": "README.md",
+          "size": 7419,
+          "sha256": null,
+          "sizeLabel": "7.2 KiB",
+          "webSeedUrl": "https://huggingface.co/xling-latent-intervention/latent-intervention-qwen3-8b/resolve/1d7ddadf94ec5b045043acebbbfb8ff4b11aed8e/README.md"
+        },
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sha256": null,
+          "sizeLabel": "1.5 KiB",
+          "webSeedUrl": "https://huggingface.co/xling-latent-intervention/latent-intervention-qwen3-8b/resolve/1d7ddadf94ec5b045043acebbbfb8ff4b11aed8e/.gitattributes"
+        }
+      ],
+      "gated": false,
+      "leech": 0,
+      "likes": 0,
+      "author": "xling-latent-intervention",
+      "format": "other",
+      "params": 0,
+      "readme": "---\nlicense: mit\ndatasets:\n- neulab/ted_multi\nlanguage:\n- en\n- zh\n- ar\n- ru\n- nl\nbase_model:\n- Qwen/Qwen3-8B\ntags:                                                                                                                                                          \n  - cross-lingual                                                                                                                                                \n  - factual-consistency                                                                                                                                          \n  - autoencoder                                                                                                                                                  \n  - interpretability \n---                                                                                                                                                        \n                                                                                                                                                                 \n  # Cross-Lingual Latent-Space Intervention — Qwen3-8B (layer 28)                                                                                          \n\nTrained language-specific decoder from the cross-lingual autoencoder used in the paper **\"Latent-Space Intervention for Cross-Lingual Factual Consistency: Consistency                                                                                \n  Improvements without Accuracy Drops\"** (Findings of EMNLP 2026).                                                                                          \n                                                                                                                                                                 \n  This is the final (phase-2) model: a shared encoder with language-specific decoders, trained on parallel hidden states extracted from **layer 28** of `Qwen/Qwen3-8B`.                                                                                                                                   \n                                                                                                                                                                 \n  | | |                                                                                                                                                          \n  |---|---|                                                                                                                                                      \n  | Base model | Qwen/Qwen3-8B |                                                                                                                     \n  | Layer | 28 |                                                                                                                                                 \n  | Latent dim | 256 |                                                                                                                                           \n  | Pooling | mean |                                                                                                                                             \n  | Loss | Huber |                                                                                                                                               \n  | Learning rate | 1e-4 |                                                                                                                                       \n  | Languages | Arabic, English, Dutch, Russian, Chinese |                                                                                                       \n  | Training data | Aligned TED Talk transcripts |                                                                                                               \n                                                                                                                                                                 \n  ## Files                                                                                                                                                       \n                                                                                                                                                                 \n  - `best_model.pth` — encoder + language-specific decoders (PyTorch state dict).  \n\n  ## Usage                                                                                                                                                       \n                                                                                                                                                                 \n  ```bash                                                                                                                                                     \n  huggingface-cli download xling-latent-intervention/latent-intervention-qwen3-8B best_model.pth --local-dir ./models/Qwen3-8B                       \n                                                                                                                                                                 \n  Pass it to the experiment scripts via --ae_model_path (--ae_path for evaluation).                                                                              \n  See the code repository                                                                                                                                        \n  for the autoencoder_nn.py architecture and loading code.                                                                                                       \n  ```\n\n                                                                                                                                                       \n  ## Citation                                                                                                                                                       \n                                                                                                                                                            \n  ```bibtex                                                                                                                                                         \n  @inproceedings{ghorbanpour2026latent,                                                                                                                          \n      title     = \"Latent-Space Intervention for Cross-Lingual Factual Consistency: Consistency Improvements without Accuracy Drops\",                            \n      author    = \"Ghorbanpour, Faeze and Fierro, Constanza and Fraser, Alexander and S{\\o}gaard, Anders\",                                                       \n      booktitle = \"Findings of the Association for Computational Linguistics: EMNLP 2026\",                                                                       \n      year      = \"2026\",                                                                                                                                        \n      publisher = \"Association for Computational Linguistics\",                                                                                                   \n  }\n```                                                  ",
+      "seeded": false,
+      "license": "mit",
+      "disabled": false,
+      "hfBacked": true,
+      "relation": "finetune",
+      "revision": "1d7ddadf94ec5b045043acebbbfb8ff4b11aed8e",
+      "avatarUrl": null,
+      "baseModel": "Qwen/Qwen3-8B",
+      "downloads": 0,
+      "precision": null,
+      "quantized": false,
+      "repoBytes": 177509557,
+      "sizeBytes": 177516976,
+      "sizeLabel": "169 MiB",
+      "paramLabel": "",
+      "updatedDays": 102,
+      "weightFiles": 1,
+      "activeParams": 8000000000,
+      "activeParamLabel": "8B"
+    },
+    "listed": null
+  },
+  "swarms": [
+    {
+      "id": "3f69fa63-8d0c-4022-88b3-e6c6ba957e36",
+      "revision": "1d7ddadf94ec5b045043acebbbfb8ff4b11aed8e",
+      "magnet": "magnet:?xt=urn:btih:e0a7fe127bbb17d463ba60a9cae97e5205fa2d38&xt=urn:btmh:12204b542c98c3915ab087ebaeb884525f89f14483164f84a3359b66d896341ffbc7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxling-latent-intervention%2Flatent-intervention-qwen3-8b%2F1d7ddadf94ec5b045043acebbbfb8ff4b11aed8e%2F",
+      "infohash": "e0a7fe127bbb17d463ba60a9cae97e5205fa2d38",
+      "license": "mit",
+      "reviewedAt": "2026-12-02T02:18:06.522Z",
+      "infohashV2": "4b542c98c3915ab087ebaeb884525f89f14483164f84a3359b66d896341ffbc7"
+    }
+  ]
+}

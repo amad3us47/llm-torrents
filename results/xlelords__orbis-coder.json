@@ -1,0 +1,82 @@
+{
+  "source_url": "https://pirateface.co/xlelords/orbis-coder",
+  "fetched_at": "2026-12-13T10:06:48.592400+00:00",
+  "owner": "xlelords",
+  "model": "orbis-coder",
+  "page": {
+    "magnets": [],
+    "torrents": []
+  },
+  "detail": {
+    "model": {
+      "id": "xlelords/orbis-coder",
+      "name": "orbis-coder",
+      "seed": 0,
+      "task": "",
+      "type": "llm",
+      "files": [
+        {
+          "path": "orbis-coding.gguf",
+          "size": 531067520,
+          "sha256": "474bd9e29341ffaccb8754743de5700d9512c2322d3080828b7db30f98c8138f",
+          "sizeLabel": "506 MiB",
+          "webSeedUrl": "https://huggingface.co/xlelords/orbis-coder/resolve/060772ea683f6cf62ee711692b62da86b8565e3e/orbis-coding.gguf"
+        },
+        {
+          "path": ".gitattributes",
+          "size": 1573,
+          "sha256": null,
+          "sizeLabel": "1.5 KiB",
+          "webSeedUrl": "https://huggingface.co/xlelords/orbis-coder/resolve/060772ea683f6cf62ee711692b62da86b8565e3e/.gitattributes"
+        },
+        {
+          "path": "README.md",
+          "size": 222,
+          "sha256": null,
+          "sizeLabel": "0.2 KiB",
+          "webSeedUrl": "https://huggingface.co/xlelords/orbis-coder/resolve/060772ea683f6cf62ee711692b62da86b8565e3e/README.md"
+        }
+      ],
+      "gated": false,
+      "leech": 0,
+      "likes": 0,
+      "author": "xlelords",
+      "format": "GGUF",
+      "params": 0,
+      "readme": "---\nlicense: apache-2.0\ndatasets:\n- xlelords/orbis-coder\ntags:\n- advanced\n- ai\n- powerful\n- coding\n- free\n- opensource\n- ollama\n- fyp\n---\nNot recommended Yet As it's still in construction so expect bugs and bad performance",
+      "seeded": false,
+      "license": "apache-2.0",
+      "disabled": false,
+      "hfBacked": true,
+      "revision": "060772ea683f6cf62ee711692b62da86b8565e3e",
+      "avatarUrl": "https://huggingface.co/avatars/885dbc78ae7da67c4421467003e0a499.svg",
+      "downloads": 16,
+      "precision": null,
+      "quantized": true,
+      "repoBytes": 531067520,
+      "sizeBytes": 531067742,
+      "sizeLabel": "506 MiB",
+      "paramLabel": "",
+      "updatedDays": 326,
+      "weightFiles": 1,
+      "activeParams": 0,
+      "activeParamLabel": ""
+    },
+    "listed": null
+  },
+  "swarms": [
+    {
+      "id": "04bca2de-5bb5-4510-9107-62ec36a613a4",
+      "revision": "060772ea683f6cf62ee711692b62da86b8565e3e",
+      "magnet": "magnet:?xt=urn:btih:ba7255e3f9e5bf6717beb0e35193433bcb5e0efa&xt=urn:btmh:1220394022984925e3749370c0fdd51ed2d66fb193e434ff35994ef91b5819d48390&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxlelords%2Forbis-coder%2F060772ea683f6cf62ee711692b62da86b8565e3e%2F",
+      "infohash": "ba7255e3f9e5bf6717beb0e35193433bcb5e0efa",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T03:47:14.901Z",
+      "infohashV2": "394022984925e3749370c0fdd51ed2d66fb193e434ff35994ef91b5819d48390"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ba7255e3f9e5bf6717beb0e35193433bcb5e0efa&xt=urn:btmh:1220394022984925e3749370c0fdd51ed2d66fb193e434ff35994ef91b5819d48390&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxlelords%2Forbis-coder%2F060772ea683f6cf62ee711692b62da86b8565e3e%2F"
+  ],
+  "torrents": []
+}

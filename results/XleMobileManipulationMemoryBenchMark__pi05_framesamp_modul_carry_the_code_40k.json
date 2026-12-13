@@ -1,0 +1,207 @@
+{
+  "source_url": "https://pirateface.co/XleMobileManipulationMemoryBenchMark/pi05_framesamp_modul_carry_the_code_40k",
+  "owner": "XleMobileManipulationMemoryBenchMark",
+  "model": "pi05_framesamp_modul_carry_the_code_40k",
+  "fetched_at": "2026-12-13T10:02:35.624547+00:00",
+  "detail": {
+    "model": {
+      "id": "XleMobileManipulationMemoryBenchMark/pi05_framesamp_modul_carry_the_code_40k",
+      "author": "XleMobileManipulationMemoryBenchMark",
+      "name": "pi05_framesamp_modul_carry_the_code_40k",
+      "task": "",
+      "license": "gemma",
+      "params": 0,
+      "paramLabel": "",
+      "activeParams": 0,
+      "activeParamLabel": "",
+      "sizeBytes": 0,
+      "sizeLabel": "-",
+      "repoBytes": 0,
+      "format": "",
+      "downloads": 0,
+      "likes": 0,
+      "revision": "4bdc1e6751205c08c22d576e5fa3f1ce61c1e72b",
+      "updatedDays": 0,
+      "type": "llm",
+      "hfBacked": true,
+      "seed": 0,
+      "leech": 0,
+      "seeded": false,
+      "avatarUrl": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sizeLabel": "1.5 KiB",
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "README.md",
+          "size": 2783,
+          "sizeLabel": "2.7 KiB",
+          "sha256": "492a6ae263dc89ae233097f2802151652197000d3abfb26321eb28c472681e66",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "config.json",
+          "size": 2709,
+          "sizeLabel": "2.6 KiB",
+          "sha256": "e678658e47dcfbd4bedb431eb32f026cf091758093a40f72ddc80675dfb4604a",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "model.safetensors",
+          "size": 7826970024,
+          "sizeLabel": "7.3 GiB",
+          "sha256": "c2e5d80ca6450056340cf02d20df065b1114706e4d44e18536d87fbddf721652",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "policy_postprocessor.json",
+          "size": 663,
+          "sizeLabel": "0.6 KiB",
+          "sha256": "42e1a9f5fe93c5b3d09fa30f79b44b004ea3400c403d6f6bf3a2da552f3b5939",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+          "size": 9528,
+          "sizeLabel": "9.3 KiB",
+          "sha256": "b01b2d174e4bbe9f0824ac8ca5c547120e08d30df8f884cff69111e8158b535a",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "policy_preprocessor.json",
+          "size": 1907,
+          "sizeLabel": "1.9 KiB",
+          "sha256": "905d68fa3aec105e67fada63b73cd9383206efb2a8aa50b7e53c8445e64051de",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "policy_preprocessor_step_2_normalizer_processor.safetensors",
+          "size": 9528,
+          "sizeLabel": "9.3 KiB",
+          "sha256": "b01b2d174e4bbe9f0824ac8ca5c547120e08d30df8f884cff69111e8158b535a",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "train_config.json",
+          "size": 6840,
+          "sizeLabel": "6.7 KiB",
+          "sha256": "1c4e7d06a0d21cd4afc23503692756363802674add5386768170f3a347be1a05",
+          "webSeedUrl": ""
+        }
+      ],
+      "readme": "",
+      "weightFiles": 9,
+      "gated": false,
+      "disabled": false
+    },
+    "listed": {
+      "id": "XleMobileManipulationMemoryBenchMark/pi05_framesamp_modul_carry_the_code_40k",
+      "author": "XleMobileManipulationMemoryBenchMark",
+      "name": "pi05_framesamp_modul_carry_the_code_40k",
+      "task": "",
+      "license": "gemma",
+      "params": 0,
+      "paramLabel": "",
+      "activeParams": 0,
+      "activeParamLabel": "",
+      "sizeBytes": 0,
+      "sizeLabel": "-",
+      "repoBytes": 0,
+      "format": "",
+      "downloads": 0,
+      "likes": 0,
+      "revision": "4bdc1e6751205c08c22d576e5fa3f1ce61c1e72b",
+      "updatedDays": 0,
+      "type": "llm",
+      "hfBacked": true,
+      "seed": 0,
+      "leech": 0,
+      "seeded": false,
+      "avatarUrl": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sizeLabel": "1.5 KiB",
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "README.md",
+          "size": 2783,
+          "sizeLabel": "2.7 KiB",
+          "sha256": "492a6ae263dc89ae233097f2802151652197000d3abfb26321eb28c472681e66",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "config.json",
+          "size": 2709,
+          "sizeLabel": "2.6 KiB",
+          "sha256": "e678658e47dcfbd4bedb431eb32f026cf091758093a40f72ddc80675dfb4604a",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "model.safetensors",
+          "size": 7826970024,
+          "sizeLabel": "7.3 GiB",
+          "sha256": "c2e5d80ca6450056340cf02d20df065b1114706e4d44e18536d87fbddf721652",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "policy_postprocessor.json",
+          "size": 663,
+          "sizeLabel": "0.6 KiB",
+          "sha256": "42e1a9f5fe93c5b3d09fa30f79b44b004ea3400c403d6f6bf3a2da552f3b5939",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+          "size": 9528,
+          "sizeLabel": "9.3 KiB",
+          "sha256": "b01b2d174e4bbe9f0824ac8ca5c547120e08d30df8f884cff69111e8158b535a",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "policy_preprocessor.json",
+          "size": 1907,
+          "sizeLabel": "1.9 KiB",
+          "sha256": "905d68fa3aec105e67fada63b73cd9383206efb2a8aa50b7e53c8445e64051de",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "policy_preprocessor_step_2_normalizer_processor.safetensors",
+          "size": 9528,
+          "sizeLabel": "9.3 KiB",
+          "sha256": "b01b2d174e4bbe9f0824ac8ca5c547120e08d30df8f884cff69111e8158b535a",
+          "webSeedUrl": ""
+        },
+        {
+          "path": "train_config.json",
+          "size": 6840,
+          "sizeLabel": "6.7 KiB",
+          "sha256": "1c4e7d06a0d21cd4afc23503692756363802674add5386768170f3a347be1a05",
+          "webSeedUrl": ""
+        }
+      ],
+      "readme": "",
+      "weightFiles": 9,
+      "gated": false,
+      "disabled": false
+    }
+  },
+  "swarms": [
+    {
+      "id": "323b6299-a5bb-4a65-9969-fa4f93bd9a24",
+      "revision": "4bdc1e6751205c08c22d576e5fa3f1ce61c1e72b",
+      "magnet": "",
+      "infohash": "445a1b5b8f0bdea208fc1a522d489b792c035294",
+      "license": "gemma",
+      "reviewedAt": "2026-12-08T17:55:24.808Z",
+      "infohashV2": "72fbc053d1d7c34bc0fb24d6cf8c7a0e70ee9103a4930f07aaa2e669252cfe86"
+    }
+  ]
+}

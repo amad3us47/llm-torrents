@@ -1,0 +1,31 @@
+{
+  "source_url": "https://pirateface.co/xliu128/distilbert-base-uncased-finetuned-clinc",
+  "fetched_at": "2026-12-13T15:19:53.135158+00:00",
+  "owner": "xliu128",
+  "model": "distilbert-base-uncased-finetuned-clinc",
+  "swarms": [
+    {
+      "id": "cb70771c-c631-4afd-aedf-df9c69b1a579",
+      "revision": "e067720b347954c0bcbdb0b0a86156291e84e6c1",
+      "magnet": "magnet:?xt=urn:btih:471c056cbe390c963ee3bdbb057c6d8e792810af&xt=urn:btmh:12208925e66296366909309ff2d6c6eec9038319d0f9e883cacb6b1d2c6a553505bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-clinc%2Fe067720b347954c0bcbdb0b0a86156291e84e6c1%2F",
+      "infohash": "471c056cbe390c963ee3bdbb057c6d8e792810af",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T19:47:08.596Z",
+      "infohashV2": "8925e66296366909309ff2d6c6eec9038319d0f9e883cacb6b1d2c6a553505bb"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e067720b347954c0bcbdb0b0a86156291e84e6c1",
+      "infohash": "471c056cbe390c963ee3bdbb057c6d8e792810af",
+      "infohash_v2": "8925e66296366909309ff2d6c6eec9038319d0f9e883cacb6b1d2c6a553505bb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T19:47:08.596Z",
+      "magnet": "magnet:?xt=urn:btih:471c056cbe390c963ee3bdbb057c6d8e792810af&xt=urn:btmh:12208925e66296366909309ff2d6c6eec9038319d0f9e883cacb6b1d2c6a553505bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-clinc%2Fe067720b347954c0bcbdb0b0a86156291e84e6c1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:471c056cbe390c963ee3bdbb057c6d8e792810af&xt=urn:btmh:12208925e66296366909309ff2d6c6eec9038319d0f9e883cacb6b1d2c6a553505bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-clinc%2Fe067720b347954c0bcbdb0b0a86156291e84e6c1%2F"
+  ],
+  "torrents": []
+}

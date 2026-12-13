@@ -1,198 +1,8 @@
 {
   "source_url": "https://pirateface.co/XleMobileManipulationMemoryBenchMark/pi05_none_carry_the_code_40k",
+  "fetched_at": "2026-12-13T15:19:44.844179+00:00",
   "owner": "XleMobileManipulationMemoryBenchMark",
   "model": "pi05_none_carry_the_code_40k",
-  "fetched_at": "2026-12-13T10:02:40.846511+00:00",
-  "detail": {
-    "model": {
-      "id": "XleMobileManipulationMemoryBenchMark/pi05_none_carry_the_code_40k",
-      "author": "XleMobileManipulationMemoryBenchMark",
-      "name": "pi05_none_carry_the_code_40k",
-      "task": "",
-      "license": "gemma",
-      "params": 0,
-      "paramLabel": "",
-      "activeParams": 0,
-      "activeParamLabel": "",
-      "sizeBytes": 0,
-      "sizeLabel": "-",
-      "repoBytes": 0,
-      "format": "",
-      "downloads": 0,
-      "likes": 0,
-      "revision": "6acd3350f6dc68929260e3e3766f3efc00a4e778",
-      "updatedDays": 0,
-      "type": "llm",
-      "hfBacked": true,
-      "seed": 0,
-      "leech": 0,
-      "seeded": false,
-      "avatarUrl": null,
-      "files": [
-        {
-          "path": ".gitattributes",
-          "size": 1519,
-          "sizeLabel": "1.5 KiB",
-          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "README.md",
-          "size": 2716,
-          "sizeLabel": "2.7 KiB",
-          "sha256": "ad40a11d4a79e3314c6fd36115cb02fcb5963180d4ec78145183e5e09133e3cb",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "config.json",
-          "size": 2597,
-          "sizeLabel": "2.5 KiB",
-          "sha256": "e44d8685432efdddcb10f910a6f48e132adf98bca7e21c77a11e4b0cb0ce9467",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "model.safetensors",
-          "size": 7473096344,
-          "sizeLabel": "7.0 GiB",
-          "sha256": "2006a35dee02a62adee1730978c879c0e6b50d90acfd953c09ce69978ee5be95",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "policy_postprocessor.json",
-          "size": 663,
-          "sizeLabel": "0.6 KiB",
-          "sha256": "42e1a9f5fe93c5b3d09fa30f79b44b004ea3400c403d6f6bf3a2da552f3b5939",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
-          "size": 9528,
-          "sizeLabel": "9.3 KiB",
-          "sha256": "b01b2d174e4bbe9f0824ac8ca5c547120e08d30df8f884cff69111e8158b535a",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "policy_preprocessor.json",
-          "size": 1907,
-          "sizeLabel": "1.9 KiB",
-          "sha256": "905d68fa3aec105e67fada63b73cd9383206efb2a8aa50b7e53c8445e64051de",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "policy_preprocessor_step_2_normalizer_processor.safetensors",
-          "size": 9528,
-          "sizeLabel": "9.3 KiB",
-          "sha256": "b01b2d174e4bbe9f0824ac8ca5c547120e08d30df8f884cff69111e8158b535a",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "train_config.json",
-          "size": 6695,
-          "sizeLabel": "6.5 KiB",
-          "sha256": "2174ec5db8c0ceb8cf065c7e6249eb2b634565c5d37dc392aa04ee94107b68ff",
-          "webSeedUrl": ""
-        }
-      ],
-      "readme": "",
-      "weightFiles": 9,
-      "gated": false,
-      "disabled": false
-    },
-    "listed": {
-      "id": "XleMobileManipulationMemoryBenchMark/pi05_none_carry_the_code_40k",
-      "author": "XleMobileManipulationMemoryBenchMark",
-      "name": "pi05_none_carry_the_code_40k",
-      "task": "",
-      "license": "gemma",
-      "params": 0,
-      "paramLabel": "",
-      "activeParams": 0,
-      "activeParamLabel": "",
-      "sizeBytes": 0,
-      "sizeLabel": "-",
-      "repoBytes": 0,
-      "format": "",
-      "downloads": 0,
-      "likes": 0,
-      "revision": "6acd3350f6dc68929260e3e3766f3efc00a4e778",
-      "updatedDays": 0,
-      "type": "llm",
-      "hfBacked": true,
-      "seed": 0,
-      "leech": 0,
-      "seeded": false,
-      "avatarUrl": null,
-      "files": [
-        {
-          "path": ".gitattributes",
-          "size": 1519,
-          "sizeLabel": "1.5 KiB",
-          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "README.md",
-          "size": 2716,
-          "sizeLabel": "2.7 KiB",
-          "sha256": "ad40a11d4a79e3314c6fd36115cb02fcb5963180d4ec78145183e5e09133e3cb",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "config.json",
-          "size": 2597,
-          "sizeLabel": "2.5 KiB",
-          "sha256": "e44d8685432efdddcb10f910a6f48e132adf98bca7e21c77a11e4b0cb0ce9467",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "model.safetensors",
-          "size": 7473096344,
-          "sizeLabel": "7.0 GiB",
-          "sha256": "2006a35dee02a62adee1730978c879c0e6b50d90acfd953c09ce69978ee5be95",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "policy_postprocessor.json",
-          "size": 663,
-          "sizeLabel": "0.6 KiB",
-          "sha256": "42e1a9f5fe93c5b3d09fa30f79b44b004ea3400c403d6f6bf3a2da552f3b5939",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
-          "size": 9528,
-          "sizeLabel": "9.3 KiB",
-          "sha256": "b01b2d174e4bbe9f0824ac8ca5c547120e08d30df8f884cff69111e8158b535a",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "policy_preprocessor.json",
-          "size": 1907,
-          "sizeLabel": "1.9 KiB",
-          "sha256": "905d68fa3aec105e67fada63b73cd9383206efb2a8aa50b7e53c8445e64051de",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "policy_preprocessor_step_2_normalizer_processor.safetensors",
-          "size": 9528,
-          "sizeLabel": "9.3 KiB",
-          "sha256": "b01b2d174e4bbe9f0824ac8ca5c547120e08d30df8f884cff69111e8158b535a",
-          "webSeedUrl": ""
-        },
-        {
-          "path": "train_config.json",
-          "size": 6695,
-          "sizeLabel": "6.5 KiB",
-          "sha256": "2174ec5db8c0ceb8cf065c7e6249eb2b634565c5d37dc392aa04ee94107b68ff",
-          "webSeedUrl": ""
-        }
-      ],
-      "readme": "",
-      "weightFiles": 9,
-      "gated": false,
-      "disabled": false
-    }
-  },
   "swarms": [
     {
       "id": "00e63412-6757-42a3-878e-cae18e8c18da",
@@ -203,5 +13,19 @@
       "reviewedAt": "2026-12-08T17:44:07.426Z",
       "infohashV2": "a74a3826309109da37e2dba9be3674bfae3cbd3e6ccc7e40a4ddaad97f0a5c47"
     }
-  ]
+  ],
+  "swarm_details": [
+    {
+      "revision": "6acd3350f6dc68929260e3e3766f3efc00a4e778",
+      "infohash": "f2f24d1a2ed7aa43aafd20bb75564880c72fe1c9",
+      "infohash_v2": "a74a3826309109da37e2dba9be3674bfae3cbd3e6ccc7e40a4ddaad97f0a5c47",
+      "license": "gemma",
+      "reviewed_at": "2026-12-08T17:44:07.426Z",
+      "magnet": "magnet:?xt=urn:btih:f2f24d1a2ed7aa43aafd20bb75564880c72fe1c9&dn=pi05_none_carry_the_code_40k"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f2f24d1a2ed7aa43aafd20bb75564880c72fe1c9&dn=pi05_none_carry_the_code_40k"
+  ],
+  "torrents": []
 }

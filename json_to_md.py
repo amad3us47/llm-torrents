@@ -28,12 +28,12 @@ import json
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, quote, urlparse
 
 # Keys in a record that are NOT API endpoints
 KNOWN_KEYS = {
     "source_url", "fetched_at", "owner", "model",
-    "page", "magnets", "torrents", "errors",
+    "page", "magnets", "torrents", "errors", "info_hashes", "swarm_details",
 }
 
 ENDPOINT_LABELS = {"detail": "Details", "swarms": "Swarms"}
@@ -85,7 +85,11 @@ def is_api_url(url: str) -> bool:
 
 
 def page_url(rec: dict):
-    """The model's page link, only if the source URL is an actual page."""
+    """The model's page: https://host/owner/model (built from the record), else the source page."""
+    if rec.get("owner") and rec.get("model"):
+        p = urlparse(rec["source_url"])
+        return (f"{p.scheme}://{p.netloc}/{quote(str(rec['owner']), safe='-._~')}/"
+                f"{quote(str(rec['model']), safe='-._~')}")
     url = rec["source_url"]
     return None if is_api_url(url) else url
 
@@ -113,6 +117,7 @@ def all_links(rec: dict) -> list[tuple[str, str]]:
     if page:
         links.append(("Page", page))
     links.extend(api_links(rec))
+    links.extend(webseed_links(rec))
     for i, t in enumerate(rec.get("torrents", []), 1):
         label = ".torrent" if len(rec.get("torrents", [])) == 1 else f".torrent {i}"
         links.append((label, t))
@@ -127,6 +132,57 @@ def magnet_label(magnet: str) -> str:
         return dn
     xt = (q.get("xt") or [""])[0]
     return xt.split(":")[-1][:12] if xt else "magnet"
+
+
+def btih(magnet: str) -> str:
+    for xt in parse_qs(urlparse(magnet).query).get("xt", []):
+        if xt.lower().startswith("urn:btih:"):
+            return xt.split(":")[-1].lower()
+    return ""
+
+
+def magnet_entries(rec: dict) -> list[dict]:
+    """
+    Magnets to show for a model. Entries from the /swarms API come first and are
+    labelled with their revision / license / review date; any other magnets
+    (e.g. found on the page) follow.
+    """
+    entries, seen = [], set()
+    for d in rec.get("swarm_details") or []:
+        m = d.get("magnet")
+        if not m or btih(m) in seen:
+            continue
+        seen.add(btih(m))
+        parts = []
+        rev = str(d.get("revision") or "")
+        if rev:
+            parts.append(f"revision {rev[:7]}")
+        if d.get("license"):
+            parts.append(str(d["license"]))
+        if d.get("reviewed_at"):
+            parts.append(f"reviewed {str(d['reviewed_at'])[:10]}")
+        entries.append({"magnet": m, "label": " · ".join(parts), "rev": rev[:7]})
+    for m in rec.get("magnets", []):
+        if btih(m) in seen and btih(m):
+            continue
+        seen.add(btih(m))
+        entries.append({"magnet": m, "label": "", "rev": ""})
+    if len(entries) > 1:
+        for e in entries:
+            if not e["label"]:
+                e["label"] = magnet_label(e["magnet"])
+    return entries
+
+
+def webseed_links(rec: dict) -> list[tuple[str, str]]:
+    """Web-seed (ws=) URLs embedded in the magnets, as links."""
+    entries = magnet_entries(rec)
+    links = []
+    for e in entries:
+        for ws in parse_qs(urlparse(e["magnet"]).query).get("ws", []):
+            label = "Web seed" if len(entries) == 1 or not e["rev"] else f"Web seed {e['rev']}"
+            links.append((label, ws))
+    return links
 
 
 def esc(text: str) -> str:
@@ -162,14 +218,13 @@ def render_entry_list(rec: dict) -> str:
     title = f"[{esc(name)}]({page})" if page else esc(name)
     out = [f"### {title}", ""]
 
-    magnets = rec.get("magnets", [])
-    for idx, m in enumerate(magnets, 1):
-        if len(magnets) == 1:
-            out.append("**🧲 Magnet**")
-        else:
-            out.append(f"**🧲 Magnet {idx}** — {esc(magnet_label(m))}")
-        out += ["", "```text", m, "```", ""]
-    if not magnets:
+    entries = magnet_entries(rec)
+    for idx, e in enumerate(entries, 1):
+        head = "**🧲 Magnet**" if len(entries) == 1 else f"**🧲 Magnet {idx}**"
+        if e["label"]:
+            head += f" — {esc(e['label'])}"
+        out += [head, "", "```text", e["magnet"], "```", ""]
+    if not entries:
         out += ["_No magnet link found._", ""]
 
     links = [l for l in all_links(rec) if not (page and l[1] == page)]
@@ -182,8 +237,11 @@ def render_row_table(rec: dict) -> str:
     name = display_name(rec)
     page = page_url(rec)
     title = f"[{esc(name)}]({page})" if page else esc(name)
-    magnets = rec.get("magnets", [])
-    cell = "<br>".join(f"`{m.replace('|', '%7C').replace('`', '%60')}`" for m in magnets) or "–"
+    cells = []
+    for e in magnet_entries(rec):
+        code = "`" + e["magnet"].replace("|", "%7C").replace("`", "%60") + "`"
+        cells.append((f"{esc(e['label'])}: " if e["label"] else "") + code)
+    cell = "<br>".join(cells) or "–"
     links = [l for l in all_links(rec) if not (page and l[1] == page)]
     return f"| {title} | {cell} | {links_line(links) or '–'} |"
 
@@ -234,7 +292,7 @@ def build_markdown(records, title, description, style, include_empty) -> str:
         if style == "list":
             md += ["---", ""]
 
-
+    md += ["_Generated with `json_to_md.py`._", ""]
     return "\n".join(md)
 
 

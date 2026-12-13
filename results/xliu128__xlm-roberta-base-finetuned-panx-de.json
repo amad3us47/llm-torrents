@@ -1,0 +1,31 @@
+{
+  "source_url": "https://pirateface.co/xliu128/xlm-roberta-base-finetuned-panx-de",
+  "fetched_at": "2026-12-13T15:20:01.736478+00:00",
+  "owner": "xliu128",
+  "model": "xlm-roberta-base-finetuned-panx-de",
+  "swarms": [
+    {
+      "id": "eba272b8-1938-4b6b-8333-ce38ca495bda",
+      "revision": "b4fdfeb5942fa395fce58ff164a55c7e1df31ca0",
+      "magnet": "magnet:?xt=urn:btih:2b63c211f8b0598ba1814bc5bff00dd3e7510f63&xt=urn:btmh:1220bfc97b6f5e5c01594546cd4516a8256b6ace3273c0d6adebaaf2541664c67708&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fxlm-roberta-base-finetuned-panx-de%2Fb4fdfeb5942fa395fce58ff164a55c7e1df31ca0%2F",
+      "infohash": "2b63c211f8b0598ba1814bc5bff00dd3e7510f63",
+      "license": "mit",
+      "reviewedAt": "2026-11-23T02:29:51.936Z",
+      "infohashV2": "bfc97b6f5e5c01594546cd4516a8256b6ace3273c0d6adebaaf2541664c67708"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b4fdfeb5942fa395fce58ff164a55c7e1df31ca0",
+      "infohash": "2b63c211f8b0598ba1814bc5bff00dd3e7510f63",
+      "infohash_v2": "bfc97b6f5e5c01594546cd4516a8256b6ace3273c0d6adebaaf2541664c67708",
+      "license": "mit",
+      "reviewed_at": "2026-11-23T02:29:51.936Z",
+      "magnet": "magnet:?xt=urn:btih:2b63c211f8b0598ba1814bc5bff00dd3e7510f63&xt=urn:btmh:1220bfc97b6f5e5c01594546cd4516a8256b6ace3273c0d6adebaaf2541664c67708&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fxlm-roberta-base-finetuned-panx-de%2Fb4fdfeb5942fa395fce58ff164a55c7e1df31ca0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2b63c211f8b0598ba1814bc5bff00dd3e7510f63&xt=urn:btmh:1220bfc97b6f5e5c01594546cd4516a8256b6ace3273c0d6adebaaf2541664c67708&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fxlm-roberta-base-finetuned-panx-de%2Fb4fdfeb5942fa395fce58ff164a55c7e1df31ca0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,31 @@
+{
+  "source_url": "https://pirateface.co/xliu128/distilbert-base-uncased-finetuned-emotion",
+  "fetched_at": "2026-12-13T15:19:58.662107+00:00",
+  "owner": "xliu128",
+  "model": "distilbert-base-uncased-finetuned-emotion",
+  "swarms": [
+    {
+      "id": "8fb91df2-76ad-4698-bf74-f280bfb15884",
+      "revision": "abfa04e3ae0771d39368e8dfaf233268d0c33115",
+      "magnet": "magnet:?xt=urn:btih:123746cdbf7c744189f91e78f1b5cdac762b4366&xt=urn:btmh:1220e630fcfc6ab95ea68c8b4ba18f864b4cd1b1a72ee473657aa165e7834ea53104&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-emotion%2Fabfa04e3ae0771d39368e8dfaf233268d0c33115%2F",
+      "infohash": "123746cdbf7c744189f91e78f1b5cdac762b4366",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T23:41:52.209Z",
+      "infohashV2": "e630fcfc6ab95ea68c8b4ba18f864b4cd1b1a72ee473657aa165e7834ea53104"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "abfa04e3ae0771d39368e8dfaf233268d0c33115",
+      "infohash": "123746cdbf7c744189f91e78f1b5cdac762b4366",
+      "infohash_v2": "e630fcfc6ab95ea68c8b4ba18f864b4cd1b1a72ee473657aa165e7834ea53104",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T23:41:52.209Z",
+      "magnet": "magnet:?xt=urn:btih:123746cdbf7c744189f91e78f1b5cdac762b4366&xt=urn:btmh:1220e630fcfc6ab95ea68c8b4ba18f864b4cd1b1a72ee473657aa165e7834ea53104&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-emotion%2Fabfa04e3ae0771d39368e8dfaf233268d0c33115%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:123746cdbf7c744189f91e78f1b5cdac762b4366&xt=urn:btmh:1220e630fcfc6ab95ea68c8b4ba18f864b4cd1b1a72ee473657aa165e7834ea53104&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-emotion%2Fabfa04e3ae0771d39368e8dfaf233268d0c33115%2F"
+  ],
+  "torrents": []
+}

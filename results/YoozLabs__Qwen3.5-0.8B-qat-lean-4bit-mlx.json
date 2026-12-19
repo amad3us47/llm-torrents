@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoozLabs/Qwen3.5-0.8B-qat-lean-4bit-mlx",
+  "fetched_at": "2026-12-19T07:42:26.464644+00:00",
+  "owner": "YoozLabs",
+  "model": "Qwen3.5-0.8B-qat-lean-4bit-mlx",
+  "swarms": [
+    {
+      "id": "57e07f47-3494-4d57-a193-6017dc4bd1ae",
+      "revision": "51d364e8e3a704d4926074833621d06d2527008c",
+      "magnet": "magnet:?xt=urn:btih:9b93bcb28151ab576dff642c856d9ef1d7cc4fea&xt=urn:btmh:122002c5a46bd8e4ab6e96acde09598b1428dbcc1296eb8ba3130a07a33375cd2381&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FQwen3.5-0.8B-qat-lean-4bit-mlx%2F51d364e8e3a704d4926074833621d06d2527008c%2F",
+      "infohash": "9b93bcb28151ab576dff642c856d9ef1d7cc4fea",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T07:27:54.114Z",
+      "infohashV2": "02c5a46bd8e4ab6e96acde09598b1428dbcc1296eb8ba3130a07a33375cd2381",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "51d364e8e3a704d4926074833621d06d2527008c",
+      "infohash": "9b93bcb28151ab576dff642c856d9ef1d7cc4fea",
+      "infohash_v2": "02c5a46bd8e4ab6e96acde09598b1428dbcc1296eb8ba3130a07a33375cd2381",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T07:27:54.114Z",
+      "magnet": "magnet:?xt=urn:btih:9b93bcb28151ab576dff642c856d9ef1d7cc4fea&xt=urn:btmh:122002c5a46bd8e4ab6e96acde09598b1428dbcc1296eb8ba3130a07a33375cd2381&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FQwen3.5-0.8B-qat-lean-4bit-mlx%2F51d364e8e3a704d4926074833621d06d2527008c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9b93bcb28151ab576dff642c856d9ef1d7cc4fea&xt=urn:btmh:122002c5a46bd8e4ab6e96acde09598b1428dbcc1296eb8ba3130a07a33375cd2381&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FQwen3.5-0.8B-qat-lean-4bit-mlx%2F51d364e8e3a704d4926074833621d06d2527008c%2F"
+  ],
+  "torrents": []
+}

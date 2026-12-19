@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zchowdhury/t5-base-cfpb",
+  "fetched_at": "2026-12-19T09:01:46.381919+00:00",
+  "owner": "zchowdhury",
+  "model": "t5-base-cfpb",
+  "swarms": [
+    {
+      "id": "424415b2-d540-4298-bb66-ab989df5a9cb",
+      "revision": "58512fb7e7747886441dc4bf3d9d17908a071a05",
+      "magnet": "magnet:?xt=urn:btih:1cad197bcaeff13137a9f26dd8badc76cacfdc6a&xt=urn:btmh:1220860246b0b70df7e44dc14ec3e1a1539fbd53a79120f35cdd98e0c994bf13e309&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzchowdhury%2Ft5-base-cfpb%2F58512fb7e7747886441dc4bf3d9d17908a071a05%2F",
+      "infohash": "1cad197bcaeff13137a9f26dd8badc76cacfdc6a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T01:01:25.512Z",
+      "infohashV2": "860246b0b70df7e44dc14ec3e1a1539fbd53a79120f35cdd98e0c994bf13e309",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "58512fb7e7747886441dc4bf3d9d17908a071a05",
+      "infohash": "1cad197bcaeff13137a9f26dd8badc76cacfdc6a",
+      "infohash_v2": "860246b0b70df7e44dc14ec3e1a1539fbd53a79120f35cdd98e0c994bf13e309",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T01:01:25.512Z",
+      "magnet": "magnet:?xt=urn:btih:1cad197bcaeff13137a9f26dd8badc76cacfdc6a&xt=urn:btmh:1220860246b0b70df7e44dc14ec3e1a1539fbd53a79120f35cdd98e0c994bf13e309&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzchowdhury%2Ft5-base-cfpb%2F58512fb7e7747886441dc4bf3d9d17908a071a05%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1cad197bcaeff13137a9f26dd8badc76cacfdc6a&xt=urn:btmh:1220860246b0b70df7e44dc14ec3e1a1539fbd53a79120f35cdd98e0c994bf13e309&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzchowdhury%2Ft5-base-cfpb%2F58512fb7e7747886441dc4bf3d9d17908a071a05%2F"
+  ],
+  "torrents": []
+}

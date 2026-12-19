@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysdede/qwen3-asr-0.6b-onnx",
+  "fetched_at": "2026-12-19T08:11:05.360636+00:00",
+  "owner": "ysdede",
+  "model": "qwen3-asr-0.6b-onnx",
+  "swarms": [
+    {
+      "id": "9699d0fc-56f6-4352-a6d1-9a0975a441a7",
+      "revision": "ac0bedcc0f1614c0b3982940c14bdb169ff2365d",
+      "magnet": "magnet:?xt=urn:btih:4145333afdb1cd44c81ca7f828aaeca603b922a3&xt=urn:btmh:12204568abe0d3c21d15c43fd22cec08107286d64a109593daa3a0f71c90c276b640&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fqwen3-asr-0.6b-onnx%2Fac0bedcc0f1614c0b3982940c14bdb169ff2365d%2F",
+      "infohash": "4145333afdb1cd44c81ca7f828aaeca603b922a3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:19:56.415Z",
+      "infohashV2": "4568abe0d3c21d15c43fd22cec08107286d64a109593daa3a0f71c90c276b640",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ac0bedcc0f1614c0b3982940c14bdb169ff2365d",
+      "infohash": "4145333afdb1cd44c81ca7f828aaeca603b922a3",
+      "infohash_v2": "4568abe0d3c21d15c43fd22cec08107286d64a109593daa3a0f71c90c276b640",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:19:56.415Z",
+      "magnet": "magnet:?xt=urn:btih:4145333afdb1cd44c81ca7f828aaeca603b922a3&xt=urn:btmh:12204568abe0d3c21d15c43fd22cec08107286d64a109593daa3a0f71c90c276b640&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fqwen3-asr-0.6b-onnx%2Fac0bedcc0f1614c0b3982940c14bdb169ff2365d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4145333afdb1cd44c81ca7f828aaeca603b922a3&xt=urn:btmh:12204568abe0d3c21d15c43fd22cec08107286d64a109593daa3a0f71c90c276b640&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fqwen3-asr-0.6b-onnx%2Fac0bedcc0f1614c0b3982940c14bdb169ff2365d%2F"
+  ],
+  "torrents": []
+}

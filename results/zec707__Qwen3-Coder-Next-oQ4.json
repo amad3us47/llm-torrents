@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zec707/Qwen3-Coder-Next-oQ4",
+  "fetched_at": "2026-12-19T09:02:52.332453+00:00",
+  "owner": "zec707",
+  "model": "Qwen3-Coder-Next-oQ4",
+  "swarms": [
+    {
+      "id": "9935b664-c881-46ed-a529-4121553e5ec5",
+      "revision": "5ec5b8fbdb50ac1d2171324dfa2244f32c138ef5",
+      "magnet": "magnet:?xt=urn:btih:3e9661db3633b2fd143ed97991b962b53c67870d&xt=urn:btmh:1220a76f069803765ed61670024356146e74d60278306a7758c0693e630623d8d006&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzec707%2FQwen3-Coder-Next-oQ4%2F5ec5b8fbdb50ac1d2171324dfa2244f32c138ef5%2F",
+      "infohash": "3e9661db3633b2fd143ed97991b962b53c67870d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T10:34:52.237Z",
+      "infohashV2": "a76f069803765ed61670024356146e74d60278306a7758c0693e630623d8d006",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5ec5b8fbdb50ac1d2171324dfa2244f32c138ef5",
+      "infohash": "3e9661db3633b2fd143ed97991b962b53c67870d",
+      "infohash_v2": "a76f069803765ed61670024356146e74d60278306a7758c0693e630623d8d006",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T10:34:52.237Z",
+      "magnet": "magnet:?xt=urn:btih:3e9661db3633b2fd143ed97991b962b53c67870d&xt=urn:btmh:1220a76f069803765ed61670024356146e74d60278306a7758c0693e630623d8d006&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzec707%2FQwen3-Coder-Next-oQ4%2F5ec5b8fbdb50ac1d2171324dfa2244f32c138ef5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3e9661db3633b2fd143ed97991b962b53c67870d&xt=urn:btmh:1220a76f069803765ed61670024356146e74d60278306a7758c0693e630623d8d006&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzec707%2FQwen3-Coder-Next-oQ4%2F5ec5b8fbdb50ac1d2171324dfa2244f32c138ef5%2F"
+  ],
+  "torrents": []
+}

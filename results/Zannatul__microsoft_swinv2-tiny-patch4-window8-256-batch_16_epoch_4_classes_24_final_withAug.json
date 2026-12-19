@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zannatul/microsoft_swinv2-tiny-patch4-window8-256-batch_16_epoch_4_classes_24_final_withAug",
+  "fetched_at": "2026-12-19T08:58:28.501026+00:00",
+  "owner": "Zannatul",
+  "model": "microsoft_swinv2-tiny-patch4-window8-256-batch_16_epoch_4_classes_24_final_withAug",
+  "swarms": [
+    {
+      "id": "df664607-2ea8-4d26-a0e5-bcdc73fe4b58",
+      "revision": "ec6c855a674336155de1c4a5130b6ca84b3682f8",
+      "magnet": "magnet:?xt=urn:btih:70faa3dc7d08cf28641cf5760faf7d8c5c726093&xt=urn:btmh:1220c2a00f989b3552dd35b8f0e470365725f55c2ba0fc5b11119d4cbef4bbd51ee4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZannatul%2Fmicrosoft_swinv2-tiny-patch4-window8-256-batch_16_epoch_4_classes_24_final_withAug%2Fec6c855a674336155de1c4a5130b6ca84b3682f8%2F",
+      "infohash": "70faa3dc7d08cf28641cf5760faf7d8c5c726093",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-03T06:14:27.419Z",
+      "infohashV2": "c2a00f989b3552dd35b8f0e470365725f55c2ba0fc5b11119d4cbef4bbd51ee4",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ec6c855a674336155de1c4a5130b6ca84b3682f8",
+      "infohash": "70faa3dc7d08cf28641cf5760faf7d8c5c726093",
+      "infohash_v2": "c2a00f989b3552dd35b8f0e470365725f55c2ba0fc5b11119d4cbef4bbd51ee4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-03T06:14:27.419Z",
+      "magnet": "magnet:?xt=urn:btih:70faa3dc7d08cf28641cf5760faf7d8c5c726093&xt=urn:btmh:1220c2a00f989b3552dd35b8f0e470365725f55c2ba0fc5b11119d4cbef4bbd51ee4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZannatul%2Fmicrosoft_swinv2-tiny-patch4-window8-256-batch_16_epoch_4_classes_24_final_withAug%2Fec6c855a674336155de1c4a5130b6ca84b3682f8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:70faa3dc7d08cf28641cf5760faf7d8c5c726093&xt=urn:btmh:1220c2a00f989b3552dd35b8f0e470365725f55c2ba0fc5b11119d4cbef4bbd51ee4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZannatul%2Fmicrosoft_swinv2-tiny-patch4-window8-256-batch_16_epoch_4_classes_24_final_withAug%2Fec6c855a674336155de1c4a5130b6ca84b3682f8%2F"
+  ],
+  "torrents": []
+}

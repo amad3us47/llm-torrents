@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/answerai-colbert-small-v1-ONNX",
+  "fetched_at": "2026-12-19T07:52:12.070030+00:00",
+  "owner": "Younicorn",
+  "model": "answerai-colbert-small-v1-ONNX",
+  "swarms": [
+    {
+      "id": "6863b61d-406d-46ab-8eb3-5159e1ec1cf2",
+      "revision": "e59ff4662f2fe9dcbcde92fb5ded07b0a03bb5e1",
+      "magnet": "magnet:?xt=urn:btih:40c2d1a5910da3abf2fd1fbfb3434988532ca188&xt=urn:btmh:1220fdec56f76a3994811c267a1dd8067dafb00e867ee0c717559f9b19be4f181554&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fanswerai-colbert-small-v1-ONNX%2Fe59ff4662f2fe9dcbcde92fb5ded07b0a03bb5e1%2F",
+      "infohash": "40c2d1a5910da3abf2fd1fbfb3434988532ca188",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T02:41:41.872Z",
+      "infohashV2": "fdec56f76a3994811c267a1dd8067dafb00e867ee0c717559f9b19be4f181554",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e59ff4662f2fe9dcbcde92fb5ded07b0a03bb5e1",
+      "infohash": "40c2d1a5910da3abf2fd1fbfb3434988532ca188",
+      "infohash_v2": "fdec56f76a3994811c267a1dd8067dafb00e867ee0c717559f9b19be4f181554",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T02:41:41.872Z",
+      "magnet": "magnet:?xt=urn:btih:40c2d1a5910da3abf2fd1fbfb3434988532ca188&xt=urn:btmh:1220fdec56f76a3994811c267a1dd8067dafb00e867ee0c717559f9b19be4f181554&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fanswerai-colbert-small-v1-ONNX%2Fe59ff4662f2fe9dcbcde92fb5ded07b0a03bb5e1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:40c2d1a5910da3abf2fd1fbfb3434988532ca188&xt=urn:btmh:1220fdec56f76a3994811c267a1dd8067dafb00e867ee0c717559f9b19be4f181554&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fanswerai-colbert-small-v1-ONNX%2Fe59ff4662f2fe9dcbcde92fb5ded07b0a03bb5e1%2F"
+  ],
+  "torrents": []
+}

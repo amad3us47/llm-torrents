@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yjlee1011/ncodeR_data_multilabel_16samples",
+  "fetched_at": "2026-12-19T07:25:21.022176+00:00",
+  "owner": "yjlee1011",
+  "model": "ncodeR_data_multilabel_16samples",
+  "swarms": [
+    {
+      "id": "1bd5e7ea-0151-42b2-b988-60161eef42e7",
+      "revision": "2f39e220baba82d20d527e295dc519b12a8152ce",
+      "magnet": "magnet:?xt=urn:btih:33ac11a6267caaaf33e5124e473dc17bf9d95b68&xt=urn:btmh:1220bc640ce41884f275c725d7c604b1daed3fec1ff641c3dbea97251b1ab096ca08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjlee1011%2FncodeR_data_multilabel_16samples%2F2f39e220baba82d20d527e295dc519b12a8152ce%2F",
+      "infohash": "33ac11a6267caaaf33e5124e473dc17bf9d95b68",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T02:24:09.064Z",
+      "infohashV2": "bc640ce41884f275c725d7c604b1daed3fec1ff641c3dbea97251b1ab096ca08",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2f39e220baba82d20d527e295dc519b12a8152ce",
+      "infohash": "33ac11a6267caaaf33e5124e473dc17bf9d95b68",
+      "infohash_v2": "bc640ce41884f275c725d7c604b1daed3fec1ff641c3dbea97251b1ab096ca08",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T02:24:09.064Z",
+      "magnet": "magnet:?xt=urn:btih:33ac11a6267caaaf33e5124e473dc17bf9d95b68&xt=urn:btmh:1220bc640ce41884f275c725d7c604b1daed3fec1ff641c3dbea97251b1ab096ca08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjlee1011%2FncodeR_data_multilabel_16samples%2F2f39e220baba82d20d527e295dc519b12a8152ce%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:33ac11a6267caaaf33e5124e473dc17bf9d95b68&xt=urn:btmh:1220bc640ce41884f275c725d7c604b1daed3fec1ff641c3dbea97251b1ab096ca08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjlee1011%2FncodeR_data_multilabel_16samples%2F2f39e220baba82d20d527e295dc519b12a8152ce%2F"
+  ],
+  "torrents": []
+}

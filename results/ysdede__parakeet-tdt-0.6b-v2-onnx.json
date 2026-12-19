@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysdede/parakeet-tdt-0.6b-v2-onnx",
+  "fetched_at": "2026-12-19T08:10:49.214303+00:00",
+  "owner": "ysdede",
+  "model": "parakeet-tdt-0.6b-v2-onnx",
+  "swarms": [
+    {
+      "id": "8d0c13bf-1bd0-4ff4-a999-91f4c992a340",
+      "revision": "db4a768f5795e0f508187a34241fbeeef6ebb0d3",
+      "magnet": "magnet:?xt=urn:btih:c5dcd01035256a7c756a05abd1e1e807799a05bd&xt=urn:btmh:12205aff05923512afca0524f9f9e8731a7514296cb51d5c03a907f9a042a1b78985&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fparakeet-tdt-0.6b-v2-onnx%2Fdb4a768f5795e0f508187a34241fbeeef6ebb0d3%2F",
+      "infohash": "c5dcd01035256a7c756a05abd1e1e807799a05bd",
+      "license": "cc-by-4.0",
+      "reviewedAt": "2026-12-15T13:51:26.713Z",
+      "infohashV2": "5aff05923512afca0524f9f9e8731a7514296cb51d5c03a907f9a042a1b78985",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "db4a768f5795e0f508187a34241fbeeef6ebb0d3",
+      "infohash": "c5dcd01035256a7c756a05abd1e1e807799a05bd",
+      "infohash_v2": "5aff05923512afca0524f9f9e8731a7514296cb51d5c03a907f9a042a1b78985",
+      "license": "cc-by-4.0",
+      "reviewed_at": "2026-12-15T13:51:26.713Z",
+      "magnet": "magnet:?xt=urn:btih:c5dcd01035256a7c756a05abd1e1e807799a05bd&xt=urn:btmh:12205aff05923512afca0524f9f9e8731a7514296cb51d5c03a907f9a042a1b78985&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fparakeet-tdt-0.6b-v2-onnx%2Fdb4a768f5795e0f508187a34241fbeeef6ebb0d3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c5dcd01035256a7c756a05abd1e1e807799a05bd&xt=urn:btmh:12205aff05923512afca0524f9f9e8731a7514296cb51d5c03a907f9a042a1b78985&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fparakeet-tdt-0.6b-v2-onnx%2Fdb4a768f5795e0f508187a34241fbeeef6ebb0d3%2F"
+  ],
+  "torrents": []
+}

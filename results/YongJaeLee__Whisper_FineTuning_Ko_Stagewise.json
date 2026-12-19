@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YongJaeLee/Whisper_FineTuning_Ko_Stagewise",
+  "fetched_at": "2026-12-19T07:39:40.361305+00:00",
+  "owner": "YongJaeLee",
+  "model": "Whisper_FineTuning_Ko_Stagewise",
+  "swarms": [
+    {
+      "id": "4b7232b5-0c13-4540-82a0-23333291dc34",
+      "revision": "e8786b97a7973449e6665303702bd88431a9e236",
+      "magnet": "magnet:?xt=urn:btih:9394d227064a918b14d567b9bed81077886e3318&xt=urn:btmh:122095356c358aa0e5a423d40a22c43fe6a6469e894ac6486f16d67f17d341c023dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongJaeLee%2FWhisper_FineTuning_Ko_Stagewise%2Fe8786b97a7973449e6665303702bd88431a9e236%2F",
+      "infohash": "9394d227064a918b14d567b9bed81077886e3318",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T11:07:13.780Z",
+      "infohashV2": "95356c358aa0e5a423d40a22c43fe6a6469e894ac6486f16d67f17d341c023dd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e8786b97a7973449e6665303702bd88431a9e236",
+      "infohash": "9394d227064a918b14d567b9bed81077886e3318",
+      "infohash_v2": "95356c358aa0e5a423d40a22c43fe6a6469e894ac6486f16d67f17d341c023dd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T11:07:13.780Z",
+      "magnet": "magnet:?xt=urn:btih:9394d227064a918b14d567b9bed81077886e3318&xt=urn:btmh:122095356c358aa0e5a423d40a22c43fe6a6469e894ac6486f16d67f17d341c023dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongJaeLee%2FWhisper_FineTuning_Ko_Stagewise%2Fe8786b97a7973449e6665303702bd88431a9e236%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9394d227064a918b14d567b9bed81077886e3318&xt=urn:btmh:122095356c358aa0e5a423d40a22c43fe6a6469e894ac6486f16d67f17d341c023dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongJaeLee%2FWhisper_FineTuning_Ko_Stagewise%2Fe8786b97a7973449e6665303702bd88431a9e236%2F"
+  ],
+  "torrents": []
+}

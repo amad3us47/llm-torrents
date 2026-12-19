@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yresearch/swd-large-6-steps",
+  "fetched_at": "2026-12-19T08:08:54.617514+00:00",
+  "owner": "yresearch",
+  "model": "swd-large-6-steps",
+  "swarms": [
+    {
+      "id": "44999e96-63b0-4142-ad2d-44a8b0a9419d",
+      "revision": "20f0f41ff3eb96adcbca4123931d4964b404e88b",
+      "magnet": "magnet:?xt=urn:btih:199467fb80bfc4f537a2c5dbcc34ff284e69d93a&xt=urn:btmh:12203b43c40af3a488fe5d539839593ec2974f9e6bcc8f5b71bf93f8282f5183b09a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyresearch%2Fswd-large-6-steps%2F20f0f41ff3eb96adcbca4123931d4964b404e88b%2F",
+      "infohash": "199467fb80bfc4f537a2c5dbcc34ff284e69d93a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T19:01:25.935Z",
+      "infohashV2": "3b43c40af3a488fe5d539839593ec2974f9e6bcc8f5b71bf93f8282f5183b09a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "20f0f41ff3eb96adcbca4123931d4964b404e88b",
+      "infohash": "199467fb80bfc4f537a2c5dbcc34ff284e69d93a",
+      "infohash_v2": "3b43c40af3a488fe5d539839593ec2974f9e6bcc8f5b71bf93f8282f5183b09a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T19:01:25.935Z",
+      "magnet": "magnet:?xt=urn:btih:199467fb80bfc4f537a2c5dbcc34ff284e69d93a&xt=urn:btmh:12203b43c40af3a488fe5d539839593ec2974f9e6bcc8f5b71bf93f8282f5183b09a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyresearch%2Fswd-large-6-steps%2F20f0f41ff3eb96adcbca4123931d4964b404e88b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:199467fb80bfc4f537a2c5dbcc34ff284e69d93a&xt=urn:btmh:12203b43c40af3a488fe5d539839593ec2974f9e6bcc8f5b71bf93f8282f5183b09a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyresearch%2Fswd-large-6-steps%2F20f0f41ff3eb96adcbca4123931d4964b404e88b%2F"
+  ],
+  "torrents": []
+}

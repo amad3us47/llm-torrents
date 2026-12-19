@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZaaCo/Multilingual-MiniLM-L12-H384-finetuned-sst2",
+  "fetched_at": "2026-12-19T08:49:10.656122+00:00",
+  "owner": "ZaaCo",
+  "model": "Multilingual-MiniLM-L12-H384-finetuned-sst2",
+  "swarms": [
+    {
+      "id": "9fbae44a-8c4d-423d-973d-e042b98ebbca",
+      "revision": "22c080e3d5d979a1979cf5185f8d986df0f5faeb",
+      "magnet": "magnet:?xt=urn:btih:ca0b66ccf3c17eb2945ceaebcfc429ebc002fe8b&xt=urn:btmh:122037412f45441a17fb7f6362f8b84d216707ba4106be532066c22560aa9b9c5d15&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaaCo%2FMultilingual-MiniLM-L12-H384-finetuned-sst2%2F22c080e3d5d979a1979cf5185f8d986df0f5faeb%2F",
+      "infohash": "ca0b66ccf3c17eb2945ceaebcfc429ebc002fe8b",
+      "license": "mit",
+      "reviewedAt": "2026-11-17T12:00:01.589Z",
+      "infohashV2": "37412f45441a17fb7f6362f8b84d216707ba4106be532066c22560aa9b9c5d15",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "22c080e3d5d979a1979cf5185f8d986df0f5faeb",
+      "infohash": "ca0b66ccf3c17eb2945ceaebcfc429ebc002fe8b",
+      "infohash_v2": "37412f45441a17fb7f6362f8b84d216707ba4106be532066c22560aa9b9c5d15",
+      "license": "mit",
+      "reviewed_at": "2026-11-17T12:00:01.589Z",
+      "magnet": "magnet:?xt=urn:btih:ca0b66ccf3c17eb2945ceaebcfc429ebc002fe8b&xt=urn:btmh:122037412f45441a17fb7f6362f8b84d216707ba4106be532066c22560aa9b9c5d15&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaaCo%2FMultilingual-MiniLM-L12-H384-finetuned-sst2%2F22c080e3d5d979a1979cf5185f8d986df0f5faeb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ca0b66ccf3c17eb2945ceaebcfc429ebc002fe8b&xt=urn:btmh:122037412f45441a17fb7f6362f8b84d216707ba4106be532066c22560aa9b9c5d15&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaaCo%2FMultilingual-MiniLM-L12-H384-finetuned-sst2%2F22c080e3d5d979a1979cf5185f8d986df0f5faeb%2F"
+  ],
+  "torrents": []
+}

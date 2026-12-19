@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YzZ-George/DeepSpeed-Chat-OPT-1.3B-3-3-3datasets",
+  "fetched_at": "2026-12-19T08:48:33.071469+00:00",
+  "owner": "YzZ-George",
+  "model": "DeepSpeed-Chat-OPT-1.3B-3-3-3datasets",
+  "swarms": [
+    {
+      "id": "3c96abdc-2c04-43d6-9750-3ce558aa988b",
+      "revision": "1667ad51ad6666a7ee4ff6c81cf081d60765d60a",
+      "magnet": "magnet:?xt=urn:btih:50025b73ed2c5265d385461055094d96f1913755&xt=urn:btmh:1220c0f0ccbdc3a278574452c6b89fb0b233679f10ce52a7a8205192784a84e04131&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYzZ-George%2FDeepSpeed-Chat-OPT-1.3B-3-3-3datasets%2F1667ad51ad6666a7ee4ff6c81cf081d60765d60a%2F",
+      "infohash": "50025b73ed2c5265d385461055094d96f1913755",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T07:33:26.633Z",
+      "infohashV2": "c0f0ccbdc3a278574452c6b89fb0b233679f10ce52a7a8205192784a84e04131",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1667ad51ad6666a7ee4ff6c81cf081d60765d60a",
+      "infohash": "50025b73ed2c5265d385461055094d96f1913755",
+      "infohash_v2": "c0f0ccbdc3a278574452c6b89fb0b233679f10ce52a7a8205192784a84e04131",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T07:33:26.633Z",
+      "magnet": "magnet:?xt=urn:btih:50025b73ed2c5265d385461055094d96f1913755&xt=urn:btmh:1220c0f0ccbdc3a278574452c6b89fb0b233679f10ce52a7a8205192784a84e04131&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYzZ-George%2FDeepSpeed-Chat-OPT-1.3B-3-3-3datasets%2F1667ad51ad6666a7ee4ff6c81cf081d60765d60a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:50025b73ed2c5265d385461055094d96f1913755&xt=urn:btmh:1220c0f0ccbdc3a278574452c6b89fb0b233679f10ce52a7a8205192784a84e04131&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYzZ-George%2FDeepSpeed-Chat-OPT-1.3B-3-3-3datasets%2F1667ad51ad6666a7ee4ff6c81cf081d60765d60a%2F"
+  ],
+  "torrents": []
+}

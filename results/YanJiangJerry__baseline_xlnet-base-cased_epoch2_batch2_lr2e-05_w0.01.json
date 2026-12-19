@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanJiangJerry/baseline_xlnet-base-cased_epoch2_batch2_lr2e-05_w0.01",
+  "fetched_at": "2026-12-19T06:45:18.993067+00:00",
+  "owner": "YanJiangJerry",
+  "model": "baseline_xlnet-base-cased_epoch2_batch2_lr2e-05_w0.01",
+  "swarms": [
+    {
+      "id": "2ec92b62-0d46-46f5-8617-046258963813",
+      "revision": "fe82d11b75af69ce1925624092f58fc473bf6599",
+      "magnet": "magnet:?xt=urn:btih:7021f9d84e4e01cfe1b1b9ea98f41f6c8938a8f1&xt=urn:btmh:12202d06bc63c005d4b9d9d12136a3b5eebb8faac416a09c9aa8915370b7475df14c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanJiangJerry%2Fbaseline_xlnet-base-cased_epoch2_batch2_lr2e-05_w0.01%2Ffe82d11b75af69ce1925624092f58fc473bf6599%2F",
+      "infohash": "7021f9d84e4e01cfe1b1b9ea98f41f6c8938a8f1",
+      "license": "mit",
+      "reviewedAt": "2026-11-16T00:48:36.656Z",
+      "infohashV2": "2d06bc63c005d4b9d9d12136a3b5eebb8faac416a09c9aa8915370b7475df14c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fe82d11b75af69ce1925624092f58fc473bf6599",
+      "infohash": "7021f9d84e4e01cfe1b1b9ea98f41f6c8938a8f1",
+      "infohash_v2": "2d06bc63c005d4b9d9d12136a3b5eebb8faac416a09c9aa8915370b7475df14c",
+      "license": "mit",
+      "reviewed_at": "2026-11-16T00:48:36.656Z",
+      "magnet": "magnet:?xt=urn:btih:7021f9d84e4e01cfe1b1b9ea98f41f6c8938a8f1&xt=urn:btmh:12202d06bc63c005d4b9d9d12136a3b5eebb8faac416a09c9aa8915370b7475df14c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanJiangJerry%2Fbaseline_xlnet-base-cased_epoch2_batch2_lr2e-05_w0.01%2Ffe82d11b75af69ce1925624092f58fc473bf6599%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7021f9d84e4e01cfe1b1b9ea98f41f6c8938a8f1&xt=urn:btmh:12202d06bc63c005d4b9d9d12136a3b5eebb8faac416a09c9aa8915370b7475df14c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanJiangJerry%2Fbaseline_xlnet-base-cased_epoch2_batch2_lr2e-05_w0.01%2Ffe82d11b75af69ce1925624092f58fc473bf6599%2F"
+  ],
+  "torrents": []
+}

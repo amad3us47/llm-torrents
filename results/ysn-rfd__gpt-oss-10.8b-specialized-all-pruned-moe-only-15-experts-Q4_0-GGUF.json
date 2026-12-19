@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/gpt-oss-10.8b-specialized-all-pruned-moe-only-15-experts-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T08:14:17.087395+00:00",
+  "owner": "ysn-rfd",
+  "model": "gpt-oss-10.8b-specialized-all-pruned-moe-only-15-experts-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "56842c03-38b0-42d5-8862-e05c4bc247c0",
+      "revision": "a1efa632912d8c0d063f6a87e1c187ee3e6ca654",
+      "magnet": "magnet:?xt=urn:btih:b6bb2d4e738d5ff685c040c05e6316f47639cdad&xt=urn:btmh:1220a36b570af1b5806d3de6b501edca8c13db236429525b95a103d64faf0afdd31d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt-oss-10.8b-specialized-all-pruned-moe-only-15-experts-Q4_0-GGUF%2Fa1efa632912d8c0d063f6a87e1c187ee3e6ca654%2F",
+      "infohash": "b6bb2d4e738d5ff685c040c05e6316f47639cdad",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T17:20:01.978Z",
+      "infohashV2": "a36b570af1b5806d3de6b501edca8c13db236429525b95a103d64faf0afdd31d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a1efa632912d8c0d063f6a87e1c187ee3e6ca654",
+      "infohash": "b6bb2d4e738d5ff685c040c05e6316f47639cdad",
+      "infohash_v2": "a36b570af1b5806d3de6b501edca8c13db236429525b95a103d64faf0afdd31d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T17:20:01.978Z",
+      "magnet": "magnet:?xt=urn:btih:b6bb2d4e738d5ff685c040c05e6316f47639cdad&xt=urn:btmh:1220a36b570af1b5806d3de6b501edca8c13db236429525b95a103d64faf0afdd31d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt-oss-10.8b-specialized-all-pruned-moe-only-15-experts-Q4_0-GGUF%2Fa1efa632912d8c0d063f6a87e1c187ee3e6ca654%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b6bb2d4e738d5ff685c040c05e6316f47639cdad&xt=urn:btmh:1220a36b570af1b5806d3de6b501edca8c13db236429525b95a103d64faf0afdd31d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt-oss-10.8b-specialized-all-pruned-moe-only-15-experts-Q4_0-GGUF%2Fa1efa632912d8c0d063f6a87e1c187ee3e6ca654%2F"
+  ],
+  "torrents": []
+}

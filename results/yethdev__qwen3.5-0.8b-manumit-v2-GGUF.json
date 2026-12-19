@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yethdev/qwen3.5-0.8b-manumit-v2-GGUF",
+  "fetched_at": "2026-12-19T07:10:42.381587+00:00",
+  "owner": "yethdev",
+  "model": "qwen3.5-0.8b-manumit-v2-GGUF",
+  "swarms": [
+    {
+      "id": "0e71e394-f266-4e84-82dd-c9e2043612e6",
+      "revision": "f3af34c3a7d28e3f60ec2d4e4ee34663935d622d",
+      "magnet": "magnet:?xt=urn:btih:6cc723f2c5e554300a60302e3602703ae15b734e&xt=urn:btmh:1220a8af41b789f6761c049cb3df95e369158473e4dd786136dc70b8e2c71c2a0e54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyethdev%2Fqwen3.5-0.8b-manumit-v2-GGUF%2Ff3af34c3a7d28e3f60ec2d4e4ee34663935d622d%2F",
+      "infohash": "6cc723f2c5e554300a60302e3602703ae15b734e",
+      "license": "mit",
+      "reviewedAt": "2026-11-30T14:38:14.566Z",
+      "infohashV2": "a8af41b789f6761c049cb3df95e369158473e4dd786136dc70b8e2c71c2a0e54",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f3af34c3a7d28e3f60ec2d4e4ee34663935d622d",
+      "infohash": "6cc723f2c5e554300a60302e3602703ae15b734e",
+      "infohash_v2": "a8af41b789f6761c049cb3df95e369158473e4dd786136dc70b8e2c71c2a0e54",
+      "license": "mit",
+      "reviewed_at": "2026-11-30T14:38:14.566Z",
+      "magnet": "magnet:?xt=urn:btih:6cc723f2c5e554300a60302e3602703ae15b734e&xt=urn:btmh:1220a8af41b789f6761c049cb3df95e369158473e4dd786136dc70b8e2c71c2a0e54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyethdev%2Fqwen3.5-0.8b-manumit-v2-GGUF%2Ff3af34c3a7d28e3f60ec2d4e4ee34663935d622d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6cc723f2c5e554300a60302e3602703ae15b734e&xt=urn:btmh:1220a8af41b789f6761c049cb3df95e369158473e4dd786136dc70b8e2c71c2a0e54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyethdev%2Fqwen3.5-0.8b-manumit-v2-GGUF%2Ff3af34c3a7d28e3f60ec2d4e4ee34663935d622d%2F"
+  ],
+  "torrents": []
+}

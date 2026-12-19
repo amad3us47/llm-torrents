@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashshinde0080/efficientnet-b0-finetuned-chest-xray-pneumonia",
+  "fetched_at": "2026-12-19T06:51:26.949181+00:00",
+  "owner": "yashshinde0080",
+  "model": "efficientnet-b0-finetuned-chest-xray-pneumonia",
+  "swarms": [
+    {
+      "id": "90ceb2c7-3801-47e6-aabb-74c95eccc682",
+      "revision": "c89b25ec721b92aa7efcd63a80d342975151695e",
+      "magnet": "magnet:?xt=urn:btih:0f6533bf0312e1c4103a5e3468eac208e481eeb0&xt=urn:btmh:12200aadc36d3a7ed19b2475dc84f01aace82205a290445e56891669d18b7118cfb8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashshinde0080%2Fefficientnet-b0-finetuned-chest-xray-pneumonia%2Fc89b25ec721b92aa7efcd63a80d342975151695e%2F",
+      "infohash": "0f6533bf0312e1c4103a5e3468eac208e481eeb0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-01T07:55:42.524Z",
+      "infohashV2": "0aadc36d3a7ed19b2475dc84f01aace82205a290445e56891669d18b7118cfb8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c89b25ec721b92aa7efcd63a80d342975151695e",
+      "infohash": "0f6533bf0312e1c4103a5e3468eac208e481eeb0",
+      "infohash_v2": "0aadc36d3a7ed19b2475dc84f01aace82205a290445e56891669d18b7118cfb8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-01T07:55:42.524Z",
+      "magnet": "magnet:?xt=urn:btih:0f6533bf0312e1c4103a5e3468eac208e481eeb0&xt=urn:btmh:12200aadc36d3a7ed19b2475dc84f01aace82205a290445e56891669d18b7118cfb8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashshinde0080%2Fefficientnet-b0-finetuned-chest-xray-pneumonia%2Fc89b25ec721b92aa7efcd63a80d342975151695e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0f6533bf0312e1c4103a5e3468eac208e481eeb0&xt=urn:btmh:12200aadc36d3a7ed19b2475dc84f01aace82205a290445e56891669d18b7118cfb8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashshinde0080%2Fefficientnet-b0-finetuned-chest-xray-pneumonia%2Fc89b25ec721b92aa7efcd63a80d342975151695e%2F"
+  ],
+  "torrents": []
+}

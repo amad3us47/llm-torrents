@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuki20/llama3_8b_aci_3e",
+  "fetched_at": "2026-12-19T08:31:10.350269+00:00",
+  "owner": "Yuki20",
+  "model": "llama3_8b_aci_3e",
+  "swarms": [
+    {
+      "id": "2e9ea4bf-c42a-45f7-aca4-24f8c26836b9",
+      "revision": "74f57ef35400b529c378dbf9d8a371c53a81664f",
+      "magnet": "magnet:?xt=urn:btih:1ef78933b6fbe3661e2f6c67ea1fa44ba5a4b6bf&xt=urn:btmh:1220fae4d0113a6a2029c0b9aaba194d33cdfbd6c9718a214d7deb3962ed53bf3743&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_aci_3e%2F74f57ef35400b529c378dbf9d8a371c53a81664f%2F",
+      "infohash": "1ef78933b6fbe3661e2f6c67ea1fa44ba5a4b6bf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:48:17.007Z",
+      "infohashV2": "fae4d0113a6a2029c0b9aaba194d33cdfbd6c9718a214d7deb3962ed53bf3743",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "74f57ef35400b529c378dbf9d8a371c53a81664f",
+      "infohash": "1ef78933b6fbe3661e2f6c67ea1fa44ba5a4b6bf",
+      "infohash_v2": "fae4d0113a6a2029c0b9aaba194d33cdfbd6c9718a214d7deb3962ed53bf3743",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:48:17.007Z",
+      "magnet": "magnet:?xt=urn:btih:1ef78933b6fbe3661e2f6c67ea1fa44ba5a4b6bf&xt=urn:btmh:1220fae4d0113a6a2029c0b9aaba194d33cdfbd6c9718a214d7deb3962ed53bf3743&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_aci_3e%2F74f57ef35400b529c378dbf9d8a371c53a81664f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1ef78933b6fbe3661e2f6c67ea1fa44ba5a4b6bf&xt=urn:btmh:1220fae4d0113a6a2029c0b9aaba194d33cdfbd6c9718a214d7deb3962ed53bf3743&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_aci_3e%2F74f57ef35400b529c378dbf9d8a371c53a81664f%2F"
+  ],
+  "torrents": []
+}

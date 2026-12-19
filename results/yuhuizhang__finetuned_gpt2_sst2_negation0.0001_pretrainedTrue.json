@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuhuizhang/finetuned_gpt2_sst2_negation0.0001_pretrainedTrue",
+  "fetched_at": "2026-12-19T08:29:04.605095+00:00",
+  "owner": "yuhuizhang",
+  "model": "finetuned_gpt2_sst2_negation0.0001_pretrainedTrue",
+  "swarms": [
+    {
+      "id": "047aaf53-bd11-4a04-8055-c45f76fd2136",
+      "revision": "34660f1335502ae1e29b71a5440429f7d6e38584",
+      "magnet": "magnet:?xt=urn:btih:b5881bd07fec7754506ad5d1069551ba4c0d96d7&xt=urn:btmh:12200616fdcb3a93b0a486d5e43317db5c3733b7263d34549ef151f9a419bda490da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuizhang%2Ffinetuned_gpt2_sst2_negation0.0001_pretrainedTrue%2F34660f1335502ae1e29b71a5440429f7d6e38584%2F",
+      "infohash": "b5881bd07fec7754506ad5d1069551ba4c0d96d7",
+      "license": "mit",
+      "reviewedAt": "2026-12-09T22:35:23.338Z",
+      "infohashV2": "0616fdcb3a93b0a486d5e43317db5c3733b7263d34549ef151f9a419bda490da",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "34660f1335502ae1e29b71a5440429f7d6e38584",
+      "infohash": "b5881bd07fec7754506ad5d1069551ba4c0d96d7",
+      "infohash_v2": "0616fdcb3a93b0a486d5e43317db5c3733b7263d34549ef151f9a419bda490da",
+      "license": "mit",
+      "reviewed_at": "2026-12-09T22:35:23.338Z",
+      "magnet": "magnet:?xt=urn:btih:b5881bd07fec7754506ad5d1069551ba4c0d96d7&xt=urn:btmh:12200616fdcb3a93b0a486d5e43317db5c3733b7263d34549ef151f9a419bda490da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuizhang%2Ffinetuned_gpt2_sst2_negation0.0001_pretrainedTrue%2F34660f1335502ae1e29b71a5440429f7d6e38584%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b5881bd07fec7754506ad5d1069551ba4c0d96d7&xt=urn:btmh:12200616fdcb3a93b0a486d5e43317db5c3733b7263d34549ef151f9a419bda490da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuizhang%2Ffinetuned_gpt2_sst2_negation0.0001_pretrainedTrue%2F34660f1335502ae1e29b71a5440429f7d6e38584%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YukiHSun/SmolLM2-135M-Instruct-GSM8K-SFT",
+  "fetched_at": "2026-12-19T08:31:33.812936+00:00",
+  "owner": "YukiHSun",
+  "model": "SmolLM2-135M-Instruct-GSM8K-SFT",
+  "swarms": [
+    {
+      "id": "af759975-1b31-41c2-a328-69e434799d03",
+      "revision": "9a0cbd9261d6485bffa710a586f5ed1b41fa01cd",
+      "magnet": "magnet:?xt=urn:btih:bbac10cb6b4a888bd088b7eb1562bbe96976325b&xt=urn:btmh:122090ecf087b3240c7584decba297154d95905b73c62a29ecc0c1a76f12f124094b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiHSun%2FSmolLM2-135M-Instruct-GSM8K-SFT%2F9a0cbd9261d6485bffa710a586f5ed1b41fa01cd%2F",
+      "infohash": "bbac10cb6b4a888bd088b7eb1562bbe96976325b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T07:23:32.539Z",
+      "infohashV2": "90ecf087b3240c7584decba297154d95905b73c62a29ecc0c1a76f12f124094b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9a0cbd9261d6485bffa710a586f5ed1b41fa01cd",
+      "infohash": "bbac10cb6b4a888bd088b7eb1562bbe96976325b",
+      "infohash_v2": "90ecf087b3240c7584decba297154d95905b73c62a29ecc0c1a76f12f124094b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T07:23:32.539Z",
+      "magnet": "magnet:?xt=urn:btih:bbac10cb6b4a888bd088b7eb1562bbe96976325b&xt=urn:btmh:122090ecf087b3240c7584decba297154d95905b73c62a29ecc0c1a76f12f124094b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiHSun%2FSmolLM2-135M-Instruct-GSM8K-SFT%2F9a0cbd9261d6485bffa710a586f5ed1b41fa01cd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bbac10cb6b4a888bd088b7eb1562bbe96976325b&xt=urn:btmh:122090ecf087b3240c7584decba297154d95905b73c62a29ecc0c1a76f12f124094b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiHSun%2FSmolLM2-135M-Instruct-GSM8K-SFT%2F9a0cbd9261d6485bffa710a586f5ed1b41fa01cd%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yandex/BAGEL-7B-MoT-alchemist",
+  "fetched_at": "2026-12-19T06:42:23.258485+00:00",
+  "owner": "yandex",
+  "model": "BAGEL-7B-MoT-alchemist",
+  "swarms": [
+    {
+      "id": "5cf4888b-ca91-45b1-b56a-0de2a423e4e7",
+      "revision": "f015dfe3ccc8cebed1a1fea5a2dd084cf45cfb35",
+      "magnet": "magnet:?xt=urn:btih:a5e66495bb93ef85978a8249ab1b9cc40921de6e&xt=urn:btmh:12209239167f0a849a5fb4f311257697e86401c6b702a2b7885ae0ab53c9267cdb24&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyandex%2FBAGEL-7B-MoT-alchemist%2Ff015dfe3ccc8cebed1a1fea5a2dd084cf45cfb35%2F",
+      "infohash": "a5e66495bb93ef85978a8249ab1b9cc40921de6e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:08:22.718Z",
+      "infohashV2": "9239167f0a849a5fb4f311257697e86401c6b702a2b7885ae0ab53c9267cdb24",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f015dfe3ccc8cebed1a1fea5a2dd084cf45cfb35",
+      "infohash": "a5e66495bb93ef85978a8249ab1b9cc40921de6e",
+      "infohash_v2": "9239167f0a849a5fb4f311257697e86401c6b702a2b7885ae0ab53c9267cdb24",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:08:22.718Z",
+      "magnet": "magnet:?xt=urn:btih:a5e66495bb93ef85978a8249ab1b9cc40921de6e&xt=urn:btmh:12209239167f0a849a5fb4f311257697e86401c6b702a2b7885ae0ab53c9267cdb24&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyandex%2FBAGEL-7B-MoT-alchemist%2Ff015dfe3ccc8cebed1a1fea5a2dd084cf45cfb35%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a5e66495bb93ef85978a8249ab1b9cc40921de6e&xt=urn:btmh:12209239167f0a849a5fb4f311257697e86401c6b702a2b7885ae0ab53c9267cdb24&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyandex%2FBAGEL-7B-MoT-alchemist%2Ff015dfe3ccc8cebed1a1fea5a2dd084cf45cfb35%2F"
+  ],
+  "torrents": []
+}

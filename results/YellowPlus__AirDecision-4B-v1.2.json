@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YellowPlus/AirDecision-4B-v1.2",
+  "fetched_at": "2026-12-19T07:04:11.822814+00:00",
+  "owner": "YellowPlus",
+  "model": "AirDecision-4B-v1.2",
+  "swarms": [
+    {
+      "id": "ac0979bc-c29b-4cd3-890b-5cfa34c8c71a",
+      "revision": "18efb92c4d0a282a5ce26136ad29b0531c0de3f7",
+      "magnet": "magnet:?xt=urn:btih:d6d70533573f6f15b5c147e7b2e7654e83c49e0f&xt=urn:btmh:122081a46051c6959c35bea63dd0d42a7a233c7968e7f44e30ef2a33345488a711e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYellowPlus%2FAirDecision-4B-v1.2%2F18efb92c4d0a282a5ce26136ad29b0531c0de3f7%2F",
+      "infohash": "d6d70533573f6f15b5c147e7b2e7654e83c49e0f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T06:13:56.515Z",
+      "infohashV2": "81a46051c6959c35bea63dd0d42a7a233c7968e7f44e30ef2a33345488a711e1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "18efb92c4d0a282a5ce26136ad29b0531c0de3f7",
+      "infohash": "d6d70533573f6f15b5c147e7b2e7654e83c49e0f",
+      "infohash_v2": "81a46051c6959c35bea63dd0d42a7a233c7968e7f44e30ef2a33345488a711e1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T06:13:56.515Z",
+      "magnet": "magnet:?xt=urn:btih:d6d70533573f6f15b5c147e7b2e7654e83c49e0f&xt=urn:btmh:122081a46051c6959c35bea63dd0d42a7a233c7968e7f44e30ef2a33345488a711e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYellowPlus%2FAirDecision-4B-v1.2%2F18efb92c4d0a282a5ce26136ad29b0531c0de3f7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d6d70533573f6f15b5c147e7b2e7654e83c49e0f&xt=urn:btmh:122081a46051c6959c35bea63dd0d42a7a233c7968e7f44e30ef2a33345488a711e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYellowPlus%2FAirDecision-4B-v1.2%2F18efb92c4d0a282a5ce26136ad29b0531c0de3f7%2F"
+  ],
+  "torrents": []
+}

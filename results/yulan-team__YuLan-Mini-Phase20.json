@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yulan-team/YuLan-Mini-Phase20",
+  "fetched_at": "2026-12-19T08:32:47.965052+00:00",
+  "owner": "yulan-team",
+  "model": "YuLan-Mini-Phase20",
+  "swarms": [
+    {
+      "id": "46991a25-286a-46cb-be41-7f6eb8c501d1",
+      "revision": "e86f83bc976cde89b2d14258d51973cd57834724",
+      "magnet": "magnet:?xt=urn:btih:5317119337064453eae2fa6d6f1de89c1a6139c8&xt=urn:btmh:12206762e4b3f9f8adf1885e89618614ee378d780d594a4e18a74478df2884c48615&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Mini-Phase20%2Fe86f83bc976cde89b2d14258d51973cd57834724%2F",
+      "infohash": "5317119337064453eae2fa6d6f1de89c1a6139c8",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T07:35:33.150Z",
+      "infohashV2": "6762e4b3f9f8adf1885e89618614ee378d780d594a4e18a74478df2884c48615",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e86f83bc976cde89b2d14258d51973cd57834724",
+      "infohash": "5317119337064453eae2fa6d6f1de89c1a6139c8",
+      "infohash_v2": "6762e4b3f9f8adf1885e89618614ee378d780d594a4e18a74478df2884c48615",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T07:35:33.150Z",
+      "magnet": "magnet:?xt=urn:btih:5317119337064453eae2fa6d6f1de89c1a6139c8&xt=urn:btmh:12206762e4b3f9f8adf1885e89618614ee378d780d594a4e18a74478df2884c48615&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Mini-Phase20%2Fe86f83bc976cde89b2d14258d51973cd57834724%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5317119337064453eae2fa6d6f1de89c1a6139c8&xt=urn:btmh:12206762e4b3f9f8adf1885e89618614ee378d780d594a4e18a74478df2884c48615&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Mini-Phase20%2Fe86f83bc976cde89b2d14258d51973cd57834724%2F"
+  ],
+  "torrents": []
+}

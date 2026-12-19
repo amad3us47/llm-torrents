@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuchenlin/BART0pp-base",
+  "fetched_at": "2026-12-19T08:24:13.901558+00:00",
+  "owner": "yuchenlin",
+  "model": "BART0pp-base",
+  "swarms": [
+    {
+      "id": "4048ce0c-5207-448c-9c7c-91caae02609e",
+      "revision": "4f7616889c27db9b4320924b7c2165ff75f160bd",
+      "magnet": "magnet:?xt=urn:btih:996f103aaf914f440f2c76c641feef7efb73ddb3&xt=urn:btmh:1220dc08a313ad4c3b447fd0358b92d099a47778e6256980330b41ad255ff583b4da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchenlin%2FBART0pp-base%2F4f7616889c27db9b4320924b7c2165ff75f160bd%2F",
+      "infohash": "996f103aaf914f440f2c76c641feef7efb73ddb3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T13:08:13.466Z",
+      "infohashV2": "dc08a313ad4c3b447fd0358b92d099a47778e6256980330b41ad255ff583b4da",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4f7616889c27db9b4320924b7c2165ff75f160bd",
+      "infohash": "996f103aaf914f440f2c76c641feef7efb73ddb3",
+      "infohash_v2": "dc08a313ad4c3b447fd0358b92d099a47778e6256980330b41ad255ff583b4da",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T13:08:13.466Z",
+      "magnet": "magnet:?xt=urn:btih:996f103aaf914f440f2c76c641feef7efb73ddb3&xt=urn:btmh:1220dc08a313ad4c3b447fd0358b92d099a47778e6256980330b41ad255ff583b4da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchenlin%2FBART0pp-base%2F4f7616889c27db9b4320924b7c2165ff75f160bd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:996f103aaf914f440f2c76c641feef7efb73ddb3&xt=urn:btmh:1220dc08a313ad4c3b447fd0358b92d099a47778e6256980330b41ad255ff583b4da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchenlin%2FBART0pp-base%2F4f7616889c27db9b4320924b7c2165ff75f160bd%2F"
+  ],
+  "torrents": []
+}

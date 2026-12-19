@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-guard-stream",
+  "fetched_at": "2026-12-19T09:15:38.865430+00:00",
+  "owner": "zenlm",
+  "model": "zen-guard-stream",
+  "swarms": [
+    {
+      "id": "94f3c4e6-9112-477e-9d53-f4bb878b5455",
+      "revision": "a9b6644c97dddd6e7e3c450f686dc116ff2967e9",
+      "magnet": "magnet:?xt=urn:btih:06d5cad87db00b991006343e238c485947001e04&xt=urn:btmh:1220234148822641007caf8e2b04e9ee148dd07978e4e2b047221b603f3be35c8d2c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-guard-stream%2Fa9b6644c97dddd6e7e3c450f686dc116ff2967e9%2F",
+      "infohash": "06d5cad87db00b991006343e238c485947001e04",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:45:02.141Z",
+      "infohashV2": "234148822641007caf8e2b04e9ee148dd07978e4e2b047221b603f3be35c8d2c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a9b6644c97dddd6e7e3c450f686dc116ff2967e9",
+      "infohash": "06d5cad87db00b991006343e238c485947001e04",
+      "infohash_v2": "234148822641007caf8e2b04e9ee148dd07978e4e2b047221b603f3be35c8d2c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:45:02.141Z",
+      "magnet": "magnet:?xt=urn:btih:06d5cad87db00b991006343e238c485947001e04&xt=urn:btmh:1220234148822641007caf8e2b04e9ee148dd07978e4e2b047221b603f3be35c8d2c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-guard-stream%2Fa9b6644c97dddd6e7e3c450f686dc116ff2967e9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:06d5cad87db00b991006343e238c485947001e04&xt=urn:btmh:1220234148822641007caf8e2b04e9ee148dd07978e4e2b047221b603f3be35c8d2c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-guard-stream%2Fa9b6644c97dddd6e7e3c450f686dc116ff2967e9%2F"
+  ],
+  "torrents": []
+}

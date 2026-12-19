@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yannelli/code-review-decisions-GGUF",
+  "fetched_at": "2026-12-19T06:45:56.759354+00:00",
+  "owner": "yannelli",
+  "model": "code-review-decisions-GGUF",
+  "swarms": [
+    {
+      "id": "175df32c-14cd-43b4-ab41-ff245057a117",
+      "revision": "ccb9d0704d2d763ac074b85c51193a56a6759b1a",
+      "magnet": "",
+      "infohash": "fec975b499978287c976d26204913fe5631843cb",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-17T18:34:32.299Z",
+      "infohashV2": "25de908e30b38849f30c75cbff7730f2fa40e9dbf3728c30861c382e539ef1eb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ccb9d0704d2d763ac074b85c51193a56a6759b1a",
+      "infohash": "fec975b499978287c976d26204913fe5631843cb",
+      "infohash_v2": "25de908e30b38849f30c75cbff7730f2fa40e9dbf3728c30861c382e539ef1eb",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-17T18:34:32.299Z",
+      "magnet": "magnet:?xt=urn:btih:fec975b499978287c976d26204913fe5631843cb&dn=code-review-decisions-GGUF"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fec975b499978287c976d26204913fe5631843cb&dn=code-review-decisions-GGUF"
+  ],
+  "torrents": []
+}

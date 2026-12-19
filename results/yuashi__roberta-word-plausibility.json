@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuashi/roberta-word-plausibility",
+  "fetched_at": "2026-12-19T08:23:33.881712+00:00",
+  "owner": "yuashi",
+  "model": "roberta-word-plausibility",
+  "swarms": [
+    {
+      "id": "e7c76cd7-c4cf-4060-9c32-f56332123c57",
+      "revision": "65670669f15e15267825ddb5f1a8675c1203e340",
+      "magnet": "magnet:?xt=urn:btih:d4ac61a0c665326211c9c6a34eab028859edb1a5&xt=urn:btmh:1220766d31295a505981cc8bb17119a6a2a418ac7d5da9e4a8271fe83f2fb3d176e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuashi%2Froberta-word-plausibility%2F65670669f15e15267825ddb5f1a8675c1203e340%2F",
+      "infohash": "d4ac61a0c665326211c9c6a34eab028859edb1a5",
+      "license": "mit",
+      "reviewedAt": "2026-12-04T00:01:19.722Z",
+      "infohashV2": "766d31295a505981cc8bb17119a6a2a418ac7d5da9e4a8271fe83f2fb3d176e7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "65670669f15e15267825ddb5f1a8675c1203e340",
+      "infohash": "d4ac61a0c665326211c9c6a34eab028859edb1a5",
+      "infohash_v2": "766d31295a505981cc8bb17119a6a2a418ac7d5da9e4a8271fe83f2fb3d176e7",
+      "license": "mit",
+      "reviewed_at": "2026-12-04T00:01:19.722Z",
+      "magnet": "magnet:?xt=urn:btih:d4ac61a0c665326211c9c6a34eab028859edb1a5&xt=urn:btmh:1220766d31295a505981cc8bb17119a6a2a418ac7d5da9e4a8271fe83f2fb3d176e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuashi%2Froberta-word-plausibility%2F65670669f15e15267825ddb5f1a8675c1203e340%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d4ac61a0c665326211c9c6a34eab028859edb1a5&xt=urn:btmh:1220766d31295a505981cc8bb17119a6a2a418ac7d5da9e4a8271fe83f2fb3d176e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuashi%2Froberta-word-plausibility%2F65670669f15e15267825ddb5f1a8675c1203e340%2F"
+  ],
+  "torrents": []
+}

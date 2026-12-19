@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/caselaw-cpt-8b",
+  "fetched_at": "2026-12-19T06:53:20.262065+00:00",
+  "owner": "yasserrmd",
+  "model": "caselaw-cpt-8b",
+  "swarms": [
+    {
+      "id": "1a52225e-e039-4d25-bf92-dc2a1c1be402",
+      "revision": "8398287fde64c0e2756521386f969e46f05c71f9",
+      "magnet": "magnet:?xt=urn:btih:b53f18ac0f7a209835e07926ddbe442538dbcff1&xt=urn:btmh:1220f58985e1cb30840fd9e3d82500f240c5f7d4b7d77828f2e3d808044add412ea8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fcaselaw-cpt-8b%2F8398287fde64c0e2756521386f969e46f05c71f9%2F",
+      "infohash": "b53f18ac0f7a209835e07926ddbe442538dbcff1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:58:52.798Z",
+      "infohashV2": "f58985e1cb30840fd9e3d82500f240c5f7d4b7d77828f2e3d808044add412ea8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8398287fde64c0e2756521386f969e46f05c71f9",
+      "infohash": "b53f18ac0f7a209835e07926ddbe442538dbcff1",
+      "infohash_v2": "f58985e1cb30840fd9e3d82500f240c5f7d4b7d77828f2e3d808044add412ea8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:58:52.798Z",
+      "magnet": "magnet:?xt=urn:btih:b53f18ac0f7a209835e07926ddbe442538dbcff1&xt=urn:btmh:1220f58985e1cb30840fd9e3d82500f240c5f7d4b7d77828f2e3d808044add412ea8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fcaselaw-cpt-8b%2F8398287fde64c0e2756521386f969e46f05c71f9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b53f18ac0f7a209835e07926ddbe442538dbcff1&xt=urn:btmh:1220f58985e1cb30840fd9e3d82500f240c5f7d4b7d77828f2e3d808044add412ea8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fcaselaw-cpt-8b%2F8398287fde64c0e2756521386f969e46f05c71f9%2F"
+  ],
+  "torrents": []
+}

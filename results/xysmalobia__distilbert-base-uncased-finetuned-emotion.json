@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xysmalobia/distilbert-base-uncased-finetuned-emotion",
+  "fetched_at": "2026-12-19T06:20:07.460232+00:00",
+  "owner": "xysmalobia",
+  "model": "distilbert-base-uncased-finetuned-emotion",
+  "swarms": [
+    {
+      "id": "6c2513b2-7e66-46bc-9b4e-4b070388c40d",
+      "revision": "71299e9fdf854b2057ed59651253b91c4e70c0e1",
+      "magnet": "magnet:?xt=urn:btih:3eaa163462f3839dadc485876065263be3463ea8&xt=urn:btmh:12201f27c179b0246551fd81be6fe26fb4cf8e7fbbeb3029ff79278818af94f23b7d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxysmalobia%2Fdistilbert-base-uncased-finetuned-emotion%2F71299e9fdf854b2057ed59651253b91c4e70c0e1%2F",
+      "infohash": "3eaa163462f3839dadc485876065263be3463ea8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T17:26:31.263Z",
+      "infohashV2": "1f27c179b0246551fd81be6fe26fb4cf8e7fbbeb3029ff79278818af94f23b7d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "71299e9fdf854b2057ed59651253b91c4e70c0e1",
+      "infohash": "3eaa163462f3839dadc485876065263be3463ea8",
+      "infohash_v2": "1f27c179b0246551fd81be6fe26fb4cf8e7fbbeb3029ff79278818af94f23b7d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T17:26:31.263Z",
+      "magnet": "magnet:?xt=urn:btih:3eaa163462f3839dadc485876065263be3463ea8&xt=urn:btmh:12201f27c179b0246551fd81be6fe26fb4cf8e7fbbeb3029ff79278818af94f23b7d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxysmalobia%2Fdistilbert-base-uncased-finetuned-emotion%2F71299e9fdf854b2057ed59651253b91c4e70c0e1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3eaa163462f3839dadc485876065263be3463ea8&xt=urn:btmh:12201f27c179b0246551fd81be6fe26fb4cf8e7fbbeb3029ff79278818af94f23b7d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxysmalobia%2Fdistilbert-base-uncased-finetuned-emotion%2F71299e9fdf854b2057ed59651253b91c4e70c0e1%2F"
+  ],
+  "torrents": []
+}

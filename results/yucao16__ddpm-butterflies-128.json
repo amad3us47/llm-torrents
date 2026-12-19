@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yucao16/ddpm-butterflies-128",
+  "fetched_at": "2026-12-19T08:23:48.562954+00:00",
+  "owner": "yucao16",
+  "model": "ddpm-butterflies-128",
+  "swarms": [
+    {
+      "id": "8676f92b-c806-412f-a232-133eb7085221",
+      "revision": "b653a951a8af5f35f795635f0d352102205d7d25",
+      "magnet": "magnet:?xt=urn:btih:e1266ab3905fb1b7d784a07fa1b5c50fb9a79921&xt=urn:btmh:1220839cb39b0071af986bce65fb435753bf4eedbc8df151ac0185a04b0b773e80fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyucao16%2Fddpm-butterflies-128%2Fb653a951a8af5f35f795635f0d352102205d7d25%2F",
+      "infohash": "e1266ab3905fb1b7d784a07fa1b5c50fb9a79921",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T22:12:03.466Z",
+      "infohashV2": "839cb39b0071af986bce65fb435753bf4eedbc8df151ac0185a04b0b773e80fd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b653a951a8af5f35f795635f0d352102205d7d25",
+      "infohash": "e1266ab3905fb1b7d784a07fa1b5c50fb9a79921",
+      "infohash_v2": "839cb39b0071af986bce65fb435753bf4eedbc8df151ac0185a04b0b773e80fd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T22:12:03.466Z",
+      "magnet": "magnet:?xt=urn:btih:e1266ab3905fb1b7d784a07fa1b5c50fb9a79921&xt=urn:btmh:1220839cb39b0071af986bce65fb435753bf4eedbc8df151ac0185a04b0b773e80fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyucao16%2Fddpm-butterflies-128%2Fb653a951a8af5f35f795635f0d352102205d7d25%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e1266ab3905fb1b7d784a07fa1b5c50fb9a79921&xt=urn:btmh:1220839cb39b0071af986bce65fb435753bf4eedbc8df151ac0185a04b0b773e80fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyucao16%2Fddpm-butterflies-128%2Fb653a951a8af5f35f795635f0d352102205d7d25%2F"
+  ],
+  "torrents": []
+}

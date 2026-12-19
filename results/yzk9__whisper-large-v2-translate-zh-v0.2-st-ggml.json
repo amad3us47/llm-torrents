@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yzk9/whisper-large-v2-translate-zh-v0.2-st-ggml",
+  "fetched_at": "2026-12-19T08:48:21.251218+00:00",
+  "owner": "yzk9",
+  "model": "whisper-large-v2-translate-zh-v0.2-st-ggml",
+  "swarms": [
+    {
+      "id": "7f4f0400-d1c0-4d42-bb5f-5cb74a5cb645",
+      "revision": "b91c3906141cfd967d8e8e9198c9ae31ae6072fa",
+      "magnet": "magnet:?xt=urn:btih:6c2b105332f09cc89e08e89108d875ac49fb12cf&xt=urn:btmh:1220706a93312df5058cda7fbf3bc112d7bbd92c394a543ec0700b39bd8c38419242&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzk9%2Fwhisper-large-v2-translate-zh-v0.2-st-ggml%2Fb91c3906141cfd967d8e8e9198c9ae31ae6072fa%2F",
+      "infohash": "6c2b105332f09cc89e08e89108d875ac49fb12cf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:29:08.379Z",
+      "infohashV2": "706a93312df5058cda7fbf3bc112d7bbd92c394a543ec0700b39bd8c38419242",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b91c3906141cfd967d8e8e9198c9ae31ae6072fa",
+      "infohash": "6c2b105332f09cc89e08e89108d875ac49fb12cf",
+      "infohash_v2": "706a93312df5058cda7fbf3bc112d7bbd92c394a543ec0700b39bd8c38419242",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:29:08.379Z",
+      "magnet": "magnet:?xt=urn:btih:6c2b105332f09cc89e08e89108d875ac49fb12cf&xt=urn:btmh:1220706a93312df5058cda7fbf3bc112d7bbd92c394a543ec0700b39bd8c38419242&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzk9%2Fwhisper-large-v2-translate-zh-v0.2-st-ggml%2Fb91c3906141cfd967d8e8e9198c9ae31ae6072fa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6c2b105332f09cc89e08e89108d875ac49fb12cf&xt=urn:btmh:1220706a93312df5058cda7fbf3bc112d7bbd92c394a543ec0700b39bd8c38419242&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzk9%2Fwhisper-large-v2-translate-zh-v0.2-st-ggml%2Fb91c3906141cfd967d8e8e9198c9ae31ae6072fa%2F"
+  ],
+  "torrents": []
+}

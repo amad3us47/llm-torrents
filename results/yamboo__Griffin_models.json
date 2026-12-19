@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yamboo/Griffin_models",
+  "fetched_at": "2026-12-19T06:38:03.165053+00:00",
+  "owner": "yamboo",
+  "model": "Griffin_models",
+  "swarms": [
+    {
+      "id": "172094fc-1682-4027-8f11-6f9dde990e4a",
+      "revision": "bd8c5be5130f34e7faa31099d0bd81d95d0aa995",
+      "magnet": "magnet:?xt=urn:btih:9dbee225e22040198cd243966d1c112bd0c5bf56&xt=urn:btmh:1220bccc1291df99afc6a3c07c74f13c4ef0ec6be977200ed9a248bd96f0ddbb02fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamboo%2FGriffin_models%2Fbd8c5be5130f34e7faa31099d0bd81d95d0aa995%2F",
+      "infohash": "9dbee225e22040198cd243966d1c112bd0c5bf56",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T16:18:31.696Z",
+      "infohashV2": "bccc1291df99afc6a3c07c74f13c4ef0ec6be977200ed9a248bd96f0ddbb02fa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bd8c5be5130f34e7faa31099d0bd81d95d0aa995",
+      "infohash": "9dbee225e22040198cd243966d1c112bd0c5bf56",
+      "infohash_v2": "bccc1291df99afc6a3c07c74f13c4ef0ec6be977200ed9a248bd96f0ddbb02fa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T16:18:31.696Z",
+      "magnet": "magnet:?xt=urn:btih:9dbee225e22040198cd243966d1c112bd0c5bf56&xt=urn:btmh:1220bccc1291df99afc6a3c07c74f13c4ef0ec6be977200ed9a248bd96f0ddbb02fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamboo%2FGriffin_models%2Fbd8c5be5130f34e7faa31099d0bd81d95d0aa995%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9dbee225e22040198cd243966d1c112bd0c5bf56&xt=urn:btmh:1220bccc1291df99afc6a3c07c74f13c4ef0ec6be977200ed9a248bd96f0ddbb02fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamboo%2FGriffin_models%2Fbd8c5be5130f34e7faa31099d0bd81d95d0aa995%2F"
+  ],
+  "torrents": []
+}

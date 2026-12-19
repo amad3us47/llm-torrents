@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Z3NN001/Gemma-video-classifier-1-pytorch-bf16",
+  "fetched_at": "2026-12-19T08:48:51.869235+00:00",
+  "owner": "Z3NN001",
+  "model": "Gemma-video-classifier-1-pytorch-bf16",
+  "swarms": [
+    {
+      "id": "f7d8a412-b21a-4fc3-856a-3c91b3ca092d",
+      "revision": "35fabdc1c14a4ed0f3e71b97520b75b22153b45c",
+      "magnet": "magnet:?xt=urn:btih:fae5a839021a659484da81795f292634cf9db804&xt=urn:btmh:1220c649ef06175048b2de89f6d7b5a39560fef608736d1acbd8e0d24a19e2904f1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ3NN001%2FGemma-video-classifier-1-pytorch-bf16%2F35fabdc1c14a4ed0f3e71b97520b75b22153b45c%2F",
+      "infohash": "fae5a839021a659484da81795f292634cf9db804",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T23:14:37.385Z",
+      "infohashV2": "c649ef06175048b2de89f6d7b5a39560fef608736d1acbd8e0d24a19e2904f1f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "35fabdc1c14a4ed0f3e71b97520b75b22153b45c",
+      "infohash": "fae5a839021a659484da81795f292634cf9db804",
+      "infohash_v2": "c649ef06175048b2de89f6d7b5a39560fef608736d1acbd8e0d24a19e2904f1f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T23:14:37.385Z",
+      "magnet": "magnet:?xt=urn:btih:fae5a839021a659484da81795f292634cf9db804&xt=urn:btmh:1220c649ef06175048b2de89f6d7b5a39560fef608736d1acbd8e0d24a19e2904f1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ3NN001%2FGemma-video-classifier-1-pytorch-bf16%2F35fabdc1c14a4ed0f3e71b97520b75b22153b45c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fae5a839021a659484da81795f292634cf9db804&xt=urn:btmh:1220c649ef06175048b2de89f6d7b5a39560fef608736d1acbd8e0d24a19e2904f1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ3NN001%2FGemma-video-classifier-1-pytorch-bf16%2F35fabdc1c14a4ed0f3e71b97520b75b22153b45c%2F"
+  ],
+  "torrents": []
+}

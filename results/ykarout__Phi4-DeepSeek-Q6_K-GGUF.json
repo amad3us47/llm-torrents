@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/Phi4-DeepSeek-Q6_K-GGUF",
+  "fetched_at": "2026-12-19T07:26:56.265942+00:00",
+  "owner": "ykarout",
+  "model": "Phi4-DeepSeek-Q6_K-GGUF",
+  "swarms": [
+    {
+      "id": "50437301-0291-4f73-a861-cef91f937874",
+      "revision": "ebbd1e36f96b66b5283789528ed890288ee24236",
+      "magnet": "magnet:?xt=urn:btih:02705a077a16d5b6e23c83444fcccec15a339ae1&xt=urn:btmh:1220fe7792a4d11f4fabfbfbcca50fe4ba1b67bee38e678489174e6765ba120ff300&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FPhi4-DeepSeek-Q6_K-GGUF%2Febbd1e36f96b66b5283789528ed890288ee24236%2F",
+      "infohash": "02705a077a16d5b6e23c83444fcccec15a339ae1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:09:19.745Z",
+      "infohashV2": "fe7792a4d11f4fabfbfbcca50fe4ba1b67bee38e678489174e6765ba120ff300",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ebbd1e36f96b66b5283789528ed890288ee24236",
+      "infohash": "02705a077a16d5b6e23c83444fcccec15a339ae1",
+      "infohash_v2": "fe7792a4d11f4fabfbfbcca50fe4ba1b67bee38e678489174e6765ba120ff300",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:09:19.745Z",
+      "magnet": "magnet:?xt=urn:btih:02705a077a16d5b6e23c83444fcccec15a339ae1&xt=urn:btmh:1220fe7792a4d11f4fabfbfbcca50fe4ba1b67bee38e678489174e6765ba120ff300&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FPhi4-DeepSeek-Q6_K-GGUF%2Febbd1e36f96b66b5283789528ed890288ee24236%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:02705a077a16d5b6e23c83444fcccec15a339ae1&xt=urn:btmh:1220fe7792a4d11f4fabfbfbcca50fe4ba1b67bee38e678489174e6765ba120ff300&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FPhi4-DeepSeek-Q6_K-GGUF%2Febbd1e36f96b66b5283789528ed890288ee24236%2F"
+  ],
+  "torrents": []
+}

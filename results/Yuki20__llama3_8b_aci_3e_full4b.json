@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuki20/llama3_8b_aci_3e_full4b",
+  "fetched_at": "2026-12-19T08:31:12.189880+00:00",
+  "owner": "Yuki20",
+  "model": "llama3_8b_aci_3e_full4b",
+  "swarms": [
+    {
+      "id": "72a5b4d6-442c-4148-a654-f2bdec48adba",
+      "revision": "6c893b0c419ca2fd47a1d1ec3a8c5c943be0acce",
+      "magnet": "magnet:?xt=urn:btih:d6340f381ef52b4581515d52e0fc0e773cec817a&xt=urn:btmh:12208872c8abd4e18ca676b176f402859d4338e68aaf2610982f014d187bc643f40d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_aci_3e_full4b%2F6c893b0c419ca2fd47a1d1ec3a8c5c943be0acce%2F",
+      "infohash": "d6340f381ef52b4581515d52e0fc0e773cec817a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:52:04.285Z",
+      "infohashV2": "8872c8abd4e18ca676b176f402859d4338e68aaf2610982f014d187bc643f40d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6c893b0c419ca2fd47a1d1ec3a8c5c943be0acce",
+      "infohash": "d6340f381ef52b4581515d52e0fc0e773cec817a",
+      "infohash_v2": "8872c8abd4e18ca676b176f402859d4338e68aaf2610982f014d187bc643f40d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:52:04.285Z",
+      "magnet": "magnet:?xt=urn:btih:d6340f381ef52b4581515d52e0fc0e773cec817a&xt=urn:btmh:12208872c8abd4e18ca676b176f402859d4338e68aaf2610982f014d187bc643f40d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_aci_3e_full4b%2F6c893b0c419ca2fd47a1d1ec3a8c5c943be0acce%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d6340f381ef52b4581515d52e0fc0e773cec817a&xt=urn:btmh:12208872c8abd4e18ca676b176f402859d4338e68aaf2610982f014d187bc643f40d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_aci_3e_full4b%2F6c893b0c419ca2fd47a1d1ec3a8c5c943be0acce%2F"
+  ],
+  "torrents": []
+}

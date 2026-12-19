@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zafrem/privyscope-zh-hant",
+  "fetched_at": "2026-12-19T08:51:31.487845+00:00",
+  "owner": "zafrem",
+  "model": "privyscope-zh-hant",
+  "swarms": [
+    {
+      "id": "5b253aaf-62a3-4a45-a7ce-17f2e6c9d5c5",
+      "revision": "0d302b4c3d7118cd640b01a796349062eb5f066d",
+      "magnet": "magnet:?xt=urn:btih:7cb35a948479c61dfda1c775d4a98f458f958d57&xt=urn:btmh:122078a2993577922db2d2999f920df077092ea3af2621ab260d0e9007822d2f8e67&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafrem%2Fprivyscope-zh-hant%2F0d302b4c3d7118cd640b01a796349062eb5f066d%2F",
+      "infohash": "7cb35a948479c61dfda1c775d4a98f458f958d57",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:12:47.153Z",
+      "infohashV2": "78a2993577922db2d2999f920df077092ea3af2621ab260d0e9007822d2f8e67",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0d302b4c3d7118cd640b01a796349062eb5f066d",
+      "infohash": "7cb35a948479c61dfda1c775d4a98f458f958d57",
+      "infohash_v2": "78a2993577922db2d2999f920df077092ea3af2621ab260d0e9007822d2f8e67",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:12:47.153Z",
+      "magnet": "magnet:?xt=urn:btih:7cb35a948479c61dfda1c775d4a98f458f958d57&xt=urn:btmh:122078a2993577922db2d2999f920df077092ea3af2621ab260d0e9007822d2f8e67&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafrem%2Fprivyscope-zh-hant%2F0d302b4c3d7118cd640b01a796349062eb5f066d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7cb35a948479c61dfda1c775d4a98f458f958d57&xt=urn:btmh:122078a2993577922db2d2999f920df077092ea3af2621ab260d0e9007822d2f8e67&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafrem%2Fprivyscope-zh-hant%2F0d302b4c3d7118cd640b01a796349062eb5f066d%2F"
+  ],
+  "torrents": []
+}

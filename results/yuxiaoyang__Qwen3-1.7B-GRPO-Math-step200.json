@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuxiaoyang/Qwen3-1.7B-GRPO-Math-step200",
+  "fetched_at": "2026-12-19T08:43:33.966190+00:00",
+  "owner": "yuxiaoyang",
+  "model": "Qwen3-1.7B-GRPO-Math-step200",
+  "swarms": [
+    {
+      "id": "bbbd80bc-0779-44bf-893d-63dfd07271e8",
+      "revision": "b8eae12e26c40d7c8934ce564bcb5a13860c13a9",
+      "magnet": "magnet:?xt=urn:btih:ba21d143424fdf6b3e49552aa1ac7c69284ec74c&xt=urn:btmh:12206c03380d4c52f1a3c5e649182659718c158c0e9e52fd2bf51e4ab31ff1357a42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxiaoyang%2FQwen3-1.7B-GRPO-Math-step200%2Fb8eae12e26c40d7c8934ce564bcb5a13860c13a9%2F",
+      "infohash": "ba21d143424fdf6b3e49552aa1ac7c69284ec74c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T09:29:55.794Z",
+      "infohashV2": "6c03380d4c52f1a3c5e649182659718c158c0e9e52fd2bf51e4ab31ff1357a42",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b8eae12e26c40d7c8934ce564bcb5a13860c13a9",
+      "infohash": "ba21d143424fdf6b3e49552aa1ac7c69284ec74c",
+      "infohash_v2": "6c03380d4c52f1a3c5e649182659718c158c0e9e52fd2bf51e4ab31ff1357a42",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T09:29:55.794Z",
+      "magnet": "magnet:?xt=urn:btih:ba21d143424fdf6b3e49552aa1ac7c69284ec74c&xt=urn:btmh:12206c03380d4c52f1a3c5e649182659718c158c0e9e52fd2bf51e4ab31ff1357a42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxiaoyang%2FQwen3-1.7B-GRPO-Math-step200%2Fb8eae12e26c40d7c8934ce564bcb5a13860c13a9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ba21d143424fdf6b3e49552aa1ac7c69284ec74c&xt=urn:btmh:12206c03380d4c52f1a3c5e649182659718c158c0e9e52fd2bf51e4ab31ff1357a42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxiaoyang%2FQwen3-1.7B-GRPO-Math-step200%2Fb8eae12e26c40d7c8934ce564bcb5a13860c13a9%2F"
+  ],
+  "torrents": []
+}

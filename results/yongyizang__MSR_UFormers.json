@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yongyizang/MSR_UFormers",
+  "fetched_at": "2026-12-19T07:40:44.179695+00:00",
+  "owner": "yongyizang",
+  "model": "MSR_UFormers",
+  "swarms": [
+    {
+      "id": "cfe690b7-8d20-4fb3-af5a-b230c70ea537",
+      "revision": "ae66d47313592d1c1e1d1ff8c977dcae5a037e6a",
+      "magnet": "magnet:?xt=urn:btih:ffc4f4df2ed44434fbba9bc3bdb042d2bedc5c7d&xt=urn:btmh:122040c532fe74ff55a85fbecd8f9a15ac1008c9639c91f272f45bc9ae79351499f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongyizang%2FMSR_UFormers%2Fae66d47313592d1c1e1d1ff8c977dcae5a037e6a%2F",
+      "infohash": "ffc4f4df2ed44434fbba9bc3bdb042d2bedc5c7d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T19:30:03.827Z",
+      "infohashV2": "40c532fe74ff55a85fbecd8f9a15ac1008c9639c91f272f45bc9ae79351499f0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ae66d47313592d1c1e1d1ff8c977dcae5a037e6a",
+      "infohash": "ffc4f4df2ed44434fbba9bc3bdb042d2bedc5c7d",
+      "infohash_v2": "40c532fe74ff55a85fbecd8f9a15ac1008c9639c91f272f45bc9ae79351499f0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T19:30:03.827Z",
+      "magnet": "magnet:?xt=urn:btih:ffc4f4df2ed44434fbba9bc3bdb042d2bedc5c7d&xt=urn:btmh:122040c532fe74ff55a85fbecd8f9a15ac1008c9639c91f272f45bc9ae79351499f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongyizang%2FMSR_UFormers%2Fae66d47313592d1c1e1d1ff8c977dcae5a037e6a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ffc4f4df2ed44434fbba9bc3bdb042d2bedc5c7d&xt=urn:btmh:122040c532fe74ff55a85fbecd8f9a15ac1008c9639c91f272f45bc9ae79351499f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongyizang%2FMSR_UFormers%2Fae66d47313592d1c1e1d1ff8c977dcae5a037e6a%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashsutorichat/Lotus-1-GGUF",
+  "fetched_at": "2026-12-19T06:51:41.227657+00:00",
+  "owner": "yashsutorichat",
+  "model": "Lotus-1-GGUF",
+  "swarms": [
+    {
+      "id": "206e9791-b7ae-4265-bd02-6d152be2c474",
+      "revision": "5c0028ff881fe41ca771b23d3813d4bf0aebd975",
+      "magnet": "magnet:?xt=urn:btih:7d6f0912e6de576567c2a6254e3136d3a6dd6a3e&xt=urn:btmh:122087c594119ecb700857b177c8e1667fd39551dd52a1f98e1499dd544331d8b844&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashsutorichat%2FLotus-1-GGUF%2F5c0028ff881fe41ca771b23d3813d4bf0aebd975%2F",
+      "infohash": "7d6f0912e6de576567c2a6254e3136d3a6dd6a3e",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T13:56:06.457Z",
+      "infohashV2": "87c594119ecb700857b177c8e1667fd39551dd52a1f98e1499dd544331d8b844",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5c0028ff881fe41ca771b23d3813d4bf0aebd975",
+      "infohash": "7d6f0912e6de576567c2a6254e3136d3a6dd6a3e",
+      "infohash_v2": "87c594119ecb700857b177c8e1667fd39551dd52a1f98e1499dd544331d8b844",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T13:56:06.457Z",
+      "magnet": "magnet:?xt=urn:btih:7d6f0912e6de576567c2a6254e3136d3a6dd6a3e&xt=urn:btmh:122087c594119ecb700857b177c8e1667fd39551dd52a1f98e1499dd544331d8b844&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashsutorichat%2FLotus-1-GGUF%2F5c0028ff881fe41ca771b23d3813d4bf0aebd975%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7d6f0912e6de576567c2a6254e3136d3a6dd6a3e&xt=urn:btmh:122087c594119ecb700857b177c8e1667fd39551dd52a1f98e1499dd544331d8b844&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashsutorichat%2FLotus-1-GGUF%2F5c0028ff881fe41ca771b23d3813d4bf0aebd975%2F"
+  ],
+  "torrents": []
+}

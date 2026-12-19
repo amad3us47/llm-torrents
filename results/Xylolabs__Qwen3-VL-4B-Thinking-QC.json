@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-VL-4B-Thinking-QC",
+  "fetched_at": "2026-12-19T06:13:18.480929+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-VL-4B-Thinking-QC",
+  "swarms": [
+    {
+      "id": "5dd9f78e-3c49-41f5-91b5-b11770fd6331",
+      "revision": "4fafcca943ca61a5ee7ad798e2ea37f183b4da39",
+      "magnet": "magnet:?xt=urn:btih:9b767bde21fea50aaa46fb3f6a81e6e3bfe72751&xt=urn:btmh:1220c1fe68b5bb0f1afff680e074884a4f88932aca9eb7e73a74eefd22804820f14e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Thinking-QC%2F4fafcca943ca61a5ee7ad798e2ea37f183b4da39%2F",
+      "infohash": "9b767bde21fea50aaa46fb3f6a81e6e3bfe72751",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T18:00:08.057Z",
+      "infohashV2": "c1fe68b5bb0f1afff680e074884a4f88932aca9eb7e73a74eefd22804820f14e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4fafcca943ca61a5ee7ad798e2ea37f183b4da39",
+      "infohash": "9b767bde21fea50aaa46fb3f6a81e6e3bfe72751",
+      "infohash_v2": "c1fe68b5bb0f1afff680e074884a4f88932aca9eb7e73a74eefd22804820f14e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T18:00:08.057Z",
+      "magnet": "magnet:?xt=urn:btih:9b767bde21fea50aaa46fb3f6a81e6e3bfe72751&xt=urn:btmh:1220c1fe68b5bb0f1afff680e074884a4f88932aca9eb7e73a74eefd22804820f14e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Thinking-QC%2F4fafcca943ca61a5ee7ad798e2ea37f183b4da39%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9b767bde21fea50aaa46fb3f6a81e6e3bfe72751&xt=urn:btmh:1220c1fe68b5bb0f1afff680e074884a4f88932aca9eb7e73a74eefd22804820f14e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Thinking-QC%2F4fafcca943ca61a5ee7ad798e2ea37f183b4da39%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zephel01/Ornith-1.5-9B-QSA-GGUF",
+  "fetched_at": "2026-12-19T09:18:51.504236+00:00",
+  "owner": "zephel01",
+  "model": "Ornith-1.5-9B-QSA-GGUF",
+  "swarms": [
+    {
+      "id": "1c8d0505-918b-4b4f-a083-ead40047b02f",
+      "revision": "6ed3622accb0bf5f05fa9fb8a45f84b9cf67f526",
+      "magnet": "magnet:?xt=urn:btih:5dbc509e79707b99222366559de69328047b6495&xt=urn:btmh:122057513ff2041ee8c9cee096c28b8e08bfce3913bb64df246816ba7dff939883c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FOrnith-1.5-9B-QSA-GGUF%2F6ed3622accb0bf5f05fa9fb8a45f84b9cf67f526%2F",
+      "infohash": "5dbc509e79707b99222366559de69328047b6495",
+      "license": "mit",
+      "reviewedAt": "2026-11-20T03:48:18.867Z",
+      "infohashV2": "57513ff2041ee8c9cee096c28b8e08bfce3913bb64df246816ba7dff939883c9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6ed3622accb0bf5f05fa9fb8a45f84b9cf67f526",
+      "infohash": "5dbc509e79707b99222366559de69328047b6495",
+      "infohash_v2": "57513ff2041ee8c9cee096c28b8e08bfce3913bb64df246816ba7dff939883c9",
+      "license": "mit",
+      "reviewed_at": "2026-11-20T03:48:18.867Z",
+      "magnet": "magnet:?xt=urn:btih:5dbc509e79707b99222366559de69328047b6495&xt=urn:btmh:122057513ff2041ee8c9cee096c28b8e08bfce3913bb64df246816ba7dff939883c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FOrnith-1.5-9B-QSA-GGUF%2F6ed3622accb0bf5f05fa9fb8a45f84b9cf67f526%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5dbc509e79707b99222366559de69328047b6495&xt=urn:btmh:122057513ff2041ee8c9cee096c28b8e08bfce3913bb64df246816ba7dff939883c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FOrnith-1.5-9B-QSA-GGUF%2F6ed3622accb0bf5f05fa9fb8a45f84b9cf67f526%2F"
+  ],
+  "torrents": []
+}

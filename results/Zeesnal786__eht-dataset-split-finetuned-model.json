@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zeesnal786/eht-dataset-split-finetuned-model",
+  "fetched_at": "2026-12-19T09:07:48.933150+00:00",
+  "owner": "Zeesnal786",
+  "model": "eht-dataset-split-finetuned-model",
+  "swarms": [
+    {
+      "id": "953d10f7-3fee-4067-b5f3-86f857c29428",
+      "revision": "1938fcd05f7f95e6d7b308a843d8a2b37805a427",
+      "magnet": "magnet:?xt=urn:btih:1efc0e1f9bc05233e9c2c4207a3a3d800c1c2ef6&xt=urn:btmh:12200526b5ed322bbb364dffd05e3b3d49b91a12f66a3d90eccb5a0043c638b69c8e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeesnal786%2Feht-dataset-split-finetuned-model%2F1938fcd05f7f95e6d7b308a843d8a2b37805a427%2F",
+      "infohash": "1efc0e1f9bc05233e9c2c4207a3a3d800c1c2ef6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:59:32.756Z",
+      "infohashV2": "0526b5ed322bbb364dffd05e3b3d49b91a12f66a3d90eccb5a0043c638b69c8e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1938fcd05f7f95e6d7b308a843d8a2b37805a427",
+      "infohash": "1efc0e1f9bc05233e9c2c4207a3a3d800c1c2ef6",
+      "infohash_v2": "0526b5ed322bbb364dffd05e3b3d49b91a12f66a3d90eccb5a0043c638b69c8e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:59:32.756Z",
+      "magnet": "magnet:?xt=urn:btih:1efc0e1f9bc05233e9c2c4207a3a3d800c1c2ef6&xt=urn:btmh:12200526b5ed322bbb364dffd05e3b3d49b91a12f66a3d90eccb5a0043c638b69c8e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeesnal786%2Feht-dataset-split-finetuned-model%2F1938fcd05f7f95e6d7b308a843d8a2b37805a427%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1efc0e1f9bc05233e9c2c4207a3a3d800c1c2ef6&xt=urn:btmh:12200526b5ed322bbb364dffd05e3b3d49b91a12f66a3d90eccb5a0043c638b69c8e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeesnal786%2Feht-dataset-split-finetuned-model%2F1938fcd05f7f95e6d7b308a843d8a2b37805a427%2F"
+  ],
+  "torrents": []
+}

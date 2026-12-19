@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yakimask/PartLock-CMU",
+  "fetched_at": "2026-12-19T06:26:04.820680+00:00",
+  "owner": "Yakimask",
+  "model": "PartLock-CMU",
+  "swarms": [
+    {
+      "id": "902310bb-492d-417c-9747-6f94e9b783be",
+      "revision": "c7ae99ab7ecff24cc0a7a61b88576fa4cf297a56",
+      "magnet": "magnet:?xt=urn:btih:f42c4fea68293ea54e27760c5ba47659a9019ff8&xt=urn:btmh:1220c0b4b4e5259c7c81ebaf833db20353558b16c3a756cd16fa1061c5e8feed909b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYakimask%2FPartLock-CMU%2Fc7ae99ab7ecff24cc0a7a61b88576fa4cf297a56%2F",
+      "infohash": "f42c4fea68293ea54e27760c5ba47659a9019ff8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T01:29:43.588Z",
+      "infohashV2": "c0b4b4e5259c7c81ebaf833db20353558b16c3a756cd16fa1061c5e8feed909b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c7ae99ab7ecff24cc0a7a61b88576fa4cf297a56",
+      "infohash": "f42c4fea68293ea54e27760c5ba47659a9019ff8",
+      "infohash_v2": "c0b4b4e5259c7c81ebaf833db20353558b16c3a756cd16fa1061c5e8feed909b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T01:29:43.588Z",
+      "magnet": "magnet:?xt=urn:btih:f42c4fea68293ea54e27760c5ba47659a9019ff8&xt=urn:btmh:1220c0b4b4e5259c7c81ebaf833db20353558b16c3a756cd16fa1061c5e8feed909b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYakimask%2FPartLock-CMU%2Fc7ae99ab7ecff24cc0a7a61b88576fa4cf297a56%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f42c4fea68293ea54e27760c5ba47659a9019ff8&xt=urn:btmh:1220c0b4b4e5259c7c81ebaf833db20353558b16c3a756cd16fa1061c5e8feed909b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYakimask%2FPartLock-CMU%2Fc7ae99ab7ecff24cc0a7a61b88576fa4cf297a56%2F"
+  ],
+  "torrents": []
+}

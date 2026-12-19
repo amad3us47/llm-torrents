@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yava-code/Tessera-1B-Nano",
+  "fetched_at": "2026-12-19T06:56:20.799881+00:00",
+  "owner": "yava-code",
+  "model": "Tessera-1B-Nano",
+  "swarms": [
+    {
+      "id": "f65c9147-817e-46f0-ae2e-c82ce553e4fa",
+      "revision": "267c38d70f3ed2ca3069145a20c7c9b392a7d88e",
+      "magnet": "magnet:?xt=urn:btih:3f0a943ad991a66495af2b9dff708edc79543f61&xt=urn:btmh:122045d204b8907ad2872d56541bd1956d0cd5cad327fb8226764452e0e9e5ef27d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyava-code%2FTessera-1B-Nano%2F267c38d70f3ed2ca3069145a20c7c9b392a7d88e%2F",
+      "infohash": "3f0a943ad991a66495af2b9dff708edc79543f61",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T20:14:26.390Z",
+      "infohashV2": "45d204b8907ad2872d56541bd1956d0cd5cad327fb8226764452e0e9e5ef27d3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "267c38d70f3ed2ca3069145a20c7c9b392a7d88e",
+      "infohash": "3f0a943ad991a66495af2b9dff708edc79543f61",
+      "infohash_v2": "45d204b8907ad2872d56541bd1956d0cd5cad327fb8226764452e0e9e5ef27d3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T20:14:26.390Z",
+      "magnet": "magnet:?xt=urn:btih:3f0a943ad991a66495af2b9dff708edc79543f61&xt=urn:btmh:122045d204b8907ad2872d56541bd1956d0cd5cad327fb8226764452e0e9e5ef27d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyava-code%2FTessera-1B-Nano%2F267c38d70f3ed2ca3069145a20c7c9b392a7d88e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3f0a943ad991a66495af2b9dff708edc79543f61&xt=urn:btmh:122045d204b8907ad2872d56541bd1956d0cd5cad327fb8226764452e0e9e5ef27d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyava-code%2FTessera-1B-Nano%2F267c38d70f3ed2ca3069145a20c7c9b392a7d88e%2F"
+  ],
+  "torrents": []
+}

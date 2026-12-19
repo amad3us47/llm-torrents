@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeroAgency/o1_t-lite-it-1.0_lora",
+  "fetched_at": "2026-12-19T09:20:49.340456+00:00",
+  "owner": "ZeroAgency",
+  "model": "o1_t-lite-it-1.0_lora",
+  "swarms": [
+    {
+      "id": "8219c1f8-8941-48e3-b40b-baedb7562261",
+      "revision": "336e3e66c78fc07945290436702d097878ae28e9",
+      "magnet": "magnet:?xt=urn:btih:f0ea8345808c67fb518e91a9414db4bc155c66e4&xt=urn:btmh:1220cb5219f7dc97296fe4fde978aa443b3c59b842fbd9d57272bbd3ee7039b388da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2Fo1_t-lite-it-1.0_lora%2F336e3e66c78fc07945290436702d097878ae28e9%2F",
+      "infohash": "f0ea8345808c67fb518e91a9414db4bc155c66e4",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T18:21:08.263Z",
+      "infohashV2": "cb5219f7dc97296fe4fde978aa443b3c59b842fbd9d57272bbd3ee7039b388da",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "336e3e66c78fc07945290436702d097878ae28e9",
+      "infohash": "f0ea8345808c67fb518e91a9414db4bc155c66e4",
+      "infohash_v2": "cb5219f7dc97296fe4fde978aa443b3c59b842fbd9d57272bbd3ee7039b388da",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T18:21:08.263Z",
+      "magnet": "magnet:?xt=urn:btih:f0ea8345808c67fb518e91a9414db4bc155c66e4&xt=urn:btmh:1220cb5219f7dc97296fe4fde978aa443b3c59b842fbd9d57272bbd3ee7039b388da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2Fo1_t-lite-it-1.0_lora%2F336e3e66c78fc07945290436702d097878ae28e9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f0ea8345808c67fb518e91a9414db4bc155c66e4&xt=urn:btmh:1220cb5219f7dc97296fe4fde978aa443b3c59b842fbd9d57272bbd3ee7039b388da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2Fo1_t-lite-it-1.0_lora%2F336e3e66c78fc07945290436702d097878ae28e9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-4B-GGUF",
+  "fetched_at": "2026-12-19T06:08:18.284999+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-4B-GGUF",
+  "swarms": [
+    {
+      "id": "748f85f9-d20a-48d3-945b-ad5e70cb0f57",
+      "revision": "5bbcf3f94f88b87111d9aae9b8c2b07598504b86",
+      "magnet": "magnet:?xt=urn:btih:94232249dced4cac27eda4aa4a6b3af1bdb32ebc&xt=urn:btmh:1220f0927dd2467c8478ae5b3a3f2e6bb75ddbd139b48bdc3db00cf564ed0b42395f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-GGUF%2F5bbcf3f94f88b87111d9aae9b8c2b07598504b86%2F",
+      "infohash": "94232249dced4cac27eda4aa4a6b3af1bdb32ebc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T09:49:37.359Z",
+      "infohashV2": "f0927dd2467c8478ae5b3a3f2e6bb75ddbd139b48bdc3db00cf564ed0b42395f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5bbcf3f94f88b87111d9aae9b8c2b07598504b86",
+      "infohash": "94232249dced4cac27eda4aa4a6b3af1bdb32ebc",
+      "infohash_v2": "f0927dd2467c8478ae5b3a3f2e6bb75ddbd139b48bdc3db00cf564ed0b42395f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T09:49:37.359Z",
+      "magnet": "magnet:?xt=urn:btih:94232249dced4cac27eda4aa4a6b3af1bdb32ebc&xt=urn:btmh:1220f0927dd2467c8478ae5b3a3f2e6bb75ddbd139b48bdc3db00cf564ed0b42395f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-GGUF%2F5bbcf3f94f88b87111d9aae9b8c2b07598504b86%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:94232249dced4cac27eda4aa4a6b3af1bdb32ebc&xt=urn:btmh:1220f0927dd2467c8478ae5b3a3f2e6bb75ddbd139b48bdc3db00cf564ed0b42395f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-GGUF%2F5bbcf3f94f88b87111d9aae9b8c2b07598504b86%2F"
+  ],
+  "torrents": []
+}

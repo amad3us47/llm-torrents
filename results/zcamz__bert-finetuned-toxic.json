@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zcamz/bert-finetuned-toxic",
+  "fetched_at": "2026-12-19T09:01:30.582719+00:00",
+  "owner": "zcamz",
+  "model": "bert-finetuned-toxic",
+  "swarms": [
+    {
+      "id": "90fe2a63-aa59-427c-bf43-658b5e843951",
+      "revision": "6f63129ee8a36b75e2c00368e43143f0dab6fbce",
+      "magnet": "magnet:?xt=urn:btih:f5a9d4c55efca6f5b6d8b3fbebb8fe89c6221b6a&xt=urn:btmh:12209ed730454fa05ae010954adf45318780c08f2972a6b8191c58bbe97025dfb73f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzcamz%2Fbert-finetuned-toxic%2F6f63129ee8a36b75e2c00368e43143f0dab6fbce%2F",
+      "infohash": "f5a9d4c55efca6f5b6d8b3fbebb8fe89c6221b6a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T17:41:27.084Z",
+      "infohashV2": "9ed730454fa05ae010954adf45318780c08f2972a6b8191c58bbe97025dfb73f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6f63129ee8a36b75e2c00368e43143f0dab6fbce",
+      "infohash": "f5a9d4c55efca6f5b6d8b3fbebb8fe89c6221b6a",
+      "infohash_v2": "9ed730454fa05ae010954adf45318780c08f2972a6b8191c58bbe97025dfb73f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T17:41:27.084Z",
+      "magnet": "magnet:?xt=urn:btih:f5a9d4c55efca6f5b6d8b3fbebb8fe89c6221b6a&xt=urn:btmh:12209ed730454fa05ae010954adf45318780c08f2972a6b8191c58bbe97025dfb73f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzcamz%2Fbert-finetuned-toxic%2F6f63129ee8a36b75e2c00368e43143f0dab6fbce%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f5a9d4c55efca6f5b6d8b3fbebb8fe89c6221b6a&xt=urn:btmh:12209ed730454fa05ae010954adf45318780c08f2972a6b8191c58bbe97025dfb73f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzcamz%2Fbert-finetuned-toxic%2F6f63129ee8a36b75e2c00368e43143f0dab6fbce%2F"
+  ],
+  "torrents": []
+}

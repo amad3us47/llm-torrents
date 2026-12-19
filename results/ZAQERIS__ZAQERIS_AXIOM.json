@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZAQERIS/ZAQERIS_AXIOM",
+  "fetched_at": "2026-12-19T08:58:43.730327+00:00",
+  "owner": "ZAQERIS",
+  "model": "ZAQERIS_AXIOM",
+  "swarms": [
+    {
+      "id": "3e558947-290a-43be-860f-916dbb73b451",
+      "revision": "ea6edd756c9708a06f8d5a82ea32ea685528c75e",
+      "magnet": "magnet:?xt=urn:btih:d63f7bfa80fc6a2cebd63c7032d9d93f33c684ee&xt=urn:btmh:12208da5dc5eb6372ae9b58b30c8bc37751008986746df6e4089c2237c125d510602&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZAQERIS%2FZAQERIS_AXIOM%2Fea6edd756c9708a06f8d5a82ea32ea685528c75e%2F",
+      "infohash": "d63f7bfa80fc6a2cebd63c7032d9d93f33c684ee",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T12:39:34.885Z",
+      "infohashV2": "8da5dc5eb6372ae9b58b30c8bc37751008986746df6e4089c2237c125d510602",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ea6edd756c9708a06f8d5a82ea32ea685528c75e",
+      "infohash": "d63f7bfa80fc6a2cebd63c7032d9d93f33c684ee",
+      "infohash_v2": "8da5dc5eb6372ae9b58b30c8bc37751008986746df6e4089c2237c125d510602",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T12:39:34.885Z",
+      "magnet": "magnet:?xt=urn:btih:d63f7bfa80fc6a2cebd63c7032d9d93f33c684ee&xt=urn:btmh:12208da5dc5eb6372ae9b58b30c8bc37751008986746df6e4089c2237c125d510602&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZAQERIS%2FZAQERIS_AXIOM%2Fea6edd756c9708a06f8d5a82ea32ea685528c75e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d63f7bfa80fc6a2cebd63c7032d9d93f33c684ee&xt=urn:btmh:12208da5dc5eb6372ae9b58b30c8bc37751008986746df6e4089c2237c125d510602&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZAQERIS%2FZAQERIS_AXIOM%2Fea6edd756c9708a06f8d5a82ea32ea685528c75e%2F"
+  ],
+  "torrents": []
+}

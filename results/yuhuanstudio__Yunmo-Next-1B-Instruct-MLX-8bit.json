@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuhuanstudio/Yunmo-Next-1B-Instruct-MLX-8bit",
+  "fetched_at": "2026-12-19T08:28:26.504043+00:00",
+  "owner": "yuhuanstudio",
+  "model": "Yunmo-Next-1B-Instruct-MLX-8bit",
+  "swarms": [
+    {
+      "id": "1034a354-61f3-4371-a742-a579b888dc07",
+      "revision": "ac5261a7349e1b7a39d1a6b44e219541e04d6eb9",
+      "magnet": "magnet:?xt=urn:btih:5b87730944d7c139e3d7883769742da54570cf55&xt=urn:btmh:122061c282b0b77799a50ee865623f269dcc0b8eaac2b846603f0112ce93ef3bcd9d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Instruct-MLX-8bit%2Fac5261a7349e1b7a39d1a6b44e219541e04d6eb9%2F",
+      "infohash": "5b87730944d7c139e3d7883769742da54570cf55",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T14:09:57.245Z",
+      "infohashV2": "61c282b0b77799a50ee865623f269dcc0b8eaac2b846603f0112ce93ef3bcd9d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ac5261a7349e1b7a39d1a6b44e219541e04d6eb9",
+      "infohash": "5b87730944d7c139e3d7883769742da54570cf55",
+      "infohash_v2": "61c282b0b77799a50ee865623f269dcc0b8eaac2b846603f0112ce93ef3bcd9d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T14:09:57.245Z",
+      "magnet": "magnet:?xt=urn:btih:5b87730944d7c139e3d7883769742da54570cf55&xt=urn:btmh:122061c282b0b77799a50ee865623f269dcc0b8eaac2b846603f0112ce93ef3bcd9d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Instruct-MLX-8bit%2Fac5261a7349e1b7a39d1a6b44e219541e04d6eb9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5b87730944d7c139e3d7883769742da54570cf55&xt=urn:btmh:122061c282b0b77799a50ee865623f269dcc0b8eaac2b846603f0112ce93ef3bcd9d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Instruct-MLX-8bit%2Fac5261a7349e1b7a39d1a6b44e219541e04d6eb9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenless-lab/vit_small_patch16_dinov3.lvd1689m",
+  "fetched_at": "2026-12-19T09:14:25.932014+00:00",
+  "owner": "zenless-lab",
+  "model": "vit_small_patch16_dinov3.lvd1689m",
+  "swarms": [
+    {
+      "id": "9616e094-f64e-4b49-b529-4138512d2909",
+      "revision": "b8c9470c93c851e549988ec0cde9d6a9203f5e4e",
+      "magnet": "magnet:?xt=urn:btih:c0f414a5a08626228564b59640798a0a358aa089&xt=urn:btmh:1220c351f3a7699f217e06b032fd021987956bafa6099df952bdd3914f68509c2ff0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenless-lab%2Fvit_small_patch16_dinov3.lvd1689m%2Fb8c9470c93c851e549988ec0cde9d6a9203f5e4e%2F",
+      "infohash": "c0f414a5a08626228564b59640798a0a358aa089",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-02T03:30:20.731Z",
+      "infohashV2": "c351f3a7699f217e06b032fd021987956bafa6099df952bdd3914f68509c2ff0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b8c9470c93c851e549988ec0cde9d6a9203f5e4e",
+      "infohash": "c0f414a5a08626228564b59640798a0a358aa089",
+      "infohash_v2": "c351f3a7699f217e06b032fd021987956bafa6099df952bdd3914f68509c2ff0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-02T03:30:20.731Z",
+      "magnet": "magnet:?xt=urn:btih:c0f414a5a08626228564b59640798a0a358aa089&xt=urn:btmh:1220c351f3a7699f217e06b032fd021987956bafa6099df952bdd3914f68509c2ff0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenless-lab%2Fvit_small_patch16_dinov3.lvd1689m%2Fb8c9470c93c851e549988ec0cde9d6a9203f5e4e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c0f414a5a08626228564b59640798a0a358aa089&xt=urn:btmh:1220c351f3a7699f217e06b032fd021987956bafa6099df952bdd3914f68509c2ff0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenless-lab%2Fvit_small_patch16_dinov3.lvd1689m%2Fb8c9470c93c851e549988ec0cde9d6a9203f5e4e%2F"
+  ],
+  "torrents": []
+}

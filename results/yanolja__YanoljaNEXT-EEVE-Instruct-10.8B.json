@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanolja/YanoljaNEXT-EEVE-Instruct-10.8B",
+  "fetched_at": "2026-12-19T06:46:45.460140+00:00",
+  "owner": "yanolja",
+  "model": "YanoljaNEXT-EEVE-Instruct-10.8B",
+  "swarms": [
+    {
+      "id": "89e42d1e-a34d-40ae-8994-162e0b44a8db",
+      "revision": "b0c26460bf14cd825a3c4df2363cdfd63c47fb96",
+      "magnet": "magnet:?xt=urn:btih:81f69a4d0e5499e28f6cb670334cba3147a4352e&xt=urn:btmh:1220e91d522592da0fe87de6a5df76bd08498249724c203940ce0e8c8467166e1880&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FYanoljaNEXT-EEVE-Instruct-10.8B%2Fb0c26460bf14cd825a3c4df2363cdfd63c47fb96%2F",
+      "infohash": "81f69a4d0e5499e28f6cb670334cba3147a4352e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T10:32:10.439Z",
+      "infohashV2": "e91d522592da0fe87de6a5df76bd08498249724c203940ce0e8c8467166e1880",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b0c26460bf14cd825a3c4df2363cdfd63c47fb96",
+      "infohash": "81f69a4d0e5499e28f6cb670334cba3147a4352e",
+      "infohash_v2": "e91d522592da0fe87de6a5df76bd08498249724c203940ce0e8c8467166e1880",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T10:32:10.439Z",
+      "magnet": "magnet:?xt=urn:btih:81f69a4d0e5499e28f6cb670334cba3147a4352e&xt=urn:btmh:1220e91d522592da0fe87de6a5df76bd08498249724c203940ce0e8c8467166e1880&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FYanoljaNEXT-EEVE-Instruct-10.8B%2Fb0c26460bf14cd825a3c4df2363cdfd63c47fb96%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:81f69a4d0e5499e28f6cb670334cba3147a4352e&xt=urn:btmh:1220e91d522592da0fe87de6a5df76bd08498249724c203940ce0e8c8467166e1880&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FYanoljaNEXT-EEVE-Instruct-10.8B%2Fb0c26460bf14cd825a3c4df2363cdfd63c47fb96%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrc696/ETLCH-instruct_based_on_llama3.2-1b_taiwan_traditional_chinese",
+  "fetched_at": "2026-12-19T08:08:30.098291+00:00",
+  "owner": "yrc696",
+  "model": "ETLCH-instruct_based_on_llama3.2-1b_taiwan_traditional_chinese",
+  "swarms": [
+    {
+      "id": "8c49ef90-5b48-400f-873a-efc2cd2edd87",
+      "revision": "8e9d112d2a3e60edf9f911895878cb65f0005f6e",
+      "magnet": "magnet:?xt=urn:btih:8e212f6e3fec46a1236cbffac3d5cc09d810d9fc&xt=urn:btmh:1220627d99773674bf38904f4670923403b6e338ec32eb9df41ce8200ba8da199c93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrc696%2FETLCH-instruct_based_on_llama3.2-1b_taiwan_traditional_chinese%2F8e9d112d2a3e60edf9f911895878cb65f0005f6e%2F",
+      "infohash": "8e212f6e3fec46a1236cbffac3d5cc09d810d9fc",
+      "license": "afl-3.0",
+      "reviewedAt": "2026-12-15T15:32:34.482Z",
+      "infohashV2": "627d99773674bf38904f4670923403b6e338ec32eb9df41ce8200ba8da199c93",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8e9d112d2a3e60edf9f911895878cb65f0005f6e",
+      "infohash": "8e212f6e3fec46a1236cbffac3d5cc09d810d9fc",
+      "infohash_v2": "627d99773674bf38904f4670923403b6e338ec32eb9df41ce8200ba8da199c93",
+      "license": "afl-3.0",
+      "reviewed_at": "2026-12-15T15:32:34.482Z",
+      "magnet": "magnet:?xt=urn:btih:8e212f6e3fec46a1236cbffac3d5cc09d810d9fc&xt=urn:btmh:1220627d99773674bf38904f4670923403b6e338ec32eb9df41ce8200ba8da199c93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrc696%2FETLCH-instruct_based_on_llama3.2-1b_taiwan_traditional_chinese%2F8e9d112d2a3e60edf9f911895878cb65f0005f6e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8e212f6e3fec46a1236cbffac3d5cc09d810d9fc&xt=urn:btmh:1220627d99773674bf38904f4670923403b6e338ec32eb9df41ce8200ba8da199c93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrc696%2FETLCH-instruct_based_on_llama3.2-1b_taiwan_traditional_chinese%2F8e9d112d2a3e60edf9f911895878cb65f0005f6e%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yolo12138/segformer-b2-cloth-parse-9",
+  "fetched_at": "2026-12-19T07:38:21.777557+00:00",
+  "owner": "yolo12138",
+  "model": "segformer-b2-cloth-parse-9",
+  "swarms": [
+    {
+      "id": "05dbfa9c-6380-4dd1-b64c-c85188b06c4c",
+      "revision": "baa437ef5f09c51e1c587395997cb71d78fccaa1",
+      "magnet": "magnet:?xt=urn:btih:3255a6c6d7743f7ce7476a66ad5da5a1bb5739ef&xt=urn:btmh:1220cdf11f8e791423e7b4fc3fb4048eb489e0ec77ba27bd29842c489a94e4b1b12d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyolo12138%2Fsegformer-b2-cloth-parse-9%2Fbaa437ef5f09c51e1c587395997cb71d78fccaa1%2F",
+      "infohash": "3255a6c6d7743f7ce7476a66ad5da5a1bb5739ef",
+      "license": "mit",
+      "reviewedAt": "2026-11-01T01:32:59.815Z",
+      "infohashV2": "cdf11f8e791423e7b4fc3fb4048eb489e0ec77ba27bd29842c489a94e4b1b12d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "baa437ef5f09c51e1c587395997cb71d78fccaa1",
+      "infohash": "3255a6c6d7743f7ce7476a66ad5da5a1bb5739ef",
+      "infohash_v2": "cdf11f8e791423e7b4fc3fb4048eb489e0ec77ba27bd29842c489a94e4b1b12d",
+      "license": "mit",
+      "reviewed_at": "2026-11-01T01:32:59.815Z",
+      "magnet": "magnet:?xt=urn:btih:3255a6c6d7743f7ce7476a66ad5da5a1bb5739ef&xt=urn:btmh:1220cdf11f8e791423e7b4fc3fb4048eb489e0ec77ba27bd29842c489a94e4b1b12d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyolo12138%2Fsegformer-b2-cloth-parse-9%2Fbaa437ef5f09c51e1c587395997cb71d78fccaa1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3255a6c6d7743f7ce7476a66ad5da5a1bb5739ef&xt=urn:btmh:1220cdf11f8e791423e7b4fc3fb4048eb489e0ec77ba27bd29842c489a94e4b1b12d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyolo12138%2Fsegformer-b2-cloth-parse-9%2Fbaa437ef5f09c51e1c587395997cb71d78fccaa1%2F"
+  ],
+  "torrents": []
+}

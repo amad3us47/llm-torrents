@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/cogagent-chat-hf",
+  "fetched_at": "2026-12-19T08:53:30.122296+00:00",
+  "owner": "zai-org",
+  "model": "cogagent-chat-hf",
+  "swarms": [
+    {
+      "id": "0043585b-7110-4c5d-9550-e13f1f261cae",
+      "revision": "26eec27a44348fbe0c9fad89348cf6a505f5a5ae",
+      "magnet": "magnet:?xt=urn:btih:b22b3f4e7a1a36b639e7f949ffac61371e33a48f&xt=urn:btmh:12206825018fc686d570716c3095ed6c9bc9569211a57caf0da3081f721d667a3375&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2Fcogagent-chat-hf%2F26eec27a44348fbe0c9fad89348cf6a505f5a5ae%2F",
+      "infohash": "b22b3f4e7a1a36b639e7f949ffac61371e33a48f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T18:54:33.175Z",
+      "infohashV2": "6825018fc686d570716c3095ed6c9bc9569211a57caf0da3081f721d667a3375",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "26eec27a44348fbe0c9fad89348cf6a505f5a5ae",
+      "infohash": "b22b3f4e7a1a36b639e7f949ffac61371e33a48f",
+      "infohash_v2": "6825018fc686d570716c3095ed6c9bc9569211a57caf0da3081f721d667a3375",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T18:54:33.175Z",
+      "magnet": "magnet:?xt=urn:btih:b22b3f4e7a1a36b639e7f949ffac61371e33a48f&xt=urn:btmh:12206825018fc686d570716c3095ed6c9bc9569211a57caf0da3081f721d667a3375&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2Fcogagent-chat-hf%2F26eec27a44348fbe0c9fad89348cf6a505f5a5ae%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b22b3f4e7a1a36b639e7f949ffac61371e33a48f&xt=urn:btmh:12206825018fc686d570716c3095ed6c9bc9569211a57caf0da3081f721d667a3375&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2Fcogagent-chat-hf%2F26eec27a44348fbe0c9fad89348cf6a505f5a5ae%2F"
+  ],
+  "torrents": []
+}

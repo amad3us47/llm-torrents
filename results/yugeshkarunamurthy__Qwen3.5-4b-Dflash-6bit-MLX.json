@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yugeshkarunamurthy/Qwen3.5-4b-Dflash-6bit-MLX",
+  "fetched_at": "2026-12-19T08:27:15.518858+00:00",
+  "owner": "yugeshkarunamurthy",
+  "model": "Qwen3.5-4b-Dflash-6bit-MLX",
+  "swarms": [
+    {
+      "id": "3b53f149-169d-4a5b-a491-74c898f3830b",
+      "revision": "a51b1606bcaf864cce9562c4964ebb0a5f97f636",
+      "magnet": "magnet:?xt=urn:btih:8ca789332d7f21ee677dd8879d9b10cc578aad92&xt=urn:btmh:1220858d6cb9757b08e9b9871b7fad460598937badd9264b6cf204ff3d054cb82262&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyugeshkarunamurthy%2FQwen3.5-4b-Dflash-6bit-MLX%2Fa51b1606bcaf864cce9562c4964ebb0a5f97f636%2F",
+      "infohash": "8ca789332d7f21ee677dd8879d9b10cc578aad92",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T22:02:45.301Z",
+      "infohashV2": "858d6cb9757b08e9b9871b7fad460598937badd9264b6cf204ff3d054cb82262",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a51b1606bcaf864cce9562c4964ebb0a5f97f636",
+      "infohash": "8ca789332d7f21ee677dd8879d9b10cc578aad92",
+      "infohash_v2": "858d6cb9757b08e9b9871b7fad460598937badd9264b6cf204ff3d054cb82262",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T22:02:45.301Z",
+      "magnet": "magnet:?xt=urn:btih:8ca789332d7f21ee677dd8879d9b10cc578aad92&xt=urn:btmh:1220858d6cb9757b08e9b9871b7fad460598937badd9264b6cf204ff3d054cb82262&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyugeshkarunamurthy%2FQwen3.5-4b-Dflash-6bit-MLX%2Fa51b1606bcaf864cce9562c4964ebb0a5f97f636%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8ca789332d7f21ee677dd8879d9b10cc578aad92&xt=urn:btmh:1220858d6cb9757b08e9b9871b7fad460598937badd9264b6cf204ff3d054cb82262&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyugeshkarunamurthy%2FQwen3.5-4b-Dflash-6bit-MLX%2Fa51b1606bcaf864cce9562c4964ebb0a5f97f636%2F"
+  ],
+  "torrents": []
+}

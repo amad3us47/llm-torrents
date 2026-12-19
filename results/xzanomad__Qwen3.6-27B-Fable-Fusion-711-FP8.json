@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xzanomad/Qwen3.6-27B-Fable-Fusion-711-FP8",
+  "fetched_at": "2026-12-19T06:20:43.155748+00:00",
+  "owner": "xzanomad",
+  "model": "Qwen3.6-27B-Fable-Fusion-711-FP8",
+  "swarms": [
+    {
+      "id": "66b6d2d7-e69f-46d8-87dd-8da92fba2354",
+      "revision": "ff8f3b38c46ffbbb1c0b2b34bb02e2783b41c65a",
+      "magnet": "magnet:?xt=urn:btih:f51af02facd323478746729726e9d2d6dd606a48&xt=urn:btmh:122024801d467f07c2a36cb2466d90ab8275dfe14a0547f376615cb5bd81845a7d48&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxzanomad%2FQwen3.6-27B-Fable-Fusion-711-FP8%2Fff8f3b38c46ffbbb1c0b2b34bb02e2783b41c65a%2F",
+      "infohash": "f51af02facd323478746729726e9d2d6dd606a48",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T13:04:55.622Z",
+      "infohashV2": "24801d467f07c2a36cb2466d90ab8275dfe14a0547f376615cb5bd81845a7d48",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ff8f3b38c46ffbbb1c0b2b34bb02e2783b41c65a",
+      "infohash": "f51af02facd323478746729726e9d2d6dd606a48",
+      "infohash_v2": "24801d467f07c2a36cb2466d90ab8275dfe14a0547f376615cb5bd81845a7d48",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T13:04:55.622Z",
+      "magnet": "magnet:?xt=urn:btih:f51af02facd323478746729726e9d2d6dd606a48&xt=urn:btmh:122024801d467f07c2a36cb2466d90ab8275dfe14a0547f376615cb5bd81845a7d48&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxzanomad%2FQwen3.6-27B-Fable-Fusion-711-FP8%2Fff8f3b38c46ffbbb1c0b2b34bb02e2783b41c65a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f51af02facd323478746729726e9d2d6dd606a48&xt=urn:btmh:122024801d467f07c2a36cb2466d90ab8275dfe14a0547f376615cb5bd81845a7d48&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxzanomad%2FQwen3.6-27B-Fable-Fusion-711-FP8%2Fff8f3b38c46ffbbb1c0b2b34bb02e2783b41c65a%2F"
+  ],
+  "torrents": []
+}

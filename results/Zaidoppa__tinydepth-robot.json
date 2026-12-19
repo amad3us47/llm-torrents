@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zaidoppa/tinydepth-robot",
+  "fetched_at": "2026-12-19T08:52:15.490971+00:00",
+  "owner": "Zaidoppa",
+  "model": "tinydepth-robot",
+  "swarms": [
+    {
+      "id": "b441fba7-af3d-4f46-8f7f-db7030cc438c",
+      "revision": "31d21024831cd7a4942e874f1f399cd43e037530",
+      "magnet": "magnet:?xt=urn:btih:896497c615290a26c532431058e095fd51fa990d&xt=urn:btmh:1220f2ae7e1f336b38bd3b26173c8fa3376a956064a393c2be7613f2e77649680047&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaidoppa%2Ftinydepth-robot%2F31d21024831cd7a4942e874f1f399cd43e037530%2F",
+      "infohash": "896497c615290a26c532431058e095fd51fa990d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T10:49:32.458Z",
+      "infohashV2": "f2ae7e1f336b38bd3b26173c8fa3376a956064a393c2be7613f2e77649680047",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "31d21024831cd7a4942e874f1f399cd43e037530",
+      "infohash": "896497c615290a26c532431058e095fd51fa990d",
+      "infohash_v2": "f2ae7e1f336b38bd3b26173c8fa3376a956064a393c2be7613f2e77649680047",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T10:49:32.458Z",
+      "magnet": "magnet:?xt=urn:btih:896497c615290a26c532431058e095fd51fa990d&xt=urn:btmh:1220f2ae7e1f336b38bd3b26173c8fa3376a956064a393c2be7613f2e77649680047&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaidoppa%2Ftinydepth-robot%2F31d21024831cd7a4942e874f1f399cd43e037530%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:896497c615290a26c532431058e095fd51fa990d&xt=urn:btmh:1220f2ae7e1f336b38bd3b26173c8fa3376a956064a393c2be7613f2e77649680047&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaidoppa%2Ftinydepth-robot%2F31d21024831cd7a4942e874f1f399cd43e037530%2F"
+  ],
+  "torrents": []
+}

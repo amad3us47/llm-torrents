@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasas/Unlimited-OCR-2-MLX-bf16",
+  "fetched_at": "2026-12-19T06:50:13.321646+00:00",
+  "owner": "yasas",
+  "model": "Unlimited-OCR-2-MLX-bf16",
+  "swarms": [
+    {
+      "id": "4d6624cf-7abb-4e20-a5c4-74affdb665f7",
+      "revision": "2f41a58f428cb1d6ca42d434f61df68ca8c0cae8",
+      "magnet": "magnet:?xt=urn:btih:762d9a70ba09b75dfe273b70db041ef35bb4cafc&xt=urn:btmh:12204158183d1d172536f53f03922ab8ae58dc12a021bf7a936b332e1caef9119cfe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasas%2FUnlimited-OCR-2-MLX-bf16%2F2f41a58f428cb1d6ca42d434f61df68ca8c0cae8%2F",
+      "infohash": "762d9a70ba09b75dfe273b70db041ef35bb4cafc",
+      "license": "mit",
+      "reviewedAt": "2026-12-16T22:29:58.111Z",
+      "infohashV2": "4158183d1d172536f53f03922ab8ae58dc12a021bf7a936b332e1caef9119cfe",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2f41a58f428cb1d6ca42d434f61df68ca8c0cae8",
+      "infohash": "762d9a70ba09b75dfe273b70db041ef35bb4cafc",
+      "infohash_v2": "4158183d1d172536f53f03922ab8ae58dc12a021bf7a936b332e1caef9119cfe",
+      "license": "mit",
+      "reviewed_at": "2026-12-16T22:29:58.111Z",
+      "magnet": "magnet:?xt=urn:btih:762d9a70ba09b75dfe273b70db041ef35bb4cafc&xt=urn:btmh:12204158183d1d172536f53f03922ab8ae58dc12a021bf7a936b332e1caef9119cfe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasas%2FUnlimited-OCR-2-MLX-bf16%2F2f41a58f428cb1d6ca42d434f61df68ca8c0cae8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:762d9a70ba09b75dfe273b70db041ef35bb4cafc&xt=urn:btmh:12204158183d1d172536f53f03922ab8ae58dc12a021bf7a936b332e1caef9119cfe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasas%2FUnlimited-OCR-2-MLX-bf16%2F2f41a58f428cb1d6ca42d434f61df68ca8c0cae8%2F"
+  ],
+  "torrents": []
+}

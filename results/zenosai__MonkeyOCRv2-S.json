@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenosai/MonkeyOCRv2-S",
+  "fetched_at": "2026-12-19T09:16:46.543525+00:00",
+  "owner": "zenosai",
+  "model": "MonkeyOCRv2-S",
+  "swarms": [
+    {
+      "id": "41070322-62c9-4d8e-8029-02fb4407e6e6",
+      "revision": "8efa4f856af5d38030d83565c8a79b36e5454ce7",
+      "magnet": "magnet:?xt=urn:btih:eab37d3f7bd7e90e48dd99bf049ea401d8538d79&xt=urn:btmh:12207f6601023030bdf9f55d538d1328e0cf7adc5cae7d7b9b5ef5dcf36f9fcc2b11&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-S%2F8efa4f856af5d38030d83565c8a79b36e5454ce7%2F",
+      "infohash": "eab37d3f7bd7e90e48dd99bf049ea401d8538d79",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-11T17:33:55.586Z",
+      "infohashV2": "7f6601023030bdf9f55d538d1328e0cf7adc5cae7d7b9b5ef5dcf36f9fcc2b11",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8efa4f856af5d38030d83565c8a79b36e5454ce7",
+      "infohash": "eab37d3f7bd7e90e48dd99bf049ea401d8538d79",
+      "infohash_v2": "7f6601023030bdf9f55d538d1328e0cf7adc5cae7d7b9b5ef5dcf36f9fcc2b11",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-11T17:33:55.586Z",
+      "magnet": "magnet:?xt=urn:btih:eab37d3f7bd7e90e48dd99bf049ea401d8538d79&xt=urn:btmh:12207f6601023030bdf9f55d538d1328e0cf7adc5cae7d7b9b5ef5dcf36f9fcc2b11&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-S%2F8efa4f856af5d38030d83565c8a79b36e5454ce7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eab37d3f7bd7e90e48dd99bf049ea401d8538d79&xt=urn:btmh:12207f6601023030bdf9f55d538d1328e0cf7adc5cae7d7b9b5ef5dcf36f9fcc2b11&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-S%2F8efa4f856af5d38030d83565c8a79b36e5454ce7%2F"
+  ],
+  "torrents": []
+}

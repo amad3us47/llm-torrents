@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/turkish-e5-large",
+  "fetched_at": "2026-12-19T08:19:29.344302+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "turkish-e5-large",
+  "swarms": [
+    {
+      "id": "b9e6ea8b-2957-4556-a7e3-3751a9c216d7",
+      "revision": "02e2362d503bbdeafcb17143b2165c0743f9fdb1",
+      "magnet": "magnet:?xt=urn:btih:3de3149fdb1dd360093ff01bb255d914c4526856&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-e5-large%2F02e2362d503bbdeafcb17143b2165c0743f9fdb1%2F",
+      "infohash": "3de3149fdb1dd360093ff01bb255d914c4526856",
+      "license": "mit",
+      "reviewedAt": "2026-10-09T16:16:52.436Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "02e2362d503bbdeafcb17143b2165c0743f9fdb1",
+      "infohash": "3de3149fdb1dd360093ff01bb255d914c4526856",
+      "infohash_v2": null,
+      "license": "mit",
+      "reviewed_at": "2026-10-09T16:16:52.436Z",
+      "magnet": "magnet:?xt=urn:btih:3de3149fdb1dd360093ff01bb255d914c4526856&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-e5-large%2F02e2362d503bbdeafcb17143b2165c0743f9fdb1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3de3149fdb1dd360093ff01bb255d914c4526856&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-e5-large%2F02e2362d503bbdeafcb17143b2165c0743f9fdb1%2F"
+  ],
+  "torrents": []
+}

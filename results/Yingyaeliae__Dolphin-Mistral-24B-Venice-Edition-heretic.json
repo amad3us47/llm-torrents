@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yingyaeliae/Dolphin-Mistral-24B-Venice-Edition-heretic",
+  "fetched_at": "2026-12-19T07:19:18.685478+00:00",
+  "owner": "Yingyaeliae",
+  "model": "Dolphin-Mistral-24B-Venice-Edition-heretic",
+  "swarms": [
+    {
+      "id": "cfef9053-e5a3-4a15-9933-34974e2a66a0",
+      "revision": "a80bb5ddd8bb961f1463d3d15699b908cb7aacac",
+      "magnet": "magnet:?xt=urn:btih:1522ad1a37b5b03bdbdd1a5c832a053bfaa6e07f&xt=urn:btmh:1220d051e568d83a459ebfb46fa55ed9a0c38c457cd174572c76126ea1956eff46fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYingyaeliae%2FDolphin-Mistral-24B-Venice-Edition-heretic%2Fa80bb5ddd8bb961f1463d3d15699b908cb7aacac%2F",
+      "infohash": "1522ad1a37b5b03bdbdd1a5c832a053bfaa6e07f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T15:06:17.730Z",
+      "infohashV2": "d051e568d83a459ebfb46fa55ed9a0c38c457cd174572c76126ea1956eff46fd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a80bb5ddd8bb961f1463d3d15699b908cb7aacac",
+      "infohash": "1522ad1a37b5b03bdbdd1a5c832a053bfaa6e07f",
+      "infohash_v2": "d051e568d83a459ebfb46fa55ed9a0c38c457cd174572c76126ea1956eff46fd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T15:06:17.730Z",
+      "magnet": "magnet:?xt=urn:btih:1522ad1a37b5b03bdbdd1a5c832a053bfaa6e07f&xt=urn:btmh:1220d051e568d83a459ebfb46fa55ed9a0c38c457cd174572c76126ea1956eff46fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYingyaeliae%2FDolphin-Mistral-24B-Venice-Edition-heretic%2Fa80bb5ddd8bb961f1463d3d15699b908cb7aacac%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1522ad1a37b5b03bdbdd1a5c832a053bfaa6e07f&xt=urn:btmh:1220d051e568d83a459ebfb46fa55ed9a0c38c457cd174572c76126ea1956eff46fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYingyaeliae%2FDolphin-Mistral-24B-Venice-Edition-heretic%2Fa80bb5ddd8bb961f1463d3d15699b908cb7aacac%2F"
+  ],
+  "torrents": []
+}

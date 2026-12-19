@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yongseungyu/Gemma-3-1B-IT-XDNA2-Q4_1",
+  "fetched_at": "2026-12-19T07:39:54.003412+00:00",
+  "owner": "yongseungyu",
+  "model": "Gemma-3-1B-IT-XDNA2-Q4_1",
+  "swarms": [
+    {
+      "id": "8611dc9c-cddc-4c55-a380-f3487c8ef55a",
+      "revision": "8bb11975b837126e7dfd8158d30828b5f459323f",
+      "magnet": "",
+      "infohash": "bc1ba0b40424d8dfc9edefd20a778b16926f309a",
+      "license": "gemma",
+      "reviewedAt": "2026-11-16T16:58:49.713Z",
+      "infohashV2": "15d097916316799aa8eaba3076e39fd27d65548541fa9c4d4874b0b859ac7d53",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8bb11975b837126e7dfd8158d30828b5f459323f",
+      "infohash": "bc1ba0b40424d8dfc9edefd20a778b16926f309a",
+      "infohash_v2": "15d097916316799aa8eaba3076e39fd27d65548541fa9c4d4874b0b859ac7d53",
+      "license": "gemma",
+      "reviewed_at": "2026-11-16T16:58:49.713Z",
+      "magnet": "magnet:?xt=urn:btih:bc1ba0b40424d8dfc9edefd20a778b16926f309a&dn=Gemma-3-1B-IT-XDNA2-Q4_1"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bc1ba0b40424d8dfc9edefd20a778b16926f309a&dn=Gemma-3-1B-IT-XDNA2-Q4_1"
+  ],
+  "torrents": []
+}

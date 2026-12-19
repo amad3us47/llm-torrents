@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yjw4/ddpm-celebahq-finetuned-butterflies-2epochs",
+  "fetched_at": "2026-12-19T07:25:50.300940+00:00",
+  "owner": "yjw4",
+  "model": "ddpm-celebahq-finetuned-butterflies-2epochs",
+  "swarms": [
+    {
+      "id": "4fac9eb1-e3f1-4739-a4fa-b495f0dc6c7d",
+      "revision": "7e8579b9174a0ef8207e4ecc9c7762d17a15dcdf",
+      "magnet": "magnet:?xt=urn:btih:1634e55a6035d2fe911b6d1381e8e4c7d8cd5527&xt=urn:btmh:1220d1afc7bacb75f141f6e093c571e092d2aabcb3f626a5bc21a33790882c1d603d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjw4%2Fddpm-celebahq-finetuned-butterflies-2epochs%2F7e8579b9174a0ef8207e4ecc9c7762d17a15dcdf%2F",
+      "infohash": "1634e55a6035d2fe911b6d1381e8e4c7d8cd5527",
+      "license": "mit",
+      "reviewedAt": "2026-11-24T16:38:48.400Z",
+      "infohashV2": "d1afc7bacb75f141f6e093c571e092d2aabcb3f626a5bc21a33790882c1d603d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7e8579b9174a0ef8207e4ecc9c7762d17a15dcdf",
+      "infohash": "1634e55a6035d2fe911b6d1381e8e4c7d8cd5527",
+      "infohash_v2": "d1afc7bacb75f141f6e093c571e092d2aabcb3f626a5bc21a33790882c1d603d",
+      "license": "mit",
+      "reviewed_at": "2026-11-24T16:38:48.400Z",
+      "magnet": "magnet:?xt=urn:btih:1634e55a6035d2fe911b6d1381e8e4c7d8cd5527&xt=urn:btmh:1220d1afc7bacb75f141f6e093c571e092d2aabcb3f626a5bc21a33790882c1d603d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjw4%2Fddpm-celebahq-finetuned-butterflies-2epochs%2F7e8579b9174a0ef8207e4ecc9c7762d17a15dcdf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1634e55a6035d2fe911b6d1381e8e4c7d8cd5527&xt=urn:btmh:1220d1afc7bacb75f141f6e093c571e092d2aabcb3f626a5bc21a33790882c1d603d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjw4%2Fddpm-celebahq-finetuned-butterflies-2epochs%2F7e8579b9174a0ef8207e4ecc9c7762d17a15dcdf%2F"
+  ],
+  "torrents": []
+}

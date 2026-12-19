@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/GLM-4.5-Air-Base",
+  "fetched_at": "2026-12-19T08:54:01.553768+00:00",
+  "owner": "zai-org",
+  "model": "GLM-4.5-Air-Base",
+  "swarms": [
+    {
+      "id": "ff878bcc-709c-44ad-a29d-c4e65fcea238",
+      "revision": "888c873d4eca81f28d0ef420aa2d96457c28b959",
+      "magnet": "magnet:?xt=urn:btih:ca9a9748634a50ffc67a2e082ec4045df8030d1a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4.5-Air-Base%2F888c873d4eca81f28d0ef420aa2d96457c28b959%2F",
+      "infohash": "ca9a9748634a50ffc67a2e082ec4045df8030d1a",
+      "license": "mit",
+      "reviewedAt": "2026-10-21T13:59:27.663Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "888c873d4eca81f28d0ef420aa2d96457c28b959",
+      "infohash": "ca9a9748634a50ffc67a2e082ec4045df8030d1a",
+      "infohash_v2": null,
+      "license": "mit",
+      "reviewed_at": "2026-10-21T13:59:27.663Z",
+      "magnet": "magnet:?xt=urn:btih:ca9a9748634a50ffc67a2e082ec4045df8030d1a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4.5-Air-Base%2F888c873d4eca81f28d0ef420aa2d96457c28b959%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ca9a9748634a50ffc67a2e082ec4045df8030d1a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4.5-Air-Base%2F888c873d4eca81f28d0ef420aa2d96457c28b959%2F"
+  ],
+  "torrents": []
+}

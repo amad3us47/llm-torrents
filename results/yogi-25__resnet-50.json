@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yogi-25/resnet-50",
+  "fetched_at": "2026-12-19T07:36:06.304464+00:00",
+  "owner": "yogi-25",
+  "model": "resnet-50",
+  "swarms": [
+    {
+      "id": "0509df1a-a50e-46ea-8edd-b47ea6696fe1",
+      "revision": "2ad848cc2570bec23bfc70848914a5330bb05177",
+      "magnet": "magnet:?xt=urn:btih:82cb2112d03bfcba0f0fb797dfa4544c7f18ce38&xt=urn:btmh:12205168c061c9ce35d0fc65a53e2a7b7e163341f7c9a9407923b3219366a4dc87c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogi-25%2Fresnet-50%2F2ad848cc2570bec23bfc70848914a5330bb05177%2F",
+      "infohash": "82cb2112d03bfcba0f0fb797dfa4544c7f18ce38",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T22:58:39.270Z",
+      "infohashV2": "5168c061c9ce35d0fc65a53e2a7b7e163341f7c9a9407923b3219366a4dc87c2",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2ad848cc2570bec23bfc70848914a5330bb05177",
+      "infohash": "82cb2112d03bfcba0f0fb797dfa4544c7f18ce38",
+      "infohash_v2": "5168c061c9ce35d0fc65a53e2a7b7e163341f7c9a9407923b3219366a4dc87c2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T22:58:39.270Z",
+      "magnet": "magnet:?xt=urn:btih:82cb2112d03bfcba0f0fb797dfa4544c7f18ce38&xt=urn:btmh:12205168c061c9ce35d0fc65a53e2a7b7e163341f7c9a9407923b3219366a4dc87c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogi-25%2Fresnet-50%2F2ad848cc2570bec23bfc70848914a5330bb05177%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:82cb2112d03bfcba0f0fb797dfa4544c7f18ce38&xt=urn:btmh:12205168c061c9ce35d0fc65a53e2a7b7e163341f7c9a9407923b3219366a4dc87c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogi-25%2Fresnet-50%2F2ad848cc2570bec23bfc70848914a5330bb05177%2F"
+  ],
+  "torrents": []
+}

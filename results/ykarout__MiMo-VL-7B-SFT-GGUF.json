@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/MiMo-VL-7B-SFT-GGUF",
+  "fetched_at": "2026-12-19T07:26:42.563686+00:00",
+  "owner": "ykarout",
+  "model": "MiMo-VL-7B-SFT-GGUF",
+  "swarms": [
+    {
+      "id": "ff081645-e5f6-4f67-b741-8df9b9b93c3f",
+      "revision": "a65f4fce2edb5de395358575cffda45f29662c5d",
+      "magnet": "magnet:?xt=urn:btih:1204d8ce9d66fc4aa5f519d6da5c84dd468bd3bf&xt=urn:btmh:1220de52b9f4a097a72e7c242b728b7c2af81bf4f1632559460abbaee8db25b1ef97&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FMiMo-VL-7B-SFT-GGUF%2Fa65f4fce2edb5de395358575cffda45f29662c5d%2F",
+      "infohash": "1204d8ce9d66fc4aa5f519d6da5c84dd468bd3bf",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:18:58.493Z",
+      "infohashV2": "de52b9f4a097a72e7c242b728b7c2af81bf4f1632559460abbaee8db25b1ef97",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a65f4fce2edb5de395358575cffda45f29662c5d",
+      "infohash": "1204d8ce9d66fc4aa5f519d6da5c84dd468bd3bf",
+      "infohash_v2": "de52b9f4a097a72e7c242b728b7c2af81bf4f1632559460abbaee8db25b1ef97",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:18:58.493Z",
+      "magnet": "magnet:?xt=urn:btih:1204d8ce9d66fc4aa5f519d6da5c84dd468bd3bf&xt=urn:btmh:1220de52b9f4a097a72e7c242b728b7c2af81bf4f1632559460abbaee8db25b1ef97&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FMiMo-VL-7B-SFT-GGUF%2Fa65f4fce2edb5de395358575cffda45f29662c5d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1204d8ce9d66fc4aa5f519d6da5c84dd468bd3bf&xt=urn:btmh:1220de52b9f4a097a72e7c242b728b7c2af81bf4f1632559460abbaee8db25b1ef97&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FMiMo-VL-7B-SFT-GGUF%2Fa65f4fce2edb5de395358575cffda45f29662c5d%2F"
+  ],
+  "torrents": []
+}

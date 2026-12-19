@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoozLabs/Yooz-Quality-v2.1-Qwen3.5-0.8B",
+  "fetched_at": "2026-12-19T07:42:43.816475+00:00",
+  "owner": "YoozLabs",
+  "model": "Yooz-Quality-v2.1-Qwen3.5-0.8B",
+  "swarms": [
+    {
+      "id": "4e8e9ca1-ed21-4269-9137-40a70e20c870",
+      "revision": "b8bcc88dd9994d6c3c7874472d699f476b84509c",
+      "magnet": "magnet:?xt=urn:btih:58fd1e94d094c05d344273ecb04a559c116f9638&xt=urn:btmh:12200319be865d3fc4ad533803fb45a5d5595c58ad3d3b98ef542d02ef85429fd828&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FYooz-Quality-v2.1-Qwen3.5-0.8B%2Fb8bcc88dd9994d6c3c7874472d699f476b84509c%2F",
+      "infohash": "58fd1e94d094c05d344273ecb04a559c116f9638",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T09:20:24.487Z",
+      "infohashV2": "0319be865d3fc4ad533803fb45a5d5595c58ad3d3b98ef542d02ef85429fd828",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b8bcc88dd9994d6c3c7874472d699f476b84509c",
+      "infohash": "58fd1e94d094c05d344273ecb04a559c116f9638",
+      "infohash_v2": "0319be865d3fc4ad533803fb45a5d5595c58ad3d3b98ef542d02ef85429fd828",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T09:20:24.487Z",
+      "magnet": "magnet:?xt=urn:btih:58fd1e94d094c05d344273ecb04a559c116f9638&xt=urn:btmh:12200319be865d3fc4ad533803fb45a5d5595c58ad3d3b98ef542d02ef85429fd828&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FYooz-Quality-v2.1-Qwen3.5-0.8B%2Fb8bcc88dd9994d6c3c7874472d699f476b84509c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:58fd1e94d094c05d344273ecb04a559c116f9638&xt=urn:btmh:12200319be865d3fc4ad533803fb45a5d5595c58ad3d3b98ef542d02ef85429fd828&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FYooz-Quality-v2.1-Qwen3.5-0.8B%2Fb8bcc88dd9994d6c3c7874472d699f476b84509c%2F"
+  ],
+  "torrents": []
+}

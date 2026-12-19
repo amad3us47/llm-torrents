@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodigest/Ornith-1.5-35B-Uncensored-YMQ-MTP-GGUF",
+  "fetched_at": "2026-12-19T09:21:46.558228+00:00",
+  "owner": "zerodigest",
+  "model": "Ornith-1.5-35B-Uncensored-YMQ-MTP-GGUF",
+  "swarms": [
+    {
+      "id": "c1594b67-3abf-4e08-b307-bd38bd5c7520",
+      "revision": "b651526c12c7947a7fedab11bf415c50e0f9f8a0",
+      "magnet": "magnet:?xt=urn:btih:6eb94810a46ab326b094a687a8f8295e9ddc9c2e&xt=urn:btmh:1220268a8e533d235f5a6d8e9a5fe43bcf6f69950a823fb24f68c7ebfc1cd0791d41&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FOrnith-1.5-35B-Uncensored-YMQ-MTP-GGUF%2Fb651526c12c7947a7fedab11bf415c50e0f9f8a0%2F",
+      "infohash": "6eb94810a46ab326b094a687a8f8295e9ddc9c2e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T05:21:54.517Z",
+      "infohashV2": "268a8e533d235f5a6d8e9a5fe43bcf6f69950a823fb24f68c7ebfc1cd0791d41",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b651526c12c7947a7fedab11bf415c50e0f9f8a0",
+      "infohash": "6eb94810a46ab326b094a687a8f8295e9ddc9c2e",
+      "infohash_v2": "268a8e533d235f5a6d8e9a5fe43bcf6f69950a823fb24f68c7ebfc1cd0791d41",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T05:21:54.517Z",
+      "magnet": "magnet:?xt=urn:btih:6eb94810a46ab326b094a687a8f8295e9ddc9c2e&xt=urn:btmh:1220268a8e533d235f5a6d8e9a5fe43bcf6f69950a823fb24f68c7ebfc1cd0791d41&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FOrnith-1.5-35B-Uncensored-YMQ-MTP-GGUF%2Fb651526c12c7947a7fedab11bf415c50e0f9f8a0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6eb94810a46ab326b094a687a8f8295e9ddc9c2e&xt=urn:btmh:1220268a8e533d235f5a6d8e9a5fe43bcf6f69950a823fb24f68c7ebfc1cd0791d41&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FOrnith-1.5-35B-Uncensored-YMQ-MTP-GGUF%2Fb651526c12c7947a7fedab11bf415c50e0f9f8a0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhfgyyf/Qwen4-35B-A3B-DMTP-FP8",
+  "fetched_at": "2026-12-19T07:13:45.712059+00:00",
+  "owner": "yhfgyyf",
+  "model": "Qwen4-35B-A3B-DMTP-FP8",
+  "swarms": [
+    {
+      "id": "3c2499d4-5dbd-4ba8-a63e-ba96dda6213e",
+      "revision": "850fc1d08bb55b1739ed1e06dc62745c274f7432",
+      "magnet": "magnet:?xt=urn:btih:d36f26782b16c2687204fbb7a6b9a6f1f20dd2eb&xt=urn:btmh:12201bc01104a205210038c5703cef66167fdc00638b48d80f32294816ea4b061a3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhfgyyf%2FQwen4-35B-A3B-DMTP-FP8%2F850fc1d08bb55b1739ed1e06dc62745c274f7432%2F",
+      "infohash": "d36f26782b16c2687204fbb7a6b9a6f1f20dd2eb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T17:11:22.451Z",
+      "infohashV2": "1bc01104a205210038c5703cef66167fdc00638b48d80f32294816ea4b061a3c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "850fc1d08bb55b1739ed1e06dc62745c274f7432",
+      "infohash": "d36f26782b16c2687204fbb7a6b9a6f1f20dd2eb",
+      "infohash_v2": "1bc01104a205210038c5703cef66167fdc00638b48d80f32294816ea4b061a3c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T17:11:22.451Z",
+      "magnet": "magnet:?xt=urn:btih:d36f26782b16c2687204fbb7a6b9a6f1f20dd2eb&xt=urn:btmh:12201bc01104a205210038c5703cef66167fdc00638b48d80f32294816ea4b061a3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhfgyyf%2FQwen4-35B-A3B-DMTP-FP8%2F850fc1d08bb55b1739ed1e06dc62745c274f7432%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d36f26782b16c2687204fbb7a6b9a6f1f20dd2eb&xt=urn:btmh:12201bc01104a205210038c5703cef66167fdc00638b48d80f32294816ea4b061a3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhfgyyf%2FQwen4-35B-A3B-DMTP-FP8%2F850fc1d08bb55b1739ed1e06dc62745c274f7432%2F"
+  ],
+  "torrents": []
+}

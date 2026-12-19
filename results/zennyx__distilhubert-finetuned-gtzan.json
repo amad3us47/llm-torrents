@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zennyx/distilhubert-finetuned-gtzan",
+  "fetched_at": "2026-12-19T09:16:11.839028+00:00",
+  "owner": "zennyx",
+  "model": "distilhubert-finetuned-gtzan",
+  "swarms": [
+    {
+      "id": "4124810f-bc67-4e13-98de-5ac4e2b1e827",
+      "revision": "cf10f02eb487bbc6aa07287bc4d5219f65560c68",
+      "magnet": "magnet:?xt=urn:btih:f95e56ffcf1eee3a1a079d6d7ecb8544975bd900&xt=urn:btmh:1220cc40c504a16b34bcc58d97464bfc12901f922c2c8afd2f9388cd96d11fe62140&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzennyx%2Fdistilhubert-finetuned-gtzan%2Fcf10f02eb487bbc6aa07287bc4d5219f65560c68%2F",
+      "infohash": "f95e56ffcf1eee3a1a079d6d7ecb8544975bd900",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T08:25:08.393Z",
+      "infohashV2": "cc40c504a16b34bcc58d97464bfc12901f922c2c8afd2f9388cd96d11fe62140",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cf10f02eb487bbc6aa07287bc4d5219f65560c68",
+      "infohash": "f95e56ffcf1eee3a1a079d6d7ecb8544975bd900",
+      "infohash_v2": "cc40c504a16b34bcc58d97464bfc12901f922c2c8afd2f9388cd96d11fe62140",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T08:25:08.393Z",
+      "magnet": "magnet:?xt=urn:btih:f95e56ffcf1eee3a1a079d6d7ecb8544975bd900&xt=urn:btmh:1220cc40c504a16b34bcc58d97464bfc12901f922c2c8afd2f9388cd96d11fe62140&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzennyx%2Fdistilhubert-finetuned-gtzan%2Fcf10f02eb487bbc6aa07287bc4d5219f65560c68%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f95e56ffcf1eee3a1a079d6d7ecb8544975bd900&xt=urn:btmh:1220cc40c504a16b34bcc58d97464bfc12901f922c2c8afd2f9388cd96d11fe62140&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzennyx%2Fdistilhubert-finetuned-gtzan%2Fcf10f02eb487bbc6aa07287bc4d5219f65560c68%2F"
+  ],
+  "torrents": []
+}

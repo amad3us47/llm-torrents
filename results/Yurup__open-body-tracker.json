@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yurup/open-body-tracker",
+  "fetched_at": "2026-12-19T08:38:03.578997+00:00",
+  "owner": "Yurup",
+  "model": "open-body-tracker",
+  "swarms": [
+    {
+      "id": "1675bcc9-8c1e-4ec8-8bfc-97347dc67e83",
+      "revision": "6b83ec814359f78cf8e71d4ee7d123e00d2ecc04",
+      "magnet": "magnet:?xt=urn:btih:6378cf8d559d38682b09ddc5f039eafb6de5ba71&xt=urn:btmh:1220ddfc427883b3cfefcae217c4f41e623ebe8ac6e93fcc7b57c5ce623f414b48fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYurup%2Fopen-body-tracker%2F6b83ec814359f78cf8e71d4ee7d123e00d2ecc04%2F",
+      "infohash": "6378cf8d559d38682b09ddc5f039eafb6de5ba71",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T17:22:04.129Z",
+      "infohashV2": "ddfc427883b3cfefcae217c4f41e623ebe8ac6e93fcc7b57c5ce623f414b48fa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6b83ec814359f78cf8e71d4ee7d123e00d2ecc04",
+      "infohash": "6378cf8d559d38682b09ddc5f039eafb6de5ba71",
+      "infohash_v2": "ddfc427883b3cfefcae217c4f41e623ebe8ac6e93fcc7b57c5ce623f414b48fa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T17:22:04.129Z",
+      "magnet": "magnet:?xt=urn:btih:6378cf8d559d38682b09ddc5f039eafb6de5ba71&xt=urn:btmh:1220ddfc427883b3cfefcae217c4f41e623ebe8ac6e93fcc7b57c5ce623f414b48fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYurup%2Fopen-body-tracker%2F6b83ec814359f78cf8e71d4ee7d123e00d2ecc04%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6378cf8d559d38682b09ddc5f039eafb6de5ba71&xt=urn:btmh:1220ddfc427883b3cfefcae217c4f41e623ebe8ac6e93fcc7b57c5ce623f414b48fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYurup%2Fopen-body-tracker%2F6b83ec814359f78cf8e71d4ee7d123e00d2ecc04%2F"
+  ],
+  "torrents": []
+}

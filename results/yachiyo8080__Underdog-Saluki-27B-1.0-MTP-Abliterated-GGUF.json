@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yachiyo8080/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+  "fetched_at": "2026-12-19T06:22:42.191278+00:00",
+  "owner": "yachiyo8080",
+  "model": "Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+  "swarms": [
+    {
+      "id": "09f0999d-e7d5-42a5-bfe3-3f6ac4b0f9b1",
+      "revision": "ffca27765051a07b14191dcd0787cf9623e32913",
+      "magnet": "magnet:?xt=urn:btih:fbb0794d7da782b60b31bb7351115ee613b59f20&xt=urn:btmh:1220267e8213d3b5ddcb4062d106eabcdd66af3de3961434111b13a47d6c0de9536c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyachiyo8080%2FUnderdog-Saluki-27B-1.0-MTP-Abliterated-GGUF%2Fffca27765051a07b14191dcd0787cf9623e32913%2F",
+      "infohash": "fbb0794d7da782b60b31bb7351115ee613b59f20",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:55:13.572Z",
+      "infohashV2": "267e8213d3b5ddcb4062d106eabcdd66af3de3961434111b13a47d6c0de9536c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ffca27765051a07b14191dcd0787cf9623e32913",
+      "infohash": "fbb0794d7da782b60b31bb7351115ee613b59f20",
+      "infohash_v2": "267e8213d3b5ddcb4062d106eabcdd66af3de3961434111b13a47d6c0de9536c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:55:13.572Z",
+      "magnet": "magnet:?xt=urn:btih:fbb0794d7da782b60b31bb7351115ee613b59f20&xt=urn:btmh:1220267e8213d3b5ddcb4062d106eabcdd66af3de3961434111b13a47d6c0de9536c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyachiyo8080%2FUnderdog-Saluki-27B-1.0-MTP-Abliterated-GGUF%2Fffca27765051a07b14191dcd0787cf9623e32913%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fbb0794d7da782b60b31bb7351115ee613b59f20&xt=urn:btmh:1220267e8213d3b5ddcb4062d106eabcdd66af3de3961434111b13a47d6c0de9536c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyachiyo8080%2FUnderdog-Saluki-27B-1.0-MTP-Abliterated-GGUF%2Fffca27765051a07b14191dcd0787cf9623e32913%2F"
+  ],
+  "torrents": []
+}

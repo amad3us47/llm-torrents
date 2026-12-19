@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yamz-labs/Qwen3.8-Flash-Next-EXL3-Yamz",
+  "fetched_at": "2026-12-19T06:38:47.850480+00:00",
+  "owner": "yamz-labs",
+  "model": "Qwen3.8-Flash-Next-EXL3-Yamz",
+  "swarms": [
+    {
+      "id": "41c7d713-741f-43fa-aa63-e8f846af8f41",
+      "revision": "247ef39b06ff0b0fcba76026429e191b44e0e1f8",
+      "magnet": "",
+      "infohash": "d6d38f6e3c271940250f425b4324f854ea76f416",
+      "license": "qwen-community-1.0",
+      "reviewedAt": "2026-11-26T03:23:16.160Z",
+      "infohashV2": "8c1a949a982d7b8b6ea018fe4d351a4032d160d529af9c326dc993338f8c683e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "247ef39b06ff0b0fcba76026429e191b44e0e1f8",
+      "infohash": "d6d38f6e3c271940250f425b4324f854ea76f416",
+      "infohash_v2": "8c1a949a982d7b8b6ea018fe4d351a4032d160d529af9c326dc993338f8c683e",
+      "license": "qwen-community-1.0",
+      "reviewed_at": "2026-11-26T03:23:16.160Z",
+      "magnet": "magnet:?xt=urn:btih:d6d38f6e3c271940250f425b4324f854ea76f416&dn=Qwen3.8-Flash-Next-EXL3-Yamz"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d6d38f6e3c271940250f425b4324f854ea76f416&dn=Qwen3.8-Flash-Next-EXL3-Yamz"
+  ],
+  "torrents": []
+}

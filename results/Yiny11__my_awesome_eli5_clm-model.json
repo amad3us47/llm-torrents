@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yiny11/my_awesome_eli5_clm-model",
+  "fetched_at": "2026-12-19T07:20:04.259554+00:00",
+  "owner": "Yiny11",
+  "model": "my_awesome_eli5_clm-model",
+  "swarms": [
+    {
+      "id": "33093282-ffd5-4cc3-acb7-fcc374b2b7e1",
+      "revision": "da162e4dadd11a7ea1e140840a289879ee406658",
+      "magnet": "magnet:?xt=urn:btih:0f6beb5603cc6f12fb7df029fa11319874edc2b5&xt=urn:btmh:122053d3598fdffe0f407ee195ceafc4513443a32ce218ebf0f429e151019d1473ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiny11%2Fmy_awesome_eli5_clm-model%2Fda162e4dadd11a7ea1e140840a289879ee406658%2F",
+      "infohash": "0f6beb5603cc6f12fb7df029fa11319874edc2b5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T14:41:17.951Z",
+      "infohashV2": "53d3598fdffe0f407ee195ceafc4513443a32ce218ebf0f429e151019d1473ef",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "da162e4dadd11a7ea1e140840a289879ee406658",
+      "infohash": "0f6beb5603cc6f12fb7df029fa11319874edc2b5",
+      "infohash_v2": "53d3598fdffe0f407ee195ceafc4513443a32ce218ebf0f429e151019d1473ef",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T14:41:17.951Z",
+      "magnet": "magnet:?xt=urn:btih:0f6beb5603cc6f12fb7df029fa11319874edc2b5&xt=urn:btmh:122053d3598fdffe0f407ee195ceafc4513443a32ce218ebf0f429e151019d1473ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiny11%2Fmy_awesome_eli5_clm-model%2Fda162e4dadd11a7ea1e140840a289879ee406658%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0f6beb5603cc6f12fb7df029fa11319874edc2b5&xt=urn:btmh:122053d3598fdffe0f407ee195ceafc4513443a32ce218ebf0f429e151019d1473ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiny11%2Fmy_awesome_eli5_clm-model%2Fda162e4dadd11a7ea1e140840a289879ee406658%2F"
+  ],
+  "torrents": []
+}

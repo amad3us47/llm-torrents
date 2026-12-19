@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yonesuke0716/lfm-iqa-gguf",
+  "fetched_at": "2026-12-19T07:39:19.422442+00:00",
+  "owner": "Yonesuke0716",
+  "model": "lfm-iqa-gguf",
+  "swarms": [
+    {
+      "id": "d7643003-6241-4b90-b5ed-fac70f34735f",
+      "revision": "62523a51a170946c735d074c8f240ed1e88eead7",
+      "magnet": "magnet:?xt=urn:btih:bc94637d3426fd84a2ef5cebb0fc0b4d29a03156&xt=urn:btmh:1220a1a7cef61aa7e20f51830537717e1dd23b665e489c891547c9e66c0704d2dafe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYonesuke0716%2Flfm-iqa-gguf%2F62523a51a170946c735d074c8f240ed1e88eead7%2F",
+      "infohash": "bc94637d3426fd84a2ef5cebb0fc0b4d29a03156",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T13:41:48.028Z",
+      "infohashV2": "a1a7cef61aa7e20f51830537717e1dd23b665e489c891547c9e66c0704d2dafe",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "62523a51a170946c735d074c8f240ed1e88eead7",
+      "infohash": "bc94637d3426fd84a2ef5cebb0fc0b4d29a03156",
+      "infohash_v2": "a1a7cef61aa7e20f51830537717e1dd23b665e489c891547c9e66c0704d2dafe",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T13:41:48.028Z",
+      "magnet": "magnet:?xt=urn:btih:bc94637d3426fd84a2ef5cebb0fc0b4d29a03156&xt=urn:btmh:1220a1a7cef61aa7e20f51830537717e1dd23b665e489c891547c9e66c0704d2dafe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYonesuke0716%2Flfm-iqa-gguf%2F62523a51a170946c735d074c8f240ed1e88eead7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bc94637d3426fd84a2ef5cebb0fc0b4d29a03156&xt=urn:btmh:1220a1a7cef61aa7e20f51830537717e1dd23b665e489c891547c9e66c0704d2dafe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYonesuke0716%2Flfm-iqa-gguf%2F62523a51a170946c735d074c8f240ed1e88eead7%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yazdipour/text-to-sparql-t5-small",
+  "fetched_at": "2026-12-19T06:58:03.497196+00:00",
+  "owner": "yazdipour",
+  "model": "text-to-sparql-t5-small",
+  "swarms": [
+    {
+      "id": "905978a9-b754-4a72-a21e-4e424d35d504",
+      "revision": "f485542939bc21807227d766ecbb8e47007c989d",
+      "magnet": "magnet:?xt=urn:btih:a345c6574a755af057ed2603a3a13647f12d8471&xt=urn:btmh:1220eb5642f885580b59daeb530b2e0b369133ec33124e3622a556d7ed0d0e6662e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyazdipour%2Ftext-to-sparql-t5-small%2Ff485542939bc21807227d766ecbb8e47007c989d%2F",
+      "infohash": "a345c6574a755af057ed2603a3a13647f12d8471",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-07T12:19:03.148Z",
+      "infohashV2": "eb5642f885580b59daeb530b2e0b369133ec33124e3622a556d7ed0d0e6662e8",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f485542939bc21807227d766ecbb8e47007c989d",
+      "infohash": "a345c6574a755af057ed2603a3a13647f12d8471",
+      "infohash_v2": "eb5642f885580b59daeb530b2e0b369133ec33124e3622a556d7ed0d0e6662e8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-07T12:19:03.148Z",
+      "magnet": "magnet:?xt=urn:btih:a345c6574a755af057ed2603a3a13647f12d8471&xt=urn:btmh:1220eb5642f885580b59daeb530b2e0b369133ec33124e3622a556d7ed0d0e6662e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyazdipour%2Ftext-to-sparql-t5-small%2Ff485542939bc21807227d766ecbb8e47007c989d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a345c6574a755af057ed2603a3a13647f12d8471&xt=urn:btmh:1220eb5642f885580b59daeb530b2e0b369133ec33124e3622a556d7ed0d0e6662e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyazdipour%2Ftext-to-sparql-t5-small%2Ff485542939bc21807227d766ecbb8e47007c989d%2F"
+  ],
+  "torrents": []
+}

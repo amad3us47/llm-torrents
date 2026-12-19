@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zentropi-ai/cope-b-a4b",
+  "fetched_at": "2026-12-19T09:18:05.148632+00:00",
+  "owner": "zentropi-ai",
+  "model": "cope-b-a4b",
+  "swarms": [
+    {
+      "id": "e9dc6d49-a7e7-4fdb-8e5c-a452f44a555b",
+      "revision": "b28a1c734eff80d82e5df7964c7dfd0de8509900",
+      "magnet": "magnet:?xt=urn:btih:71862c7e633fe81d48a61320a20c77cbc9f85d8a&xt=urn:btmh:12203d9b7d77cd8cb2a315fa91fbdfc4294a510743635346ef14234a4d2db7019874&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzentropi-ai%2Fcope-b-a4b%2Fb28a1c734eff80d82e5df7964c7dfd0de8509900%2F",
+      "infohash": "71862c7e633fe81d48a61320a20c77cbc9f85d8a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T21:49:02.721Z",
+      "infohashV2": "3d9b7d77cd8cb2a315fa91fbdfc4294a510743635346ef14234a4d2db7019874",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b28a1c734eff80d82e5df7964c7dfd0de8509900",
+      "infohash": "71862c7e633fe81d48a61320a20c77cbc9f85d8a",
+      "infohash_v2": "3d9b7d77cd8cb2a315fa91fbdfc4294a510743635346ef14234a4d2db7019874",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T21:49:02.721Z",
+      "magnet": "magnet:?xt=urn:btih:71862c7e633fe81d48a61320a20c77cbc9f85d8a&xt=urn:btmh:12203d9b7d77cd8cb2a315fa91fbdfc4294a510743635346ef14234a4d2db7019874&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzentropi-ai%2Fcope-b-a4b%2Fb28a1c734eff80d82e5df7964c7dfd0de8509900%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:71862c7e633fe81d48a61320a20c77cbc9f85d8a&xt=urn:btmh:12203d9b7d77cd8cb2a315fa91fbdfc4294a510743635346ef14234a4d2db7019874&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzentropi-ai%2Fcope-b-a4b%2Fb28a1c734eff80d82e5df7964c7dfd0de8509900%2F"
+  ],
+  "torrents": []
+}

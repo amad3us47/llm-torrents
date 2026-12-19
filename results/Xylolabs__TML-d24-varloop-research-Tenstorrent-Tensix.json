@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/TML-d24-varloop-research-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:18:02.724373+00:00",
+  "owner": "Xylolabs",
+  "model": "TML-d24-varloop-research-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "b06d814e-758a-4738-9fd5-e4e090ee1f2e",
+      "revision": "a9169f6bdffca8c6c6d79599ce4bff51fe1dd0e4",
+      "magnet": "magnet:?xt=urn:btih:eed00cdebe853904bd884a2fc05c6eb4efba962a&xt=urn:btmh:12201eb437a658676d53adfa0bcb12d3be0507a323938600183e4c35abad13add3d5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTML-d24-varloop-research-Tenstorrent-Tensix%2Fa9169f6bdffca8c6c6d79599ce4bff51fe1dd0e4%2F",
+      "infohash": "eed00cdebe853904bd884a2fc05c6eb4efba962a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T02:21:52.863Z",
+      "infohashV2": "1eb437a658676d53adfa0bcb12d3be0507a323938600183e4c35abad13add3d5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a9169f6bdffca8c6c6d79599ce4bff51fe1dd0e4",
+      "infohash": "eed00cdebe853904bd884a2fc05c6eb4efba962a",
+      "infohash_v2": "1eb437a658676d53adfa0bcb12d3be0507a323938600183e4c35abad13add3d5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T02:21:52.863Z",
+      "magnet": "magnet:?xt=urn:btih:eed00cdebe853904bd884a2fc05c6eb4efba962a&xt=urn:btmh:12201eb437a658676d53adfa0bcb12d3be0507a323938600183e4c35abad13add3d5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTML-d24-varloop-research-Tenstorrent-Tensix%2Fa9169f6bdffca8c6c6d79599ce4bff51fe1dd0e4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eed00cdebe853904bd884a2fc05c6eb4efba962a&xt=urn:btmh:12201eb437a658676d53adfa0bcb12d3be0507a323938600183e4c35abad13add3d5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTML-d24-varloop-research-Tenstorrent-Tensix%2Fa9169f6bdffca8c6c6d79599ce4bff51fe1dd0e4%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YorkieOH10/MistralHermesPipe-7B-slerp-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T07:44:02.559326+00:00",
+  "owner": "YorkieOH10",
+  "model": "MistralHermesPipe-7B-slerp-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "dca3d9f5-90bc-4064-bbcc-4c973803ac96",
+      "revision": "130505c3f0c3a725ee6f9701ceef7415a95cb191",
+      "magnet": "magnet:?xt=urn:btih:b81682d8156f4f9fc049923d11e6ba2155b94e9f&xt=urn:btmh:1220e0c1bbea4da12d9a5bf176b44bff615eba500c85381d8c122d1582fe6368f7e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FMistralHermesPipe-7B-slerp-Q8_0-GGUF%2F130505c3f0c3a725ee6f9701ceef7415a95cb191%2F",
+      "infohash": "b81682d8156f4f9fc049923d11e6ba2155b94e9f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:40:37.651Z",
+      "infohashV2": "e0c1bbea4da12d9a5bf176b44bff615eba500c85381d8c122d1582fe6368f7e2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "130505c3f0c3a725ee6f9701ceef7415a95cb191",
+      "infohash": "b81682d8156f4f9fc049923d11e6ba2155b94e9f",
+      "infohash_v2": "e0c1bbea4da12d9a5bf176b44bff615eba500c85381d8c122d1582fe6368f7e2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:40:37.651Z",
+      "magnet": "magnet:?xt=urn:btih:b81682d8156f4f9fc049923d11e6ba2155b94e9f&xt=urn:btmh:1220e0c1bbea4da12d9a5bf176b44bff615eba500c85381d8c122d1582fe6368f7e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FMistralHermesPipe-7B-slerp-Q8_0-GGUF%2F130505c3f0c3a725ee6f9701ceef7415a95cb191%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b81682d8156f4f9fc049923d11e6ba2155b94e9f&xt=urn:btmh:1220e0c1bbea4da12d9a5bf176b44bff615eba500c85381d8c122d1582fe6368f7e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FMistralHermesPipe-7B-slerp-Q8_0-GGUF%2F130505c3f0c3a725ee6f9701ceef7415a95cb191%2F"
+  ],
+  "torrents": []
+}

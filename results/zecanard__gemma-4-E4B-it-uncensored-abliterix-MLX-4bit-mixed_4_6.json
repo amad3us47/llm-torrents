@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zecanard/gemma-4-E4B-it-uncensored-abliterix-MLX-4bit-mixed_4_6",
+  "fetched_at": "2026-12-19T09:05:56.014177+00:00",
+  "owner": "zecanard",
+  "model": "gemma-4-E4B-it-uncensored-abliterix-MLX-4bit-mixed_4_6",
+  "swarms": [
+    {
+      "id": "a539ea82-7a37-4e0c-9a54-5241139e320a",
+      "revision": "edc0b689255d97b8d87f1680452979276a15377b",
+      "magnet": "",
+      "infohash": "10ae733ce294eca4a50b92ac62120c8b4ee91683",
+      "license": "gemma",
+      "reviewedAt": "2026-12-08T12:43:28.197Z",
+      "infohashV2": "c0adea7641a0c2ebd445707b9c3d4bd291a169ae597759b17fa580d532eb8207",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "edc0b689255d97b8d87f1680452979276a15377b",
+      "infohash": "10ae733ce294eca4a50b92ac62120c8b4ee91683",
+      "infohash_v2": "c0adea7641a0c2ebd445707b9c3d4bd291a169ae597759b17fa580d532eb8207",
+      "license": "gemma",
+      "reviewed_at": "2026-12-08T12:43:28.197Z",
+      "magnet": "magnet:?xt=urn:btih:10ae733ce294eca4a50b92ac62120c8b4ee91683&dn=gemma-4-E4B-it-uncensored-abliterix-MLX-4bit-mixed_4_6"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:10ae733ce294eca4a50b92ac62120c8b4ee91683&dn=gemma-4-E4B-it-uncensored-abliterix-MLX-4bit-mixed_4_6"
+  ],
+  "torrents": []
+}

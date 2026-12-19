@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoshitomo-matsubara/bert-base-uncased-wnli",
+  "fetched_at": "2026-12-19T07:46:51.119534+00:00",
+  "owner": "yoshitomo-matsubara",
+  "model": "bert-base-uncased-wnli",
+  "swarms": [
+    {
+      "id": "de7c352f-af97-4bd2-b751-ed89f10bfee9",
+      "revision": "074c993acbb8d551eb55b941743c2c835e8141fe",
+      "magnet": "magnet:?xt=urn:btih:48f05350ac2fb17dcab44ff2f611526253e8d8da&xt=urn:btmh:122089404270b5b48329939ebd43f77d29d8c51c10e16839e086fdc7af2efe273611&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-base-uncased-wnli%2F074c993acbb8d551eb55b941743c2c835e8141fe%2F",
+      "infohash": "48f05350ac2fb17dcab44ff2f611526253e8d8da",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:49:34.198Z",
+      "infohashV2": "89404270b5b48329939ebd43f77d29d8c51c10e16839e086fdc7af2efe273611",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "074c993acbb8d551eb55b941743c2c835e8141fe",
+      "infohash": "48f05350ac2fb17dcab44ff2f611526253e8d8da",
+      "infohash_v2": "89404270b5b48329939ebd43f77d29d8c51c10e16839e086fdc7af2efe273611",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:49:34.198Z",
+      "magnet": "magnet:?xt=urn:btih:48f05350ac2fb17dcab44ff2f611526253e8d8da&xt=urn:btmh:122089404270b5b48329939ebd43f77d29d8c51c10e16839e086fdc7af2efe273611&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-base-uncased-wnli%2F074c993acbb8d551eb55b941743c2c835e8141fe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:48f05350ac2fb17dcab44ff2f611526253e8d8da&xt=urn:btmh:122089404270b5b48329939ebd43f77d29d8c51c10e16839e086fdc7af2efe273611&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-base-uncased-wnli%2F074c993acbb8d551eb55b941743c2c835e8141fe%2F"
+  ],
+  "torrents": []
+}

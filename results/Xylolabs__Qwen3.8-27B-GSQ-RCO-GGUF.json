@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3.8-27B-GSQ-RCO-GGUF",
+  "fetched_at": "2026-12-19T06:11:32.607932+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3.8-27B-GSQ-RCO-GGUF",
+  "swarms": [
+    {
+      "id": "e56075e9-9b2d-418e-aedd-75a372670666",
+      "revision": "b5091b512668fdc5fc8a918561ac5846d77ef163",
+      "magnet": "magnet:?xt=urn:btih:ee233ab7d5f85a87c8a2432f78c1001ddc430b59&xt=urn:btmh:12202d0ccb4bf33e913f0e85f7c3d5f8fdbc77dcea105724aaf045d20b7c69f91332&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.8-27B-GSQ-RCO-GGUF%2Fb5091b512668fdc5fc8a918561ac5846d77ef163%2F",
+      "infohash": "ee233ab7d5f85a87c8a2432f78c1001ddc430b59",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T06:09:21.877Z",
+      "infohashV2": "2d0ccb4bf33e913f0e85f7c3d5f8fdbc77dcea105724aaf045d20b7c69f91332",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b5091b512668fdc5fc8a918561ac5846d77ef163",
+      "infohash": "ee233ab7d5f85a87c8a2432f78c1001ddc430b59",
+      "infohash_v2": "2d0ccb4bf33e913f0e85f7c3d5f8fdbc77dcea105724aaf045d20b7c69f91332",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T06:09:21.877Z",
+      "magnet": "magnet:?xt=urn:btih:ee233ab7d5f85a87c8a2432f78c1001ddc430b59&xt=urn:btmh:12202d0ccb4bf33e913f0e85f7c3d5f8fdbc77dcea105724aaf045d20b7c69f91332&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.8-27B-GSQ-RCO-GGUF%2Fb5091b512668fdc5fc8a918561ac5846d77ef163%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ee233ab7d5f85a87c8a2432f78c1001ddc430b59&xt=urn:btmh:12202d0ccb4bf33e913f0e85f7c3d5f8fdbc77dcea105724aaf045d20b7c69f91332&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.8-27B-GSQ-RCO-GGUF%2Fb5091b512668fdc5fc8a918561ac5846d77ef163%2F"
+  ],
+  "torrents": []
+}

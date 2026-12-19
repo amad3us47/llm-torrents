@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/embeddinggemma-2-ONNX",
+  "fetched_at": "2026-12-19T07:53:09.403660+00:00",
+  "owner": "Younicorn",
+  "model": "embeddinggemma-2-ONNX",
+  "swarms": [
+    {
+      "id": "de473b13-06fe-448e-8513-df1e18ba082d",
+      "revision": "58e151482ed9d699f112a1955d53b92c94b2cf1a",
+      "magnet": "magnet:?xt=urn:btih:fd16ae00f2d29e2617f8981b1d416f2cbbee0a25&xt=urn:btmh:1220dbad2f73af500a65b42c7f6e15e651ecf6db55f199e48848d130d18c5a640438&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fembeddinggemma-2-ONNX%2F58e151482ed9d699f112a1955d53b92c94b2cf1a%2F",
+      "infohash": "fd16ae00f2d29e2617f8981b1d416f2cbbee0a25",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T04:04:24.869Z",
+      "infohashV2": "dbad2f73af500a65b42c7f6e15e651ecf6db55f199e48848d130d18c5a640438",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "58e151482ed9d699f112a1955d53b92c94b2cf1a",
+      "infohash": "fd16ae00f2d29e2617f8981b1d416f2cbbee0a25",
+      "infohash_v2": "dbad2f73af500a65b42c7f6e15e651ecf6db55f199e48848d130d18c5a640438",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T04:04:24.869Z",
+      "magnet": "magnet:?xt=urn:btih:fd16ae00f2d29e2617f8981b1d416f2cbbee0a25&xt=urn:btmh:1220dbad2f73af500a65b42c7f6e15e651ecf6db55f199e48848d130d18c5a640438&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fembeddinggemma-2-ONNX%2F58e151482ed9d699f112a1955d53b92c94b2cf1a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fd16ae00f2d29e2617f8981b1d416f2cbbee0a25&xt=urn:btmh:1220dbad2f73af500a65b42c7f6e15e651ecf6db55f199e48848d130d18c5a640438&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fembeddinggemma-2-ONNX%2F58e151482ed9d699f112a1955d53b92c94b2cf1a%2F"
+  ],
+  "torrents": []
+}

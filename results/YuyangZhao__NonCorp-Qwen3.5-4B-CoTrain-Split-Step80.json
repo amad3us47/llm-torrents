@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuyangZhao/NonCorp-Qwen3.5-4B-CoTrain-Split-Step80",
+  "fetched_at": "2026-12-19T08:44:33.245284+00:00",
+  "owner": "YuyangZhao",
+  "model": "NonCorp-Qwen3.5-4B-CoTrain-Split-Step80",
+  "swarms": [
+    {
+      "id": "7b2a9d17-41ec-4053-9f42-647f2649b7ba",
+      "revision": "cb3e3fd9a8ff8f383d791f2412cdd21b3fcd23b6",
+      "magnet": "magnet:?xt=urn:btih:adde296f8371d5a62f0e5acd26e84c6b3c6f40c6&xt=urn:btmh:1220e9d871aff3e4514f8eb220305e461097dfea6e5534559c28262f2aee92e4ce64&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyangZhao%2FNonCorp-Qwen3.5-4B-CoTrain-Split-Step80%2Fcb3e3fd9a8ff8f383d791f2412cdd21b3fcd23b6%2F",
+      "infohash": "adde296f8371d5a62f0e5acd26e84c6b3c6f40c6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T18:32:20.425Z",
+      "infohashV2": "e9d871aff3e4514f8eb220305e461097dfea6e5534559c28262f2aee92e4ce64",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cb3e3fd9a8ff8f383d791f2412cdd21b3fcd23b6",
+      "infohash": "adde296f8371d5a62f0e5acd26e84c6b3c6f40c6",
+      "infohash_v2": "e9d871aff3e4514f8eb220305e461097dfea6e5534559c28262f2aee92e4ce64",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T18:32:20.425Z",
+      "magnet": "magnet:?xt=urn:btih:adde296f8371d5a62f0e5acd26e84c6b3c6f40c6&xt=urn:btmh:1220e9d871aff3e4514f8eb220305e461097dfea6e5534559c28262f2aee92e4ce64&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyangZhao%2FNonCorp-Qwen3.5-4B-CoTrain-Split-Step80%2Fcb3e3fd9a8ff8f383d791f2412cdd21b3fcd23b6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:adde296f8371d5a62f0e5acd26e84c6b3c6f40c6&xt=urn:btmh:1220e9d871aff3e4514f8eb220305e461097dfea6e5534559c28262f2aee92e4ce64&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyangZhao%2FNonCorp-Qwen3.5-4B-CoTrain-Split-Step80%2Fcb3e3fd9a8ff8f383d791f2412cdd21b3fcd23b6%2F"
+  ],
+  "torrents": []
+}

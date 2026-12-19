@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yandex/stable-diffusion-xl-base-1.0-alchemist",
+  "fetched_at": "2026-12-19T06:42:35.409888+00:00",
+  "owner": "yandex",
+  "model": "stable-diffusion-xl-base-1.0-alchemist",
+  "swarms": [
+    {
+      "id": "0674fe50-7003-4929-af5b-694c73555525",
+      "revision": "064de64d8f9cd53aed4f35c6a431ee930637428d",
+      "magnet": "magnet:?xt=urn:btih:4f41e0b189d3a4b47ea506badf1f9a3fd18ceb07&xt=urn:btmh:12204fbac7af32e61ca42dc3b67985b238dcf2e406a286710ccb5cafd13d2aeac8a0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyandex%2Fstable-diffusion-xl-base-1.0-alchemist%2F064de64d8f9cd53aed4f35c6a431ee930637428d%2F",
+      "infohash": "4f41e0b189d3a4b47ea506badf1f9a3fd18ceb07",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:53:55.116Z",
+      "infohashV2": "4fbac7af32e61ca42dc3b67985b238dcf2e406a286710ccb5cafd13d2aeac8a0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "064de64d8f9cd53aed4f35c6a431ee930637428d",
+      "infohash": "4f41e0b189d3a4b47ea506badf1f9a3fd18ceb07",
+      "infohash_v2": "4fbac7af32e61ca42dc3b67985b238dcf2e406a286710ccb5cafd13d2aeac8a0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:53:55.116Z",
+      "magnet": "magnet:?xt=urn:btih:4f41e0b189d3a4b47ea506badf1f9a3fd18ceb07&xt=urn:btmh:12204fbac7af32e61ca42dc3b67985b238dcf2e406a286710ccb5cafd13d2aeac8a0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyandex%2Fstable-diffusion-xl-base-1.0-alchemist%2F064de64d8f9cd53aed4f35c6a431ee930637428d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4f41e0b189d3a4b47ea506badf1f9a3fd18ceb07&xt=urn:btmh:12204fbac7af32e61ca42dc3b67985b238dcf2e406a286710ccb5cafd13d2aeac8a0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyandex%2Fstable-diffusion-xl-base-1.0-alchemist%2F064de64d8f9cd53aed4f35c6a431ee930637428d%2F"
+  ],
+  "torrents": []
+}

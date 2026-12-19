@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhavinga/t5-v1_1-base-dutch-english-cased",
+  "fetched_at": "2026-12-19T07:13:28.922850+00:00",
+  "owner": "yhavinga",
+  "model": "t5-v1_1-base-dutch-english-cased",
+  "swarms": [
+    {
+      "id": "970e4fdb-37bf-42c4-b6f1-f79f201ade51",
+      "revision": "952bd4309a68b86981b55d49f4c157906e97b9e3",
+      "magnet": "magnet:?xt=urn:btih:ed59d7e45dd063acf3ba4a96b0a38079a761823b&xt=urn:btmh:12208c8a154f9619e04c60a43748e3bc0b39801334129d712e32edc9a262b52943fc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-v1_1-base-dutch-english-cased%2F952bd4309a68b86981b55d49f4c157906e97b9e3%2F",
+      "infohash": "ed59d7e45dd063acf3ba4a96b0a38079a761823b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:35:32.851Z",
+      "infohashV2": "8c8a154f9619e04c60a43748e3bc0b39801334129d712e32edc9a262b52943fc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "952bd4309a68b86981b55d49f4c157906e97b9e3",
+      "infohash": "ed59d7e45dd063acf3ba4a96b0a38079a761823b",
+      "infohash_v2": "8c8a154f9619e04c60a43748e3bc0b39801334129d712e32edc9a262b52943fc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:35:32.851Z",
+      "magnet": "magnet:?xt=urn:btih:ed59d7e45dd063acf3ba4a96b0a38079a761823b&xt=urn:btmh:12208c8a154f9619e04c60a43748e3bc0b39801334129d712e32edc9a262b52943fc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-v1_1-base-dutch-english-cased%2F952bd4309a68b86981b55d49f4c157906e97b9e3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ed59d7e45dd063acf3ba4a96b0a38079a761823b&xt=urn:btmh:12208c8a154f9619e04c60a43748e3bc0b39801334129d712e32edc9a262b52943fc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-v1_1-base-dutch-english-cased%2F952bd4309a68b86981b55d49f4c157906e97b9e3%2F"
+  ],
+  "torrents": []
+}

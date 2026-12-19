@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenosai/MonkeyOCRv2-AS",
+  "fetched_at": "2026-12-19T09:16:35.244141+00:00",
+  "owner": "zenosai",
+  "model": "MonkeyOCRv2-AS",
+  "swarms": [
+    {
+      "id": "3c2c7585-1c5c-44cd-8302-da4350972a5b",
+      "revision": "51778e7738fdad36ed72288881071b4dcd04b127",
+      "magnet": "magnet:?xt=urn:btih:b0d734495c8f79ba5044fbe9128a385d7caefa41&xt=urn:btmh:12203aefb491e65ca72aeb641a73d9375e96b8791918a0cdf64376e2f5bc17b67a5d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-AS%2F51778e7738fdad36ed72288881071b4dcd04b127%2F",
+      "infohash": "b0d734495c8f79ba5044fbe9128a385d7caefa41",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T21:22:44.293Z",
+      "infohashV2": "3aefb491e65ca72aeb641a73d9375e96b8791918a0cdf64376e2f5bc17b67a5d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "51778e7738fdad36ed72288881071b4dcd04b127",
+      "infohash": "b0d734495c8f79ba5044fbe9128a385d7caefa41",
+      "infohash_v2": "3aefb491e65ca72aeb641a73d9375e96b8791918a0cdf64376e2f5bc17b67a5d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T21:22:44.293Z",
+      "magnet": "magnet:?xt=urn:btih:b0d734495c8f79ba5044fbe9128a385d7caefa41&xt=urn:btmh:12203aefb491e65ca72aeb641a73d9375e96b8791918a0cdf64376e2f5bc17b67a5d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-AS%2F51778e7738fdad36ed72288881071b4dcd04b127%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b0d734495c8f79ba5044fbe9128a385d7caefa41&xt=urn:btmh:12203aefb491e65ca72aeb641a73d9375e96b8791918a0cdf64376e2f5bc17b67a5d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-AS%2F51778e7738fdad36ed72288881071b4dcd04b127%2F"
+  ],
+  "torrents": []
+}

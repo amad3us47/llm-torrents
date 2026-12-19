@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrrhall/LFM2.5-230M",
+  "fetched_at": "2026-12-19T08:09:33.267088+00:00",
+  "owner": "yrrhall",
+  "model": "LFM2.5-230M",
+  "swarms": [
+    {
+      "id": "20e8274c-3b52-4040-9027-59174f2eef11",
+      "revision": "81cce1da28950a955acea83f411a3cd0ada8f2a6",
+      "magnet": "",
+      "infohash": "598e439a25f4d22866f4da73885474109964b350",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-08T13:54:57.515Z",
+      "infohashV2": "3d3760ef702d716ece1acea0b5c631b37c8b42291786852f4aeba6f09fed9028",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "81cce1da28950a955acea83f411a3cd0ada8f2a6",
+      "infohash": "598e439a25f4d22866f4da73885474109964b350",
+      "infohash_v2": "3d3760ef702d716ece1acea0b5c631b37c8b42291786852f4aeba6f09fed9028",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-08T13:54:57.515Z",
+      "magnet": "magnet:?xt=urn:btih:598e439a25f4d22866f4da73885474109964b350&dn=LFM2.5-230M"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:598e439a25f4d22866f4da73885474109964b350&dn=LFM2.5-230M"
+  ],
+  "torrents": []
+}

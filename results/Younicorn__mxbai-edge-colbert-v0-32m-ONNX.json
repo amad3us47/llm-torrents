@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/mxbai-edge-colbert-v0-32m-ONNX",
+  "fetched_at": "2026-12-19T07:54:31.272346+00:00",
+  "owner": "Younicorn",
+  "model": "mxbai-edge-colbert-v0-32m-ONNX",
+  "swarms": [
+    {
+      "id": "3c803a5e-acf4-4770-b50f-f52feca2a2be",
+      "revision": "93120183408ba52efec5130ac89ed7240c024613",
+      "magnet": "magnet:?xt=urn:btih:ac3879491584e866255377f4ef96446cb2406b44&xt=urn:btmh:1220869a257fe0e6f57d1efa524120c71c05b1d381593fa9b21ca27e796f9fddf328&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmxbai-edge-colbert-v0-32m-ONNX%2F93120183408ba52efec5130ac89ed7240c024613%2F",
+      "infohash": "ac3879491584e866255377f4ef96446cb2406b44",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T02:41:58.513Z",
+      "infohashV2": "869a257fe0e6f57d1efa524120c71c05b1d381593fa9b21ca27e796f9fddf328",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "93120183408ba52efec5130ac89ed7240c024613",
+      "infohash": "ac3879491584e866255377f4ef96446cb2406b44",
+      "infohash_v2": "869a257fe0e6f57d1efa524120c71c05b1d381593fa9b21ca27e796f9fddf328",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T02:41:58.513Z",
+      "magnet": "magnet:?xt=urn:btih:ac3879491584e866255377f4ef96446cb2406b44&xt=urn:btmh:1220869a257fe0e6f57d1efa524120c71c05b1d381593fa9b21ca27e796f9fddf328&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmxbai-edge-colbert-v0-32m-ONNX%2F93120183408ba52efec5130ac89ed7240c024613%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ac3879491584e866255377f4ef96446cb2406b44&xt=urn:btmh:1220869a257fe0e6f57d1efa524120c71c05b1d381593fa9b21ca27e796f9fddf328&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmxbai-edge-colbert-v0-32m-ONNX%2F93120183408ba52efec5130ac89ed7240c024613%2F"
+  ],
+  "torrents": []
+}

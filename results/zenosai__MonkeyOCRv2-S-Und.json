@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenosai/MonkeyOCRv2-S-Und",
+  "fetched_at": "2026-12-19T09:16:51.732431+00:00",
+  "owner": "zenosai",
+  "model": "MonkeyOCRv2-S-Und",
+  "swarms": [
+    {
+      "id": "41ed1218-feab-4198-85c7-1e222980a9a4",
+      "revision": "dcf0f4492d2fcd6282a2ebab3b4203c8a59dd9b0",
+      "magnet": "magnet:?xt=urn:btih:7d076cf572cf9fea7f25c09438e51e426e15ba76&xt=urn:btmh:122027601c1ebaff896ed1c92943bbc037a97971cbf628d35d025e51f965aed280ee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-S-Und%2Fdcf0f4492d2fcd6282a2ebab3b4203c8a59dd9b0%2F",
+      "infohash": "7d076cf572cf9fea7f25c09438e51e426e15ba76",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:45:11.740Z",
+      "infohashV2": "27601c1ebaff896ed1c92943bbc037a97971cbf628d35d025e51f965aed280ee",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dcf0f4492d2fcd6282a2ebab3b4203c8a59dd9b0",
+      "infohash": "7d076cf572cf9fea7f25c09438e51e426e15ba76",
+      "infohash_v2": "27601c1ebaff896ed1c92943bbc037a97971cbf628d35d025e51f965aed280ee",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:45:11.740Z",
+      "magnet": "magnet:?xt=urn:btih:7d076cf572cf9fea7f25c09438e51e426e15ba76&xt=urn:btmh:122027601c1ebaff896ed1c92943bbc037a97971cbf628d35d025e51f965aed280ee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-S-Und%2Fdcf0f4492d2fcd6282a2ebab3b4203c8a59dd9b0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7d076cf572cf9fea7f25c09438e51e426e15ba76&xt=urn:btmh:122027601c1ebaff896ed1c92943bbc037a97971cbf628d35d025e51f965aed280ee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-S-Und%2Fdcf0f4492d2fcd6282a2ebab3b4203c8a59dd9b0%2F"
+  ],
+  "torrents": []
+}

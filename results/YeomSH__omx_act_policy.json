@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeomSH/omx_act_policy",
+  "fetched_at": "2026-12-19T07:07:10.734230+00:00",
+  "owner": "YeomSH",
+  "model": "omx_act_policy",
+  "swarms": [
+    {
+      "id": "02ddb4f0-6052-4a99-9e49-5872f476783d",
+      "revision": "f732393a76cc2e5389f365207c1833573d7da143",
+      "magnet": "magnet:?xt=urn:btih:77b7a2fed3bed6c23d9d39604668b8026d401a55&xt=urn:btmh:1220a6844e37680b5999c90fa81ffd5752eba716c20856d3a54253679fe0dc885f45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeomSH%2Fomx_act_policy%2Ff732393a76cc2e5389f365207c1833573d7da143%2F",
+      "infohash": "77b7a2fed3bed6c23d9d39604668b8026d401a55",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T20:56:00.390Z",
+      "infohashV2": "a6844e37680b5999c90fa81ffd5752eba716c20856d3a54253679fe0dc885f45",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f732393a76cc2e5389f365207c1833573d7da143",
+      "infohash": "77b7a2fed3bed6c23d9d39604668b8026d401a55",
+      "infohash_v2": "a6844e37680b5999c90fa81ffd5752eba716c20856d3a54253679fe0dc885f45",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T20:56:00.390Z",
+      "magnet": "magnet:?xt=urn:btih:77b7a2fed3bed6c23d9d39604668b8026d401a55&xt=urn:btmh:1220a6844e37680b5999c90fa81ffd5752eba716c20856d3a54253679fe0dc885f45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeomSH%2Fomx_act_policy%2Ff732393a76cc2e5389f365207c1833573d7da143%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:77b7a2fed3bed6c23d9d39604668b8026d401a55&xt=urn:btmh:1220a6844e37680b5999c90fa81ffd5752eba716c20856d3a54253679fe0dc885f45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeomSH%2Fomx_act_policy%2Ff732393a76cc2e5389f365207c1833573d7da143%2F"
+  ],
+  "torrents": []
+}

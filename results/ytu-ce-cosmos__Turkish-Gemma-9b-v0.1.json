@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/Turkish-Gemma-9b-v0.1",
+  "fetched_at": "2026-12-19T08:19:34.980397+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "Turkish-Gemma-9b-v0.1",
+  "swarms": [
+    {
+      "id": "6532e542-a3d9-4c77-bc6d-53c2fe7d323a",
+      "revision": "1bbe9f19a26a70dc4d0c709e1a816e6a9378a7f5",
+      "magnet": "",
+      "infohash": "f031684fa2b0a6e223342e6e8931a6472386da78",
+      "license": "gemma",
+      "reviewedAt": "2026-11-18T07:32:05.751Z",
+      "infohashV2": "9b74fca81456328558cf8877ca4768545048e193778dbf6648693dd1ef3c51f1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1bbe9f19a26a70dc4d0c709e1a816e6a9378a7f5",
+      "infohash": "f031684fa2b0a6e223342e6e8931a6472386da78",
+      "infohash_v2": "9b74fca81456328558cf8877ca4768545048e193778dbf6648693dd1ef3c51f1",
+      "license": "gemma",
+      "reviewed_at": "2026-11-18T07:32:05.751Z",
+      "magnet": "magnet:?xt=urn:btih:f031684fa2b0a6e223342e6e8931a6472386da78&dn=Turkish-Gemma-9b-v0.1"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f031684fa2b0a6e223342e6e8931a6472386da78&dn=Turkish-Gemma-9b-v0.1"
+  ],
+  "torrents": []
+}

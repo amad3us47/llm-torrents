@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YCF-AI/CyberTiel-Coder-35B-MLX",
+  "fetched_at": "2026-12-19T06:59:29.696346+00:00",
+  "owner": "YCF-AI",
+  "model": "CyberTiel-Coder-35B-MLX",
+  "swarms": [
+    {
+      "id": "5da5d098-75a8-4868-8512-4e11dfc0c0e8",
+      "revision": "c8c37e7fa2c8fd2353c0f3121f8f725e7077c4cb",
+      "magnet": "magnet:?xt=urn:btih:a382b230af6cfb539be614ce81314b2a99643f8f&xt=urn:btmh:12203c9ef20f23d78c0001657e8a12e5cf00c45c2a9cf21965bf3485665662b6f845&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FCyberTiel-Coder-35B-MLX%2Fc8c37e7fa2c8fd2353c0f3121f8f725e7077c4cb%2F",
+      "infohash": "a382b230af6cfb539be614ce81314b2a99643f8f",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T18:31:13.608Z",
+      "infohashV2": "3c9ef20f23d78c0001657e8a12e5cf00c45c2a9cf21965bf3485665662b6f845",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c8c37e7fa2c8fd2353c0f3121f8f725e7077c4cb",
+      "infohash": "a382b230af6cfb539be614ce81314b2a99643f8f",
+      "infohash_v2": "3c9ef20f23d78c0001657e8a12e5cf00c45c2a9cf21965bf3485665662b6f845",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T18:31:13.608Z",
+      "magnet": "magnet:?xt=urn:btih:a382b230af6cfb539be614ce81314b2a99643f8f&xt=urn:btmh:12203c9ef20f23d78c0001657e8a12e5cf00c45c2a9cf21965bf3485665662b6f845&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FCyberTiel-Coder-35B-MLX%2Fc8c37e7fa2c8fd2353c0f3121f8f725e7077c4cb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a382b230af6cfb539be614ce81314b2a99643f8f&xt=urn:btmh:12203c9ef20f23d78c0001657e8a12e5cf00c45c2a9cf21965bf3485665662b6f845&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FCyberTiel-Coder-35B-MLX%2Fc8c37e7fa2c8fd2353c0f3121f8f725e7077c4cb%2F"
+  ],
+  "torrents": []
+}

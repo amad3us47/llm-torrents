@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/Spark-X2.6-4B-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:12:13.577924+00:00",
+  "owner": "zelusmeetai",
+  "model": "Spark-X2.6-4B-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "d8ddffe8-b763-4e74-9300-080f1b99b8b7",
+      "revision": "86b158cf7f02a5979d3b7b051b58bf424dba9d39",
+      "magnet": "magnet:?xt=urn:btih:a88e52e1a63e72aa28c5d972a98d2fa1e09accb7&xt=urn:btmh:12201a46e01dc3deb363f38abe49d9948459038dcd71e5537afc97bc271852a16768&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FSpark-X2.6-4B-Q4_0-GGUF%2F86b158cf7f02a5979d3b7b051b58bf424dba9d39%2F",
+      "infohash": "a88e52e1a63e72aa28c5d972a98d2fa1e09accb7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T17:16:37.193Z",
+      "infohashV2": "1a46e01dc3deb363f38abe49d9948459038dcd71e5537afc97bc271852a16768",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "86b158cf7f02a5979d3b7b051b58bf424dba9d39",
+      "infohash": "a88e52e1a63e72aa28c5d972a98d2fa1e09accb7",
+      "infohash_v2": "1a46e01dc3deb363f38abe49d9948459038dcd71e5537afc97bc271852a16768",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T17:16:37.193Z",
+      "magnet": "magnet:?xt=urn:btih:a88e52e1a63e72aa28c5d972a98d2fa1e09accb7&xt=urn:btmh:12201a46e01dc3deb363f38abe49d9948459038dcd71e5537afc97bc271852a16768&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FSpark-X2.6-4B-Q4_0-GGUF%2F86b158cf7f02a5979d3b7b051b58bf424dba9d39%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a88e52e1a63e72aa28c5d972a98d2fa1e09accb7&xt=urn:btmh:12201a46e01dc3deb363f38abe49d9948459038dcd71e5537afc97bc271852a16768&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FSpark-X2.6-4B-Q4_0-GGUF%2F86b158cf7f02a5979d3b7b051b58bf424dba9d39%2F"
+  ],
+  "torrents": []
+}

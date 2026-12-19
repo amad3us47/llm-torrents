@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenkingsama/bekko-embedding-v1-a25m-w8-onnx",
+  "fetched_at": "2026-12-19T09:14:18.445058+00:00",
+  "owner": "zenkingsama",
+  "model": "bekko-embedding-v1-a25m-w8-onnx",
+  "swarms": [
+    {
+      "id": "ed391cca-8832-43f7-b022-3d2df8c51ddc",
+      "revision": "73fc944117aefddffc6e94dc1afc17789d1a2813",
+      "magnet": "magnet:?xt=urn:btih:b6ddb092f30f15d707eae0957c616a601804238b&xt=urn:btmh:122006f4ad89310993f63390d3f87b9ff6a371ffd58dc931f73f4f6e6c01d5d90807&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenkingsama%2Fbekko-embedding-v1-a25m-w8-onnx%2F73fc944117aefddffc6e94dc1afc17789d1a2813%2F",
+      "infohash": "b6ddb092f30f15d707eae0957c616a601804238b",
+      "license": "mit",
+      "reviewedAt": "2026-11-18T20:06:19.920Z",
+      "infohashV2": "06f4ad89310993f63390d3f87b9ff6a371ffd58dc931f73f4f6e6c01d5d90807",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "73fc944117aefddffc6e94dc1afc17789d1a2813",
+      "infohash": "b6ddb092f30f15d707eae0957c616a601804238b",
+      "infohash_v2": "06f4ad89310993f63390d3f87b9ff6a371ffd58dc931f73f4f6e6c01d5d90807",
+      "license": "mit",
+      "reviewed_at": "2026-11-18T20:06:19.920Z",
+      "magnet": "magnet:?xt=urn:btih:b6ddb092f30f15d707eae0957c616a601804238b&xt=urn:btmh:122006f4ad89310993f63390d3f87b9ff6a371ffd58dc931f73f4f6e6c01d5d90807&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenkingsama%2Fbekko-embedding-v1-a25m-w8-onnx%2F73fc944117aefddffc6e94dc1afc17789d1a2813%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b6ddb092f30f15d707eae0957c616a601804238b&xt=urn:btmh:122006f4ad89310993f63390d3f87b9ff6a371ffd58dc931f73f4f6e6c01d5d90807&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenkingsama%2Fbekko-embedding-v1-a25m-w8-onnx%2F73fc944117aefddffc6e94dc1afc17789d1a2813%2F"
+  ],
+  "torrents": []
+}

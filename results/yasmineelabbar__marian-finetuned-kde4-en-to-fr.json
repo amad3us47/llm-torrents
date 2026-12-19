@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasmineelabbar/marian-finetuned-kde4-en-to-fr",
+  "fetched_at": "2026-12-19T06:52:47.851807+00:00",
+  "owner": "yasmineelabbar",
+  "model": "marian-finetuned-kde4-en-to-fr",
+  "swarms": [
+    {
+      "id": "58db7282-d7f0-4ac2-8451-1c9b60706760",
+      "revision": "5f810c817760e447335c21fe2afe073b9d8d0fe4",
+      "magnet": "magnet:?xt=urn:btih:ba30b06750cea80490a8d9016f0757e34e5f9d9c&xt=urn:btmh:1220e098ec247bd8a62ed669faecf9f675e43becd051d443f45a69fcc4a2a7ea7df6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasmineelabbar%2Fmarian-finetuned-kde4-en-to-fr%2F5f810c817760e447335c21fe2afe073b9d8d0fe4%2F",
+      "infohash": "ba30b06750cea80490a8d9016f0757e34e5f9d9c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T02:43:21.420Z",
+      "infohashV2": "e098ec247bd8a62ed669faecf9f675e43becd051d443f45a69fcc4a2a7ea7df6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5f810c817760e447335c21fe2afe073b9d8d0fe4",
+      "infohash": "ba30b06750cea80490a8d9016f0757e34e5f9d9c",
+      "infohash_v2": "e098ec247bd8a62ed669faecf9f675e43becd051d443f45a69fcc4a2a7ea7df6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T02:43:21.420Z",
+      "magnet": "magnet:?xt=urn:btih:ba30b06750cea80490a8d9016f0757e34e5f9d9c&xt=urn:btmh:1220e098ec247bd8a62ed669faecf9f675e43becd051d443f45a69fcc4a2a7ea7df6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasmineelabbar%2Fmarian-finetuned-kde4-en-to-fr%2F5f810c817760e447335c21fe2afe073b9d8d0fe4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ba30b06750cea80490a8d9016f0757e34e5f9d9c&xt=urn:btmh:1220e098ec247bd8a62ed669faecf9f675e43becd051d443f45a69fcc4a2a7ea7df6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasmineelabbar%2Fmarian-finetuned-kde4-en-to-fr%2F5f810c817760e447335c21fe2afe073b9d8d0fe4%2F"
+  ],
+  "torrents": []
+}

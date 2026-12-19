@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yiyang-hou/whisper-tiny-british",
+  "fetched_at": "2026-12-19T07:24:02.960556+00:00",
+  "owner": "Yiyang-hou",
+  "model": "whisper-tiny-british",
+  "swarms": [
+    {
+      "id": "44cedad9-de87-4a4b-a057-ae83e75559a6",
+      "revision": "546fd23122c96ed89a24ff763a02739f00566939",
+      "magnet": "magnet:?xt=urn:btih:4b90899dd0585016c2ce974f119177eb2c694474&xt=urn:btmh:1220e29b4d00bc442b5a7d84996daf9cec71b95c2a94e1d542ddf04595a0e8034799&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-british%2F546fd23122c96ed89a24ff763a02739f00566939%2F",
+      "infohash": "4b90899dd0585016c2ce974f119177eb2c694474",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-03T17:31:52.600Z",
+      "infohashV2": "e29b4d00bc442b5a7d84996daf9cec71b95c2a94e1d542ddf04595a0e8034799",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "546fd23122c96ed89a24ff763a02739f00566939",
+      "infohash": "4b90899dd0585016c2ce974f119177eb2c694474",
+      "infohash_v2": "e29b4d00bc442b5a7d84996daf9cec71b95c2a94e1d542ddf04595a0e8034799",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-03T17:31:52.600Z",
+      "magnet": "magnet:?xt=urn:btih:4b90899dd0585016c2ce974f119177eb2c694474&xt=urn:btmh:1220e29b4d00bc442b5a7d84996daf9cec71b95c2a94e1d542ddf04595a0e8034799&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-british%2F546fd23122c96ed89a24ff763a02739f00566939%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4b90899dd0585016c2ce974f119177eb2c694474&xt=urn:btmh:1220e29b4d00bc442b5a7d84996daf9cec71b95c2a94e1d542ddf04595a0e8034799&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-british%2F546fd23122c96ed89a24ff763a02739f00566939%2F"
+  ],
+  "torrents": []
+}

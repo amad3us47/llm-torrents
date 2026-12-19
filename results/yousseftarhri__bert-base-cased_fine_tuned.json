@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yousseftarhri/bert-base-cased_fine_tuned",
+  "fetched_at": "2026-12-19T08:02:19.232711+00:00",
+  "owner": "yousseftarhri",
+  "model": "bert-base-cased_fine_tuned",
+  "swarms": [
+    {
+      "id": "c49debd3-9b03-4ec8-a673-f8ddea3fb998",
+      "revision": "c32f6db7ae5aaa64ad2aa409396efeaa08a51799",
+      "magnet": "magnet:?xt=urn:btih:979f050412c3c5eaa7052293a43fd42cd4e85105&xt=urn:btmh:122036108c142e1334fbfe39f7459c935fd95b65171a86249c1a27c85a0b63e22cea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyousseftarhri%2Fbert-base-cased_fine_tuned%2Fc32f6db7ae5aaa64ad2aa409396efeaa08a51799%2F",
+      "infohash": "979f050412c3c5eaa7052293a43fd42cd4e85105",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T18:19:51.924Z",
+      "infohashV2": "36108c142e1334fbfe39f7459c935fd95b65171a86249c1a27c85a0b63e22cea",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c32f6db7ae5aaa64ad2aa409396efeaa08a51799",
+      "infohash": "979f050412c3c5eaa7052293a43fd42cd4e85105",
+      "infohash_v2": "36108c142e1334fbfe39f7459c935fd95b65171a86249c1a27c85a0b63e22cea",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T18:19:51.924Z",
+      "magnet": "magnet:?xt=urn:btih:979f050412c3c5eaa7052293a43fd42cd4e85105&xt=urn:btmh:122036108c142e1334fbfe39f7459c935fd95b65171a86249c1a27c85a0b63e22cea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyousseftarhri%2Fbert-base-cased_fine_tuned%2Fc32f6db7ae5aaa64ad2aa409396efeaa08a51799%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:979f050412c3c5eaa7052293a43fd42cd4e85105&xt=urn:btmh:122036108c142e1334fbfe39f7459c935fd95b65171a86249c1a27c85a0b63e22cea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyousseftarhri%2Fbert-base-cased_fine_tuned%2Fc32f6db7ae5aaa64ad2aa409396efeaa08a51799%2F"
+  ],
+  "torrents": []
+}

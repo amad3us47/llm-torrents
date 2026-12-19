@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashshinde0080/regnet_y_400mf-mlxim-finetuned-chest_xray-pneumonia",
+  "fetched_at": "2026-12-19T06:51:30.633233+00:00",
+  "owner": "yashshinde0080",
+  "model": "regnet_y_400mf-mlxim-finetuned-chest_xray-pneumonia",
+  "swarms": [
+    {
+      "id": "8281e82e-d720-4a24-8a8e-d5ed6f497fa7",
+      "revision": "5d485972b050049bd50ca23d8328b84bd8a68c63",
+      "magnet": "magnet:?xt=urn:btih:f637cc4e28ad0d59dce04a3ecc9d74c1897fce4a&xt=urn:btmh:12200a9c6069f0dd22b7446607571c5e71d3c3296b94d4886412bbbdba0271cf1b31&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashshinde0080%2Fregnet_y_400mf-mlxim-finetuned-chest_xray-pneumonia%2F5d485972b050049bd50ca23d8328b84bd8a68c63%2F",
+      "infohash": "f637cc4e28ad0d59dce04a3ecc9d74c1897fce4a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-02T07:40:53.306Z",
+      "infohashV2": "0a9c6069f0dd22b7446607571c5e71d3c3296b94d4886412bbbdba0271cf1b31",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5d485972b050049bd50ca23d8328b84bd8a68c63",
+      "infohash": "f637cc4e28ad0d59dce04a3ecc9d74c1897fce4a",
+      "infohash_v2": "0a9c6069f0dd22b7446607571c5e71d3c3296b94d4886412bbbdba0271cf1b31",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-02T07:40:53.306Z",
+      "magnet": "magnet:?xt=urn:btih:f637cc4e28ad0d59dce04a3ecc9d74c1897fce4a&xt=urn:btmh:12200a9c6069f0dd22b7446607571c5e71d3c3296b94d4886412bbbdba0271cf1b31&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashshinde0080%2Fregnet_y_400mf-mlxim-finetuned-chest_xray-pneumonia%2F5d485972b050049bd50ca23d8328b84bd8a68c63%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f637cc4e28ad0d59dce04a3ecc9d74c1897fce4a&xt=urn:btmh:12200a9c6069f0dd22b7446607571c5e71d3c3296b94d4886412bbbdba0271cf1b31&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashshinde0080%2Fregnet_y_400mf-mlxim-finetuned-chest_xray-pneumonia%2F5d485972b050049bd50ca23d8328b84bd8a68c63%2F"
+  ],
+  "torrents": []
+}

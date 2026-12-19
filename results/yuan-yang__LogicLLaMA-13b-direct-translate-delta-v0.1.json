@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuan-yang/LogicLLaMA-13b-direct-translate-delta-v0.1",
+  "fetched_at": "2026-12-19T08:23:01.992670+00:00",
+  "owner": "yuan-yang",
+  "model": "LogicLLaMA-13b-direct-translate-delta-v0.1",
+  "swarms": [
+    {
+      "id": "65aceb85-f09e-4424-86ff-6245769e26db",
+      "revision": "995f08e2606621daea0471d812de1868749c7dd2",
+      "magnet": "magnet:?xt=urn:btih:0f3e68d9923b8a5de191dea92bde322b3f6104ab&xt=urn:btmh:1220892696a303c4d5bfa04757199e0276ab288cf1b70bcf64670b3188d0e04666e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan-yang%2FLogicLLaMA-13b-direct-translate-delta-v0.1%2F995f08e2606621daea0471d812de1868749c7dd2%2F",
+      "infohash": "0f3e68d9923b8a5de191dea92bde322b3f6104ab",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T18:01:17.262Z",
+      "infohashV2": "892696a303c4d5bfa04757199e0276ab288cf1b70bcf64670b3188d0e04666e3",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "995f08e2606621daea0471d812de1868749c7dd2",
+      "infohash": "0f3e68d9923b8a5de191dea92bde322b3f6104ab",
+      "infohash_v2": "892696a303c4d5bfa04757199e0276ab288cf1b70bcf64670b3188d0e04666e3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T18:01:17.262Z",
+      "magnet": "magnet:?xt=urn:btih:0f3e68d9923b8a5de191dea92bde322b3f6104ab&xt=urn:btmh:1220892696a303c4d5bfa04757199e0276ab288cf1b70bcf64670b3188d0e04666e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan-yang%2FLogicLLaMA-13b-direct-translate-delta-v0.1%2F995f08e2606621daea0471d812de1868749c7dd2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0f3e68d9923b8a5de191dea92bde322b3f6104ab&xt=urn:btmh:1220892696a303c4d5bfa04757199e0276ab288cf1b70bcf64670b3188d0e04666e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan-yang%2FLogicLLaMA-13b-direct-translate-delta-v0.1%2F995f08e2606621daea0471d812de1868749c7dd2%2F"
+  ],
+  "torrents": []
+}

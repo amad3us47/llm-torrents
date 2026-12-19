@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuan20242/whisper-tiny-cpu-int8",
+  "fetched_at": "2026-12-19T08:20:36.897041+00:00",
+  "owner": "Yuan20242",
+  "model": "whisper-tiny-cpu-int8",
+  "swarms": [
+    {
+      "id": "3423f3a7-1138-4aa3-9312-80d01b8d1fe3",
+      "revision": "1636b5188046500960dfe5aa756d1bf68c59bfe6",
+      "magnet": "magnet:?xt=urn:btih:6cc6891b174af665c5386d581d049d006d7fab84&xt=urn:btmh:1220a1fb18a152bb702ed6ff1c8c5dcc050769044c228c719c7ebf64ebe8d2294f29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuan20242%2Fwhisper-tiny-cpu-int8%2F1636b5188046500960dfe5aa756d1bf68c59bfe6%2F",
+      "infohash": "6cc6891b174af665c5386d581d049d006d7fab84",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T00:15:36.278Z",
+      "infohashV2": "a1fb18a152bb702ed6ff1c8c5dcc050769044c228c719c7ebf64ebe8d2294f29",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1636b5188046500960dfe5aa756d1bf68c59bfe6",
+      "infohash": "6cc6891b174af665c5386d581d049d006d7fab84",
+      "infohash_v2": "a1fb18a152bb702ed6ff1c8c5dcc050769044c228c719c7ebf64ebe8d2294f29",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T00:15:36.278Z",
+      "magnet": "magnet:?xt=urn:btih:6cc6891b174af665c5386d581d049d006d7fab84&xt=urn:btmh:1220a1fb18a152bb702ed6ff1c8c5dcc050769044c228c719c7ebf64ebe8d2294f29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuan20242%2Fwhisper-tiny-cpu-int8%2F1636b5188046500960dfe5aa756d1bf68c59bfe6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6cc6891b174af665c5386d581d049d006d7fab84&xt=urn:btmh:1220a1fb18a152bb702ed6ff1c8c5dcc050769044c228c719c7ebf64ebe8d2294f29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuan20242%2Fwhisper-tiny-cpu-int8%2F1636b5188046500960dfe5aa756d1bf68c59bfe6%2F"
+  ],
+  "torrents": []
+}

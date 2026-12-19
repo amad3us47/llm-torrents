@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/phi4-nvidia-coder-Q6_K-GGUF",
+  "fetched_at": "2026-12-19T07:27:59.745140+00:00",
+  "owner": "ykarout",
+  "model": "phi4-nvidia-coder-Q6_K-GGUF",
+  "swarms": [
+    {
+      "id": "5f00fdae-fbcc-4858-9c8a-f091c115f854",
+      "revision": "4a3ef40b2b76835ded265d37337ac829d2a684b0",
+      "magnet": "magnet:?xt=urn:btih:3b6ea1f641919d096605434f5c11360c08bd1e29&xt=urn:btmh:1220c32f55207612a8393f679dbc658e9ed2cb57224f0647adbbc20c5b884a257c6c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi4-nvidia-coder-Q6_K-GGUF%2F4a3ef40b2b76835ded265d37337ac829d2a684b0%2F",
+      "infohash": "3b6ea1f641919d096605434f5c11360c08bd1e29",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:04:07.181Z",
+      "infohashV2": "c32f55207612a8393f679dbc658e9ed2cb57224f0647adbbc20c5b884a257c6c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4a3ef40b2b76835ded265d37337ac829d2a684b0",
+      "infohash": "3b6ea1f641919d096605434f5c11360c08bd1e29",
+      "infohash_v2": "c32f55207612a8393f679dbc658e9ed2cb57224f0647adbbc20c5b884a257c6c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:04:07.181Z",
+      "magnet": "magnet:?xt=urn:btih:3b6ea1f641919d096605434f5c11360c08bd1e29&xt=urn:btmh:1220c32f55207612a8393f679dbc658e9ed2cb57224f0647adbbc20c5b884a257c6c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi4-nvidia-coder-Q6_K-GGUF%2F4a3ef40b2b76835ded265d37337ac829d2a684b0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3b6ea1f641919d096605434f5c11360c08bd1e29&xt=urn:btmh:1220c32f55207612a8393f679dbc658e9ed2cb57224f0647adbbc20c5b884a257c6c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi4-nvidia-coder-Q6_K-GGUF%2F4a3ef40b2b76835ded265d37337ac829d2a684b0%2F"
+  ],
+  "torrents": []
+}

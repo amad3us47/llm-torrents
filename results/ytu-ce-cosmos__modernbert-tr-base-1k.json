@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/modernbert-tr-base-1k",
+  "fetched_at": "2026-12-19T08:19:02.645128+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "modernbert-tr-base-1k",
+  "swarms": [
+    {
+      "id": "aa3aed91-f298-499d-8c44-7227f289aa42",
+      "revision": "c2e35f553101cce5b03fbb318ef8728473fd34dd",
+      "magnet": "magnet:?xt=urn:btih:fcc5b24d436ff0fe5b36ac1af6c2684ef9e03aa6&xt=urn:btmh:12202683de57bcbded5a9e5e578534d5ee8455cf7031156f39e8388ddca20910caa6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-base-1k%2Fc2e35f553101cce5b03fbb318ef8728473fd34dd%2F",
+      "infohash": "fcc5b24d436ff0fe5b36ac1af6c2684ef9e03aa6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-17T11:59:06.508Z",
+      "infohashV2": "2683de57bcbded5a9e5e578534d5ee8455cf7031156f39e8388ddca20910caa6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c2e35f553101cce5b03fbb318ef8728473fd34dd",
+      "infohash": "fcc5b24d436ff0fe5b36ac1af6c2684ef9e03aa6",
+      "infohash_v2": "2683de57bcbded5a9e5e578534d5ee8455cf7031156f39e8388ddca20910caa6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-17T11:59:06.508Z",
+      "magnet": "magnet:?xt=urn:btih:fcc5b24d436ff0fe5b36ac1af6c2684ef9e03aa6&xt=urn:btmh:12202683de57bcbded5a9e5e578534d5ee8455cf7031156f39e8388ddca20910caa6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-base-1k%2Fc2e35f553101cce5b03fbb318ef8728473fd34dd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fcc5b24d436ff0fe5b36ac1af6c2684ef9e03aa6&xt=urn:btmh:12202683de57bcbded5a9e5e578534d5ee8455cf7031156f39e8388ddca20910caa6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-base-1k%2Fc2e35f553101cce5b03fbb318ef8728473fd34dd%2F"
+  ],
+  "torrents": []
+}

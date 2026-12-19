@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanziang/InternVideo3-8B-Instruct",
+  "fetched_at": "2026-12-19T06:48:33.301512+00:00",
+  "owner": "yanziang",
+  "model": "InternVideo3-8B-Instruct",
+  "swarms": [
+    {
+      "id": "4e168f0c-f5fe-4bea-bbf7-de918d2c8c86",
+      "revision": "c4602918b65225650d152db2850fe34e01d21fcd",
+      "magnet": "magnet:?xt=urn:btih:3e84792430ce91fa599e682e0516e0afdaa93f7d&xt=urn:btmh:12201404efe924c0541667ef37728a1c1847cbfed4357df235721ecbf4ff304f9734&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanziang%2FInternVideo3-8B-Instruct%2Fc4602918b65225650d152db2850fe34e01d21fcd%2F",
+      "infohash": "3e84792430ce91fa599e682e0516e0afdaa93f7d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T01:47:49.155Z",
+      "infohashV2": "1404efe924c0541667ef37728a1c1847cbfed4357df235721ecbf4ff304f9734",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c4602918b65225650d152db2850fe34e01d21fcd",
+      "infohash": "3e84792430ce91fa599e682e0516e0afdaa93f7d",
+      "infohash_v2": "1404efe924c0541667ef37728a1c1847cbfed4357df235721ecbf4ff304f9734",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T01:47:49.155Z",
+      "magnet": "magnet:?xt=urn:btih:3e84792430ce91fa599e682e0516e0afdaa93f7d&xt=urn:btmh:12201404efe924c0541667ef37728a1c1847cbfed4357df235721ecbf4ff304f9734&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanziang%2FInternVideo3-8B-Instruct%2Fc4602918b65225650d152db2850fe34e01d21fcd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3e84792430ce91fa599e682e0516e0afdaa93f7d&xt=urn:btmh:12201404efe924c0541667ef37728a1c1847cbfed4357df235721ecbf4ff304f9734&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanziang%2FInternVideo3-8B-Instruct%2Fc4602918b65225650d152db2850fe34e01d21fcd%2F"
+  ],
+  "torrents": []
+}

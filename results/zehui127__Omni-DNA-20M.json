@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zehui127/Omni-DNA-20M",
+  "fetched_at": "2026-12-19T09:08:24.722220+00:00",
+  "owner": "zehui127",
+  "model": "Omni-DNA-20M",
+  "swarms": [
+    {
+      "id": "bb5cda13-fa83-416d-acb5-1e299fcd9afc",
+      "revision": "3b64e6a5ed6c8f72bad76823ce728b3045243026",
+      "magnet": "magnet:?xt=urn:btih:25dcbb673eb2928cf6f955664f55566302e0c8ff&xt=urn:btmh:122027cd6a1d59fb7bf0f459d021bf13d7c34758e0142ce1061a5e3c57b4a277a96d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehui127%2FOmni-DNA-20M%2F3b64e6a5ed6c8f72bad76823ce728b3045243026%2F",
+      "infohash": "25dcbb673eb2928cf6f955664f55566302e0c8ff",
+      "license": "mit",
+      "reviewedAt": "2026-11-26T00:25:03.175Z",
+      "infohashV2": "27cd6a1d59fb7bf0f459d021bf13d7c34758e0142ce1061a5e3c57b4a277a96d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3b64e6a5ed6c8f72bad76823ce728b3045243026",
+      "infohash": "25dcbb673eb2928cf6f955664f55566302e0c8ff",
+      "infohash_v2": "27cd6a1d59fb7bf0f459d021bf13d7c34758e0142ce1061a5e3c57b4a277a96d",
+      "license": "mit",
+      "reviewed_at": "2026-11-26T00:25:03.175Z",
+      "magnet": "magnet:?xt=urn:btih:25dcbb673eb2928cf6f955664f55566302e0c8ff&xt=urn:btmh:122027cd6a1d59fb7bf0f459d021bf13d7c34758e0142ce1061a5e3c57b4a277a96d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehui127%2FOmni-DNA-20M%2F3b64e6a5ed6c8f72bad76823ce728b3045243026%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:25dcbb673eb2928cf6f955664f55566302e0c8ff&xt=urn:btmh:122027cd6a1d59fb7bf0f459d021bf13d7c34758e0142ce1061a5e3c57b4a277a96d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehui127%2FOmni-DNA-20M%2F3b64e6a5ed6c8f72bad76823ce728b3045243026%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yoorick/chat-words-model",
+  "fetched_at": "2026-12-19T07:42:17.340991+00:00",
+  "owner": "Yoorick",
+  "model": "chat-words-model",
+  "swarms": [
+    {
+      "id": "b0261bdb-0813-45f2-be8f-9553e1555fe5",
+      "revision": "6e2f26d5656195673f41f7ba562c03390a217e7d",
+      "magnet": "magnet:?xt=urn:btih:940fab9870ef68b09c73f622013503f4687e757d&xt=urn:btmh:12203cf1eadb60b01d2fbe5d2d4012d1276a85ed1c96ce828c6d31ed15fa77671e5e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoorick%2Fchat-words-model%2F6e2f26d5656195673f41f7ba562c03390a217e7d%2F",
+      "infohash": "940fab9870ef68b09c73f622013503f4687e757d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T18:50:41.513Z",
+      "infohashV2": "3cf1eadb60b01d2fbe5d2d4012d1276a85ed1c96ce828c6d31ed15fa77671e5e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6e2f26d5656195673f41f7ba562c03390a217e7d",
+      "infohash": "940fab9870ef68b09c73f622013503f4687e757d",
+      "infohash_v2": "3cf1eadb60b01d2fbe5d2d4012d1276a85ed1c96ce828c6d31ed15fa77671e5e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T18:50:41.513Z",
+      "magnet": "magnet:?xt=urn:btih:940fab9870ef68b09c73f622013503f4687e757d&xt=urn:btmh:12203cf1eadb60b01d2fbe5d2d4012d1276a85ed1c96ce828c6d31ed15fa77671e5e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoorick%2Fchat-words-model%2F6e2f26d5656195673f41f7ba562c03390a217e7d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:940fab9870ef68b09c73f622013503f4687e757d&xt=urn:btmh:12203cf1eadb60b01d2fbe5d2d4012d1276a85ed1c96ce828c6d31ed15fa77671e5e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoorick%2Fchat-words-model%2F6e2f26d5656195673f41f7ba562c03390a217e7d%2F"
+  ],
+  "torrents": []
+}

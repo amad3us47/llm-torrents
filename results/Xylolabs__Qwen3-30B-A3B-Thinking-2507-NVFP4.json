@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-30B-A3B-Thinking-2507-NVFP4",
+  "fetched_at": "2026-12-19T06:08:01.627143+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-30B-A3B-Thinking-2507-NVFP4",
+  "swarms": [
+    {
+      "id": "5fff1993-e20b-4947-a08e-8896f04daa7a",
+      "revision": "9027cb7bb0e83897a7e0e01a424e728898022976",
+      "magnet": "magnet:?xt=urn:btih:00b1f79ef85d36bf4ef88ec6ea7ee48bb33cc2ea&xt=urn:btmh:1220fdccb6a2be9cfd3a39bb9da70b2dc63d36499e90708d5f8414c3dd74df4819db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-30B-A3B-Thinking-2507-NVFP4%2F9027cb7bb0e83897a7e0e01a424e728898022976%2F",
+      "infohash": "00b1f79ef85d36bf4ef88ec6ea7ee48bb33cc2ea",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T23:45:12.154Z",
+      "infohashV2": "fdccb6a2be9cfd3a39bb9da70b2dc63d36499e90708d5f8414c3dd74df4819db",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9027cb7bb0e83897a7e0e01a424e728898022976",
+      "infohash": "00b1f79ef85d36bf4ef88ec6ea7ee48bb33cc2ea",
+      "infohash_v2": "fdccb6a2be9cfd3a39bb9da70b2dc63d36499e90708d5f8414c3dd74df4819db",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T23:45:12.154Z",
+      "magnet": "magnet:?xt=urn:btih:00b1f79ef85d36bf4ef88ec6ea7ee48bb33cc2ea&xt=urn:btmh:1220fdccb6a2be9cfd3a39bb9da70b2dc63d36499e90708d5f8414c3dd74df4819db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-30B-A3B-Thinking-2507-NVFP4%2F9027cb7bb0e83897a7e0e01a424e728898022976%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:00b1f79ef85d36bf4ef88ec6ea7ee48bb33cc2ea&xt=urn:btmh:1220fdccb6a2be9cfd3a39bb9da70b2dc63d36499e90708d5f8414c3dd74df4819db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-30B-A3B-Thinking-2507-NVFP4%2F9027cb7bb0e83897a7e0e01a424e728898022976%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yassinsiouda/minimind-fr-router",
+  "fetched_at": "2026-12-19T06:54:57.626102+00:00",
+  "owner": "yassinsiouda",
+  "model": "minimind-fr-router",
+  "swarms": [
+    {
+      "id": "ce5613a0-9f77-40e2-a483-4fa11b8cfd52",
+      "revision": "1d19959d24905fae706bb77df33cc793e8dc6dc1",
+      "magnet": "magnet:?xt=urn:btih:89cb9475f1023cb1c8dbbf434c2db3bf08fd8a00&xt=urn:btmh:12201830abe901c435ceb8298d1b44fff630fa160003b3e0bdf0227fd0777c64decb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyassinsiouda%2Fminimind-fr-router%2F1d19959d24905fae706bb77df33cc793e8dc6dc1%2F",
+      "infohash": "89cb9475f1023cb1c8dbbf434c2db3bf08fd8a00",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T02:48:15.471Z",
+      "infohashV2": "1830abe901c435ceb8298d1b44fff630fa160003b3e0bdf0227fd0777c64decb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1d19959d24905fae706bb77df33cc793e8dc6dc1",
+      "infohash": "89cb9475f1023cb1c8dbbf434c2db3bf08fd8a00",
+      "infohash_v2": "1830abe901c435ceb8298d1b44fff630fa160003b3e0bdf0227fd0777c64decb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T02:48:15.471Z",
+      "magnet": "magnet:?xt=urn:btih:89cb9475f1023cb1c8dbbf434c2db3bf08fd8a00&xt=urn:btmh:12201830abe901c435ceb8298d1b44fff630fa160003b3e0bdf0227fd0777c64decb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyassinsiouda%2Fminimind-fr-router%2F1d19959d24905fae706bb77df33cc793e8dc6dc1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:89cb9475f1023cb1c8dbbf434c2db3bf08fd8a00&xt=urn:btmh:12201830abe901c435ceb8298d1b44fff630fa160003b3e0bdf0227fd0777c64decb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyassinsiouda%2Fminimind-fr-router%2F1d19959d24905fae706bb77df33cc793e8dc6dc1%2F"
+  ],
+  "torrents": []
+}

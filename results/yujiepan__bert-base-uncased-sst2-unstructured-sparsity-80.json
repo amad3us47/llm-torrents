@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yujiepan/bert-base-uncased-sst2-unstructured-sparsity-80",
+  "fetched_at": "2026-12-19T08:30:01.899141+00:00",
+  "owner": "yujiepan",
+  "model": "bert-base-uncased-sst2-unstructured-sparsity-80",
+  "swarms": [
+    {
+      "id": "70337e37-14cf-4d54-9a21-fd692644b9be",
+      "revision": "f702c2d6cea93dd72ed78632ba02d41042ea7c90",
+      "magnet": "magnet:?xt=urn:btih:57077979c74e258b8d2105b1622bc05112e235da&xt=urn:btmh:12202a41087fb933f390cc6ab8113df793f8e5d7ab9c88879c92d87efe5e6bd170e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Fbert-base-uncased-sst2-unstructured-sparsity-80%2Ff702c2d6cea93dd72ed78632ba02d41042ea7c90%2F",
+      "infohash": "57077979c74e258b8d2105b1622bc05112e235da",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T01:11:46.206Z",
+      "infohashV2": "2a41087fb933f390cc6ab8113df793f8e5d7ab9c88879c92d87efe5e6bd170e9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f702c2d6cea93dd72ed78632ba02d41042ea7c90",
+      "infohash": "57077979c74e258b8d2105b1622bc05112e235da",
+      "infohash_v2": "2a41087fb933f390cc6ab8113df793f8e5d7ab9c88879c92d87efe5e6bd170e9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T01:11:46.206Z",
+      "magnet": "magnet:?xt=urn:btih:57077979c74e258b8d2105b1622bc05112e235da&xt=urn:btmh:12202a41087fb933f390cc6ab8113df793f8e5d7ab9c88879c92d87efe5e6bd170e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Fbert-base-uncased-sst2-unstructured-sparsity-80%2Ff702c2d6cea93dd72ed78632ba02d41042ea7c90%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:57077979c74e258b8d2105b1622bc05112e235da&xt=urn:btmh:12202a41087fb933f390cc6ab8113df793f8e5d7ab9c88879c92d87efe5e6bd170e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Fbert-base-uncased-sst2-unstructured-sparsity-80%2Ff702c2d6cea93dd72ed78632ba02d41042ea7c90%2F"
+  ],
+  "torrents": []
+}

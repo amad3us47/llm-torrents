@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuiseki/qwen2.5-coder-0.5b-trident-deep-v4.2-gguf",
+  "fetched_at": "2026-12-19T08:29:32.477338+00:00",
+  "owner": "yuiseki",
+  "model": "qwen2.5-coder-0.5b-trident-deep-v4.2-gguf",
+  "swarms": [
+    {
+      "id": "7cf78e7e-383b-4fd0-a59b-e6b785182fe1",
+      "revision": "7de8c67e3bacc96c8225596f87eb29d2f46a3001",
+      "magnet": "magnet:?xt=urn:btih:409c43e6d74941da6e47da67074a027934c3b39d&xt=urn:btmh:1220399f15622dc4f76e936fe1e44be91a758576c27fd1548fb59d2663b538874574&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Fqwen2.5-coder-0.5b-trident-deep-v4.2-gguf%2F7de8c67e3bacc96c8225596f87eb29d2f46a3001%2F",
+      "infohash": "409c43e6d74941da6e47da67074a027934c3b39d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T21:49:11.778Z",
+      "infohashV2": "399f15622dc4f76e936fe1e44be91a758576c27fd1548fb59d2663b538874574",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7de8c67e3bacc96c8225596f87eb29d2f46a3001",
+      "infohash": "409c43e6d74941da6e47da67074a027934c3b39d",
+      "infohash_v2": "399f15622dc4f76e936fe1e44be91a758576c27fd1548fb59d2663b538874574",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T21:49:11.778Z",
+      "magnet": "magnet:?xt=urn:btih:409c43e6d74941da6e47da67074a027934c3b39d&xt=urn:btmh:1220399f15622dc4f76e936fe1e44be91a758576c27fd1548fb59d2663b538874574&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Fqwen2.5-coder-0.5b-trident-deep-v4.2-gguf%2F7de8c67e3bacc96c8225596f87eb29d2f46a3001%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:409c43e6d74941da6e47da67074a027934c3b39d&xt=urn:btmh:1220399f15622dc4f76e936fe1e44be91a758576c27fd1548fb59d2663b538874574&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Fqwen2.5-coder-0.5b-trident-deep-v4.2-gguf%2F7de8c67e3bacc96c8225596f87eb29d2f46a3001%2F"
+  ],
+  "torrents": []
+}

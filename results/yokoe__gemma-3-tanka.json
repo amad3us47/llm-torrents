@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yokoe/gemma-3-tanka",
+  "fetched_at": "2026-12-19T07:37:44.335845+00:00",
+  "owner": "yokoe",
+  "model": "gemma-3-tanka",
+  "swarms": [
+    {
+      "id": "3cbde74d-1320-495f-bba2-2c067874764d",
+      "revision": "b3dcdaf463837ac4bc13f46fecf830e1ee61717b",
+      "magnet": "magnet:?xt=urn:btih:217c70665676c960ce0877673cf4d68e57dd791a&xt=urn:btmh:1220ca76aa72facc900f14ca2b5867aecdcc750241fc9ee377ef31cf602415a42150&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Fgemma-3-tanka%2Fb3dcdaf463837ac4bc13f46fecf830e1ee61717b%2F",
+      "infohash": "217c70665676c960ce0877673cf4d68e57dd791a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:09:35.188Z",
+      "infohashV2": "ca76aa72facc900f14ca2b5867aecdcc750241fc9ee377ef31cf602415a42150",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b3dcdaf463837ac4bc13f46fecf830e1ee61717b",
+      "infohash": "217c70665676c960ce0877673cf4d68e57dd791a",
+      "infohash_v2": "ca76aa72facc900f14ca2b5867aecdcc750241fc9ee377ef31cf602415a42150",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:09:35.188Z",
+      "magnet": "magnet:?xt=urn:btih:217c70665676c960ce0877673cf4d68e57dd791a&xt=urn:btmh:1220ca76aa72facc900f14ca2b5867aecdcc750241fc9ee377ef31cf602415a42150&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Fgemma-3-tanka%2Fb3dcdaf463837ac4bc13f46fecf830e1ee61717b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:217c70665676c960ce0877673cf4d68e57dd791a&xt=urn:btmh:1220ca76aa72facc900f14ca2b5867aecdcc750241fc9ee377ef31cf602415a42150&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Fgemma-3-tanka%2Fb3dcdaf463837ac4bc13f46fecf830e1ee61717b%2F"
+  ],
+  "torrents": []
+}

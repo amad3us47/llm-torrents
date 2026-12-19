@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/Qwen3.5-9b-Opus-Openclaw-Distilled-Lora",
+  "fetched_at": "2026-12-19T07:28:16.312022+00:00",
+  "owner": "ykarout",
+  "model": "Qwen3.5-9b-Opus-Openclaw-Distilled-Lora",
+  "swarms": [
+    {
+      "id": "a13a18fc-03fd-47bc-af33-838d5b1ad804",
+      "revision": "cc69089edce45b2afa3728907d7d60f831e63657",
+      "magnet": "magnet:?xt=urn:btih:d18a7903a4bdbe4007a028d2c0dcd10f84df9bdd&xt=urn:btmh:12202db9eb17051ebd9b9e1bbf1d5a5926d4992e75eff7ed8f6d357791b35c41298e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FQwen3.5-9b-Opus-Openclaw-Distilled-Lora%2Fcc69089edce45b2afa3728907d7d60f831e63657%2F",
+      "infohash": "d18a7903a4bdbe4007a028d2c0dcd10f84df9bdd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:59:33.725Z",
+      "infohashV2": "2db9eb17051ebd9b9e1bbf1d5a5926d4992e75eff7ed8f6d357791b35c41298e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cc69089edce45b2afa3728907d7d60f831e63657",
+      "infohash": "d18a7903a4bdbe4007a028d2c0dcd10f84df9bdd",
+      "infohash_v2": "2db9eb17051ebd9b9e1bbf1d5a5926d4992e75eff7ed8f6d357791b35c41298e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:59:33.725Z",
+      "magnet": "magnet:?xt=urn:btih:d18a7903a4bdbe4007a028d2c0dcd10f84df9bdd&xt=urn:btmh:12202db9eb17051ebd9b9e1bbf1d5a5926d4992e75eff7ed8f6d357791b35c41298e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FQwen3.5-9b-Opus-Openclaw-Distilled-Lora%2Fcc69089edce45b2afa3728907d7d60f831e63657%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d18a7903a4bdbe4007a028d2c0dcd10f84df9bdd&xt=urn:btmh:12202db9eb17051ebd9b9e1bbf1d5a5926d4992e75eff7ed8f6d357791b35c41298e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FQwen3.5-9b-Opus-Openclaw-Distilled-Lora%2Fcc69089edce45b2afa3728907d7d60f831e63657%2F"
+  ],
+  "torrents": []
+}

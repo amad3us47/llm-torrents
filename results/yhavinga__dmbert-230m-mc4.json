@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhavinga/dmbert-230m-mc4",
+  "fetched_at": "2026-12-19T07:13:02.945861+00:00",
+  "owner": "yhavinga",
+  "model": "dmbert-230m-mc4",
+  "swarms": [
+    {
+      "id": "322358d0-c428-47ad-9ffa-47a2596a3870",
+      "revision": "492349dcbbf776e61e534e523941286f861f0748",
+      "magnet": "magnet:?xt=urn:btih:786ef45c2eb680bad775aadec774604e091f480e&xt=urn:btmh:12206d0f3bb21a12557523286060a4fd4459f8e787ed0767dcf12a478cb1dc13cf2f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Fdmbert-230m-mc4%2F492349dcbbf776e61e534e523941286f861f0748%2F",
+      "infohash": "786ef45c2eb680bad775aadec774604e091f480e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T17:57:04.528Z",
+      "infohashV2": "6d0f3bb21a12557523286060a4fd4459f8e787ed0767dcf12a478cb1dc13cf2f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "492349dcbbf776e61e534e523941286f861f0748",
+      "infohash": "786ef45c2eb680bad775aadec774604e091f480e",
+      "infohash_v2": "6d0f3bb21a12557523286060a4fd4459f8e787ed0767dcf12a478cb1dc13cf2f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T17:57:04.528Z",
+      "magnet": "magnet:?xt=urn:btih:786ef45c2eb680bad775aadec774604e091f480e&xt=urn:btmh:12206d0f3bb21a12557523286060a4fd4459f8e787ed0767dcf12a478cb1dc13cf2f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Fdmbert-230m-mc4%2F492349dcbbf776e61e534e523941286f861f0748%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:786ef45c2eb680bad775aadec774604e091f480e&xt=urn:btmh:12206d0f3bb21a12557523286060a4fd4459f8e787ed0767dcf12a478cb1dc13cf2f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Fdmbert-230m-mc4%2F492349dcbbf776e61e534e523941286f861f0748%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ynie/roberta-large-snli_mnli_fever_anli_R1_R2_R3-nli",
+  "fetched_at": "2026-12-19T07:33:38.642591+00:00",
+  "owner": "ynie",
+  "model": "roberta-large-snli_mnli_fever_anli_R1_R2_R3-nli",
+  "swarms": [
+    {
+      "id": "33fad0de-9380-452f-bf58-613d67406908",
+      "revision": "5b605abab9b75bc87ab66cfc049ef58d9d64b8ed",
+      "magnet": "magnet:?xt=urn:btih:41f858c997e8d09e3852959d5a5d0b5284876dd0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynie%2Froberta-large-snli_mnli_fever_anli_R1_R2_R3-nli%2F5b605abab9b75bc87ab66cfc049ef58d9d64b8ed%2F",
+      "infohash": "41f858c997e8d09e3852959d5a5d0b5284876dd0",
+      "license": "mit",
+      "reviewedAt": "2026-10-20T02:45:22.180Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5b605abab9b75bc87ab66cfc049ef58d9d64b8ed",
+      "infohash": "41f858c997e8d09e3852959d5a5d0b5284876dd0",
+      "infohash_v2": null,
+      "license": "mit",
+      "reviewed_at": "2026-10-20T02:45:22.180Z",
+      "magnet": "magnet:?xt=urn:btih:41f858c997e8d09e3852959d5a5d0b5284876dd0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynie%2Froberta-large-snli_mnli_fever_anli_R1_R2_R3-nli%2F5b605abab9b75bc87ab66cfc049ef58d9d64b8ed%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:41f858c997e8d09e3852959d5a5d0b5284876dd0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynie%2Froberta-large-snli_mnli_fever_anli_R1_R2_R3-nli%2F5b605abab9b75bc87ab66cfc049ef58d9d64b8ed%2F"
+  ],
+  "torrents": []
+}

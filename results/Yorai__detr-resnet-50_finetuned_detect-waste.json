@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yorai/detr-resnet-50_finetuned_detect-waste",
+  "fetched_at": "2026-12-19T07:43:08.991207+00:00",
+  "owner": "Yorai",
+  "model": "detr-resnet-50_finetuned_detect-waste",
+  "swarms": [
+    {
+      "id": "bed75e70-b740-4f58-be46-a8e99b060858",
+      "revision": "12c9760517571e60d5372d013021a509f555e6cc",
+      "magnet": "magnet:?xt=urn:btih:de04de1573592d6c582147cb46aac6affad3f429&xt=urn:btmh:1220fc30475cfc22b6eac8ff3620545338c594dcf18b689484a7d23a812ffb0f5c02&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorai%2Fdetr-resnet-50_finetuned_detect-waste%2F12c9760517571e60d5372d013021a509f555e6cc%2F",
+      "infohash": "de04de1573592d6c582147cb46aac6affad3f429",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T07:41:16.016Z",
+      "infohashV2": "fc30475cfc22b6eac8ff3620545338c594dcf18b689484a7d23a812ffb0f5c02",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "12c9760517571e60d5372d013021a509f555e6cc",
+      "infohash": "de04de1573592d6c582147cb46aac6affad3f429",
+      "infohash_v2": "fc30475cfc22b6eac8ff3620545338c594dcf18b689484a7d23a812ffb0f5c02",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T07:41:16.016Z",
+      "magnet": "magnet:?xt=urn:btih:de04de1573592d6c582147cb46aac6affad3f429&xt=urn:btmh:1220fc30475cfc22b6eac8ff3620545338c594dcf18b689484a7d23a812ffb0f5c02&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorai%2Fdetr-resnet-50_finetuned_detect-waste%2F12c9760517571e60d5372d013021a509f555e6cc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:de04de1573592d6c582147cb46aac6affad3f429&xt=urn:btmh:1220fc30475cfc22b6eac8ff3620545338c594dcf18b689484a7d23a812ffb0f5c02&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorai%2Fdetr-resnet-50_finetuned_detect-waste%2F12c9760517571e60d5372d013021a509f555e6cc%2F"
+  ],
+  "torrents": []
+}

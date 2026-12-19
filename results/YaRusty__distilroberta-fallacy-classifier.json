@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YaRusty/distilroberta-fallacy-classifier",
+  "fetched_at": "2026-12-19T06:49:52.455005+00:00",
+  "owner": "YaRusty",
+  "model": "distilroberta-fallacy-classifier",
+  "swarms": [
+    {
+      "id": "51b75fcd-69db-4245-9913-b9b3f20f68d7",
+      "revision": "fdbacc3b7048618318f1152d30e949088801d856",
+      "magnet": "magnet:?xt=urn:btih:91e5c6831d51d2fa16e4eb04f70a6b976900062c&xt=urn:btmh:12204f927095b30b6b4e84a3c4eb8a8d410982810e6769e914b570736ca9ec3e27a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaRusty%2Fdistilroberta-fallacy-classifier%2Ffdbacc3b7048618318f1152d30e949088801d856%2F",
+      "infohash": "91e5c6831d51d2fa16e4eb04f70a6b976900062c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T13:33:01.476Z",
+      "infohashV2": "4f927095b30b6b4e84a3c4eb8a8d410982810e6769e914b570736ca9ec3e27a8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fdbacc3b7048618318f1152d30e949088801d856",
+      "infohash": "91e5c6831d51d2fa16e4eb04f70a6b976900062c",
+      "infohash_v2": "4f927095b30b6b4e84a3c4eb8a8d410982810e6769e914b570736ca9ec3e27a8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T13:33:01.476Z",
+      "magnet": "magnet:?xt=urn:btih:91e5c6831d51d2fa16e4eb04f70a6b976900062c&xt=urn:btmh:12204f927095b30b6b4e84a3c4eb8a8d410982810e6769e914b570736ca9ec3e27a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaRusty%2Fdistilroberta-fallacy-classifier%2Ffdbacc3b7048618318f1152d30e949088801d856%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:91e5c6831d51d2fa16e4eb04f70a6b976900062c&xt=urn:btmh:12204f927095b30b6b4e84a3c4eb8a8d410982810e6769e914b570736ca9ec3e27a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaRusty%2Fdistilroberta-fallacy-classifier%2Ffdbacc3b7048618318f1152d30e949088801d856%2F"
+  ],
+  "torrents": []
+}

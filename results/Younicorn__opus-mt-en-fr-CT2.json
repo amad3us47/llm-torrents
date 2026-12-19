@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/opus-mt-en-fr-CT2",
+  "fetched_at": "2026-12-19T07:54:44.634732+00:00",
+  "owner": "Younicorn",
+  "model": "opus-mt-en-fr-CT2",
+  "swarms": [
+    {
+      "id": "946b8ec1-dca6-46ec-9cca-69cb0080e686",
+      "revision": "d3898a8f9a2a5561a3296997941c1d3f03a4aad3",
+      "magnet": "magnet:?xt=urn:btih:343f16c9443cee140ecee9d7385f17f00a647715&xt=urn:btmh:12203637a7cd1235d23ab9670cc53a1c0b5bafe45e02ca6e25c5dfd0e94114a0aad0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fopus-mt-en-fr-CT2%2Fd3898a8f9a2a5561a3296997941c1d3f03a4aad3%2F",
+      "infohash": "343f16c9443cee140ecee9d7385f17f00a647715",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T01:40:03.849Z",
+      "infohashV2": "3637a7cd1235d23ab9670cc53a1c0b5bafe45e02ca6e25c5dfd0e94114a0aad0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d3898a8f9a2a5561a3296997941c1d3f03a4aad3",
+      "infohash": "343f16c9443cee140ecee9d7385f17f00a647715",
+      "infohash_v2": "3637a7cd1235d23ab9670cc53a1c0b5bafe45e02ca6e25c5dfd0e94114a0aad0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T01:40:03.849Z",
+      "magnet": "magnet:?xt=urn:btih:343f16c9443cee140ecee9d7385f17f00a647715&xt=urn:btmh:12203637a7cd1235d23ab9670cc53a1c0b5bafe45e02ca6e25c5dfd0e94114a0aad0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fopus-mt-en-fr-CT2%2Fd3898a8f9a2a5561a3296997941c1d3f03a4aad3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:343f16c9443cee140ecee9d7385f17f00a647715&xt=urn:btmh:12203637a7cd1235d23ab9670cc53a1c0b5bafe45e02ca6e25c5dfd0e94114a0aad0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fopus-mt-en-fr-CT2%2Fd3898a8f9a2a5561a3296997941c1d3f03a4aad3%2F"
+  ],
+  "torrents": []
+}

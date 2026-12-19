@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrpn47/Qwen2.5-Coder-1.5B-openvino",
+  "fetched_at": "2026-12-19T08:09:09.413687+00:00",
+  "owner": "yrpn47",
+  "model": "Qwen2.5-Coder-1.5B-openvino",
+  "swarms": [
+    {
+      "id": "77bf08a2-8f6b-460b-ab68-4f723e358f69",
+      "revision": "22097333e8611585c47227025a79c0cbaeae4c0f",
+      "magnet": "magnet:?xt=urn:btih:a4d1d2c4ec9f4d7e412f5a036a83569ce4d6337f&xt=urn:btmh:1220f641f49d6fd767f3c5146d1c3ec3aecc44eb34a4f19ec3c1d7a183f77bd8a6d2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrpn47%2FQwen2.5-Coder-1.5B-openvino%2F22097333e8611585c47227025a79c0cbaeae4c0f%2F",
+      "infohash": "a4d1d2c4ec9f4d7e412f5a036a83569ce4d6337f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T16:45:01.999Z",
+      "infohashV2": "f641f49d6fd767f3c5146d1c3ec3aecc44eb34a4f19ec3c1d7a183f77bd8a6d2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "22097333e8611585c47227025a79c0cbaeae4c0f",
+      "infohash": "a4d1d2c4ec9f4d7e412f5a036a83569ce4d6337f",
+      "infohash_v2": "f641f49d6fd767f3c5146d1c3ec3aecc44eb34a4f19ec3c1d7a183f77bd8a6d2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T16:45:01.999Z",
+      "magnet": "magnet:?xt=urn:btih:a4d1d2c4ec9f4d7e412f5a036a83569ce4d6337f&xt=urn:btmh:1220f641f49d6fd767f3c5146d1c3ec3aecc44eb34a4f19ec3c1d7a183f77bd8a6d2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrpn47%2FQwen2.5-Coder-1.5B-openvino%2F22097333e8611585c47227025a79c0cbaeae4c0f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a4d1d2c4ec9f4d7e412f5a036a83569ce4d6337f&xt=urn:btmh:1220f641f49d6fd767f3c5146d1c3ec3aecc44eb34a4f19ec3c1d7a183f77bd8a6d2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrpn47%2FQwen2.5-Coder-1.5B-openvino%2F22097333e8611585c47227025a79c0cbaeae4c0f%2F"
+  ],
+  "torrents": []
+}

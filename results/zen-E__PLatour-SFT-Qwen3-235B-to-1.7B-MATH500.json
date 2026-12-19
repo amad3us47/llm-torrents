@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zen-E/PLatour-SFT-Qwen3-235B-to-1.7B-MATH500",
+  "fetched_at": "2026-12-19T09:13:27.113101+00:00",
+  "owner": "zen-E",
+  "model": "PLatour-SFT-Qwen3-235B-to-1.7B-MATH500",
+  "swarms": [
+    {
+      "id": "ee7aa146-6d80-4ccf-a4ca-e5fd3ede6ff7",
+      "revision": "9df4b4df53f32244ff5cc12beacfc1894d71948d",
+      "magnet": "magnet:?xt=urn:btih:0b827c42c5985621cd9d8320d145e3b852f48dfa&xt=urn:btmh:1220a01f6a325c2a2f65207a389e8994dec30c1b69075fc89f64909df00e886caf91&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-SFT-Qwen3-235B-to-1.7B-MATH500%2F9df4b4df53f32244ff5cc12beacfc1894d71948d%2F",
+      "infohash": "0b827c42c5985621cd9d8320d145e3b852f48dfa",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T17:37:46.093Z",
+      "infohashV2": "a01f6a325c2a2f65207a389e8994dec30c1b69075fc89f64909df00e886caf91",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9df4b4df53f32244ff5cc12beacfc1894d71948d",
+      "infohash": "0b827c42c5985621cd9d8320d145e3b852f48dfa",
+      "infohash_v2": "a01f6a325c2a2f65207a389e8994dec30c1b69075fc89f64909df00e886caf91",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T17:37:46.093Z",
+      "magnet": "magnet:?xt=urn:btih:0b827c42c5985621cd9d8320d145e3b852f48dfa&xt=urn:btmh:1220a01f6a325c2a2f65207a389e8994dec30c1b69075fc89f64909df00e886caf91&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-SFT-Qwen3-235B-to-1.7B-MATH500%2F9df4b4df53f32244ff5cc12beacfc1894d71948d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0b827c42c5985621cd9d8320d145e3b852f48dfa&xt=urn:btmh:1220a01f6a325c2a2f65207a389e8994dec30c1b69075fc89f64909df00e886caf91&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-SFT-Qwen3-235B-to-1.7B-MATH500%2F9df4b4df53f32244ff5cc12beacfc1894d71948d%2F"
+  ],
+  "torrents": []
+}

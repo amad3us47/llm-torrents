@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeroHer0/whisper-small-transcripro_c",
+  "fetched_at": "2026-12-19T09:23:39.619822+00:00",
+  "owner": "ZeroHer0",
+  "model": "whisper-small-transcripro_c",
+  "swarms": [
+    {
+      "id": "00bc9ce0-7dbb-42ec-9bab-fe76e0668147",
+      "revision": "169217616cc86079ebd1ee528a1de54ad058f429",
+      "magnet": "magnet:?xt=urn:btih:395c9632e25a55b78593853efbbae2385b098c5c&xt=urn:btmh:1220dc9c6d1ee165c3134435939bf0bd5fcdbb8f377c594ed6569589498d3d35b33e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroHer0%2Fwhisper-small-transcripro_c%2F169217616cc86079ebd1ee528a1de54ad058f429%2F",
+      "infohash": "395c9632e25a55b78593853efbbae2385b098c5c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T00:45:43.170Z",
+      "infohashV2": "dc9c6d1ee165c3134435939bf0bd5fcdbb8f377c594ed6569589498d3d35b33e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "169217616cc86079ebd1ee528a1de54ad058f429",
+      "infohash": "395c9632e25a55b78593853efbbae2385b098c5c",
+      "infohash_v2": "dc9c6d1ee165c3134435939bf0bd5fcdbb8f377c594ed6569589498d3d35b33e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T00:45:43.170Z",
+      "magnet": "magnet:?xt=urn:btih:395c9632e25a55b78593853efbbae2385b098c5c&xt=urn:btmh:1220dc9c6d1ee165c3134435939bf0bd5fcdbb8f377c594ed6569589498d3d35b33e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroHer0%2Fwhisper-small-transcripro_c%2F169217616cc86079ebd1ee528a1de54ad058f429%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:395c9632e25a55b78593853efbbae2385b098c5c&xt=urn:btmh:1220dc9c6d1ee165c3134435939bf0bd5fcdbb8f377c594ed6569589498d3d35b33e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroHer0%2Fwhisper-small-transcripro_c%2F169217616cc86079ebd1ee528a1de54ad058f429%2F"
+  ],
+  "torrents": []
+}

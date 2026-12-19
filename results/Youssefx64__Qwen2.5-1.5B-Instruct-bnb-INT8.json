@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youssefx64/Qwen2.5-1.5B-Instruct-bnb-INT8",
+  "fetched_at": "2026-12-19T08:02:21.329413+00:00",
+  "owner": "Youssefx64",
+  "model": "Qwen2.5-1.5B-Instruct-bnb-INT8",
+  "swarms": [
+    {
+      "id": "81d41c78-5c97-4930-97a6-9f0109d003bd",
+      "revision": "2915cd97eed1adafc97664894fef47e9fce35576",
+      "magnet": "magnet:?xt=urn:btih:b48facf4b5d187aec18d4ea6dd10f126082ab9ff&xt=urn:btmh:12207995281ae13bcb3125867ca7799d13872931a8e83a9cbed3c12280b6b0cffa5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussefx64%2FQwen2.5-1.5B-Instruct-bnb-INT8%2F2915cd97eed1adafc97664894fef47e9fce35576%2F",
+      "infohash": "b48facf4b5d187aec18d4ea6dd10f126082ab9ff",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T07:04:00.460Z",
+      "infohashV2": "7995281ae13bcb3125867ca7799d13872931a8e83a9cbed3c12280b6b0cffa5b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2915cd97eed1adafc97664894fef47e9fce35576",
+      "infohash": "b48facf4b5d187aec18d4ea6dd10f126082ab9ff",
+      "infohash_v2": "7995281ae13bcb3125867ca7799d13872931a8e83a9cbed3c12280b6b0cffa5b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T07:04:00.460Z",
+      "magnet": "magnet:?xt=urn:btih:b48facf4b5d187aec18d4ea6dd10f126082ab9ff&xt=urn:btmh:12207995281ae13bcb3125867ca7799d13872931a8e83a9cbed3c12280b6b0cffa5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussefx64%2FQwen2.5-1.5B-Instruct-bnb-INT8%2F2915cd97eed1adafc97664894fef47e9fce35576%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b48facf4b5d187aec18d4ea6dd10f126082ab9ff&xt=urn:btmh:12207995281ae13bcb3125867ca7799d13872931a8e83a9cbed3c12280b6b0cffa5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussefx64%2FQwen2.5-1.5B-Instruct-bnb-INT8%2F2915cd97eed1adafc97664894fef47e9fce35576%2F"
+  ],
+  "torrents": []
+}

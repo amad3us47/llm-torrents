@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/WeMM-Embedding-Omni-3B-GGUF",
+  "fetched_at": "2026-12-19T06:18:33.762872+00:00",
+  "owner": "Xylolabs",
+  "model": "WeMM-Embedding-Omni-3B-GGUF",
+  "swarms": [
+    {
+      "id": "3487028e-1a02-491c-91b9-e5ba84753bd7",
+      "revision": "6ab42e0fe10e6b892e51e04fc05265670dccc5d7",
+      "magnet": "magnet:?xt=urn:btih:9ba7391429b2a595639dea551850a13e43be7ca5&xt=urn:btmh:1220f6e4fa2ab69c16a0f64e2203c605e628e111401d4df9a3e0945fa4d4c998a4dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FWeMM-Embedding-Omni-3B-GGUF%2F6ab42e0fe10e6b892e51e04fc05265670dccc5d7%2F",
+      "infohash": "9ba7391429b2a595639dea551850a13e43be7ca5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T14:38:17.079Z",
+      "infohashV2": "f6e4fa2ab69c16a0f64e2203c605e628e111401d4df9a3e0945fa4d4c998a4dd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6ab42e0fe10e6b892e51e04fc05265670dccc5d7",
+      "infohash": "9ba7391429b2a595639dea551850a13e43be7ca5",
+      "infohash_v2": "f6e4fa2ab69c16a0f64e2203c605e628e111401d4df9a3e0945fa4d4c998a4dd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T14:38:17.079Z",
+      "magnet": "magnet:?xt=urn:btih:9ba7391429b2a595639dea551850a13e43be7ca5&xt=urn:btmh:1220f6e4fa2ab69c16a0f64e2203c605e628e111401d4df9a3e0945fa4d4c998a4dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FWeMM-Embedding-Omni-3B-GGUF%2F6ab42e0fe10e6b892e51e04fc05265670dccc5d7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9ba7391429b2a595639dea551850a13e43be7ca5&xt=urn:btmh:1220f6e4fa2ab69c16a0f64e2203c605e628e111401d4df9a3e0945fa4d4c998a4dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FWeMM-Embedding-Omni-3B-GGUF%2F6ab42e0fe10e6b892e51e04fc05265670dccc5d7%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/regnet-x-004-QC",
+  "fetched_at": "2026-12-19T06:14:29.758644+00:00",
+  "owner": "Xylolabs",
+  "model": "regnet-x-004-QC",
+  "swarms": [
+    {
+      "id": "036f83b2-bc75-423a-a965-ebfb5cb0abe3",
+      "revision": "6a218296650584d5d5379b31794ea19b70e6cf6a",
+      "magnet": "magnet:?xt=urn:btih:7823e41a2c136ed51a89b3acd211cbc687cd1147&xt=urn:btmh:12203880b07597457da40c620a8762545091e73f22868540e1f21d5204b634fd3778&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fregnet-x-004-QC%2F6a218296650584d5d5379b31794ea19b70e6cf6a%2F",
+      "infohash": "7823e41a2c136ed51a89b3acd211cbc687cd1147",
+      "license": "bsd-3-clause",
+      "reviewedAt": "2026-12-17T03:15:18.398Z",
+      "infohashV2": "3880b07597457da40c620a8762545091e73f22868540e1f21d5204b634fd3778",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6a218296650584d5d5379b31794ea19b70e6cf6a",
+      "infohash": "7823e41a2c136ed51a89b3acd211cbc687cd1147",
+      "infohash_v2": "3880b07597457da40c620a8762545091e73f22868540e1f21d5204b634fd3778",
+      "license": "bsd-3-clause",
+      "reviewed_at": "2026-12-17T03:15:18.398Z",
+      "magnet": "magnet:?xt=urn:btih:7823e41a2c136ed51a89b3acd211cbc687cd1147&xt=urn:btmh:12203880b07597457da40c620a8762545091e73f22868540e1f21d5204b634fd3778&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fregnet-x-004-QC%2F6a218296650584d5d5379b31794ea19b70e6cf6a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7823e41a2c136ed51a89b3acd211cbc687cd1147&xt=urn:btmh:12203880b07597457da40c620a8762545091e73f22868540e1f21d5204b634fd3778&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fregnet-x-004-QC%2F6a218296650584d5d5379b31794ea19b70e6cf6a%2F"
+  ],
+  "torrents": []
+}

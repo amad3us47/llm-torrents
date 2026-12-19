@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zecanard/gemma-4-26B-A4B-it-Claude-Opus-Distilled-v2-MLX-4bit-nvfp4",
+  "fetched_at": "2026-12-19T09:03:10.157240+00:00",
+  "owner": "zecanard",
+  "model": "gemma-4-26B-A4B-it-Claude-Opus-Distilled-v2-MLX-4bit-nvfp4",
+  "swarms": [
+    {
+      "id": "4e34dee7-f029-4814-8816-94bd207836df",
+      "revision": "af3d1c7d3985ee89ce6159511cd9c7ce853d31dc",
+      "magnet": "magnet:?xt=urn:btih:f6e69fa61681dca6a069c27792544067128c109d&xt=urn:btmh:122045627010d06155467311fc9fce8d40bfb3623ed6e1c5a8550c36a3852e1a859f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-26B-A4B-it-Claude-Opus-Distilled-v2-MLX-4bit-nvfp4%2Faf3d1c7d3985ee89ce6159511cd9c7ce853d31dc%2F",
+      "infohash": "f6e69fa61681dca6a069c27792544067128c109d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:44:41.841Z",
+      "infohashV2": "45627010d06155467311fc9fce8d40bfb3623ed6e1c5a8550c36a3852e1a859f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "af3d1c7d3985ee89ce6159511cd9c7ce853d31dc",
+      "infohash": "f6e69fa61681dca6a069c27792544067128c109d",
+      "infohash_v2": "45627010d06155467311fc9fce8d40bfb3623ed6e1c5a8550c36a3852e1a859f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:44:41.841Z",
+      "magnet": "magnet:?xt=urn:btih:f6e69fa61681dca6a069c27792544067128c109d&xt=urn:btmh:122045627010d06155467311fc9fce8d40bfb3623ed6e1c5a8550c36a3852e1a859f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-26B-A4B-it-Claude-Opus-Distilled-v2-MLX-4bit-nvfp4%2Faf3d1c7d3985ee89ce6159511cd9c7ce853d31dc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f6e69fa61681dca6a069c27792544067128c109d&xt=urn:btmh:122045627010d06155467311fc9fce8d40bfb3623ed6e1c5a8550c36a3852e1a859f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-26B-A4B-it-Claude-Opus-Distilled-v2-MLX-4bit-nvfp4%2Faf3d1c7d3985ee89ce6159511cd9c7ce853d31dc%2F"
+  ],
+  "torrents": []
+}

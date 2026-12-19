@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-eco-4b-instruct",
+  "fetched_at": "2026-12-19T09:15:29.255832+00:00",
+  "owner": "zenlm",
+  "model": "zen-eco-4b-instruct",
+  "swarms": [
+    {
+      "id": "efe72390-8c6c-49a3-a4bb-4554db26b4cf",
+      "revision": "329b0b9bf119ad68337c54e907e07f529b694fcd",
+      "magnet": "magnet:?xt=urn:btih:f25bf6ab45ad0160543882203d56bdb2d78b0bf3&xt=urn:btmh:1220bb5978e8d6a950b6248d2f18f63250d5a23610a57d27240e814722913225031d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-eco-4b-instruct%2F329b0b9bf119ad68337c54e907e07f529b694fcd%2F",
+      "infohash": "f25bf6ab45ad0160543882203d56bdb2d78b0bf3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T07:29:21.169Z",
+      "infohashV2": "bb5978e8d6a950b6248d2f18f63250d5a23610a57d27240e814722913225031d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "329b0b9bf119ad68337c54e907e07f529b694fcd",
+      "infohash": "f25bf6ab45ad0160543882203d56bdb2d78b0bf3",
+      "infohash_v2": "bb5978e8d6a950b6248d2f18f63250d5a23610a57d27240e814722913225031d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T07:29:21.169Z",
+      "magnet": "magnet:?xt=urn:btih:f25bf6ab45ad0160543882203d56bdb2d78b0bf3&xt=urn:btmh:1220bb5978e8d6a950b6248d2f18f63250d5a23610a57d27240e814722913225031d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-eco-4b-instruct%2F329b0b9bf119ad68337c54e907e07f529b694fcd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f25bf6ab45ad0160543882203d56bdb2d78b0bf3&xt=urn:btmh:1220bb5978e8d6a950b6248d2f18f63250d5a23610a57d27240e814722913225031d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-eco-4b-instruct%2F329b0b9bf119ad68337c54e907e07f529b694fcd%2F"
+  ],
+  "torrents": []
+}

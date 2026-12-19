@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yocel1/whisper-small-fr",
+  "fetched_at": "2026-12-19T07:34:43.690538+00:00",
+  "owner": "Yocel1",
+  "model": "whisper-small-fr",
+  "swarms": [
+    {
+      "id": "649edc8b-e467-4e8f-a7f1-9217358e94b5",
+      "revision": "421f4097bd10fd1b914d22e4790b278206283353",
+      "magnet": "magnet:?xt=urn:btih:9db5f410dfafd27a5846392de3282df46cf8fccc&xt=urn:btmh:1220ee63f9cc37cb79c2ed5c808a5fad14c598c8505f54dcae8cb7ac05e981d58670&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYocel1%2Fwhisper-small-fr%2F421f4097bd10fd1b914d22e4790b278206283353%2F",
+      "infohash": "9db5f410dfafd27a5846392de3282df46cf8fccc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T01:58:36.511Z",
+      "infohashV2": "ee63f9cc37cb79c2ed5c808a5fad14c598c8505f54dcae8cb7ac05e981d58670",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "421f4097bd10fd1b914d22e4790b278206283353",
+      "infohash": "9db5f410dfafd27a5846392de3282df46cf8fccc",
+      "infohash_v2": "ee63f9cc37cb79c2ed5c808a5fad14c598c8505f54dcae8cb7ac05e981d58670",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T01:58:36.511Z",
+      "magnet": "magnet:?xt=urn:btih:9db5f410dfafd27a5846392de3282df46cf8fccc&xt=urn:btmh:1220ee63f9cc37cb79c2ed5c808a5fad14c598c8505f54dcae8cb7ac05e981d58670&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYocel1%2Fwhisper-small-fr%2F421f4097bd10fd1b914d22e4790b278206283353%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9db5f410dfafd27a5846392de3282df46cf8fccc&xt=urn:btmh:1220ee63f9cc37cb79c2ed5c808a5fad14c598c8505f54dcae8cb7ac05e981d58670&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYocel1%2Fwhisper-small-fr%2F421f4097bd10fd1b914d22e4790b278206283353%2F"
+  ],
+  "torrents": []
+}

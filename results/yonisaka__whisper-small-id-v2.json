@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yonisaka/whisper-small-id-v2",
+  "fetched_at": "2026-12-19T07:41:09.571388+00:00",
+  "owner": "yonisaka",
+  "model": "whisper-small-id-v2",
+  "swarms": [
+    {
+      "id": "35e22bb6-1afc-4f18-b82e-37d73ba8729a",
+      "revision": "d5b5f28471c1f24eb3e3a3f06d15649413f16cbe",
+      "magnet": "magnet:?xt=urn:btih:ccac1fb0ede40638e2e12a1cfec44b885c6fc7c7&xt=urn:btmh:12201d555e50dd7d4e6e16d0c68a6d30911c4947784d7ac79de5112a6e6352b48d93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonisaka%2Fwhisper-small-id-v2%2Fd5b5f28471c1f24eb3e3a3f06d15649413f16cbe%2F",
+      "infohash": "ccac1fb0ede40638e2e12a1cfec44b885c6fc7c7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T05:12:33.359Z",
+      "infohashV2": "1d555e50dd7d4e6e16d0c68a6d30911c4947784d7ac79de5112a6e6352b48d93",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d5b5f28471c1f24eb3e3a3f06d15649413f16cbe",
+      "infohash": "ccac1fb0ede40638e2e12a1cfec44b885c6fc7c7",
+      "infohash_v2": "1d555e50dd7d4e6e16d0c68a6d30911c4947784d7ac79de5112a6e6352b48d93",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T05:12:33.359Z",
+      "magnet": "magnet:?xt=urn:btih:ccac1fb0ede40638e2e12a1cfec44b885c6fc7c7&xt=urn:btmh:12201d555e50dd7d4e6e16d0c68a6d30911c4947784d7ac79de5112a6e6352b48d93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonisaka%2Fwhisper-small-id-v2%2Fd5b5f28471c1f24eb3e3a3f06d15649413f16cbe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ccac1fb0ede40638e2e12a1cfec44b885c6fc7c7&xt=urn:btmh:12201d555e50dd7d4e6e16d0c68a6d30911c4947784d7ac79de5112a6e6352b48d93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonisaka%2Fwhisper-small-id-v2%2Fd5b5f28471c1f24eb3e3a3f06d15649413f16cbe%2F"
+  ],
+  "torrents": []
+}

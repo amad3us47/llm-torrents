@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangheng/OmniGenome-52M",
+  "fetched_at": "2026-12-19T06:43:54.327313+00:00",
+  "owner": "yangheng",
+  "model": "OmniGenome-52M",
+  "swarms": [
+    {
+      "id": "95220646-896d-450c-9695-57a60b3c2d9c",
+      "revision": "4c83f6b5ed324531be2264bb47d11d19c6dfd0bc",
+      "magnet": "magnet:?xt=urn:btih:456881e32b570fb4b5a130bae75ffd06f38f9d8d&xt=urn:btmh:12202e2702daeb40ea7e75109cb6d8e904d8dc74644c3fda9707f410207eb38cb18e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FOmniGenome-52M%2F4c83f6b5ed324531be2264bb47d11d19c6dfd0bc%2F",
+      "infohash": "456881e32b570fb4b5a130bae75ffd06f38f9d8d",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T07:08:48.760Z",
+      "infohashV2": "2e2702daeb40ea7e75109cb6d8e904d8dc74644c3fda9707f410207eb38cb18e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4c83f6b5ed324531be2264bb47d11d19c6dfd0bc",
+      "infohash": "456881e32b570fb4b5a130bae75ffd06f38f9d8d",
+      "infohash_v2": "2e2702daeb40ea7e75109cb6d8e904d8dc74644c3fda9707f410207eb38cb18e",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T07:08:48.760Z",
+      "magnet": "magnet:?xt=urn:btih:456881e32b570fb4b5a130bae75ffd06f38f9d8d&xt=urn:btmh:12202e2702daeb40ea7e75109cb6d8e904d8dc74644c3fda9707f410207eb38cb18e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FOmniGenome-52M%2F4c83f6b5ed324531be2264bb47d11d19c6dfd0bc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:456881e32b570fb4b5a130bae75ffd06f38f9d8d&xt=urn:btmh:12202e2702daeb40ea7e75109cb6d8e904d8dc74644c3fda9707f410207eb38cb18e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FOmniGenome-52M%2F4c83f6b5ed324531be2264bb47d11d19c6dfd0bc%2F"
+  ],
+  "torrents": []
+}

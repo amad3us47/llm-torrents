@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yojul/wav2vec2-base-one-shot-hip-hop-drums-clf",
+  "fetched_at": "2026-12-19T07:37:06.689112+00:00",
+  "owner": "yojul",
+  "model": "wav2vec2-base-one-shot-hip-hop-drums-clf",
+  "swarms": [
+    {
+      "id": "81a1dbf6-990b-48e4-883b-a785812f4013",
+      "revision": "11738e9512e99b729e16bd92f2019e6d72d51ed2",
+      "magnet": "magnet:?xt=urn:btih:6e8de73f037cb43db17512c3d7fc751535281fff&xt=urn:btmh:122093bce4f3b86c1ecb2695be16847388d85a0a516838cb45dd9a328ebfdf9c2df3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyojul%2Fwav2vec2-base-one-shot-hip-hop-drums-clf%2F11738e9512e99b729e16bd92f2019e6d72d51ed2%2F",
+      "infohash": "6e8de73f037cb43db17512c3d7fc751535281fff",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T20:25:29.642Z",
+      "infohashV2": "93bce4f3b86c1ecb2695be16847388d85a0a516838cb45dd9a328ebfdf9c2df3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "11738e9512e99b729e16bd92f2019e6d72d51ed2",
+      "infohash": "6e8de73f037cb43db17512c3d7fc751535281fff",
+      "infohash_v2": "93bce4f3b86c1ecb2695be16847388d85a0a516838cb45dd9a328ebfdf9c2df3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T20:25:29.642Z",
+      "magnet": "magnet:?xt=urn:btih:6e8de73f037cb43db17512c3d7fc751535281fff&xt=urn:btmh:122093bce4f3b86c1ecb2695be16847388d85a0a516838cb45dd9a328ebfdf9c2df3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyojul%2Fwav2vec2-base-one-shot-hip-hop-drums-clf%2F11738e9512e99b729e16bd92f2019e6d72d51ed2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6e8de73f037cb43db17512c3d7fc751535281fff&xt=urn:btmh:122093bce4f3b86c1ecb2695be16847388d85a0a516838cb45dd9a328ebfdf9c2df3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyojul%2Fwav2vec2-base-one-shot-hip-hop-drums-clf%2F11738e9512e99b729e16bd92f2019e6d72d51ed2%2F"
+  ],
+  "torrents": []
+}

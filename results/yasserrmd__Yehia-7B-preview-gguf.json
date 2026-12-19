@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/Yehia-7B-preview-gguf",
+  "fetched_at": "2026-12-19T06:54:37.026136+00:00",
+  "owner": "yasserrmd",
+  "model": "Yehia-7B-preview-gguf",
+  "swarms": [
+    {
+      "id": "26a97b35-e1a3-4919-bcbe-6f5a55c71215",
+      "revision": "a95ed372f4c16f383d30a795438c40e46a1e6df4",
+      "magnet": "magnet:?xt=urn:btih:cedb34860811ea1edb8fd7ffdeb2f47ee5f1eed8&xt=urn:btmh:1220d02c4b58964794d11610b46cadbee7712dba953dac7e58c60ae3daefbf9770c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FYehia-7B-preview-gguf%2Fa95ed372f4c16f383d30a795438c40e46a1e6df4%2F",
+      "infohash": "cedb34860811ea1edb8fd7ffdeb2f47ee5f1eed8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:59:04.225Z",
+      "infohashV2": "d02c4b58964794d11610b46cadbee7712dba953dac7e58c60ae3daefbf9770c0",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a95ed372f4c16f383d30a795438c40e46a1e6df4",
+      "infohash": "cedb34860811ea1edb8fd7ffdeb2f47ee5f1eed8",
+      "infohash_v2": "d02c4b58964794d11610b46cadbee7712dba953dac7e58c60ae3daefbf9770c0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:59:04.225Z",
+      "magnet": "magnet:?xt=urn:btih:cedb34860811ea1edb8fd7ffdeb2f47ee5f1eed8&xt=urn:btmh:1220d02c4b58964794d11610b46cadbee7712dba953dac7e58c60ae3daefbf9770c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FYehia-7B-preview-gguf%2Fa95ed372f4c16f383d30a795438c40e46a1e6df4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cedb34860811ea1edb8fd7ffdeb2f47ee5f1eed8&xt=urn:btmh:1220d02c4b58964794d11610b46cadbee7712dba953dac7e58c60ae3daefbf9770c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FYehia-7B-preview-gguf%2Fa95ed372f4c16f383d30a795438c40e46a1e6df4%2F"
+  ],
+  "torrents": []
+}

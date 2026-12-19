@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZA-zhengan/kani-tts-370m-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T09:00:50.177992+00:00",
+  "owner": "ZA-zhengan",
+  "model": "kani-tts-370m-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "9ccd326d-bee0-4430-8671-9becb79f754c",
+      "revision": "a9ffaf29586e2a6854abd845c314da38f8db5dab",
+      "magnet": "magnet:?xt=urn:btih:db19402b35c3f07eabaae4881eb88783132727b2&xt=urn:btmh:12207c3606867b3259ccdd0ae34bd22a3917d3c6d2541e5e6e382ea09e83d7ff4430&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZA-zhengan%2Fkani-tts-370m-Q4_K_M-GGUF%2Fa9ffaf29586e2a6854abd845c314da38f8db5dab%2F",
+      "infohash": "db19402b35c3f07eabaae4881eb88783132727b2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:55:41.190Z",
+      "infohashV2": "7c3606867b3259ccdd0ae34bd22a3917d3c6d2541e5e6e382ea09e83d7ff4430",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a9ffaf29586e2a6854abd845c314da38f8db5dab",
+      "infohash": "db19402b35c3f07eabaae4881eb88783132727b2",
+      "infohash_v2": "7c3606867b3259ccdd0ae34bd22a3917d3c6d2541e5e6e382ea09e83d7ff4430",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:55:41.190Z",
+      "magnet": "magnet:?xt=urn:btih:db19402b35c3f07eabaae4881eb88783132727b2&xt=urn:btmh:12207c3606867b3259ccdd0ae34bd22a3917d3c6d2541e5e6e382ea09e83d7ff4430&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZA-zhengan%2Fkani-tts-370m-Q4_K_M-GGUF%2Fa9ffaf29586e2a6854abd845c314da38f8db5dab%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:db19402b35c3f07eabaae4881eb88783132727b2&xt=urn:btmh:12207c3606867b3259ccdd0ae34bd22a3917d3c6d2541e5e6e382ea09e83d7ff4430&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZA-zhengan%2Fkani-tts-370m-Q4_K_M-GGUF%2Fa9ffaf29586e2a6854abd845c314da38f8db5dab%2F"
+  ],
+  "torrents": []
+}

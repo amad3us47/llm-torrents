@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeniguno/bert-uncased-turkish-intent-classification",
+  "fetched_at": "2026-12-19T07:05:08.468456+00:00",
+  "owner": "yeniguno",
+  "model": "bert-uncased-turkish-intent-classification",
+  "swarms": [
+    {
+      "id": "55e1f1b4-9bfd-4247-a086-2d2a0821b5a8",
+      "revision": "e4b8a30fffb07a075b27ada661154b038c248988",
+      "magnet": "magnet:?xt=urn:btih:549c0ed2a53df221d18b6346a3f90b36e2a03f08&xt=urn:btmh:12208b1abb8ae45c8319855f94ae8fde4bf43d70467303a094b7f07cd199d5f740e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeniguno%2Fbert-uncased-turkish-intent-classification%2Fe4b8a30fffb07a075b27ada661154b038c248988%2F",
+      "infohash": "549c0ed2a53df221d18b6346a3f90b36e2a03f08",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T01:54:50.992Z",
+      "infohashV2": "8b1abb8ae45c8319855f94ae8fde4bf43d70467303a094b7f07cd199d5f740e5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e4b8a30fffb07a075b27ada661154b038c248988",
+      "infohash": "549c0ed2a53df221d18b6346a3f90b36e2a03f08",
+      "infohash_v2": "8b1abb8ae45c8319855f94ae8fde4bf43d70467303a094b7f07cd199d5f740e5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T01:54:50.992Z",
+      "magnet": "magnet:?xt=urn:btih:549c0ed2a53df221d18b6346a3f90b36e2a03f08&xt=urn:btmh:12208b1abb8ae45c8319855f94ae8fde4bf43d70467303a094b7f07cd199d5f740e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeniguno%2Fbert-uncased-turkish-intent-classification%2Fe4b8a30fffb07a075b27ada661154b038c248988%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:549c0ed2a53df221d18b6346a3f90b36e2a03f08&xt=urn:btmh:12208b1abb8ae45c8319855f94ae8fde4bf43d70467303a094b7f07cd199d5f740e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeniguno%2Fbert-uncased-turkish-intent-classification%2Fe4b8a30fffb07a075b27ada661154b038c248988%2F"
+  ],
+  "torrents": []
+}

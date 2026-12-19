@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/Strata-Sage-A1.5-GGUF",
+  "fetched_at": "2026-12-19T07:28:23.585730+00:00",
+  "owner": "ykarout",
+  "model": "Strata-Sage-A1.5-GGUF",
+  "swarms": [
+    {
+      "id": "0a1e7ade-2a3e-4c40-a0d1-f13fa46126b1",
+      "revision": "2388651b53e2b353efe756ebe1a7482b25d78433",
+      "magnet": "magnet:?xt=urn:btih:aac438a0a5bbf6d6e1a776f4ef3790ae8e48f5f1&xt=urn:btmh:1220d4cf79d5351d76176d8926feb9a6ee561d07e0efc703ca3ebe7e23577bba106d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FStrata-Sage-A1.5-GGUF%2F2388651b53e2b353efe756ebe1a7482b25d78433%2F",
+      "infohash": "aac438a0a5bbf6d6e1a776f4ef3790ae8e48f5f1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-26T09:54:15.583Z",
+      "infohashV2": "d4cf79d5351d76176d8926feb9a6ee561d07e0efc703ca3ebe7e23577bba106d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2388651b53e2b353efe756ebe1a7482b25d78433",
+      "infohash": "aac438a0a5bbf6d6e1a776f4ef3790ae8e48f5f1",
+      "infohash_v2": "d4cf79d5351d76176d8926feb9a6ee561d07e0efc703ca3ebe7e23577bba106d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-26T09:54:15.583Z",
+      "magnet": "magnet:?xt=urn:btih:aac438a0a5bbf6d6e1a776f4ef3790ae8e48f5f1&xt=urn:btmh:1220d4cf79d5351d76176d8926feb9a6ee561d07e0efc703ca3ebe7e23577bba106d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FStrata-Sage-A1.5-GGUF%2F2388651b53e2b353efe756ebe1a7482b25d78433%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aac438a0a5bbf6d6e1a776f4ef3790ae8e48f5f1&xt=urn:btmh:1220d4cf79d5351d76176d8926feb9a6ee561d07e0efc703ca3ebe7e23577bba106d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FStrata-Sage-A1.5-GGUF%2F2388651b53e2b353efe756ebe1a7482b25d78433%2F"
+  ],
+  "torrents": []
+}

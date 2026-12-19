@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zates/albert-base-v2-finetuned-squad-seed-9001",
+  "fetched_at": "2026-12-19T09:00:04.214443+00:00",
+  "owner": "zates",
+  "model": "albert-base-v2-finetuned-squad-seed-9001",
+  "swarms": [
+    {
+      "id": "12155ed6-efc8-4061-bbc3-5ad113a147ef",
+      "revision": "c48472cb2ccc480da3c65eeea307a6a749548697",
+      "magnet": "magnet:?xt=urn:btih:f8ea70fe9c51f82ddd67146fed447d84f0c79b04&xt=urn:btmh:1220b1c6f10ba5a73dd1f25d71590bee5c3696bb4ff32f06d2a824931ada330994ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzates%2Falbert-base-v2-finetuned-squad-seed-9001%2Fc48472cb2ccc480da3c65eeea307a6a749548697%2F",
+      "infohash": "f8ea70fe9c51f82ddd67146fed447d84f0c79b04",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-01T19:24:06.169Z",
+      "infohashV2": "b1c6f10ba5a73dd1f25d71590bee5c3696bb4ff32f06d2a824931ada330994ca",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c48472cb2ccc480da3c65eeea307a6a749548697",
+      "infohash": "f8ea70fe9c51f82ddd67146fed447d84f0c79b04",
+      "infohash_v2": "b1c6f10ba5a73dd1f25d71590bee5c3696bb4ff32f06d2a824931ada330994ca",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-01T19:24:06.169Z",
+      "magnet": "magnet:?xt=urn:btih:f8ea70fe9c51f82ddd67146fed447d84f0c79b04&xt=urn:btmh:1220b1c6f10ba5a73dd1f25d71590bee5c3696bb4ff32f06d2a824931ada330994ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzates%2Falbert-base-v2-finetuned-squad-seed-9001%2Fc48472cb2ccc480da3c65eeea307a6a749548697%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f8ea70fe9c51f82ddd67146fed447d84f0c79b04&xt=urn:btmh:1220b1c6f10ba5a73dd1f25d71590bee5c3696bb4ff32f06d2a824931ada330994ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzates%2Falbert-base-v2-finetuned-squad-seed-9001%2Fc48472cb2ccc480da3c65eeea307a6a749548697%2F"
+  ],
+  "torrents": []
+}

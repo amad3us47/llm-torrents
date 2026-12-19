@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yiliankexi/Qwen3.8-27B-HauhauCS-Aggressive-Q8_K_P-GGUF-deploy-mirror",
+  "fetched_at": "2026-12-19T07:17:40.623034+00:00",
+  "owner": "yiliankexi",
+  "model": "Qwen3.8-27B-HauhauCS-Aggressive-Q8_K_P-GGUF-deploy-mirror",
+  "swarms": [
+    {
+      "id": "42e41a7c-a279-409e-9345-b95cdade475f",
+      "revision": "72ecdc7e6daf244eef9fd22a5911eaba7e8932ab",
+      "magnet": "magnet:?xt=urn:btih:7aed74f2198a3b1b6b7e72462026087814daa240&xt=urn:btmh:12203feda5341c262e52771efb03f912a7b0d08a5d16b6215d8342c0e18a604b7d26&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiliankexi%2FQwen3.8-27B-HauhauCS-Aggressive-Q8_K_P-GGUF-deploy-mirror%2F72ecdc7e6daf244eef9fd22a5911eaba7e8932ab%2F",
+      "infohash": "7aed74f2198a3b1b6b7e72462026087814daa240",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:28:22.647Z",
+      "infohashV2": "3feda5341c262e52771efb03f912a7b0d08a5d16b6215d8342c0e18a604b7d26",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "72ecdc7e6daf244eef9fd22a5911eaba7e8932ab",
+      "infohash": "7aed74f2198a3b1b6b7e72462026087814daa240",
+      "infohash_v2": "3feda5341c262e52771efb03f912a7b0d08a5d16b6215d8342c0e18a604b7d26",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:28:22.647Z",
+      "magnet": "magnet:?xt=urn:btih:7aed74f2198a3b1b6b7e72462026087814daa240&xt=urn:btmh:12203feda5341c262e52771efb03f912a7b0d08a5d16b6215d8342c0e18a604b7d26&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiliankexi%2FQwen3.8-27B-HauhauCS-Aggressive-Q8_K_P-GGUF-deploy-mirror%2F72ecdc7e6daf244eef9fd22a5911eaba7e8932ab%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7aed74f2198a3b1b6b7e72462026087814daa240&xt=urn:btmh:12203feda5341c262e52771efb03f912a7b0d08a5d16b6215d8342c0e18a604b7d26&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiliankexi%2FQwen3.8-27B-HauhauCS-Aggressive-Q8_K_P-GGUF-deploy-mirror%2F72ecdc7e6daf244eef9fd22a5911eaba7e8932ab%2F"
+  ],
+  "torrents": []
+}

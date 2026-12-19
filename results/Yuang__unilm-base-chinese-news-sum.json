@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuang/unilm-base-chinese-news-sum",
+  "fetched_at": "2026-12-19T08:22:20.144648+00:00",
+  "owner": "Yuang",
+  "model": "unilm-base-chinese-news-sum",
+  "swarms": [
+    {
+      "id": "32eed437-590b-4be3-8a7f-53f97fabe2cd",
+      "revision": "95c749519d86e923ca6432f83179af83b5ba7135",
+      "magnet": "magnet:?xt=urn:btih:b741e3eb22abcab9cdb269b918e1ac07f548f113&xt=urn:btmh:12206583647585c4c81d67686f47d12a96a929c80e072bc313c255bbfc7de098707a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuang%2Funilm-base-chinese-news-sum%2F95c749519d86e923ca6432f83179af83b5ba7135%2F",
+      "infohash": "b741e3eb22abcab9cdb269b918e1ac07f548f113",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T01:14:49.907Z",
+      "infohashV2": "6583647585c4c81d67686f47d12a96a929c80e072bc313c255bbfc7de098707a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "95c749519d86e923ca6432f83179af83b5ba7135",
+      "infohash": "b741e3eb22abcab9cdb269b918e1ac07f548f113",
+      "infohash_v2": "6583647585c4c81d67686f47d12a96a929c80e072bc313c255bbfc7de098707a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T01:14:49.907Z",
+      "magnet": "magnet:?xt=urn:btih:b741e3eb22abcab9cdb269b918e1ac07f548f113&xt=urn:btmh:12206583647585c4c81d67686f47d12a96a929c80e072bc313c255bbfc7de098707a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuang%2Funilm-base-chinese-news-sum%2F95c749519d86e923ca6432f83179af83b5ba7135%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b741e3eb22abcab9cdb269b918e1ac07f548f113&xt=urn:btmh:12206583647585c4c81d67686f47d12a96a929c80e072bc313c255bbfc7de098707a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuang%2Funilm-base-chinese-news-sum%2F95c749519d86e923ca6432f83179af83b5ba7135%2F"
+  ],
+  "torrents": []
+}

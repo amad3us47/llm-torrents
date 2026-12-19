@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:04:06.957473+00:00",
+  "owner": "Xylolabs",
+  "model": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "bcfaa913-c70b-4b10-8c35-1c3c3ecced40",
+      "revision": "5227f807b55b51636a5e49b76950d8a903fa527d",
+      "magnet": "magnet:?xt=urn:btih:17155a676c177bec7580016486977cc8d5b5db5d&xt=urn:btmh:1220176e515cf85b3e216dfb537c8cbedee70d5068b0600911388133164200d66ef6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNVIDIA-Nemotron-3.5-Lightning-30B-A3B-Tenstorrent-Tensix%2F5227f807b55b51636a5e49b76950d8a903fa527d%2F",
+      "infohash": "17155a676c177bec7580016486977cc8d5b5db5d",
+      "license": "openmdw-1.1",
+      "reviewedAt": "2026-12-10T11:42:50.632Z",
+      "infohashV2": "176e515cf85b3e216dfb537c8cbedee70d5068b0600911388133164200d66ef6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5227f807b55b51636a5e49b76950d8a903fa527d",
+      "infohash": "17155a676c177bec7580016486977cc8d5b5db5d",
+      "infohash_v2": "176e515cf85b3e216dfb537c8cbedee70d5068b0600911388133164200d66ef6",
+      "license": "openmdw-1.1",
+      "reviewed_at": "2026-12-10T11:42:50.632Z",
+      "magnet": "magnet:?xt=urn:btih:17155a676c177bec7580016486977cc8d5b5db5d&xt=urn:btmh:1220176e515cf85b3e216dfb537c8cbedee70d5068b0600911388133164200d66ef6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNVIDIA-Nemotron-3.5-Lightning-30B-A3B-Tenstorrent-Tensix%2F5227f807b55b51636a5e49b76950d8a903fa527d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:17155a676c177bec7580016486977cc8d5b5db5d&xt=urn:btmh:1220176e515cf85b3e216dfb537c8cbedee70d5068b0600911388133164200d66ef6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNVIDIA-Nemotron-3.5-Lightning-30B-A3B-Tenstorrent-Tensix%2F5227f807b55b51636a5e49b76950d8a903fa527d%2F"
+  ],
+  "torrents": []
+}

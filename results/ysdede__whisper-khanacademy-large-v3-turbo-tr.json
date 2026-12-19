@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysdede/whisper-khanacademy-large-v3-turbo-tr",
+  "fetched_at": "2026-12-19T08:11:15.231174+00:00",
+  "owner": "ysdede",
+  "model": "whisper-khanacademy-large-v3-turbo-tr",
+  "swarms": [
+    {
+      "id": "74069fd1-b444-44d5-95b7-953c2cbb76bb",
+      "revision": "81c4c2d0137bd97a3940c5aaae77dfa7dfdb06bf",
+      "magnet": "magnet:?xt=urn:btih:d65cd9b219b8f4f5d7460490e7da485189280c73&xt=urn:btmh:1220836bc431349123c808004b84887150b8cde51d509d989d13fc7d114774a7265d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fwhisper-khanacademy-large-v3-turbo-tr%2F81c4c2d0137bd97a3940c5aaae77dfa7dfdb06bf%2F",
+      "infohash": "d65cd9b219b8f4f5d7460490e7da485189280c73",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T14:08:38.009Z",
+      "infohashV2": "836bc431349123c808004b84887150b8cde51d509d989d13fc7d114774a7265d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "81c4c2d0137bd97a3940c5aaae77dfa7dfdb06bf",
+      "infohash": "d65cd9b219b8f4f5d7460490e7da485189280c73",
+      "infohash_v2": "836bc431349123c808004b84887150b8cde51d509d989d13fc7d114774a7265d",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T14:08:38.009Z",
+      "magnet": "magnet:?xt=urn:btih:d65cd9b219b8f4f5d7460490e7da485189280c73&xt=urn:btmh:1220836bc431349123c808004b84887150b8cde51d509d989d13fc7d114774a7265d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fwhisper-khanacademy-large-v3-turbo-tr%2F81c4c2d0137bd97a3940c5aaae77dfa7dfdb06bf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d65cd9b219b8f4f5d7460490e7da485189280c73&xt=urn:btmh:1220836bc431349123c808004b84887150b8cde51d509d989d13fc7d114774a7265d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fwhisper-khanacademy-large-v3-turbo-tr%2F81c4c2d0137bd97a3940c5aaae77dfa7dfdb06bf%2F"
+  ],
+  "torrents": []
+}

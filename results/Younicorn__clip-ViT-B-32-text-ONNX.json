@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/clip-ViT-B-32-text-ONNX",
+  "fetched_at": "2026-12-19T07:52:40.902559+00:00",
+  "owner": "Younicorn",
+  "model": "clip-ViT-B-32-text-ONNX",
+  "swarms": [
+    {
+      "id": "b41fd7f0-0a08-4cd9-8976-2cfbafc0ecb7",
+      "revision": "bfbb0cab6ed21b7bea64dc712db44926ee48c70d",
+      "magnet": "magnet:?xt=urn:btih:4eded08f6b8960bf0e01c743c6ea0959117139e8&xt=urn:btmh:12200ca412e978f2c816982e67e944137ff9728ecd14a1361594622da5cc44b7369c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fclip-ViT-B-32-text-ONNX%2Fbfbb0cab6ed21b7bea64dc712db44926ee48c70d%2F",
+      "infohash": "4eded08f6b8960bf0e01c743c6ea0959117139e8",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T02:40:57.729Z",
+      "infohashV2": "0ca412e978f2c816982e67e944137ff9728ecd14a1361594622da5cc44b7369c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bfbb0cab6ed21b7bea64dc712db44926ee48c70d",
+      "infohash": "4eded08f6b8960bf0e01c743c6ea0959117139e8",
+      "infohash_v2": "0ca412e978f2c816982e67e944137ff9728ecd14a1361594622da5cc44b7369c",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T02:40:57.729Z",
+      "magnet": "magnet:?xt=urn:btih:4eded08f6b8960bf0e01c743c6ea0959117139e8&xt=urn:btmh:12200ca412e978f2c816982e67e944137ff9728ecd14a1361594622da5cc44b7369c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fclip-ViT-B-32-text-ONNX%2Fbfbb0cab6ed21b7bea64dc712db44926ee48c70d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4eded08f6b8960bf0e01c743c6ea0959117139e8&xt=urn:btmh:12200ca412e978f2c816982e67e944137ff9728ecd14a1361594622da5cc44b7369c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fclip-ViT-B-32-text-ONNX%2Fbfbb0cab6ed21b7bea64dc712db44926ee48c70d%2F"
+  ],
+  "torrents": []
+}

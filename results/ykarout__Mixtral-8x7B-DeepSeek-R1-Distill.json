@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/Mixtral-8x7B-DeepSeek-R1-Distill",
+  "fetched_at": "2026-12-19T07:26:45.663561+00:00",
+  "owner": "ykarout",
+  "model": "Mixtral-8x7B-DeepSeek-R1-Distill",
+  "swarms": [
+    {
+      "id": "91a9d6de-4118-42e6-859f-c6e96a52021d",
+      "revision": "f6c9604161a8f02deeb2b5e79fa6efc2ed377b53",
+      "magnet": "magnet:?xt=urn:btih:410e4b34e8a50cd0d60fe332a805d32985f0208d&xt=urn:btmh:1220faac8b900da5218a9de0691eaa4a6d17d2b3c5b5fd086ccbf35576801b9ac1dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FMixtral-8x7B-DeepSeek-R1-Distill%2Ff6c9604161a8f02deeb2b5e79fa6efc2ed377b53%2F",
+      "infohash": "410e4b34e8a50cd0d60fe332a805d32985f0208d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:10:05.638Z",
+      "infohashV2": "faac8b900da5218a9de0691eaa4a6d17d2b3c5b5fd086ccbf35576801b9ac1dd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f6c9604161a8f02deeb2b5e79fa6efc2ed377b53",
+      "infohash": "410e4b34e8a50cd0d60fe332a805d32985f0208d",
+      "infohash_v2": "faac8b900da5218a9de0691eaa4a6d17d2b3c5b5fd086ccbf35576801b9ac1dd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:10:05.638Z",
+      "magnet": "magnet:?xt=urn:btih:410e4b34e8a50cd0d60fe332a805d32985f0208d&xt=urn:btmh:1220faac8b900da5218a9de0691eaa4a6d17d2b3c5b5fd086ccbf35576801b9ac1dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FMixtral-8x7B-DeepSeek-R1-Distill%2Ff6c9604161a8f02deeb2b5e79fa6efc2ed377b53%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:410e4b34e8a50cd0d60fe332a805d32985f0208d&xt=urn:btmh:1220faac8b900da5218a9de0691eaa4a6d17d2b3c5b5fd086ccbf35576801b9ac1dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FMixtral-8x7B-DeepSeek-R1-Distill%2Ff6c9604161a8f02deeb2b5e79fa6efc2ed377b53%2F"
+  ],
+  "torrents": []
+}

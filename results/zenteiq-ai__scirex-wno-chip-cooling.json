@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenteiq-ai/scirex-wno-chip-cooling",
+  "fetched_at": "2026-12-19T09:17:58.646314+00:00",
+  "owner": "zenteiq-ai",
+  "model": "scirex-wno-chip-cooling",
+  "swarms": [
+    {
+      "id": "b7a301cb-9a1f-4e86-a210-57bcda34ebdc",
+      "revision": "e4bfc200b9f8249816c42c9a1cb91050783ce933",
+      "magnet": "magnet:?xt=urn:btih:d108d1127101b9dd56be9bafea85a973af4c46b8&xt=urn:btmh:1220ff98177401308d5071678704038526205298ab751d392f76490c97e0d1abee8e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2Fscirex-wno-chip-cooling%2Fe4bfc200b9f8249816c42c9a1cb91050783ce933%2F",
+      "infohash": "d108d1127101b9dd56be9bafea85a973af4c46b8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-13T13:31:50.077Z",
+      "infohashV2": "ff98177401308d5071678704038526205298ab751d392f76490c97e0d1abee8e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e4bfc200b9f8249816c42c9a1cb91050783ce933",
+      "infohash": "d108d1127101b9dd56be9bafea85a973af4c46b8",
+      "infohash_v2": "ff98177401308d5071678704038526205298ab751d392f76490c97e0d1abee8e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-13T13:31:50.077Z",
+      "magnet": "magnet:?xt=urn:btih:d108d1127101b9dd56be9bafea85a973af4c46b8&xt=urn:btmh:1220ff98177401308d5071678704038526205298ab751d392f76490c97e0d1abee8e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2Fscirex-wno-chip-cooling%2Fe4bfc200b9f8249816c42c9a1cb91050783ce933%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d108d1127101b9dd56be9bafea85a973af4c46b8&xt=urn:btmh:1220ff98177401308d5071678704038526205298ab751d392f76490c97e0d1abee8e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2Fscirex-wno-chip-cooling%2Fe4bfc200b9f8249816c42c9a1cb91050783ce933%2F"
+  ],
+  "torrents": []
+}

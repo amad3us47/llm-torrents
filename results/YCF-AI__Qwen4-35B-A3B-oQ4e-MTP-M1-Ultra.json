@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YCF-AI/Qwen4-35B-A3B-oQ4e-MTP-M1-Ultra",
+  "fetched_at": "2026-12-19T06:59:40.188632+00:00",
+  "owner": "YCF-AI",
+  "model": "Qwen4-35B-A3B-oQ4e-MTP-M1-Ultra",
+  "swarms": [
+    {
+      "id": "f6459d5a-5e9a-439e-94d2-0dcc12b25927",
+      "revision": "a4c3a74f8179859ee9932f551379db5a61678b8c",
+      "magnet": "magnet:?xt=urn:btih:bee4c2d070c4238a5858263f9c8bed2c68874a17&xt=urn:btmh:122002042b5ac0889f4de883b6537ecd6ed039240ce1b670eab675b51ea174725427&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FQwen4-35B-A3B-oQ4e-MTP-M1-Ultra%2Fa4c3a74f8179859ee9932f551379db5a61678b8c%2F",
+      "infohash": "bee4c2d070c4238a5858263f9c8bed2c68874a17",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T21:25:27.721Z",
+      "infohashV2": "02042b5ac0889f4de883b6537ecd6ed039240ce1b670eab675b51ea174725427",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a4c3a74f8179859ee9932f551379db5a61678b8c",
+      "infohash": "bee4c2d070c4238a5858263f9c8bed2c68874a17",
+      "infohash_v2": "02042b5ac0889f4de883b6537ecd6ed039240ce1b670eab675b51ea174725427",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T21:25:27.721Z",
+      "magnet": "magnet:?xt=urn:btih:bee4c2d070c4238a5858263f9c8bed2c68874a17&xt=urn:btmh:122002042b5ac0889f4de883b6537ecd6ed039240ce1b670eab675b51ea174725427&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FQwen4-35B-A3B-oQ4e-MTP-M1-Ultra%2Fa4c3a74f8179859ee9932f551379db5a61678b8c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bee4c2d070c4238a5858263f9c8bed2c68874a17&xt=urn:btmh:122002042b5ac0889f4de883b6537ecd6ed039240ce1b670eab675b51ea174725427&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FQwen4-35B-A3B-oQ4e-MTP-M1-Ultra%2Fa4c3a74f8179859ee9932f551379db5a61678b8c%2F"
+  ],
+  "torrents": []
+}

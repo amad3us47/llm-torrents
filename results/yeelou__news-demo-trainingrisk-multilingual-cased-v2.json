@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeelou/news-demo-trainingrisk-multilingual-cased-v2",
+  "fetched_at": "2026-12-19T07:02:21.456629+00:00",
+  "owner": "yeelou",
+  "model": "news-demo-trainingrisk-multilingual-cased-v2",
+  "swarms": [
+    {
+      "id": "af34bf21-c86f-4da2-a200-11e443e99677",
+      "revision": "55f938a665ce695e46c9c51d95c0a466f5461701",
+      "magnet": "magnet:?xt=urn:btih:aa9bc0071e5e17531c40fd4ecf9d6e5209cc4de8&xt=urn:btmh:1220528dbe1b0d134b5bb8930b6c53739fcf434368a798d381fcce142d32c9c6b2aa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeelou%2Fnews-demo-trainingrisk-multilingual-cased-v2%2F55f938a665ce695e46c9c51d95c0a466f5461701%2F",
+      "infohash": "aa9bc0071e5e17531c40fd4ecf9d6e5209cc4de8",
+      "license": "mit",
+      "reviewedAt": "2026-11-30T19:19:04.385Z",
+      "infohashV2": "528dbe1b0d134b5bb8930b6c53739fcf434368a798d381fcce142d32c9c6b2aa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "55f938a665ce695e46c9c51d95c0a466f5461701",
+      "infohash": "aa9bc0071e5e17531c40fd4ecf9d6e5209cc4de8",
+      "infohash_v2": "528dbe1b0d134b5bb8930b6c53739fcf434368a798d381fcce142d32c9c6b2aa",
+      "license": "mit",
+      "reviewed_at": "2026-11-30T19:19:04.385Z",
+      "magnet": "magnet:?xt=urn:btih:aa9bc0071e5e17531c40fd4ecf9d6e5209cc4de8&xt=urn:btmh:1220528dbe1b0d134b5bb8930b6c53739fcf434368a798d381fcce142d32c9c6b2aa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeelou%2Fnews-demo-trainingrisk-multilingual-cased-v2%2F55f938a665ce695e46c9c51d95c0a466f5461701%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aa9bc0071e5e17531c40fd4ecf9d6e5209cc4de8&xt=urn:btmh:1220528dbe1b0d134b5bb8930b6c53739fcf434368a798d381fcce142d32c9c6b2aa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeelou%2Fnews-demo-trainingrisk-multilingual-cased-v2%2F55f938a665ce695e46c9c51d95c0a466f5461701%2F"
+  ],
+  "torrents": []
+}

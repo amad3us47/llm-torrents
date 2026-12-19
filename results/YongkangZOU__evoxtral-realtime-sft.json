@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YongkangZOU/evoxtral-realtime-sft",
+  "fetched_at": "2026-12-19T07:39:46.102567+00:00",
+  "owner": "YongkangZOU",
+  "model": "evoxtral-realtime-sft",
+  "swarms": [
+    {
+      "id": "a5720a1d-5355-41d7-841f-81b8823bd0c3",
+      "revision": "ee6d0051fc665ff18fd5b4518a22e726a9725c14",
+      "magnet": "magnet:?xt=urn:btih:b2fafb8da47893f2f99ae389b3a0d45f2da3e882&xt=urn:btmh:122069236530f2045ce26843204370dd5ef8c116432a3955550e02c75c3f739b54eb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongkangZOU%2Fevoxtral-realtime-sft%2Fee6d0051fc665ff18fd5b4518a22e726a9725c14%2F",
+      "infohash": "b2fafb8da47893f2f99ae389b3a0d45f2da3e882",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T04:14:59.734Z",
+      "infohashV2": "69236530f2045ce26843204370dd5ef8c116432a3955550e02c75c3f739b54eb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ee6d0051fc665ff18fd5b4518a22e726a9725c14",
+      "infohash": "b2fafb8da47893f2f99ae389b3a0d45f2da3e882",
+      "infohash_v2": "69236530f2045ce26843204370dd5ef8c116432a3955550e02c75c3f739b54eb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T04:14:59.734Z",
+      "magnet": "magnet:?xt=urn:btih:b2fafb8da47893f2f99ae389b3a0d45f2da3e882&xt=urn:btmh:122069236530f2045ce26843204370dd5ef8c116432a3955550e02c75c3f739b54eb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongkangZOU%2Fevoxtral-realtime-sft%2Fee6d0051fc665ff18fd5b4518a22e726a9725c14%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b2fafb8da47893f2f99ae389b3a0d45f2da3e882&xt=urn:btmh:122069236530f2045ce26843204370dd5ef8c116432a3955550e02c75c3f739b54eb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongkangZOU%2Fevoxtral-realtime-sft%2Fee6d0051fc665ff18fd5b4518a22e726a9725c14%2F"
+  ],
+  "torrents": []
+}

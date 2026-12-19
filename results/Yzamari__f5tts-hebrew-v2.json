@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yzamari/f5tts-hebrew-v2",
+  "fetched_at": "2026-12-19T08:47:51.299045+00:00",
+  "owner": "Yzamari",
+  "model": "f5tts-hebrew-v2",
+  "swarms": [
+    {
+      "id": "d14c3cca-db05-43d7-998c-49b86b1be834",
+      "revision": "d6f8a458923b9811d55571d628d41a4828168f77",
+      "magnet": "magnet:?xt=urn:btih:04a7814f1f220cef34ebe80f1d3714d4cb73b14d&xt=urn:btmh:1220bdf07e89cf143f7d6c8ebe4b87c99ba3694da30bbed671889f92a237a861ebbc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYzamari%2Ff5tts-hebrew-v2%2Fd6f8a458923b9811d55571d628d41a4828168f77%2F",
+      "infohash": "04a7814f1f220cef34ebe80f1d3714d4cb73b14d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T03:08:13.840Z",
+      "infohashV2": "bdf07e89cf143f7d6c8ebe4b87c99ba3694da30bbed671889f92a237a861ebbc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d6f8a458923b9811d55571d628d41a4828168f77",
+      "infohash": "04a7814f1f220cef34ebe80f1d3714d4cb73b14d",
+      "infohash_v2": "bdf07e89cf143f7d6c8ebe4b87c99ba3694da30bbed671889f92a237a861ebbc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T03:08:13.840Z",
+      "magnet": "magnet:?xt=urn:btih:04a7814f1f220cef34ebe80f1d3714d4cb73b14d&xt=urn:btmh:1220bdf07e89cf143f7d6c8ebe4b87c99ba3694da30bbed671889f92a237a861ebbc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYzamari%2Ff5tts-hebrew-v2%2Fd6f8a458923b9811d55571d628d41a4828168f77%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:04a7814f1f220cef34ebe80f1d3714d4cb73b14d&xt=urn:btmh:1220bdf07e89cf143f7d6c8ebe4b87c99ba3694da30bbed671889f92a237a861ebbc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYzamari%2Ff5tts-hebrew-v2%2Fd6f8a458923b9811d55571d628d41a4828168f77%2F"
+  ],
+  "torrents": []
+}

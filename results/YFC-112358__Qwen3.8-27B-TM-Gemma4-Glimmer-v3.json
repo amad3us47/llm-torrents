@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YFC-112358/Qwen3.8-27B-TM-Gemma4-Glimmer-v3",
+  "fetched_at": "2026-12-19T07:12:17.787106+00:00",
+  "owner": "YFC-112358",
+  "model": "Qwen3.8-27B-TM-Gemma4-Glimmer-v3",
+  "swarms": [
+    {
+      "id": "200fac1a-3098-45d2-b94e-25d05366d45e",
+      "revision": "7177b57a854d271e0bd640bb4d5183da3433c27c",
+      "magnet": "magnet:?xt=urn:btih:de1ef9d2f4d19d760cc9149ff5973a9ab87fdb7f&xt=urn:btmh:1220531727f3fff261ef26eb3a9a92876f7ab42bd59eb5bee0be021669e9842586da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYFC-112358%2FQwen3.8-27B-TM-Gemma4-Glimmer-v3%2F7177b57a854d271e0bd640bb4d5183da3433c27c%2F",
+      "infohash": "de1ef9d2f4d19d760cc9149ff5973a9ab87fdb7f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T14:37:04.069Z",
+      "infohashV2": "531727f3fff261ef26eb3a9a92876f7ab42bd59eb5bee0be021669e9842586da",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7177b57a854d271e0bd640bb4d5183da3433c27c",
+      "infohash": "de1ef9d2f4d19d760cc9149ff5973a9ab87fdb7f",
+      "infohash_v2": "531727f3fff261ef26eb3a9a92876f7ab42bd59eb5bee0be021669e9842586da",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T14:37:04.069Z",
+      "magnet": "magnet:?xt=urn:btih:de1ef9d2f4d19d760cc9149ff5973a9ab87fdb7f&xt=urn:btmh:1220531727f3fff261ef26eb3a9a92876f7ab42bd59eb5bee0be021669e9842586da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYFC-112358%2FQwen3.8-27B-TM-Gemma4-Glimmer-v3%2F7177b57a854d271e0bd640bb4d5183da3433c27c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:de1ef9d2f4d19d760cc9149ff5973a9ab87fdb7f&xt=urn:btmh:1220531727f3fff261ef26eb3a9a92876f7ab42bd59eb5bee0be021669e9842586da&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYFC-112358%2FQwen3.8-27B-TM-Gemma4-Glimmer-v3%2F7177b57a854d271e0bd640bb4d5183da3433c27c%2F"
+  ],
+  "torrents": []
+}

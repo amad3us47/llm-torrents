@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/open_llama_3b-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T08:14:32.933620+00:00",
+  "owner": "ysn-rfd",
+  "model": "open_llama_3b-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "d6bd8b9f-30be-4ad1-9cc5-1129e901963a",
+      "revision": "dd2870f7e6d864c69e9b3d837213bf10d97dc5b7",
+      "magnet": "magnet:?xt=urn:btih:5c49476a460c004d15ef5b28e73ffc77d2a1ce04&xt=urn:btmh:122061d19b6d2bd2a34f545426e5a482d197af906d189a5105cbce2a158e053f8c57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fopen_llama_3b-Q4_K_M-GGUF%2Fdd2870f7e6d864c69e9b3d837213bf10d97dc5b7%2F",
+      "infohash": "5c49476a460c004d15ef5b28e73ffc77d2a1ce04",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:19:31.644Z",
+      "infohashV2": "61d19b6d2bd2a34f545426e5a482d197af906d189a5105cbce2a158e053f8c57",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dd2870f7e6d864c69e9b3d837213bf10d97dc5b7",
+      "infohash": "5c49476a460c004d15ef5b28e73ffc77d2a1ce04",
+      "infohash_v2": "61d19b6d2bd2a34f545426e5a482d197af906d189a5105cbce2a158e053f8c57",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:19:31.644Z",
+      "magnet": "magnet:?xt=urn:btih:5c49476a460c004d15ef5b28e73ffc77d2a1ce04&xt=urn:btmh:122061d19b6d2bd2a34f545426e5a482d197af906d189a5105cbce2a158e053f8c57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fopen_llama_3b-Q4_K_M-GGUF%2Fdd2870f7e6d864c69e9b3d837213bf10d97dc5b7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5c49476a460c004d15ef5b28e73ffc77d2a1ce04&xt=urn:btmh:122061d19b6d2bd2a34f545426e5a482d197af906d189a5105cbce2a158e053f8c57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fopen_llama_3b-Q4_K_M-GGUF%2Fdd2870f7e6d864c69e9b3d837213bf10d97dc5b7%2F"
+  ],
+  "torrents": []
+}

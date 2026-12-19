@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrrhall/qwen3-student-qwen3_compressed_distilled",
+  "fetched_at": "2026-12-19T08:09:44.226628+00:00",
+  "owner": "yrrhall",
+  "model": "qwen3-student-qwen3_compressed_distilled",
+  "swarms": [
+    {
+      "id": "c0a52807-dca9-4b5d-ad04-e76db895ff92",
+      "revision": "d1cefd6297e00ef5fef15b62ff2d5f2dcebd5aba",
+      "magnet": "magnet:?xt=urn:btih:ebdfc273ef1c1680632ffd3d92c0a4c4d3b20a23&xt=urn:btmh:1220288a012dd92f0a6de93c734dc47745eb421434f5ac488a91b2334b84c7b28f10&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fqwen3-student-qwen3_compressed_distilled%2Fd1cefd6297e00ef5fef15b62ff2d5f2dcebd5aba%2F",
+      "infohash": "ebdfc273ef1c1680632ffd3d92c0a4c4d3b20a23",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-05T07:48:27.459Z",
+      "infohashV2": "288a012dd92f0a6de93c734dc47745eb421434f5ac488a91b2334b84c7b28f10",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d1cefd6297e00ef5fef15b62ff2d5f2dcebd5aba",
+      "infohash": "ebdfc273ef1c1680632ffd3d92c0a4c4d3b20a23",
+      "infohash_v2": "288a012dd92f0a6de93c734dc47745eb421434f5ac488a91b2334b84c7b28f10",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-05T07:48:27.459Z",
+      "magnet": "magnet:?xt=urn:btih:ebdfc273ef1c1680632ffd3d92c0a4c4d3b20a23&xt=urn:btmh:1220288a012dd92f0a6de93c734dc47745eb421434f5ac488a91b2334b84c7b28f10&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fqwen3-student-qwen3_compressed_distilled%2Fd1cefd6297e00ef5fef15b62ff2d5f2dcebd5aba%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ebdfc273ef1c1680632ffd3d92c0a4c4d3b20a23&xt=urn:btmh:1220288a012dd92f0a6de93c734dc47745eb421434f5ac488a91b2334b84c7b28f10&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fqwen3-student-qwen3_compressed_distilled%2Fd1cefd6297e00ef5fef15b62ff2d5f2dcebd5aba%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zehao888/gpt2-mydataset",
+  "fetched_at": "2026-12-19T09:08:09.778999+00:00",
+  "owner": "zehao888",
+  "model": "gpt2-mydataset",
+  "swarms": [
+    {
+      "id": "9f0651d6-6af3-4b95-85f3-130cd27c93bc",
+      "revision": "df14af9058c8b3cca60022226048a496685ac7cc",
+      "magnet": "magnet:?xt=urn:btih:3c2b6cc718d852a4e78cc858c57a11883cba73e7&xt=urn:btmh:1220ae5d3e69b2bb063079418fee4f56970fd885b71db39708ea353e9a10bd9ff916&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehao888%2Fgpt2-mydataset%2Fdf14af9058c8b3cca60022226048a496685ac7cc%2F",
+      "infohash": "3c2b6cc718d852a4e78cc858c57a11883cba73e7",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T19:19:56.950Z",
+      "infohashV2": "ae5d3e69b2bb063079418fee4f56970fd885b71db39708ea353e9a10bd9ff916",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "df14af9058c8b3cca60022226048a496685ac7cc",
+      "infohash": "3c2b6cc718d852a4e78cc858c57a11883cba73e7",
+      "infohash_v2": "ae5d3e69b2bb063079418fee4f56970fd885b71db39708ea353e9a10bd9ff916",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T19:19:56.950Z",
+      "magnet": "magnet:?xt=urn:btih:3c2b6cc718d852a4e78cc858c57a11883cba73e7&xt=urn:btmh:1220ae5d3e69b2bb063079418fee4f56970fd885b71db39708ea353e9a10bd9ff916&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehao888%2Fgpt2-mydataset%2Fdf14af9058c8b3cca60022226048a496685ac7cc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3c2b6cc718d852a4e78cc858c57a11883cba73e7&xt=urn:btmh:1220ae5d3e69b2bb063079418fee4f56970fd885b71db39708ea353e9a10bd9ff916&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehao888%2Fgpt2-mydataset%2Fdf14af9058c8b3cca60022226048a496685ac7cc%2F"
+  ],
+  "torrents": []
+}

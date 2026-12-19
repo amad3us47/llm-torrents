@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yongxianwei/Qwen2.5-VL-32B-Grounding",
+  "fetched_at": "2026-12-19T07:40:08.278138+00:00",
+  "owner": "yongxianwei",
+  "model": "Qwen2.5-VL-32B-Grounding",
+  "swarms": [
+    {
+      "id": "b9cea10f-090f-4282-ba8b-be10c9c498c9",
+      "revision": "859c28ccae1572669ccc4a2c2578da6b4cf1424a",
+      "magnet": "magnet:?xt=urn:btih:5d52e6a2704515f2d7e4e634f51dba324abfb604&xt=urn:btmh:12206bb431b38b7508aae82dd8bac2520989d59ed829314603d3b18469c73ca8b961&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongxianwei%2FQwen2.5-VL-32B-Grounding%2F859c28ccae1572669ccc4a2c2578da6b4cf1424a%2F",
+      "infohash": "5d52e6a2704515f2d7e4e634f51dba324abfb604",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:05:04.391Z",
+      "infohashV2": "6bb431b38b7508aae82dd8bac2520989d59ed829314603d3b18469c73ca8b961",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "859c28ccae1572669ccc4a2c2578da6b4cf1424a",
+      "infohash": "5d52e6a2704515f2d7e4e634f51dba324abfb604",
+      "infohash_v2": "6bb431b38b7508aae82dd8bac2520989d59ed829314603d3b18469c73ca8b961",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:05:04.391Z",
+      "magnet": "magnet:?xt=urn:btih:5d52e6a2704515f2d7e4e634f51dba324abfb604&xt=urn:btmh:12206bb431b38b7508aae82dd8bac2520989d59ed829314603d3b18469c73ca8b961&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongxianwei%2FQwen2.5-VL-32B-Grounding%2F859c28ccae1572669ccc4a2c2578da6b4cf1424a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5d52e6a2704515f2d7e4e634f51dba324abfb604&xt=urn:btmh:12206bb431b38b7508aae82dd8bac2520989d59ed829314603d3b18469c73ca8b961&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongxianwei%2FQwen2.5-VL-32B-Grounding%2F859c28ccae1572669ccc4a2c2578da6b4cf1424a%2F"
+  ],
+  "torrents": []
+}

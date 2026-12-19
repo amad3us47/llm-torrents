@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanauto/Qwen4-35B-A3B-Heretic-NVFP4",
+  "fetched_at": "2026-12-19T06:42:04.491215+00:00",
+  "owner": "yanauto",
+  "model": "Qwen4-35B-A3B-Heretic-NVFP4",
+  "swarms": [
+    {
+      "id": "eef97ef2-6a0c-4ad3-94c5-c9dd3f14f62e",
+      "revision": "d93e0f3ac34768fb4323fc41e39d76f68cc85700",
+      "magnet": "magnet:?xt=urn:btih:906350accd9397642d79ed6ac689705a64281bf7&xt=urn:btmh:122002845001e675c1010213fb20bef791f38daee80fa4a01b88a8c93b516e5fa0df&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FQwen4-35B-A3B-Heretic-NVFP4%2Fd93e0f3ac34768fb4323fc41e39d76f68cc85700%2F",
+      "infohash": "906350accd9397642d79ed6ac689705a64281bf7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T05:12:14.076Z",
+      "infohashV2": "02845001e675c1010213fb20bef791f38daee80fa4a01b88a8c93b516e5fa0df",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d93e0f3ac34768fb4323fc41e39d76f68cc85700",
+      "infohash": "906350accd9397642d79ed6ac689705a64281bf7",
+      "infohash_v2": "02845001e675c1010213fb20bef791f38daee80fa4a01b88a8c93b516e5fa0df",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T05:12:14.076Z",
+      "magnet": "magnet:?xt=urn:btih:906350accd9397642d79ed6ac689705a64281bf7&xt=urn:btmh:122002845001e675c1010213fb20bef791f38daee80fa4a01b88a8c93b516e5fa0df&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FQwen4-35B-A3B-Heretic-NVFP4%2Fd93e0f3ac34768fb4323fc41e39d76f68cc85700%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:906350accd9397642d79ed6ac689705a64281bf7&xt=urn:btmh:122002845001e675c1010213fb20bef791f38daee80fa4a01b88a8c93b516e5fa0df&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FQwen4-35B-A3B-Heretic-NVFP4%2Fd93e0f3ac34768fb4323fc41e39d76f68cc85700%2F"
+  ],
+  "torrents": []
+}

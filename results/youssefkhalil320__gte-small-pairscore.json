@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youssefkhalil320/gte-small-pairscore",
+  "fetched_at": "2026-12-19T08:01:42.100303+00:00",
+  "owner": "youssefkhalil320",
+  "model": "gte-small-pairscore",
+  "swarms": [
+    {
+      "id": "eeb82bc0-7883-44fe-a349-402f2564f55e",
+      "revision": "01cce3b9013cd23a7e59c6a11c31ac183851de11",
+      "magnet": "magnet:?xt=urn:btih:40751e2c1c124bd85edae42c75d222aa724e2e9e&xt=urn:btmh:1220a533f34ad6cd88bc80fdab8890ae845bcb155c197cccbe3622d020be995e1cbb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefkhalil320%2Fgte-small-pairscore%2F01cce3b9013cd23a7e59c6a11c31ac183851de11%2F",
+      "infohash": "40751e2c1c124bd85edae42c75d222aa724e2e9e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-17T11:58:58.348Z",
+      "infohashV2": "a533f34ad6cd88bc80fdab8890ae845bcb155c197cccbe3622d020be995e1cbb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "01cce3b9013cd23a7e59c6a11c31ac183851de11",
+      "infohash": "40751e2c1c124bd85edae42c75d222aa724e2e9e",
+      "infohash_v2": "a533f34ad6cd88bc80fdab8890ae845bcb155c197cccbe3622d020be995e1cbb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-17T11:58:58.348Z",
+      "magnet": "magnet:?xt=urn:btih:40751e2c1c124bd85edae42c75d222aa724e2e9e&xt=urn:btmh:1220a533f34ad6cd88bc80fdab8890ae845bcb155c197cccbe3622d020be995e1cbb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefkhalil320%2Fgte-small-pairscore%2F01cce3b9013cd23a7e59c6a11c31ac183851de11%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:40751e2c1c124bd85edae42c75d222aa724e2e9e&xt=urn:btmh:1220a533f34ad6cd88bc80fdab8890ae845bcb155c197cccbe3622d020be995e1cbb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefkhalil320%2Fgte-small-pairscore%2F01cce3b9013cd23a7e59c6a11c31ac183851de11%2F"
+  ],
+  "torrents": []
+}

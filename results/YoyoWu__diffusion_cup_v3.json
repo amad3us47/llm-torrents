@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoyoWu/diffusion_cup_v3",
+  "fetched_at": "2026-12-19T08:06:53.681708+00:00",
+  "owner": "YoyoWu",
+  "model": "diffusion_cup_v3",
+  "swarms": [
+    {
+      "id": "d2cc5750-aaea-4939-a9be-9441d901f0ad",
+      "revision": "55d3bbe3060c73cac71b33e1afe8dc8d4c02d5ef",
+      "magnet": "magnet:?xt=urn:btih:d73b17b29f2db26336ee8416f604aac7b6cfa50f&xt=urn:btmh:1220e3f9141f2a450ed79915ea8e4e3281240428ca52aa439bd0fa0a223d6cc0f1f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoyoWu%2Fdiffusion_cup_v3%2F55d3bbe3060c73cac71b33e1afe8dc8d4c02d5ef%2F",
+      "infohash": "d73b17b29f2db26336ee8416f604aac7b6cfa50f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T13:56:14.208Z",
+      "infohashV2": "e3f9141f2a450ed79915ea8e4e3281240428ca52aa439bd0fa0a223d6cc0f1f0",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "55d3bbe3060c73cac71b33e1afe8dc8d4c02d5ef",
+      "infohash": "d73b17b29f2db26336ee8416f604aac7b6cfa50f",
+      "infohash_v2": "e3f9141f2a450ed79915ea8e4e3281240428ca52aa439bd0fa0a223d6cc0f1f0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T13:56:14.208Z",
+      "magnet": "magnet:?xt=urn:btih:d73b17b29f2db26336ee8416f604aac7b6cfa50f&xt=urn:btmh:1220e3f9141f2a450ed79915ea8e4e3281240428ca52aa439bd0fa0a223d6cc0f1f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoyoWu%2Fdiffusion_cup_v3%2F55d3bbe3060c73cac71b33e1afe8dc8d4c02d5ef%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d73b17b29f2db26336ee8416f604aac7b6cfa50f&xt=urn:btmh:1220e3f9141f2a450ed79915ea8e4e3281240428ca52aa439bd0fa0a223d6cc0f1f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoyoWu%2Fdiffusion_cup_v3%2F55d3bbe3060c73cac71b33e1afe8dc8d4c02d5ef%2F"
+  ],
+  "torrents": []
+}

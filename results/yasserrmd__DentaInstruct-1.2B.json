@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/DentaInstruct-1.2B",
+  "fetched_at": "2026-12-19T06:53:33.555745+00:00",
+  "owner": "yasserrmd",
+  "model": "DentaInstruct-1.2B",
+  "swarms": [
+    {
+      "id": "12c77e4e-264a-4ce1-a860-ff57519de97f",
+      "revision": "8a7b38c1fa12ae8ac357213bc4fb33d7b0d72f52",
+      "magnet": "magnet:?xt=urn:btih:eb21ce886fc4b59dd1eeed8b72cd1211a974d2af&xt=urn:btmh:1220e991ad76c30a95fbcb03ba129efb170f7c0be71ee8de59171fe2bf269e77f044&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FDentaInstruct-1.2B%2F8a7b38c1fa12ae8ac357213bc4fb33d7b0d72f52%2F",
+      "infohash": "eb21ce886fc4b59dd1eeed8b72cd1211a974d2af",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T09:17:21.080Z",
+      "infohashV2": "e991ad76c30a95fbcb03ba129efb170f7c0be71ee8de59171fe2bf269e77f044",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8a7b38c1fa12ae8ac357213bc4fb33d7b0d72f52",
+      "infohash": "eb21ce886fc4b59dd1eeed8b72cd1211a974d2af",
+      "infohash_v2": "e991ad76c30a95fbcb03ba129efb170f7c0be71ee8de59171fe2bf269e77f044",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T09:17:21.080Z",
+      "magnet": "magnet:?xt=urn:btih:eb21ce886fc4b59dd1eeed8b72cd1211a974d2af&xt=urn:btmh:1220e991ad76c30a95fbcb03ba129efb170f7c0be71ee8de59171fe2bf269e77f044&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FDentaInstruct-1.2B%2F8a7b38c1fa12ae8ac357213bc4fb33d7b0d72f52%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eb21ce886fc4b59dd1eeed8b72cd1211a974d2af&xt=urn:btmh:1220e991ad76c30a95fbcb03ba129efb170f7c0be71ee8de59171fe2bf269e77f044&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FDentaInstruct-1.2B%2F8a7b38c1fa12ae8ac357213bc4fb33d7b0d72f52%2F"
+  ],
+  "torrents": []
+}

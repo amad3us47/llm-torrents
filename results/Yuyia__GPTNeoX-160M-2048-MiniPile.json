@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuyia/GPTNeoX-160M-2048-MiniPile",
+  "fetched_at": "2026-12-19T08:44:55.290438+00:00",
+  "owner": "Yuyia",
+  "model": "GPTNeoX-160M-2048-MiniPile",
+  "swarms": [
+    {
+      "id": "6506b4f8-3e8d-4673-8327-127f777656e6",
+      "revision": "9966484fe05f825e86b1608c7d41d6ba4710f695",
+      "magnet": "magnet:?xt=urn:btih:ea0282b2f559bf4bec2b2037d9e7e80aa922acc2&xt=urn:btmh:122018520fd0e9edb32010cf5990fb21cae0befdce1c752731f338cf47525ce354f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyia%2FGPTNeoX-160M-2048-MiniPile%2F9966484fe05f825e86b1608c7d41d6ba4710f695%2F",
+      "infohash": "ea0282b2f559bf4bec2b2037d9e7e80aa922acc2",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T14:55:45.222Z",
+      "infohashV2": "18520fd0e9edb32010cf5990fb21cae0befdce1c752731f338cf47525ce354f0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9966484fe05f825e86b1608c7d41d6ba4710f695",
+      "infohash": "ea0282b2f559bf4bec2b2037d9e7e80aa922acc2",
+      "infohash_v2": "18520fd0e9edb32010cf5990fb21cae0befdce1c752731f338cf47525ce354f0",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T14:55:45.222Z",
+      "magnet": "magnet:?xt=urn:btih:ea0282b2f559bf4bec2b2037d9e7e80aa922acc2&xt=urn:btmh:122018520fd0e9edb32010cf5990fb21cae0befdce1c752731f338cf47525ce354f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyia%2FGPTNeoX-160M-2048-MiniPile%2F9966484fe05f825e86b1608c7d41d6ba4710f695%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ea0282b2f559bf4bec2b2037d9e7e80aa922acc2&xt=urn:btmh:122018520fd0e9edb32010cf5990fb21cae0befdce1c752731f338cf47525ce354f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyia%2FGPTNeoX-160M-2048-MiniPile%2F9966484fe05f825e86b1608c7d41d6ba4710f695%2F"
+  ],
+  "torrents": []
+}

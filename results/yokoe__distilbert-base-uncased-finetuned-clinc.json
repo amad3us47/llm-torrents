@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yokoe/distilbert-base-uncased-finetuned-clinc",
+  "fetched_at": "2026-12-19T07:37:35.348165+00:00",
+  "owner": "yokoe",
+  "model": "distilbert-base-uncased-finetuned-clinc",
+  "swarms": [
+    {
+      "id": "55a2f89c-ff04-408a-ba5a-9ad75f719672",
+      "revision": "cff38deff79064bce2e154b9463ebc47e5e5c4ef",
+      "magnet": "magnet:?xt=urn:btih:69cc39730aedea0b2b484379607393941fd519af&xt=urn:btmh:12207da793c1c205ea5fb687202db52b0f2ccf1fda9e07361b2c80a6417df3d0a8a7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Fdistilbert-base-uncased-finetuned-clinc%2Fcff38deff79064bce2e154b9463ebc47e5e5c4ef%2F",
+      "infohash": "69cc39730aedea0b2b484379607393941fd519af",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T22:55:56.171Z",
+      "infohashV2": "7da793c1c205ea5fb687202db52b0f2ccf1fda9e07361b2c80a6417df3d0a8a7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cff38deff79064bce2e154b9463ebc47e5e5c4ef",
+      "infohash": "69cc39730aedea0b2b484379607393941fd519af",
+      "infohash_v2": "7da793c1c205ea5fb687202db52b0f2ccf1fda9e07361b2c80a6417df3d0a8a7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T22:55:56.171Z",
+      "magnet": "magnet:?xt=urn:btih:69cc39730aedea0b2b484379607393941fd519af&xt=urn:btmh:12207da793c1c205ea5fb687202db52b0f2ccf1fda9e07361b2c80a6417df3d0a8a7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Fdistilbert-base-uncased-finetuned-clinc%2Fcff38deff79064bce2e154b9463ebc47e5e5c4ef%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:69cc39730aedea0b2b484379607393941fd519af&xt=urn:btmh:12207da793c1c205ea5fb687202db52b0f2ccf1fda9e07361b2c80a6417df3d0a8a7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Fdistilbert-base-uncased-finetuned-clinc%2Fcff38deff79064bce2e154b9463ebc47e5e5c4ef%2F"
+  ],
+  "torrents": []
+}

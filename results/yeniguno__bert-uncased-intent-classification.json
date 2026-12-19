@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeniguno/bert-uncased-intent-classification",
+  "fetched_at": "2026-12-19T07:05:06.099594+00:00",
+  "owner": "yeniguno",
+  "model": "bert-uncased-intent-classification",
+  "swarms": [
+    {
+      "id": "e2abf30d-c85f-445b-9a04-762fa0129b7f",
+      "revision": "8caf4318fa58f70fe355088687e912622ae83c51",
+      "magnet": "magnet:?xt=urn:btih:fa5e4ac1bbde21a8ea42f4ca80895fc3f7ed7832&xt=urn:btmh:1220f829e6aa6ce37a90f92c7f25b467e6626c2b34a21a3f74eed4b9d3a9ac74eb68&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeniguno%2Fbert-uncased-intent-classification%2F8caf4318fa58f70fe355088687e912622ae83c51%2F",
+      "infohash": "fa5e4ac1bbde21a8ea42f4ca80895fc3f7ed7832",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T13:07:42.457Z",
+      "infohashV2": "f829e6aa6ce37a90f92c7f25b467e6626c2b34a21a3f74eed4b9d3a9ac74eb68",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8caf4318fa58f70fe355088687e912622ae83c51",
+      "infohash": "fa5e4ac1bbde21a8ea42f4ca80895fc3f7ed7832",
+      "infohash_v2": "f829e6aa6ce37a90f92c7f25b467e6626c2b34a21a3f74eed4b9d3a9ac74eb68",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T13:07:42.457Z",
+      "magnet": "magnet:?xt=urn:btih:fa5e4ac1bbde21a8ea42f4ca80895fc3f7ed7832&xt=urn:btmh:1220f829e6aa6ce37a90f92c7f25b467e6626c2b34a21a3f74eed4b9d3a9ac74eb68&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeniguno%2Fbert-uncased-intent-classification%2F8caf4318fa58f70fe355088687e912622ae83c51%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fa5e4ac1bbde21a8ea42f4ca80895fc3f7ed7832&xt=urn:btmh:1220f829e6aa6ce37a90f92c7f25b467e6626c2b34a21a3f74eed4b9d3a9ac74eb68&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeniguno%2Fbert-uncased-intent-classification%2F8caf4318fa58f70fe355088687e912622ae83c51%2F"
+  ],
+  "torrents": []
+}

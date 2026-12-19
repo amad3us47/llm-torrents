@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ychenNLP/arabic-ner-ace",
+  "fetched_at": "2026-12-19T06:59:58.035528+00:00",
+  "owner": "ychenNLP",
+  "model": "arabic-ner-ace",
+  "swarms": [
+    {
+      "id": "86898e03-2c97-494e-af32-3a58d28f50c5",
+      "revision": "2ea8baa63841c8f8bec9a1d8204589b951cc7455",
+      "magnet": "magnet:?xt=urn:btih:80749e76e167cdbed7bb456a6f52caff1f185050&xt=urn:btmh:1220f344965148aa0af6863f62a4c62fbb23537ea6dfa9b80644a183106cf200decf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FychenNLP%2Farabic-ner-ace%2F2ea8baa63841c8f8bec9a1d8204589b951cc7455%2F",
+      "infohash": "80749e76e167cdbed7bb456a6f52caff1f185050",
+      "license": "mit",
+      "reviewedAt": "2026-11-23T00:27:00.203Z",
+      "infohashV2": "f344965148aa0af6863f62a4c62fbb23537ea6dfa9b80644a183106cf200decf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2ea8baa63841c8f8bec9a1d8204589b951cc7455",
+      "infohash": "80749e76e167cdbed7bb456a6f52caff1f185050",
+      "infohash_v2": "f344965148aa0af6863f62a4c62fbb23537ea6dfa9b80644a183106cf200decf",
+      "license": "mit",
+      "reviewed_at": "2026-11-23T00:27:00.203Z",
+      "magnet": "magnet:?xt=urn:btih:80749e76e167cdbed7bb456a6f52caff1f185050&xt=urn:btmh:1220f344965148aa0af6863f62a4c62fbb23537ea6dfa9b80644a183106cf200decf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FychenNLP%2Farabic-ner-ace%2F2ea8baa63841c8f8bec9a1d8204589b951cc7455%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:80749e76e167cdbed7bb456a6f52caff1f185050&xt=urn:btmh:1220f344965148aa0af6863f62a4c62fbb23537ea6dfa9b80644a183106cf200decf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FychenNLP%2Farabic-ner-ace%2F2ea8baa63841c8f8bec9a1d8204589b951cc7455%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuehong136/qwen2.5-7b-gguf-f16-datav",
+  "fetched_at": "2026-12-19T08:26:02.066346+00:00",
+  "owner": "yuehong136",
+  "model": "qwen2.5-7b-gguf-f16-datav",
+  "swarms": [
+    {
+      "id": "4e92a274-549b-4837-9a6e-6b900111ac11",
+      "revision": "76c4fd05e506d037a0cdcbc4093e0e1ac36def36",
+      "magnet": "magnet:?xt=urn:btih:9048ffa1d3c66e1102266d049c8b909863c3efb0&xt=urn:btmh:1220e4c92d33ddf6828706c42e2d174b49c3975b28c933887cbb050452bd57b37f7b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuehong136%2Fqwen2.5-7b-gguf-f16-datav%2F76c4fd05e506d037a0cdcbc4093e0e1ac36def36%2F",
+      "infohash": "9048ffa1d3c66e1102266d049c8b909863c3efb0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:36:16.036Z",
+      "infohashV2": "e4c92d33ddf6828706c42e2d174b49c3975b28c933887cbb050452bd57b37f7b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "76c4fd05e506d037a0cdcbc4093e0e1ac36def36",
+      "infohash": "9048ffa1d3c66e1102266d049c8b909863c3efb0",
+      "infohash_v2": "e4c92d33ddf6828706c42e2d174b49c3975b28c933887cbb050452bd57b37f7b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:36:16.036Z",
+      "magnet": "magnet:?xt=urn:btih:9048ffa1d3c66e1102266d049c8b909863c3efb0&xt=urn:btmh:1220e4c92d33ddf6828706c42e2d174b49c3975b28c933887cbb050452bd57b37f7b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuehong136%2Fqwen2.5-7b-gguf-f16-datav%2F76c4fd05e506d037a0cdcbc4093e0e1ac36def36%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9048ffa1d3c66e1102266d049c8b909863c3efb0&xt=urn:btmh:1220e4c92d33ddf6828706c42e2d174b49c3975b28c933887cbb050452bd57b37f7b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuehong136%2Fqwen2.5-7b-gguf-f16-datav%2F76c4fd05e506d037a0cdcbc4093e0e1ac36def36%2F"
+  ],
+  "torrents": []
+}

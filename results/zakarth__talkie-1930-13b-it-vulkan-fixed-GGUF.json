@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zakarth/talkie-1930-13b-it-vulkan-fixed-GGUF",
+  "fetched_at": "2026-12-19T08:56:42.711962+00:00",
+  "owner": "zakarth",
+  "model": "talkie-1930-13b-it-vulkan-fixed-GGUF",
+  "swarms": [
+    {
+      "id": "003a1796-0dbd-451f-80f7-d4ed81ac82f5",
+      "revision": "031719224d71176d33a0434a4c8b041236739571",
+      "magnet": "magnet:?xt=urn:btih:1917f232b0e8e1f56b973e57a849d041d368c991&xt=urn:btmh:1220b3f1b62552996e4f6038301bf070f4b0dda3399a567f7aad6a3a87e36e39ac45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakarth%2Ftalkie-1930-13b-it-vulkan-fixed-GGUF%2F031719224d71176d33a0434a4c8b041236739571%2F",
+      "infohash": "1917f232b0e8e1f56b973e57a849d041d368c991",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:28:50.096Z",
+      "infohashV2": "b3f1b62552996e4f6038301bf070f4b0dda3399a567f7aad6a3a87e36e39ac45",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "031719224d71176d33a0434a4c8b041236739571",
+      "infohash": "1917f232b0e8e1f56b973e57a849d041d368c991",
+      "infohash_v2": "b3f1b62552996e4f6038301bf070f4b0dda3399a567f7aad6a3a87e36e39ac45",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:28:50.096Z",
+      "magnet": "magnet:?xt=urn:btih:1917f232b0e8e1f56b973e57a849d041d368c991&xt=urn:btmh:1220b3f1b62552996e4f6038301bf070f4b0dda3399a567f7aad6a3a87e36e39ac45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakarth%2Ftalkie-1930-13b-it-vulkan-fixed-GGUF%2F031719224d71176d33a0434a4c8b041236739571%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1917f232b0e8e1f56b973e57a849d041d368c991&xt=urn:btmh:1220b3f1b62552996e4f6038301bf070f4b0dda3399a567f7aad6a3a87e36e39ac45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakarth%2Ftalkie-1930-13b-it-vulkan-fixed-GGUF%2F031719224d71176d33a0434a4c8b041236739571%2F"
+  ],
+  "torrents": []
+}

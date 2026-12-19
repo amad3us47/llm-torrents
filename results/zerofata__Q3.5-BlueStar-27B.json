@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerofata/Q3.5-BlueStar-27B",
+  "fetched_at": "2026-12-19T09:23:28.297532+00:00",
+  "owner": "zerofata",
+  "model": "Q3.5-BlueStar-27B",
+  "swarms": [
+    {
+      "id": "fa0e342e-d5d9-46e4-a0d2-f4eb95055ce0",
+      "revision": "b7c8101c92062df438acbb3858560a21f7ccf874",
+      "magnet": "magnet:?xt=urn:btih:b9400b456abb9cb3d06c2df6d1c8ff1f31a1ce47&xt=urn:btmh:1220ea5371f76d62b0c918223a678f1ad764e9e4abbc16791c13e6033aa3612d4273&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FQ3.5-BlueStar-27B%2Fb7c8101c92062df438acbb3858560a21f7ccf874%2F",
+      "infohash": "b9400b456abb9cb3d06c2df6d1c8ff1f31a1ce47",
+      "license": "mit",
+      "reviewedAt": "2026-11-30T00:22:55.570Z",
+      "infohashV2": "ea5371f76d62b0c918223a678f1ad764e9e4abbc16791c13e6033aa3612d4273",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b7c8101c92062df438acbb3858560a21f7ccf874",
+      "infohash": "b9400b456abb9cb3d06c2df6d1c8ff1f31a1ce47",
+      "infohash_v2": "ea5371f76d62b0c918223a678f1ad764e9e4abbc16791c13e6033aa3612d4273",
+      "license": "mit",
+      "reviewed_at": "2026-11-30T00:22:55.570Z",
+      "magnet": "magnet:?xt=urn:btih:b9400b456abb9cb3d06c2df6d1c8ff1f31a1ce47&xt=urn:btmh:1220ea5371f76d62b0c918223a678f1ad764e9e4abbc16791c13e6033aa3612d4273&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FQ3.5-BlueStar-27B%2Fb7c8101c92062df438acbb3858560a21f7ccf874%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b9400b456abb9cb3d06c2df6d1c8ff1f31a1ce47&xt=urn:btmh:1220ea5371f76d62b0c918223a678f1ad764e9e4abbc16791c13e6033aa3612d4273&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FQ3.5-BlueStar-27B%2Fb7c8101c92062df438acbb3858560a21f7ccf874%2F"
+  ],
+  "torrents": []
+}

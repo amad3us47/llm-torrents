@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yorukot/gpt2-traning",
+  "fetched_at": "2026-12-19T07:44:27.452667+00:00",
+  "owner": "yorukot",
+  "model": "gpt2-traning",
+  "swarms": [
+    {
+      "id": "1cfaef99-f78e-4047-9b9a-c929bac90b18",
+      "revision": "124d79d892ea05279e43ab4882ffe5b3488a9fc3",
+      "magnet": "magnet:?xt=urn:btih:c725047604586673c7acfe02951fcffddbec3049&xt=urn:btmh:1220620798415068aca8d8f7d668cf848abf1751679df7ad6512481f107c9df2095b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyorukot%2Fgpt2-traning%2F124d79d892ea05279e43ab4882ffe5b3488a9fc3%2F",
+      "infohash": "c725047604586673c7acfe02951fcffddbec3049",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-05T11:16:24.267Z",
+      "infohashV2": "620798415068aca8d8f7d668cf848abf1751679df7ad6512481f107c9df2095b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "124d79d892ea05279e43ab4882ffe5b3488a9fc3",
+      "infohash": "c725047604586673c7acfe02951fcffddbec3049",
+      "infohash_v2": "620798415068aca8d8f7d668cf848abf1751679df7ad6512481f107c9df2095b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-05T11:16:24.267Z",
+      "magnet": "magnet:?xt=urn:btih:c725047604586673c7acfe02951fcffddbec3049&xt=urn:btmh:1220620798415068aca8d8f7d668cf848abf1751679df7ad6512481f107c9df2095b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyorukot%2Fgpt2-traning%2F124d79d892ea05279e43ab4882ffe5b3488a9fc3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c725047604586673c7acfe02951fcffddbec3049&xt=urn:btmh:1220620798415068aca8d8f7d668cf848abf1751679df7ad6512481f107c9df2095b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyorukot%2Fgpt2-traning%2F124d79d892ea05279e43ab4882ffe5b3488a9fc3%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yhyu13/manticore-13b-gptq-4bit",
+  "fetched_at": "2026-12-19T07:14:26.633392+00:00",
+  "owner": "Yhyu13",
+  "model": "manticore-13b-gptq-4bit",
+  "swarms": [
+    {
+      "id": "a4e510d2-02a7-461c-8768-bd56912e3a64",
+      "revision": "2b5cd1bebc2a7261227d1f36e268cc4d83cc9c64",
+      "magnet": "magnet:?xt=urn:btih:03fbc8aee05a87434b79614328ff022cfdd81392&xt=urn:btmh:1220ec1a88384debdba72cdb6a6fc1defbbd83f925d66fed0fc91cea850fc0714971&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fmanticore-13b-gptq-4bit%2F2b5cd1bebc2a7261227d1f36e268cc4d83cc9c64%2F",
+      "infohash": "03fbc8aee05a87434b79614328ff022cfdd81392",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T01:23:52.561Z",
+      "infohashV2": "ec1a88384debdba72cdb6a6fc1defbbd83f925d66fed0fc91cea850fc0714971",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2b5cd1bebc2a7261227d1f36e268cc4d83cc9c64",
+      "infohash": "03fbc8aee05a87434b79614328ff022cfdd81392",
+      "infohash_v2": "ec1a88384debdba72cdb6a6fc1defbbd83f925d66fed0fc91cea850fc0714971",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T01:23:52.561Z",
+      "magnet": "magnet:?xt=urn:btih:03fbc8aee05a87434b79614328ff022cfdd81392&xt=urn:btmh:1220ec1a88384debdba72cdb6a6fc1defbbd83f925d66fed0fc91cea850fc0714971&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fmanticore-13b-gptq-4bit%2F2b5cd1bebc2a7261227d1f36e268cc4d83cc9c64%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:03fbc8aee05a87434b79614328ff022cfdd81392&xt=urn:btmh:1220ec1a88384debdba72cdb6a6fc1defbbd83f925d66fed0fc91cea850fc0714971&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fmanticore-13b-gptq-4bit%2F2b5cd1bebc2a7261227d1f36e268cc4d83cc9c64%2F"
+  ],
+  "torrents": []
+}

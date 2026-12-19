@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysenarath/roberta-base-sentiment140",
+  "fetched_at": "2026-12-19T08:11:26.387255+00:00",
+  "owner": "ysenarath",
+  "model": "roberta-base-sentiment140",
+  "swarms": [
+    {
+      "id": "49b175c4-15ea-45e1-b00a-13cf29d7423d",
+      "revision": "d7a9c3718bb3c825877e5775c7303e84f01767fa",
+      "magnet": "magnet:?xt=urn:btih:8191f4afe28ef295eba77fbcfb6ed3d218a34a1c&xt=urn:btmh:1220c5e4804c239283e4b42daca712323ed63269eda6ab97b26b48df4575f3af68d5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysenarath%2Froberta-base-sentiment140%2Fd7a9c3718bb3c825877e5775c7303e84f01767fa%2F",
+      "infohash": "8191f4afe28ef295eba77fbcfb6ed3d218a34a1c",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T00:33:50.197Z",
+      "infohashV2": "c5e4804c239283e4b42daca712323ed63269eda6ab97b26b48df4575f3af68d5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d7a9c3718bb3c825877e5775c7303e84f01767fa",
+      "infohash": "8191f4afe28ef295eba77fbcfb6ed3d218a34a1c",
+      "infohash_v2": "c5e4804c239283e4b42daca712323ed63269eda6ab97b26b48df4575f3af68d5",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T00:33:50.197Z",
+      "magnet": "magnet:?xt=urn:btih:8191f4afe28ef295eba77fbcfb6ed3d218a34a1c&xt=urn:btmh:1220c5e4804c239283e4b42daca712323ed63269eda6ab97b26b48df4575f3af68d5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysenarath%2Froberta-base-sentiment140%2Fd7a9c3718bb3c825877e5775c7303e84f01767fa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8191f4afe28ef295eba77fbcfb6ed3d218a34a1c&xt=urn:btmh:1220c5e4804c239283e4b42daca712323ed63269eda6ab97b26b48df4575f3af68d5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysenarath%2Froberta-base-sentiment140%2Fd7a9c3718bb3c825877e5775c7303e84f01767fa%2F"
+  ],
+  "torrents": []
+}

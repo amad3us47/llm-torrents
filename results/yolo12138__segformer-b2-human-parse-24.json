@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yolo12138/segformer-b2-human-parse-24",
+  "fetched_at": "2026-12-19T07:38:24.270460+00:00",
+  "owner": "yolo12138",
+  "model": "segformer-b2-human-parse-24",
+  "swarms": [
+    {
+      "id": "77ebb7d0-f194-42ec-b313-eea328c461ec",
+      "revision": "9a0e89eba8751dd412de7370d879a75fec888b73",
+      "magnet": "magnet:?xt=urn:btih:5dfe429c4092e9c3b96f53e8ea2e403168d3feb8&xt=urn:btmh:12207c1c727711276b8bf257bb66908867f3a54cf9f8dc80753fb5232bb1e0fd96ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyolo12138%2Fsegformer-b2-human-parse-24%2F9a0e89eba8751dd412de7370d879a75fec888b73%2F",
+      "infohash": "5dfe429c4092e9c3b96f53e8ea2e403168d3feb8",
+      "license": "mit",
+      "reviewedAt": "2026-11-14T09:50:43.199Z",
+      "infohashV2": "7c1c727711276b8bf257bb66908867f3a54cf9f8dc80753fb5232bb1e0fd96ed",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9a0e89eba8751dd412de7370d879a75fec888b73",
+      "infohash": "5dfe429c4092e9c3b96f53e8ea2e403168d3feb8",
+      "infohash_v2": "7c1c727711276b8bf257bb66908867f3a54cf9f8dc80753fb5232bb1e0fd96ed",
+      "license": "mit",
+      "reviewed_at": "2026-11-14T09:50:43.199Z",
+      "magnet": "magnet:?xt=urn:btih:5dfe429c4092e9c3b96f53e8ea2e403168d3feb8&xt=urn:btmh:12207c1c727711276b8bf257bb66908867f3a54cf9f8dc80753fb5232bb1e0fd96ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyolo12138%2Fsegformer-b2-human-parse-24%2F9a0e89eba8751dd412de7370d879a75fec888b73%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5dfe429c4092e9c3b96f53e8ea2e403168d3feb8&xt=urn:btmh:12207c1c727711276b8bf257bb66908867f3a54cf9f8dc80753fb5232bb1e0fd96ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyolo12138%2Fsegformer-b2-human-parse-24%2F9a0e89eba8751dd412de7370d879a75fec888b73%2F"
+  ],
+  "torrents": []
+}

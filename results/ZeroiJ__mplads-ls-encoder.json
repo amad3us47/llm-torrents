@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeroiJ/mplads-ls-encoder",
+  "fetched_at": "2026-12-19T09:23:41.394414+00:00",
+  "owner": "ZeroiJ",
+  "model": "mplads-ls-encoder",
+  "swarms": [
+    {
+      "id": "0a4996de-39b5-45e0-9b10-adf1d1d6d597",
+      "revision": "96db17ba1240c4701e30a0f6beb332b2874c0573",
+      "magnet": "magnet:?xt=urn:btih:4d289a9a332e99e4c43c72f6d10528ff81b7585a&xt=urn:btmh:1220c8ac7c9e2d243391f2015557e30914d71b1aca92b4321fafe629d533e444b60c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroiJ%2Fmplads-ls-encoder%2F96db17ba1240c4701e30a0f6beb332b2874c0573%2F",
+      "infohash": "4d289a9a332e99e4c43c72f6d10528ff81b7585a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T19:01:22.217Z",
+      "infohashV2": "c8ac7c9e2d243391f2015557e30914d71b1aca92b4321fafe629d533e444b60c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "96db17ba1240c4701e30a0f6beb332b2874c0573",
+      "infohash": "4d289a9a332e99e4c43c72f6d10528ff81b7585a",
+      "infohash_v2": "c8ac7c9e2d243391f2015557e30914d71b1aca92b4321fafe629d533e444b60c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T19:01:22.217Z",
+      "magnet": "magnet:?xt=urn:btih:4d289a9a332e99e4c43c72f6d10528ff81b7585a&xt=urn:btmh:1220c8ac7c9e2d243391f2015557e30914d71b1aca92b4321fafe629d533e444b60c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroiJ%2Fmplads-ls-encoder%2F96db17ba1240c4701e30a0f6beb332b2874c0573%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4d289a9a332e99e4c43c72f6d10528ff81b7585a&xt=urn:btmh:1220c8ac7c9e2d243391f2015557e30914d71b1aca92b4321fafe629d533e444b60c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroiJ%2Fmplads-ls-encoder%2F96db17ba1240c4701e30a0f6beb332b2874c0573%2F"
+  ],
+  "torrents": []
+}

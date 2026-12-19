@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/phi4-reasoning-merged",
+  "fetched_at": "2026-12-19T07:28:01.570858+00:00",
+  "owner": "ykarout",
+  "model": "phi4-reasoning-merged",
+  "swarms": [
+    {
+      "id": "370dde55-4d28-4b51-a778-383dc24cded3",
+      "revision": "49be51b25a7c5847c54b1f8a2ecfb9021117814a",
+      "magnet": "magnet:?xt=urn:btih:eced5a228b8db23897bda6e7dc6bde46bb68db0f&xt=urn:btmh:12207b65410b7471cea962f926a6017afc92e3b687453f654e2beacf1a9c2b05720f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi4-reasoning-merged%2F49be51b25a7c5847c54b1f8a2ecfb9021117814a%2F",
+      "infohash": "eced5a228b8db23897bda6e7dc6bde46bb68db0f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:49:46.987Z",
+      "infohashV2": "7b65410b7471cea962f926a6017afc92e3b687453f654e2beacf1a9c2b05720f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "49be51b25a7c5847c54b1f8a2ecfb9021117814a",
+      "infohash": "eced5a228b8db23897bda6e7dc6bde46bb68db0f",
+      "infohash_v2": "7b65410b7471cea962f926a6017afc92e3b687453f654e2beacf1a9c2b05720f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:49:46.987Z",
+      "magnet": "magnet:?xt=urn:btih:eced5a228b8db23897bda6e7dc6bde46bb68db0f&xt=urn:btmh:12207b65410b7471cea962f926a6017afc92e3b687453f654e2beacf1a9c2b05720f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi4-reasoning-merged%2F49be51b25a7c5847c54b1f8a2ecfb9021117814a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eced5a228b8db23897bda6e7dc6bde46bb68db0f&xt=urn:btmh:12207b65410b7471cea962f926a6017afc92e3b687453f654e2beacf1a9c2b05720f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi4-reasoning-merged%2F49be51b25a7c5847c54b1f8a2ecfb9021117814a%2F"
+  ],
+  "torrents": []
+}

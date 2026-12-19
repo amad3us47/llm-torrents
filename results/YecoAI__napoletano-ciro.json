@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YecoAI/napoletano-ciro",
+  "fetched_at": "2026-12-19T07:02:07.437640+00:00",
+  "owner": "YecoAI",
+  "model": "napoletano-ciro",
+  "swarms": [
+    {
+      "id": "7d35a5b0-77f8-45cd-a634-dcaedbcd63a3",
+      "revision": "286622f10d8f0d14004a407fb137d343503fb040",
+      "magnet": "magnet:?xt=urn:btih:c3ef66d5a73d07b21198030c01627b2b4b7210b4&xt=urn:btmh:12209f526443cd5dc719c99aa1aa290b8bec04e3e87a0eb9867e3f9978d7536481aa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYecoAI%2Fnapoletano-ciro%2F286622f10d8f0d14004a407fb137d343503fb040%2F",
+      "infohash": "c3ef66d5a73d07b21198030c01627b2b4b7210b4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T22:18:19.960Z",
+      "infohashV2": "9f526443cd5dc719c99aa1aa290b8bec04e3e87a0eb9867e3f9978d7536481aa",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "286622f10d8f0d14004a407fb137d343503fb040",
+      "infohash": "c3ef66d5a73d07b21198030c01627b2b4b7210b4",
+      "infohash_v2": "9f526443cd5dc719c99aa1aa290b8bec04e3e87a0eb9867e3f9978d7536481aa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T22:18:19.960Z",
+      "magnet": "magnet:?xt=urn:btih:c3ef66d5a73d07b21198030c01627b2b4b7210b4&xt=urn:btmh:12209f526443cd5dc719c99aa1aa290b8bec04e3e87a0eb9867e3f9978d7536481aa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYecoAI%2Fnapoletano-ciro%2F286622f10d8f0d14004a407fb137d343503fb040%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c3ef66d5a73d07b21198030c01627b2b4b7210b4&xt=urn:btmh:12209f526443cd5dc719c99aa1aa290b8bec04e3e87a0eb9867e3f9978d7536481aa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYecoAI%2Fnapoletano-ciro%2F286622f10d8f0d14004a407fb137d343503fb040%2F"
+  ],
+  "torrents": []
+}

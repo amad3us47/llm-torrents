@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zaiyr-v1/distilhubert-finetuned-gtzan",
+  "fetched_at": "2026-12-19T08:56:29.874086+00:00",
+  "owner": "Zaiyr-v1",
+  "model": "distilhubert-finetuned-gtzan",
+  "swarms": [
+    {
+      "id": "4065831b-b72b-4c59-8984-516bfa41fc6a",
+      "revision": "9ae75100bdde4ab595d25c87dc55928664e1c738",
+      "magnet": "magnet:?xt=urn:btih:59894fc73f584ee85d09bb3ac2ed7e9920fdce30&xt=urn:btmh:12205f8f4c1770da3f3ce026f9d1cf2117b86c559c16bdeb9d883741a87217c6c74e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaiyr-v1%2Fdistilhubert-finetuned-gtzan%2F9ae75100bdde4ab595d25c87dc55928664e1c738%2F",
+      "infohash": "59894fc73f584ee85d09bb3ac2ed7e9920fdce30",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T05:17:51.432Z",
+      "infohashV2": "5f8f4c1770da3f3ce026f9d1cf2117b86c559c16bdeb9d883741a87217c6c74e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9ae75100bdde4ab595d25c87dc55928664e1c738",
+      "infohash": "59894fc73f584ee85d09bb3ac2ed7e9920fdce30",
+      "infohash_v2": "5f8f4c1770da3f3ce026f9d1cf2117b86c559c16bdeb9d883741a87217c6c74e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T05:17:51.432Z",
+      "magnet": "magnet:?xt=urn:btih:59894fc73f584ee85d09bb3ac2ed7e9920fdce30&xt=urn:btmh:12205f8f4c1770da3f3ce026f9d1cf2117b86c559c16bdeb9d883741a87217c6c74e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaiyr-v1%2Fdistilhubert-finetuned-gtzan%2F9ae75100bdde4ab595d25c87dc55928664e1c738%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:59894fc73f584ee85d09bb3ac2ed7e9920fdce30&xt=urn:btmh:12205f8f4c1770da3f3ce026f9d1cf2117b86c559c16bdeb9d883741a87217c6c74e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaiyr-v1%2Fdistilhubert-finetuned-gtzan%2F9ae75100bdde4ab595d25c87dc55928664e1c738%2F"
+  ],
+  "torrents": []
+}

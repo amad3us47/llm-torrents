@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yukiworks/Qwen3.8-27B-heretic-NSFW-GGUF",
+  "fetched_at": "2026-12-19T08:32:10.235772+00:00",
+  "owner": "yukiworks",
+  "model": "Qwen3.8-27B-heretic-NSFW-GGUF",
+  "swarms": [
+    {
+      "id": "ce5c6e7e-cbdd-4af6-acd9-ddee19cb8718",
+      "revision": "85c34afc3f4fac9b41451fa2239d8de5e6bd1370",
+      "magnet": "magnet:?xt=urn:btih:a113aa138e5823e400fc96a4c358d8831d14dacf&xt=urn:btmh:1220e03f14180f9e62527c526a105c8ee3ca565c89f9dd52c4bf8cc7efc57b24d9be&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2FQwen3.8-27B-heretic-NSFW-GGUF%2F85c34afc3f4fac9b41451fa2239d8de5e6bd1370%2F",
+      "infohash": "a113aa138e5823e400fc96a4c358d8831d14dacf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T04:07:05.128Z",
+      "infohashV2": "e03f14180f9e62527c526a105c8ee3ca565c89f9dd52c4bf8cc7efc57b24d9be",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "85c34afc3f4fac9b41451fa2239d8de5e6bd1370",
+      "infohash": "a113aa138e5823e400fc96a4c358d8831d14dacf",
+      "infohash_v2": "e03f14180f9e62527c526a105c8ee3ca565c89f9dd52c4bf8cc7efc57b24d9be",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T04:07:05.128Z",
+      "magnet": "magnet:?xt=urn:btih:a113aa138e5823e400fc96a4c358d8831d14dacf&xt=urn:btmh:1220e03f14180f9e62527c526a105c8ee3ca565c89f9dd52c4bf8cc7efc57b24d9be&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2FQwen3.8-27B-heretic-NSFW-GGUF%2F85c34afc3f4fac9b41451fa2239d8de5e6bd1370%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a113aa138e5823e400fc96a4c358d8831d14dacf&xt=urn:btmh:1220e03f14180f9e62527c526a105c8ee3ca565c89f9dd52c4bf8cc7efc57b24d9be&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2FQwen3.8-27B-heretic-NSFW-GGUF%2F85c34afc3f4fac9b41451fa2239d8de5e6bd1370%2F"
+  ],
+  "torrents": []
+}

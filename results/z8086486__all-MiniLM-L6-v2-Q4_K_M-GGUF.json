@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/z8086486/all-MiniLM-L6-v2-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T08:48:55.998478+00:00",
+  "owner": "z8086486",
+  "model": "all-MiniLM-L6-v2-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "0269d02c-0906-412d-92d2-c5ce29c31c89",
+      "revision": "366a45c6141372c3223e098df21e28083a46a4b1",
+      "magnet": "magnet:?xt=urn:btih:88720242b216772b40260bf4edae32f0d338be80&xt=urn:btmh:122010d65b1a7d435af9888c085de19508f3249c7151b5d70798ec2c5c7618b2ab3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fz8086486%2Fall-MiniLM-L6-v2-Q4_K_M-GGUF%2F366a45c6141372c3223e098df21e28083a46a4b1%2F",
+      "infohash": "88720242b216772b40260bf4edae32f0d338be80",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-31T23:34:35.523Z",
+      "infohashV2": "10d65b1a7d435af9888c085de19508f3249c7151b5d70798ec2c5c7618b2ab3c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "366a45c6141372c3223e098df21e28083a46a4b1",
+      "infohash": "88720242b216772b40260bf4edae32f0d338be80",
+      "infohash_v2": "10d65b1a7d435af9888c085de19508f3249c7151b5d70798ec2c5c7618b2ab3c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-31T23:34:35.523Z",
+      "magnet": "magnet:?xt=urn:btih:88720242b216772b40260bf4edae32f0d338be80&xt=urn:btmh:122010d65b1a7d435af9888c085de19508f3249c7151b5d70798ec2c5c7618b2ab3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fz8086486%2Fall-MiniLM-L6-v2-Q4_K_M-GGUF%2F366a45c6141372c3223e098df21e28083a46a4b1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:88720242b216772b40260bf4edae32f0d338be80&xt=urn:btmh:122010d65b1a7d435af9888c085de19508f3249c7151b5d70798ec2c5c7618b2ab3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fz8086486%2Fall-MiniLM-L6-v2-Q4_K_M-GGUF%2F366a45c6141372c3223e098df21e28083a46a4b1%2F"
+  ],
+  "torrents": []
+}

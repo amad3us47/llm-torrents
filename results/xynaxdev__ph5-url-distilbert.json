@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xynaxdev/ph5-url-distilbert",
+  "fetched_at": "2026-12-19T06:19:43.651444+00:00",
+  "owner": "xynaxdev",
+  "model": "ph5-url-distilbert",
+  "swarms": [
+    {
+      "id": "4676a965-5ff3-4f87-bf47-cf1ce71e981c",
+      "revision": "6f6fb445b93b90c24eef36321fe388112e1f533d",
+      "magnet": "magnet:?xt=urn:btih:87fcb375bbc458d3042b154861e2ae95f95d1b2e&xt=urn:btmh:12201f5f4c10545cb8950040e7695d08bf992784f4f39f8a4ee062c929038b2a3047&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxynaxdev%2Fph5-url-distilbert%2F6f6fb445b93b90c24eef36321fe388112e1f533d%2F",
+      "infohash": "87fcb375bbc458d3042b154861e2ae95f95d1b2e",
+      "license": "mit",
+      "reviewedAt": "2026-11-14T21:49:54.964Z",
+      "infohashV2": "1f5f4c10545cb8950040e7695d08bf992784f4f39f8a4ee062c929038b2a3047",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6f6fb445b93b90c24eef36321fe388112e1f533d",
+      "infohash": "87fcb375bbc458d3042b154861e2ae95f95d1b2e",
+      "infohash_v2": "1f5f4c10545cb8950040e7695d08bf992784f4f39f8a4ee062c929038b2a3047",
+      "license": "mit",
+      "reviewed_at": "2026-11-14T21:49:54.964Z",
+      "magnet": "magnet:?xt=urn:btih:87fcb375bbc458d3042b154861e2ae95f95d1b2e&xt=urn:btmh:12201f5f4c10545cb8950040e7695d08bf992784f4f39f8a4ee062c929038b2a3047&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxynaxdev%2Fph5-url-distilbert%2F6f6fb445b93b90c24eef36321fe388112e1f533d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:87fcb375bbc458d3042b154861e2ae95f95d1b2e&xt=urn:btmh:12201f5f4c10545cb8950040e7695d08bf992784f4f39f8a4ee062c929038b2a3047&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxynaxdev%2Fph5-url-distilbert%2F6f6fb445b93b90c24eef36321fe388112e1f533d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yesodbox/chinese-babylm-bpe-11",
+  "fetched_at": "2026-12-19T07:10:29.386739+00:00",
+  "owner": "Yesodbox",
+  "model": "chinese-babylm-bpe-11",
+  "swarms": [
+    {
+      "id": "bbc225ec-c683-4e96-8061-aa3cfc24cd5f",
+      "revision": "6ab724f130ff34c9f235e47cbf90d4baf6f4c01a",
+      "magnet": "magnet:?xt=urn:btih:0e8f6ae2dbd0d49929c3827a7b78d626fc7b0b6f&xt=urn:btmh:12204695652d170fd6af821818a90185cdb6e4680eb6cdb480e1b53f58a6fd3e87c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYesodbox%2Fchinese-babylm-bpe-11%2F6ab724f130ff34c9f235e47cbf90d4baf6f4c01a%2F",
+      "infohash": "0e8f6ae2dbd0d49929c3827a7b78d626fc7b0b6f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-15T04:51:07.328Z",
+      "infohashV2": "4695652d170fd6af821818a90185cdb6e4680eb6cdb480e1b53f58a6fd3e87c2",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6ab724f130ff34c9f235e47cbf90d4baf6f4c01a",
+      "infohash": "0e8f6ae2dbd0d49929c3827a7b78d626fc7b0b6f",
+      "infohash_v2": "4695652d170fd6af821818a90185cdb6e4680eb6cdb480e1b53f58a6fd3e87c2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-15T04:51:07.328Z",
+      "magnet": "magnet:?xt=urn:btih:0e8f6ae2dbd0d49929c3827a7b78d626fc7b0b6f&xt=urn:btmh:12204695652d170fd6af821818a90185cdb6e4680eb6cdb480e1b53f58a6fd3e87c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYesodbox%2Fchinese-babylm-bpe-11%2F6ab724f130ff34c9f235e47cbf90d4baf6f4c01a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0e8f6ae2dbd0d49929c3827a7b78d626fc7b0b6f&xt=urn:btmh:12204695652d170fd6af821818a90185cdb6e4680eb6cdb480e1b53f58a6fd3e87c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYesodbox%2Fchinese-babylm-bpe-11%2F6ab724f130ff34c9f235e47cbf90d4baf6f4c01a%2F"
+  ],
+  "torrents": []
+}

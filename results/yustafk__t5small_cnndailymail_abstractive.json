@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yustafk/t5small_cnndailymail_abstractive",
+  "fetched_at": "2026-12-19T08:39:20.788045+00:00",
+  "owner": "yustafk",
+  "model": "t5small_cnndailymail_abstractive",
+  "swarms": [
+    {
+      "id": "9ad0e78d-40e4-4008-95ad-3447c171360d",
+      "revision": "91bea080c74e3f01190543c3d2ce6e4e60fefa38",
+      "magnet": "magnet:?xt=urn:btih:234085f03203577ce301f9a076f4c6f540d95bf7&xt=urn:btmh:12200f2a99321351af54895a7888c0d48e228ff3aa40b55748c254ffd1df6acd6f96&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyustafk%2Ft5small_cnndailymail_abstractive%2F91bea080c74e3f01190543c3d2ce6e4e60fefa38%2F",
+      "infohash": "234085f03203577ce301f9a076f4c6f540d95bf7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T08:08:52.982Z",
+      "infohashV2": "0f2a99321351af54895a7888c0d48e228ff3aa40b55748c254ffd1df6acd6f96",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "91bea080c74e3f01190543c3d2ce6e4e60fefa38",
+      "infohash": "234085f03203577ce301f9a076f4c6f540d95bf7",
+      "infohash_v2": "0f2a99321351af54895a7888c0d48e228ff3aa40b55748c254ffd1df6acd6f96",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T08:08:52.982Z",
+      "magnet": "magnet:?xt=urn:btih:234085f03203577ce301f9a076f4c6f540d95bf7&xt=urn:btmh:12200f2a99321351af54895a7888c0d48e228ff3aa40b55748c254ffd1df6acd6f96&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyustafk%2Ft5small_cnndailymail_abstractive%2F91bea080c74e3f01190543c3d2ce6e4e60fefa38%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:234085f03203577ce301f9a076f4c6f540d95bf7&xt=urn:btmh:12200f2a99321351af54895a7888c0d48e228ff3aa40b55748c254ffd1df6acd6f96&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyustafk%2Ft5small_cnndailymail_abstractive%2F91bea080c74e3f01190543c3d2ce6e4e60fefa38%2F"
+  ],
+  "torrents": []
+}

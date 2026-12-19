@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yangyang1205/MobileLLM-60M",
+  "fetched_at": "2026-12-19T06:44:36.985522+00:00",
+  "owner": "Yangyang1205",
+  "model": "MobileLLM-60M",
+  "swarms": [
+    {
+      "id": "e96e86a5-2abc-4fd6-98eb-ac630bab2b17",
+      "revision": "1b6ca64ef484dda4adb921babe7f545e1dae043d",
+      "magnet": "magnet:?xt=urn:btih:fc961426a56308b3722a02cf79abde980048fd49&xt=urn:btmh:12203d75480cbd4358ff1751fabfabd8307df78486579c2665fc3820fedc52b441bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYangyang1205%2FMobileLLM-60M%2F1b6ca64ef484dda4adb921babe7f545e1dae043d%2F",
+      "infohash": "fc961426a56308b3722a02cf79abde980048fd49",
+      "license": "mit",
+      "reviewedAt": "2026-12-11T02:23:58.422Z",
+      "infohashV2": "3d75480cbd4358ff1751fabfabd8307df78486579c2665fc3820fedc52b441bb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1b6ca64ef484dda4adb921babe7f545e1dae043d",
+      "infohash": "fc961426a56308b3722a02cf79abde980048fd49",
+      "infohash_v2": "3d75480cbd4358ff1751fabfabd8307df78486579c2665fc3820fedc52b441bb",
+      "license": "mit",
+      "reviewed_at": "2026-12-11T02:23:58.422Z",
+      "magnet": "magnet:?xt=urn:btih:fc961426a56308b3722a02cf79abde980048fd49&xt=urn:btmh:12203d75480cbd4358ff1751fabfabd8307df78486579c2665fc3820fedc52b441bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYangyang1205%2FMobileLLM-60M%2F1b6ca64ef484dda4adb921babe7f545e1dae043d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fc961426a56308b3722a02cf79abde980048fd49&xt=urn:btmh:12203d75480cbd4358ff1751fabfabd8307df78486579c2665fc3820fedc52b441bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYangyang1205%2FMobileLLM-60M%2F1b6ca64ef484dda4adb921babe7f545e1dae043d%2F"
+  ],
+  "torrents": []
+}

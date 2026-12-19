@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/whisper-large-v3-turbo-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:18:55.437056+00:00",
+  "owner": "Xylolabs",
+  "model": "whisper-large-v3-turbo-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "d6060610-4abd-4198-bd34-e34ced3b575b",
+      "revision": "9b225433624fa6628862e90963776d7d204b41bc",
+      "magnet": "magnet:?xt=urn:btih:6d58a4973f43861c43cdd7d319e5ae173a80dc02&xt=urn:btmh:1220df03ac6d0ee224e71c9218a891450c054b8ac6219fceb7ee2ce6537c82d1b75f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-large-v3-turbo-Tenstorrent-Tensix%2F9b225433624fa6628862e90963776d7d204b41bc%2F",
+      "infohash": "6d58a4973f43861c43cdd7d319e5ae173a80dc02",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T11:00:03.388Z",
+      "infohashV2": "df03ac6d0ee224e71c9218a891450c054b8ac6219fceb7ee2ce6537c82d1b75f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9b225433624fa6628862e90963776d7d204b41bc",
+      "infohash": "6d58a4973f43861c43cdd7d319e5ae173a80dc02",
+      "infohash_v2": "df03ac6d0ee224e71c9218a891450c054b8ac6219fceb7ee2ce6537c82d1b75f",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T11:00:03.388Z",
+      "magnet": "magnet:?xt=urn:btih:6d58a4973f43861c43cdd7d319e5ae173a80dc02&xt=urn:btmh:1220df03ac6d0ee224e71c9218a891450c054b8ac6219fceb7ee2ce6537c82d1b75f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-large-v3-turbo-Tenstorrent-Tensix%2F9b225433624fa6628862e90963776d7d204b41bc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6d58a4973f43861c43cdd7d319e5ae173a80dc02&xt=urn:btmh:1220df03ac6d0ee224e71c9218a891450c054b8ac6219fceb7ee2ce6537c82d1b75f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-large-v3-turbo-Tenstorrent-Tensix%2F9b225433624fa6628862e90963776d7d204b41bc%2F"
+  ],
+  "torrents": []
+}

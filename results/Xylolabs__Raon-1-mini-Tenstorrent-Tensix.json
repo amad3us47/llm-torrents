@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Raon-1-mini-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:14:18.716379+00:00",
+  "owner": "Xylolabs",
+  "model": "Raon-1-mini-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "7cee28ca-9223-45ed-a782-821b68b4c787",
+      "revision": "23861d5b1f067c27e747e47e84cf755f4bfa803e",
+      "magnet": "magnet:?xt=urn:btih:1b266281fcdeda14e380c00690f0868aa58c9d30&xt=urn:btmh:122054fabf62d8bc9b2f79bb4fa9435fcb079e19870d28fd77b127cb3fbc975a51a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-mini-Tenstorrent-Tensix%2F23861d5b1f067c27e747e47e84cf755f4bfa803e%2F",
+      "infohash": "1b266281fcdeda14e380c00690f0868aa58c9d30",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:52:09.476Z",
+      "infohashV2": "54fabf62d8bc9b2f79bb4fa9435fcb079e19870d28fd77b127cb3fbc975a51a5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "23861d5b1f067c27e747e47e84cf755f4bfa803e",
+      "infohash": "1b266281fcdeda14e380c00690f0868aa58c9d30",
+      "infohash_v2": "54fabf62d8bc9b2f79bb4fa9435fcb079e19870d28fd77b127cb3fbc975a51a5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:52:09.476Z",
+      "magnet": "magnet:?xt=urn:btih:1b266281fcdeda14e380c00690f0868aa58c9d30&xt=urn:btmh:122054fabf62d8bc9b2f79bb4fa9435fcb079e19870d28fd77b127cb3fbc975a51a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-mini-Tenstorrent-Tensix%2F23861d5b1f067c27e747e47e84cf755f4bfa803e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1b266281fcdeda14e380c00690f0868aa58c9d30&xt=urn:btmh:122054fabf62d8bc9b2f79bb4fa9435fcb079e19870d28fd77b127cb3fbc975a51a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-mini-Tenstorrent-Tensix%2F23861d5b1f067c27e747e47e84cf755f4bfa803e%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YTan2000/Muse-Glimmer-30B-TQ3_4S",
+  "fetched_at": "2026-12-19T08:16:14.180911+00:00",
+  "owner": "YTan2000",
+  "model": "Muse-Glimmer-30B-TQ3_4S",
+  "swarms": [
+    {
+      "id": "b29d76ce-9eed-48ae-8b7c-1bfc84d7aa0b",
+      "revision": "f6aec5c8ec7bdcacec89831d33fc8491365ba063",
+      "magnet": "magnet:?xt=urn:btih:4cf42dca3e946532acebf8f28ef85c9a9d88f1ba&xt=urn:btmh:1220ed97cff878c28c49c33ac920ed856fc2a8d2be5c50d6ef92edff4e9508d2e912&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FMuse-Glimmer-30B-TQ3_4S%2Ff6aec5c8ec7bdcacec89831d33fc8491365ba063%2F",
+      "infohash": "4cf42dca3e946532acebf8f28ef85c9a9d88f1ba",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:34:01.622Z",
+      "infohashV2": "ed97cff878c28c49c33ac920ed856fc2a8d2be5c50d6ef92edff4e9508d2e912",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f6aec5c8ec7bdcacec89831d33fc8491365ba063",
+      "infohash": "4cf42dca3e946532acebf8f28ef85c9a9d88f1ba",
+      "infohash_v2": "ed97cff878c28c49c33ac920ed856fc2a8d2be5c50d6ef92edff4e9508d2e912",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:34:01.622Z",
+      "magnet": "magnet:?xt=urn:btih:4cf42dca3e946532acebf8f28ef85c9a9d88f1ba&xt=urn:btmh:1220ed97cff878c28c49c33ac920ed856fc2a8d2be5c50d6ef92edff4e9508d2e912&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FMuse-Glimmer-30B-TQ3_4S%2Ff6aec5c8ec7bdcacec89831d33fc8491365ba063%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4cf42dca3e946532acebf8f28ef85c9a9d88f1ba&xt=urn:btmh:1220ed97cff878c28c49c33ac920ed856fc2a8d2be5c50d6ef92edff4e9508d2e912&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FMuse-Glimmer-30B-TQ3_4S%2Ff6aec5c8ec7bdcacec89831d33fc8491365ba063%2F"
+  ],
+  "torrents": []
+}

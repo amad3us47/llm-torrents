@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zazz99/distilbert-imdb-sentiment",
+  "fetched_at": "2026-12-19T09:00:53.993782+00:00",
+  "owner": "zazz99",
+  "model": "distilbert-imdb-sentiment",
+  "swarms": [
+    {
+      "id": "fcf3ec2a-e02e-4dd9-b080-64a15df7c4b9",
+      "revision": "fc069437059c19cb21be755b492990d86d8a92c1",
+      "magnet": "magnet:?xt=urn:btih:a0fddb1f5628cc5e22ae4d36dbb0ac06454086ad&xt=urn:btmh:1220d084f18823b40bf2bbb6dd64fd9bd664344e8ef05ee91a4cfc45e8e480c95923&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzazz99%2Fdistilbert-imdb-sentiment%2Ffc069437059c19cb21be755b492990d86d8a92c1%2F",
+      "infohash": "a0fddb1f5628cc5e22ae4d36dbb0ac06454086ad",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T04:07:01.540Z",
+      "infohashV2": "d084f18823b40bf2bbb6dd64fd9bd664344e8ef05ee91a4cfc45e8e480c95923",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fc069437059c19cb21be755b492990d86d8a92c1",
+      "infohash": "a0fddb1f5628cc5e22ae4d36dbb0ac06454086ad",
+      "infohash_v2": "d084f18823b40bf2bbb6dd64fd9bd664344e8ef05ee91a4cfc45e8e480c95923",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T04:07:01.540Z",
+      "magnet": "magnet:?xt=urn:btih:a0fddb1f5628cc5e22ae4d36dbb0ac06454086ad&xt=urn:btmh:1220d084f18823b40bf2bbb6dd64fd9bd664344e8ef05ee91a4cfc45e8e480c95923&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzazz99%2Fdistilbert-imdb-sentiment%2Ffc069437059c19cb21be755b492990d86d8a92c1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a0fddb1f5628cc5e22ae4d36dbb0ac06454086ad&xt=urn:btmh:1220d084f18823b40bf2bbb6dd64fd9bd664344e8ef05ee91a4cfc45e8e480c95923&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzazz99%2Fdistilbert-imdb-sentiment%2Ffc069437059c19cb21be755b492990d86d8a92c1%2F"
+  ],
+  "torrents": []
+}

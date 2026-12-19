@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yunyangx/EfficientSAM",
+  "fetched_at": "2026-12-19T08:35:42.378440+00:00",
+  "owner": "yunyangx",
+  "model": "EfficientSAM",
+  "swarms": [
+    {
+      "id": "8aee9c28-3b98-44db-bfce-98614c1aa698",
+      "revision": "1cf49585c39567bfc49e991ab8eb31f491ad4877",
+      "magnet": "magnet:?xt=urn:btih:130c3ad5f85a2116736e10b441c31e1b5e490235&xt=urn:btmh:1220a6ae49e348d69fb9ea40bc69f3bab9b7b9052ce92cba47184c9a4ea69f216aab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunyangx%2FEfficientSAM%2F1cf49585c39567bfc49e991ab8eb31f491ad4877%2F",
+      "infohash": "130c3ad5f85a2116736e10b441c31e1b5e490235",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T16:40:54.803Z",
+      "infohashV2": "a6ae49e348d69fb9ea40bc69f3bab9b7b9052ce92cba47184c9a4ea69f216aab",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1cf49585c39567bfc49e991ab8eb31f491ad4877",
+      "infohash": "130c3ad5f85a2116736e10b441c31e1b5e490235",
+      "infohash_v2": "a6ae49e348d69fb9ea40bc69f3bab9b7b9052ce92cba47184c9a4ea69f216aab",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T16:40:54.803Z",
+      "magnet": "magnet:?xt=urn:btih:130c3ad5f85a2116736e10b441c31e1b5e490235&xt=urn:btmh:1220a6ae49e348d69fb9ea40bc69f3bab9b7b9052ce92cba47184c9a4ea69f216aab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunyangx%2FEfficientSAM%2F1cf49585c39567bfc49e991ab8eb31f491ad4877%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:130c3ad5f85a2116736e10b441c31e1b5e490235&xt=urn:btmh:1220a6ae49e348d69fb9ea40bc69f3bab9b7b9052ce92cba47184c9a4ea69f216aab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunyangx%2FEfficientSAM%2F1cf49585c39567bfc49e991ab8eb31f491ad4877%2F"
+  ],
+  "torrents": []
+}

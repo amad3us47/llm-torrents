@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuriyvnv/WAVe-1B-Multimodal-PT",
+  "fetched_at": "2026-12-19T08:37:13.939570+00:00",
+  "owner": "yuriyvnv",
+  "model": "WAVe-1B-Multimodal-PT",
+  "swarms": [
+    {
+      "id": "14cb94ec-a59d-405d-8fa9-79852e088b17",
+      "revision": "9c704ac0c59b67ee4b64d7a39dee31a1898044bd",
+      "magnet": "magnet:?xt=urn:btih:f27eee8d5d2a6398cc133ebe865c18f794eb9f8d&xt=urn:btmh:1220efdf9ce585df0912ab30d6bf9dafdfe9dbe93ef2808c8d7631ddbc195feb2dce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2FWAVe-1B-Multimodal-PT%2F9c704ac0c59b67ee4b64d7a39dee31a1898044bd%2F",
+      "infohash": "f27eee8d5d2a6398cc133ebe865c18f794eb9f8d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T17:20:46.888Z",
+      "infohashV2": "efdf9ce585df0912ab30d6bf9dafdfe9dbe93ef2808c8d7631ddbc195feb2dce",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9c704ac0c59b67ee4b64d7a39dee31a1898044bd",
+      "infohash": "f27eee8d5d2a6398cc133ebe865c18f794eb9f8d",
+      "infohash_v2": "efdf9ce585df0912ab30d6bf9dafdfe9dbe93ef2808c8d7631ddbc195feb2dce",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T17:20:46.888Z",
+      "magnet": "magnet:?xt=urn:btih:f27eee8d5d2a6398cc133ebe865c18f794eb9f8d&xt=urn:btmh:1220efdf9ce585df0912ab30d6bf9dafdfe9dbe93ef2808c8d7631ddbc195feb2dce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2FWAVe-1B-Multimodal-PT%2F9c704ac0c59b67ee4b64d7a39dee31a1898044bd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f27eee8d5d2a6398cc133ebe865c18f794eb9f8d&xt=urn:btmh:1220efdf9ce585df0912ab30d6bf9dafdfe9dbe93ef2808c8d7631ddbc195feb2dce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2FWAVe-1B-Multimodal-PT%2F9c704ac0c59b67ee4b64d7a39dee31a1898044bd%2F"
+  ],
+  "torrents": []
+}

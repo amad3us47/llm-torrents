@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yugsisodiya/jarvis2.0",
+  "fetched_at": "2026-12-19T08:27:44.679300+00:00",
+  "owner": "yugsisodiya",
+  "model": "jarvis2.0",
+  "swarms": [
+    {
+      "id": "5c9663fe-852a-41be-81bf-4ac533e3f56f",
+      "revision": "b86c906d917642c52301aa5586bb5f2351f7ff96",
+      "magnet": "magnet:?xt=urn:btih:fb54438856d95194fa40ba5d3630c2a61f326ac4&xt=urn:btmh:1220c979a39564db9744a1cf4b0ecfc0765f317fd05c8f7efac509523e38ae2667b7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyugsisodiya%2Fjarvis2.0%2Fb86c906d917642c52301aa5586bb5f2351f7ff96%2F",
+      "infohash": "fb54438856d95194fa40ba5d3630c2a61f326ac4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T21:19:29.853Z",
+      "infohashV2": "c979a39564db9744a1cf4b0ecfc0765f317fd05c8f7efac509523e38ae2667b7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b86c906d917642c52301aa5586bb5f2351f7ff96",
+      "infohash": "fb54438856d95194fa40ba5d3630c2a61f326ac4",
+      "infohash_v2": "c979a39564db9744a1cf4b0ecfc0765f317fd05c8f7efac509523e38ae2667b7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T21:19:29.853Z",
+      "magnet": "magnet:?xt=urn:btih:fb54438856d95194fa40ba5d3630c2a61f326ac4&xt=urn:btmh:1220c979a39564db9744a1cf4b0ecfc0765f317fd05c8f7efac509523e38ae2667b7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyugsisodiya%2Fjarvis2.0%2Fb86c906d917642c52301aa5586bb5f2351f7ff96%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fb54438856d95194fa40ba5d3630c2a61f326ac4&xt=urn:btmh:1220c979a39564db9744a1cf4b0ecfc0765f317fd05c8f7efac509523e38ae2667b7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyugsisodiya%2Fjarvis2.0%2Fb86c906d917642c52301aa5586bb5f2351f7ff96%2F"
+  ],
+  "torrents": []
+}

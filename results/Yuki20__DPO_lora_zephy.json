@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuki20/DPO_lora_zephy",
+  "fetched_at": "2026-12-19T08:31:02.565215+00:00",
+  "owner": "Yuki20",
+  "model": "DPO_lora_zephy",
+  "swarms": [
+    {
+      "id": "108977e9-f4a1-48e5-b46e-744a46d622c2",
+      "revision": "72431099fcba56776f72099df1cc31bb3d877d9a",
+      "magnet": "magnet:?xt=urn:btih:502f4f9e07fe3406d4a97d0e12e580fff8e5ffa4&xt=urn:btmh:122011185193ddd7a0058af5c5ff7dad0b56ca2105eda71f3b16ef0e26894a4048e4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2FDPO_lora_zephy%2F72431099fcba56776f72099df1cc31bb3d877d9a%2F",
+      "infohash": "502f4f9e07fe3406d4a97d0e12e580fff8e5ffa4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:47:46.368Z",
+      "infohashV2": "11185193ddd7a0058af5c5ff7dad0b56ca2105eda71f3b16ef0e26894a4048e4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "72431099fcba56776f72099df1cc31bb3d877d9a",
+      "infohash": "502f4f9e07fe3406d4a97d0e12e580fff8e5ffa4",
+      "infohash_v2": "11185193ddd7a0058af5c5ff7dad0b56ca2105eda71f3b16ef0e26894a4048e4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:47:46.368Z",
+      "magnet": "magnet:?xt=urn:btih:502f4f9e07fe3406d4a97d0e12e580fff8e5ffa4&xt=urn:btmh:122011185193ddd7a0058af5c5ff7dad0b56ca2105eda71f3b16ef0e26894a4048e4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2FDPO_lora_zephy%2F72431099fcba56776f72099df1cc31bb3d877d9a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:502f4f9e07fe3406d4a97d0e12e580fff8e5ffa4&xt=urn:btmh:122011185193ddd7a0058af5c5ff7dad0b56ca2105eda71f3b16ef0e26894a4048e4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2FDPO_lora_zephy%2F72431099fcba56776f72099df1cc31bb3d877d9a%2F"
+  ],
+  "torrents": []
+}

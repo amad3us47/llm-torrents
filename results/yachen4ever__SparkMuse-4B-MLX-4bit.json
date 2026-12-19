@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yachen4ever/SparkMuse-4B-MLX-4bit",
+  "fetched_at": "2026-12-19T06:22:38.996396+00:00",
+  "owner": "yachen4ever",
+  "model": "SparkMuse-4B-MLX-4bit",
+  "swarms": [
+    {
+      "id": "2f14a4b1-3542-4cb4-94f0-0cf764a13708",
+      "revision": "905ae0f16b738a35682adb8fc36dd29e3525be4d",
+      "magnet": "magnet:?xt=urn:btih:11c071addcb0f9178f0364aa71ad12beaf70c813&xt=urn:btmh:1220b8a7b29e2490cfc4b0f10d52c1e1d3a5b4dc622edf91249e622de822989bbd3a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyachen4ever%2FSparkMuse-4B-MLX-4bit%2F905ae0f16b738a35682adb8fc36dd29e3525be4d%2F",
+      "infohash": "11c071addcb0f9178f0364aa71ad12beaf70c813",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:49:04.769Z",
+      "infohashV2": "b8a7b29e2490cfc4b0f10d52c1e1d3a5b4dc622edf91249e622de822989bbd3a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "905ae0f16b738a35682adb8fc36dd29e3525be4d",
+      "infohash": "11c071addcb0f9178f0364aa71ad12beaf70c813",
+      "infohash_v2": "b8a7b29e2490cfc4b0f10d52c1e1d3a5b4dc622edf91249e622de822989bbd3a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:49:04.769Z",
+      "magnet": "magnet:?xt=urn:btih:11c071addcb0f9178f0364aa71ad12beaf70c813&xt=urn:btmh:1220b8a7b29e2490cfc4b0f10d52c1e1d3a5b4dc622edf91249e622de822989bbd3a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyachen4ever%2FSparkMuse-4B-MLX-4bit%2F905ae0f16b738a35682adb8fc36dd29e3525be4d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:11c071addcb0f9178f0364aa71ad12beaf70c813&xt=urn:btmh:1220b8a7b29e2490cfc4b0f10d52c1e1d3a5b4dc622edf91249e622de822989bbd3a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyachen4ever%2FSparkMuse-4B-MLX-4bit%2F905ae0f16b738a35682adb8fc36dd29e3525be4d%2F"
+  ],
+  "torrents": []
+}

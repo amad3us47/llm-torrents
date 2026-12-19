@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuan571/gemma-3-270M-finetune-0829-data8to64-r16-lora16",
+  "fetched_at": "2026-12-19T08:21:44.596011+00:00",
+  "owner": "yuan571",
+  "model": "gemma-3-270M-finetune-0829-data8to64-r16-lora16",
+  "swarms": [
+    {
+      "id": "f28ace94-cbb9-4534-b2ba-b30870de2b77",
+      "revision": "778ef65eaa9a810240914eafcabb56441ef7f047",
+      "magnet": "magnet:?xt=urn:btih:06043ba9e3190e119ae5ad7ea7369c16e595f171&xt=urn:btmh:122083df65e935ff3864fa89fa515e2082f0facce9aed5b0ee1d59df0daed551611a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan571%2Fgemma-3-270M-finetune-0829-data8to64-r16-lora16%2F778ef65eaa9a810240914eafcabb56441ef7f047%2F",
+      "infohash": "06043ba9e3190e119ae5ad7ea7369c16e595f171",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T05:30:50.299Z",
+      "infohashV2": "83df65e935ff3864fa89fa515e2082f0facce9aed5b0ee1d59df0daed551611a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "778ef65eaa9a810240914eafcabb56441ef7f047",
+      "infohash": "06043ba9e3190e119ae5ad7ea7369c16e595f171",
+      "infohash_v2": "83df65e935ff3864fa89fa515e2082f0facce9aed5b0ee1d59df0daed551611a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T05:30:50.299Z",
+      "magnet": "magnet:?xt=urn:btih:06043ba9e3190e119ae5ad7ea7369c16e595f171&xt=urn:btmh:122083df65e935ff3864fa89fa515e2082f0facce9aed5b0ee1d59df0daed551611a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan571%2Fgemma-3-270M-finetune-0829-data8to64-r16-lora16%2F778ef65eaa9a810240914eafcabb56441ef7f047%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:06043ba9e3190e119ae5ad7ea7369c16e595f171&xt=urn:btmh:122083df65e935ff3864fa89fa515e2082f0facce9aed5b0ee1d59df0daed551611a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan571%2Fgemma-3-270M-finetune-0829-data8to64-r16-lora16%2F778ef65eaa9a810240914eafcabb56441ef7f047%2F"
+  ],
+  "torrents": []
+}

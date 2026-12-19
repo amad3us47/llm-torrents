@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yogeshchandrasekharuni/bart-paraphrase-finetuned-xsum",
+  "fetched_at": "2026-12-19T07:35:39.341614+00:00",
+  "owner": "yogeshchandrasekharuni",
+  "model": "bart-paraphrase-finetuned-xsum",
+  "swarms": [
+    {
+      "id": "1fbddf4a-c847-4a0d-ae4d-aaffc9d6a1a1",
+      "revision": "28f79c65c93ac520470b1873f3cc278b0924451d",
+      "magnet": "magnet:?xt=urn:btih:79848427ce7df3ad113a545d5cfc2d66c932a984&xt=urn:btmh:1220d5a53074c73fd1fdcc2b73605bf7924a7bd78e6eb3c8fdca30e1c4fae38c55f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeshchandrasekharuni%2Fbart-paraphrase-finetuned-xsum%2F28f79c65c93ac520470b1873f3cc278b0924451d%2F",
+      "infohash": "79848427ce7df3ad113a545d5cfc2d66c932a984",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T03:00:45.446Z",
+      "infohashV2": "d5a53074c73fd1fdcc2b73605bf7924a7bd78e6eb3c8fdca30e1c4fae38c55f6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "28f79c65c93ac520470b1873f3cc278b0924451d",
+      "infohash": "79848427ce7df3ad113a545d5cfc2d66c932a984",
+      "infohash_v2": "d5a53074c73fd1fdcc2b73605bf7924a7bd78e6eb3c8fdca30e1c4fae38c55f6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T03:00:45.446Z",
+      "magnet": "magnet:?xt=urn:btih:79848427ce7df3ad113a545d5cfc2d66c932a984&xt=urn:btmh:1220d5a53074c73fd1fdcc2b73605bf7924a7bd78e6eb3c8fdca30e1c4fae38c55f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeshchandrasekharuni%2Fbart-paraphrase-finetuned-xsum%2F28f79c65c93ac520470b1873f3cc278b0924451d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:79848427ce7df3ad113a545d5cfc2d66c932a984&xt=urn:btmh:1220d5a53074c73fd1fdcc2b73605bf7924a7bd78e6eb3c8fdca30e1c4fae38c55f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeshchandrasekharuni%2Fbart-paraphrase-finetuned-xsum%2F28f79c65c93ac520470b1873f3cc278b0924451d%2F"
+  ],
+  "torrents": []
+}

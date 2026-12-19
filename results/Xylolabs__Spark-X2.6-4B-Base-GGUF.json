@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Spark-X2.6-4B-Base-GGUF",
+  "fetched_at": "2026-12-19T06:17:17.430776+00:00",
+  "owner": "Xylolabs",
+  "model": "Spark-X2.6-4B-Base-GGUF",
+  "swarms": [
+    {
+      "id": "63c107b2-0ba8-4a59-8ff8-2d25ad4971a3",
+      "revision": "db3056d681bcdb66d12a45201afb5d7f205238d5",
+      "magnet": "magnet:?xt=urn:btih:9c986e549171efd8d3ea5b3f274f85ae4015b192&xt=urn:btmh:12207a8c81812cdd2d72c34c150f5f8a49778be451d2c9fb4a4ad65af3a39455e495&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-Base-GGUF%2Fdb3056d681bcdb66d12a45201afb5d7f205238d5%2F",
+      "infohash": "9c986e549171efd8d3ea5b3f274f85ae4015b192",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T23:04:09.913Z",
+      "infohashV2": "7a8c81812cdd2d72c34c150f5f8a49778be451d2c9fb4a4ad65af3a39455e495",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "db3056d681bcdb66d12a45201afb5d7f205238d5",
+      "infohash": "9c986e549171efd8d3ea5b3f274f85ae4015b192",
+      "infohash_v2": "7a8c81812cdd2d72c34c150f5f8a49778be451d2c9fb4a4ad65af3a39455e495",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T23:04:09.913Z",
+      "magnet": "magnet:?xt=urn:btih:9c986e549171efd8d3ea5b3f274f85ae4015b192&xt=urn:btmh:12207a8c81812cdd2d72c34c150f5f8a49778be451d2c9fb4a4ad65af3a39455e495&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-Base-GGUF%2Fdb3056d681bcdb66d12a45201afb5d7f205238d5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9c986e549171efd8d3ea5b3f274f85ae4015b192&xt=urn:btmh:12207a8c81812cdd2d72c34c150f5f8a49778be451d2c9fb4a4ad65af3a39455e495&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-Base-GGUF%2Fdb3056d681bcdb66d12a45201afb5d7f205238d5%2F"
+  ],
+  "torrents": []
+}

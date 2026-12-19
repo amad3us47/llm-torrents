@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/FIBO_IDEN_MODEL-GGUF",
+  "fetched_at": "2026-12-19T08:13:51.983339+00:00",
+  "owner": "ysn-rfd",
+  "model": "FIBO_IDEN_MODEL-GGUF",
+  "swarms": [
+    {
+      "id": "d7664d2a-e2a2-4fe1-98b9-ad35a0d666ae",
+      "revision": "8b86aae5daf1c4f184341a4c26c0f7207b490cf4",
+      "magnet": "magnet:?xt=urn:btih:36db74ca9fed249a440a60d6e11a7a817a9d1b6c&xt=urn:btmh:1220da94f4a7b5faf64dc3259f94250d2b503a21fc40fcfbb3b8c529724476a817fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FFIBO_IDEN_MODEL-GGUF%2F8b86aae5daf1c4f184341a4c26c0f7207b490cf4%2F",
+      "infohash": "36db74ca9fed249a440a60d6e11a7a817a9d1b6c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:26:06.672Z",
+      "infohashV2": "da94f4a7b5faf64dc3259f94250d2b503a21fc40fcfbb3b8c529724476a817fa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8b86aae5daf1c4f184341a4c26c0f7207b490cf4",
+      "infohash": "36db74ca9fed249a440a60d6e11a7a817a9d1b6c",
+      "infohash_v2": "da94f4a7b5faf64dc3259f94250d2b503a21fc40fcfbb3b8c529724476a817fa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:26:06.672Z",
+      "magnet": "magnet:?xt=urn:btih:36db74ca9fed249a440a60d6e11a7a817a9d1b6c&xt=urn:btmh:1220da94f4a7b5faf64dc3259f94250d2b503a21fc40fcfbb3b8c529724476a817fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FFIBO_IDEN_MODEL-GGUF%2F8b86aae5daf1c4f184341a4c26c0f7207b490cf4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:36db74ca9fed249a440a60d6e11a7a817a9d1b6c&xt=urn:btmh:1220da94f4a7b5faf64dc3259f94250d2b503a21fc40fcfbb3b8c529724476a817fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FFIBO_IDEN_MODEL-GGUF%2F8b86aae5daf1c4f184341a4c26c0f7207b490cf4%2F"
+  ],
+  "torrents": []
+}

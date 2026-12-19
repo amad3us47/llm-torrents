@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yaLLMan/dinov2-lora-chexpert",
+  "fetched_at": "2026-12-19T06:37:34.526052+00:00",
+  "owner": "yaLLMan",
+  "model": "dinov2-lora-chexpert",
+  "swarms": [
+    {
+      "id": "cb8d2dcc-0879-4c67-8225-64e75e433457",
+      "revision": "bde7f4640f2e3a0c4957206090637d71e7d5ebd2",
+      "magnet": "magnet:?xt=urn:btih:ec5295540a9f3887819bdd56659f1fb68c3b8805&xt=urn:btmh:12209ea986911270e7b62c5c9699b1f08b6cab6ae384ca8e400a03c6baee872f3ef2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyaLLMan%2Fdinov2-lora-chexpert%2Fbde7f4640f2e3a0c4957206090637d71e7d5ebd2%2F",
+      "infohash": "ec5295540a9f3887819bdd56659f1fb68c3b8805",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T05:33:58.753Z",
+      "infohashV2": "9ea986911270e7b62c5c9699b1f08b6cab6ae384ca8e400a03c6baee872f3ef2",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bde7f4640f2e3a0c4957206090637d71e7d5ebd2",
+      "infohash": "ec5295540a9f3887819bdd56659f1fb68c3b8805",
+      "infohash_v2": "9ea986911270e7b62c5c9699b1f08b6cab6ae384ca8e400a03c6baee872f3ef2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T05:33:58.753Z",
+      "magnet": "magnet:?xt=urn:btih:ec5295540a9f3887819bdd56659f1fb68c3b8805&xt=urn:btmh:12209ea986911270e7b62c5c9699b1f08b6cab6ae384ca8e400a03c6baee872f3ef2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyaLLMan%2Fdinov2-lora-chexpert%2Fbde7f4640f2e3a0c4957206090637d71e7d5ebd2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ec5295540a9f3887819bdd56659f1fb68c3b8805&xt=urn:btmh:12209ea986911270e7b62c5c9699b1f08b6cab6ae384ca8e400a03c6baee872f3ef2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyaLLMan%2Fdinov2-lora-chexpert%2Fbde7f4640f2e3a0c4957206090637d71e7d5ebd2%2F"
+  ],
+  "torrents": []
+}

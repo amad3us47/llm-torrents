@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen7-35b-a3b-GGUF",
+  "fetched_at": "2026-12-19T09:14:53.822462+00:00",
+  "owner": "zenlm",
+  "model": "zen7-35b-a3b-GGUF",
+  "swarms": [
+    {
+      "id": "d3c64473-e3cc-484e-8ca1-b53035a05ef3",
+      "revision": "af1b261a4a879916f971e696872c9d2f0f9f568e",
+      "magnet": "magnet:?xt=urn:btih:b411d481fc88efc2fc60ff4c236f98fcdb7836d1&xt=urn:btmh:1220b9ced56924c3281783726cdbd25768aeddbbab3312fec8113deb8da84596ba69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-35b-a3b-GGUF%2Faf1b261a4a879916f971e696872c9d2f0f9f568e%2F",
+      "infohash": "b411d481fc88efc2fc60ff4c236f98fcdb7836d1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T08:35:17.043Z",
+      "infohashV2": "b9ced56924c3281783726cdbd25768aeddbbab3312fec8113deb8da84596ba69",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "af1b261a4a879916f971e696872c9d2f0f9f568e",
+      "infohash": "b411d481fc88efc2fc60ff4c236f98fcdb7836d1",
+      "infohash_v2": "b9ced56924c3281783726cdbd25768aeddbbab3312fec8113deb8da84596ba69",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T08:35:17.043Z",
+      "magnet": "magnet:?xt=urn:btih:b411d481fc88efc2fc60ff4c236f98fcdb7836d1&xt=urn:btmh:1220b9ced56924c3281783726cdbd25768aeddbbab3312fec8113deb8da84596ba69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-35b-a3b-GGUF%2Faf1b261a4a879916f971e696872c9d2f0f9f568e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b411d481fc88efc2fc60ff4c236f98fcdb7836d1&xt=urn:btmh:1220b9ced56924c3281783726cdbd25768aeddbbab3312fec8113deb8da84596ba69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-35b-a3b-GGUF%2Faf1b261a4a879916f971e696872c9d2f0f9f568e%2F"
+  ],
+  "torrents": []
+}

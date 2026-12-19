@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosefw/roberta-amharic-embed-base-v0",
+  "fetched_at": "2026-12-19T07:45:29.981299+00:00",
+  "owner": "yosefw",
+  "model": "roberta-amharic-embed-base-v0",
+  "swarms": [
+    {
+      "id": "bc477279-169a-4231-87bc-dca9a327888b",
+      "revision": "8321c39116925cc69b0bd0f1274177c3696926fd",
+      "magnet": "magnet:?xt=urn:btih:d1591d1630bda4f3dc43dafa1347235a07c17064&xt=urn:btmh:12207a5b3a0e6439edba0fa260d4707b6b1992223512632155f131a783f3ef4ce31e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Froberta-amharic-embed-base-v0%2F8321c39116925cc69b0bd0f1274177c3696926fd%2F",
+      "infohash": "d1591d1630bda4f3dc43dafa1347235a07c17064",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T19:01:17.195Z",
+      "infohashV2": "7a5b3a0e6439edba0fa260d4707b6b1992223512632155f131a783f3ef4ce31e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8321c39116925cc69b0bd0f1274177c3696926fd",
+      "infohash": "d1591d1630bda4f3dc43dafa1347235a07c17064",
+      "infohash_v2": "7a5b3a0e6439edba0fa260d4707b6b1992223512632155f131a783f3ef4ce31e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T19:01:17.195Z",
+      "magnet": "magnet:?xt=urn:btih:d1591d1630bda4f3dc43dafa1347235a07c17064&xt=urn:btmh:12207a5b3a0e6439edba0fa260d4707b6b1992223512632155f131a783f3ef4ce31e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Froberta-amharic-embed-base-v0%2F8321c39116925cc69b0bd0f1274177c3696926fd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d1591d1630bda4f3dc43dafa1347235a07c17064&xt=urn:btmh:12207a5b3a0e6439edba0fa260d4707b6b1992223512632155f131a783f3ef4ce31e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Froberta-amharic-embed-base-v0%2F8321c39116925cc69b0bd0f1274177c3696926fd%2F"
+  ],
+  "torrents": []
+}

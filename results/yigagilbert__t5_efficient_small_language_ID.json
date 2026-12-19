@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yigagilbert/t5_efficient_small_language_ID",
+  "fetched_at": "2026-12-19T07:16:16.597325+00:00",
+  "owner": "yigagilbert",
+  "model": "t5_efficient_small_language_ID",
+  "swarms": [
+    {
+      "id": "aaa4950a-6654-4354-a138-83ef7195cbeb",
+      "revision": "3fec0ac992d5435d491b61089c68d599ebdb1628",
+      "magnet": "magnet:?xt=urn:btih:f780b889937550cbeebf3b506caf6aa4b9e36587&xt=urn:btmh:1220552edb53b6777f63435839a2970a11103b7df9c211f0e718b6fc07103c756f0a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyigagilbert%2Ft5_efficient_small_language_ID%2F3fec0ac992d5435d491b61089c68d599ebdb1628%2F",
+      "infohash": "f780b889937550cbeebf3b506caf6aa4b9e36587",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T19:17:41.579Z",
+      "infohashV2": "552edb53b6777f63435839a2970a11103b7df9c211f0e718b6fc07103c756f0a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3fec0ac992d5435d491b61089c68d599ebdb1628",
+      "infohash": "f780b889937550cbeebf3b506caf6aa4b9e36587",
+      "infohash_v2": "552edb53b6777f63435839a2970a11103b7df9c211f0e718b6fc07103c756f0a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T19:17:41.579Z",
+      "magnet": "magnet:?xt=urn:btih:f780b889937550cbeebf3b506caf6aa4b9e36587&xt=urn:btmh:1220552edb53b6777f63435839a2970a11103b7df9c211f0e718b6fc07103c756f0a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyigagilbert%2Ft5_efficient_small_language_ID%2F3fec0ac992d5435d491b61089c68d599ebdb1628%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f780b889937550cbeebf3b506caf6aa4b9e36587&xt=urn:btmh:1220552edb53b6777f63435839a2970a11103b7df9c211f0e718b6fc07103c756f0a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyigagilbert%2Ft5_efficient_small_language_ID%2F3fec0ac992d5435d491b61089c68d599ebdb1628%2F"
+  ],
+  "torrents": []
+}

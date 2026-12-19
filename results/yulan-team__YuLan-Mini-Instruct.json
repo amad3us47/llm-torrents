@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yulan-team/YuLan-Mini-Instruct",
+  "fetched_at": "2026-12-19T08:32:45.148180+00:00",
+  "owner": "yulan-team",
+  "model": "YuLan-Mini-Instruct",
+  "swarms": [
+    {
+      "id": "3d8be270-9fee-410a-a7fe-b40fbaaa8a3a",
+      "revision": "fbf72fe433ae365245ecbadf12e4cf11555f5988",
+      "magnet": "magnet:?xt=urn:btih:025d1daef3b3b0045f9f898db1346b3877a5686b&xt=urn:btmh:12202dd54c2a2b69bea66e86e92a5ddb044a3a6dac5dee66864c126e65d50171ad37&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Mini-Instruct%2Ffbf72fe433ae365245ecbadf12e4cf11555f5988%2F",
+      "infohash": "025d1daef3b3b0045f9f898db1346b3877a5686b",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T13:51:42.763Z",
+      "infohashV2": "2dd54c2a2b69bea66e86e92a5ddb044a3a6dac5dee66864c126e65d50171ad37",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fbf72fe433ae365245ecbadf12e4cf11555f5988",
+      "infohash": "025d1daef3b3b0045f9f898db1346b3877a5686b",
+      "infohash_v2": "2dd54c2a2b69bea66e86e92a5ddb044a3a6dac5dee66864c126e65d50171ad37",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T13:51:42.763Z",
+      "magnet": "magnet:?xt=urn:btih:025d1daef3b3b0045f9f898db1346b3877a5686b&xt=urn:btmh:12202dd54c2a2b69bea66e86e92a5ddb044a3a6dac5dee66864c126e65d50171ad37&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Mini-Instruct%2Ffbf72fe433ae365245ecbadf12e4cf11555f5988%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:025d1daef3b3b0045f9f898db1346b3877a5686b&xt=urn:btmh:12202dd54c2a2b69bea66e86e92a5ddb044a3a6dac5dee66864c126e65d50171ad37&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Mini-Instruct%2Ffbf72fe433ae365245ecbadf12e4cf11555f5988%2F"
+  ],
+  "torrents": []
+}

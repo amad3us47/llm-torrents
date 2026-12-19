@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y22ma/gemma-3-french-trans-finetune",
+  "fetched_at": "2026-12-19T06:21:44.112003+00:00",
+  "owner": "y22ma",
+  "model": "gemma-3-french-trans-finetune",
+  "swarms": [
+    {
+      "id": "ac8c6a47-f329-4a3b-9c6b-f58fc61923de",
+      "revision": "dd86edebda1ebe0306255e8ddd3fde5141179fef",
+      "magnet": "magnet:?xt=urn:btih:8d0447ab5569d656ae7b5ba3a76bbfd0b398808c&xt=urn:btmh:12202ea58950bc02852d730e0d088b565f6683e44ee3f84859c7d645e8e46d9e39d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fgemma-3-french-trans-finetune%2Fdd86edebda1ebe0306255e8ddd3fde5141179fef%2F",
+      "infohash": "8d0447ab5569d656ae7b5ba3a76bbfd0b398808c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:45:15.186Z",
+      "infohashV2": "2ea58950bc02852d730e0d088b565f6683e44ee3f84859c7d645e8e46d9e39d7",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dd86edebda1ebe0306255e8ddd3fde5141179fef",
+      "infohash": "8d0447ab5569d656ae7b5ba3a76bbfd0b398808c",
+      "infohash_v2": "2ea58950bc02852d730e0d088b565f6683e44ee3f84859c7d645e8e46d9e39d7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:45:15.186Z",
+      "magnet": "magnet:?xt=urn:btih:8d0447ab5569d656ae7b5ba3a76bbfd0b398808c&xt=urn:btmh:12202ea58950bc02852d730e0d088b565f6683e44ee3f84859c7d645e8e46d9e39d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fgemma-3-french-trans-finetune%2Fdd86edebda1ebe0306255e8ddd3fde5141179fef%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8d0447ab5569d656ae7b5ba3a76bbfd0b398808c&xt=urn:btmh:12202ea58950bc02852d730e0d088b565f6683e44ee3f84859c7d645e8e46d9e39d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fgemma-3-french-trans-finetune%2Fdd86edebda1ebe0306255e8ddd3fde5141179fef%2F"
+  ],
+  "torrents": []
+}

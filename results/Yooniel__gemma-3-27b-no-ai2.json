@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yooniel/gemma-3-27b-no-ai2",
+  "fetched_at": "2026-12-19T07:42:04.324923+00:00",
+  "owner": "Yooniel",
+  "model": "gemma-3-27b-no-ai2",
+  "swarms": [
+    {
+      "id": "a728ab0f-4466-439a-8003-6a3f096dba37",
+      "revision": "24617046c8f3a86f01c69966e3f02f8319a6338f",
+      "magnet": "",
+      "infohash": "abee5e00862559960267382ab437afd28a9a4d04",
+      "license": "gemma",
+      "reviewedAt": "2026-12-05T19:52:04.222Z",
+      "infohashV2": "f05512be27d89dac64879d46beebae412210eb305b53f687848ae939e3306764",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "24617046c8f3a86f01c69966e3f02f8319a6338f",
+      "infohash": "abee5e00862559960267382ab437afd28a9a4d04",
+      "infohash_v2": "f05512be27d89dac64879d46beebae412210eb305b53f687848ae939e3306764",
+      "license": "gemma",
+      "reviewed_at": "2026-12-05T19:52:04.222Z",
+      "magnet": "magnet:?xt=urn:btih:abee5e00862559960267382ab437afd28a9a4d04&dn=gemma-3-27b-no-ai2"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:abee5e00862559960267382ab437afd28a9a4d04&dn=gemma-3-27b-no-ai2"
+  ],
+  "torrents": []
+}

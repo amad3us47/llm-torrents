@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ylee-sling/gemma-4-E2B-it-ko-qat-speculative",
+  "fetched_at": "2026-12-19T07:29:29.669190+00:00",
+  "owner": "ylee-sling",
+  "model": "gemma-4-E2B-it-ko-qat-speculative",
+  "swarms": [
+    {
+      "id": "02377b01-cece-4151-8ac4-13d1910df55c",
+      "revision": "e5a41f6612c4423d6d59ca9748aa23d52f0f84df",
+      "magnet": "magnet:?xt=urn:btih:75428c54f243d6174532fc9029e94cac2cf914e5&xt=urn:btmh:122041dc4ffa8332845fd9419a9775198b7b3c3c3f6cf97b7916a40bed8138d2ed91&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylee-sling%2Fgemma-4-E2B-it-ko-qat-speculative%2Fe5a41f6612c4423d6d59ca9748aa23d52f0f84df%2F",
+      "infohash": "75428c54f243d6174532fc9029e94cac2cf914e5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T23:24:51.400Z",
+      "infohashV2": "41dc4ffa8332845fd9419a9775198b7b3c3c3f6cf97b7916a40bed8138d2ed91",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e5a41f6612c4423d6d59ca9748aa23d52f0f84df",
+      "infohash": "75428c54f243d6174532fc9029e94cac2cf914e5",
+      "infohash_v2": "41dc4ffa8332845fd9419a9775198b7b3c3c3f6cf97b7916a40bed8138d2ed91",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T23:24:51.400Z",
+      "magnet": "magnet:?xt=urn:btih:75428c54f243d6174532fc9029e94cac2cf914e5&xt=urn:btmh:122041dc4ffa8332845fd9419a9775198b7b3c3c3f6cf97b7916a40bed8138d2ed91&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylee-sling%2Fgemma-4-E2B-it-ko-qat-speculative%2Fe5a41f6612c4423d6d59ca9748aa23d52f0f84df%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:75428c54f243d6174532fc9029e94cac2cf914e5&xt=urn:btmh:122041dc4ffa8332845fd9419a9775198b7b3c3c3f6cf97b7916a40bed8138d2ed91&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylee-sling%2Fgemma-4-E2B-it-ko-qat-speculative%2Fe5a41f6612c4423d6d59ca9748aa23d52f0f84df%2F"
+  ],
+  "torrents": []
+}

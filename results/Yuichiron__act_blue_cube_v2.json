@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuichiron/act_blue_cube_v2",
+  "fetched_at": "2026-12-19T08:29:26.656949+00:00",
+  "owner": "Yuichiron",
+  "model": "act_blue_cube_v2",
+  "swarms": [
+    {
+      "id": "c1606b53-0506-4b48-889f-6cbdf0d2b8e7",
+      "revision": "fa57e26c606f40ec3c04012ca45afafe2e712608",
+      "magnet": "magnet:?xt=urn:btih:94956b2868317c26eed05fc32a7f26c67de0d671&xt=urn:btmh:122080bce0991f2792be8347814662767878c1625fcf81a790dfe532b899c2770e45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuichiron%2Fact_blue_cube_v2%2Ffa57e26c606f40ec3c04012ca45afafe2e712608%2F",
+      "infohash": "94956b2868317c26eed05fc32a7f26c67de0d671",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T00:35:44.490Z",
+      "infohashV2": "80bce0991f2792be8347814662767878c1625fcf81a790dfe532b899c2770e45",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fa57e26c606f40ec3c04012ca45afafe2e712608",
+      "infohash": "94956b2868317c26eed05fc32a7f26c67de0d671",
+      "infohash_v2": "80bce0991f2792be8347814662767878c1625fcf81a790dfe532b899c2770e45",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T00:35:44.490Z",
+      "magnet": "magnet:?xt=urn:btih:94956b2868317c26eed05fc32a7f26c67de0d671&xt=urn:btmh:122080bce0991f2792be8347814662767878c1625fcf81a790dfe532b899c2770e45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuichiron%2Fact_blue_cube_v2%2Ffa57e26c606f40ec3c04012ca45afafe2e712608%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:94956b2868317c26eed05fc32a7f26c67de0d671&xt=urn:btmh:122080bce0991f2792be8347814662767878c1625fcf81a790dfe532b899c2770e45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuichiron%2Fact_blue_cube_v2%2Ffa57e26c606f40ec3c04012ca45afafe2e712608%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zero9tech/Qwen3.5-9B-Wikipedia-TR-CPT",
+  "fetched_at": "2026-12-19T09:20:43.447299+00:00",
+  "owner": "zero9tech",
+  "model": "Qwen3.5-9B-Wikipedia-TR-CPT",
+  "swarms": [
+    {
+      "id": "6a16416b-4e45-4f17-9d66-154264e1fc6e",
+      "revision": "92978249878246cb94c743f5e170bff0e11989ab",
+      "magnet": "magnet:?xt=urn:btih:7fa1d087e4f7921d787546806f9e58c2298510cd&xt=urn:btmh:122085b754b543c6bb1470fee96d99432f3569bb76c4611c77f2cd9e42089b10a7b7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzero9tech%2FQwen3.5-9B-Wikipedia-TR-CPT%2F92978249878246cb94c743f5e170bff0e11989ab%2F",
+      "infohash": "7fa1d087e4f7921d787546806f9e58c2298510cd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T10:24:07.073Z",
+      "infohashV2": "85b754b543c6bb1470fee96d99432f3569bb76c4611c77f2cd9e42089b10a7b7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "92978249878246cb94c743f5e170bff0e11989ab",
+      "infohash": "7fa1d087e4f7921d787546806f9e58c2298510cd",
+      "infohash_v2": "85b754b543c6bb1470fee96d99432f3569bb76c4611c77f2cd9e42089b10a7b7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T10:24:07.073Z",
+      "magnet": "magnet:?xt=urn:btih:7fa1d087e4f7921d787546806f9e58c2298510cd&xt=urn:btmh:122085b754b543c6bb1470fee96d99432f3569bb76c4611c77f2cd9e42089b10a7b7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzero9tech%2FQwen3.5-9B-Wikipedia-TR-CPT%2F92978249878246cb94c743f5e170bff0e11989ab%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7fa1d087e4f7921d787546806f9e58c2298510cd&xt=urn:btmh:122085b754b543c6bb1470fee96d99432f3569bb76c4611c77f2cd9e42089b10a7b7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzero9tech%2FQwen3.5-9B-Wikipedia-TR-CPT%2F92978249878246cb94c743f5e170bff0e11989ab%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/SmolLM2-360M-Instruct-QC",
+  "fetched_at": "2026-12-19T06:16:31.195791+00:00",
+  "owner": "Xylolabs",
+  "model": "SmolLM2-360M-Instruct-QC",
+  "swarms": [
+    {
+      "id": "2d950886-75a7-4f4e-8449-41c19700ec26",
+      "revision": "affb0a289b11784a6d533b413c0352eb75863306",
+      "magnet": "magnet:?xt=urn:btih:f4057d6c63d1b01ee846aadf4984d7ce8c13b41c&xt=urn:btmh:122037b091e58f666d3ba308fae811471aa96a217f40df1e1dced1a895dfe400dedf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolLM2-360M-Instruct-QC%2Faffb0a289b11784a6d533b413c0352eb75863306%2F",
+      "infohash": "f4057d6c63d1b01ee846aadf4984d7ce8c13b41c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T18:59:08.074Z",
+      "infohashV2": "37b091e58f666d3ba308fae811471aa96a217f40df1e1dced1a895dfe400dedf",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "affb0a289b11784a6d533b413c0352eb75863306",
+      "infohash": "f4057d6c63d1b01ee846aadf4984d7ce8c13b41c",
+      "infohash_v2": "37b091e58f666d3ba308fae811471aa96a217f40df1e1dced1a895dfe400dedf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T18:59:08.074Z",
+      "magnet": "magnet:?xt=urn:btih:f4057d6c63d1b01ee846aadf4984d7ce8c13b41c&xt=urn:btmh:122037b091e58f666d3ba308fae811471aa96a217f40df1e1dced1a895dfe400dedf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolLM2-360M-Instruct-QC%2Faffb0a289b11784a6d533b413c0352eb75863306%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f4057d6c63d1b01ee846aadf4984d7ce8c13b41c&xt=urn:btmh:122037b091e58f666d3ba308fae811471aa96a217f40df1e1dced1a895dfe400dedf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolLM2-360M-Instruct-QC%2Faffb0a289b11784a6d533b413c0352eb75863306%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuetian/bert-base-uncased-finetuned-plutchik-emotion",
+  "fetched_at": "2026-12-19T08:26:44.795628+00:00",
+  "owner": "Yuetian",
+  "model": "bert-base-uncased-finetuned-plutchik-emotion",
+  "swarms": [
+    {
+      "id": "2fbfbf14-c116-4c4a-8003-1a1b1932fef7",
+      "revision": "d1f799821dc5bd723b98d52501f3c6f8aa42893c",
+      "magnet": "magnet:?xt=urn:btih:6c0a9c3243bc16eaaf37ed9d58058c07bcd9359c&xt=urn:btmh:12204eb9549cbc7580b2a53e9b221134b13aac864b2a3501a8334505d0df573f8e6c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuetian%2Fbert-base-uncased-finetuned-plutchik-emotion%2Fd1f799821dc5bd723b98d52501f3c6f8aa42893c%2F",
+      "infohash": "6c0a9c3243bc16eaaf37ed9d58058c07bcd9359c",
+      "license": "mit",
+      "reviewedAt": "2026-11-24T01:57:48.398Z",
+      "infohashV2": "4eb9549cbc7580b2a53e9b221134b13aac864b2a3501a8334505d0df573f8e6c",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d1f799821dc5bd723b98d52501f3c6f8aa42893c",
+      "infohash": "6c0a9c3243bc16eaaf37ed9d58058c07bcd9359c",
+      "infohash_v2": "4eb9549cbc7580b2a53e9b221134b13aac864b2a3501a8334505d0df573f8e6c",
+      "license": "mit",
+      "reviewed_at": "2026-11-24T01:57:48.398Z",
+      "magnet": "magnet:?xt=urn:btih:6c0a9c3243bc16eaaf37ed9d58058c07bcd9359c&xt=urn:btmh:12204eb9549cbc7580b2a53e9b221134b13aac864b2a3501a8334505d0df573f8e6c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuetian%2Fbert-base-uncased-finetuned-plutchik-emotion%2Fd1f799821dc5bd723b98d52501f3c6f8aa42893c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6c0a9c3243bc16eaaf37ed9d58058c07bcd9359c&xt=urn:btmh:12204eb9549cbc7580b2a53e9b221134b13aac864b2a3501a8334505d0df573f8e6c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuetian%2Fbert-base-uncased-finetuned-plutchik-emotion%2Fd1f799821dc5bd723b98d52501f3c6f8aa42893c%2F"
+  ],
+  "torrents": []
+}

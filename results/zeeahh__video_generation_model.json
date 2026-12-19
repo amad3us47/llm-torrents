@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeeahh/video_generation_model",
+  "fetched_at": "2026-12-19T09:07:23.837637+00:00",
+  "owner": "zeeahh",
+  "model": "video_generation_model",
+  "swarms": [
+    {
+      "id": "391ca9a3-4a3e-431e-9803-f401302db271",
+      "revision": "a473ef3f91d3ac475d3722a1d2ac2d49fd02b1d9",
+      "magnet": "magnet:?xt=urn:btih:b31d1c1a7913252838394049a62e6cdd8f07c31c&xt=urn:btmh:12201c608afde76757a22da2fbbcd16e76a29c57c2600853a8c7ba081694ae871971&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeeahh%2Fvideo_generation_model%2Fa473ef3f91d3ac475d3722a1d2ac2d49fd02b1d9%2F",
+      "infohash": "b31d1c1a7913252838394049a62e6cdd8f07c31c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T21:53:43.775Z",
+      "infohashV2": "1c608afde76757a22da2fbbcd16e76a29c57c2600853a8c7ba081694ae871971",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a473ef3f91d3ac475d3722a1d2ac2d49fd02b1d9",
+      "infohash": "b31d1c1a7913252838394049a62e6cdd8f07c31c",
+      "infohash_v2": "1c608afde76757a22da2fbbcd16e76a29c57c2600853a8c7ba081694ae871971",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T21:53:43.775Z",
+      "magnet": "magnet:?xt=urn:btih:b31d1c1a7913252838394049a62e6cdd8f07c31c&xt=urn:btmh:12201c608afde76757a22da2fbbcd16e76a29c57c2600853a8c7ba081694ae871971&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeeahh%2Fvideo_generation_model%2Fa473ef3f91d3ac475d3722a1d2ac2d49fd02b1d9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b31d1c1a7913252838394049a62e6cdd8f07c31c&xt=urn:btmh:12201c608afde76757a22da2fbbcd16e76a29c57c2600853a8c7ba081694ae871971&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeeahh%2Fvideo_generation_model%2Fa473ef3f91d3ac475d3722a1d2ac2d49fd02b1d9%2F"
+  ],
+  "torrents": []
+}

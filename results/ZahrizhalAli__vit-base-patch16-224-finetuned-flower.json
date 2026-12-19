@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZahrizhalAli/vit-base-patch16-224-finetuned-flower",
+  "fetched_at": "2026-12-19T08:51:59.827148+00:00",
+  "owner": "ZahrizhalAli",
+  "model": "vit-base-patch16-224-finetuned-flower",
+  "swarms": [
+    {
+      "id": "6610d816-4248-4743-88a4-cb39219ff144",
+      "revision": "0b8381fd1685571a5492878765e31534f5c21d3d",
+      "magnet": "magnet:?xt=urn:btih:40d49ee5eff7f24e08cc587e4d4f08ed2debeb92&xt=urn:btmh:12204a279c4bd7ebdaa355acf6da68d04d14067570e8a89fa0ba1c7613f5530574ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZahrizhalAli%2Fvit-base-patch16-224-finetuned-flower%2F0b8381fd1685571a5492878765e31534f5c21d3d%2F",
+      "infohash": "40d49ee5eff7f24e08cc587e4d4f08ed2debeb92",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T03:20:27.217Z",
+      "infohashV2": "4a279c4bd7ebdaa355acf6da68d04d14067570e8a89fa0ba1c7613f5530574ed",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0b8381fd1685571a5492878765e31534f5c21d3d",
+      "infohash": "40d49ee5eff7f24e08cc587e4d4f08ed2debeb92",
+      "infohash_v2": "4a279c4bd7ebdaa355acf6da68d04d14067570e8a89fa0ba1c7613f5530574ed",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T03:20:27.217Z",
+      "magnet": "magnet:?xt=urn:btih:40d49ee5eff7f24e08cc587e4d4f08ed2debeb92&xt=urn:btmh:12204a279c4bd7ebdaa355acf6da68d04d14067570e8a89fa0ba1c7613f5530574ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZahrizhalAli%2Fvit-base-patch16-224-finetuned-flower%2F0b8381fd1685571a5492878765e31534f5c21d3d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:40d49ee5eff7f24e08cc587e4d4f08ed2debeb92&xt=urn:btmh:12204a279c4bd7ebdaa355acf6da68d04d14067570e8a89fa0ba1c7613f5530574ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZahrizhalAli%2Fvit-base-patch16-224-finetuned-flower%2F0b8381fd1685571a5492878765e31534f5c21d3d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZenoDivergent/zeno-divergent-v105",
+  "fetched_at": "2026-12-19T09:16:28.713243+00:00",
+  "owner": "ZenoDivergent",
+  "model": "zeno-divergent-v105",
+  "swarms": [
+    {
+      "id": "a566f70d-1620-43a4-bcf9-f3277015d5e4",
+      "revision": "1462ba7249531e1374ed11bb93ec5fd42350676c",
+      "magnet": "magnet:?xt=urn:btih:0685ec1f070c00ffe386083e54c6c8756d96bd08&xt=urn:btmh:1220372a2837dc5eb575f03e3cee2d8052c441a6d0fba0955c0de79fc1b0005bef20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-v105%2F1462ba7249531e1374ed11bb93ec5fd42350676c%2F",
+      "infohash": "0685ec1f070c00ffe386083e54c6c8756d96bd08",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T02:37:49.541Z",
+      "infohashV2": "372a2837dc5eb575f03e3cee2d8052c441a6d0fba0955c0de79fc1b0005bef20",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1462ba7249531e1374ed11bb93ec5fd42350676c",
+      "infohash": "0685ec1f070c00ffe386083e54c6c8756d96bd08",
+      "infohash_v2": "372a2837dc5eb575f03e3cee2d8052c441a6d0fba0955c0de79fc1b0005bef20",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T02:37:49.541Z",
+      "magnet": "magnet:?xt=urn:btih:0685ec1f070c00ffe386083e54c6c8756d96bd08&xt=urn:btmh:1220372a2837dc5eb575f03e3cee2d8052c441a6d0fba0955c0de79fc1b0005bef20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-v105%2F1462ba7249531e1374ed11bb93ec5fd42350676c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0685ec1f070c00ffe386083e54c6c8756d96bd08&xt=urn:btmh:1220372a2837dc5eb575f03e3cee2d8052c441a6d0fba0955c0de79fc1b0005bef20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-v105%2F1462ba7249531e1374ed11bb93ec5fd42350676c%2F"
+  ],
+  "torrents": []
+}

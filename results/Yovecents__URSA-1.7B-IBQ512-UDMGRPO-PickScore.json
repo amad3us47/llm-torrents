@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yovecents/URSA-1.7B-IBQ512-UDMGRPO-PickScore",
+  "fetched_at": "2026-12-19T08:05:03.176206+00:00",
+  "owner": "Yovecents",
+  "model": "URSA-1.7B-IBQ512-UDMGRPO-PickScore",
+  "swarms": [
+    {
+      "id": "16ca124b-0c35-431e-807b-b6f0f4440f8e",
+      "revision": "71b1c4983e14934ea999b2cab3713926d7bd912f",
+      "magnet": "magnet:?xt=urn:btih:417e5b13280352d1b011380a5b29688177f4488c&xt=urn:btmh:122074c9e1be1f420f7b55b0bb88f45b7857633f931e4cf0ef872188f6f6637b980b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYovecents%2FURSA-1.7B-IBQ512-UDMGRPO-PickScore%2F71b1c4983e14934ea999b2cab3713926d7bd912f%2F",
+      "infohash": "417e5b13280352d1b011380a5b29688177f4488c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T19:39:17.668Z",
+      "infohashV2": "74c9e1be1f420f7b55b0bb88f45b7857633f931e4cf0ef872188f6f6637b980b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "71b1c4983e14934ea999b2cab3713926d7bd912f",
+      "infohash": "417e5b13280352d1b011380a5b29688177f4488c",
+      "infohash_v2": "74c9e1be1f420f7b55b0bb88f45b7857633f931e4cf0ef872188f6f6637b980b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T19:39:17.668Z",
+      "magnet": "magnet:?xt=urn:btih:417e5b13280352d1b011380a5b29688177f4488c&xt=urn:btmh:122074c9e1be1f420f7b55b0bb88f45b7857633f931e4cf0ef872188f6f6637b980b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYovecents%2FURSA-1.7B-IBQ512-UDMGRPO-PickScore%2F71b1c4983e14934ea999b2cab3713926d7bd912f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:417e5b13280352d1b011380a5b29688177f4488c&xt=urn:btmh:122074c9e1be1f420f7b55b0bb88f45b7857633f931e4cf0ef872188f6f6637b980b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYovecents%2FURSA-1.7B-IBQ512-UDMGRPO-PickScore%2F71b1c4983e14934ea999b2cab3713926d7bd912f%2F"
+  ],
+  "torrents": []
+}

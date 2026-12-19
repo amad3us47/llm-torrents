@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerofata/Q3.5-BlueStar-27B-gguf",
+  "fetched_at": "2026-12-19T09:23:30.142019+00:00",
+  "owner": "zerofata",
+  "model": "Q3.5-BlueStar-27B-gguf",
+  "swarms": [
+    {
+      "id": "fd0a4765-618d-4347-ba63-a9a0663ef015",
+      "revision": "fea0460aeadde98381e59990516f9b8dce0de979",
+      "magnet": "magnet:?xt=urn:btih:aff23347282873d603ebc74ec9b8bd101097976e&xt=urn:btmh:12205748263e8e0e921cddfa7aae52fab1da82d6e24b1ac7af8d10f3560a6e9b61af&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FQ3.5-BlueStar-27B-gguf%2Ffea0460aeadde98381e59990516f9b8dce0de979%2F",
+      "infohash": "aff23347282873d603ebc74ec9b8bd101097976e",
+      "license": "mit",
+      "reviewedAt": "2026-12-01T06:53:16.475Z",
+      "infohashV2": "5748263e8e0e921cddfa7aae52fab1da82d6e24b1ac7af8d10f3560a6e9b61af",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fea0460aeadde98381e59990516f9b8dce0de979",
+      "infohash": "aff23347282873d603ebc74ec9b8bd101097976e",
+      "infohash_v2": "5748263e8e0e921cddfa7aae52fab1da82d6e24b1ac7af8d10f3560a6e9b61af",
+      "license": "mit",
+      "reviewed_at": "2026-12-01T06:53:16.475Z",
+      "magnet": "magnet:?xt=urn:btih:aff23347282873d603ebc74ec9b8bd101097976e&xt=urn:btmh:12205748263e8e0e921cddfa7aae52fab1da82d6e24b1ac7af8d10f3560a6e9b61af&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FQ3.5-BlueStar-27B-gguf%2Ffea0460aeadde98381e59990516f9b8dce0de979%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aff23347282873d603ebc74ec9b8bd101097976e&xt=urn:btmh:12205748263e8e0e921cddfa7aae52fab1da82d6e24b1ac7af8d10f3560a6e9b61af&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FQ3.5-BlueStar-27B-gguf%2Ffea0460aeadde98381e59990516f9b8dce0de979%2F"
+  ],
+  "torrents": []
+}

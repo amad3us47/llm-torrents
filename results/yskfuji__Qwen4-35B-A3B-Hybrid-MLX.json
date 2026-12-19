@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yskfuji/Qwen4-35B-A3B-Hybrid-MLX",
+  "fetched_at": "2026-12-19T08:12:08.185742+00:00",
+  "owner": "yskfuji",
+  "model": "Qwen4-35B-A3B-Hybrid-MLX",
+  "swarms": [
+    {
+      "id": "f427152f-5fa0-466e-8643-d10d9e5195bb",
+      "revision": "1a0f60fdf65a30f5d060eeb43eeba9b980ca96cb",
+      "magnet": "magnet:?xt=urn:btih:853b7f1f270ac3021204dbf8e28109ea4b9f5760&xt=urn:btmh:1220180df86a0ae8706241c18de70405e03928bc17f8b842690ad6e0e210f970b49d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyskfuji%2FQwen4-35B-A3B-Hybrid-MLX%2F1a0f60fdf65a30f5d060eeb43eeba9b980ca96cb%2F",
+      "infohash": "853b7f1f270ac3021204dbf8e28109ea4b9f5760",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T10:21:11.268Z",
+      "infohashV2": "180df86a0ae8706241c18de70405e03928bc17f8b842690ad6e0e210f970b49d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1a0f60fdf65a30f5d060eeb43eeba9b980ca96cb",
+      "infohash": "853b7f1f270ac3021204dbf8e28109ea4b9f5760",
+      "infohash_v2": "180df86a0ae8706241c18de70405e03928bc17f8b842690ad6e0e210f970b49d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T10:21:11.268Z",
+      "magnet": "magnet:?xt=urn:btih:853b7f1f270ac3021204dbf8e28109ea4b9f5760&xt=urn:btmh:1220180df86a0ae8706241c18de70405e03928bc17f8b842690ad6e0e210f970b49d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyskfuji%2FQwen4-35B-A3B-Hybrid-MLX%2F1a0f60fdf65a30f5d060eeb43eeba9b980ca96cb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:853b7f1f270ac3021204dbf8e28109ea4b9f5760&xt=urn:btmh:1220180df86a0ae8706241c18de70405e03928bc17f8b842690ad6e0e210f970b49d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyskfuji%2FQwen4-35B-A3B-Hybrid-MLX%2F1a0f60fdf65a30f5d060eeb43eeba9b980ca96cb%2F"
+  ],
+  "torrents": []
+}

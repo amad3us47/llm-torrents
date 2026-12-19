@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/Text2SQL-1.5B-gguf",
+  "fetched_at": "2026-12-19T06:54:33.397835+00:00",
+  "owner": "yasserrmd",
+  "model": "Text2SQL-1.5B-gguf",
+  "swarms": [
+    {
+      "id": "bfd75901-8d4d-4309-bd4f-ac5ff73ed190",
+      "revision": "2efc1def8333e0da725d52accd25bffaccae582f",
+      "magnet": "magnet:?xt=urn:btih:7be7f4270dbe49cdd4ae220f23a6ab17d8c7d126&xt=urn:btmh:1220ff36a01b762dd95b455a9aae240f54c4b721c6de44d78a2e16ae48622916886d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FText2SQL-1.5B-gguf%2F2efc1def8333e0da725d52accd25bffaccae582f%2F",
+      "infohash": "7be7f4270dbe49cdd4ae220f23a6ab17d8c7d126",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:05:03.169Z",
+      "infohashV2": "ff36a01b762dd95b455a9aae240f54c4b721c6de44d78a2e16ae48622916886d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2efc1def8333e0da725d52accd25bffaccae582f",
+      "infohash": "7be7f4270dbe49cdd4ae220f23a6ab17d8c7d126",
+      "infohash_v2": "ff36a01b762dd95b455a9aae240f54c4b721c6de44d78a2e16ae48622916886d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:05:03.169Z",
+      "magnet": "magnet:?xt=urn:btih:7be7f4270dbe49cdd4ae220f23a6ab17d8c7d126&xt=urn:btmh:1220ff36a01b762dd95b455a9aae240f54c4b721c6de44d78a2e16ae48622916886d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FText2SQL-1.5B-gguf%2F2efc1def8333e0da725d52accd25bffaccae582f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7be7f4270dbe49cdd4ae220f23a6ab17d8c7d126&xt=urn:btmh:1220ff36a01b762dd95b455a9aae240f54c4b721c6de44d78a2e16ae48622916886d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FText2SQL-1.5B-gguf%2F2efc1def8333e0da725d52accd25bffaccae582f%2F"
+  ],
+  "torrents": []
+}

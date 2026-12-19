@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaidwhys/indictrans2-en-indic-dist-200M-ct2-int8",
+  "fetched_at": "2026-12-19T08:52:20.833016+00:00",
+  "owner": "zaidwhys",
+  "model": "indictrans2-en-indic-dist-200M-ct2-int8",
+  "swarms": [
+    {
+      "id": "62d8e17a-598b-4e1d-859b-b08835ac752f",
+      "revision": "abf8512c45febe9cc9fbb30ee781bb3be4f18956",
+      "magnet": "magnet:?xt=urn:btih:756a49f3b0a68ba64c8650282ab8164d3aea31ce&xt=urn:btmh:122079b43ff4d974b2d76c2aa95d3411b98a9de0a78f07fec6aa4de26c7f17c70ea4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaidwhys%2Findictrans2-en-indic-dist-200M-ct2-int8%2Fabf8512c45febe9cc9fbb30ee781bb3be4f18956%2F",
+      "infohash": "756a49f3b0a68ba64c8650282ab8164d3aea31ce",
+      "license": "mit",
+      "reviewedAt": "2026-11-20T08:07:19.083Z",
+      "infohashV2": "79b43ff4d974b2d76c2aa95d3411b98a9de0a78f07fec6aa4de26c7f17c70ea4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "abf8512c45febe9cc9fbb30ee781bb3be4f18956",
+      "infohash": "756a49f3b0a68ba64c8650282ab8164d3aea31ce",
+      "infohash_v2": "79b43ff4d974b2d76c2aa95d3411b98a9de0a78f07fec6aa4de26c7f17c70ea4",
+      "license": "mit",
+      "reviewed_at": "2026-11-20T08:07:19.083Z",
+      "magnet": "magnet:?xt=urn:btih:756a49f3b0a68ba64c8650282ab8164d3aea31ce&xt=urn:btmh:122079b43ff4d974b2d76c2aa95d3411b98a9de0a78f07fec6aa4de26c7f17c70ea4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaidwhys%2Findictrans2-en-indic-dist-200M-ct2-int8%2Fabf8512c45febe9cc9fbb30ee781bb3be4f18956%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:756a49f3b0a68ba64c8650282ab8164d3aea31ce&xt=urn:btmh:122079b43ff4d974b2d76c2aa95d3411b98a9de0a78f07fec6aa4de26c7f17c70ea4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaidwhys%2Findictrans2-en-indic-dist-200M-ct2-int8%2Fabf8512c45febe9cc9fbb30ee781bb3be4f18956%2F"
+  ],
+  "torrents": []
+}

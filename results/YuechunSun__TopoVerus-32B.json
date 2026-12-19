@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuechunSun/TopoVerus-32B",
+  "fetched_at": "2026-12-19T08:25:47.746223+00:00",
+  "owner": "YuechunSun",
+  "model": "TopoVerus-32B",
+  "swarms": [
+    {
+      "id": "f43ae2db-54e2-4f10-b8dc-22fabb2b76d8",
+      "revision": "25a7f766bdf8e699f91989c1a23b08ab94b0d2c0",
+      "magnet": "magnet:?xt=urn:btih:079239b7e1108fed55e4e022cb029336e8d3a10c&xt=urn:btmh:122058462384e5051d49484c45f94da62ebfb7a7178db996e08173a98299fa3d3562&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuechunSun%2FTopoVerus-32B%2F25a7f766bdf8e699f91989c1a23b08ab94b0d2c0%2F",
+      "infohash": "079239b7e1108fed55e4e022cb029336e8d3a10c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T03:05:34.534Z",
+      "infohashV2": "58462384e5051d49484c45f94da62ebfb7a7178db996e08173a98299fa3d3562",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "25a7f766bdf8e699f91989c1a23b08ab94b0d2c0",
+      "infohash": "079239b7e1108fed55e4e022cb029336e8d3a10c",
+      "infohash_v2": "58462384e5051d49484c45f94da62ebfb7a7178db996e08173a98299fa3d3562",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T03:05:34.534Z",
+      "magnet": "magnet:?xt=urn:btih:079239b7e1108fed55e4e022cb029336e8d3a10c&xt=urn:btmh:122058462384e5051d49484c45f94da62ebfb7a7178db996e08173a98299fa3d3562&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuechunSun%2FTopoVerus-32B%2F25a7f766bdf8e699f91989c1a23b08ab94b0d2c0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:079239b7e1108fed55e4e022cb029336e8d3a10c&xt=urn:btmh:122058462384e5051d49484c45f94da62ebfb7a7178db996e08173a98299fa3d3562&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuechunSun%2FTopoVerus-32B%2F25a7f766bdf8e699f91989c1a23b08ab94b0d2c0%2F"
+  ],
+  "torrents": []
+}

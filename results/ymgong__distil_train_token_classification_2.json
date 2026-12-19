@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymgong/distil_train_token_classification_2",
+  "fetched_at": "2026-12-19T07:31:09.174178+00:00",
+  "owner": "ymgong",
+  "model": "distil_train_token_classification_2",
+  "swarms": [
+    {
+      "id": "657d2881-f478-46ce-8f66-5735053b0fa5",
+      "revision": "34e639dc436c81f2a5b6a62113ad1c1253ae9dc0",
+      "magnet": "magnet:?xt=urn:btih:d98a005dfb1e1f6698d6b71cca0b64006782ba4b&xt=urn:btmh:1220b5761b5d1152cb2a250136bbf7d8104085679477653ae76718b7a6d0765a6385&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymgong%2Fdistil_train_token_classification_2%2F34e639dc436c81f2a5b6a62113ad1c1253ae9dc0%2F",
+      "infohash": "d98a005dfb1e1f6698d6b71cca0b64006782ba4b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T05:25:32.058Z",
+      "infohashV2": "b5761b5d1152cb2a250136bbf7d8104085679477653ae76718b7a6d0765a6385",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "34e639dc436c81f2a5b6a62113ad1c1253ae9dc0",
+      "infohash": "d98a005dfb1e1f6698d6b71cca0b64006782ba4b",
+      "infohash_v2": "b5761b5d1152cb2a250136bbf7d8104085679477653ae76718b7a6d0765a6385",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T05:25:32.058Z",
+      "magnet": "magnet:?xt=urn:btih:d98a005dfb1e1f6698d6b71cca0b64006782ba4b&xt=urn:btmh:1220b5761b5d1152cb2a250136bbf7d8104085679477653ae76718b7a6d0765a6385&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymgong%2Fdistil_train_token_classification_2%2F34e639dc436c81f2a5b6a62113ad1c1253ae9dc0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d98a005dfb1e1f6698d6b71cca0b64006782ba4b&xt=urn:btmh:1220b5761b5d1152cb2a250136bbf7d8104085679477653ae76718b7a6d0765a6385&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymgong%2Fdistil_train_token_classification_2%2F34e639dc436c81f2a5b6a62113ad1c1253ae9dc0%2F"
+  ],
+  "torrents": []
+}

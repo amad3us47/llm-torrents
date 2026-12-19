@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysong21/entropy-v1-fp8",
+  "fetched_at": "2026-12-19T08:15:17.077138+00:00",
+  "owner": "ysong21",
+  "model": "entropy-v1-fp8",
+  "swarms": [
+    {
+      "id": "609ff8a0-8e52-42c5-b08d-4f42eb4b9f39",
+      "revision": "3aa146a990dd0839a976cb70f2574fa53a0fa84a",
+      "magnet": "",
+      "infohash": "3b07afc241f637364ff136fd8419f9d0a889057f",
+      "license": "gemma",
+      "reviewedAt": "2026-12-12T21:42:23.578Z",
+      "infohashV2": "74370051858c8ca1bc53830f1b10529258f60d930bf86329b9e7e73d0465de67",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3aa146a990dd0839a976cb70f2574fa53a0fa84a",
+      "infohash": "3b07afc241f637364ff136fd8419f9d0a889057f",
+      "infohash_v2": "74370051858c8ca1bc53830f1b10529258f60d930bf86329b9e7e73d0465de67",
+      "license": "gemma",
+      "reviewed_at": "2026-12-12T21:42:23.578Z",
+      "magnet": "magnet:?xt=urn:btih:3b07afc241f637364ff136fd8419f9d0a889057f&dn=entropy-v1-fp8"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3b07afc241f637364ff136fd8419f9d0a889057f&dn=entropy-v1-fp8"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yushengsu/deepseek-v4.1-flash-dspark-8000step",
+  "fetched_at": "2026-12-19T08:38:19.738296+00:00",
+  "owner": "yushengsu",
+  "model": "deepseek-v4.1-flash-dspark-8000step",
+  "swarms": [
+    {
+      "id": "224e1565-21d2-4087-a784-ee281b03cb9a",
+      "revision": "dd61bb03f826c338ae21b3cc5b93257de2ca79d9",
+      "magnet": "magnet:?xt=urn:btih:837519e40d9281348903017b03894cb60c580670&xt=urn:btmh:122011675700c82791f2ffab189a4faaf4d36e5522ce4d5e5591a2b3352837e2ac07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyushengsu%2Fdeepseek-v4.1-flash-dspark-8000step%2Fdd61bb03f826c338ae21b3cc5b93257de2ca79d9%2F",
+      "infohash": "837519e40d9281348903017b03894cb60c580670",
+      "license": "mit",
+      "reviewedAt": "2026-11-29T08:30:56.700Z",
+      "infohashV2": "11675700c82791f2ffab189a4faaf4d36e5522ce4d5e5591a2b3352837e2ac07",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dd61bb03f826c338ae21b3cc5b93257de2ca79d9",
+      "infohash": "837519e40d9281348903017b03894cb60c580670",
+      "infohash_v2": "11675700c82791f2ffab189a4faaf4d36e5522ce4d5e5591a2b3352837e2ac07",
+      "license": "mit",
+      "reviewed_at": "2026-11-29T08:30:56.700Z",
+      "magnet": "magnet:?xt=urn:btih:837519e40d9281348903017b03894cb60c580670&xt=urn:btmh:122011675700c82791f2ffab189a4faaf4d36e5522ce4d5e5591a2b3352837e2ac07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyushengsu%2Fdeepseek-v4.1-flash-dspark-8000step%2Fdd61bb03f826c338ae21b3cc5b93257de2ca79d9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:837519e40d9281348903017b03894cb60c580670&xt=urn:btmh:122011675700c82791f2ffab189a4faaf4d36e5522ce4d5e5591a2b3352837e2ac07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyushengsu%2Fdeepseek-v4.1-flash-dspark-8000step%2Fdd61bb03f826c338ae21b3cc5b93257de2ca79d9%2F"
+  ],
+  "torrents": []
+}

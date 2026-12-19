@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zereraz/mistralguard-119b",
+  "fetched_at": "2026-12-19T09:20:18.417306+00:00",
+  "owner": "zereraz",
+  "model": "mistralguard-119b",
+  "swarms": [
+    {
+      "id": "db9e35b8-7a4a-4c80-a61f-62155fd1a137",
+      "revision": "c4165bf13583864203f6d8046fc4d845d5df1727",
+      "magnet": "magnet:?xt=urn:btih:8d6e69b04a198d599621acfacca953edc376661c&xt=urn:btmh:122095c0f686669f641801ed051cb4710bc27432ce92a7cc7c62a356c5bd0c4fa74a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Fmistralguard-119b%2Fc4165bf13583864203f6d8046fc4d845d5df1727%2F",
+      "infohash": "8d6e69b04a198d599621acfacca953edc376661c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T17:28:57.136Z",
+      "infohashV2": "95c0f686669f641801ed051cb4710bc27432ce92a7cc7c62a356c5bd0c4fa74a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c4165bf13583864203f6d8046fc4d845d5df1727",
+      "infohash": "8d6e69b04a198d599621acfacca953edc376661c",
+      "infohash_v2": "95c0f686669f641801ed051cb4710bc27432ce92a7cc7c62a356c5bd0c4fa74a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T17:28:57.136Z",
+      "magnet": "magnet:?xt=urn:btih:8d6e69b04a198d599621acfacca953edc376661c&xt=urn:btmh:122095c0f686669f641801ed051cb4710bc27432ce92a7cc7c62a356c5bd0c4fa74a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Fmistralguard-119b%2Fc4165bf13583864203f6d8046fc4d845d5df1727%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8d6e69b04a198d599621acfacca953edc376661c&xt=urn:btmh:122095c0f686669f641801ed051cb4710bc27432ce92a7cc7c62a356c5bd0c4fa74a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Fmistralguard-119b%2Fc4165bf13583864203f6d8046fc4d845d5df1727%2F"
+  ],
+  "torrents": []
+}

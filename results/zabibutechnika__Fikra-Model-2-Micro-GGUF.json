@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zabibutechnika/Fikra-Model-2-Micro-GGUF",
+  "fetched_at": "2026-12-19T08:49:38.135462+00:00",
+  "owner": "zabibutechnika",
+  "model": "Fikra-Model-2-Micro-GGUF",
+  "swarms": [
+    {
+      "id": "10b54e63-65d3-4e7f-984b-c2478eab9147",
+      "revision": "848a8eb3cad2a3c6ff94681fd78185146e9ef23d",
+      "magnet": "magnet:?xt=urn:btih:cbf65ecdb1849334a6d3e41b90528c5297547e39&xt=urn:btmh:1220d5b0ad2e1aef632fb52dfb235d39a6e681a038af7fccc28c7218890fabc46547&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzabibutechnika%2FFikra-Model-2-Micro-GGUF%2F848a8eb3cad2a3c6ff94681fd78185146e9ef23d%2F",
+      "infohash": "cbf65ecdb1849334a6d3e41b90528c5297547e39",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T20:17:28.487Z",
+      "infohashV2": "d5b0ad2e1aef632fb52dfb235d39a6e681a038af7fccc28c7218890fabc46547",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "848a8eb3cad2a3c6ff94681fd78185146e9ef23d",
+      "infohash": "cbf65ecdb1849334a6d3e41b90528c5297547e39",
+      "infohash_v2": "d5b0ad2e1aef632fb52dfb235d39a6e681a038af7fccc28c7218890fabc46547",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T20:17:28.487Z",
+      "magnet": "magnet:?xt=urn:btih:cbf65ecdb1849334a6d3e41b90528c5297547e39&xt=urn:btmh:1220d5b0ad2e1aef632fb52dfb235d39a6e681a038af7fccc28c7218890fabc46547&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzabibutechnika%2FFikra-Model-2-Micro-GGUF%2F848a8eb3cad2a3c6ff94681fd78185146e9ef23d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cbf65ecdb1849334a6d3e41b90528c5297547e39&xt=urn:btmh:1220d5b0ad2e1aef632fb52dfb235d39a6e681a038af7fccc28c7218890fabc46547&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzabibutechnika%2FFikra-Model-2-Micro-GGUF%2F848a8eb3cad2a3c6ff94681fd78185146e9ef23d%2F"
+  ],
+  "torrents": []
+}

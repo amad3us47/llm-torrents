@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yhyu13/Nous-Hermes-13b-gptq-4bit",
+  "fetched_at": "2026-12-19T07:14:30.669783+00:00",
+  "owner": "Yhyu13",
+  "model": "Nous-Hermes-13b-gptq-4bit",
+  "swarms": [
+    {
+      "id": "76cd776e-a12d-403a-92f3-1e1ee2c59027",
+      "revision": "ad928c3d0ee4a593aaa17a1fae139f7f25915821",
+      "magnet": "magnet:?xt=urn:btih:7a69cb781d1787cd3f8df9527e62a941677bc673&xt=urn:btmh:1220c9e86286a128dbb22abde87b027d31e1cf71a0b2ca995227dd8abc037018f21f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2FNous-Hermes-13b-gptq-4bit%2Fad928c3d0ee4a593aaa17a1fae139f7f25915821%2F",
+      "infohash": "7a69cb781d1787cd3f8df9527e62a941677bc673",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T15:43:52.728Z",
+      "infohashV2": "c9e86286a128dbb22abde87b027d31e1cf71a0b2ca995227dd8abc037018f21f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ad928c3d0ee4a593aaa17a1fae139f7f25915821",
+      "infohash": "7a69cb781d1787cd3f8df9527e62a941677bc673",
+      "infohash_v2": "c9e86286a128dbb22abde87b027d31e1cf71a0b2ca995227dd8abc037018f21f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T15:43:52.728Z",
+      "magnet": "magnet:?xt=urn:btih:7a69cb781d1787cd3f8df9527e62a941677bc673&xt=urn:btmh:1220c9e86286a128dbb22abde87b027d31e1cf71a0b2ca995227dd8abc037018f21f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2FNous-Hermes-13b-gptq-4bit%2Fad928c3d0ee4a593aaa17a1fae139f7f25915821%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7a69cb781d1787cd3f8df9527e62a941677bc673&xt=urn:btmh:1220c9e86286a128dbb22abde87b027d31e1cf71a0b2ca995227dd8abc037018f21f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2FNous-Hermes-13b-gptq-4bit%2Fad928c3d0ee4a593aaa17a1fae139f7f25915821%2F"
+  ],
+  "torrents": []
+}

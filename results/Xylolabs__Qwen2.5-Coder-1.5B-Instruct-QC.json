@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen2.5-Coder-1.5B-Instruct-QC",
+  "fetched_at": "2026-12-19T06:07:17.319977+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen2.5-Coder-1.5B-Instruct-QC",
+  "swarms": [
+    {
+      "id": "7226beb4-9829-4b54-8f08-430e7508804b",
+      "revision": "292d2e5a10447f336ac2c6102896d770a1c296c4",
+      "magnet": "magnet:?xt=urn:btih:959a5fa44b424eca774f8ebdca7f0cfed3286649&xt=urn:btmh:1220c8deb74e25c0530118d1bdfa9d0ce35a4b84658658cdfc68aab0e565202fcc82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Coder-1.5B-Instruct-QC%2F292d2e5a10447f336ac2c6102896d770a1c296c4%2F",
+      "infohash": "959a5fa44b424eca774f8ebdca7f0cfed3286649",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T18:54:32.847Z",
+      "infohashV2": "c8deb74e25c0530118d1bdfa9d0ce35a4b84658658cdfc68aab0e565202fcc82",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "292d2e5a10447f336ac2c6102896d770a1c296c4",
+      "infohash": "959a5fa44b424eca774f8ebdca7f0cfed3286649",
+      "infohash_v2": "c8deb74e25c0530118d1bdfa9d0ce35a4b84658658cdfc68aab0e565202fcc82",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T18:54:32.847Z",
+      "magnet": "magnet:?xt=urn:btih:959a5fa44b424eca774f8ebdca7f0cfed3286649&xt=urn:btmh:1220c8deb74e25c0530118d1bdfa9d0ce35a4b84658658cdfc68aab0e565202fcc82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Coder-1.5B-Instruct-QC%2F292d2e5a10447f336ac2c6102896d770a1c296c4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:959a5fa44b424eca774f8ebdca7f0cfed3286649&xt=urn:btmh:1220c8deb74e25c0530118d1bdfa9d0ce35a4b84658658cdfc68aab0e565202fcc82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Coder-1.5B-Instruct-QC%2F292d2e5a10447f336ac2c6102896d770a1c296c4%2F"
+  ],
+  "torrents": []
+}

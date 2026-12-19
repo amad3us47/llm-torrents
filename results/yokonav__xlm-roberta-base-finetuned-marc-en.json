@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yokonav/xlm-roberta-base-finetuned-marc-en",
+  "fetched_at": "2026-12-19T07:37:57.695049+00:00",
+  "owner": "yokonav",
+  "model": "xlm-roberta-base-finetuned-marc-en",
+  "swarms": [
+    {
+      "id": "41970ff9-03a9-4780-8127-bbeb7fcd23d6",
+      "revision": "f8294fdfde1abcbcc0fa6476e1611fc3632d7bc2",
+      "magnet": "magnet:?xt=urn:btih:b96c52e45a2f9ec0e04194d142e4204ea2f0b331&xt=urn:btmh:12208327e809a3153259db6238cd950d11ebdebf6c369a0316e216e9962bba476041&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokonav%2Fxlm-roberta-base-finetuned-marc-en%2Ff8294fdfde1abcbcc0fa6476e1611fc3632d7bc2%2F",
+      "infohash": "b96c52e45a2f9ec0e04194d142e4204ea2f0b331",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T05:41:42.696Z",
+      "infohashV2": "8327e809a3153259db6238cd950d11ebdebf6c369a0316e216e9962bba476041",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f8294fdfde1abcbcc0fa6476e1611fc3632d7bc2",
+      "infohash": "b96c52e45a2f9ec0e04194d142e4204ea2f0b331",
+      "infohash_v2": "8327e809a3153259db6238cd950d11ebdebf6c369a0316e216e9962bba476041",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T05:41:42.696Z",
+      "magnet": "magnet:?xt=urn:btih:b96c52e45a2f9ec0e04194d142e4204ea2f0b331&xt=urn:btmh:12208327e809a3153259db6238cd950d11ebdebf6c369a0316e216e9962bba476041&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokonav%2Fxlm-roberta-base-finetuned-marc-en%2Ff8294fdfde1abcbcc0fa6476e1611fc3632d7bc2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b96c52e45a2f9ec0e04194d142e4204ea2f0b331&xt=urn:btmh:12208327e809a3153259db6238cd950d11ebdebf6c369a0316e216e9962bba476041&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokonav%2Fxlm-roberta-base-finetuned-marc-en%2Ff8294fdfde1abcbcc0fa6476e1611fc3632d7bc2%2F"
+  ],
+  "torrents": []
+}

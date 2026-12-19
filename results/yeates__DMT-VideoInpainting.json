@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeates/DMT-VideoInpainting",
+  "fetched_at": "2026-12-19T07:01:58.508365+00:00",
+  "owner": "yeates",
+  "model": "DMT-VideoInpainting",
+  "swarms": [
+    {
+      "id": "f1eb3404-a5e9-453c-bdb8-e43622b21cef",
+      "revision": "24a52126acd3058e5be039c3189a676073d6b25b",
+      "magnet": "magnet:?xt=urn:btih:94a28e37fb08ad98c18f18aef66d4d775e15b130&xt=urn:btmh:1220c767aa1be5a77febea3dfe57e2e759cb016865e54870b7a7fc1f40ff47b4af64&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeates%2FDMT-VideoInpainting%2F24a52126acd3058e5be039c3189a676073d6b25b%2F",
+      "infohash": "94a28e37fb08ad98c18f18aef66d4d775e15b130",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T16:20:46.281Z",
+      "infohashV2": "c767aa1be5a77febea3dfe57e2e759cb016865e54870b7a7fc1f40ff47b4af64",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "24a52126acd3058e5be039c3189a676073d6b25b",
+      "infohash": "94a28e37fb08ad98c18f18aef66d4d775e15b130",
+      "infohash_v2": "c767aa1be5a77febea3dfe57e2e759cb016865e54870b7a7fc1f40ff47b4af64",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T16:20:46.281Z",
+      "magnet": "magnet:?xt=urn:btih:94a28e37fb08ad98c18f18aef66d4d775e15b130&xt=urn:btmh:1220c767aa1be5a77febea3dfe57e2e759cb016865e54870b7a7fc1f40ff47b4af64&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeates%2FDMT-VideoInpainting%2F24a52126acd3058e5be039c3189a676073d6b25b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:94a28e37fb08ad98c18f18aef66d4d775e15b130&xt=urn:btmh:1220c767aa1be5a77febea3dfe57e2e759cb016865e54870b7a7fc1f40ff47b4af64&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeates%2FDMT-VideoInpainting%2F24a52126acd3058e5be039c3189a676073d6b25b%2F"
+  ],
+  "torrents": []
+}

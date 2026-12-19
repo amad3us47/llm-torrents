@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/MiniCPM5-15B-A2.5B-Uncensored-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:34.888175+00:00",
+  "owner": "zelusmeetai",
+  "model": "MiniCPM5-15B-A2.5B-Uncensored-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "3de582f6-19ca-4bb0-93b8-ed995cda4f42",
+      "revision": "de4f0c75f2e23cd9c7f757d1b42fa406fe34498a",
+      "magnet": "magnet:?xt=urn:btih:a534b6a737a8e30e52f7538660f6095770d129d0&xt=urn:btmh:12206c37caea92d4689bd9d3ee8bdd163bf9a10f9962f0461f9f2a0c50b77e9ee074&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMiniCPM5-15B-A2.5B-Uncensored-Q4_0-GGUF%2Fde4f0c75f2e23cd9c7f757d1b42fa406fe34498a%2F",
+      "infohash": "a534b6a737a8e30e52f7538660f6095770d129d0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T11:18:46.887Z",
+      "infohashV2": "6c37caea92d4689bd9d3ee8bdd163bf9a10f9962f0461f9f2a0c50b77e9ee074",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "de4f0c75f2e23cd9c7f757d1b42fa406fe34498a",
+      "infohash": "a534b6a737a8e30e52f7538660f6095770d129d0",
+      "infohash_v2": "6c37caea92d4689bd9d3ee8bdd163bf9a10f9962f0461f9f2a0c50b77e9ee074",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T11:18:46.887Z",
+      "magnet": "magnet:?xt=urn:btih:a534b6a737a8e30e52f7538660f6095770d129d0&xt=urn:btmh:12206c37caea92d4689bd9d3ee8bdd163bf9a10f9962f0461f9f2a0c50b77e9ee074&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMiniCPM5-15B-A2.5B-Uncensored-Q4_0-GGUF%2Fde4f0c75f2e23cd9c7f757d1b42fa406fe34498a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a534b6a737a8e30e52f7538660f6095770d129d0&xt=urn:btmh:12206c37caea92d4689bd9d3ee8bdd163bf9a10f9962f0461f9f2a0c50b77e9ee074&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMiniCPM5-15B-A2.5B-Uncensored-Q4_0-GGUF%2Fde4f0c75f2e23cd9c7f757d1b42fa406fe34498a%2F"
+  ],
+  "torrents": []
+}

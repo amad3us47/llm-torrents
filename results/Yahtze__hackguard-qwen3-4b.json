@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yahtze/hackguard-qwen3-4b",
+  "fetched_at": "2026-12-19T06:24:59.840477+00:00",
+  "owner": "Yahtze",
+  "model": "hackguard-qwen3-4b",
+  "swarms": [
+    {
+      "id": "227c413d-4dd7-4d82-abd5-e8744323d431",
+      "revision": "9fcbe9dd1859a80890bc75d33f7cb8d9df6eedcb",
+      "magnet": "magnet:?xt=urn:btih:077e9e10f5223da61cb65ac7321c212b6f20e4d9&xt=urn:btmh:12207908bd3ed6a7c1381c0b2f60a95c7f369e3c4fb19bf6a9d192da63ab2d293698&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYahtze%2Fhackguard-qwen3-4b%2F9fcbe9dd1859a80890bc75d33f7cb8d9df6eedcb%2F",
+      "infohash": "077e9e10f5223da61cb65ac7321c212b6f20e4d9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T20:13:03.245Z",
+      "infohashV2": "7908bd3ed6a7c1381c0b2f60a95c7f369e3c4fb19bf6a9d192da63ab2d293698",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9fcbe9dd1859a80890bc75d33f7cb8d9df6eedcb",
+      "infohash": "077e9e10f5223da61cb65ac7321c212b6f20e4d9",
+      "infohash_v2": "7908bd3ed6a7c1381c0b2f60a95c7f369e3c4fb19bf6a9d192da63ab2d293698",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T20:13:03.245Z",
+      "magnet": "magnet:?xt=urn:btih:077e9e10f5223da61cb65ac7321c212b6f20e4d9&xt=urn:btmh:12207908bd3ed6a7c1381c0b2f60a95c7f369e3c4fb19bf6a9d192da63ab2d293698&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYahtze%2Fhackguard-qwen3-4b%2F9fcbe9dd1859a80890bc75d33f7cb8d9df6eedcb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:077e9e10f5223da61cb65ac7321c212b6f20e4d9&xt=urn:btmh:12207908bd3ed6a7c1381c0b2f60a95c7f369e3c4fb19bf6a9d192da63ab2d293698&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYahtze%2Fhackguard-qwen3-4b%2F9fcbe9dd1859a80890bc75d33f7cb8d9df6eedcb%2F"
+  ],
+  "torrents": []
+}

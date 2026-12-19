@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOLONIME/sentiment-versioning-demo",
+  "fetched_at": "2026-12-19T07:38:32.341784+00:00",
+  "owner": "YOLONIME",
+  "model": "sentiment-versioning-demo",
+  "swarms": [
+    {
+      "id": "71c186dd-44b0-4dbd-9072-2929c2adcc5e",
+      "revision": "c15ee6c6c3032fa1d6f6ba963310afa9c40daaf7",
+      "magnet": "magnet:?xt=urn:btih:0c0aec71407f859ea5d1bca003ca95e71844d3d1&xt=urn:btmh:1220c0f03e3126d9c8d39f9050bc3d156c765e77ba624e0707a6ec627a1596664969&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOLONIME%2Fsentiment-versioning-demo%2Fc15ee6c6c3032fa1d6f6ba963310afa9c40daaf7%2F",
+      "infohash": "0c0aec71407f859ea5d1bca003ca95e71844d3d1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T22:58:47.176Z",
+      "infohashV2": "c0f03e3126d9c8d39f9050bc3d156c765e77ba624e0707a6ec627a1596664969",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c15ee6c6c3032fa1d6f6ba963310afa9c40daaf7",
+      "infohash": "0c0aec71407f859ea5d1bca003ca95e71844d3d1",
+      "infohash_v2": "c0f03e3126d9c8d39f9050bc3d156c765e77ba624e0707a6ec627a1596664969",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T22:58:47.176Z",
+      "magnet": "magnet:?xt=urn:btih:0c0aec71407f859ea5d1bca003ca95e71844d3d1&xt=urn:btmh:1220c0f03e3126d9c8d39f9050bc3d156c765e77ba624e0707a6ec627a1596664969&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOLONIME%2Fsentiment-versioning-demo%2Fc15ee6c6c3032fa1d6f6ba963310afa9c40daaf7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0c0aec71407f859ea5d1bca003ca95e71844d3d1&xt=urn:btmh:1220c0f03e3126d9c8d39f9050bc3d156c765e77ba624e0707a6ec627a1596664969&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOLONIME%2Fsentiment-versioning-demo%2Fc15ee6c6c3032fa1d6f6ba963310afa9c40daaf7%2F"
+  ],
+  "torrents": []
+}

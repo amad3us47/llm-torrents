@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YADAV0206/PathoPreter-4B-SNV-Pathogen-ClinVar-gnomAD",
+  "fetched_at": "2026-12-19T06:23:02.931734+00:00",
+  "owner": "YADAV0206",
+  "model": "PathoPreter-4B-SNV-Pathogen-ClinVar-gnomAD",
+  "swarms": [
+    {
+      "id": "ffc91c93-def5-4f65-9dcc-27b72fcbfc82",
+      "revision": "3130661993f396c1dc545dffe3aaacce674ce26d",
+      "magnet": "magnet:?xt=urn:btih:d1918a2f5db82488d7fd3811c833500ff32047c6&xt=urn:btmh:12200c0b537321158e0c827e4dacfe6741846ffadbed51958f76bba65a51068cd60b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYADAV0206%2FPathoPreter-4B-SNV-Pathogen-ClinVar-gnomAD%2F3130661993f396c1dc545dffe3aaacce674ce26d%2F",
+      "infohash": "d1918a2f5db82488d7fd3811c833500ff32047c6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T23:30:05.134Z",
+      "infohashV2": "0c0b537321158e0c827e4dacfe6741846ffadbed51958f76bba65a51068cd60b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3130661993f396c1dc545dffe3aaacce674ce26d",
+      "infohash": "d1918a2f5db82488d7fd3811c833500ff32047c6",
+      "infohash_v2": "0c0b537321158e0c827e4dacfe6741846ffadbed51958f76bba65a51068cd60b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T23:30:05.134Z",
+      "magnet": "magnet:?xt=urn:btih:d1918a2f5db82488d7fd3811c833500ff32047c6&xt=urn:btmh:12200c0b537321158e0c827e4dacfe6741846ffadbed51958f76bba65a51068cd60b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYADAV0206%2FPathoPreter-4B-SNV-Pathogen-ClinVar-gnomAD%2F3130661993f396c1dc545dffe3aaacce674ce26d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d1918a2f5db82488d7fd3811c833500ff32047c6&xt=urn:btmh:12200c0b537321158e0c827e4dacfe6741846ffadbed51958f76bba65a51068cd60b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYADAV0206%2FPathoPreter-4B-SNV-Pathogen-ClinVar-gnomAD%2F3130661993f396c1dc545dffe3aaacce674ce26d%2F"
+  ],
+  "torrents": []
+}

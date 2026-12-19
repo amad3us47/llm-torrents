@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zekun-shi/FreeSolo-B-341M",
+  "fetched_at": "2026-12-19T09:09:07.278996+00:00",
+  "owner": "zekun-shi",
+  "model": "FreeSolo-B-341M",
+  "swarms": [
+    {
+      "id": "737fc0ef-e2d8-4166-b33e-16b6d4559a58",
+      "revision": "340f7219f163ba98a4538815a682469d098eabf0",
+      "magnet": "magnet:?xt=urn:btih:154c6532f37c2c4df24bd4d2840b151549cefff9&xt=urn:btmh:1220153a53f520a82366548e3944a24031fb28d74262824ce3b0315a3fee0a8cf1fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzekun-shi%2FFreeSolo-B-341M%2F340f7219f163ba98a4538815a682469d098eabf0%2F",
+      "infohash": "154c6532f37c2c4df24bd4d2840b151549cefff9",
+      "license": "mit",
+      "reviewedAt": "2026-11-07T04:18:44.567Z",
+      "infohashV2": "153a53f520a82366548e3944a24031fb28d74262824ce3b0315a3fee0a8cf1fe",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "340f7219f163ba98a4538815a682469d098eabf0",
+      "infohash": "154c6532f37c2c4df24bd4d2840b151549cefff9",
+      "infohash_v2": "153a53f520a82366548e3944a24031fb28d74262824ce3b0315a3fee0a8cf1fe",
+      "license": "mit",
+      "reviewed_at": "2026-11-07T04:18:44.567Z",
+      "magnet": "magnet:?xt=urn:btih:154c6532f37c2c4df24bd4d2840b151549cefff9&xt=urn:btmh:1220153a53f520a82366548e3944a24031fb28d74262824ce3b0315a3fee0a8cf1fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzekun-shi%2FFreeSolo-B-341M%2F340f7219f163ba98a4538815a682469d098eabf0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:154c6532f37c2c4df24bd4d2840b151549cefff9&xt=urn:btmh:1220153a53f520a82366548e3944a24031fb28d74262824ce3b0315a3fee0a8cf1fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzekun-shi%2FFreeSolo-B-341M%2F340f7219f163ba98a4538815a682469d098eabf0%2F"
+  ],
+  "torrents": []
+}

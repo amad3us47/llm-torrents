@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanolja/YanoljaNEXT-EEVE-10.8B",
+  "fetched_at": "2026-12-19T06:46:41.707387+00:00",
+  "owner": "yanolja",
+  "model": "YanoljaNEXT-EEVE-10.8B",
+  "swarms": [
+    {
+      "id": "55f95f9a-ef5c-4c2e-ba0b-78ce8501eff6",
+      "revision": "6c80bf97910d8e520fb26ee01f09d2bae76043cb",
+      "magnet": "magnet:?xt=urn:btih:6494bc2aeeff1ff68971c76f5f266931ad59622b&xt=urn:btmh:1220ff8927510b7cddcdf9938817a049d1aec2f3b1d9ff7e11c01734e6ff4ffe3b2a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FYanoljaNEXT-EEVE-10.8B%2F6c80bf97910d8e520fb26ee01f09d2bae76043cb%2F",
+      "infohash": "6494bc2aeeff1ff68971c76f5f266931ad59622b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T14:55:06.234Z",
+      "infohashV2": "ff8927510b7cddcdf9938817a049d1aec2f3b1d9ff7e11c01734e6ff4ffe3b2a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6c80bf97910d8e520fb26ee01f09d2bae76043cb",
+      "infohash": "6494bc2aeeff1ff68971c76f5f266931ad59622b",
+      "infohash_v2": "ff8927510b7cddcdf9938817a049d1aec2f3b1d9ff7e11c01734e6ff4ffe3b2a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T14:55:06.234Z",
+      "magnet": "magnet:?xt=urn:btih:6494bc2aeeff1ff68971c76f5f266931ad59622b&xt=urn:btmh:1220ff8927510b7cddcdf9938817a049d1aec2f3b1d9ff7e11c01734e6ff4ffe3b2a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FYanoljaNEXT-EEVE-10.8B%2F6c80bf97910d8e520fb26ee01f09d2bae76043cb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6494bc2aeeff1ff68971c76f5f266931ad59622b&xt=urn:btmh:1220ff8927510b7cddcdf9938817a049d1aec2f3b1d9ff7e11c01734e6ff4ffe3b2a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FYanoljaNEXT-EEVE-10.8B%2F6c80bf97910d8e520fb26ee01f09d2bae76043cb%2F"
+  ],
+  "torrents": []
+}

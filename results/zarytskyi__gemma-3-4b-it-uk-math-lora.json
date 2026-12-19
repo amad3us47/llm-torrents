@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zarytskyi/gemma-3-4b-it-uk-math-lora",
+  "fetched_at": "2026-12-19T08:59:43.711815+00:00",
+  "owner": "zarytskyi",
+  "model": "gemma-3-4b-it-uk-math-lora",
+  "swarms": [
+    {
+      "id": "293a9fed-cd5b-4112-bc98-f3cef26ca006",
+      "revision": "fd55fbe6408c4a9bfcf1981655a9670af584fcd1",
+      "magnet": "",
+      "infohash": "fc728ef0fefc29205ef4db380b7c2197084c98f5",
+      "license": "gemma",
+      "reviewedAt": "2026-12-12T22:08:50.706Z",
+      "infohashV2": "c6d798564356d668bdaf203cbbbabf5bd38342727c044503dac35c2c6f2eb253",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fd55fbe6408c4a9bfcf1981655a9670af584fcd1",
+      "infohash": "fc728ef0fefc29205ef4db380b7c2197084c98f5",
+      "infohash_v2": "c6d798564356d668bdaf203cbbbabf5bd38342727c044503dac35c2c6f2eb253",
+      "license": "gemma",
+      "reviewed_at": "2026-12-12T22:08:50.706Z",
+      "magnet": "magnet:?xt=urn:btih:fc728ef0fefc29205ef4db380b7c2197084c98f5&dn=gemma-3-4b-it-uk-math-lora"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fc728ef0fefc29205ef4db380b7c2197084c98f5&dn=gemma-3-4b-it-uk-math-lora"
+  ],
+  "torrents": []
+}

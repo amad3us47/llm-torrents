@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zabin/Flux2_Klein_4B_Base_LoRA",
+  "fetched_at": "2026-12-19T08:49:44.503511+00:00",
+  "owner": "Zabin",
+  "model": "Flux2_Klein_4B_Base_LoRA",
+  "swarms": [
+    {
+      "id": "23ccb81f-d05e-4027-9993-4c052a3ac6be",
+      "revision": "4270aa1e8d8d87eb84a0fa7e485342b48d83a723",
+      "magnet": "magnet:?xt=urn:btih:5bba7b3cd520d9a6628caed9fa1353fa205208e7&xt=urn:btmh:1220e4fabb1b5b0607193d372c96d8f1b66f20ac92e67ec24d52d9665cb8c217fdd5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZabin%2FFlux2_Klein_4B_Base_LoRA%2F4270aa1e8d8d87eb84a0fa7e485342b48d83a723%2F",
+      "infohash": "5bba7b3cd520d9a6628caed9fa1353fa205208e7",
+      "license": "mit",
+      "reviewedAt": "2026-12-05T14:58:47.834Z",
+      "infohashV2": "e4fabb1b5b0607193d372c96d8f1b66f20ac92e67ec24d52d9665cb8c217fdd5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4270aa1e8d8d87eb84a0fa7e485342b48d83a723",
+      "infohash": "5bba7b3cd520d9a6628caed9fa1353fa205208e7",
+      "infohash_v2": "e4fabb1b5b0607193d372c96d8f1b66f20ac92e67ec24d52d9665cb8c217fdd5",
+      "license": "mit",
+      "reviewed_at": "2026-12-05T14:58:47.834Z",
+      "magnet": "magnet:?xt=urn:btih:5bba7b3cd520d9a6628caed9fa1353fa205208e7&xt=urn:btmh:1220e4fabb1b5b0607193d372c96d8f1b66f20ac92e67ec24d52d9665cb8c217fdd5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZabin%2FFlux2_Klein_4B_Base_LoRA%2F4270aa1e8d8d87eb84a0fa7e485342b48d83a723%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5bba7b3cd520d9a6628caed9fa1353fa205208e7&xt=urn:btmh:1220e4fabb1b5b0607193d372c96d8f1b66f20ac92e67ec24d52d9665cb8c217fdd5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZabin%2FFlux2_Klein_4B_Base_LoRA%2F4270aa1e8d8d87eb84a0fa7e485342b48d83a723%2F"
+  ],
+  "torrents": []
+}

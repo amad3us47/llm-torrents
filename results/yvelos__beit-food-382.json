@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yvelos/beit-food-382",
+  "fetched_at": "2026-12-19T08:45:52.366393+00:00",
+  "owner": "yvelos",
+  "model": "beit-food-382",
+  "swarms": [
+    {
+      "id": "1b916ebf-6ce8-49de-8570-12047fe35ed2",
+      "revision": "45e5ffbe921f98a87d9bf238b1cbe6c045b72768",
+      "magnet": "magnet:?xt=urn:btih:d550489243221e6bdb5b8f66960304676bc5082c&xt=urn:btmh:1220ceff226f2611129acdc9d843763b106e70552ad2b91f66fe0245609c6fc68c5e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvelos%2Fbeit-food-382%2F45e5ffbe921f98a87d9bf238b1cbe6c045b72768%2F",
+      "infohash": "d550489243221e6bdb5b8f66960304676bc5082c",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T23:16:07.593Z",
+      "infohashV2": "ceff226f2611129acdc9d843763b106e70552ad2b91f66fe0245609c6fc68c5e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "45e5ffbe921f98a87d9bf238b1cbe6c045b72768",
+      "infohash": "d550489243221e6bdb5b8f66960304676bc5082c",
+      "infohash_v2": "ceff226f2611129acdc9d843763b106e70552ad2b91f66fe0245609c6fc68c5e",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T23:16:07.593Z",
+      "magnet": "magnet:?xt=urn:btih:d550489243221e6bdb5b8f66960304676bc5082c&xt=urn:btmh:1220ceff226f2611129acdc9d843763b106e70552ad2b91f66fe0245609c6fc68c5e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvelos%2Fbeit-food-382%2F45e5ffbe921f98a87d9bf238b1cbe6c045b72768%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d550489243221e6bdb5b8f66960304676bc5082c&xt=urn:btmh:1220ceff226f2611129acdc9d843763b106e70552ad2b91f66fe0245609c6fc68c5e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvelos%2Fbeit-food-382%2F45e5ffbe921f98a87d9bf238b1cbe6c045b72768%2F"
+  ],
+  "torrents": []
+}

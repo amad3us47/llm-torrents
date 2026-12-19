@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/Flow-Drafter-Qwen3.5-4B",
+  "fetched_at": "2026-12-19T08:18:53.794705+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "Flow-Drafter-Qwen3.5-4B",
+  "swarms": [
+    {
+      "id": "a5acbffd-54b0-4fec-83e3-a8520123b55f",
+      "revision": "a3cd9a11c8029f795606a1b32c2877f5cf9efffa",
+      "magnet": "magnet:?xt=urn:btih:9c6fc39c74ffbd54ca8a6a8dde8e75470d3f4856&xt=urn:btmh:122047c762d89690c7dc7ca5056d2735a504dca2c1db4a0283976c1cd4141a480d5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2FFlow-Drafter-Qwen3.5-4B%2Fa3cd9a11c8029f795606a1b32c2877f5cf9efffa%2F",
+      "infohash": "9c6fc39c74ffbd54ca8a6a8dde8e75470d3f4856",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:18:46.182Z",
+      "infohashV2": "47c762d89690c7dc7ca5056d2735a504dca2c1db4a0283976c1cd4141a480d5a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a3cd9a11c8029f795606a1b32c2877f5cf9efffa",
+      "infohash": "9c6fc39c74ffbd54ca8a6a8dde8e75470d3f4856",
+      "infohash_v2": "47c762d89690c7dc7ca5056d2735a504dca2c1db4a0283976c1cd4141a480d5a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:18:46.182Z",
+      "magnet": "magnet:?xt=urn:btih:9c6fc39c74ffbd54ca8a6a8dde8e75470d3f4856&xt=urn:btmh:122047c762d89690c7dc7ca5056d2735a504dca2c1db4a0283976c1cd4141a480d5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2FFlow-Drafter-Qwen3.5-4B%2Fa3cd9a11c8029f795606a1b32c2877f5cf9efffa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9c6fc39c74ffbd54ca8a6a8dde8e75470d3f4856&xt=urn:btmh:122047c762d89690c7dc7ca5056d2735a504dca2c1db4a0283976c1cd4141a480d5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2FFlow-Drafter-Qwen3.5-4B%2Fa3cd9a11c8029f795606a1b32c2877f5cf9efffa%2F"
+  ],
+  "torrents": []
+}

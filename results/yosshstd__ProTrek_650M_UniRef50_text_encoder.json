@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosshstd/ProTrek_650M_UniRef50_text_encoder",
+  "fetched_at": "2026-12-19T07:47:35.561355+00:00",
+  "owner": "yosshstd",
+  "model": "ProTrek_650M_UniRef50_text_encoder",
+  "swarms": [
+    {
+      "id": "3e187aa0-16e9-4494-b94c-1f732ebfeba0",
+      "revision": "a5bbba4982ae17fd9bc3f57945e6ac1d26f7ea48",
+      "magnet": "magnet:?xt=urn:btih:98733cb0805f2f601efcc57fa8b298bf40e5786c&xt=urn:btmh:1220fc94a73e01e837f06a347db90f5668815c2a8ce09c4c84c701d6a407f85f0538&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosshstd%2FProTrek_650M_UniRef50_text_encoder%2Fa5bbba4982ae17fd9bc3f57945e6ac1d26f7ea48%2F",
+      "infohash": "98733cb0805f2f601efcc57fa8b298bf40e5786c",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T10:32:42.943Z",
+      "infohashV2": "fc94a73e01e837f06a347db90f5668815c2a8ce09c4c84c701d6a407f85f0538",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a5bbba4982ae17fd9bc3f57945e6ac1d26f7ea48",
+      "infohash": "98733cb0805f2f601efcc57fa8b298bf40e5786c",
+      "infohash_v2": "fc94a73e01e837f06a347db90f5668815c2a8ce09c4c84c701d6a407f85f0538",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T10:32:42.943Z",
+      "magnet": "magnet:?xt=urn:btih:98733cb0805f2f601efcc57fa8b298bf40e5786c&xt=urn:btmh:1220fc94a73e01e837f06a347db90f5668815c2a8ce09c4c84c701d6a407f85f0538&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosshstd%2FProTrek_650M_UniRef50_text_encoder%2Fa5bbba4982ae17fd9bc3f57945e6ac1d26f7ea48%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:98733cb0805f2f601efcc57fa8b298bf40e5786c&xt=urn:btmh:1220fc94a73e01e837f06a347db90f5668815c2a8ce09c4c84c701d6a407f85f0538&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosshstd%2FProTrek_650M_UniRef50_text_encoder%2Fa5bbba4982ae17fd9bc3f57945e6ac1d26f7ea48%2F"
+  ],
+  "torrents": []
+}

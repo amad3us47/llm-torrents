@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yagneshde/SmolVLM-256M-Instruct-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T06:24:16.127204+00:00",
+  "owner": "yagneshde",
+  "model": "SmolVLM-256M-Instruct-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "917a429b-19f8-4410-b591-d5f7c6e30dde",
+      "revision": "6f2591b79c7c74bd3684235300854677104b6670",
+      "magnet": "magnet:?xt=urn:btih:957f5ccb81974127a817433d158a31225a74cee0&xt=urn:btmh:122054dc69e71b687850296c39dd2c4841a0a80fa65bd532d1aa0329e3e1d5faaac1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyagneshde%2FSmolVLM-256M-Instruct-Q8_0-GGUF%2F6f2591b79c7c74bd3684235300854677104b6670%2F",
+      "infohash": "957f5ccb81974127a817433d158a31225a74cee0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T10:18:58.417Z",
+      "infohashV2": "54dc69e71b687850296c39dd2c4841a0a80fa65bd532d1aa0329e3e1d5faaac1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6f2591b79c7c74bd3684235300854677104b6670",
+      "infohash": "957f5ccb81974127a817433d158a31225a74cee0",
+      "infohash_v2": "54dc69e71b687850296c39dd2c4841a0a80fa65bd532d1aa0329e3e1d5faaac1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T10:18:58.417Z",
+      "magnet": "magnet:?xt=urn:btih:957f5ccb81974127a817433d158a31225a74cee0&xt=urn:btmh:122054dc69e71b687850296c39dd2c4841a0a80fa65bd532d1aa0329e3e1d5faaac1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyagneshde%2FSmolVLM-256M-Instruct-Q8_0-GGUF%2F6f2591b79c7c74bd3684235300854677104b6670%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:957f5ccb81974127a817433d158a31225a74cee0&xt=urn:btmh:122054dc69e71b687850296c39dd2c4841a0a80fa65bd532d1aa0329e3e1d5faaac1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyagneshde%2FSmolVLM-256M-Instruct-Q8_0-GGUF%2F6f2591b79c7c74bd3684235300854677104b6670%2F"
+  ],
+  "torrents": []
+}

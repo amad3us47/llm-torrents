@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-32B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:08:05.576152+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-32B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "5027a281-b99c-49c3-8267-196f7b7f0457",
+      "revision": "3446a8023d5617479e6554c2ea5b87e97d92bece",
+      "magnet": "magnet:?xt=urn:btih:5805d47822ed187586a087fd9a6c3f9517320113&xt=urn:btmh:1220cf36e892f0f320546ef5d7a664bdc0c4a98636d2cddc3f62f5bd4c1c05f04e4d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-32B-Tenstorrent-Tensix%2F3446a8023d5617479e6554c2ea5b87e97d92bece%2F",
+      "infohash": "5805d47822ed187586a087fd9a6c3f9517320113",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T12:38:38.609Z",
+      "infohashV2": "cf36e892f0f320546ef5d7a664bdc0c4a98636d2cddc3f62f5bd4c1c05f04e4d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3446a8023d5617479e6554c2ea5b87e97d92bece",
+      "infohash": "5805d47822ed187586a087fd9a6c3f9517320113",
+      "infohash_v2": "cf36e892f0f320546ef5d7a664bdc0c4a98636d2cddc3f62f5bd4c1c05f04e4d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T12:38:38.609Z",
+      "magnet": "magnet:?xt=urn:btih:5805d47822ed187586a087fd9a6c3f9517320113&xt=urn:btmh:1220cf36e892f0f320546ef5d7a664bdc0c4a98636d2cddc3f62f5bd4c1c05f04e4d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-32B-Tenstorrent-Tensix%2F3446a8023d5617479e6554c2ea5b87e97d92bece%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5805d47822ed187586a087fd9a6c3f9517320113&xt=urn:btmh:1220cf36e892f0f320546ef5d7a664bdc0c4a98636d2cddc3f62f5bd4c1c05f04e4d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-32B-Tenstorrent-Tensix%2F3446a8023d5617479e6554c2ea5b87e97d92bece%2F"
+  ],
+  "torrents": []
+}

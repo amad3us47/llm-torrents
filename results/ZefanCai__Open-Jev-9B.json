@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZefanCai/Open-Jev-9B",
+  "fetched_at": "2026-12-19T09:08:06.100720+00:00",
+  "owner": "ZefanCai",
+  "model": "Open-Jev-9B",
+  "swarms": [
+    {
+      "id": "f8c097a5-2663-4e02-9619-0ca5e6877ac6",
+      "revision": "47e966881e489511c0c7f5633a9e1960a676a551",
+      "magnet": "magnet:?xt=urn:btih:43a858c37758af5372895048dc3e82a64e104ad2&xt=urn:btmh:1220670bc7717c4eded56dc6db58781aa2ffa0edf36a1e84b71792c815acab538654&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZefanCai%2FOpen-Jev-9B%2F47e966881e489511c0c7f5633a9e1960a676a551%2F",
+      "infohash": "43a858c37758af5372895048dc3e82a64e104ad2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T20:13:22.033Z",
+      "infohashV2": "670bc7717c4eded56dc6db58781aa2ffa0edf36a1e84b71792c815acab538654",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "47e966881e489511c0c7f5633a9e1960a676a551",
+      "infohash": "43a858c37758af5372895048dc3e82a64e104ad2",
+      "infohash_v2": "670bc7717c4eded56dc6db58781aa2ffa0edf36a1e84b71792c815acab538654",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T20:13:22.033Z",
+      "magnet": "magnet:?xt=urn:btih:43a858c37758af5372895048dc3e82a64e104ad2&xt=urn:btmh:1220670bc7717c4eded56dc6db58781aa2ffa0edf36a1e84b71792c815acab538654&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZefanCai%2FOpen-Jev-9B%2F47e966881e489511c0c7f5633a9e1960a676a551%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:43a858c37758af5372895048dc3e82a64e104ad2&xt=urn:btmh:1220670bc7717c4eded56dc6db58781aa2ffa0edf36a1e84b71792c815acab538654&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZefanCai%2FOpen-Jev-9B%2F47e966881e489511c0c7f5633a9e1960a676a551%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ylacombe/wav2vec2-bert-CV16-en-libri",
+  "fetched_at": "2026-12-19T07:29:23.318605+00:00",
+  "owner": "ylacombe",
+  "model": "wav2vec2-bert-CV16-en-libri",
+  "swarms": [
+    {
+      "id": "e6853e06-86d7-44a4-8e6a-3cdbbc80c534",
+      "revision": "df5885a330371b5333264343b0f7c080eb5fcd95",
+      "magnet": "magnet:?xt=urn:btih:bf5a798160b253de43a36411a318e916d9769e90&xt=urn:btmh:1220d688ec433aa5ec08f11761c8c499c88e21b147a5d43d468c21508eb779ee532e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylacombe%2Fwav2vec2-bert-CV16-en-libri%2Fdf5885a330371b5333264343b0f7c080eb5fcd95%2F",
+      "infohash": "bf5a798160b253de43a36411a318e916d9769e90",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T20:40:12.576Z",
+      "infohashV2": "d688ec433aa5ec08f11761c8c499c88e21b147a5d43d468c21508eb779ee532e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "df5885a330371b5333264343b0f7c080eb5fcd95",
+      "infohash": "bf5a798160b253de43a36411a318e916d9769e90",
+      "infohash_v2": "d688ec433aa5ec08f11761c8c499c88e21b147a5d43d468c21508eb779ee532e",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T20:40:12.576Z",
+      "magnet": "magnet:?xt=urn:btih:bf5a798160b253de43a36411a318e916d9769e90&xt=urn:btmh:1220d688ec433aa5ec08f11761c8c499c88e21b147a5d43d468c21508eb779ee532e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylacombe%2Fwav2vec2-bert-CV16-en-libri%2Fdf5885a330371b5333264343b0f7c080eb5fcd95%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bf5a798160b253de43a36411a318e916d9769e90&xt=urn:btmh:1220d688ec433aa5ec08f11761c8c499c88e21b147a5d43d468c21508eb779ee532e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylacombe%2Fwav2vec2-bert-CV16-en-libri%2Fdf5885a330371b5333264343b0f7c080eb5fcd95%2F"
+  ],
+  "torrents": []
+}

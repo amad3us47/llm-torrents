@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youngjae/bert-finetuned-squad",
+  "fetched_at": "2026-12-19T07:50:36.966413+00:00",
+  "owner": "youngjae",
+  "model": "bert-finetuned-squad",
+  "swarms": [
+    {
+      "id": "db6d156a-3b86-46e0-9cb1-aac4a39e6188",
+      "revision": "a3fdd2131d607621fd606c3002093b2d21625248",
+      "magnet": "magnet:?xt=urn:btih:618bffcaedeb25a7c2cb193c4f3b8c3243bad592&xt=urn:btmh:1220d3acbaaccd8e0436ec8a0a397ab781207d409d27572db3027693cecd3bc18cf8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungjae%2Fbert-finetuned-squad%2Fa3fdd2131d607621fd606c3002093b2d21625248%2F",
+      "infohash": "618bffcaedeb25a7c2cb193c4f3b8c3243bad592",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:56:44.013Z",
+      "infohashV2": "d3acbaaccd8e0436ec8a0a397ab781207d409d27572db3027693cecd3bc18cf8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a3fdd2131d607621fd606c3002093b2d21625248",
+      "infohash": "618bffcaedeb25a7c2cb193c4f3b8c3243bad592",
+      "infohash_v2": "d3acbaaccd8e0436ec8a0a397ab781207d409d27572db3027693cecd3bc18cf8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:56:44.013Z",
+      "magnet": "magnet:?xt=urn:btih:618bffcaedeb25a7c2cb193c4f3b8c3243bad592&xt=urn:btmh:1220d3acbaaccd8e0436ec8a0a397ab781207d409d27572db3027693cecd3bc18cf8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungjae%2Fbert-finetuned-squad%2Fa3fdd2131d607621fd606c3002093b2d21625248%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:618bffcaedeb25a7c2cb193c4f3b8c3243bad592&xt=urn:btmh:1220d3acbaaccd8e0436ec8a0a397ab781207d409d27572db3027693cecd3bc18cf8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungjae%2Fbert-finetuned-squad%2Fa3fdd2131d607621fd606c3002093b2d21625248%2F"
+  ],
+  "torrents": []
+}

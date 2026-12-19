@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Mistral-7B-v0.3-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:03:00.074813+00:00",
+  "owner": "Xylolabs",
+  "model": "Mistral-7B-v0.3-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "da34b5fe-f9cc-497d-afd6-884065ccedd3",
+      "revision": "5a498eca8744870ea3274194675daaaca1639bc9",
+      "magnet": "magnet:?xt=urn:btih:9e41788d02120776bf31e3925ef0a56fb0ca63c6&xt=urn:btmh:122033d8b128fca650ef03daf40aa5eb3eea527e3f446e0c7e6a730eee1bacdcd7c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-v0.3-Tenstorrent-Tensix%2F5a498eca8744870ea3274194675daaaca1639bc9%2F",
+      "infohash": "9e41788d02120776bf31e3925ef0a56fb0ca63c6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:26:23.133Z",
+      "infohashV2": "33d8b128fca650ef03daf40aa5eb3eea527e3f446e0c7e6a730eee1bacdcd7c1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5a498eca8744870ea3274194675daaaca1639bc9",
+      "infohash": "9e41788d02120776bf31e3925ef0a56fb0ca63c6",
+      "infohash_v2": "33d8b128fca650ef03daf40aa5eb3eea527e3f446e0c7e6a730eee1bacdcd7c1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:26:23.133Z",
+      "magnet": "magnet:?xt=urn:btih:9e41788d02120776bf31e3925ef0a56fb0ca63c6&xt=urn:btmh:122033d8b128fca650ef03daf40aa5eb3eea527e3f446e0c7e6a730eee1bacdcd7c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-v0.3-Tenstorrent-Tensix%2F5a498eca8744870ea3274194675daaaca1639bc9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9e41788d02120776bf31e3925ef0a56fb0ca63c6&xt=urn:btmh:122033d8b128fca650ef03daf40aa5eb3eea527e3f446e0c7e6a730eee1bacdcd7c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-v0.3-Tenstorrent-Tensix%2F5a498eca8744870ea3274194675daaaca1639bc9%2F"
+  ],
+  "torrents": []
+}

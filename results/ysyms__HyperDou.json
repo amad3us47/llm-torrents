@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysyms/HyperDou",
+  "fetched_at": "2026-12-19T08:15:45.347811+00:00",
+  "owner": "ysyms",
+  "model": "HyperDou",
+  "swarms": [
+    {
+      "id": "3f4577fc-11bb-4de0-822a-18c542de6f92",
+      "revision": "a38ad51c11bad25a88c1069a91af5a32294d3011",
+      "magnet": "magnet:?xt=urn:btih:168663e2b782e018978288aec2a3b5e36c574e61&xt=urn:btmh:12201b7a69f4655217670e3b9a631499156b83c601fb6213b042745614029b54e52c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysyms%2FHyperDou%2Fa38ad51c11bad25a88c1069a91af5a32294d3011%2F",
+      "infohash": "168663e2b782e018978288aec2a3b5e36c574e61",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T05:46:00.814Z",
+      "infohashV2": "1b7a69f4655217670e3b9a631499156b83c601fb6213b042745614029b54e52c",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a38ad51c11bad25a88c1069a91af5a32294d3011",
+      "infohash": "168663e2b782e018978288aec2a3b5e36c574e61",
+      "infohash_v2": "1b7a69f4655217670e3b9a631499156b83c601fb6213b042745614029b54e52c",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T05:46:00.814Z",
+      "magnet": "magnet:?xt=urn:btih:168663e2b782e018978288aec2a3b5e36c574e61&xt=urn:btmh:12201b7a69f4655217670e3b9a631499156b83c601fb6213b042745614029b54e52c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysyms%2FHyperDou%2Fa38ad51c11bad25a88c1069a91af5a32294d3011%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:168663e2b782e018978288aec2a3b5e36c574e61&xt=urn:btmh:12201b7a69f4655217670e3b9a631499156b83c601fb6213b042745614029b54e52c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysyms%2FHyperDou%2Fa38ad51c11bad25a88c1069a91af5a32294d3011%2F"
+  ],
+  "torrents": []
+}

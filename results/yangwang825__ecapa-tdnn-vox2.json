@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangwang825/ecapa-tdnn-vox2",
+  "fetched_at": "2026-12-19T06:44:33.352628+00:00",
+  "owner": "yangwang825",
+  "model": "ecapa-tdnn-vox2",
+  "swarms": [
+    {
+      "id": "b2d79922-b9a1-46ca-8835-ba0993cddf0a",
+      "revision": "c605f57148d4e910d4241eec714d7bc948220adb",
+      "magnet": "magnet:?xt=urn:btih:e104fc3c723323ce19ecbd4372fc8e2ef0791813&xt=urn:btmh:12201173af3f18c6288ac44269457248ab061eb5c868a67f518a27c574da59890aab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangwang825%2Fecapa-tdnn-vox2%2Fc605f57148d4e910d4241eec714d7bc948220adb%2F",
+      "infohash": "e104fc3c723323ce19ecbd4372fc8e2ef0791813",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T02:16:24.547Z",
+      "infohashV2": "1173af3f18c6288ac44269457248ab061eb5c868a67f518a27c574da59890aab",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c605f57148d4e910d4241eec714d7bc948220adb",
+      "infohash": "e104fc3c723323ce19ecbd4372fc8e2ef0791813",
+      "infohash_v2": "1173af3f18c6288ac44269457248ab061eb5c868a67f518a27c574da59890aab",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T02:16:24.547Z",
+      "magnet": "magnet:?xt=urn:btih:e104fc3c723323ce19ecbd4372fc8e2ef0791813&xt=urn:btmh:12201173af3f18c6288ac44269457248ab061eb5c868a67f518a27c574da59890aab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangwang825%2Fecapa-tdnn-vox2%2Fc605f57148d4e910d4241eec714d7bc948220adb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e104fc3c723323ce19ecbd4372fc8e2ef0791813&xt=urn:btmh:12201173af3f18c6288ac44269457248ab061eb5c868a67f518a27c574da59890aab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangwang825%2Fecapa-tdnn-vox2%2Fc605f57148d4e910d4241eec714d7bc948220adb%2F"
+  ],
+  "torrents": []
+}

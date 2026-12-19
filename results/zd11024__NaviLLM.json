@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zd11024/NaviLLM",
+  "fetched_at": "2026-12-19T09:01:53.690383+00:00",
+  "owner": "zd11024",
+  "model": "NaviLLM",
+  "swarms": [
+    {
+      "id": "a4d1decc-a47b-433f-9855-50c495f57efd",
+      "revision": "2f9d80c1f7688b3270015a76dcc31f2cd9d12abc",
+      "magnet": "magnet:?xt=urn:btih:67dcf737d6553521fe82b4fc069b89173c540333&xt=urn:btmh:1220b6ab376742707c092565b167a456389d16c87c4d4386e1876a5eb91416f00be6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzd11024%2FNaviLLM%2F2f9d80c1f7688b3270015a76dcc31f2cd9d12abc%2F",
+      "infohash": "67dcf737d6553521fe82b4fc069b89173c540333",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T22:43:46.911Z",
+      "infohashV2": "b6ab376742707c092565b167a456389d16c87c4d4386e1876a5eb91416f00be6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2f9d80c1f7688b3270015a76dcc31f2cd9d12abc",
+      "infohash": "67dcf737d6553521fe82b4fc069b89173c540333",
+      "infohash_v2": "b6ab376742707c092565b167a456389d16c87c4d4386e1876a5eb91416f00be6",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T22:43:46.911Z",
+      "magnet": "magnet:?xt=urn:btih:67dcf737d6553521fe82b4fc069b89173c540333&xt=urn:btmh:1220b6ab376742707c092565b167a456389d16c87c4d4386e1876a5eb91416f00be6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzd11024%2FNaviLLM%2F2f9d80c1f7688b3270015a76dcc31f2cd9d12abc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:67dcf737d6553521fe82b4fc069b89173c540333&xt=urn:btmh:1220b6ab376742707c092565b167a456389d16c87c4d4386e1876a5eb91416f00be6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzd11024%2FNaviLLM%2F2f9d80c1f7688b3270015a76dcc31f2cd9d12abc%2F"
+  ],
+  "torrents": []
+}

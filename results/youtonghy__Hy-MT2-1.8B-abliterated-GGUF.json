@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youtonghy/Hy-MT2-1.8B-abliterated-GGUF",
+  "fetched_at": "2026-12-19T08:04:35.195991+00:00",
+  "owner": "youtonghy",
+  "model": "Hy-MT2-1.8B-abliterated-GGUF",
+  "swarms": [
+    {
+      "id": "6b65ec99-dbbc-489c-9afd-5d85ff4cb28d",
+      "revision": "a0d11a1cf0ea2da26097eecc77e25c2e5dbb545e",
+      "magnet": "magnet:?xt=urn:btih:56392bd3a7513d62981927c72fb29eb124eb001d&xt=urn:btmh:122064274069e49bfa478b95cdac55740372be7428546c78c3a5f367cd5d58cba513&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoutonghy%2FHy-MT2-1.8B-abliterated-GGUF%2Fa0d11a1cf0ea2da26097eecc77e25c2e5dbb545e%2F",
+      "infohash": "56392bd3a7513d62981927c72fb29eb124eb001d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:50:19.800Z",
+      "infohashV2": "64274069e49bfa478b95cdac55740372be7428546c78c3a5f367cd5d58cba513",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a0d11a1cf0ea2da26097eecc77e25c2e5dbb545e",
+      "infohash": "56392bd3a7513d62981927c72fb29eb124eb001d",
+      "infohash_v2": "64274069e49bfa478b95cdac55740372be7428546c78c3a5f367cd5d58cba513",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:50:19.800Z",
+      "magnet": "magnet:?xt=urn:btih:56392bd3a7513d62981927c72fb29eb124eb001d&xt=urn:btmh:122064274069e49bfa478b95cdac55740372be7428546c78c3a5f367cd5d58cba513&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoutonghy%2FHy-MT2-1.8B-abliterated-GGUF%2Fa0d11a1cf0ea2da26097eecc77e25c2e5dbb545e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:56392bd3a7513d62981927c72fb29eb124eb001d&xt=urn:btmh:122064274069e49bfa478b95cdac55740372be7428546c78c3a5f367cd5d58cba513&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoutonghy%2FHy-MT2-1.8B-abliterated-GGUF%2Fa0d11a1cf0ea2da26097eecc77e25c2e5dbb545e%2F"
+  ],
+  "torrents": []
+}

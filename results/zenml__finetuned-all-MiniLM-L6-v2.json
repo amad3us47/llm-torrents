@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenml/finetuned-all-MiniLM-L6-v2",
+  "fetched_at": "2026-12-19T09:16:02.396861+00:00",
+  "owner": "zenml",
+  "model": "finetuned-all-MiniLM-L6-v2",
+  "swarms": [
+    {
+      "id": "b0b84aa4-d40b-47cd-8d24-967301cd62a3",
+      "revision": "8b5069903e95e392e056b5d3aa343c31ea3c75ab",
+      "magnet": "magnet:?xt=urn:btih:b37d4bc58f997cbdab5cf2400a837c9ba3c221c6&xt=urn:btmh:12203fe40afbfff464aa7ff731ea5e5856dfc0fc55b5fce5a0bc0219ce509d499dae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenml%2Ffinetuned-all-MiniLM-L6-v2%2F8b5069903e95e392e056b5d3aa343c31ea3c75ab%2F",
+      "infohash": "b37d4bc58f997cbdab5cf2400a837c9ba3c221c6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-02T04:04:55.632Z",
+      "infohashV2": "3fe40afbfff464aa7ff731ea5e5856dfc0fc55b5fce5a0bc0219ce509d499dae",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8b5069903e95e392e056b5d3aa343c31ea3c75ab",
+      "infohash": "b37d4bc58f997cbdab5cf2400a837c9ba3c221c6",
+      "infohash_v2": "3fe40afbfff464aa7ff731ea5e5856dfc0fc55b5fce5a0bc0219ce509d499dae",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-02T04:04:55.632Z",
+      "magnet": "magnet:?xt=urn:btih:b37d4bc58f997cbdab5cf2400a837c9ba3c221c6&xt=urn:btmh:12203fe40afbfff464aa7ff731ea5e5856dfc0fc55b5fce5a0bc0219ce509d499dae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenml%2Ffinetuned-all-MiniLM-L6-v2%2F8b5069903e95e392e056b5d3aa343c31ea3c75ab%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b37d4bc58f997cbdab5cf2400a837c9ba3c221c6&xt=urn:btmh:12203fe40afbfff464aa7ff731ea5e5856dfc0fc55b5fce5a0bc0219ce509d499dae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenml%2Ffinetuned-all-MiniLM-L6-v2%2F8b5069903e95e392e056b5d3aa343c31ea3c75ab%2F"
+  ],
+  "torrents": []
+}

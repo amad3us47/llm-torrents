@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuvraj108c/LTX-2.5-22b-IC-LoRA-BBox-Control",
+  "fetched_at": "2026-12-19T08:41:36.434556+00:00",
+  "owner": "yuvraj108c",
+  "model": "LTX-2.5-22b-IC-LoRA-BBox-Control",
+  "swarms": [
+    {
+      "id": "d3eb1e5d-3376-4943-9e32-b022a9ae7b9a",
+      "revision": "6b5944c4277a49a00cdcefd2133ce9e625dcca3c",
+      "magnet": "magnet:?xt=urn:btih:d86ed06a9483bcf3a6ecde2ef55dc075b8dd8b8a&xt=urn:btmh:1220e485d3ba09d4e9e2c82ee1aa45619e73166d7361eb0079a88ab3b6e7d3206219&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuvraj108c%2FLTX-2.5-22b-IC-LoRA-BBox-Control%2F6b5944c4277a49a00cdcefd2133ce9e625dcca3c%2F",
+      "infohash": "d86ed06a9483bcf3a6ecde2ef55dc075b8dd8b8a",
+      "license": "gpl-3.0",
+      "reviewedAt": "2026-12-08T15:35:00.656Z",
+      "infohashV2": "e485d3ba09d4e9e2c82ee1aa45619e73166d7361eb0079a88ab3b6e7d3206219",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6b5944c4277a49a00cdcefd2133ce9e625dcca3c",
+      "infohash": "d86ed06a9483bcf3a6ecde2ef55dc075b8dd8b8a",
+      "infohash_v2": "e485d3ba09d4e9e2c82ee1aa45619e73166d7361eb0079a88ab3b6e7d3206219",
+      "license": "gpl-3.0",
+      "reviewed_at": "2026-12-08T15:35:00.656Z",
+      "magnet": "magnet:?xt=urn:btih:d86ed06a9483bcf3a6ecde2ef55dc075b8dd8b8a&xt=urn:btmh:1220e485d3ba09d4e9e2c82ee1aa45619e73166d7361eb0079a88ab3b6e7d3206219&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuvraj108c%2FLTX-2.5-22b-IC-LoRA-BBox-Control%2F6b5944c4277a49a00cdcefd2133ce9e625dcca3c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d86ed06a9483bcf3a6ecde2ef55dc075b8dd8b8a&xt=urn:btmh:1220e485d3ba09d4e9e2c82ee1aa45619e73166d7361eb0079a88ab3b6e7d3206219&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuvraj108c%2FLTX-2.5-22b-IC-LoRA-BBox-Control%2F6b5944c4277a49a00cdcefd2133ce9e625dcca3c%2F"
+  ],
+  "torrents": []
+}

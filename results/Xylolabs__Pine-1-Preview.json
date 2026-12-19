@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Pine-1-Preview",
+  "fetched_at": "2026-12-19T06:06:11.111171+00:00",
+  "owner": "Xylolabs",
+  "model": "Pine-1-Preview",
+  "swarms": [
+    {
+      "id": "303ba555-400a-4fa1-abbe-d86b1a498d56",
+      "revision": "a9d6b78afa0d69528dd3663825b29ab94bdf3686",
+      "magnet": "magnet:?xt=urn:btih:690f24c24362c0171f3c49ae4c5f7b83e15c5294&xt=urn:btmh:12206f29a297443e182fbf6d21c185ebaead80dc93f0e35aaf9b8f8dd043b877544b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPine-1-Preview%2Fa9d6b78afa0d69528dd3663825b29ab94bdf3686%2F",
+      "infohash": "690f24c24362c0171f3c49ae4c5f7b83e15c5294",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T11:13:50.788Z",
+      "infohashV2": "6f29a297443e182fbf6d21c185ebaead80dc93f0e35aaf9b8f8dd043b877544b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a9d6b78afa0d69528dd3663825b29ab94bdf3686",
+      "infohash": "690f24c24362c0171f3c49ae4c5f7b83e15c5294",
+      "infohash_v2": "6f29a297443e182fbf6d21c185ebaead80dc93f0e35aaf9b8f8dd043b877544b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T11:13:50.788Z",
+      "magnet": "magnet:?xt=urn:btih:690f24c24362c0171f3c49ae4c5f7b83e15c5294&xt=urn:btmh:12206f29a297443e182fbf6d21c185ebaead80dc93f0e35aaf9b8f8dd043b877544b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPine-1-Preview%2Fa9d6b78afa0d69528dd3663825b29ab94bdf3686%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:690f24c24362c0171f3c49ae4c5f7b83e15c5294&xt=urn:btmh:12206f29a297443e182fbf6d21c185ebaead80dc93f0e35aaf9b8f8dd043b877544b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPine-1-Preview%2Fa9d6b78afa0d69528dd3663825b29ab94bdf3686%2F"
+  ],
+  "torrents": []
+}

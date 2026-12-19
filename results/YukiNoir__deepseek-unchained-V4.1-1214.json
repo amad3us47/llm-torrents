@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YukiNoir/deepseek-unchained-V4.1-1214",
+  "fetched_at": "2026-12-19T08:31:52.663295+00:00",
+  "owner": "YukiNoir",
+  "model": "deepseek-unchained-V4.1-1214",
+  "swarms": [
+    {
+      "id": "8af0bc07-49bf-4989-8c77-692add2c78ac",
+      "revision": "0567902f019b9db93fe122bf6e64c6ed72366d73",
+      "magnet": "magnet:?xt=urn:btih:3251f84b7419aea314e9d7b46979a9a02e22e8a1&xt=urn:btmh:122044b0641c15e80fcef7a197f9b1416870929a0d67b5515e34592c55d98b4cd5a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiNoir%2Fdeepseek-unchained-V4.1-1214%2F0567902f019b9db93fe122bf6e64c6ed72366d73%2F",
+      "infohash": "3251f84b7419aea314e9d7b46979a9a02e22e8a1",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T06:59:43.261Z",
+      "infohashV2": "44b0641c15e80fcef7a197f9b1416870929a0d67b5515e34592c55d98b4cd5a6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0567902f019b9db93fe122bf6e64c6ed72366d73",
+      "infohash": "3251f84b7419aea314e9d7b46979a9a02e22e8a1",
+      "infohash_v2": "44b0641c15e80fcef7a197f9b1416870929a0d67b5515e34592c55d98b4cd5a6",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T06:59:43.261Z",
+      "magnet": "magnet:?xt=urn:btih:3251f84b7419aea314e9d7b46979a9a02e22e8a1&xt=urn:btmh:122044b0641c15e80fcef7a197f9b1416870929a0d67b5515e34592c55d98b4cd5a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiNoir%2Fdeepseek-unchained-V4.1-1214%2F0567902f019b9db93fe122bf6e64c6ed72366d73%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3251f84b7419aea314e9d7b46979a9a02e22e8a1&xt=urn:btmh:122044b0641c15e80fcef7a197f9b1416870929a0d67b5515e34592c55d98b4cd5a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiNoir%2Fdeepseek-unchained-V4.1-1214%2F0567902f019b9db93fe122bf6e64c6ed72366d73%2F"
+  ],
+  "torrents": []
+}

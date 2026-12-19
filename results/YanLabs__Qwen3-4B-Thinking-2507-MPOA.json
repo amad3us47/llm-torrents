@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanLabs/Qwen3-4B-Thinking-2507-MPOA",
+  "fetched_at": "2026-12-19T06:45:41.461219+00:00",
+  "owner": "YanLabs",
+  "model": "Qwen3-4B-Thinking-2507-MPOA",
+  "swarms": [
+    {
+      "id": "85171b43-e887-4b7d-9e0c-7a7cb9efbbba",
+      "revision": "3384fec350b019db61292f106063c1a21e2c4d82",
+      "magnet": "magnet:?xt=urn:btih:dca74197e78cbee6aed57d0f5b8fd382d9841e1c&xt=urn:btmh:1220822479988df69362bca5f1fc0090e48819d6141a7692a78ff3d753b0f88904de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FQwen3-4B-Thinking-2507-MPOA%2F3384fec350b019db61292f106063c1a21e2c4d82%2F",
+      "infohash": "dca74197e78cbee6aed57d0f5b8fd382d9841e1c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T01:09:45.690Z",
+      "infohashV2": "822479988df69362bca5f1fc0090e48819d6141a7692a78ff3d753b0f88904de",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3384fec350b019db61292f106063c1a21e2c4d82",
+      "infohash": "dca74197e78cbee6aed57d0f5b8fd382d9841e1c",
+      "infohash_v2": "822479988df69362bca5f1fc0090e48819d6141a7692a78ff3d753b0f88904de",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T01:09:45.690Z",
+      "magnet": "magnet:?xt=urn:btih:dca74197e78cbee6aed57d0f5b8fd382d9841e1c&xt=urn:btmh:1220822479988df69362bca5f1fc0090e48819d6141a7692a78ff3d753b0f88904de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FQwen3-4B-Thinking-2507-MPOA%2F3384fec350b019db61292f106063c1a21e2c4d82%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dca74197e78cbee6aed57d0f5b8fd382d9841e1c&xt=urn:btmh:1220822479988df69362bca5f1fc0090e48819d6141a7692a78ff3d753b0f88904de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FQwen3-4B-Thinking-2507-MPOA%2F3384fec350b019db61292f106063c1a21e2c4d82%2F"
+  ],
+  "torrents": []
+}

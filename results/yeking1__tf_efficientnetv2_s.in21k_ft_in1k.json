@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeking1/tf_efficientnetv2_s.in21k_ft_in1k",
+  "fetched_at": "2026-12-19T07:03:57.014342+00:00",
+  "owner": "yeking1",
+  "model": "tf_efficientnetv2_s.in21k_ft_in1k",
+  "swarms": [
+    {
+      "id": "b423df36-491a-4af5-a885-9043a5e5d6ae",
+      "revision": "ae142493e9cbf0832845947f7e38bca4f712b804",
+      "magnet": "magnet:?xt=urn:btih:460110c296c5c3a31b4b1963a5167fbb1708d938&xt=urn:btmh:1220c6ea7725f8bda70c098b513e8d6d6ad0dfbc0e9a6f410923d74e5d874e4c5176&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeking1%2Ftf_efficientnetv2_s.in21k_ft_in1k%2Fae142493e9cbf0832845947f7e38bca4f712b804%2F",
+      "infohash": "460110c296c5c3a31b4b1963a5167fbb1708d938",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-02T03:38:34.904Z",
+      "infohashV2": "c6ea7725f8bda70c098b513e8d6d6ad0dfbc0e9a6f410923d74e5d874e4c5176",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ae142493e9cbf0832845947f7e38bca4f712b804",
+      "infohash": "460110c296c5c3a31b4b1963a5167fbb1708d938",
+      "infohash_v2": "c6ea7725f8bda70c098b513e8d6d6ad0dfbc0e9a6f410923d74e5d874e4c5176",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-02T03:38:34.904Z",
+      "magnet": "magnet:?xt=urn:btih:460110c296c5c3a31b4b1963a5167fbb1708d938&xt=urn:btmh:1220c6ea7725f8bda70c098b513e8d6d6ad0dfbc0e9a6f410923d74e5d874e4c5176&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeking1%2Ftf_efficientnetv2_s.in21k_ft_in1k%2Fae142493e9cbf0832845947f7e38bca4f712b804%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:460110c296c5c3a31b4b1963a5167fbb1708d938&xt=urn:btmh:1220c6ea7725f8bda70c098b513e8d6d6ad0dfbc0e9a6f410923d74e5d874e4c5176&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeking1%2Ftf_efficientnetv2_s.in21k_ft_in1k%2Fae142493e9cbf0832845947f7e38bca4f712b804%2F"
+  ],
+  "torrents": []
+}

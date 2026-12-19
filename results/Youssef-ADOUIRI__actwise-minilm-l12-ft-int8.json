@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youssef-ADOUIRI/actwise-minilm-l12-ft-int8",
+  "fetched_at": "2026-12-19T07:59:49.341590+00:00",
+  "owner": "Youssef-ADOUIRI",
+  "model": "actwise-minilm-l12-ft-int8",
+  "swarms": [
+    {
+      "id": "3482ebcd-4612-47d5-8114-544bfebf5ad5",
+      "revision": "8f2058b361a58d21ab169ba90848410f28d91609",
+      "magnet": "magnet:?xt=urn:btih:7270e2eac3eb1149dd1c3901fca4666d4afa3710&xt=urn:btmh:1220cdf99c7a543b507e0b3fd057dc9108d104f6e8f95a51661384200162421f3e50&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussef-ADOUIRI%2Factwise-minilm-l12-ft-int8%2F8f2058b361a58d21ab169ba90848410f28d91609%2F",
+      "infohash": "7270e2eac3eb1149dd1c3901fca4666d4afa3710",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T16:16:58.987Z",
+      "infohashV2": "cdf99c7a543b507e0b3fd057dc9108d104f6e8f95a51661384200162421f3e50",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8f2058b361a58d21ab169ba90848410f28d91609",
+      "infohash": "7270e2eac3eb1149dd1c3901fca4666d4afa3710",
+      "infohash_v2": "cdf99c7a543b507e0b3fd057dc9108d104f6e8f95a51661384200162421f3e50",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T16:16:58.987Z",
+      "magnet": "magnet:?xt=urn:btih:7270e2eac3eb1149dd1c3901fca4666d4afa3710&xt=urn:btmh:1220cdf99c7a543b507e0b3fd057dc9108d104f6e8f95a51661384200162421f3e50&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussef-ADOUIRI%2Factwise-minilm-l12-ft-int8%2F8f2058b361a58d21ab169ba90848410f28d91609%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7270e2eac3eb1149dd1c3901fca4666d4afa3710&xt=urn:btmh:1220cdf99c7a543b507e0b3fd057dc9108d104f6e8f95a51661384200162421f3e50&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussef-ADOUIRI%2Factwise-minilm-l12-ft-int8%2F8f2058b361a58d21ab169ba90848410f28d91609%2F"
+  ],
+  "torrents": []
+}

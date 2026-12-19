@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/yolo-nas-m-ONNX",
+  "fetched_at": "2026-12-19T07:57:56.974866+00:00",
+  "owner": "Younicorn",
+  "model": "yolo-nas-m-ONNX",
+  "swarms": [
+    {
+      "id": "df978e58-1a6c-431f-aa9c-8dffa250f0b8",
+      "revision": "dc901538e0053df714b1e2cc6910ef6cab4e57ea",
+      "magnet": "magnet:?xt=urn:btih:b91437cd57ac3fff3de0e693202a277c1de30562&xt=urn:btmh:12204c50073fc897f3cd95b236c4a87366c2c3fcdb3b6adcd5c41ad2468a93b9ec71&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo-nas-m-ONNX%2Fdc901538e0053df714b1e2cc6910ef6cab4e57ea%2F",
+      "infohash": "b91437cd57ac3fff3de0e693202a277c1de30562",
+      "license": "agpl-3.0",
+      "reviewedAt": "2026-12-12T01:40:25.187Z",
+      "infohashV2": "4c50073fc897f3cd95b236c4a87366c2c3fcdb3b6adcd5c41ad2468a93b9ec71",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dc901538e0053df714b1e2cc6910ef6cab4e57ea",
+      "infohash": "b91437cd57ac3fff3de0e693202a277c1de30562",
+      "infohash_v2": "4c50073fc897f3cd95b236c4a87366c2c3fcdb3b6adcd5c41ad2468a93b9ec71",
+      "license": "agpl-3.0",
+      "reviewed_at": "2026-12-12T01:40:25.187Z",
+      "magnet": "magnet:?xt=urn:btih:b91437cd57ac3fff3de0e693202a277c1de30562&xt=urn:btmh:12204c50073fc897f3cd95b236c4a87366c2c3fcdb3b6adcd5c41ad2468a93b9ec71&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo-nas-m-ONNX%2Fdc901538e0053df714b1e2cc6910ef6cab4e57ea%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b91437cd57ac3fff3de0e693202a277c1de30562&xt=urn:btmh:12204c50073fc897f3cd95b236c4a87366c2c3fcdb3b6adcd5c41ad2468a93b9ec71&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo-nas-m-ONNX%2Fdc901538e0053df714b1e2cc6910ef6cab4e57ea%2F"
+  ],
+  "torrents": []
+}

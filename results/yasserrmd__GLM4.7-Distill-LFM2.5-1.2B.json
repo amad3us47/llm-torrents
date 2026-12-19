@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/GLM4.7-Distill-LFM2.5-1.2B",
+  "fetched_at": "2026-12-19T06:53:44.535293+00:00",
+  "owner": "yasserrmd",
+  "model": "GLM4.7-Distill-LFM2.5-1.2B",
+  "swarms": [
+    {
+      "id": "7a9e0fa1-fbbe-453d-b773-640ba369a765",
+      "revision": "5c3ac121b3fccc5e4514d79703147b6fdf339e0d",
+      "magnet": "magnet:?xt=urn:btih:a8593f2d3c17b4218eee45b6fc1c647f1dd36f3d&xt=urn:btmh:12203aab15e37000ffb06e1317158fddf8341c8ea5ddf65625576ae51f3ed0e0f204&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FGLM4.7-Distill-LFM2.5-1.2B%2F5c3ac121b3fccc5e4514d79703147b6fdf339e0d%2F",
+      "infohash": "a8593f2d3c17b4218eee45b6fc1c647f1dd36f3d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T07:32:52.912Z",
+      "infohashV2": "3aab15e37000ffb06e1317158fddf8341c8ea5ddf65625576ae51f3ed0e0f204",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5c3ac121b3fccc5e4514d79703147b6fdf339e0d",
+      "infohash": "a8593f2d3c17b4218eee45b6fc1c647f1dd36f3d",
+      "infohash_v2": "3aab15e37000ffb06e1317158fddf8341c8ea5ddf65625576ae51f3ed0e0f204",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T07:32:52.912Z",
+      "magnet": "magnet:?xt=urn:btih:a8593f2d3c17b4218eee45b6fc1c647f1dd36f3d&xt=urn:btmh:12203aab15e37000ffb06e1317158fddf8341c8ea5ddf65625576ae51f3ed0e0f204&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FGLM4.7-Distill-LFM2.5-1.2B%2F5c3ac121b3fccc5e4514d79703147b6fdf339e0d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a8593f2d3c17b4218eee45b6fc1c647f1dd36f3d&xt=urn:btmh:12203aab15e37000ffb06e1317158fddf8341c8ea5ddf65625576ae51f3ed0e0f204&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FGLM4.7-Distill-LFM2.5-1.2B%2F5c3ac121b3fccc5e4514d79703147b6fdf339e0d%2F"
+  ],
+  "torrents": []
+}

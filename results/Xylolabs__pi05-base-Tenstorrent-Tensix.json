@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/pi05-base-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:06:03.675907+00:00",
+  "owner": "Xylolabs",
+  "model": "pi05-base-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "3d3aef6e-dfc6-4f83-b675-e8666f5e940d",
+      "revision": "50a5777398e49622b97baddfd1515fb9f56ea0ae",
+      "magnet": "",
+      "infohash": "42f56bd165336359f5b4e76611c97132920948a6",
+      "license": "gemma",
+      "reviewedAt": "2026-12-13T11:19:19.544Z",
+      "infohashV2": "fec39318c57b7c0cd5d5de4cb9370607880ffb76928b51543a32633ff0ae92b1",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "50a5777398e49622b97baddfd1515fb9f56ea0ae",
+      "infohash": "42f56bd165336359f5b4e76611c97132920948a6",
+      "infohash_v2": "fec39318c57b7c0cd5d5de4cb9370607880ffb76928b51543a32633ff0ae92b1",
+      "license": "gemma",
+      "reviewed_at": "2026-12-13T11:19:19.544Z",
+      "magnet": "magnet:?xt=urn:btih:42f56bd165336359f5b4e76611c97132920948a6&dn=pi05-base-Tenstorrent-Tensix"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:42f56bd165336359f5b4e76611c97132920948a6&dn=pi05-base-Tenstorrent-Tensix"
+  ],
+  "torrents": []
+}

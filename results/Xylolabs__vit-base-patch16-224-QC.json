@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/vit-base-patch16-224-QC",
+  "fetched_at": "2026-12-19T06:18:20.815514+00:00",
+  "owner": "Xylolabs",
+  "model": "vit-base-patch16-224-QC",
+  "swarms": [
+    {
+      "id": "f78c2cce-385d-484e-9dd5-1f2ae8937a02",
+      "revision": "edf99538b027a611be6fc4887aa1e00fc748e6da",
+      "magnet": "magnet:?xt=urn:btih:75f1040d4844c4657c214157c11918700e617a79&xt=urn:btmh:1220c7fd5d50c9c2b7aaf046c90bd7c6b8565a4a05e60d46947f370b83765c5e9fee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fvit-base-patch16-224-QC%2Fedf99538b027a611be6fc4887aa1e00fc748e6da%2F",
+      "infohash": "75f1040d4844c4657c214157c11918700e617a79",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T15:09:59.671Z",
+      "infohashV2": "c7fd5d50c9c2b7aaf046c90bd7c6b8565a4a05e60d46947f370b83765c5e9fee",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "edf99538b027a611be6fc4887aa1e00fc748e6da",
+      "infohash": "75f1040d4844c4657c214157c11918700e617a79",
+      "infohash_v2": "c7fd5d50c9c2b7aaf046c90bd7c6b8565a4a05e60d46947f370b83765c5e9fee",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T15:09:59.671Z",
+      "magnet": "magnet:?xt=urn:btih:75f1040d4844c4657c214157c11918700e617a79&xt=urn:btmh:1220c7fd5d50c9c2b7aaf046c90bd7c6b8565a4a05e60d46947f370b83765c5e9fee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fvit-base-patch16-224-QC%2Fedf99538b027a611be6fc4887aa1e00fc748e6da%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:75f1040d4844c4657c214157c11918700e617a79&xt=urn:btmh:1220c7fd5d50c9c2b7aaf046c90bd7c6b8565a4a05e60d46947f370b83765c5e9fee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fvit-base-patch16-224-QC%2Fedf99538b027a611be6fc4887aa1e00fc748e6da%2F"
+  ],
+  "torrents": []
+}

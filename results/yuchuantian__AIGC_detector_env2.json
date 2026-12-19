@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuchuantian/AIGC_detector_env2",
+  "fetched_at": "2026-12-19T08:24:36.914789+00:00",
+  "owner": "yuchuantian",
+  "model": "AIGC_detector_env2",
+  "swarms": [
+    {
+      "id": "8abfc0c7-3004-4461-8a46-ee926db2291b",
+      "revision": "d67ec874221b33c7abb2c9a78019cb08f10a1da1",
+      "magnet": "magnet:?xt=urn:btih:51d5790d3daaf8bdf923c28b1a99a2d591bc149a&xt=urn:btmh:1220ed192b1534807a07a6369f731e21436900bcdd8232cf481f1180dc7789d171b9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchuantian%2FAIGC_detector_env2%2Fd67ec874221b33c7abb2c9a78019cb08f10a1da1%2F",
+      "infohash": "51d5790d3daaf8bdf923c28b1a99a2d591bc149a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T19:12:55.750Z",
+      "infohashV2": "ed192b1534807a07a6369f731e21436900bcdd8232cf481f1180dc7789d171b9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d67ec874221b33c7abb2c9a78019cb08f10a1da1",
+      "infohash": "51d5790d3daaf8bdf923c28b1a99a2d591bc149a",
+      "infohash_v2": "ed192b1534807a07a6369f731e21436900bcdd8232cf481f1180dc7789d171b9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T19:12:55.750Z",
+      "magnet": "magnet:?xt=urn:btih:51d5790d3daaf8bdf923c28b1a99a2d591bc149a&xt=urn:btmh:1220ed192b1534807a07a6369f731e21436900bcdd8232cf481f1180dc7789d171b9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchuantian%2FAIGC_detector_env2%2Fd67ec874221b33c7abb2c9a78019cb08f10a1da1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:51d5790d3daaf8bdf923c28b1a99a2d591bc149a&xt=urn:btmh:1220ed192b1534807a07a6369f731e21436900bcdd8232cf481f1180dc7789d171b9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchuantian%2FAIGC_detector_env2%2Fd67ec874221b33c7abb2c9a78019cb08f10a1da1%2F"
+  ],
+  "torrents": []
+}

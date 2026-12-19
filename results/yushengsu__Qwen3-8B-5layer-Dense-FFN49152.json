@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yushengsu/Qwen3-8B-5layer-Dense-FFN49152",
+  "fetched_at": "2026-12-19T08:38:34.064283+00:00",
+  "owner": "yushengsu",
+  "model": "Qwen3-8B-5layer-Dense-FFN49152",
+  "swarms": [
+    {
+      "id": "46cb9ffe-2e4e-43ca-8f38-fad7e49db855",
+      "revision": "d1ad5e65a691e560377cb0b6404aed3e4b8b1940",
+      "magnet": "magnet:?xt=urn:btih:27a1ae912ec30b62ed8a46e909b4bca31f392e4e&xt=urn:btmh:12205baa75052b7c53ead77b7ec9c9fde58cdf50fb23dcb7bdd10ecf618690676975&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyushengsu%2FQwen3-8B-5layer-Dense-FFN49152%2Fd1ad5e65a691e560377cb0b6404aed3e4b8b1940%2F",
+      "infohash": "27a1ae912ec30b62ed8a46e909b4bca31f392e4e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T14:23:28.824Z",
+      "infohashV2": "5baa75052b7c53ead77b7ec9c9fde58cdf50fb23dcb7bdd10ecf618690676975",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d1ad5e65a691e560377cb0b6404aed3e4b8b1940",
+      "infohash": "27a1ae912ec30b62ed8a46e909b4bca31f392e4e",
+      "infohash_v2": "5baa75052b7c53ead77b7ec9c9fde58cdf50fb23dcb7bdd10ecf618690676975",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T14:23:28.824Z",
+      "magnet": "magnet:?xt=urn:btih:27a1ae912ec30b62ed8a46e909b4bca31f392e4e&xt=urn:btmh:12205baa75052b7c53ead77b7ec9c9fde58cdf50fb23dcb7bdd10ecf618690676975&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyushengsu%2FQwen3-8B-5layer-Dense-FFN49152%2Fd1ad5e65a691e560377cb0b6404aed3e4b8b1940%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:27a1ae912ec30b62ed8a46e909b4bca31f392e4e&xt=urn:btmh:12205baa75052b7c53ead77b7ec9c9fde58cdf50fb23dcb7bdd10ecf618690676975&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyushengsu%2FQwen3-8B-5layer-Dense-FFN49152%2Fd1ad5e65a691e560377cb0b6404aed3e4b8b1940%2F"
+  ],
+  "torrents": []
+}

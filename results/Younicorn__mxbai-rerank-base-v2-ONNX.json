@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/mxbai-rerank-base-v2-ONNX",
+  "fetched_at": "2026-12-19T07:54:33.314523+00:00",
+  "owner": "Younicorn",
+  "model": "mxbai-rerank-base-v2-ONNX",
+  "swarms": [
+    {
+      "id": "fe4db5bf-8b70-4085-96be-5b0d03f31e5f",
+      "revision": "1ac01cb2a5187fc2162d60e71624ececb45a9ff1",
+      "magnet": "magnet:?xt=urn:btih:44b753c8db3a9826d1dd25baafff888a6f62cf8d&xt=urn:btmh:1220a6ad90ed39dcd633a597a2e06ccfa0c8dec01b7e888624d4df34da8747e43575&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmxbai-rerank-base-v2-ONNX%2F1ac01cb2a5187fc2162d60e71624ececb45a9ff1%2F",
+      "infohash": "44b753c8db3a9826d1dd25baafff888a6f62cf8d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T03:44:12.647Z",
+      "infohashV2": "a6ad90ed39dcd633a597a2e06ccfa0c8dec01b7e888624d4df34da8747e43575",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1ac01cb2a5187fc2162d60e71624ececb45a9ff1",
+      "infohash": "44b753c8db3a9826d1dd25baafff888a6f62cf8d",
+      "infohash_v2": "a6ad90ed39dcd633a597a2e06ccfa0c8dec01b7e888624d4df34da8747e43575",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T03:44:12.647Z",
+      "magnet": "magnet:?xt=urn:btih:44b753c8db3a9826d1dd25baafff888a6f62cf8d&xt=urn:btmh:1220a6ad90ed39dcd633a597a2e06ccfa0c8dec01b7e888624d4df34da8747e43575&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmxbai-rerank-base-v2-ONNX%2F1ac01cb2a5187fc2162d60e71624ececb45a9ff1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:44b753c8db3a9826d1dd25baafff888a6f62cf8d&xt=urn:btmh:1220a6ad90ed39dcd633a597a2e06ccfa0c8dec01b7e888624d4df34da8747e43575&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmxbai-rerank-base-v2-ONNX%2F1ac01cb2a5187fc2162d60e71624ececb45a9ff1%2F"
+  ],
+  "torrents": []
+}

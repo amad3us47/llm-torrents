@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ylxsbn/bert-finetuned-ner",
+  "fetched_at": "2026-12-19T07:29:51.914703+00:00",
+  "owner": "ylxsbn",
+  "model": "bert-finetuned-ner",
+  "swarms": [
+    {
+      "id": "ffcff462-2244-47f9-9cba-95577c7cbdc6",
+      "revision": "5b043d8add4b0fdd621a89e22ff18065c177c160",
+      "magnet": "magnet:?xt=urn:btih:c883918f15e648e25cd17db0cbbe66a3ad5ce601&xt=urn:btmh:1220147f069e825991d0e872e16bc7431cf8f168085b1a4059615777b019093c221e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylxsbn%2Fbert-finetuned-ner%2F5b043d8add4b0fdd621a89e22ff18065c177c160%2F",
+      "infohash": "c883918f15e648e25cd17db0cbbe66a3ad5ce601",
+      "license": "mit",
+      "reviewedAt": "2026-11-04T08:28:57.979Z",
+      "infohashV2": "147f069e825991d0e872e16bc7431cf8f168085b1a4059615777b019093c221e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5b043d8add4b0fdd621a89e22ff18065c177c160",
+      "infohash": "c883918f15e648e25cd17db0cbbe66a3ad5ce601",
+      "infohash_v2": "147f069e825991d0e872e16bc7431cf8f168085b1a4059615777b019093c221e",
+      "license": "mit",
+      "reviewed_at": "2026-11-04T08:28:57.979Z",
+      "magnet": "magnet:?xt=urn:btih:c883918f15e648e25cd17db0cbbe66a3ad5ce601&xt=urn:btmh:1220147f069e825991d0e872e16bc7431cf8f168085b1a4059615777b019093c221e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylxsbn%2Fbert-finetuned-ner%2F5b043d8add4b0fdd621a89e22ff18065c177c160%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c883918f15e648e25cd17db0cbbe66a3ad5ce601&xt=urn:btmh:1220147f069e825991d0e872e16bc7431cf8f168085b1a4059615777b019093c221e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylxsbn%2Fbert-finetuned-ner%2F5b043d8add4b0fdd621a89e22ff18065c177c160%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yxnxc/laya-claim-detection",
+  "fetched_at": "2026-12-19T08:46:39.899696+00:00",
+  "owner": "yxnxc",
+  "model": "laya-claim-detection",
+  "swarms": [
+    {
+      "id": "9190022d-4bdf-4c09-80f9-79cedc860ff4",
+      "revision": "13a535703a8f73ed6b9011ed149195882a0c6d14",
+      "magnet": "magnet:?xt=urn:btih:58fedad7e5b4b6d31af19709f974b4780bc724e1&xt=urn:btmh:1220d3287ff82c22261b8d94144e2466c3b00c071f7549d4071cf87b129a82da84a3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyxnxc%2Flaya-claim-detection%2F13a535703a8f73ed6b9011ed149195882a0c6d14%2F",
+      "infohash": "58fedad7e5b4b6d31af19709f974b4780bc724e1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T03:08:16.486Z",
+      "infohashV2": "d3287ff82c22261b8d94144e2466c3b00c071f7549d4071cf87b129a82da84a3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "13a535703a8f73ed6b9011ed149195882a0c6d14",
+      "infohash": "58fedad7e5b4b6d31af19709f974b4780bc724e1",
+      "infohash_v2": "d3287ff82c22261b8d94144e2466c3b00c071f7549d4071cf87b129a82da84a3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T03:08:16.486Z",
+      "magnet": "magnet:?xt=urn:btih:58fedad7e5b4b6d31af19709f974b4780bc724e1&xt=urn:btmh:1220d3287ff82c22261b8d94144e2466c3b00c071f7549d4071cf87b129a82da84a3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyxnxc%2Flaya-claim-detection%2F13a535703a8f73ed6b9011ed149195882a0c6d14%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:58fedad7e5b4b6d31af19709f974b4780bc724e1&xt=urn:btmh:1220d3287ff82c22261b8d94144e2466c3b00c071f7549d4071cf87b129a82da84a3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyxnxc%2Flaya-claim-detection%2F13a535703a8f73ed6b9011ed149195882a0c6d14%2F"
+  ],
+  "torrents": []
+}

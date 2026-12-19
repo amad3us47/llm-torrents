@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuriashimizu/distilbert-base-uncased-finetuned-emotion",
+  "fetched_at": "2026-12-19T08:36:46.521944+00:00",
+  "owner": "yuriashimizu",
+  "model": "distilbert-base-uncased-finetuned-emotion",
+  "swarms": [
+    {
+      "id": "45692ab4-1dd3-4a11-82f1-1901fea595ed",
+      "revision": "da1914b0e05623dababd403060f265f43887ffdb",
+      "magnet": "magnet:?xt=urn:btih:90eed99573cd9c7ecdb21a5e513329eed65c6bda&xt=urn:btmh:1220802ce645d076062311461a63e11e9df7c5c9d28a8958d21253277dd8da9fc14f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriashimizu%2Fdistilbert-base-uncased-finetuned-emotion%2Fda1914b0e05623dababd403060f265f43887ffdb%2F",
+      "infohash": "90eed99573cd9c7ecdb21a5e513329eed65c6bda",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T04:43:13.200Z",
+      "infohashV2": "802ce645d076062311461a63e11e9df7c5c9d28a8958d21253277dd8da9fc14f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "da1914b0e05623dababd403060f265f43887ffdb",
+      "infohash": "90eed99573cd9c7ecdb21a5e513329eed65c6bda",
+      "infohash_v2": "802ce645d076062311461a63e11e9df7c5c9d28a8958d21253277dd8da9fc14f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T04:43:13.200Z",
+      "magnet": "magnet:?xt=urn:btih:90eed99573cd9c7ecdb21a5e513329eed65c6bda&xt=urn:btmh:1220802ce645d076062311461a63e11e9df7c5c9d28a8958d21253277dd8da9fc14f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriashimizu%2Fdistilbert-base-uncased-finetuned-emotion%2Fda1914b0e05623dababd403060f265f43887ffdb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:90eed99573cd9c7ecdb21a5e513329eed65c6bda&xt=urn:btmh:1220802ce645d076062311461a63e11e9df7c5c9d28a8958d21253277dd8da9fc14f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriashimizu%2Fdistilbert-base-uncased-finetuned-emotion%2Fda1914b0e05623dababd403060f265f43887ffdb%2F"
+  ],
+  "torrents": []
+}

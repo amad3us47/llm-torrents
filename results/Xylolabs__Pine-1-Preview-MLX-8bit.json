@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Pine-1-Preview-MLX-8bit",
+  "fetched_at": "2026-12-19T06:06:12.755698+00:00",
+  "owner": "Xylolabs",
+  "model": "Pine-1-Preview-MLX-8bit",
+  "swarms": [
+    {
+      "id": "adab5bb8-d106-4f8a-ac47-bec14c1afeb9",
+      "revision": "f34a96696349fc011e37f3c5c92a512f223f3994",
+      "magnet": "magnet:?xt=urn:btih:f159a6356a5369a0b30392d60c3874f019a00f25&xt=urn:btmh:122032bf8ffcac15e87c502c347c2655a306fedc9308dbfe94006b4deab923202e84&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPine-1-Preview-MLX-8bit%2Ff34a96696349fc011e37f3c5c92a512f223f3994%2F",
+      "infohash": "f159a6356a5369a0b30392d60c3874f019a00f25",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T11:35:22.387Z",
+      "infohashV2": "32bf8ffcac15e87c502c347c2655a306fedc9308dbfe94006b4deab923202e84",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f34a96696349fc011e37f3c5c92a512f223f3994",
+      "infohash": "f159a6356a5369a0b30392d60c3874f019a00f25",
+      "infohash_v2": "32bf8ffcac15e87c502c347c2655a306fedc9308dbfe94006b4deab923202e84",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T11:35:22.387Z",
+      "magnet": "magnet:?xt=urn:btih:f159a6356a5369a0b30392d60c3874f019a00f25&xt=urn:btmh:122032bf8ffcac15e87c502c347c2655a306fedc9308dbfe94006b4deab923202e84&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPine-1-Preview-MLX-8bit%2Ff34a96696349fc011e37f3c5c92a512f223f3994%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f159a6356a5369a0b30392d60c3874f019a00f25&xt=urn:btmh:122032bf8ffcac15e87c502c347c2655a306fedc9308dbfe94006b4deab923202e84&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPine-1-Preview-MLX-8bit%2Ff34a96696349fc011e37f3c5c92a512f223f3994%2F"
+  ],
+  "torrents": []
+}

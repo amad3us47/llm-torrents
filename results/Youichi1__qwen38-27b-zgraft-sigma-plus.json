@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youichi1/qwen38-27b-zgraft-sigma-plus",
+  "fetched_at": "2026-12-19T07:48:39.661647+00:00",
+  "owner": "Youichi1",
+  "model": "qwen38-27b-zgraft-sigma-plus",
+  "swarms": [
+    {
+      "id": "4bc99e6f-02e3-494c-9d93-46a1c1bb4612",
+      "revision": "a80affbe57d8c8f5e1167688f00544ce989a9ea6",
+      "magnet": "magnet:?xt=urn:btih:4abb3e55a5046b7818ccdec421eb08ae9d68f258&xt=urn:btmh:1220cb6d1d44984f98b8ba13b5b18f92e05c924c311e6a3d235ade87851f53414e46&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouichi1%2Fqwen38-27b-zgraft-sigma-plus%2Fa80affbe57d8c8f5e1167688f00544ce989a9ea6%2F",
+      "infohash": "4abb3e55a5046b7818ccdec421eb08ae9d68f258",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T00:19:45.849Z",
+      "infohashV2": "cb6d1d44984f98b8ba13b5b18f92e05c924c311e6a3d235ade87851f53414e46",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a80affbe57d8c8f5e1167688f00544ce989a9ea6",
+      "infohash": "4abb3e55a5046b7818ccdec421eb08ae9d68f258",
+      "infohash_v2": "cb6d1d44984f98b8ba13b5b18f92e05c924c311e6a3d235ade87851f53414e46",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T00:19:45.849Z",
+      "magnet": "magnet:?xt=urn:btih:4abb3e55a5046b7818ccdec421eb08ae9d68f258&xt=urn:btmh:1220cb6d1d44984f98b8ba13b5b18f92e05c924c311e6a3d235ade87851f53414e46&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouichi1%2Fqwen38-27b-zgraft-sigma-plus%2Fa80affbe57d8c8f5e1167688f00544ce989a9ea6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4abb3e55a5046b7818ccdec421eb08ae9d68f258&xt=urn:btmh:1220cb6d1d44984f98b8ba13b5b18f92e05c924c311e6a3d235ade87851f53414e46&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouichi1%2Fqwen38-27b-zgraft-sigma-plus%2Fa80affbe57d8c8f5e1167688f00544ce989a9ea6%2F"
+  ],
+  "torrents": []
+}

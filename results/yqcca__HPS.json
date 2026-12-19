@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yqcca/HPS",
+  "fetched_at": "2026-12-19T08:08:18.417004+00:00",
+  "owner": "yqcca",
+  "model": "HPS",
+  "swarms": [
+    {
+      "id": "a6c266bd-c0af-4d20-92b8-dd80be2ca2c1",
+      "revision": "642d36cc91f19651fc5221789ab592ea3c93eeff",
+      "magnet": "magnet:?xt=urn:btih:cff2052e28fae7a2a9e0dae4b4fade0f5c83109c&xt=urn:btmh:1220da3d1e20ac3e99705f41eb98cc03b58e23de43d2dc4ec9d0e570c7257abaaf8b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyqcca%2FHPS%2F642d36cc91f19651fc5221789ab592ea3c93eeff%2F",
+      "infohash": "cff2052e28fae7a2a9e0dae4b4fade0f5c83109c",
+      "license": "mit",
+      "reviewedAt": "2026-11-26T11:37:30.664Z",
+      "infohashV2": "da3d1e20ac3e99705f41eb98cc03b58e23de43d2dc4ec9d0e570c7257abaaf8b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "642d36cc91f19651fc5221789ab592ea3c93eeff",
+      "infohash": "cff2052e28fae7a2a9e0dae4b4fade0f5c83109c",
+      "infohash_v2": "da3d1e20ac3e99705f41eb98cc03b58e23de43d2dc4ec9d0e570c7257abaaf8b",
+      "license": "mit",
+      "reviewed_at": "2026-11-26T11:37:30.664Z",
+      "magnet": "magnet:?xt=urn:btih:cff2052e28fae7a2a9e0dae4b4fade0f5c83109c&xt=urn:btmh:1220da3d1e20ac3e99705f41eb98cc03b58e23de43d2dc4ec9d0e570c7257abaaf8b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyqcca%2FHPS%2F642d36cc91f19651fc5221789ab592ea3c93eeff%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cff2052e28fae7a2a9e0dae4b4fade0f5c83109c&xt=urn:btmh:1220da3d1e20ac3e99705f41eb98cc03b58e23de43d2dc4ec9d0e570c7257abaaf8b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyqcca%2FHPS%2F642d36cc91f19651fc5221789ab592ea3c93eeff%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Phi-4-reasoning-MLX-4bit",
+  "fetched_at": "2026-12-19T06:05:44.530827+00:00",
+  "owner": "Xylolabs",
+  "model": "Phi-4-reasoning-MLX-4bit",
+  "swarms": [
+    {
+      "id": "260c0780-6f32-4c4a-a032-27469801c190",
+      "revision": "cb67952a7fe707cb8641362d3ca695705809289b",
+      "magnet": "magnet:?xt=urn:btih:ed2520fcfc81dec8825e5405b68017900cac9c4e&xt=urn:btmh:122095da57400fb8f3b3ab22a3b682a53c15d18ca6c2a2893c83f8c5a84178aece0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-MLX-4bit%2Fcb67952a7fe707cb8641362d3ca695705809289b%2F",
+      "infohash": "ed2520fcfc81dec8825e5405b68017900cac9c4e",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T10:19:06.873Z",
+      "infohashV2": "95da57400fb8f3b3ab22a3b682a53c15d18ca6c2a2893c83f8c5a84178aece0e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cb67952a7fe707cb8641362d3ca695705809289b",
+      "infohash": "ed2520fcfc81dec8825e5405b68017900cac9c4e",
+      "infohash_v2": "95da57400fb8f3b3ab22a3b682a53c15d18ca6c2a2893c83f8c5a84178aece0e",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T10:19:06.873Z",
+      "magnet": "magnet:?xt=urn:btih:ed2520fcfc81dec8825e5405b68017900cac9c4e&xt=urn:btmh:122095da57400fb8f3b3ab22a3b682a53c15d18ca6c2a2893c83f8c5a84178aece0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-MLX-4bit%2Fcb67952a7fe707cb8641362d3ca695705809289b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ed2520fcfc81dec8825e5405b68017900cac9c4e&xt=urn:btmh:122095da57400fb8f3b3ab22a3b682a53c15d18ca6c2a2893c83f8c5a84178aece0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-MLX-4bit%2Fcb67952a7fe707cb8641362d3ca695705809289b%2F"
+  ],
+  "torrents": []
+}

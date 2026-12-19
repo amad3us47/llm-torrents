@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen6-nano-2b",
+  "fetched_at": "2026-12-19T09:14:44.519527+00:00",
+  "owner": "zenlm",
+  "model": "zen6-nano-2b",
+  "swarms": [
+    {
+      "id": "8398cf37-c5d5-4c97-ad93-351c652d301c",
+      "revision": "e16527916d8b4986e74e90fa77a7c98b658c8078",
+      "magnet": "magnet:?xt=urn:btih:c28ed00bcd7304e27c8ae9cf669183d1a8865b8c&xt=urn:btmh:1220f0cbd1c43f2adcd7ed4b10fc0e024726d16dd0adc03595614b8748232b135c8e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen6-nano-2b%2Fe16527916d8b4986e74e90fa77a7c98b658c8078%2F",
+      "infohash": "c28ed00bcd7304e27c8ae9cf669183d1a8865b8c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T21:20:29.262Z",
+      "infohashV2": "f0cbd1c43f2adcd7ed4b10fc0e024726d16dd0adc03595614b8748232b135c8e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e16527916d8b4986e74e90fa77a7c98b658c8078",
+      "infohash": "c28ed00bcd7304e27c8ae9cf669183d1a8865b8c",
+      "infohash_v2": "f0cbd1c43f2adcd7ed4b10fc0e024726d16dd0adc03595614b8748232b135c8e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T21:20:29.262Z",
+      "magnet": "magnet:?xt=urn:btih:c28ed00bcd7304e27c8ae9cf669183d1a8865b8c&xt=urn:btmh:1220f0cbd1c43f2adcd7ed4b10fc0e024726d16dd0adc03595614b8748232b135c8e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen6-nano-2b%2Fe16527916d8b4986e74e90fa77a7c98b658c8078%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c28ed00bcd7304e27c8ae9cf669183d1a8865b8c&xt=urn:btmh:1220f0cbd1c43f2adcd7ed4b10fc0e024726d16dd0adc03595614b8748232b135c8e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen6-nano-2b%2Fe16527916d8b4986e74e90fa77a7c98b658c8078%2F"
+  ],
+  "torrents": []
+}

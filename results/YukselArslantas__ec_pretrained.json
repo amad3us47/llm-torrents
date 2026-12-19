@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YukselArslantas/ec_pretrained",
+  "fetched_at": "2026-12-19T08:32:15.790037+00:00",
+  "owner": "YukselArslantas",
+  "model": "ec_pretrained",
+  "swarms": [
+    {
+      "id": "141f8a9b-27f9-4fc1-8d3c-a5e6b0612b5f",
+      "revision": "73eb9d496bad7f83274ec2781197fbebac4fbbfd",
+      "magnet": "magnet:?xt=urn:btih:7ce79f0f257e6a834e5a2ec4ed338cf22da6f87a&xt=urn:btmh:12204fc9a2f9305dd9ce64ad400fe39278d029299d73b5e01358bd564336bfd7e77e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukselArslantas%2Fec_pretrained%2F73eb9d496bad7f83274ec2781197fbebac4fbbfd%2F",
+      "infohash": "7ce79f0f257e6a834e5a2ec4ed338cf22da6f87a",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T03:02:31.381Z",
+      "infohashV2": "4fc9a2f9305dd9ce64ad400fe39278d029299d73b5e01358bd564336bfd7e77e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "73eb9d496bad7f83274ec2781197fbebac4fbbfd",
+      "infohash": "7ce79f0f257e6a834e5a2ec4ed338cf22da6f87a",
+      "infohash_v2": "4fc9a2f9305dd9ce64ad400fe39278d029299d73b5e01358bd564336bfd7e77e",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T03:02:31.381Z",
+      "magnet": "magnet:?xt=urn:btih:7ce79f0f257e6a834e5a2ec4ed338cf22da6f87a&xt=urn:btmh:12204fc9a2f9305dd9ce64ad400fe39278d029299d73b5e01358bd564336bfd7e77e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukselArslantas%2Fec_pretrained%2F73eb9d496bad7f83274ec2781197fbebac4fbbfd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7ce79f0f257e6a834e5a2ec4ed338cf22da6f87a&xt=urn:btmh:12204fc9a2f9305dd9ce64ad400fe39278d029299d73b5e01358bd564336bfd7e77e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukselArslantas%2Fec_pretrained%2F73eb9d496bad7f83274ec2781197fbebac4fbbfd%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zald/distilbert-base-uncased-finetuned-ner",
+  "fetched_at": "2026-12-19T08:57:23.684693+00:00",
+  "owner": "zald",
+  "model": "distilbert-base-uncased-finetuned-ner",
+  "swarms": [
+    {
+      "id": "483130a0-ba16-4e02-be04-01f1836baec7",
+      "revision": "a78c2e080bd6ec05eef5696f82cc073351b9c600",
+      "magnet": "magnet:?xt=urn:btih:a556cee24d68b7eafe5de62eb26e0f29773dfc82&xt=urn:btmh:12202fb81decff94c0f116968103ee46b11b3025d6cc8f56f25dc9c5967dccdd41c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzald%2Fdistilbert-base-uncased-finetuned-ner%2Fa78c2e080bd6ec05eef5696f82cc073351b9c600%2F",
+      "infohash": "a556cee24d68b7eafe5de62eb26e0f29773dfc82",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:57:36.121Z",
+      "infohashV2": "2fb81decff94c0f116968103ee46b11b3025d6cc8f56f25dc9c5967dccdd41c9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a78c2e080bd6ec05eef5696f82cc073351b9c600",
+      "infohash": "a556cee24d68b7eafe5de62eb26e0f29773dfc82",
+      "infohash_v2": "2fb81decff94c0f116968103ee46b11b3025d6cc8f56f25dc9c5967dccdd41c9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:57:36.121Z",
+      "magnet": "magnet:?xt=urn:btih:a556cee24d68b7eafe5de62eb26e0f29773dfc82&xt=urn:btmh:12202fb81decff94c0f116968103ee46b11b3025d6cc8f56f25dc9c5967dccdd41c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzald%2Fdistilbert-base-uncased-finetuned-ner%2Fa78c2e080bd6ec05eef5696f82cc073351b9c600%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a556cee24d68b7eafe5de62eb26e0f29773dfc82&xt=urn:btmh:12202fb81decff94c0f116968103ee46b11b3025d6cc8f56f25dc9c5967dccdd41c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzald%2Fdistilbert-base-uncased-finetuned-ner%2Fa78c2e080bd6ec05eef5696f82cc073351b9c600%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/TinyMistral-248M-v2.5-Instruct-GGUF",
+  "fetched_at": "2026-12-19T08:15:01.977703+00:00",
+  "owner": "ysn-rfd",
+  "model": "TinyMistral-248M-v2.5-Instruct-GGUF",
+  "swarms": [
+    {
+      "id": "fdd03962-a2a2-48ec-9512-43cccb86629a",
+      "revision": "7188c6d793772a3868fd852941126db5f8843d39",
+      "magnet": "magnet:?xt=urn:btih:d5bf587a7037bc3d78ac14763684e9bbfb17a9ea&xt=urn:btmh:12209b040a1bdc32c8f7c7b3c1b4dbd15c1695ca222d0f7a65d30bdbc30a0198fb40&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTinyMistral-248M-v2.5-Instruct-GGUF%2F7188c6d793772a3868fd852941126db5f8843d39%2F",
+      "infohash": "d5bf587a7037bc3d78ac14763684e9bbfb17a9ea",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T00:34:29.973Z",
+      "infohashV2": "9b040a1bdc32c8f7c7b3c1b4dbd15c1695ca222d0f7a65d30bdbc30a0198fb40",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7188c6d793772a3868fd852941126db5f8843d39",
+      "infohash": "d5bf587a7037bc3d78ac14763684e9bbfb17a9ea",
+      "infohash_v2": "9b040a1bdc32c8f7c7b3c1b4dbd15c1695ca222d0f7a65d30bdbc30a0198fb40",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T00:34:29.973Z",
+      "magnet": "magnet:?xt=urn:btih:d5bf587a7037bc3d78ac14763684e9bbfb17a9ea&xt=urn:btmh:12209b040a1bdc32c8f7c7b3c1b4dbd15c1695ca222d0f7a65d30bdbc30a0198fb40&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTinyMistral-248M-v2.5-Instruct-GGUF%2F7188c6d793772a3868fd852941126db5f8843d39%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d5bf587a7037bc3d78ac14763684e9bbfb17a9ea&xt=urn:btmh:12209b040a1bdc32c8f7c7b3c1b4dbd15c1695ca222d0f7a65d30bdbc30a0198fb40&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTinyMistral-248M-v2.5-Instruct-GGUF%2F7188c6d793772a3868fd852941126db5f8843d39%2F"
+  ],
+  "torrents": []
+}

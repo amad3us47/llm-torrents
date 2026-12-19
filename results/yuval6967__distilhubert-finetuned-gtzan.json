@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuval6967/distilhubert-finetuned-gtzan",
+  "fetched_at": "2026-12-19T08:41:11.469215+00:00",
+  "owner": "yuval6967",
+  "model": "distilhubert-finetuned-gtzan",
+  "swarms": [
+    {
+      "id": "4d3f5a74-7d96-4592-9a72-8fde1946a939",
+      "revision": "6a8ddf7aae940a979fbc24326822426c26c36c1f",
+      "magnet": "magnet:?xt=urn:btih:8fc4ad5d737003fce00c1ce43510edaaa72221aa&xt=urn:btmh:1220531643b7ed63cd313bcada373225a86e92189a666e51cc657cc4bf16d9d0a999&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuval6967%2Fdistilhubert-finetuned-gtzan%2F6a8ddf7aae940a979fbc24326822426c26c36c1f%2F",
+      "infohash": "8fc4ad5d737003fce00c1ce43510edaaa72221aa",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T23:13:45.016Z",
+      "infohashV2": "531643b7ed63cd313bcada373225a86e92189a666e51cc657cc4bf16d9d0a999",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6a8ddf7aae940a979fbc24326822426c26c36c1f",
+      "infohash": "8fc4ad5d737003fce00c1ce43510edaaa72221aa",
+      "infohash_v2": "531643b7ed63cd313bcada373225a86e92189a666e51cc657cc4bf16d9d0a999",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T23:13:45.016Z",
+      "magnet": "magnet:?xt=urn:btih:8fc4ad5d737003fce00c1ce43510edaaa72221aa&xt=urn:btmh:1220531643b7ed63cd313bcada373225a86e92189a666e51cc657cc4bf16d9d0a999&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuval6967%2Fdistilhubert-finetuned-gtzan%2F6a8ddf7aae940a979fbc24326822426c26c36c1f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8fc4ad5d737003fce00c1ce43510edaaa72221aa&xt=urn:btmh:1220531643b7ed63cd313bcada373225a86e92189a666e51cc657cc4bf16d9d0a999&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuval6967%2Fdistilhubert-finetuned-gtzan%2F6a8ddf7aae940a979fbc24326822426c26c36c1f%2F"
+  ],
+  "torrents": []
+}

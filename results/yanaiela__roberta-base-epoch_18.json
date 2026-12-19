@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanaiela/roberta-base-epoch_18",
+  "fetched_at": "2026-12-19T06:39:20.989906+00:00",
+  "owner": "yanaiela",
+  "model": "roberta-base-epoch_18",
+  "swarms": [
+    {
+      "id": "ce40d280-a812-4fdc-96f1-04143e27ced5",
+      "revision": "e13ee72ba99904ad73cc6757ad57786f5a92243e",
+      "magnet": "magnet:?xt=urn:btih:7d4b8e62eb79afe3dc78956ea2c8ab61d7c07168&xt=urn:btmh:12203dc90b06796a53c7ea961ef36e1638eac80207bd5eca43fc0944da2929122fad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanaiela%2Froberta-base-epoch_18%2Fe13ee72ba99904ad73cc6757ad57786f5a92243e%2F",
+      "infohash": "7d4b8e62eb79afe3dc78956ea2c8ab61d7c07168",
+      "license": "mit",
+      "reviewedAt": "2026-11-24T08:04:58.821Z",
+      "infohashV2": "3dc90b06796a53c7ea961ef36e1638eac80207bd5eca43fc0944da2929122fad",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e13ee72ba99904ad73cc6757ad57786f5a92243e",
+      "infohash": "7d4b8e62eb79afe3dc78956ea2c8ab61d7c07168",
+      "infohash_v2": "3dc90b06796a53c7ea961ef36e1638eac80207bd5eca43fc0944da2929122fad",
+      "license": "mit",
+      "reviewed_at": "2026-11-24T08:04:58.821Z",
+      "magnet": "magnet:?xt=urn:btih:7d4b8e62eb79afe3dc78956ea2c8ab61d7c07168&xt=urn:btmh:12203dc90b06796a53c7ea961ef36e1638eac80207bd5eca43fc0944da2929122fad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanaiela%2Froberta-base-epoch_18%2Fe13ee72ba99904ad73cc6757ad57786f5a92243e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7d4b8e62eb79afe3dc78956ea2c8ab61d7c07168&xt=urn:btmh:12203dc90b06796a53c7ea961ef36e1638eac80207bd5eca43fc0944da2929122fad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanaiela%2Froberta-base-epoch_18%2Fe13ee72ba99904ad73cc6757ad57786f5a92243e%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuval-nardi/so-101-test",
+  "fetched_at": "2026-12-19T08:41:19.059720+00:00",
+  "owner": "yuval-nardi",
+  "model": "so-101-test",
+  "swarms": [
+    {
+      "id": "e9f77070-138f-4d2e-bb3d-69496e2b7ad1",
+      "revision": "6ca651e6d12acfa070aed0bb5debd550193e472f",
+      "magnet": "magnet:?xt=urn:btih:b721de68d0cbfe1e3b1d8bbeee94efe6bec5f5c3&xt=urn:btmh:122063327b420fcf5d5d3b1314714a9acbca09d101f8fc6e14964ea8b6d6fd2d8421&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuval-nardi%2Fso-101-test%2F6ca651e6d12acfa070aed0bb5debd550193e472f%2F",
+      "infohash": "b721de68d0cbfe1e3b1d8bbeee94efe6bec5f5c3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T22:30:16.910Z",
+      "infohashV2": "63327b420fcf5d5d3b1314714a9acbca09d101f8fc6e14964ea8b6d6fd2d8421",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6ca651e6d12acfa070aed0bb5debd550193e472f",
+      "infohash": "b721de68d0cbfe1e3b1d8bbeee94efe6bec5f5c3",
+      "infohash_v2": "63327b420fcf5d5d3b1314714a9acbca09d101f8fc6e14964ea8b6d6fd2d8421",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T22:30:16.910Z",
+      "magnet": "magnet:?xt=urn:btih:b721de68d0cbfe1e3b1d8bbeee94efe6bec5f5c3&xt=urn:btmh:122063327b420fcf5d5d3b1314714a9acbca09d101f8fc6e14964ea8b6d6fd2d8421&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuval-nardi%2Fso-101-test%2F6ca651e6d12acfa070aed0bb5debd550193e472f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b721de68d0cbfe1e3b1d8bbeee94efe6bec5f5c3&xt=urn:btmh:122063327b420fcf5d5d3b1314714a9acbca09d101f8fc6e14964ea8b6d6fd2d8421&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuval-nardi%2Fso-101-test%2F6ca651e6d12acfa070aed0bb5debd550193e472f%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangliz5/deepchopper-rna004",
+  "fetched_at": "2026-12-19T06:44:10.492055+00:00",
+  "owner": "yangliz5",
+  "model": "deepchopper-rna004",
+  "swarms": [
+    {
+      "id": "6d4491c7-9ba9-405c-8d31-d265817d187c",
+      "revision": "a59c303891793b993a886ff07c487aea8c40c38a",
+      "magnet": "magnet:?xt=urn:btih:dbe9bd31bcb9460a75ee71bbfcf6dbe74332f1bd&xt=urn:btmh:12208cfdadf6de9e6ecff27310be52993d48fda5651d1854f4272ed680b43988696d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangliz5%2Fdeepchopper-rna004%2Fa59c303891793b993a886ff07c487aea8c40c38a%2F",
+      "infohash": "dbe9bd31bcb9460a75ee71bbfcf6dbe74332f1bd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T03:53:02.766Z",
+      "infohashV2": "8cfdadf6de9e6ecff27310be52993d48fda5651d1854f4272ed680b43988696d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a59c303891793b993a886ff07c487aea8c40c38a",
+      "infohash": "dbe9bd31bcb9460a75ee71bbfcf6dbe74332f1bd",
+      "infohash_v2": "8cfdadf6de9e6ecff27310be52993d48fda5651d1854f4272ed680b43988696d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T03:53:02.766Z",
+      "magnet": "magnet:?xt=urn:btih:dbe9bd31bcb9460a75ee71bbfcf6dbe74332f1bd&xt=urn:btmh:12208cfdadf6de9e6ecff27310be52993d48fda5651d1854f4272ed680b43988696d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangliz5%2Fdeepchopper-rna004%2Fa59c303891793b993a886ff07c487aea8c40c38a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dbe9bd31bcb9460a75ee71bbfcf6dbe74332f1bd&xt=urn:btmh:12208cfdadf6de9e6ecff27310be52993d48fda5651d1854f4272ed680b43988696d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangliz5%2Fdeepchopper-rna004%2Fa59c303891793b993a886ff07c487aea8c40c38a%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/openchat-3.5-0106-GGUF",
+  "fetched_at": "2026-12-19T08:14:27.338868+00:00",
+  "owner": "ysn-rfd",
+  "model": "openchat-3.5-0106-GGUF",
+  "swarms": [
+    {
+      "id": "9ed0d4b7-32f1-4e1e-b624-cd2bd1873520",
+      "revision": "a3e43872d0f96d694d1bf90d41375afc8c955ea4",
+      "magnet": "magnet:?xt=urn:btih:91b98688624ad0ffec40287c2d56af4af996aab8&xt=urn:btmh:1220f5cb5fc943eed3ac413e747cc01ff93bd674e2a7db7fd536b989744c205ca571&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fopenchat-3.5-0106-GGUF%2Fa3e43872d0f96d694d1bf90d41375afc8c955ea4%2F",
+      "infohash": "91b98688624ad0ffec40287c2d56af4af996aab8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T04:14:02.933Z",
+      "infohashV2": "f5cb5fc943eed3ac413e747cc01ff93bd674e2a7db7fd536b989744c205ca571",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a3e43872d0f96d694d1bf90d41375afc8c955ea4",
+      "infohash": "91b98688624ad0ffec40287c2d56af4af996aab8",
+      "infohash_v2": "f5cb5fc943eed3ac413e747cc01ff93bd674e2a7db7fd536b989744c205ca571",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T04:14:02.933Z",
+      "magnet": "magnet:?xt=urn:btih:91b98688624ad0ffec40287c2d56af4af996aab8&xt=urn:btmh:1220f5cb5fc943eed3ac413e747cc01ff93bd674e2a7db7fd536b989744c205ca571&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fopenchat-3.5-0106-GGUF%2Fa3e43872d0f96d694d1bf90d41375afc8c955ea4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:91b98688624ad0ffec40287c2d56af4af996aab8&xt=urn:btmh:1220f5cb5fc943eed3ac413e747cc01ff93bd674e2a7db7fd536b989744c205ca571&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fopenchat-3.5-0106-GGUF%2Fa3e43872d0f96d694d1bf90d41375afc8c955ea4%2F"
+  ],
+  "torrents": []
+}

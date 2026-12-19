@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuki20/alpaca3_8b_aci2",
+  "fetched_at": "2026-12-19T08:30:52.438383+00:00",
+  "owner": "Yuki20",
+  "model": "alpaca3_8b_aci2",
+  "swarms": [
+    {
+      "id": "134bd87d-df7a-40eb-9c72-d9abb8f625a3",
+      "revision": "ffb41ba2376548ed4450841c58f10615b60d8021",
+      "magnet": "magnet:?xt=urn:btih:8a1f5dba41e49d5db5d12dc3c78c5b43020729ae&xt=urn:btmh:1220a0f5b3eea84dd64613061d7be92711ca23c9f0fdd2b5e72c78b46da3a61a24cb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Falpaca3_8b_aci2%2Fffb41ba2376548ed4450841c58f10615b60d8021%2F",
+      "infohash": "8a1f5dba41e49d5db5d12dc3c78c5b43020729ae",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:47:42.158Z",
+      "infohashV2": "a0f5b3eea84dd64613061d7be92711ca23c9f0fdd2b5e72c78b46da3a61a24cb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ffb41ba2376548ed4450841c58f10615b60d8021",
+      "infohash": "8a1f5dba41e49d5db5d12dc3c78c5b43020729ae",
+      "infohash_v2": "a0f5b3eea84dd64613061d7be92711ca23c9f0fdd2b5e72c78b46da3a61a24cb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:47:42.158Z",
+      "magnet": "magnet:?xt=urn:btih:8a1f5dba41e49d5db5d12dc3c78c5b43020729ae&xt=urn:btmh:1220a0f5b3eea84dd64613061d7be92711ca23c9f0fdd2b5e72c78b46da3a61a24cb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Falpaca3_8b_aci2%2Fffb41ba2376548ed4450841c58f10615b60d8021%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8a1f5dba41e49d5db5d12dc3c78c5b43020729ae&xt=urn:btmh:1220a0f5b3eea84dd64613061d7be92711ca23c9f0fdd2b5e72c78b46da3a61a24cb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Falpaca3_8b_aci2%2Fffb41ba2376548ed4450841c58f10615b60d8021%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YiboK/GPTNeoX-160M-minipile-2048",
+  "fetched_at": "2026-12-19T07:15:07.593590+00:00",
+  "owner": "YiboK",
+  "model": "GPTNeoX-160M-minipile-2048",
+  "swarms": [
+    {
+      "id": "3dfb6de6-4fe2-42b3-8da8-e5d241502c21",
+      "revision": "18ec0f737d177d19eeb8702d658e81e899a21a2c",
+      "magnet": "magnet:?xt=urn:btih:7e78f8be0906781eb2fb7a6e3341d4c85a949b57&xt=urn:btmh:1220737303b17e2f2d787c09fee72cc23b97ce362f8dc6e4554b836c1f113ddc12e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiboK%2FGPTNeoX-160M-minipile-2048%2F18ec0f737d177d19eeb8702d658e81e899a21a2c%2F",
+      "infohash": "7e78f8be0906781eb2fb7a6e3341d4c85a949b57",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T14:56:30.212Z",
+      "infohashV2": "737303b17e2f2d787c09fee72cc23b97ce362f8dc6e4554b836c1f113ddc12e1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "18ec0f737d177d19eeb8702d658e81e899a21a2c",
+      "infohash": "7e78f8be0906781eb2fb7a6e3341d4c85a949b57",
+      "infohash_v2": "737303b17e2f2d787c09fee72cc23b97ce362f8dc6e4554b836c1f113ddc12e1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T14:56:30.212Z",
+      "magnet": "magnet:?xt=urn:btih:7e78f8be0906781eb2fb7a6e3341d4c85a949b57&xt=urn:btmh:1220737303b17e2f2d787c09fee72cc23b97ce362f8dc6e4554b836c1f113ddc12e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiboK%2FGPTNeoX-160M-minipile-2048%2F18ec0f737d177d19eeb8702d658e81e899a21a2c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7e78f8be0906781eb2fb7a6e3341d4c85a949b57&xt=urn:btmh:1220737303b17e2f2d787c09fee72cc23b97ce362f8dc6e4554b836c1f113ddc12e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiboK%2FGPTNeoX-160M-minipile-2048%2F18ec0f737d177d19eeb8702d658e81e899a21a2c%2F"
+  ],
+  "torrents": []
+}

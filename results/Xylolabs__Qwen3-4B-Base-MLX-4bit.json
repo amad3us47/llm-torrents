@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-4B-Base-MLX-4bit",
+  "fetched_at": "2026-12-19T06:08:11.154103+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-4B-Base-MLX-4bit",
+  "swarms": [
+    {
+      "id": "431bc975-ea98-4f9f-9d9e-b528e1398afd",
+      "revision": "be003b45bd24538ba4847d0ff35359ed5658118a",
+      "magnet": "magnet:?xt=urn:btih:a1a1f0b47d9bfad9cc44fe219c491d62339fcfe2&xt=urn:btmh:122015c0887e8fa0117243152d2547578cd7bbc6b5674051f2d3af77f3847aac20d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Base-MLX-4bit%2Fbe003b45bd24538ba4847d0ff35359ed5658118a%2F",
+      "infohash": "a1a1f0b47d9bfad9cc44fe219c491d62339fcfe2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T01:32:39.980Z",
+      "infohashV2": "15c0887e8fa0117243152d2547578cd7bbc6b5674051f2d3af77f3847aac20d6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "be003b45bd24538ba4847d0ff35359ed5658118a",
+      "infohash": "a1a1f0b47d9bfad9cc44fe219c491d62339fcfe2",
+      "infohash_v2": "15c0887e8fa0117243152d2547578cd7bbc6b5674051f2d3af77f3847aac20d6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T01:32:39.980Z",
+      "magnet": "magnet:?xt=urn:btih:a1a1f0b47d9bfad9cc44fe219c491d62339fcfe2&xt=urn:btmh:122015c0887e8fa0117243152d2547578cd7bbc6b5674051f2d3af77f3847aac20d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Base-MLX-4bit%2Fbe003b45bd24538ba4847d0ff35359ed5658118a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a1a1f0b47d9bfad9cc44fe219c491d62339fcfe2&xt=urn:btmh:122015c0887e8fa0117243152d2547578cd7bbc6b5674051f2d3af77f3847aac20d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Base-MLX-4bit%2Fbe003b45bd24538ba4847d0ff35359ed5658118a%2F"
+  ],
+  "torrents": []
+}

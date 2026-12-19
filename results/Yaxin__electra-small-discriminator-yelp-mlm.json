@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yaxin/electra-small-discriminator-yelp-mlm",
+  "fetched_at": "2026-12-19T06:56:48.487283+00:00",
+  "owner": "Yaxin",
+  "model": "electra-small-discriminator-yelp-mlm",
+  "swarms": [
+    {
+      "id": "708e7d5b-2f38-4684-8601-04f1eb5f679a",
+      "revision": "36e38f5a61fd68b81f019a70af056ee37cc0d071",
+      "magnet": "magnet:?xt=urn:btih:49049c443baa98ca673b85b9cec1030d1d414e98&xt=urn:btmh:1220f96fc4b289b40f1e5c896f77435b29ef5f6e9048a46c83cafb7ed2ac6ef93cd6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaxin%2Felectra-small-discriminator-yelp-mlm%2F36e38f5a61fd68b81f019a70af056ee37cc0d071%2F",
+      "infohash": "49049c443baa98ca673b85b9cec1030d1d414e98",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-31T23:20:31.485Z",
+      "infohashV2": "f96fc4b289b40f1e5c896f77435b29ef5f6e9048a46c83cafb7ed2ac6ef93cd6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "36e38f5a61fd68b81f019a70af056ee37cc0d071",
+      "infohash": "49049c443baa98ca673b85b9cec1030d1d414e98",
+      "infohash_v2": "f96fc4b289b40f1e5c896f77435b29ef5f6e9048a46c83cafb7ed2ac6ef93cd6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-31T23:20:31.485Z",
+      "magnet": "magnet:?xt=urn:btih:49049c443baa98ca673b85b9cec1030d1d414e98&xt=urn:btmh:1220f96fc4b289b40f1e5c896f77435b29ef5f6e9048a46c83cafb7ed2ac6ef93cd6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaxin%2Felectra-small-discriminator-yelp-mlm%2F36e38f5a61fd68b81f019a70af056ee37cc0d071%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:49049c443baa98ca673b85b9cec1030d1d414e98&xt=urn:btmh:1220f96fc4b289b40f1e5c896f77435b29ef5f6e9048a46c83cafb7ed2ac6ef93cd6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaxin%2Felectra-small-discriminator-yelp-mlm%2F36e38f5a61fd68b81f019a70af056ee37cc0d071%2F"
+  ],
+  "torrents": []
+}

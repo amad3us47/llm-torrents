@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuhuanstudio/Yunmo-V1",
+  "fetched_at": "2026-12-19T08:28:32.067984+00:00",
+  "owner": "yuhuanstudio",
+  "model": "Yunmo-V1",
+  "swarms": [
+    {
+      "id": "781e58d4-0dc8-45c9-a7d1-02076b09229b",
+      "revision": "0a157ca9f770fc241b8aa072c62ae18e65757a9a",
+      "magnet": "magnet:?xt=urn:btih:e6162591631966b33b31d6c29953c2af127b255a&xt=urn:btmh:12204e94ea7a36d615b670f7b770da70c3095dc5c60a3801cf7152f4f5d8a1baaf88&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-V1%2F0a157ca9f770fc241b8aa072c62ae18e65757a9a%2F",
+      "infohash": "e6162591631966b33b31d6c29953c2af127b255a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T15:40:29.672Z",
+      "infohashV2": "4e94ea7a36d615b670f7b770da70c3095dc5c60a3801cf7152f4f5d8a1baaf88",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0a157ca9f770fc241b8aa072c62ae18e65757a9a",
+      "infohash": "e6162591631966b33b31d6c29953c2af127b255a",
+      "infohash_v2": "4e94ea7a36d615b670f7b770da70c3095dc5c60a3801cf7152f4f5d8a1baaf88",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T15:40:29.672Z",
+      "magnet": "magnet:?xt=urn:btih:e6162591631966b33b31d6c29953c2af127b255a&xt=urn:btmh:12204e94ea7a36d615b670f7b770da70c3095dc5c60a3801cf7152f4f5d8a1baaf88&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-V1%2F0a157ca9f770fc241b8aa072c62ae18e65757a9a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e6162591631966b33b31d6c29953c2af127b255a&xt=urn:btmh:12204e94ea7a36d615b670f7b770da70c3095dc5c60a3801cf7152f4f5d8a1baaf88&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-V1%2F0a157ca9f770fc241b8aa072c62ae18e65757a9a%2F"
+  ],
+  "torrents": []
+}

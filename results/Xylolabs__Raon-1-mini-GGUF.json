@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Raon-1-mini-GGUF",
+  "fetched_at": "2026-12-19T06:14:12.645345+00:00",
+  "owner": "Xylolabs",
+  "model": "Raon-1-mini-GGUF",
+  "swarms": [
+    {
+      "id": "20af6145-fe82-42c2-a5ed-02a3dc3f9665",
+      "revision": "825514f344af68c5bd49a98e8b5da45ddacb813b",
+      "magnet": "magnet:?xt=urn:btih:e0b85d7ac23ab29d8b85cb3a8733e23f6350e20b&xt=urn:btmh:122077876b3c5cd08098ab893b12a8d53f2292813aee1618373f2420e8f82e955956&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-mini-GGUF%2F825514f344af68c5bd49a98e8b5da45ddacb813b%2F",
+      "infohash": "e0b85d7ac23ab29d8b85cb3a8733e23f6350e20b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T12:30:58.333Z",
+      "infohashV2": "77876b3c5cd08098ab893b12a8d53f2292813aee1618373f2420e8f82e955956",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "825514f344af68c5bd49a98e8b5da45ddacb813b",
+      "infohash": "e0b85d7ac23ab29d8b85cb3a8733e23f6350e20b",
+      "infohash_v2": "77876b3c5cd08098ab893b12a8d53f2292813aee1618373f2420e8f82e955956",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T12:30:58.333Z",
+      "magnet": "magnet:?xt=urn:btih:e0b85d7ac23ab29d8b85cb3a8733e23f6350e20b&xt=urn:btmh:122077876b3c5cd08098ab893b12a8d53f2292813aee1618373f2420e8f82e955956&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-mini-GGUF%2F825514f344af68c5bd49a98e8b5da45ddacb813b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e0b85d7ac23ab29d8b85cb3a8733e23f6350e20b&xt=urn:btmh:122077876b3c5cd08098ab893b12a8d53f2292813aee1618373f2420e8f82e955956&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-mini-GGUF%2F825514f344af68c5bd49a98e8b5da45ddacb813b%2F"
+  ],
+  "torrents": []
+}

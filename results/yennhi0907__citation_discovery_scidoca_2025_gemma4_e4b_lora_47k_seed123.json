@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yennhi0907/citation_discovery_scidoca_2025_gemma4_e4b_lora_47k_seed123",
+  "fetched_at": "2026-12-19T07:05:47.624958+00:00",
+  "owner": "yennhi0907",
+  "model": "citation_discovery_scidoca_2025_gemma4_e4b_lora_47k_seed123",
+  "swarms": [
+    {
+      "id": "b8463e07-aa06-423d-b6e7-7bebfd6d41f8",
+      "revision": "a029e966e423405499f2ac6eeccdc21e5c0212e9",
+      "magnet": "",
+      "infohash": "a921b91a85b1b8a67c7b0e3bc02c8b32d38319eb",
+      "license": "gemma",
+      "reviewedAt": "2026-11-17T07:02:58.392Z",
+      "infohashV2": "812f4f4b30a24e9443a842fc467b34f6bbec312f7a346d7082fb07eea3001593",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a029e966e423405499f2ac6eeccdc21e5c0212e9",
+      "infohash": "a921b91a85b1b8a67c7b0e3bc02c8b32d38319eb",
+      "infohash_v2": "812f4f4b30a24e9443a842fc467b34f6bbec312f7a346d7082fb07eea3001593",
+      "license": "gemma",
+      "reviewed_at": "2026-11-17T07:02:58.392Z",
+      "magnet": "magnet:?xt=urn:btih:a921b91a85b1b8a67c7b0e3bc02c8b32d38319eb&dn=citation_discovery_scidoca_2025_gemma4_e4b_lora_47k_seed123"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a921b91a85b1b8a67c7b0e3bc02c8b32d38319eb&dn=citation_discovery_scidoca_2025_gemma4_e4b_lora_47k_seed123"
+  ],
+  "torrents": []
+}

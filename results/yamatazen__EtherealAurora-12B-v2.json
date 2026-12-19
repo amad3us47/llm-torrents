@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yamatazen/EtherealAurora-12B-v2",
+  "fetched_at": "2026-12-19T06:37:57.930179+00:00",
+  "owner": "yamatazen",
+  "model": "EtherealAurora-12B-v2",
+  "swarms": [
+    {
+      "id": "8bace4f5-e0aa-46cd-88b8-c24ca2934d25",
+      "revision": "f218cef001312aa9b547b992e12dc9e330c3fff8",
+      "magnet": "magnet:?xt=urn:btih:76d97531146c4aa35c4819aa9bcd55bae8b283c2&xt=urn:btmh:12200a599427e5489dbc7ecf0bf6348c2b5453183e7526c24c877b26975bd7badd7b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamatazen%2FEtherealAurora-12B-v2%2Ff218cef001312aa9b547b992e12dc9e330c3fff8%2F",
+      "infohash": "76d97531146c4aa35c4819aa9bcd55bae8b283c2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T11:34:39.486Z",
+      "infohashV2": "0a599427e5489dbc7ecf0bf6348c2b5453183e7526c24c877b26975bd7badd7b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f218cef001312aa9b547b992e12dc9e330c3fff8",
+      "infohash": "76d97531146c4aa35c4819aa9bcd55bae8b283c2",
+      "infohash_v2": "0a599427e5489dbc7ecf0bf6348c2b5453183e7526c24c877b26975bd7badd7b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T11:34:39.486Z",
+      "magnet": "magnet:?xt=urn:btih:76d97531146c4aa35c4819aa9bcd55bae8b283c2&xt=urn:btmh:12200a599427e5489dbc7ecf0bf6348c2b5453183e7526c24c877b26975bd7badd7b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamatazen%2FEtherealAurora-12B-v2%2Ff218cef001312aa9b547b992e12dc9e330c3fff8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:76d97531146c4aa35c4819aa9bcd55bae8b283c2&xt=urn:btmh:12200a599427e5489dbc7ecf0bf6348c2b5453183e7526c24c877b26975bd7badd7b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamatazen%2FEtherealAurora-12B-v2%2Ff218cef001312aa9b547b992e12dc9e330c3fff8%2F"
+  ],
+  "torrents": []
+}

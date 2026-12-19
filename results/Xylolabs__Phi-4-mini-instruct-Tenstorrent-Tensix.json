@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Phi-4-mini-instruct-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:05:22.440849+00:00",
+  "owner": "Xylolabs",
+  "model": "Phi-4-mini-instruct-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "5e530461-d497-4a1c-8393-f0a949ddf556",
+      "revision": "0dc51b86afd0659b48981c315a6e0e2f2b96f861",
+      "magnet": "magnet:?xt=urn:btih:34a0fd3b03480fd500f086c8e9b0ca35c94d626d&xt=urn:btmh:1220443a6622e783632a51cd26fa66264437e2a9f79ca7b654c598a4a205de50142d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-instruct-Tenstorrent-Tensix%2F0dc51b86afd0659b48981c315a6e0e2f2b96f861%2F",
+      "infohash": "34a0fd3b03480fd500f086c8e9b0ca35c94d626d",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T15:22:09.693Z",
+      "infohashV2": "443a6622e783632a51cd26fa66264437e2a9f79ca7b654c598a4a205de50142d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0dc51b86afd0659b48981c315a6e0e2f2b96f861",
+      "infohash": "34a0fd3b03480fd500f086c8e9b0ca35c94d626d",
+      "infohash_v2": "443a6622e783632a51cd26fa66264437e2a9f79ca7b654c598a4a205de50142d",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T15:22:09.693Z",
+      "magnet": "magnet:?xt=urn:btih:34a0fd3b03480fd500f086c8e9b0ca35c94d626d&xt=urn:btmh:1220443a6622e783632a51cd26fa66264437e2a9f79ca7b654c598a4a205de50142d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-instruct-Tenstorrent-Tensix%2F0dc51b86afd0659b48981c315a6e0e2f2b96f861%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:34a0fd3b03480fd500f086c8e9b0ca35c94d626d&xt=urn:btmh:1220443a6622e783632a51cd26fa66264437e2a9f79ca7b654c598a4a205de50142d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-instruct-Tenstorrent-Tensix%2F0dc51b86afd0659b48981c315a6e0e2f2b96f861%2F"
+  ],
+  "torrents": []
+}

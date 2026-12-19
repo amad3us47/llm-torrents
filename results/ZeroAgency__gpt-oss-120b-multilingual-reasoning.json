@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeroAgency/gpt-oss-120b-multilingual-reasoning",
+  "fetched_at": "2026-12-19T09:20:45.260414+00:00",
+  "owner": "ZeroAgency",
+  "model": "gpt-oss-120b-multilingual-reasoning",
+  "swarms": [
+    {
+      "id": "141d259c-aeed-4da9-b766-50bbf870e172",
+      "revision": "f2a598ec5b57885370605224c8463b1ff8abbe92",
+      "magnet": "magnet:?xt=urn:btih:3563e6cac54a88e0aceb504511a0e1f093a53547&xt=urn:btmh:12204f4e59a20992a549af2497f765215fb7d56ac9a7f9907b960f3e3c87caef2c21&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2Fgpt-oss-120b-multilingual-reasoning%2Ff2a598ec5b57885370605224c8463b1ff8abbe92%2F",
+      "infohash": "3563e6cac54a88e0aceb504511a0e1f093a53547",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T16:11:52.832Z",
+      "infohashV2": "4f4e59a20992a549af2497f765215fb7d56ac9a7f9907b960f3e3c87caef2c21",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f2a598ec5b57885370605224c8463b1ff8abbe92",
+      "infohash": "3563e6cac54a88e0aceb504511a0e1f093a53547",
+      "infohash_v2": "4f4e59a20992a549af2497f765215fb7d56ac9a7f9907b960f3e3c87caef2c21",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T16:11:52.832Z",
+      "magnet": "magnet:?xt=urn:btih:3563e6cac54a88e0aceb504511a0e1f093a53547&xt=urn:btmh:12204f4e59a20992a549af2497f765215fb7d56ac9a7f9907b960f3e3c87caef2c21&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2Fgpt-oss-120b-multilingual-reasoning%2Ff2a598ec5b57885370605224c8463b1ff8abbe92%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3563e6cac54a88e0aceb504511a0e1f093a53547&xt=urn:btmh:12204f4e59a20992a549af2497f765215fb7d56ac9a7f9907b960f3e3c87caef2c21&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2Fgpt-oss-120b-multilingual-reasoning%2Ff2a598ec5b57885370605224c8463b1ff8abbe92%2F"
+  ],
+  "torrents": []
+}

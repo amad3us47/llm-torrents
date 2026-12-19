@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanJiangJerry/baseline_bert-base-cased_epoch3_batch4_lr2e-05_w0.01",
+  "fetched_at": "2026-12-19T06:45:17.169871+00:00",
+  "owner": "YanJiangJerry",
+  "model": "baseline_bert-base-cased_epoch3_batch4_lr2e-05_w0.01",
+  "swarms": [
+    {
+      "id": "dc16c1e0-ac98-48b7-a46a-5ee4573267b4",
+      "revision": "90efa4dd15bd13ec56fc3250a70d703de5881218",
+      "magnet": "magnet:?xt=urn:btih:9c86004f7dd8c4504d3dd265a9f0e3a84a79799e&xt=urn:btmh:1220694426f99ccaa6094a9fd708aec96ad573f76b7e2f7332bbdda604051f879dfa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanJiangJerry%2Fbaseline_bert-base-cased_epoch3_batch4_lr2e-05_w0.01%2F90efa4dd15bd13ec56fc3250a70d703de5881218%2F",
+      "infohash": "9c86004f7dd8c4504d3dd265a9f0e3a84a79799e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T18:21:26.622Z",
+      "infohashV2": "694426f99ccaa6094a9fd708aec96ad573f76b7e2f7332bbdda604051f879dfa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "90efa4dd15bd13ec56fc3250a70d703de5881218",
+      "infohash": "9c86004f7dd8c4504d3dd265a9f0e3a84a79799e",
+      "infohash_v2": "694426f99ccaa6094a9fd708aec96ad573f76b7e2f7332bbdda604051f879dfa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T18:21:26.622Z",
+      "magnet": "magnet:?xt=urn:btih:9c86004f7dd8c4504d3dd265a9f0e3a84a79799e&xt=urn:btmh:1220694426f99ccaa6094a9fd708aec96ad573f76b7e2f7332bbdda604051f879dfa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanJiangJerry%2Fbaseline_bert-base-cased_epoch3_batch4_lr2e-05_w0.01%2F90efa4dd15bd13ec56fc3250a70d703de5881218%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9c86004f7dd8c4504d3dd265a9f0e3a84a79799e&xt=urn:btmh:1220694426f99ccaa6094a9fd708aec96ad573f76b7e2f7332bbdda604051f879dfa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanJiangJerry%2Fbaseline_bert-base-cased_epoch3_batch4_lr2e-05_w0.01%2F90efa4dd15bd13ec56fc3250a70d703de5881218%2F"
+  ],
+  "torrents": []
+}

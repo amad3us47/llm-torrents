@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yajat31/anlp-a2-checkpoints",
+  "fetched_at": "2026-12-19T06:25:38.437722+00:00",
+  "owner": "Yajat31",
+  "model": "anlp-a2-checkpoints",
+  "swarms": [
+    {
+      "id": "546c00b2-3d42-4daa-be4c-4ad0dbb9b3f5",
+      "revision": "67535719241f5c4368577ee781275302718a8354",
+      "magnet": "magnet:?xt=urn:btih:3dc4ac7021361944ce4d9365fea0c817dcbae967&xt=urn:btmh:122016dd9ef9f5c48fde22f0657c00d3de955437c93061a21d188f7a3694171d799d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYajat31%2Fanlp-a2-checkpoints%2F67535719241f5c4368577ee781275302718a8354%2F",
+      "infohash": "3dc4ac7021361944ce4d9365fea0c817dcbae967",
+      "license": "mit",
+      "reviewedAt": "2026-11-27T17:11:46.454Z",
+      "infohashV2": "16dd9ef9f5c48fde22f0657c00d3de955437c93061a21d188f7a3694171d799d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "67535719241f5c4368577ee781275302718a8354",
+      "infohash": "3dc4ac7021361944ce4d9365fea0c817dcbae967",
+      "infohash_v2": "16dd9ef9f5c48fde22f0657c00d3de955437c93061a21d188f7a3694171d799d",
+      "license": "mit",
+      "reviewed_at": "2026-11-27T17:11:46.454Z",
+      "magnet": "magnet:?xt=urn:btih:3dc4ac7021361944ce4d9365fea0c817dcbae967&xt=urn:btmh:122016dd9ef9f5c48fde22f0657c00d3de955437c93061a21d188f7a3694171d799d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYajat31%2Fanlp-a2-checkpoints%2F67535719241f5c4368577ee781275302718a8354%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3dc4ac7021361944ce4d9365fea0c817dcbae967&xt=urn:btmh:122016dd9ef9f5c48fde22f0657c00d3de955437c93061a21d188f7a3694171d799d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYajat31%2Fanlp-a2-checkpoints%2F67535719241f5c4368577ee781275302718a8354%2F"
+  ],
+  "torrents": []
+}

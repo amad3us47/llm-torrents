@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelenye/parakeet-tdt-0.6b-v3-cpu-int8",
+  "fetched_at": "2026-12-19T09:09:35.835129+00:00",
+  "owner": "zelenye",
+  "model": "parakeet-tdt-0.6b-v3-cpu-int8",
+  "swarms": [
+    {
+      "id": "277efafa-4bd8-4df8-bc0a-a4cfa62408b0",
+      "revision": "efb57b2a3ff8928bbce25a05ec6c62bb5159fc9e",
+      "magnet": "magnet:?xt=urn:btih:eae1a40b40b0aae5e5f51468d8ae318edd77d810&xt=urn:btmh:1220fae4d30b0d35f28492011b5c27053e33df577fa1d98b6506eea8069340155cc4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelenye%2Fparakeet-tdt-0.6b-v3-cpu-int8%2Fefb57b2a3ff8928bbce25a05ec6c62bb5159fc9e%2F",
+      "infohash": "eae1a40b40b0aae5e5f51468d8ae318edd77d810",
+      "license": "cc-by-4.0",
+      "reviewedAt": "2026-12-17T18:55:13.916Z",
+      "infohashV2": "fae4d30b0d35f28492011b5c27053e33df577fa1d98b6506eea8069340155cc4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "efb57b2a3ff8928bbce25a05ec6c62bb5159fc9e",
+      "infohash": "eae1a40b40b0aae5e5f51468d8ae318edd77d810",
+      "infohash_v2": "fae4d30b0d35f28492011b5c27053e33df577fa1d98b6506eea8069340155cc4",
+      "license": "cc-by-4.0",
+      "reviewed_at": "2026-12-17T18:55:13.916Z",
+      "magnet": "magnet:?xt=urn:btih:eae1a40b40b0aae5e5f51468d8ae318edd77d810&xt=urn:btmh:1220fae4d30b0d35f28492011b5c27053e33df577fa1d98b6506eea8069340155cc4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelenye%2Fparakeet-tdt-0.6b-v3-cpu-int8%2Fefb57b2a3ff8928bbce25a05ec6c62bb5159fc9e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eae1a40b40b0aae5e5f51468d8ae318edd77d810&xt=urn:btmh:1220fae4d30b0d35f28492011b5c27053e33df577fa1d98b6506eea8069340155cc4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelenye%2Fparakeet-tdt-0.6b-v3-cpu-int8%2Fefb57b2a3ff8928bbce25a05ec6c62bb5159fc9e%2F"
+  ],
+  "torrents": []
+}

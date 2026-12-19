@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yapeichang/Qwen2.5-7B-BLEUBERI",
+  "fetched_at": "2026-12-19T06:49:17.383380+00:00",
+  "owner": "yapeichang",
+  "model": "Qwen2.5-7B-BLEUBERI",
+  "swarms": [
+    {
+      "id": "b6a30880-1dfa-4851-9d15-2e3bd2966796",
+      "revision": "d2e91f1b593e7bce13b196fddd69e8c53157bd51",
+      "magnet": "magnet:?xt=urn:btih:1b596cece233a39617070558fce30da18709cd13&xt=urn:btmh:12206f8c5b994fabf349eb427f6b434945c7c93276edf357c36408315abb46c54459&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyapeichang%2FQwen2.5-7B-BLEUBERI%2Fd2e91f1b593e7bce13b196fddd69e8c53157bd51%2F",
+      "infohash": "1b596cece233a39617070558fce30da18709cd13",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T13:09:08.590Z",
+      "infohashV2": "6f8c5b994fabf349eb427f6b434945c7c93276edf357c36408315abb46c54459",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d2e91f1b593e7bce13b196fddd69e8c53157bd51",
+      "infohash": "1b596cece233a39617070558fce30da18709cd13",
+      "infohash_v2": "6f8c5b994fabf349eb427f6b434945c7c93276edf357c36408315abb46c54459",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T13:09:08.590Z",
+      "magnet": "magnet:?xt=urn:btih:1b596cece233a39617070558fce30da18709cd13&xt=urn:btmh:12206f8c5b994fabf349eb427f6b434945c7c93276edf357c36408315abb46c54459&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyapeichang%2FQwen2.5-7B-BLEUBERI%2Fd2e91f1b593e7bce13b196fddd69e8c53157bd51%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1b596cece233a39617070558fce30da18709cd13&xt=urn:btmh:12206f8c5b994fabf349eb427f6b434945c7c93276edf357c36408315abb46c54459&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyapeichang%2FQwen2.5-7B-BLEUBERI%2Fd2e91f1b593e7bce13b196fddd69e8c53157bd51%2F"
+  ],
+  "torrents": []
+}

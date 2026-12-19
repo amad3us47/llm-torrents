@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YIMMYCRUZ/distilroberta-base-mrpc-glue",
+  "fetched_at": "2026-12-19T07:18:10.511860+00:00",
+  "owner": "YIMMYCRUZ",
+  "model": "distilroberta-base-mrpc-glue",
+  "swarms": [
+    {
+      "id": "492f9ed1-25ba-4fa7-b94c-29ab25901e34",
+      "revision": "253a42cdf7e2ebb792404cbec1aa4e6ead3edd3d",
+      "magnet": "magnet:?xt=urn:btih:679711ca4b26e8249240b904d85186cae68f15e0&xt=urn:btmh:122066256f18c10570013501d556f90e118d8e66872d7b19e33e8b42f5c628263929&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYIMMYCRUZ%2Fdistilroberta-base-mrpc-glue%2F253a42cdf7e2ebb792404cbec1aa4e6ead3edd3d%2F",
+      "infohash": "679711ca4b26e8249240b904d85186cae68f15e0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T22:48:07.375Z",
+      "infohashV2": "66256f18c10570013501d556f90e118d8e66872d7b19e33e8b42f5c628263929",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "253a42cdf7e2ebb792404cbec1aa4e6ead3edd3d",
+      "infohash": "679711ca4b26e8249240b904d85186cae68f15e0",
+      "infohash_v2": "66256f18c10570013501d556f90e118d8e66872d7b19e33e8b42f5c628263929",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T22:48:07.375Z",
+      "magnet": "magnet:?xt=urn:btih:679711ca4b26e8249240b904d85186cae68f15e0&xt=urn:btmh:122066256f18c10570013501d556f90e118d8e66872d7b19e33e8b42f5c628263929&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYIMMYCRUZ%2Fdistilroberta-base-mrpc-glue%2F253a42cdf7e2ebb792404cbec1aa4e6ead3edd3d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:679711ca4b26e8249240b904d85186cae68f15e0&xt=urn:btmh:122066256f18c10570013501d556f90e118d8e66872d7b19e33e8b42f5c628263929&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYIMMYCRUZ%2Fdistilroberta-base-mrpc-glue%2F253a42cdf7e2ebb792404cbec1aa4e6ead3edd3d%2F"
+  ],
+  "torrents": []
+}

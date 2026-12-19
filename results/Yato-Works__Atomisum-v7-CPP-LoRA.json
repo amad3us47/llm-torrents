@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yato-Works/Atomisum-v7-CPP-LoRA",
+  "fetched_at": "2026-12-19T06:56:13.118549+00:00",
+  "owner": "Yato-Works",
+  "model": "Atomisum-v7-CPP-LoRA",
+  "swarms": [
+    {
+      "id": "27f6d8aa-cca1-4b4b-8a41-d42c618a35db",
+      "revision": "981d6a5efe55e934247bbd96ca5ffc009edc71ca",
+      "magnet": "magnet:?xt=urn:btih:6bcfa59f98cb00ad6c501a94d4a4e9a9b76c59a7&xt=urn:btmh:12209953aa570286d44bf96aacb2639274100ebf561bc2b4b4cf82f314588da22e83&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYato-Works%2FAtomisum-v7-CPP-LoRA%2F981d6a5efe55e934247bbd96ca5ffc009edc71ca%2F",
+      "infohash": "6bcfa59f98cb00ad6c501a94d4a4e9a9b76c59a7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T05:54:04.764Z",
+      "infohashV2": "9953aa570286d44bf96aacb2639274100ebf561bc2b4b4cf82f314588da22e83",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "981d6a5efe55e934247bbd96ca5ffc009edc71ca",
+      "infohash": "6bcfa59f98cb00ad6c501a94d4a4e9a9b76c59a7",
+      "infohash_v2": "9953aa570286d44bf96aacb2639274100ebf561bc2b4b4cf82f314588da22e83",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T05:54:04.764Z",
+      "magnet": "magnet:?xt=urn:btih:6bcfa59f98cb00ad6c501a94d4a4e9a9b76c59a7&xt=urn:btmh:12209953aa570286d44bf96aacb2639274100ebf561bc2b4b4cf82f314588da22e83&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYato-Works%2FAtomisum-v7-CPP-LoRA%2F981d6a5efe55e934247bbd96ca5ffc009edc71ca%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6bcfa59f98cb00ad6c501a94d4a4e9a9b76c59a7&xt=urn:btmh:12209953aa570286d44bf96aacb2639274100ebf561bc2b4b4cf82f314588da22e83&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYato-Works%2FAtomisum-v7-CPP-LoRA%2F981d6a5efe55e934247bbd96ca5ffc009edc71ca%2F"
+  ],
+  "torrents": []
+}

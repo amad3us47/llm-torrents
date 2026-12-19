@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zbibaka/qwen3-4b-calibrated",
+  "fetched_at": "2026-12-19T09:01:04.872144+00:00",
+  "owner": "zbibaka",
+  "model": "qwen3-4b-calibrated",
+  "swarms": [
+    {
+      "id": "11c915d6-7ff5-499f-ad53-b050cc4e5bac",
+      "revision": "f4cd76752d33ce7a43589e400d247e668138d79b",
+      "magnet": "magnet:?xt=urn:btih:d3439622e6b8869e2a6c613300b4763744b3d932&xt=urn:btmh:1220db757aa26b35179ab4602c00c64512fa7a3bc3ad7607a93b2b26800f87bb263a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbibaka%2Fqwen3-4b-calibrated%2Ff4cd76752d33ce7a43589e400d247e668138d79b%2F",
+      "infohash": "d3439622e6b8869e2a6c613300b4763744b3d932",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T04:33:56.459Z",
+      "infohashV2": "db757aa26b35179ab4602c00c64512fa7a3bc3ad7607a93b2b26800f87bb263a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f4cd76752d33ce7a43589e400d247e668138d79b",
+      "infohash": "d3439622e6b8869e2a6c613300b4763744b3d932",
+      "infohash_v2": "db757aa26b35179ab4602c00c64512fa7a3bc3ad7607a93b2b26800f87bb263a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T04:33:56.459Z",
+      "magnet": "magnet:?xt=urn:btih:d3439622e6b8869e2a6c613300b4763744b3d932&xt=urn:btmh:1220db757aa26b35179ab4602c00c64512fa7a3bc3ad7607a93b2b26800f87bb263a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbibaka%2Fqwen3-4b-calibrated%2Ff4cd76752d33ce7a43589e400d247e668138d79b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d3439622e6b8869e2a6c613300b4763744b3d932&xt=urn:btmh:1220db757aa26b35179ab4602c00c64512fa7a3bc3ad7607a93b2b26800f87bb263a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbibaka%2Fqwen3-4b-calibrated%2Ff4cd76752d33ce7a43589e400d247e668138d79b%2F"
+  ],
+  "torrents": []
+}

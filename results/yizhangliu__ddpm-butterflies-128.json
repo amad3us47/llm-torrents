@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yizhangliu/ddpm-butterflies-128",
+  "fetched_at": "2026-12-19T07:24:24.497189+00:00",
+  "owner": "yizhangliu",
+  "model": "ddpm-butterflies-128",
+  "swarms": [
+    {
+      "id": "053395d4-90d5-4a48-8b32-ad9145613cd3",
+      "revision": "92be90d77c2baf4a46c27b8c2693a6d486a5d049",
+      "magnet": "magnet:?xt=urn:btih:ff00b70ae6c7ea46a1d8f117c1b25535ce710aa4&xt=urn:btmh:12201ae72cfa1e4ab8bedeaa4b967f65152bea44e76e6617bd901dee46efcc3f134f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyizhangliu%2Fddpm-butterflies-128%2F92be90d77c2baf4a46c27b8c2693a6d486a5d049%2F",
+      "infohash": "ff00b70ae6c7ea46a1d8f117c1b25535ce710aa4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T02:14:15.125Z",
+      "infohashV2": "1ae72cfa1e4ab8bedeaa4b967f65152bea44e76e6617bd901dee46efcc3f134f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "92be90d77c2baf4a46c27b8c2693a6d486a5d049",
+      "infohash": "ff00b70ae6c7ea46a1d8f117c1b25535ce710aa4",
+      "infohash_v2": "1ae72cfa1e4ab8bedeaa4b967f65152bea44e76e6617bd901dee46efcc3f134f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T02:14:15.125Z",
+      "magnet": "magnet:?xt=urn:btih:ff00b70ae6c7ea46a1d8f117c1b25535ce710aa4&xt=urn:btmh:12201ae72cfa1e4ab8bedeaa4b967f65152bea44e76e6617bd901dee46efcc3f134f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyizhangliu%2Fddpm-butterflies-128%2F92be90d77c2baf4a46c27b8c2693a6d486a5d049%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ff00b70ae6c7ea46a1d8f117c1b25535ce710aa4&xt=urn:btmh:12201ae72cfa1e4ab8bedeaa4b967f65152bea44e76e6617bd901dee46efcc3f134f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyizhangliu%2Fddpm-butterflies-128%2F92be90d77c2baf4a46c27b8c2693a6d486a5d049%2F"
+  ],
+  "torrents": []
+}

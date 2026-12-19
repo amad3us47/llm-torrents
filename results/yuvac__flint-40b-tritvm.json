@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuvac/flint-40b-tritvm",
+  "fetched_at": "2026-12-19T08:41:09.668543+00:00",
+  "owner": "yuvac",
+  "model": "flint-40b-tritvm",
+  "swarms": [
+    {
+      "id": "fd7f49ab-6c81-406c-87d7-38490291a022",
+      "revision": "5f9609f5e620acc70d097d5bfba13ea6824d9119",
+      "magnet": "magnet:?xt=urn:btih:159024e4faf80d868eb2e6c8a99ee7b9fd9920a0&xt=urn:btmh:12205e2e594dc0ae3483dd5987ab2392710ff7cc7b1809b17e07cbcd3f1f77332217&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuvac%2Fflint-40b-tritvm%2F5f9609f5e620acc70d097d5bfba13ea6824d9119%2F",
+      "infohash": "159024e4faf80d868eb2e6c8a99ee7b9fd9920a0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T05:22:11.510Z",
+      "infohashV2": "5e2e594dc0ae3483dd5987ab2392710ff7cc7b1809b17e07cbcd3f1f77332217",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5f9609f5e620acc70d097d5bfba13ea6824d9119",
+      "infohash": "159024e4faf80d868eb2e6c8a99ee7b9fd9920a0",
+      "infohash_v2": "5e2e594dc0ae3483dd5987ab2392710ff7cc7b1809b17e07cbcd3f1f77332217",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T05:22:11.510Z",
+      "magnet": "magnet:?xt=urn:btih:159024e4faf80d868eb2e6c8a99ee7b9fd9920a0&xt=urn:btmh:12205e2e594dc0ae3483dd5987ab2392710ff7cc7b1809b17e07cbcd3f1f77332217&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuvac%2Fflint-40b-tritvm%2F5f9609f5e620acc70d097d5bfba13ea6824d9119%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:159024e4faf80d868eb2e6c8a99ee7b9fd9920a0&xt=urn:btmh:12205e2e594dc0ae3483dd5987ab2392710ff7cc7b1809b17e07cbcd3f1f77332217&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuvac%2Fflint-40b-tritvm%2F5f9609f5e620acc70d097d5bfba13ea6824d9119%2F"
+  ],
+  "torrents": []
+}

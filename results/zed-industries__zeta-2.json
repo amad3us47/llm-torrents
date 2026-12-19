@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zed-industries/zeta-2",
+  "fetched_at": "2026-12-19T09:07:15.286821+00:00",
+  "owner": "zed-industries",
+  "model": "zeta-2",
+  "swarms": [
+    {
+      "id": "c7a69179-4a31-4ccd-bab5-118c137e9899",
+      "revision": "1529be60e35a55682cb6029e3840b53d9a57e6d0",
+      "magnet": "magnet:?xt=urn:btih:dd5a2e04169111b79d9166e715f97b9c25ad6f0c&xt=urn:btmh:12205d56e36f1ad0b8d98c6bf59c8bb19c1ec8a23813b4ef7101d36608602085a229&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed-industries%2Fzeta-2%2F1529be60e35a55682cb6029e3840b53d9a57e6d0%2F",
+      "infohash": "dd5a2e04169111b79d9166e715f97b9c25ad6f0c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T13:38:07.137Z",
+      "infohashV2": "5d56e36f1ad0b8d98c6bf59c8bb19c1ec8a23813b4ef7101d36608602085a229",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1529be60e35a55682cb6029e3840b53d9a57e6d0",
+      "infohash": "dd5a2e04169111b79d9166e715f97b9c25ad6f0c",
+      "infohash_v2": "5d56e36f1ad0b8d98c6bf59c8bb19c1ec8a23813b4ef7101d36608602085a229",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T13:38:07.137Z",
+      "magnet": "magnet:?xt=urn:btih:dd5a2e04169111b79d9166e715f97b9c25ad6f0c&xt=urn:btmh:12205d56e36f1ad0b8d98c6bf59c8bb19c1ec8a23813b4ef7101d36608602085a229&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed-industries%2Fzeta-2%2F1529be60e35a55682cb6029e3840b53d9a57e6d0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dd5a2e04169111b79d9166e715f97b9c25ad6f0c&xt=urn:btmh:12205d56e36f1ad0b8d98c6bf59c8bb19c1ec8a23813b4ef7101d36608602085a229&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed-industries%2Fzeta-2%2F1529be60e35a55682cb6029e3840b53d9a57e6d0%2F"
+  ],
+  "torrents": []
+}

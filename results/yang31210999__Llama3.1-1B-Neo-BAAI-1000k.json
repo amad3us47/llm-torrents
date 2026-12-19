@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yang31210999/Llama3.1-1B-Neo-BAAI-1000k",
+  "fetched_at": "2026-12-19T06:43:03.303081+00:00",
+  "owner": "yang31210999",
+  "model": "Llama3.1-1B-Neo-BAAI-1000k",
+  "swarms": [
+    {
+      "id": "895c95a8-9f96-4b6f-bad9-22f8aa019ab1",
+      "revision": "be281914af2a56d8cacaf168ab93957b701671f3",
+      "magnet": "magnet:?xt=urn:btih:1b4bc24ba037223b4dc54df2a91985b5bbe0ac6c&xt=urn:btmh:1220d3db840766cbc1c7656f31591d462cba1cd195644c451893cf55963c3e78b6a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyang31210999%2FLlama3.1-1B-Neo-BAAI-1000k%2Fbe281914af2a56d8cacaf168ab93957b701671f3%2F",
+      "infohash": "1b4bc24ba037223b4dc54df2a91985b5bbe0ac6c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T01:58:50.315Z",
+      "infohashV2": "d3db840766cbc1c7656f31591d462cba1cd195644c451893cf55963c3e78b6a5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "be281914af2a56d8cacaf168ab93957b701671f3",
+      "infohash": "1b4bc24ba037223b4dc54df2a91985b5bbe0ac6c",
+      "infohash_v2": "d3db840766cbc1c7656f31591d462cba1cd195644c451893cf55963c3e78b6a5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T01:58:50.315Z",
+      "magnet": "magnet:?xt=urn:btih:1b4bc24ba037223b4dc54df2a91985b5bbe0ac6c&xt=urn:btmh:1220d3db840766cbc1c7656f31591d462cba1cd195644c451893cf55963c3e78b6a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyang31210999%2FLlama3.1-1B-Neo-BAAI-1000k%2Fbe281914af2a56d8cacaf168ab93957b701671f3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1b4bc24ba037223b4dc54df2a91985b5bbe0ac6c&xt=urn:btmh:1220d3db840766cbc1c7656f31591d462cba1cd195644c451893cf55963c3e78b6a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyang31210999%2FLlama3.1-1B-Neo-BAAI-1000k%2Fbe281914af2a56d8cacaf168ab93957b701671f3%2F"
+  ],
+  "torrents": []
+}

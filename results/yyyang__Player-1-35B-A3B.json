@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yyyang/Player-1-35B-A3B",
+  "fetched_at": "2026-12-19T08:47:41.038684+00:00",
+  "owner": "yyyang",
+  "model": "Player-1-35B-A3B",
+  "swarms": [
+    {
+      "id": "1001f8b4-8812-4a2b-a910-35a2d37d9937",
+      "revision": "9f2efb47ae9ed5493adb85983b49766c44556aef",
+      "magnet": "magnet:?xt=urn:btih:972a3b7f387d7ed6403d8ee813b7a8ecf0e79bc2&xt=urn:btmh:1220245f697f3b45d258e8b11b945e63c47f058a736d13d207409213835b216e257a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyyyang%2FPlayer-1-35B-A3B%2F9f2efb47ae9ed5493adb85983b49766c44556aef%2F",
+      "infohash": "972a3b7f387d7ed6403d8ee813b7a8ecf0e79bc2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T21:49:42.357Z",
+      "infohashV2": "245f697f3b45d258e8b11b945e63c47f058a736d13d207409213835b216e257a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9f2efb47ae9ed5493adb85983b49766c44556aef",
+      "infohash": "972a3b7f387d7ed6403d8ee813b7a8ecf0e79bc2",
+      "infohash_v2": "245f697f3b45d258e8b11b945e63c47f058a736d13d207409213835b216e257a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T21:49:42.357Z",
+      "magnet": "magnet:?xt=urn:btih:972a3b7f387d7ed6403d8ee813b7a8ecf0e79bc2&xt=urn:btmh:1220245f697f3b45d258e8b11b945e63c47f058a736d13d207409213835b216e257a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyyyang%2FPlayer-1-35B-A3B%2F9f2efb47ae9ed5493adb85983b49766c44556aef%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:972a3b7f387d7ed6403d8ee813b7a8ecf0e79bc2&xt=urn:btmh:1220245f697f3b45d258e8b11b945e63c47f058a736d13d207409213835b216e257a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyyyang%2FPlayer-1-35B-A3B%2F9f2efb47ae9ed5493adb85983b49766c44556aef%2F"
+  ],
+  "torrents": []
+}

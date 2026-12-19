@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/qwen-reasoning",
+  "fetched_at": "2026-12-19T06:54:17.945516+00:00",
+  "owner": "yasserrmd",
+  "model": "qwen-reasoning",
+  "swarms": [
+    {
+      "id": "bffe2014-cf8d-4411-953d-cc335f4865ad",
+      "revision": "82b6b8ef25d6458353e6a9f82afdd720e5fb2884",
+      "magnet": "magnet:?xt=urn:btih:ab09ff09acb657dd5cb9285ec40144ae08f61755&xt=urn:btmh:1220b9ae34ee119661fbb116dea9f194f72ff38f78dd15ce95bb7ab5ba4cf27e237b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fqwen-reasoning%2F82b6b8ef25d6458353e6a9f82afdd720e5fb2884%2F",
+      "infohash": "ab09ff09acb657dd5cb9285ec40144ae08f61755",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:42:18.361Z",
+      "infohashV2": "b9ae34ee119661fbb116dea9f194f72ff38f78dd15ce95bb7ab5ba4cf27e237b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "82b6b8ef25d6458353e6a9f82afdd720e5fb2884",
+      "infohash": "ab09ff09acb657dd5cb9285ec40144ae08f61755",
+      "infohash_v2": "b9ae34ee119661fbb116dea9f194f72ff38f78dd15ce95bb7ab5ba4cf27e237b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:42:18.361Z",
+      "magnet": "magnet:?xt=urn:btih:ab09ff09acb657dd5cb9285ec40144ae08f61755&xt=urn:btmh:1220b9ae34ee119661fbb116dea9f194f72ff38f78dd15ce95bb7ab5ba4cf27e237b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fqwen-reasoning%2F82b6b8ef25d6458353e6a9f82afdd720e5fb2884%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ab09ff09acb657dd5cb9285ec40144ae08f61755&xt=urn:btmh:1220b9ae34ee119661fbb116dea9f194f72ff38f78dd15ce95bb7ab5ba4cf27e237b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fqwen-reasoning%2F82b6b8ef25d6458353e6a9f82afdd720e5fb2884%2F"
+  ],
+  "torrents": []
+}

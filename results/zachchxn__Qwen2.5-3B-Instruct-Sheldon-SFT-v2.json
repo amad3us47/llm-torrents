@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zachchxn/Qwen2.5-3B-Instruct-Sheldon-SFT-v2",
+  "fetched_at": "2026-12-19T08:50:27.758033+00:00",
+  "owner": "zachchxn",
+  "model": "Qwen2.5-3B-Instruct-Sheldon-SFT-v2",
+  "swarms": [
+    {
+      "id": "0191d07e-1315-49cc-88c8-e2438992f8a3",
+      "revision": "edc22a9dd7992e93e1436fba518c76040c6b8a96",
+      "magnet": "magnet:?xt=urn:btih:cf0914982e4738ab4655f6906035c55f9543a85d&xt=urn:btmh:122033456425fc819fe8d6e4dbbfb0e777c28136da89007e69cf9ea18264670ab66d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachchxn%2FQwen2.5-3B-Instruct-Sheldon-SFT-v2%2Fedc22a9dd7992e93e1436fba518c76040c6b8a96%2F",
+      "infohash": "cf0914982e4738ab4655f6906035c55f9543a85d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T16:56:52.961Z",
+      "infohashV2": "33456425fc819fe8d6e4dbbfb0e777c28136da89007e69cf9ea18264670ab66d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "edc22a9dd7992e93e1436fba518c76040c6b8a96",
+      "infohash": "cf0914982e4738ab4655f6906035c55f9543a85d",
+      "infohash_v2": "33456425fc819fe8d6e4dbbfb0e777c28136da89007e69cf9ea18264670ab66d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T16:56:52.961Z",
+      "magnet": "magnet:?xt=urn:btih:cf0914982e4738ab4655f6906035c55f9543a85d&xt=urn:btmh:122033456425fc819fe8d6e4dbbfb0e777c28136da89007e69cf9ea18264670ab66d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachchxn%2FQwen2.5-3B-Instruct-Sheldon-SFT-v2%2Fedc22a9dd7992e93e1436fba518c76040c6b8a96%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cf0914982e4738ab4655f6906035c55f9543a85d&xt=urn:btmh:122033456425fc819fe8d6e4dbbfb0e777c28136da89007e69cf9ea18264670ab66d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachchxn%2FQwen2.5-3B-Instruct-Sheldon-SFT-v2%2Fedc22a9dd7992e93e1436fba518c76040c6b8a96%2F"
+  ],
+  "torrents": []
+}

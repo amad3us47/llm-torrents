@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yonigo/deberta-v3-base-pii-en",
+  "fetched_at": "2026-12-19T07:40:58.412612+00:00",
+  "owner": "yonigo",
+  "model": "deberta-v3-base-pii-en",
+  "swarms": [
+    {
+      "id": "183140ff-366e-4ee4-b217-c16f1632e732",
+      "revision": "92cbe2dfda677700bd7afb53ef0c1cab492f93ed",
+      "magnet": "magnet:?xt=urn:btih:c05abcc1768803e82fea1771a1540d29cb01ee3e&xt=urn:btmh:122040fb4ac2a8378a45e34ef3fb0671c45015bcb2033638b7e31c211b00c06f91f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonigo%2Fdeberta-v3-base-pii-en%2F92cbe2dfda677700bd7afb53ef0c1cab492f93ed%2F",
+      "infohash": "c05abcc1768803e82fea1771a1540d29cb01ee3e",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:10:23.074Z",
+      "infohashV2": "40fb4ac2a8378a45e34ef3fb0671c45015bcb2033638b7e31c211b00c06f91f8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "92cbe2dfda677700bd7afb53ef0c1cab492f93ed",
+      "infohash": "c05abcc1768803e82fea1771a1540d29cb01ee3e",
+      "infohash_v2": "40fb4ac2a8378a45e34ef3fb0671c45015bcb2033638b7e31c211b00c06f91f8",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:10:23.074Z",
+      "magnet": "magnet:?xt=urn:btih:c05abcc1768803e82fea1771a1540d29cb01ee3e&xt=urn:btmh:122040fb4ac2a8378a45e34ef3fb0671c45015bcb2033638b7e31c211b00c06f91f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonigo%2Fdeberta-v3-base-pii-en%2F92cbe2dfda677700bd7afb53ef0c1cab492f93ed%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c05abcc1768803e82fea1771a1540d29cb01ee3e&xt=urn:btmh:122040fb4ac2a8378a45e34ef3fb0671c45015bcb2033638b7e31c211b00c06f91f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonigo%2Fdeberta-v3-base-pii-en%2F92cbe2dfda677700bd7afb53ef0c1cab492f93ed%2F"
+  ],
+  "torrents": []
+}

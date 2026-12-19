@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuxinlu1/gemma-4-12B-it-Claude-4.6-4.8-Opus-GGUF",
+  "fetched_at": "2026-12-19T08:44:07.417026+00:00",
+  "owner": "yuxinlu1",
+  "model": "gemma-4-12B-it-Claude-4.6-4.8-Opus-GGUF",
+  "swarms": [
+    {
+      "id": "6a33efe6-af82-4d45-8680-e25719dcc0ac",
+      "revision": "7b2d6af206bc286597395b53bad0b4560da75cf1",
+      "magnet": "magnet:?xt=urn:btih:d30ec08ed710ffb7d2c4fd0e2349a7f4e78c1527&xt=urn:btmh:122064c75af3b1406e9f9ab1fffb27606da4f5618bc850e9e8a36e81a27b9ae101f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fgemma-4-12B-it-Claude-4.6-4.8-Opus-GGUF%2F7b2d6af206bc286597395b53bad0b4560da75cf1%2F",
+      "infohash": "d30ec08ed710ffb7d2c4fd0e2349a7f4e78c1527",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T05:42:38.094Z",
+      "infohashV2": "64c75af3b1406e9f9ab1fffb27606da4f5618bc850e9e8a36e81a27b9ae101f6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7b2d6af206bc286597395b53bad0b4560da75cf1",
+      "infohash": "d30ec08ed710ffb7d2c4fd0e2349a7f4e78c1527",
+      "infohash_v2": "64c75af3b1406e9f9ab1fffb27606da4f5618bc850e9e8a36e81a27b9ae101f6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T05:42:38.094Z",
+      "magnet": "magnet:?xt=urn:btih:d30ec08ed710ffb7d2c4fd0e2349a7f4e78c1527&xt=urn:btmh:122064c75af3b1406e9f9ab1fffb27606da4f5618bc850e9e8a36e81a27b9ae101f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fgemma-4-12B-it-Claude-4.6-4.8-Opus-GGUF%2F7b2d6af206bc286597395b53bad0b4560da75cf1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d30ec08ed710ffb7d2c4fd0e2349a7f4e78c1527&xt=urn:btmh:122064c75af3b1406e9f9ab1fffb27606da4f5618bc850e9e8a36e81a27b9ae101f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fgemma-4-12B-it-Claude-4.6-4.8-Opus-GGUF%2F7b2d6af206bc286597395b53bad0b4560da75cf1%2F"
+  ],
+  "torrents": []
+}

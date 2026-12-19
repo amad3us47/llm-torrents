@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeojeonghun/slopnote-cohere-transcribe-2-nano-sherpa-onnx-int8",
+  "fetched_at": "2026-12-19T07:06:56.858020+00:00",
+  "owner": "yeojeonghun",
+  "model": "slopnote-cohere-transcribe-2-nano-sherpa-onnx-int8",
+  "swarms": [
+    {
+      "id": "5355b561-48db-4a71-a466-ddcca9da02c6",
+      "revision": "526805a3c7ff57c0d598069576f1e0aad641a3e2",
+      "magnet": "magnet:?xt=urn:btih:08adfa016800c4a58c59901710611b384977000b&xt=urn:btmh:1220d4825b98718c10858fe019509154e2c895861d55b389e689194df9bd35cade2a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeojeonghun%2Fslopnote-cohere-transcribe-2-nano-sherpa-onnx-int8%2F526805a3c7ff57c0d598069576f1e0aad641a3e2%2F",
+      "infohash": "08adfa016800c4a58c59901710611b384977000b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:13:52.553Z",
+      "infohashV2": "d4825b98718c10858fe019509154e2c895861d55b389e689194df9bd35cade2a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "526805a3c7ff57c0d598069576f1e0aad641a3e2",
+      "infohash": "08adfa016800c4a58c59901710611b384977000b",
+      "infohash_v2": "d4825b98718c10858fe019509154e2c895861d55b389e689194df9bd35cade2a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:13:52.553Z",
+      "magnet": "magnet:?xt=urn:btih:08adfa016800c4a58c59901710611b384977000b&xt=urn:btmh:1220d4825b98718c10858fe019509154e2c895861d55b389e689194df9bd35cade2a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeojeonghun%2Fslopnote-cohere-transcribe-2-nano-sherpa-onnx-int8%2F526805a3c7ff57c0d598069576f1e0aad641a3e2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:08adfa016800c4a58c59901710611b384977000b&xt=urn:btmh:1220d4825b98718c10858fe019509154e2c895861d55b389e689194df9bd35cade2a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeojeonghun%2Fslopnote-cohere-transcribe-2-nano-sherpa-onnx-int8%2F526805a3c7ff57c0d598069576f1e0aad641a3e2%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ynaru1203/gemma-4-26b-a4b-it-heretic-GGUF",
+  "fetched_at": "2026-12-19T07:33:30.422282+00:00",
+  "owner": "ynaru1203",
+  "model": "gemma-4-26b-a4b-it-heretic-GGUF",
+  "swarms": [
+    {
+      "id": "dfec5a6e-ff4e-4c01-bd05-a954844667e4",
+      "revision": "8cd50999da4d68a76935007734a4a9db8750e0ed",
+      "magnet": "magnet:?xt=urn:btih:663190f68bf82debcff0ee623b74b699b5989da4&xt=urn:btmh:1220d84a162bbd5d847a1a5ff03ac1e4464e315c70b26e25933fe2ae22e73a829c9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynaru1203%2Fgemma-4-26b-a4b-it-heretic-GGUF%2F8cd50999da4d68a76935007734a4a9db8750e0ed%2F",
+      "infohash": "663190f68bf82debcff0ee623b74b699b5989da4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-04T06:07:39.305Z",
+      "infohashV2": "d84a162bbd5d847a1a5ff03ac1e4464e315c70b26e25933fe2ae22e73a829c9c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8cd50999da4d68a76935007734a4a9db8750e0ed",
+      "infohash": "663190f68bf82debcff0ee623b74b699b5989da4",
+      "infohash_v2": "d84a162bbd5d847a1a5ff03ac1e4464e315c70b26e25933fe2ae22e73a829c9c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-04T06:07:39.305Z",
+      "magnet": "magnet:?xt=urn:btih:663190f68bf82debcff0ee623b74b699b5989da4&xt=urn:btmh:1220d84a162bbd5d847a1a5ff03ac1e4464e315c70b26e25933fe2ae22e73a829c9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynaru1203%2Fgemma-4-26b-a4b-it-heretic-GGUF%2F8cd50999da4d68a76935007734a4a9db8750e0ed%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:663190f68bf82debcff0ee623b74b699b5989da4&xt=urn:btmh:1220d84a162bbd5d847a1a5ff03ac1e4464e315c70b26e25933fe2ae22e73a829c9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynaru1203%2Fgemma-4-26b-a4b-it-heretic-GGUF%2F8cd50999da4d68a76935007734a4a9db8750e0ed%2F"
+  ],
+  "torrents": []
+}

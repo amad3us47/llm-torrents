@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zackyalgiffari/indobert-base-p1-finetuned-smsa",
+  "fetched_at": "2026-12-19T08:51:02.457264+00:00",
+  "owner": "zackyalgiffari",
+  "model": "indobert-base-p1-finetuned-smsa",
+  "swarms": [
+    {
+      "id": "56d49a7e-d4e4-4046-92e5-4d36b766daa7",
+      "revision": "ace9c80d2bb3786fcfd79a4768fd0ee0d3f69820",
+      "magnet": "magnet:?xt=urn:btih:aed4dee1151457325ca612e88ef254fd5fae49de&xt=urn:btmh:1220d476a2fb9018c91131c3fa94ef3ba18901a3e4eb7a8ae1e2d8f6410fbfe04751&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzackyalgiffari%2Findobert-base-p1-finetuned-smsa%2Face9c80d2bb3786fcfd79a4768fd0ee0d3f69820%2F",
+      "infohash": "aed4dee1151457325ca612e88ef254fd5fae49de",
+      "license": "mit",
+      "reviewedAt": "2026-11-29T04:19:32.410Z",
+      "infohashV2": "d476a2fb9018c91131c3fa94ef3ba18901a3e4eb7a8ae1e2d8f6410fbfe04751",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ace9c80d2bb3786fcfd79a4768fd0ee0d3f69820",
+      "infohash": "aed4dee1151457325ca612e88ef254fd5fae49de",
+      "infohash_v2": "d476a2fb9018c91131c3fa94ef3ba18901a3e4eb7a8ae1e2d8f6410fbfe04751",
+      "license": "mit",
+      "reviewed_at": "2026-11-29T04:19:32.410Z",
+      "magnet": "magnet:?xt=urn:btih:aed4dee1151457325ca612e88ef254fd5fae49de&xt=urn:btmh:1220d476a2fb9018c91131c3fa94ef3ba18901a3e4eb7a8ae1e2d8f6410fbfe04751&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzackyalgiffari%2Findobert-base-p1-finetuned-smsa%2Face9c80d2bb3786fcfd79a4768fd0ee0d3f69820%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aed4dee1151457325ca612e88ef254fd5fae49de&xt=urn:btmh:1220d476a2fb9018c91131c3fa94ef3ba18901a3e4eb7a8ae1e2d8f6410fbfe04751&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzackyalgiffari%2Findobert-base-p1-finetuned-smsa%2Face9c80d2bb3786fcfd79a4768fd0ee0d3f69820%2F"
+  ],
+  "torrents": []
+}

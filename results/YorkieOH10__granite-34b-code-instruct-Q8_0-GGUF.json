@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YorkieOH10/granite-34b-code-instruct-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T07:43:51.754026+00:00",
+  "owner": "YorkieOH10",
+  "model": "granite-34b-code-instruct-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "0e62dae6-4074-48da-91de-c571b185b095",
+      "revision": "8251e70f5d7a41d003864131b556a699c02b9f57",
+      "magnet": "magnet:?xt=urn:btih:db2623c56cd2175822147186bbba51d79d62ef0e&xt=urn:btmh:122084889b1d79ea156ec962064efbf8dec96653722f9bccb98a8e1997595d3b13e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2Fgranite-34b-code-instruct-Q8_0-GGUF%2F8251e70f5d7a41d003864131b556a699c02b9f57%2F",
+      "infohash": "db2623c56cd2175822147186bbba51d79d62ef0e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T07:03:52.700Z",
+      "infohashV2": "84889b1d79ea156ec962064efbf8dec96653722f9bccb98a8e1997595d3b13e2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8251e70f5d7a41d003864131b556a699c02b9f57",
+      "infohash": "db2623c56cd2175822147186bbba51d79d62ef0e",
+      "infohash_v2": "84889b1d79ea156ec962064efbf8dec96653722f9bccb98a8e1997595d3b13e2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T07:03:52.700Z",
+      "magnet": "magnet:?xt=urn:btih:db2623c56cd2175822147186bbba51d79d62ef0e&xt=urn:btmh:122084889b1d79ea156ec962064efbf8dec96653722f9bccb98a8e1997595d3b13e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2Fgranite-34b-code-instruct-Q8_0-GGUF%2F8251e70f5d7a41d003864131b556a699c02b9f57%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:db2623c56cd2175822147186bbba51d79d62ef0e&xt=urn:btmh:122084889b1d79ea156ec962064efbf8dec96653722f9bccb98a8e1997595d3b13e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2Fgranite-34b-code-instruct-Q8_0-GGUF%2F8251e70f5d7a41d003864131b556a699c02b9f57%2F"
+  ],
+  "torrents": []
+}

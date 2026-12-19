@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaneas/translator_EN_IT",
+  "fetched_at": "2026-12-19T08:57:51.345314+00:00",
+  "owner": "zaneas",
+  "model": "translator_EN_IT",
+  "swarms": [
+    {
+      "id": "ac1bc9f0-5c11-4609-92e3-7a801f9c76b8",
+      "revision": "e6a5320352496f00f907964d6d38340656d3a3df",
+      "magnet": "magnet:?xt=urn:btih:b3db21567c1f306545b754f3860cff7c8c69a610&xt=urn:btmh:1220fe4174d54b301f4366e76223aabf58d18f03994f28a8a1dbf6a19765447e4dbb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaneas%2Ftranslator_EN_IT%2Fe6a5320352496f00f907964d6d38340656d3a3df%2F",
+      "infohash": "b3db21567c1f306545b754f3860cff7c8c69a610",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:36:00.993Z",
+      "infohashV2": "fe4174d54b301f4366e76223aabf58d18f03994f28a8a1dbf6a19765447e4dbb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e6a5320352496f00f907964d6d38340656d3a3df",
+      "infohash": "b3db21567c1f306545b754f3860cff7c8c69a610",
+      "infohash_v2": "fe4174d54b301f4366e76223aabf58d18f03994f28a8a1dbf6a19765447e4dbb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:36:00.993Z",
+      "magnet": "magnet:?xt=urn:btih:b3db21567c1f306545b754f3860cff7c8c69a610&xt=urn:btmh:1220fe4174d54b301f4366e76223aabf58d18f03994f28a8a1dbf6a19765447e4dbb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaneas%2Ftranslator_EN_IT%2Fe6a5320352496f00f907964d6d38340656d3a3df%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b3db21567c1f306545b754f3860cff7c8c69a610&xt=urn:btmh:1220fe4174d54b301f4366e76223aabf58d18f03994f28a8a1dbf6a19765447e4dbb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaneas%2Ftranslator_EN_IT%2Fe6a5320352496f00f907964d6d38340656d3a3df%2F"
+  ],
+  "torrents": []
+}

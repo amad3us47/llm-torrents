@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youlln/ECE-PRYMMAL-0.5B-FT-V4-MUSR",
+  "fetched_at": "2026-12-19T07:49:34.926630+00:00",
+  "owner": "Youlln",
+  "model": "ECE-PRYMMAL-0.5B-FT-V4-MUSR",
+  "swarms": [
+    {
+      "id": "43433ed8-b0be-4f7b-a0a7-712c74401cd5",
+      "revision": "f5b268d63bb10f05a229da4f2ee9cb0882c93971",
+      "magnet": "magnet:?xt=urn:btih:c76484c6415e16fd4ebcd7f78d9c9f59133c0efa&xt=urn:btmh:122052eaff18c530a58fa0e878ef035e28a570f08ead28485331e81fc6a30a5506b1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoulln%2FECE-PRYMMAL-0.5B-FT-V4-MUSR%2Ff5b268d63bb10f05a229da4f2ee9cb0882c93971%2F",
+      "infohash": "c76484c6415e16fd4ebcd7f78d9c9f59133c0efa",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:42:19.471Z",
+      "infohashV2": "52eaff18c530a58fa0e878ef035e28a570f08ead28485331e81fc6a30a5506b1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f5b268d63bb10f05a229da4f2ee9cb0882c93971",
+      "infohash": "c76484c6415e16fd4ebcd7f78d9c9f59133c0efa",
+      "infohash_v2": "52eaff18c530a58fa0e878ef035e28a570f08ead28485331e81fc6a30a5506b1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:42:19.471Z",
+      "magnet": "magnet:?xt=urn:btih:c76484c6415e16fd4ebcd7f78d9c9f59133c0efa&xt=urn:btmh:122052eaff18c530a58fa0e878ef035e28a570f08ead28485331e81fc6a30a5506b1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoulln%2FECE-PRYMMAL-0.5B-FT-V4-MUSR%2Ff5b268d63bb10f05a229da4f2ee9cb0882c93971%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c76484c6415e16fd4ebcd7f78d9c9f59133c0efa&xt=urn:btmh:122052eaff18c530a58fa0e878ef035e28a570f08ead28485331e81fc6a30a5506b1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoulln%2FECE-PRYMMAL-0.5B-FT-V4-MUSR%2Ff5b268d63bb10f05a229da4f2ee9cb0882c93971%2F"
+  ],
+  "torrents": []
+}

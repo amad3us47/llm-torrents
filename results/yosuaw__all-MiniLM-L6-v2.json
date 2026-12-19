@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosuaw/all-MiniLM-L6-v2",
+  "fetched_at": "2026-12-19T07:47:48.689829+00:00",
+  "owner": "yosuaw",
+  "model": "all-MiniLM-L6-v2",
+  "swarms": [
+    {
+      "id": "eb37acff-e5ab-4ecd-9b39-d6169354dc70",
+      "revision": "e0699c13f828cd40b3e5d896e193b9626acbc431",
+      "magnet": "magnet:?xt=urn:btih:d64bebb86d3af6551a50ea72af4d954fb270af91&xt=urn:btmh:12209b5c1872aeddff4ba91db2a6534a8147da8f489733afec96fe596570932bd5bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosuaw%2Fall-MiniLM-L6-v2%2Fe0699c13f828cd40b3e5d896e193b9626acbc431%2F",
+      "infohash": "d64bebb86d3af6551a50ea72af4d954fb270af91",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T22:15:37.959Z",
+      "infohashV2": "9b5c1872aeddff4ba91db2a6534a8147da8f489733afec96fe596570932bd5bd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e0699c13f828cd40b3e5d896e193b9626acbc431",
+      "infohash": "d64bebb86d3af6551a50ea72af4d954fb270af91",
+      "infohash_v2": "9b5c1872aeddff4ba91db2a6534a8147da8f489733afec96fe596570932bd5bd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T22:15:37.959Z",
+      "magnet": "magnet:?xt=urn:btih:d64bebb86d3af6551a50ea72af4d954fb270af91&xt=urn:btmh:12209b5c1872aeddff4ba91db2a6534a8147da8f489733afec96fe596570932bd5bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosuaw%2Fall-MiniLM-L6-v2%2Fe0699c13f828cd40b3e5d896e193b9626acbc431%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d64bebb86d3af6551a50ea72af4d954fb270af91&xt=urn:btmh:12209b5c1872aeddff4ba91db2a6534a8147da8f489733afec96fe596570932bd5bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosuaw%2Fall-MiniLM-L6-v2%2Fe0699c13f828cd40b3e5d896e193b9626acbc431%2F"
+  ],
+  "torrents": []
+}

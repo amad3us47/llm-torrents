@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeechimp/hv-molecules-qm9-dipole-v1",
+  "fetched_at": "2026-12-19T09:07:28.983899+00:00",
+  "owner": "zeechimp",
+  "model": "hv-molecules-qm9-dipole-v1",
+  "swarms": [
+    {
+      "id": "4152ff57-5ca2-496f-9fb1-93ebd4b49e78",
+      "revision": "c8232e3034d9e319de191dc544e595a089b51bf9",
+      "magnet": "magnet:?xt=urn:btih:d46eb9a7bd471a1dea81614301da8bc7d7b5e833&xt=urn:btmh:1220b04bca7dd5a7b45e3bfc96dd4d7688aaa5d8999a382cdfa244fb5a9cb78796e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeechimp%2Fhv-molecules-qm9-dipole-v1%2Fc8232e3034d9e319de191dc544e595a089b51bf9%2F",
+      "infohash": "d46eb9a7bd471a1dea81614301da8bc7d7b5e833",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T11:06:38.218Z",
+      "infohashV2": "b04bca7dd5a7b45e3bfc96dd4d7688aaa5d8999a382cdfa244fb5a9cb78796e5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c8232e3034d9e319de191dc544e595a089b51bf9",
+      "infohash": "d46eb9a7bd471a1dea81614301da8bc7d7b5e833",
+      "infohash_v2": "b04bca7dd5a7b45e3bfc96dd4d7688aaa5d8999a382cdfa244fb5a9cb78796e5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T11:06:38.218Z",
+      "magnet": "magnet:?xt=urn:btih:d46eb9a7bd471a1dea81614301da8bc7d7b5e833&xt=urn:btmh:1220b04bca7dd5a7b45e3bfc96dd4d7688aaa5d8999a382cdfa244fb5a9cb78796e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeechimp%2Fhv-molecules-qm9-dipole-v1%2Fc8232e3034d9e319de191dc544e595a089b51bf9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d46eb9a7bd471a1dea81614301da8bc7d7b5e833&xt=urn:btmh:1220b04bca7dd5a7b45e3bfc96dd4d7688aaa5d8999a382cdfa244fb5a9cb78796e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeechimp%2Fhv-molecules-qm9-dipole-v1%2Fc8232e3034d9e319de191dc544e595a089b51bf9%2F"
+  ],
+  "torrents": []
+}

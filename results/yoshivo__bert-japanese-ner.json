@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoshivo/bert-japanese-ner",
+  "fetched_at": "2026-12-19T07:47:24.753917+00:00",
+  "owner": "yoshivo",
+  "model": "bert-japanese-ner",
+  "swarms": [
+    {
+      "id": "92be0b03-4ca3-4182-a189-35988783eaa8",
+      "revision": "696a34685334b12a80d9b165dde4413085a0b3bb",
+      "magnet": "magnet:?xt=urn:btih:6eea0842052aa9c1189ea028e0f848ed9d0275db&xt=urn:btmh:1220c3de5145ef84e714c5f1bbbeb157cdb03cacdde8025870dfc04aa279587cf753&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshivo%2Fbert-japanese-ner%2F696a34685334b12a80d9b165dde4413085a0b3bb%2F",
+      "infohash": "6eea0842052aa9c1189ea028e0f848ed9d0275db",
+      "license": "cc-by-sa-4.0",
+      "reviewedAt": "2026-12-18T07:18:45.264Z",
+      "infohashV2": "c3de5145ef84e714c5f1bbbeb157cdb03cacdde8025870dfc04aa279587cf753",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "696a34685334b12a80d9b165dde4413085a0b3bb",
+      "infohash": "6eea0842052aa9c1189ea028e0f848ed9d0275db",
+      "infohash_v2": "c3de5145ef84e714c5f1bbbeb157cdb03cacdde8025870dfc04aa279587cf753",
+      "license": "cc-by-sa-4.0",
+      "reviewed_at": "2026-12-18T07:18:45.264Z",
+      "magnet": "magnet:?xt=urn:btih:6eea0842052aa9c1189ea028e0f848ed9d0275db&xt=urn:btmh:1220c3de5145ef84e714c5f1bbbeb157cdb03cacdde8025870dfc04aa279587cf753&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshivo%2Fbert-japanese-ner%2F696a34685334b12a80d9b165dde4413085a0b3bb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6eea0842052aa9c1189ea028e0f848ed9d0275db&xt=urn:btmh:1220c3de5145ef84e714c5f1bbbeb157cdb03cacdde8025870dfc04aa279587cf753&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshivo%2Fbert-japanese-ner%2F696a34685334b12a80d9b165dde4413085a0b3bb%2F"
+  ],
+  "torrents": []
+}

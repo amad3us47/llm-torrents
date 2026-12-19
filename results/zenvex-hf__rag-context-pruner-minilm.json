@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenvex-hf/rag-context-pruner-minilm",
+  "fetched_at": "2026-12-19T09:18:10.767171+00:00",
+  "owner": "zenvex-hf",
+  "model": "rag-context-pruner-minilm",
+  "swarms": [
+    {
+      "id": "237c5390-8453-433b-9d40-d9344047ec8b",
+      "revision": "04ec2b24e469148df7a1865961f74a017d833a73",
+      "magnet": "magnet:?xt=urn:btih:6efcbbdddcc1ceb4950df5c77c1e53b8eff2df61&xt=urn:btmh:1220715c82d8d7e01a36f53e540116e2d15d867ceb07f1c63fd0aff3b6f2ee9d89dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenvex-hf%2Frag-context-pruner-minilm%2F04ec2b24e469148df7a1865961f74a017d833a73%2F",
+      "infohash": "6efcbbdddcc1ceb4950df5c77c1e53b8eff2df61",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T06:25:43.990Z",
+      "infohashV2": "715c82d8d7e01a36f53e540116e2d15d867ceb07f1c63fd0aff3b6f2ee9d89dd",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "04ec2b24e469148df7a1865961f74a017d833a73",
+      "infohash": "6efcbbdddcc1ceb4950df5c77c1e53b8eff2df61",
+      "infohash_v2": "715c82d8d7e01a36f53e540116e2d15d867ceb07f1c63fd0aff3b6f2ee9d89dd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T06:25:43.990Z",
+      "magnet": "magnet:?xt=urn:btih:6efcbbdddcc1ceb4950df5c77c1e53b8eff2df61&xt=urn:btmh:1220715c82d8d7e01a36f53e540116e2d15d867ceb07f1c63fd0aff3b6f2ee9d89dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenvex-hf%2Frag-context-pruner-minilm%2F04ec2b24e469148df7a1865961f74a017d833a73%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6efcbbdddcc1ceb4950df5c77c1e53b8eff2df61&xt=urn:btmh:1220715c82d8d7e01a36f53e540116e2d15d867ceb07f1c63fd0aff3b6f2ee9d89dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenvex-hf%2Frag-context-pruner-minilm%2F04ec2b24e469148df7a1865961f74a017d833a73%2F"
+  ],
+  "torrents": []
+}

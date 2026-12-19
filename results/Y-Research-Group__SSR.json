@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Y-Research-Group/SSR",
+  "fetched_at": "2026-12-19T08:08:38.219375+00:00",
+  "owner": "Y-Research-Group",
+  "model": "SSR",
+  "swarms": [
+    {
+      "id": "56dfb8af-ef70-43f0-a962-9159bc257180",
+      "revision": "54e943c4244da811b33e4cf1e914eea7106673b4",
+      "magnet": "magnet:?xt=urn:btih:f99fff8f4ed49ed2b18cb1107a688b27b33fe314&xt=urn:btmh:1220f40056273865ab85bdbd4cc2e5a91537a262a560bfc9f8d580e5afdd15ce1784&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FY-Research-Group%2FSSR%2F54e943c4244da811b33e4cf1e914eea7106673b4%2F",
+      "infohash": "f99fff8f4ed49ed2b18cb1107a688b27b33fe314",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T05:26:28.922Z",
+      "infohashV2": "f40056273865ab85bdbd4cc2e5a91537a262a560bfc9f8d580e5afdd15ce1784",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "54e943c4244da811b33e4cf1e914eea7106673b4",
+      "infohash": "f99fff8f4ed49ed2b18cb1107a688b27b33fe314",
+      "infohash_v2": "f40056273865ab85bdbd4cc2e5a91537a262a560bfc9f8d580e5afdd15ce1784",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T05:26:28.922Z",
+      "magnet": "magnet:?xt=urn:btih:f99fff8f4ed49ed2b18cb1107a688b27b33fe314&xt=urn:btmh:1220f40056273865ab85bdbd4cc2e5a91537a262a560bfc9f8d580e5afdd15ce1784&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FY-Research-Group%2FSSR%2F54e943c4244da811b33e4cf1e914eea7106673b4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f99fff8f4ed49ed2b18cb1107a688b27b33fe314&xt=urn:btmh:1220f40056273865ab85bdbd4cc2e5a91537a262a560bfc9f8d580e5afdd15ce1784&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FY-Research-Group%2FSSR%2F54e943c4244da811b33e4cf1e914eea7106673b4%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/Fara-TARS-7B",
+  "fetched_at": "2026-12-19T06:53:39.264020+00:00",
+  "owner": "yasserrmd",
+  "model": "Fara-TARS-7B",
+  "swarms": [
+    {
+      "id": "8c444dd5-053c-4f4d-a253-bd832810ff7a",
+      "revision": "b4cd15bf5a92e50e624d394f273bf608f6a8a34c",
+      "magnet": "magnet:?xt=urn:btih:cd75df57a09eb42e3521fd6ae76ddbb677a24bb0&xt=urn:btmh:12205507eb279c5a362589c615b531b9243851d99ebfc1ab7c58b7186e0f5529503d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FFara-TARS-7B%2Fb4cd15bf5a92e50e624d394f273bf608f6a8a34c%2F",
+      "infohash": "cd75df57a09eb42e3521fd6ae76ddbb677a24bb0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T09:15:39.403Z",
+      "infohashV2": "5507eb279c5a362589c615b531b9243851d99ebfc1ab7c58b7186e0f5529503d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b4cd15bf5a92e50e624d394f273bf608f6a8a34c",
+      "infohash": "cd75df57a09eb42e3521fd6ae76ddbb677a24bb0",
+      "infohash_v2": "5507eb279c5a362589c615b531b9243851d99ebfc1ab7c58b7186e0f5529503d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T09:15:39.403Z",
+      "magnet": "magnet:?xt=urn:btih:cd75df57a09eb42e3521fd6ae76ddbb677a24bb0&xt=urn:btmh:12205507eb279c5a362589c615b531b9243851d99ebfc1ab7c58b7186e0f5529503d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FFara-TARS-7B%2Fb4cd15bf5a92e50e624d394f273bf608f6a8a34c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cd75df57a09eb42e3521fd6ae76ddbb677a24bb0&xt=urn:btmh:12205507eb279c5a362589c615b531b9243851d99ebfc1ab7c58b7186e0f5529503d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FFara-TARS-7B%2Fb4cd15bf5a92e50e624d394f273bf608f6a8a34c%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y22ma/unsloth_lora_model_qwen2b",
+  "fetched_at": "2026-12-19T06:22:02.177314+00:00",
+  "owner": "y22ma",
+  "model": "unsloth_lora_model_qwen2b",
+  "swarms": [
+    {
+      "id": "badf7e7e-de4c-4aea-b3a2-5046d0d3fef6",
+      "revision": "3fe1bb4392ee134b98b10027f4b3a61e679cafbb",
+      "magnet": "magnet:?xt=urn:btih:a7e9f686271e59a68537dd72201e0fdf1d5d4d02&xt=urn:btmh:12200e45180aeb557ce18fe9ab7887ca5afd67809ff62962c607edfe287758c919b0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Funsloth_lora_model_qwen2b%2F3fe1bb4392ee134b98b10027f4b3a61e679cafbb%2F",
+      "infohash": "a7e9f686271e59a68537dd72201e0fdf1d5d4d02",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:49:21.319Z",
+      "infohashV2": "0e45180aeb557ce18fe9ab7887ca5afd67809ff62962c607edfe287758c919b0",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3fe1bb4392ee134b98b10027f4b3a61e679cafbb",
+      "infohash": "a7e9f686271e59a68537dd72201e0fdf1d5d4d02",
+      "infohash_v2": "0e45180aeb557ce18fe9ab7887ca5afd67809ff62962c607edfe287758c919b0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:49:21.319Z",
+      "magnet": "magnet:?xt=urn:btih:a7e9f686271e59a68537dd72201e0fdf1d5d4d02&xt=urn:btmh:12200e45180aeb557ce18fe9ab7887ca5afd67809ff62962c607edfe287758c919b0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Funsloth_lora_model_qwen2b%2F3fe1bb4392ee134b98b10027f4b3a61e679cafbb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a7e9f686271e59a68537dd72201e0fdf1d5d4d02&xt=urn:btmh:12200e45180aeb557ce18fe9ab7887ca5afd67809ff62962c607edfe287758c919b0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Funsloth_lora_model_qwen2b%2F3fe1bb4392ee134b98b10027f4b3a61e679cafbb%2F"
+  ],
+  "torrents": []
+}

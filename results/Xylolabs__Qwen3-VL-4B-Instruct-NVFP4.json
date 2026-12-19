@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-VL-4B-Instruct-NVFP4",
+  "fetched_at": "2026-12-19T06:13:14.922467+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-VL-4B-Instruct-NVFP4",
+  "swarms": [
+    {
+      "id": "8c71d953-4d13-4e20-bd4a-762c8f24c6e8",
+      "revision": "ee4da0daf589e334cd48179f6602b544b5b93b72",
+      "magnet": "magnet:?xt=urn:btih:0ddfabd76eea7b13851ee47a71582f49f7cd5b69&xt=urn:btmh:122097e1b6137ccf851806aeb1134d649602c57386feced4d89250e2c40f009556e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Instruct-NVFP4%2Fee4da0daf589e334cd48179f6602b544b5b93b72%2F",
+      "infohash": "0ddfabd76eea7b13851ee47a71582f49f7cd5b69",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T13:18:45.835Z",
+      "infohashV2": "97e1b6137ccf851806aeb1134d649602c57386feced4d89250e2c40f009556e1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ee4da0daf589e334cd48179f6602b544b5b93b72",
+      "infohash": "0ddfabd76eea7b13851ee47a71582f49f7cd5b69",
+      "infohash_v2": "97e1b6137ccf851806aeb1134d649602c57386feced4d89250e2c40f009556e1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T13:18:45.835Z",
+      "magnet": "magnet:?xt=urn:btih:0ddfabd76eea7b13851ee47a71582f49f7cd5b69&xt=urn:btmh:122097e1b6137ccf851806aeb1134d649602c57386feced4d89250e2c40f009556e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Instruct-NVFP4%2Fee4da0daf589e334cd48179f6602b544b5b93b72%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0ddfabd76eea7b13851ee47a71582f49f7cd5b69&xt=urn:btmh:122097e1b6137ccf851806aeb1134d649602c57386feced4d89250e2c40f009556e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Instruct-NVFP4%2Fee4da0daf589e334cd48179f6602b544b5b93b72%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yoedi/foq-reflex-8b-gguf",
+  "fetched_at": "2026-12-19T07:34:53.328381+00:00",
+  "owner": "Yoedi",
+  "model": "foq-reflex-8b-gguf",
+  "swarms": [
+    {
+      "id": "c6c0995e-9fdf-4a86-b5bf-474baf22e6a4",
+      "revision": "ea5f6db15593f361fa7a65d4ce7768432985e210",
+      "magnet": "magnet:?xt=urn:btih:a25e864e9bbf2116cb6759c6d4a23f845d441c8c&xt=urn:btmh:1220ae11043f821d9d59a54f9c6f2b1cd493e567950ca6f8ea3371e67972309a6e14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoedi%2Ffoq-reflex-8b-gguf%2Fea5f6db15593f361fa7a65d4ce7768432985e210%2F",
+      "infohash": "a25e864e9bbf2116cb6759c6d4a23f845d441c8c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T11:54:40.457Z",
+      "infohashV2": "ae11043f821d9d59a54f9c6f2b1cd493e567950ca6f8ea3371e67972309a6e14",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ea5f6db15593f361fa7a65d4ce7768432985e210",
+      "infohash": "a25e864e9bbf2116cb6759c6d4a23f845d441c8c",
+      "infohash_v2": "ae11043f821d9d59a54f9c6f2b1cd493e567950ca6f8ea3371e67972309a6e14",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T11:54:40.457Z",
+      "magnet": "magnet:?xt=urn:btih:a25e864e9bbf2116cb6759c6d4a23f845d441c8c&xt=urn:btmh:1220ae11043f821d9d59a54f9c6f2b1cd493e567950ca6f8ea3371e67972309a6e14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoedi%2Ffoq-reflex-8b-gguf%2Fea5f6db15593f361fa7a65d4ce7768432985e210%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a25e864e9bbf2116cb6759c6d4a23f845d441c8c&xt=urn:btmh:1220ae11043f821d9d59a54f9c6f2b1cd493e567950ca6f8ea3371e67972309a6e14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoedi%2Ffoq-reflex-8b-gguf%2Fea5f6db15593f361fa7a65d4ce7768432985e210%2F"
+  ],
+  "torrents": []
+}

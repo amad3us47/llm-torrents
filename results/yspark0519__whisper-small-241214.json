@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yspark0519/whisper-small-241214",
+  "fetched_at": "2026-12-19T08:15:21.068880+00:00",
+  "owner": "yspark0519",
+  "model": "whisper-small-241214",
+  "swarms": [
+    {
+      "id": "09d873a7-3344-4771-83ee-76af5344ed43",
+      "revision": "7a01bb9430fd29ad3a8ab8bb78d3aeb31db2a410",
+      "magnet": "magnet:?xt=urn:btih:755fc0c0f2f64358a80e12442a1153220daf2d32&xt=urn:btmh:12207e132fd4f93f3ebd48569ffa6ce3d91e325e1bb90e30c08ab7d9bc9f9b58f635&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyspark0519%2Fwhisper-small-241214%2F7a01bb9430fd29ad3a8ab8bb78d3aeb31db2a410%2F",
+      "infohash": "755fc0c0f2f64358a80e12442a1153220daf2d32",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T06:58:27.801Z",
+      "infohashV2": "7e132fd4f93f3ebd48569ffa6ce3d91e325e1bb90e30c08ab7d9bc9f9b58f635",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7a01bb9430fd29ad3a8ab8bb78d3aeb31db2a410",
+      "infohash": "755fc0c0f2f64358a80e12442a1153220daf2d32",
+      "infohash_v2": "7e132fd4f93f3ebd48569ffa6ce3d91e325e1bb90e30c08ab7d9bc9f9b58f635",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T06:58:27.801Z",
+      "magnet": "magnet:?xt=urn:btih:755fc0c0f2f64358a80e12442a1153220daf2d32&xt=urn:btmh:12207e132fd4f93f3ebd48569ffa6ce3d91e325e1bb90e30c08ab7d9bc9f9b58f635&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyspark0519%2Fwhisper-small-241214%2F7a01bb9430fd29ad3a8ab8bb78d3aeb31db2a410%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:755fc0c0f2f64358a80e12442a1153220daf2d32&xt=urn:btmh:12207e132fd4f93f3ebd48569ffa6ce3d91e325e1bb90e30c08ab7d9bc9f9b58f635&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyspark0519%2Fwhisper-small-241214%2F7a01bb9430fd29ad3a8ab8bb78d3aeb31db2a410%2F"
+  ],
+  "torrents": []
+}

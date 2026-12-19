@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhavinga/t5-small-24L-dutch-english",
+  "fetched_at": "2026-12-19T07:13:20.272147+00:00",
+  "owner": "yhavinga",
+  "model": "t5-small-24L-dutch-english",
+  "swarms": [
+    {
+      "id": "07d0f1db-d887-40b1-a1b3-b64f26481d3e",
+      "revision": "defd5277ed51c6ad575edeeac4c8ed5e3772938d",
+      "magnet": "magnet:?xt=urn:btih:9668427942ed82b62d1a44a7431fdba4f198ff27&xt=urn:btmh:12202c92f3593eddfd2864c11c8216010469e28993588c5597fb40e2be5f8477b3a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-small-24L-dutch-english%2Fdefd5277ed51c6ad575edeeac4c8ed5e3772938d%2F",
+      "infohash": "9668427942ed82b62d1a44a7431fdba4f198ff27",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T07:08:16.342Z",
+      "infohashV2": "2c92f3593eddfd2864c11c8216010469e28993588c5597fb40e2be5f8477b3a6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "defd5277ed51c6ad575edeeac4c8ed5e3772938d",
+      "infohash": "9668427942ed82b62d1a44a7431fdba4f198ff27",
+      "infohash_v2": "2c92f3593eddfd2864c11c8216010469e28993588c5597fb40e2be5f8477b3a6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T07:08:16.342Z",
+      "magnet": "magnet:?xt=urn:btih:9668427942ed82b62d1a44a7431fdba4f198ff27&xt=urn:btmh:12202c92f3593eddfd2864c11c8216010469e28993588c5597fb40e2be5f8477b3a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-small-24L-dutch-english%2Fdefd5277ed51c6ad575edeeac4c8ed5e3772938d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9668427942ed82b62d1a44a7431fdba4f198ff27&xt=urn:btmh:12202c92f3593eddfd2864c11c8216010469e28993588c5597fb40e2be5f8477b3a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-small-24L-dutch-english%2Fdefd5277ed51c6ad575edeeac4c8ed5e3772938d%2F"
+  ],
+  "torrents": []
+}

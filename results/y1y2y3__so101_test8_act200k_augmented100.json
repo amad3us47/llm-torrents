@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y1y2y3/so101_test8_act200k_augmented100",
+  "fetched_at": "2026-12-19T06:21:30.176628+00:00",
+  "owner": "y1y2y3",
+  "model": "so101_test8_act200k_augmented100",
+  "swarms": [
+    {
+      "id": "563ccd19-71e1-48c5-a45e-0028807e0804",
+      "revision": "f94358abc7699b3b2517f2a6b2bb226f1647dcf0",
+      "magnet": "magnet:?xt=urn:btih:e32b2696ac85fefed9b6d3c8318b92e56bfcdf91&xt=urn:btmh:1220bc94b433ced3a06608c693598ecb68e20dcc4ab9c1058844f32f3eabf525659a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy1y2y3%2Fso101_test8_act200k_augmented100%2Ff94358abc7699b3b2517f2a6b2bb226f1647dcf0%2F",
+      "infohash": "e32b2696ac85fefed9b6d3c8318b92e56bfcdf91",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T00:03:26.668Z",
+      "infohashV2": "bc94b433ced3a06608c693598ecb68e20dcc4ab9c1058844f32f3eabf525659a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f94358abc7699b3b2517f2a6b2bb226f1647dcf0",
+      "infohash": "e32b2696ac85fefed9b6d3c8318b92e56bfcdf91",
+      "infohash_v2": "bc94b433ced3a06608c693598ecb68e20dcc4ab9c1058844f32f3eabf525659a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T00:03:26.668Z",
+      "magnet": "magnet:?xt=urn:btih:e32b2696ac85fefed9b6d3c8318b92e56bfcdf91&xt=urn:btmh:1220bc94b433ced3a06608c693598ecb68e20dcc4ab9c1058844f32f3eabf525659a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy1y2y3%2Fso101_test8_act200k_augmented100%2Ff94358abc7699b3b2517f2a6b2bb226f1647dcf0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e32b2696ac85fefed9b6d3c8318b92e56bfcdf91&xt=urn:btmh:1220bc94b433ced3a06608c693598ecb68e20dcc4ab9c1058844f32f3eabf525659a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy1y2y3%2Fso101_test8_act200k_augmented100%2Ff94358abc7699b3b2517f2a6b2bb226f1647dcf0%2F"
+  ],
+  "torrents": []
+}

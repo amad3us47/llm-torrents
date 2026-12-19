@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yaongi/HybriKo-117M-LinuxFC-SFT",
+  "fetched_at": "2026-12-19T06:49:01.238925+00:00",
+  "owner": "Yaongi",
+  "model": "HybriKo-117M-LinuxFC-SFT",
+  "swarms": [
+    {
+      "id": "5ac68618-2444-459b-80c9-4fdc4931487b",
+      "revision": "246422ea5c3e2807a57a9a8190a73aec339b7f35",
+      "magnet": "magnet:?xt=urn:btih:ef5b269b54424ef5e8e9a731c6f897d45e19186d&xt=urn:btmh:122057033bb2fd723dcb057576340ced66b0d968bd44fcc3775126fc5a8c9e794601&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaongi%2FHybriKo-117M-LinuxFC-SFT%2F246422ea5c3e2807a57a9a8190a73aec339b7f35%2F",
+      "infohash": "ef5b269b54424ef5e8e9a731c6f897d45e19186d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T08:38:58.065Z",
+      "infohashV2": "57033bb2fd723dcb057576340ced66b0d968bd44fcc3775126fc5a8c9e794601",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "246422ea5c3e2807a57a9a8190a73aec339b7f35",
+      "infohash": "ef5b269b54424ef5e8e9a731c6f897d45e19186d",
+      "infohash_v2": "57033bb2fd723dcb057576340ced66b0d968bd44fcc3775126fc5a8c9e794601",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T08:38:58.065Z",
+      "magnet": "magnet:?xt=urn:btih:ef5b269b54424ef5e8e9a731c6f897d45e19186d&xt=urn:btmh:122057033bb2fd723dcb057576340ced66b0d968bd44fcc3775126fc5a8c9e794601&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaongi%2FHybriKo-117M-LinuxFC-SFT%2F246422ea5c3e2807a57a9a8190a73aec339b7f35%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ef5b269b54424ef5e8e9a731c6f897d45e19186d&xt=urn:btmh:122057033bb2fd723dcb057576340ced66b0d968bd44fcc3775126fc5a8c9e794601&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaongi%2FHybriKo-117M-LinuxFC-SFT%2F246422ea5c3e2807a57a9a8190a73aec339b7f35%2F"
+  ],
+  "torrents": []
+}

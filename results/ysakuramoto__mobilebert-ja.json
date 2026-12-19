@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysakuramoto/mobilebert-ja",
+  "fetched_at": "2026-12-19T08:10:24.288039+00:00",
+  "owner": "ysakuramoto",
+  "model": "mobilebert-ja",
+  "swarms": [
+    {
+      "id": "8c508ac6-979b-48c0-b7b4-47a9453dea01",
+      "revision": "81efab80984fded1ee03cddc9bd9dd495c57e707",
+      "magnet": "magnet:?xt=urn:btih:c0ea95b917302136045d9c52bf1c7195c1ad5398&xt=urn:btmh:122069fd63f2485071365457eecd43de065325b7d65d0a129bdab9ecc488e15ff58a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysakuramoto%2Fmobilebert-ja%2F81efab80984fded1ee03cddc9bd9dd495c57e707%2F",
+      "infohash": "c0ea95b917302136045d9c52bf1c7195c1ad5398",
+      "license": "cc-by-sa-3.0",
+      "reviewedAt": "2026-12-18T00:04:58.961Z",
+      "infohashV2": "69fd63f2485071365457eecd43de065325b7d65d0a129bdab9ecc488e15ff58a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "81efab80984fded1ee03cddc9bd9dd495c57e707",
+      "infohash": "c0ea95b917302136045d9c52bf1c7195c1ad5398",
+      "infohash_v2": "69fd63f2485071365457eecd43de065325b7d65d0a129bdab9ecc488e15ff58a",
+      "license": "cc-by-sa-3.0",
+      "reviewed_at": "2026-12-18T00:04:58.961Z",
+      "magnet": "magnet:?xt=urn:btih:c0ea95b917302136045d9c52bf1c7195c1ad5398&xt=urn:btmh:122069fd63f2485071365457eecd43de065325b7d65d0a129bdab9ecc488e15ff58a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysakuramoto%2Fmobilebert-ja%2F81efab80984fded1ee03cddc9bd9dd495c57e707%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c0ea95b917302136045d9c52bf1c7195c1ad5398&xt=urn:btmh:122069fd63f2485071365457eecd43de065325b7d65d0a129bdab9ecc488e15ff58a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysakuramoto%2Fmobilebert-ja%2F81efab80984fded1ee03cddc9bd9dd495c57e707%2F"
+  ],
+  "torrents": []
+}

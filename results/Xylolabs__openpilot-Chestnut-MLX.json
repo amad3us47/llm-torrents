@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/openpilot-Chestnut-MLX",
+  "fetched_at": "2026-12-19T06:04:20.629908+00:00",
+  "owner": "Xylolabs",
+  "model": "openpilot-Chestnut-MLX",
+  "swarms": [
+    {
+      "id": "a7ebdf65-d0dd-4fdf-9ea8-70bad5f7c624",
+      "revision": "d60a87803ae8cdb88aa6ff593c32a852b64bb3dd",
+      "magnet": "magnet:?xt=urn:btih:909e6733e6ad5451ca1dbcf561033163de3a7105&xt=urn:btmh:1220ba20df1649cd2b3903d11e437663c6e3773ceb25f1b8604598cd1af5c8442c6a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fopenpilot-Chestnut-MLX%2Fd60a87803ae8cdb88aa6ff593c32a852b64bb3dd%2F",
+      "infohash": "909e6733e6ad5451ca1dbcf561033163de3a7105",
+      "license": "mit",
+      "reviewedAt": "2026-12-03T03:42:49.650Z",
+      "infohashV2": "ba20df1649cd2b3903d11e437663c6e3773ceb25f1b8604598cd1af5c8442c6a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d60a87803ae8cdb88aa6ff593c32a852b64bb3dd",
+      "infohash": "909e6733e6ad5451ca1dbcf561033163de3a7105",
+      "infohash_v2": "ba20df1649cd2b3903d11e437663c6e3773ceb25f1b8604598cd1af5c8442c6a",
+      "license": "mit",
+      "reviewed_at": "2026-12-03T03:42:49.650Z",
+      "magnet": "magnet:?xt=urn:btih:909e6733e6ad5451ca1dbcf561033163de3a7105&xt=urn:btmh:1220ba20df1649cd2b3903d11e437663c6e3773ceb25f1b8604598cd1af5c8442c6a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fopenpilot-Chestnut-MLX%2Fd60a87803ae8cdb88aa6ff593c32a852b64bb3dd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:909e6733e6ad5451ca1dbcf561033163de3a7105&xt=urn:btmh:1220ba20df1649cd2b3903d11e437663c6e3773ceb25f1b8604598cd1af5c8442c6a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fopenpilot-Chestnut-MLX%2Fd60a87803ae8cdb88aa6ff593c32a852b64bb3dd%2F"
+  ],
+  "torrents": []
+}

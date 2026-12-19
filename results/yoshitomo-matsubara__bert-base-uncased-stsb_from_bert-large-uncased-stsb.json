@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoshitomo-matsubara/bert-base-uncased-stsb_from_bert-large-uncased-stsb",
+  "fetched_at": "2026-12-19T07:46:48.813146+00:00",
+  "owner": "yoshitomo-matsubara",
+  "model": "bert-base-uncased-stsb_from_bert-large-uncased-stsb",
+  "swarms": [
+    {
+      "id": "986308cb-d7b1-4ff1-ac02-a2e12b786b8f",
+      "revision": "cfef2d8f15e5d1d80152a64d596163db40af240f",
+      "magnet": "magnet:?xt=urn:btih:034c3806e316b981a83c1a8da898566078db1e3f&xt=urn:btmh:122050ade36ed911accf11f0d0be428f29d45852e10bbb645fda2d83ade7b43ebbdd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-base-uncased-stsb_from_bert-large-uncased-stsb%2Fcfef2d8f15e5d1d80152a64d596163db40af240f%2F",
+      "infohash": "034c3806e316b981a83c1a8da898566078db1e3f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:49:32.766Z",
+      "infohashV2": "50ade36ed911accf11f0d0be428f29d45852e10bbb645fda2d83ade7b43ebbdd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cfef2d8f15e5d1d80152a64d596163db40af240f",
+      "infohash": "034c3806e316b981a83c1a8da898566078db1e3f",
+      "infohash_v2": "50ade36ed911accf11f0d0be428f29d45852e10bbb645fda2d83ade7b43ebbdd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:49:32.766Z",
+      "magnet": "magnet:?xt=urn:btih:034c3806e316b981a83c1a8da898566078db1e3f&xt=urn:btmh:122050ade36ed911accf11f0d0be428f29d45852e10bbb645fda2d83ade7b43ebbdd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-base-uncased-stsb_from_bert-large-uncased-stsb%2Fcfef2d8f15e5d1d80152a64d596163db40af240f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:034c3806e316b981a83c1a8da898566078db1e3f&xt=urn:btmh:122050ade36ed911accf11f0d0be428f29d45852e10bbb645fda2d83ade7b43ebbdd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-base-uncased-stsb_from_bert-large-uncased-stsb%2Fcfef2d8f15e5d1d80152a64d596163db40af240f%2F"
+  ],
+  "torrents": []
+}

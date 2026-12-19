@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zephel01/Hydra-1-Flash-IQ2_XXS-32G96G-GGUF",
+  "fetched_at": "2026-12-19T09:18:47.576152+00:00",
+  "owner": "zephel01",
+  "model": "Hydra-1-Flash-IQ2_XXS-32G96G-GGUF",
+  "swarms": [
+    {
+      "id": "e4ed2c18-45cd-4cae-a524-d06f442d8bfc",
+      "revision": "903b6123407b3e40b2ce57b075337cae541567d7",
+      "magnet": "magnet:?xt=urn:btih:29a21d9d147b189eaec968db404fd7ba6c4c8667&xt=urn:btmh:12200c3b32c90ca3245cdb265da85e5fee63b6a13efaadca9a2e6279fbb24b1c0335&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FHydra-1-Flash-IQ2_XXS-32G96G-GGUF%2F903b6123407b3e40b2ce57b075337cae541567d7%2F",
+      "infohash": "29a21d9d147b189eaec968db404fd7ba6c4c8667",
+      "license": "mit",
+      "reviewedAt": "2026-12-18T07:14:03.060Z",
+      "infohashV2": "0c3b32c90ca3245cdb265da85e5fee63b6a13efaadca9a2e6279fbb24b1c0335",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "903b6123407b3e40b2ce57b075337cae541567d7",
+      "infohash": "29a21d9d147b189eaec968db404fd7ba6c4c8667",
+      "infohash_v2": "0c3b32c90ca3245cdb265da85e5fee63b6a13efaadca9a2e6279fbb24b1c0335",
+      "license": "mit",
+      "reviewed_at": "2026-12-18T07:14:03.060Z",
+      "magnet": "magnet:?xt=urn:btih:29a21d9d147b189eaec968db404fd7ba6c4c8667&xt=urn:btmh:12200c3b32c90ca3245cdb265da85e5fee63b6a13efaadca9a2e6279fbb24b1c0335&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FHydra-1-Flash-IQ2_XXS-32G96G-GGUF%2F903b6123407b3e40b2ce57b075337cae541567d7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:29a21d9d147b189eaec968db404fd7ba6c4c8667&xt=urn:btmh:12200c3b32c90ca3245cdb265da85e5fee63b6a13efaadca9a2e6279fbb24b1c0335&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FHydra-1-Flash-IQ2_XXS-32G96G-GGUF%2F903b6123407b3e40b2ce57b075337cae541567d7%2F"
+  ],
+  "torrents": []
+}

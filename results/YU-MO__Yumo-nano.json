@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YU-MO/Yumo-nano",
+  "fetched_at": "2026-12-19T08:33:40.549758+00:00",
+  "owner": "YU-MO",
+  "model": "Yumo-nano",
+  "swarms": [
+    {
+      "id": "7a789a4c-6671-44e1-8881-71a5b97d0f5c",
+      "revision": "c5de0d9228e29f8fcbe548760fc4e9162b297f77",
+      "magnet": "magnet:?xt=urn:btih:b871eea888e5dac6f5bbdab0a3807c780a741e40&xt=urn:btmh:122087794b068c867210dd422068c7a964f6dc1897bf99232b54059078e0a85370ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYU-MO%2FYumo-nano%2Fc5de0d9228e29f8fcbe548760fc4e9162b297f77%2F",
+      "infohash": "b871eea888e5dac6f5bbdab0a3807c780a741e40",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:25:49.896Z",
+      "infohashV2": "87794b068c867210dd422068c7a964f6dc1897bf99232b54059078e0a85370ed",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c5de0d9228e29f8fcbe548760fc4e9162b297f77",
+      "infohash": "b871eea888e5dac6f5bbdab0a3807c780a741e40",
+      "infohash_v2": "87794b068c867210dd422068c7a964f6dc1897bf99232b54059078e0a85370ed",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:25:49.896Z",
+      "magnet": "magnet:?xt=urn:btih:b871eea888e5dac6f5bbdab0a3807c780a741e40&xt=urn:btmh:122087794b068c867210dd422068c7a964f6dc1897bf99232b54059078e0a85370ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYU-MO%2FYumo-nano%2Fc5de0d9228e29f8fcbe548760fc4e9162b297f77%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b871eea888e5dac6f5bbdab0a3807c780a741e40&xt=urn:btmh:122087794b068c867210dd422068c7a964f6dc1897bf99232b54059078e0a85370ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYU-MO%2FYumo-nano%2Fc5de0d9228e29f8fcbe548760fc4e9162b297f77%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yongxin-Guo/trace-init",
+  "fetched_at": "2026-12-19T07:40:29.865677+00:00",
+  "owner": "Yongxin-Guo",
+  "model": "trace-init",
+  "swarms": [
+    {
+      "id": "94b25457-f107-465a-aa62-42c8ade25309",
+      "revision": "3f58ad9882b912b72b375ed20e8d02164bcbdfb5",
+      "magnet": "magnet:?xt=urn:btih:5b46944fcb186e5f74bae0d4fcba1355aaa9ca56&xt=urn:btmh:122037f619accde5383b32d939ada4974bbeaa39df5f36112dcb6d3bdc0cc1dffc46&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongxin-Guo%2Ftrace-init%2F3f58ad9882b912b72b375ed20e8d02164bcbdfb5%2F",
+      "infohash": "5b46944fcb186e5f74bae0d4fcba1355aaa9ca56",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T03:24:18.584Z",
+      "infohashV2": "37f619accde5383b32d939ada4974bbeaa39df5f36112dcb6d3bdc0cc1dffc46",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3f58ad9882b912b72b375ed20e8d02164bcbdfb5",
+      "infohash": "5b46944fcb186e5f74bae0d4fcba1355aaa9ca56",
+      "infohash_v2": "37f619accde5383b32d939ada4974bbeaa39df5f36112dcb6d3bdc0cc1dffc46",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T03:24:18.584Z",
+      "magnet": "magnet:?xt=urn:btih:5b46944fcb186e5f74bae0d4fcba1355aaa9ca56&xt=urn:btmh:122037f619accde5383b32d939ada4974bbeaa39df5f36112dcb6d3bdc0cc1dffc46&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongxin-Guo%2Ftrace-init%2F3f58ad9882b912b72b375ed20e8d02164bcbdfb5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5b46944fcb186e5f74bae0d4fcba1355aaa9ca56&xt=urn:btmh:122037f619accde5383b32d939ada4974bbeaa39df5f36112dcb6d3bdc0cc1dffc46&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongxin-Guo%2Ftrace-init%2F3f58ad9882b912b72b375ed20e8d02164bcbdfb5%2F"
+  ],
+  "torrents": []
+}

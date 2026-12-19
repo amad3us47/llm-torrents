@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zedgamer/parcimonia-lfm3-vl-2b-lora",
+  "fetched_at": "2026-12-19T09:07:09.691210+00:00",
+  "owner": "zedgamer",
+  "model": "parcimonia-lfm3-vl-2b-lora",
+  "swarms": [
+    {
+      "id": "dca858ef-cea7-4e46-b8fe-ece1c95ba936",
+      "revision": "cc18504f57fae2993d7d66ce8ff4698bc69a04a4",
+      "magnet": "",
+      "infohash": "a10d9e9e0bc5849eaed1911743dfe34642d80daa",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-11-19T06:50:06.199Z",
+      "infohashV2": "b0b8d2564276183a4d7f535424e5652968789e335634b9769a0aee99c68cb76e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cc18504f57fae2993d7d66ce8ff4698bc69a04a4",
+      "infohash": "a10d9e9e0bc5849eaed1911743dfe34642d80daa",
+      "infohash_v2": "b0b8d2564276183a4d7f535424e5652968789e335634b9769a0aee99c68cb76e",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-11-19T06:50:06.199Z",
+      "magnet": "magnet:?xt=urn:btih:a10d9e9e0bc5849eaed1911743dfe34642d80daa&dn=parcimonia-lfm3-vl-2b-lora"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a10d9e9e0bc5849eaed1911743dfe34642d80daa&dn=parcimonia-lfm3-vl-2b-lora"
+  ],
+  "torrents": []
+}

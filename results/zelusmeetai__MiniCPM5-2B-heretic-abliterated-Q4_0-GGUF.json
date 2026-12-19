@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/MiniCPM5-2B-heretic-abliterated-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:37.823007+00:00",
+  "owner": "zelusmeetai",
+  "model": "MiniCPM5-2B-heretic-abliterated-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "90e352b4-fd0b-415e-83f9-1741ab8762f1",
+      "revision": "5a3e924971af5db51d144bf7199d1ba2ad04563d",
+      "magnet": "magnet:?xt=urn:btih:25f401496d8e41f0436dc8d2adfc7ad5df11b276&xt=urn:btmh:122080516ca37929f763bafc0ff3d3c860b9e4e40f728a02758b33bf998d5e3037b9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMiniCPM5-2B-heretic-abliterated-Q4_0-GGUF%2F5a3e924971af5db51d144bf7199d1ba2ad04563d%2F",
+      "infohash": "25f401496d8e41f0436dc8d2adfc7ad5df11b276",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T09:27:24.794Z",
+      "infohashV2": "80516ca37929f763bafc0ff3d3c860b9e4e40f728a02758b33bf998d5e3037b9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5a3e924971af5db51d144bf7199d1ba2ad04563d",
+      "infohash": "25f401496d8e41f0436dc8d2adfc7ad5df11b276",
+      "infohash_v2": "80516ca37929f763bafc0ff3d3c860b9e4e40f728a02758b33bf998d5e3037b9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T09:27:24.794Z",
+      "magnet": "magnet:?xt=urn:btih:25f401496d8e41f0436dc8d2adfc7ad5df11b276&xt=urn:btmh:122080516ca37929f763bafc0ff3d3c860b9e4e40f728a02758b33bf998d5e3037b9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMiniCPM5-2B-heretic-abliterated-Q4_0-GGUF%2F5a3e924971af5db51d144bf7199d1ba2ad04563d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:25f401496d8e41f0436dc8d2adfc7ad5df11b276&xt=urn:btmh:122080516ca37929f763bafc0ff3d3c860b9e4e40f728a02758b33bf998d5e3037b9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMiniCPM5-2B-heretic-abliterated-Q4_0-GGUF%2F5a3e924971af5db51d144bf7199d1ba2ad04563d%2F"
+  ],
+  "torrents": []
+}

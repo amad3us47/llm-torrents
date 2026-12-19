@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yurih/gemma4-spiritual-v3-lora",
+  "fetched_at": "2026-12-19T08:36:50.562402+00:00",
+  "owner": "yurih",
+  "model": "gemma4-spiritual-v3-lora",
+  "swarms": [
+    {
+      "id": "64cb8e10-a53b-41da-b2cb-b313fe64bf60",
+      "revision": "c5b6a96ea2c0cf1bad7ef0e6fc60a99ab2a072fe",
+      "magnet": "magnet:?xt=urn:btih:efaba74f1998700bcb7fdcabf3da8aeb57c6045a&xt=urn:btmh:1220796f25b473dba49834eb5171d8199901b2a2e8476d0307bfcf9e51c3c52aef51&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyurih%2Fgemma4-spiritual-v3-lora%2Fc5b6a96ea2c0cf1bad7ef0e6fc60a99ab2a072fe%2F",
+      "infohash": "efaba74f1998700bcb7fdcabf3da8aeb57c6045a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T01:28:17.442Z",
+      "infohashV2": "796f25b473dba49834eb5171d8199901b2a2e8476d0307bfcf9e51c3c52aef51",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c5b6a96ea2c0cf1bad7ef0e6fc60a99ab2a072fe",
+      "infohash": "efaba74f1998700bcb7fdcabf3da8aeb57c6045a",
+      "infohash_v2": "796f25b473dba49834eb5171d8199901b2a2e8476d0307bfcf9e51c3c52aef51",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T01:28:17.442Z",
+      "magnet": "magnet:?xt=urn:btih:efaba74f1998700bcb7fdcabf3da8aeb57c6045a&xt=urn:btmh:1220796f25b473dba49834eb5171d8199901b2a2e8476d0307bfcf9e51c3c52aef51&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyurih%2Fgemma4-spiritual-v3-lora%2Fc5b6a96ea2c0cf1bad7ef0e6fc60a99ab2a072fe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:efaba74f1998700bcb7fdcabf3da8aeb57c6045a&xt=urn:btmh:1220796f25b473dba49834eb5171d8199901b2a2e8476d0307bfcf9e51c3c52aef51&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyurih%2Fgemma4-spiritual-v3-lora%2Fc5b6a96ea2c0cf1bad7ef0e6fc60a99ab2a072fe%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youngsangroh/whisper-small-finetuned-atco2-asr-atcosim",
+  "fetched_at": "2026-12-19T07:51:17.403580+00:00",
+  "owner": "youngsangroh",
+  "model": "whisper-small-finetuned-atco2-asr-atcosim",
+  "swarms": [
+    {
+      "id": "28eafcf8-7cd8-46f1-8cdd-700e07743250",
+      "revision": "872c1f2e35aa3731bf10bfb0577220e621830e3e",
+      "magnet": "magnet:?xt=urn:btih:1db32505f0b20ae16508ab893f6efe80790a9818&xt=urn:btmh:1220123c7a4bfe4bdf196fc06197857efa0bbd5f881b193e3121a4c40024333764d4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungsangroh%2Fwhisper-small-finetuned-atco2-asr-atcosim%2F872c1f2e35aa3731bf10bfb0577220e621830e3e%2F",
+      "infohash": "1db32505f0b20ae16508ab893f6efe80790a9818",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T23:49:51.188Z",
+      "infohashV2": "123c7a4bfe4bdf196fc06197857efa0bbd5f881b193e3121a4c40024333764d4",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "872c1f2e35aa3731bf10bfb0577220e621830e3e",
+      "infohash": "1db32505f0b20ae16508ab893f6efe80790a9818",
+      "infohash_v2": "123c7a4bfe4bdf196fc06197857efa0bbd5f881b193e3121a4c40024333764d4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T23:49:51.188Z",
+      "magnet": "magnet:?xt=urn:btih:1db32505f0b20ae16508ab893f6efe80790a9818&xt=urn:btmh:1220123c7a4bfe4bdf196fc06197857efa0bbd5f881b193e3121a4c40024333764d4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungsangroh%2Fwhisper-small-finetuned-atco2-asr-atcosim%2F872c1f2e35aa3731bf10bfb0577220e621830e3e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1db32505f0b20ae16508ab893f6efe80790a9818&xt=urn:btmh:1220123c7a4bfe4bdf196fc06197857efa0bbd5f881b193e3121a4c40024333764d4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungsangroh%2Fwhisper-small-finetuned-atco2-asr-atcosim%2F872c1f2e35aa3731bf10bfb0577220e621830e3e%2F"
+  ],
+  "torrents": []
+}

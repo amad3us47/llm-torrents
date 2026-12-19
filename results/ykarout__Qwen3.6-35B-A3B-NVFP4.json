@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/Qwen3.6-35B-A3B-NVFP4",
+  "fetched_at": "2026-12-19T07:28:18.230822+00:00",
+  "owner": "ykarout",
+  "model": "Qwen3.6-35B-A3B-NVFP4",
+  "swarms": [
+    {
+      "id": "98ee8816-f2b2-4004-8b4a-aff7d4d52b34",
+      "revision": "5093c2a1d4d263007b563753438caf75dadaec48",
+      "magnet": "magnet:?xt=urn:btih:71ffbef9df75362108127177e4bcf1bbf47db7d5&xt=urn:btmh:12200e60d2278d1378cdafdc74715d99966e6b070aa3c8173fae61108fa30637f219&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FQwen3.6-35B-A3B-NVFP4%2F5093c2a1d4d263007b563753438caf75dadaec48%2F",
+      "infohash": "71ffbef9df75362108127177e4bcf1bbf47db7d5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T09:31:38.684Z",
+      "infohashV2": "0e60d2278d1378cdafdc74715d99966e6b070aa3c8173fae61108fa30637f219",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5093c2a1d4d263007b563753438caf75dadaec48",
+      "infohash": "71ffbef9df75362108127177e4bcf1bbf47db7d5",
+      "infohash_v2": "0e60d2278d1378cdafdc74715d99966e6b070aa3c8173fae61108fa30637f219",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T09:31:38.684Z",
+      "magnet": "magnet:?xt=urn:btih:71ffbef9df75362108127177e4bcf1bbf47db7d5&xt=urn:btmh:12200e60d2278d1378cdafdc74715d99966e6b070aa3c8173fae61108fa30637f219&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FQwen3.6-35B-A3B-NVFP4%2F5093c2a1d4d263007b563753438caf75dadaec48%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:71ffbef9df75362108127177e4bcf1bbf47db7d5&xt=urn:btmh:12200e60d2278d1378cdafdc74715d99966e6b070aa3c8173fae61108fa30637f219&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FQwen3.6-35B-A3B-NVFP4%2F5093c2a1d4d263007b563753438caf75dadaec48%2F"
+  ],
+  "torrents": []
+}

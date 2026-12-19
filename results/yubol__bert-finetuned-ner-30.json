@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yubol/bert-finetuned-ner-30",
+  "fetched_at": "2026-12-19T08:23:45.293106+00:00",
+  "owner": "yubol",
+  "model": "bert-finetuned-ner-30",
+  "swarms": [
+    {
+      "id": "dc91f367-63fa-45e3-b166-62da65a0d86d",
+      "revision": "6678a71f8694eba0ec377a945fcd5631a71872cf",
+      "magnet": "magnet:?xt=urn:btih:a76bc146e98ba68304ef99a8d19f9b3743c665b9&xt=urn:btmh:1220e2baa580ff782e1abe51b44e8e88ad5a8b30b0555d37eecc975b4c9cbc82be14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyubol%2Fbert-finetuned-ner-30%2F6678a71f8694eba0ec377a945fcd5631a71872cf%2F",
+      "infohash": "a76bc146e98ba68304ef99a8d19f9b3743c665b9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T04:07:19.837Z",
+      "infohashV2": "e2baa580ff782e1abe51b44e8e88ad5a8b30b0555d37eecc975b4c9cbc82be14",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6678a71f8694eba0ec377a945fcd5631a71872cf",
+      "infohash": "a76bc146e98ba68304ef99a8d19f9b3743c665b9",
+      "infohash_v2": "e2baa580ff782e1abe51b44e8e88ad5a8b30b0555d37eecc975b4c9cbc82be14",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T04:07:19.837Z",
+      "magnet": "magnet:?xt=urn:btih:a76bc146e98ba68304ef99a8d19f9b3743c665b9&xt=urn:btmh:1220e2baa580ff782e1abe51b44e8e88ad5a8b30b0555d37eecc975b4c9cbc82be14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyubol%2Fbert-finetuned-ner-30%2F6678a71f8694eba0ec377a945fcd5631a71872cf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a76bc146e98ba68304ef99a8d19f9b3743c665b9&xt=urn:btmh:1220e2baa580ff782e1abe51b44e8e88ad5a8b30b0555d37eecc975b4c9cbc82be14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyubol%2Fbert-finetuned-ner-30%2F6678a71f8694eba0ec377a945fcd5631a71872cf%2F"
+  ],
+  "torrents": []
+}

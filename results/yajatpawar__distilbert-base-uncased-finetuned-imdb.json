@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yajatpawar/distilbert-base-uncased-finetuned-imdb",
+  "fetched_at": "2026-12-19T06:25:45.090927+00:00",
+  "owner": "yajatpawar",
+  "model": "distilbert-base-uncased-finetuned-imdb",
+  "swarms": [
+    {
+      "id": "6f94315f-8a44-4e5e-80ad-3eee27da5d25",
+      "revision": "99f605b7a5cd37dae7a13062b18167303130a673",
+      "magnet": "magnet:?xt=urn:btih:be1a53323816bc66a1994e4010c62af5f5d90e9a&xt=urn:btmh:1220757bc3265a445535ad59141e2b4f99535e9a564faab2f091b9cfc6c30252d29f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fdistilbert-base-uncased-finetuned-imdb%2F99f605b7a5cd37dae7a13062b18167303130a673%2F",
+      "infohash": "be1a53323816bc66a1994e4010c62af5f5d90e9a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:50:06.001Z",
+      "infohashV2": "757bc3265a445535ad59141e2b4f99535e9a564faab2f091b9cfc6c30252d29f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "99f605b7a5cd37dae7a13062b18167303130a673",
+      "infohash": "be1a53323816bc66a1994e4010c62af5f5d90e9a",
+      "infohash_v2": "757bc3265a445535ad59141e2b4f99535e9a564faab2f091b9cfc6c30252d29f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:50:06.001Z",
+      "magnet": "magnet:?xt=urn:btih:be1a53323816bc66a1994e4010c62af5f5d90e9a&xt=urn:btmh:1220757bc3265a445535ad59141e2b4f99535e9a564faab2f091b9cfc6c30252d29f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fdistilbert-base-uncased-finetuned-imdb%2F99f605b7a5cd37dae7a13062b18167303130a673%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:be1a53323816bc66a1994e4010c62af5f5d90e9a&xt=urn:btmh:1220757bc3265a445535ad59141e2b4f99535e9a564faab2f091b9cfc6c30252d29f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fdistilbert-base-uncased-finetuned-imdb%2F99f605b7a5cd37dae7a13062b18167303130a673%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zanafi/my-awesome-setfit-model",
+  "fetched_at": "2026-12-19T08:57:42.017943+00:00",
+  "owner": "zanafi",
+  "model": "my-awesome-setfit-model",
+  "swarms": [
+    {
+      "id": "73c8b112-3e03-4ccf-8ce4-57a33e75e101",
+      "revision": "abb5883b5c8f02e80cd4c0e2ac78c75e55536cd7",
+      "magnet": "magnet:?xt=urn:btih:f57184c5a34c3cbf6701106db40b183fba4075a2&xt=urn:btmh:1220d1dc1afdca7348b82004d58ca3296e7e4909414302b26319c69c643dcbd0bdb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanafi%2Fmy-awesome-setfit-model%2Fabb5883b5c8f02e80cd4c0e2ac78c75e55536cd7%2F",
+      "infohash": "f57184c5a34c3cbf6701106db40b183fba4075a2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T06:25:03.031Z",
+      "infohashV2": "d1dc1afdca7348b82004d58ca3296e7e4909414302b26319c69c643dcbd0bdb1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "abb5883b5c8f02e80cd4c0e2ac78c75e55536cd7",
+      "infohash": "f57184c5a34c3cbf6701106db40b183fba4075a2",
+      "infohash_v2": "d1dc1afdca7348b82004d58ca3296e7e4909414302b26319c69c643dcbd0bdb1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T06:25:03.031Z",
+      "magnet": "magnet:?xt=urn:btih:f57184c5a34c3cbf6701106db40b183fba4075a2&xt=urn:btmh:1220d1dc1afdca7348b82004d58ca3296e7e4909414302b26319c69c643dcbd0bdb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanafi%2Fmy-awesome-setfit-model%2Fabb5883b5c8f02e80cd4c0e2ac78c75e55536cd7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f57184c5a34c3cbf6701106db40b183fba4075a2&xt=urn:btmh:1220d1dc1afdca7348b82004d58ca3296e7e4909414302b26319c69c643dcbd0bdb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanafi%2Fmy-awesome-setfit-model%2Fabb5883b5c8f02e80cd4c0e2ac78c75e55536cd7%2F"
+  ],
+  "torrents": []
+}

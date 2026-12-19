@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhavinga/t5-v1.1-base-dutch-uncased",
+  "fetched_at": "2026-12-19T07:13:35.922827+00:00",
+  "owner": "yhavinga",
+  "model": "t5-v1.1-base-dutch-uncased",
+  "swarms": [
+    {
+      "id": "a08e07a2-7288-4e01-a6c6-3fb844de5896",
+      "revision": "8bb9f61d450b021d4b9afec758df588c7e04fb89",
+      "magnet": "magnet:?xt=urn:btih:ad69b20a63eabb746f4db90511ea96e657cc9d4c&xt=urn:btmh:1220932cac25f3185420fbb464091984926a6539f3a4f5c5f160a2966ccfef302b12&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-v1.1-base-dutch-uncased%2F8bb9f61d450b021d4b9afec758df588c7e04fb89%2F",
+      "infohash": "ad69b20a63eabb746f4db90511ea96e657cc9d4c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:34:01.957Z",
+      "infohashV2": "932cac25f3185420fbb464091984926a6539f3a4f5c5f160a2966ccfef302b12",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8bb9f61d450b021d4b9afec758df588c7e04fb89",
+      "infohash": "ad69b20a63eabb746f4db90511ea96e657cc9d4c",
+      "infohash_v2": "932cac25f3185420fbb464091984926a6539f3a4f5c5f160a2966ccfef302b12",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:34:01.957Z",
+      "magnet": "magnet:?xt=urn:btih:ad69b20a63eabb746f4db90511ea96e657cc9d4c&xt=urn:btmh:1220932cac25f3185420fbb464091984926a6539f3a4f5c5f160a2966ccfef302b12&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-v1.1-base-dutch-uncased%2F8bb9f61d450b021d4b9afec758df588c7e04fb89%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ad69b20a63eabb746f4db90511ea96e657cc9d4c&xt=urn:btmh:1220932cac25f3185420fbb464091984926a6539f3a4f5c5f160a2966ccfef302b12&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-v1.1-base-dutch-uncased%2F8bb9f61d450b021d4b9afec758df588c7e04fb89%2F"
+  ],
+  "torrents": []
+}

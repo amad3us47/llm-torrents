@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/Qwen2.5-14B-YOYO-V4-p2",
+  "fetched_at": "2026-12-19T08:05:22.335057+00:00",
+  "owner": "YOYO-AI",
+  "model": "Qwen2.5-14B-YOYO-V4-p2",
+  "swarms": [
+    {
+      "id": "dd27de17-8b5c-4073-986e-f6f86ba931b9",
+      "revision": "b31f3b567ccdd2b5b5834c773bc90367322c67b6",
+      "magnet": "magnet:?xt=urn:btih:10e89c87be981e708abda3f9d00661848f590184&xt=urn:btmh:12201075da9800a67b246882b38cc67a43c32a9280b6a00990d633c5cf1ecb8bd999&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen2.5-14B-YOYO-V4-p2%2Fb31f3b567ccdd2b5b5834c773bc90367322c67b6%2F",
+      "infohash": "10e89c87be981e708abda3f9d00661848f590184",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T09:25:36.103Z",
+      "infohashV2": "1075da9800a67b246882b38cc67a43c32a9280b6a00990d633c5cf1ecb8bd999",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b31f3b567ccdd2b5b5834c773bc90367322c67b6",
+      "infohash": "10e89c87be981e708abda3f9d00661848f590184",
+      "infohash_v2": "1075da9800a67b246882b38cc67a43c32a9280b6a00990d633c5cf1ecb8bd999",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T09:25:36.103Z",
+      "magnet": "magnet:?xt=urn:btih:10e89c87be981e708abda3f9d00661848f590184&xt=urn:btmh:12201075da9800a67b246882b38cc67a43c32a9280b6a00990d633c5cf1ecb8bd999&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen2.5-14B-YOYO-V4-p2%2Fb31f3b567ccdd2b5b5834c773bc90367322c67b6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:10e89c87be981e708abda3f9d00661848f590184&xt=urn:btmh:12201075da9800a67b246882b38cc67a43c32a9280b6a00990d633c5cf1ecb8bd999&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen2.5-14B-YOYO-V4-p2%2Fb31f3b567ccdd2b5b5834c773bc90367322c67b6%2F"
+  ],
+  "torrents": []
+}

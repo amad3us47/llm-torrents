@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuiseki/karasu-databricks-dolly-v0.1",
+  "fetched_at": "2026-12-19T08:29:30.730189+00:00",
+  "owner": "yuiseki",
+  "model": "karasu-databricks-dolly-v0.1",
+  "swarms": [
+    {
+      "id": "ce12e772-6ec0-4ff8-911f-7cda4f80bdd5",
+      "revision": "b774d0f1a4fed5a71a1a4b41af27ffa69a598ddb",
+      "magnet": "magnet:?xt=urn:btih:f3f98aa569819d31725fa81dbd6c2cc6b95018de&xt=urn:btmh:1220a856f817b2787c538eb5e0f491dc1b574eb31deafeaa511516d13d40996666be&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Fkarasu-databricks-dolly-v0.1%2Fb774d0f1a4fed5a71a1a4b41af27ffa69a598ddb%2F",
+      "infohash": "f3f98aa569819d31725fa81dbd6c2cc6b95018de",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T19:44:00.358Z",
+      "infohashV2": "a856f817b2787c538eb5e0f491dc1b574eb31deafeaa511516d13d40996666be",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b774d0f1a4fed5a71a1a4b41af27ffa69a598ddb",
+      "infohash": "f3f98aa569819d31725fa81dbd6c2cc6b95018de",
+      "infohash_v2": "a856f817b2787c538eb5e0f491dc1b574eb31deafeaa511516d13d40996666be",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T19:44:00.358Z",
+      "magnet": "magnet:?xt=urn:btih:f3f98aa569819d31725fa81dbd6c2cc6b95018de&xt=urn:btmh:1220a856f817b2787c538eb5e0f491dc1b574eb31deafeaa511516d13d40996666be&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Fkarasu-databricks-dolly-v0.1%2Fb774d0f1a4fed5a71a1a4b41af27ffa69a598ddb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f3f98aa569819d31725fa81dbd6c2cc6b95018de&xt=urn:btmh:1220a856f817b2787c538eb5e0f491dc1b574eb31deafeaa511516d13d40996666be&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Fkarasu-databricks-dolly-v0.1%2Fb774d0f1a4fed5a71a1a4b41af27ffa69a598ddb%2F"
+  ],
+  "torrents": []
+}

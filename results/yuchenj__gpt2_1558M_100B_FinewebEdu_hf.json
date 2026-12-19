@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuchenj/gpt2_1558M_100B_FinewebEdu_hf",
+  "fetched_at": "2026-12-19T08:23:59.751333+00:00",
+  "owner": "yuchenj",
+  "model": "gpt2_1558M_100B_FinewebEdu_hf",
+  "swarms": [
+    {
+      "id": "faac147b-2314-4369-acce-c581c570c099",
+      "revision": "6cba8f180004faaa4ccc6384c078b0ae32ac707f",
+      "magnet": "magnet:?xt=urn:btih:bb965dd45084d6356124606e124cc343b6e9b61c&xt=urn:btmh:1220143d5322f167f5bb27333ec6a345197fc1d64aa2dfa804a5311e1d4d7f695e13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchenj%2Fgpt2_1558M_100B_FinewebEdu_hf%2F6cba8f180004faaa4ccc6384c078b0ae32ac707f%2F",
+      "infohash": "bb965dd45084d6356124606e124cc343b6e9b61c",
+      "license": "mit",
+      "reviewedAt": "2026-12-19T01:33:37.586Z",
+      "infohashV2": "143d5322f167f5bb27333ec6a345197fc1d64aa2dfa804a5311e1d4d7f695e13",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6cba8f180004faaa4ccc6384c078b0ae32ac707f",
+      "infohash": "bb965dd45084d6356124606e124cc343b6e9b61c",
+      "infohash_v2": "143d5322f167f5bb27333ec6a345197fc1d64aa2dfa804a5311e1d4d7f695e13",
+      "license": "mit",
+      "reviewed_at": "2026-12-19T01:33:37.586Z",
+      "magnet": "magnet:?xt=urn:btih:bb965dd45084d6356124606e124cc343b6e9b61c&xt=urn:btmh:1220143d5322f167f5bb27333ec6a345197fc1d64aa2dfa804a5311e1d4d7f695e13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchenj%2Fgpt2_1558M_100B_FinewebEdu_hf%2F6cba8f180004faaa4ccc6384c078b0ae32ac707f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bb965dd45084d6356124606e124cc343b6e9b61c&xt=urn:btmh:1220143d5322f167f5bb27333ec6a345197fc1d64aa2dfa804a5311e1d4d7f695e13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchenj%2Fgpt2_1558M_100B_FinewebEdu_hf%2F6cba8f180004faaa4ccc6384c078b0ae32ac707f%2F"
+  ],
+  "torrents": []
+}

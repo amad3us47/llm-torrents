@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yokoe/first-DPO-without-remove-approach-v2",
+  "fetched_at": "2026-12-19T07:37:40.804468+00:00",
+  "owner": "yokoe",
+  "model": "first-DPO-without-remove-approach-v2",
+  "swarms": [
+    {
+      "id": "47d65908-df31-4908-b30b-2633becf648d",
+      "revision": "c17f93586603c7f19e8589cec746107b2c420833",
+      "magnet": "magnet:?xt=urn:btih:30c92148a163ab78de94cf9ea41ed73255225e94&xt=urn:btmh:1220b3bafa716575fbffe80bc0b48484edb483e202d48aad3fba1883a48f2d4eafb7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Ffirst-DPO-without-remove-approach-v2%2Fc17f93586603c7f19e8589cec746107b2c420833%2F",
+      "infohash": "30c92148a163ab78de94cf9ea41ed73255225e94",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:10:22.418Z",
+      "infohashV2": "b3bafa716575fbffe80bc0b48484edb483e202d48aad3fba1883a48f2d4eafb7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c17f93586603c7f19e8589cec746107b2c420833",
+      "infohash": "30c92148a163ab78de94cf9ea41ed73255225e94",
+      "infohash_v2": "b3bafa716575fbffe80bc0b48484edb483e202d48aad3fba1883a48f2d4eafb7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:10:22.418Z",
+      "magnet": "magnet:?xt=urn:btih:30c92148a163ab78de94cf9ea41ed73255225e94&xt=urn:btmh:1220b3bafa716575fbffe80bc0b48484edb483e202d48aad3fba1883a48f2d4eafb7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Ffirst-DPO-without-remove-approach-v2%2Fc17f93586603c7f19e8589cec746107b2c420833%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:30c92148a163ab78de94cf9ea41ed73255225e94&xt=urn:btmh:1220b3bafa716575fbffe80bc0b48484edb483e202d48aad3fba1883a48f2d4eafb7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Ffirst-DPO-without-remove-approach-v2%2Fc17f93586603c7f19e8589cec746107b2c420833%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoonChoongSung/Mixtral-8x7B-v0.1-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T07:41:58.814702+00:00",
+  "owner": "YoonChoongSung",
+  "model": "Mixtral-8x7B-v0.1-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "35ec1dfc-afc6-4e2e-8c5e-fc51577178e0",
+      "revision": "e75424457994e6e35c6c1eac57beeeb2e3678ea0",
+      "magnet": "magnet:?xt=urn:btih:6c769351aaa7c214c56280c0388b990bca6ea5b6&xt=urn:btmh:1220a84aed86494b6ddf3ea226445f8597ff85f53ebcb93b87385b5a9ff9a138800a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoonChoongSung%2FMixtral-8x7B-v0.1-Q4_K_M-GGUF%2Fe75424457994e6e35c6c1eac57beeeb2e3678ea0%2F",
+      "infohash": "6c769351aaa7c214c56280c0388b990bca6ea5b6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:55:30.843Z",
+      "infohashV2": "a84aed86494b6ddf3ea226445f8597ff85f53ebcb93b87385b5a9ff9a138800a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e75424457994e6e35c6c1eac57beeeb2e3678ea0",
+      "infohash": "6c769351aaa7c214c56280c0388b990bca6ea5b6",
+      "infohash_v2": "a84aed86494b6ddf3ea226445f8597ff85f53ebcb93b87385b5a9ff9a138800a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:55:30.843Z",
+      "magnet": "magnet:?xt=urn:btih:6c769351aaa7c214c56280c0388b990bca6ea5b6&xt=urn:btmh:1220a84aed86494b6ddf3ea226445f8597ff85f53ebcb93b87385b5a9ff9a138800a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoonChoongSung%2FMixtral-8x7B-v0.1-Q4_K_M-GGUF%2Fe75424457994e6e35c6c1eac57beeeb2e3678ea0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6c769351aaa7c214c56280c0388b990bca6ea5b6&xt=urn:btmh:1220a84aed86494b6ddf3ea226445f8597ff85f53ebcb93b87385b5a9ff9a138800a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoonChoongSung%2FMixtral-8x7B-v0.1-Q4_K_M-GGUF%2Fe75424457994e6e35c6c1eac57beeeb2e3678ea0%2F"
+  ],
+  "torrents": []
+}

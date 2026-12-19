@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeh-cycraft/Qwen4-35B-A3B-abliterated-NVFP4-Mixed-NVFP4PLE",
+  "fetched_at": "2026-12-19T07:02:51.806993+00:00",
+  "owner": "yeh-cycraft",
+  "model": "Qwen4-35B-A3B-abliterated-NVFP4-Mixed-NVFP4PLE",
+  "swarms": [
+    {
+      "id": "db235a3a-06ad-4ede-830f-7994efa4a32d",
+      "revision": "c0a624b2bc1ccb55cdde6eef21c197690704719d",
+      "magnet": "magnet:?xt=urn:btih:c55e901e5d3a8043780347120ca697328c004031&xt=urn:btmh:1220c63ff4779ee8fd743e75615a45199ed51d280408dcfe3eb53c331ca32ac7b427&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeh-cycraft%2FQwen4-35B-A3B-abliterated-NVFP4-Mixed-NVFP4PLE%2Fc0a624b2bc1ccb55cdde6eef21c197690704719d%2F",
+      "infohash": "c55e901e5d3a8043780347120ca697328c004031",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:31:49.330Z",
+      "infohashV2": "c63ff4779ee8fd743e75615a45199ed51d280408dcfe3eb53c331ca32ac7b427",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c0a624b2bc1ccb55cdde6eef21c197690704719d",
+      "infohash": "c55e901e5d3a8043780347120ca697328c004031",
+      "infohash_v2": "c63ff4779ee8fd743e75615a45199ed51d280408dcfe3eb53c331ca32ac7b427",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:31:49.330Z",
+      "magnet": "magnet:?xt=urn:btih:c55e901e5d3a8043780347120ca697328c004031&xt=urn:btmh:1220c63ff4779ee8fd743e75615a45199ed51d280408dcfe3eb53c331ca32ac7b427&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeh-cycraft%2FQwen4-35B-A3B-abliterated-NVFP4-Mixed-NVFP4PLE%2Fc0a624b2bc1ccb55cdde6eef21c197690704719d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c55e901e5d3a8043780347120ca697328c004031&xt=urn:btmh:1220c63ff4779ee8fd743e75615a45199ed51d280408dcfe3eb53c331ca32ac7b427&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeh-cycraft%2FQwen4-35B-A3B-abliterated-NVFP4-Mixed-NVFP4PLE%2Fc0a624b2bc1ccb55cdde6eef21c197690704719d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yemen2016/dfm_ED2",
+  "fetched_at": "2026-12-19T07:04:27.270563+00:00",
+  "owner": "yemen2016",
+  "model": "dfm_ED2",
+  "swarms": [
+    {
+      "id": "5339d359-c549-4478-8789-22f20a80fb34",
+      "revision": "b9afe937b79c4836d7067bfbacfef884f8782500",
+      "magnet": "magnet:?xt=urn:btih:0f2198afbcb85a17c99fab36ef7ae4c6d9020e1e&xt=urn:btmh:1220bc28f80f75984d05ff6160505735ca43114c5e029177a0915853a803c40ef22a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyemen2016%2Fdfm_ED2%2Fb9afe937b79c4836d7067bfbacfef884f8782500%2F",
+      "infohash": "0f2198afbcb85a17c99fab36ef7ae4c6d9020e1e",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T11:59:00.321Z",
+      "infohashV2": "bc28f80f75984d05ff6160505735ca43114c5e029177a0915853a803c40ef22a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b9afe937b79c4836d7067bfbacfef884f8782500",
+      "infohash": "0f2198afbcb85a17c99fab36ef7ae4c6d9020e1e",
+      "infohash_v2": "bc28f80f75984d05ff6160505735ca43114c5e029177a0915853a803c40ef22a",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T11:59:00.321Z",
+      "magnet": "magnet:?xt=urn:btih:0f2198afbcb85a17c99fab36ef7ae4c6d9020e1e&xt=urn:btmh:1220bc28f80f75984d05ff6160505735ca43114c5e029177a0915853a803c40ef22a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyemen2016%2Fdfm_ED2%2Fb9afe937b79c4836d7067bfbacfef884f8782500%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0f2198afbcb85a17c99fab36ef7ae4c6d9020e1e&xt=urn:btmh:1220bc28f80f75984d05ff6160505735ca43114c5e029177a0915853a803c40ef22a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyemen2016%2Fdfm_ED2%2Fb9afe937b79c4836d7067bfbacfef884f8782500%2F"
+  ],
+  "torrents": []
+}

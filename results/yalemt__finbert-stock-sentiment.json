@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yalemt/finbert-stock-sentiment",
+  "fetched_at": "2026-12-19T06:37:17.295607+00:00",
+  "owner": "yalemt",
+  "model": "finbert-stock-sentiment",
+  "swarms": [
+    {
+      "id": "32fc2f67-4314-4a94-ac2a-4bdbc995fc8b",
+      "revision": "e1bcd5a2971c6fefaad11a0fe97c8685c249ba78",
+      "magnet": "magnet:?xt=urn:btih:246350f686509fae4f2c82035fef596887796eb1&xt=urn:btmh:122061b3c8af0fd80def26876fa74911d78184314010709351b0a649e620fdfe049d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyalemt%2Ffinbert-stock-sentiment%2Fe1bcd5a2971c6fefaad11a0fe97c8685c249ba78%2F",
+      "infohash": "246350f686509fae4f2c82035fef596887796eb1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T18:55:21.853Z",
+      "infohashV2": "61b3c8af0fd80def26876fa74911d78184314010709351b0a649e620fdfe049d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e1bcd5a2971c6fefaad11a0fe97c8685c249ba78",
+      "infohash": "246350f686509fae4f2c82035fef596887796eb1",
+      "infohash_v2": "61b3c8af0fd80def26876fa74911d78184314010709351b0a649e620fdfe049d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T18:55:21.853Z",
+      "magnet": "magnet:?xt=urn:btih:246350f686509fae4f2c82035fef596887796eb1&xt=urn:btmh:122061b3c8af0fd80def26876fa74911d78184314010709351b0a649e620fdfe049d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyalemt%2Ffinbert-stock-sentiment%2Fe1bcd5a2971c6fefaad11a0fe97c8685c249ba78%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:246350f686509fae4f2c82035fef596887796eb1&xt=urn:btmh:122061b3c8af0fd80def26876fa74911d78184314010709351b0a649e620fdfe049d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyalemt%2Ffinbert-stock-sentiment%2Fe1bcd5a2971c6fefaad11a0fe97c8685c249ba78%2F"
+  ],
+  "torrents": []
+}

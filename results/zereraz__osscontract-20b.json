@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zereraz/osscontract-20b",
+  "fetched_at": "2026-12-19T09:20:22.507596+00:00",
+  "owner": "zereraz",
+  "model": "osscontract-20b",
+  "swarms": [
+    {
+      "id": "c417143e-265c-4739-ab98-087c3ba78266",
+      "revision": "1fbc0be7fe2e109597873c1ac3a084a71b72b28d",
+      "magnet": "magnet:?xt=urn:btih:a4e2966ccdb03dd7319dacd247deec31fa483683&xt=urn:btmh:12202405a0224c8026a1f1b52da4fced459f4131946974544060233112c640b34fb4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Fosscontract-20b%2F1fbc0be7fe2e109597873c1ac3a084a71b72b28d%2F",
+      "infohash": "a4e2966ccdb03dd7319dacd247deec31fa483683",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T17:24:39.753Z",
+      "infohashV2": "2405a0224c8026a1f1b52da4fced459f4131946974544060233112c640b34fb4",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1fbc0be7fe2e109597873c1ac3a084a71b72b28d",
+      "infohash": "a4e2966ccdb03dd7319dacd247deec31fa483683",
+      "infohash_v2": "2405a0224c8026a1f1b52da4fced459f4131946974544060233112c640b34fb4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T17:24:39.753Z",
+      "magnet": "magnet:?xt=urn:btih:a4e2966ccdb03dd7319dacd247deec31fa483683&xt=urn:btmh:12202405a0224c8026a1f1b52da4fced459f4131946974544060233112c640b34fb4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Fosscontract-20b%2F1fbc0be7fe2e109597873c1ac3a084a71b72b28d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a4e2966ccdb03dd7319dacd247deec31fa483683&xt=urn:btmh:12202405a0224c8026a1f1b52da4fced459f4131946974544060233112c640b34fb4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Fosscontract-20b%2F1fbc0be7fe2e109597873c1ac3a084a71b72b28d%2F"
+  ],
+  "torrents": []
+}

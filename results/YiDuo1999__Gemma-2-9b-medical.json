@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YiDuo1999/Gemma-2-9b-medical",
+  "fetched_at": "2026-12-19T07:15:28.302758+00:00",
+  "owner": "YiDuo1999",
+  "model": "Gemma-2-9b-medical",
+  "swarms": [
+    {
+      "id": "6052a755-d41a-42e6-bc60-0af86c0bd5df",
+      "revision": "c90d0c762576f8a7ff136fdd12dfaea1e4c5c1d7",
+      "magnet": "",
+      "infohash": "eaac6d36aad17aeb3a4afb5fb7ffe016f15aa9ba",
+      "license": "gemma",
+      "reviewedAt": "2026-12-18T23:50:47.657Z",
+      "infohashV2": "62bfdf50cbe8f4e7ed61f1dcc53e3cd340978812ef299daf8d74cc75f9ee7499",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c90d0c762576f8a7ff136fdd12dfaea1e4c5c1d7",
+      "infohash": "eaac6d36aad17aeb3a4afb5fb7ffe016f15aa9ba",
+      "infohash_v2": "62bfdf50cbe8f4e7ed61f1dcc53e3cd340978812ef299daf8d74cc75f9ee7499",
+      "license": "gemma",
+      "reviewed_at": "2026-12-18T23:50:47.657Z",
+      "magnet": "magnet:?xt=urn:btih:eaac6d36aad17aeb3a4afb5fb7ffe016f15aa9ba&dn=Gemma-2-9b-medical"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eaac6d36aad17aeb3a4afb5fb7ffe016f15aa9ba&dn=Gemma-2-9b-medical"
+  ],
+  "torrents": []
+}

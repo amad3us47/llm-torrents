@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoganjaneyulu/minicpm5-1b-gguf-f16",
+  "fetched_at": "2026-12-19T07:35:25.104254+00:00",
+  "owner": "yoganjaneyulu",
+  "model": "minicpm5-1b-gguf-f16",
+  "swarms": [
+    {
+      "id": "3ba26f9b-66d6-4c07-be57-011906266d69",
+      "revision": "55a78b6989fb3fc2dcdc709e8ef582594ddf1061",
+      "magnet": "magnet:?xt=urn:btih:5105b3588f0ac932ceac6fbb5af5500c376a51a8&xt=urn:btmh:122004826c70973f83a9fcf0ed45b5dfd45af53bfa0055e28d57341b174c4719acf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoganjaneyulu%2Fminicpm5-1b-gguf-f16%2F55a78b6989fb3fc2dcdc709e8ef582594ddf1061%2F",
+      "infohash": "5105b3588f0ac932ceac6fbb5af5500c376a51a8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T21:17:20.471Z",
+      "infohashV2": "04826c70973f83a9fcf0ed45b5dfd45af53bfa0055e28d57341b174c4719acf9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "55a78b6989fb3fc2dcdc709e8ef582594ddf1061",
+      "infohash": "5105b3588f0ac932ceac6fbb5af5500c376a51a8",
+      "infohash_v2": "04826c70973f83a9fcf0ed45b5dfd45af53bfa0055e28d57341b174c4719acf9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T21:17:20.471Z",
+      "magnet": "magnet:?xt=urn:btih:5105b3588f0ac932ceac6fbb5af5500c376a51a8&xt=urn:btmh:122004826c70973f83a9fcf0ed45b5dfd45af53bfa0055e28d57341b174c4719acf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoganjaneyulu%2Fminicpm5-1b-gguf-f16%2F55a78b6989fb3fc2dcdc709e8ef582594ddf1061%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5105b3588f0ac932ceac6fbb5af5500c376a51a8&xt=urn:btmh:122004826c70973f83a9fcf0ed45b5dfd45af53bfa0055e28d57341b174c4719acf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoganjaneyulu%2Fminicpm5-1b-gguf-f16%2F55a78b6989fb3fc2dcdc709e8ef582594ddf1061%2F"
+  ],
+  "torrents": []
+}

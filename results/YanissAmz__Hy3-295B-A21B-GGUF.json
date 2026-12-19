@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanissAmz/Hy3-295B-A21B-GGUF",
+  "fetched_at": "2026-12-19T06:45:11.789703+00:00",
+  "owner": "YanissAmz",
+  "model": "Hy3-295B-A21B-GGUF",
+  "swarms": [
+    {
+      "id": "4287a9e3-4633-4296-abc2-ccb3e342bcfe",
+      "revision": "970f1fd9a02a03fd38fa9560e523a48696d8799e",
+      "magnet": "magnet:?xt=urn:btih:6d19732c2c5b7bc35d9e13dd7c9630be296fa295&xt=urn:btmh:1220ac0cd0ab4f15ce5a5a717846b6062fba03783df169cb495b49a051b7f5369d13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanissAmz%2FHy3-295B-A21B-GGUF%2F970f1fd9a02a03fd38fa9560e523a48696d8799e%2F",
+      "infohash": "6d19732c2c5b7bc35d9e13dd7c9630be296fa295",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T21:59:49.419Z",
+      "infohashV2": "ac0cd0ab4f15ce5a5a717846b6062fba03783df169cb495b49a051b7f5369d13",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "970f1fd9a02a03fd38fa9560e523a48696d8799e",
+      "infohash": "6d19732c2c5b7bc35d9e13dd7c9630be296fa295",
+      "infohash_v2": "ac0cd0ab4f15ce5a5a717846b6062fba03783df169cb495b49a051b7f5369d13",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T21:59:49.419Z",
+      "magnet": "magnet:?xt=urn:btih:6d19732c2c5b7bc35d9e13dd7c9630be296fa295&xt=urn:btmh:1220ac0cd0ab4f15ce5a5a717846b6062fba03783df169cb495b49a051b7f5369d13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanissAmz%2FHy3-295B-A21B-GGUF%2F970f1fd9a02a03fd38fa9560e523a48696d8799e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6d19732c2c5b7bc35d9e13dd7c9630be296fa295&xt=urn:btmh:1220ac0cd0ab4f15ce5a5a717846b6062fba03783df169cb495b49a051b7f5369d13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanissAmz%2FHy3-295B-A21B-GGUF%2F970f1fd9a02a03fd38fa9560e523a48696d8799e%2F"
+  ],
+  "torrents": []
+}

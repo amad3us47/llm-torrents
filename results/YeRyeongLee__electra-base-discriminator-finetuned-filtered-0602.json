@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeRyeongLee/electra-base-discriminator-finetuned-filtered-0602",
+  "fetched_at": "2026-12-19T07:09:22.665166+00:00",
+  "owner": "YeRyeongLee",
+  "model": "electra-base-discriminator-finetuned-filtered-0602",
+  "swarms": [
+    {
+      "id": "4dc11a9f-d604-4b03-8a89-92e82d83d01d",
+      "revision": "3ef5cdd8874a2ff54b9747a8c13b15953cd432c0",
+      "magnet": "magnet:?xt=urn:btih:736f171e7b018bb8f3e7be26f85d21530d50013e&xt=urn:btmh:12205a6d59f5c89ec686c00df0d2a50ecdf0399c3edae4cc0eb2b44b099e5b5798ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Felectra-base-discriminator-finetuned-filtered-0602%2F3ef5cdd8874a2ff54b9747a8c13b15953cd432c0%2F",
+      "infohash": "736f171e7b018bb8f3e7be26f85d21530d50013e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T21:46:51.118Z",
+      "infohashV2": "5a6d59f5c89ec686c00df0d2a50ecdf0399c3edae4cc0eb2b44b099e5b5798ed",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3ef5cdd8874a2ff54b9747a8c13b15953cd432c0",
+      "infohash": "736f171e7b018bb8f3e7be26f85d21530d50013e",
+      "infohash_v2": "5a6d59f5c89ec686c00df0d2a50ecdf0399c3edae4cc0eb2b44b099e5b5798ed",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T21:46:51.118Z",
+      "magnet": "magnet:?xt=urn:btih:736f171e7b018bb8f3e7be26f85d21530d50013e&xt=urn:btmh:12205a6d59f5c89ec686c00df0d2a50ecdf0399c3edae4cc0eb2b44b099e5b5798ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Felectra-base-discriminator-finetuned-filtered-0602%2F3ef5cdd8874a2ff54b9747a8c13b15953cd432c0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:736f171e7b018bb8f3e7be26f85d21530d50013e&xt=urn:btmh:12205a6d59f5c89ec686c00df0d2a50ecdf0399c3edae4cc0eb2b44b099e5b5798ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Felectra-base-discriminator-finetuned-filtered-0602%2F3ef5cdd8874a2ff54b9747a8c13b15953cd432c0%2F"
+  ],
+  "torrents": []
+}

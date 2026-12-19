@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Sophon-Realtime-32B-Flash-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:17:05.087200+00:00",
+  "owner": "Xylolabs",
+  "model": "Sophon-Realtime-32B-Flash-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "fdfde609-a969-4a3d-8abd-b45ac2ae242b",
+      "revision": "6925b4f31795c30dec60b8d034e6ad726acffbb0",
+      "magnet": "magnet:?xt=urn:btih:9906e8e8390ed8e6e1b2e1bed92a5c56a060c614&xt=urn:btmh:12201bb6ea8a2dbc9a1d291ff3d6ecb8d9b312265541642b70ae1f17d14c09712359&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSophon-Realtime-32B-Flash-Tenstorrent-Tensix%2F6925b4f31795c30dec60b8d034e6ad726acffbb0%2F",
+      "infohash": "9906e8e8390ed8e6e1b2e1bed92a5c56a060c614",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T11:10:03.911Z",
+      "infohashV2": "1bb6ea8a2dbc9a1d291ff3d6ecb8d9b312265541642b70ae1f17d14c09712359",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6925b4f31795c30dec60b8d034e6ad726acffbb0",
+      "infohash": "9906e8e8390ed8e6e1b2e1bed92a5c56a060c614",
+      "infohash_v2": "1bb6ea8a2dbc9a1d291ff3d6ecb8d9b312265541642b70ae1f17d14c09712359",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T11:10:03.911Z",
+      "magnet": "magnet:?xt=urn:btih:9906e8e8390ed8e6e1b2e1bed92a5c56a060c614&xt=urn:btmh:12201bb6ea8a2dbc9a1d291ff3d6ecb8d9b312265541642b70ae1f17d14c09712359&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSophon-Realtime-32B-Flash-Tenstorrent-Tensix%2F6925b4f31795c30dec60b8d034e6ad726acffbb0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9906e8e8390ed8e6e1b2e1bed92a5c56a060c614&xt=urn:btmh:12201bb6ea8a2dbc9a1d291ff3d6ecb8d9b312265541642b70ae1f17d14c09712359&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSophon-Realtime-32B-Flash-Tenstorrent-Tensix%2F6925b4f31795c30dec60b8d034e6ad726acffbb0%2F"
+  ],
+  "torrents": []
+}

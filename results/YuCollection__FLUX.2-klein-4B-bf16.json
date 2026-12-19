@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuCollection/FLUX.2-klein-4B-bf16",
+  "fetched_at": "2026-12-19T08:24:53.504296+00:00",
+  "owner": "YuCollection",
+  "model": "FLUX.2-klein-4B-bf16",
+  "swarms": [
+    {
+      "id": "bd6e3b5b-4e5e-441b-b5a9-babd1fa8b1ff",
+      "revision": "52c06ed85ca331e728e5351d31a1a22865247a22",
+      "magnet": "magnet:?xt=urn:btih:65b75c03f395e633082dc5b17e9daea4dafd0922&xt=urn:btmh:1220192faa2b53d49cad37ebcf910429532da598121d5c0c5cb03a21952f5b76af93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2FFLUX.2-klein-4B-bf16%2F52c06ed85ca331e728e5351d31a1a22865247a22%2F",
+      "infohash": "65b75c03f395e633082dc5b17e9daea4dafd0922",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T00:45:45.324Z",
+      "infohashV2": "192faa2b53d49cad37ebcf910429532da598121d5c0c5cb03a21952f5b76af93",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "52c06ed85ca331e728e5351d31a1a22865247a22",
+      "infohash": "65b75c03f395e633082dc5b17e9daea4dafd0922",
+      "infohash_v2": "192faa2b53d49cad37ebcf910429532da598121d5c0c5cb03a21952f5b76af93",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T00:45:45.324Z",
+      "magnet": "magnet:?xt=urn:btih:65b75c03f395e633082dc5b17e9daea4dafd0922&xt=urn:btmh:1220192faa2b53d49cad37ebcf910429532da598121d5c0c5cb03a21952f5b76af93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2FFLUX.2-klein-4B-bf16%2F52c06ed85ca331e728e5351d31a1a22865247a22%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:65b75c03f395e633082dc5b17e9daea4dafd0922&xt=urn:btmh:1220192faa2b53d49cad37ebcf910429532da598121d5c0c5cb03a21952f5b76af93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2FFLUX.2-klein-4B-bf16%2F52c06ed85ca331e728e5351d31a1a22865247a22%2F"
+  ],
+  "torrents": []
+}

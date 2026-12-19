@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/mxbai-embed-xsmall-v1-QC",
+  "fetched_at": "2026-12-19T06:03:37.403084+00:00",
+  "owner": "Xylolabs",
+  "model": "mxbai-embed-xsmall-v1-QC",
+  "swarms": [
+    {
+      "id": "1e06110e-198c-4863-b651-f67a0cc93938",
+      "revision": "63055f517ab8468e12449b8f98c3b38da571ac38",
+      "magnet": "magnet:?xt=urn:btih:f9620d490fe4fc880d7788f24edf69483143b84f&xt=urn:btmh:1220242ebce7dd2be012b428426f40ea0e2995599ed3e7d1bedc5f2958ea49a86939&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmxbai-embed-xsmall-v1-QC%2F63055f517ab8468e12449b8f98c3b38da571ac38%2F",
+      "infohash": "f9620d490fe4fc880d7788f24edf69483143b84f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T03:44:28.157Z",
+      "infohashV2": "242ebce7dd2be012b428426f40ea0e2995599ed3e7d1bedc5f2958ea49a86939",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "63055f517ab8468e12449b8f98c3b38da571ac38",
+      "infohash": "f9620d490fe4fc880d7788f24edf69483143b84f",
+      "infohash_v2": "242ebce7dd2be012b428426f40ea0e2995599ed3e7d1bedc5f2958ea49a86939",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T03:44:28.157Z",
+      "magnet": "magnet:?xt=urn:btih:f9620d490fe4fc880d7788f24edf69483143b84f&xt=urn:btmh:1220242ebce7dd2be012b428426f40ea0e2995599ed3e7d1bedc5f2958ea49a86939&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmxbai-embed-xsmall-v1-QC%2F63055f517ab8468e12449b8f98c3b38da571ac38%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f9620d490fe4fc880d7788f24edf69483143b84f&xt=urn:btmh:1220242ebce7dd2be012b428426f40ea0e2995599ed3e7d1bedc5f2958ea49a86939&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmxbai-embed-xsmall-v1-QC%2F63055f517ab8468e12449b8f98c3b38da571ac38%2F"
+  ],
+  "torrents": []
+}

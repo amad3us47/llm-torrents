@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yacht/latte-mc-bert-base-chinese-ws",
+  "fetched_at": "2026-12-19T06:22:45.831952+00:00",
+  "owner": "yacht",
+  "model": "latte-mc-bert-base-chinese-ws",
+  "swarms": [
+    {
+      "id": "4c30fc24-4ade-454d-93dc-5ec78a3afcc2",
+      "revision": "7ce48ee11f651fd8948ac01dab3fb9f74658042e",
+      "magnet": "magnet:?xt=urn:btih:792a0cf1cdc6caf2fd0d2ec42f3e17818b56624f&xt=urn:btmh:1220ae11f106d881ddbe77022916990b4a489318e4cc57d564ae8264eab8dc3bac57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyacht%2Flatte-mc-bert-base-chinese-ws%2F7ce48ee11f651fd8948ac01dab3fb9f74658042e%2F",
+      "infohash": "792a0cf1cdc6caf2fd0d2ec42f3e17818b56624f",
+      "license": "cc-by-sa-4.0",
+      "reviewedAt": "2026-12-18T10:44:46.472Z",
+      "infohashV2": "ae11f106d881ddbe77022916990b4a489318e4cc57d564ae8264eab8dc3bac57",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7ce48ee11f651fd8948ac01dab3fb9f74658042e",
+      "infohash": "792a0cf1cdc6caf2fd0d2ec42f3e17818b56624f",
+      "infohash_v2": "ae11f106d881ddbe77022916990b4a489318e4cc57d564ae8264eab8dc3bac57",
+      "license": "cc-by-sa-4.0",
+      "reviewed_at": "2026-12-18T10:44:46.472Z",
+      "magnet": "magnet:?xt=urn:btih:792a0cf1cdc6caf2fd0d2ec42f3e17818b56624f&xt=urn:btmh:1220ae11f106d881ddbe77022916990b4a489318e4cc57d564ae8264eab8dc3bac57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyacht%2Flatte-mc-bert-base-chinese-ws%2F7ce48ee11f651fd8948ac01dab3fb9f74658042e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:792a0cf1cdc6caf2fd0d2ec42f3e17818b56624f&xt=urn:btmh:1220ae11f106d881ddbe77022916990b4a489318e4cc57d564ae8264eab8dc3bac57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyacht%2Flatte-mc-bert-base-chinese-ws%2F7ce48ee11f651fd8948ac01dab3fb9f74658042e%2F"
+  ],
+  "torrents": []
+}

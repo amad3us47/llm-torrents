@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zed122/Qwen2.5-0.5B-W4A16-G128",
+  "fetched_at": "2026-12-19T09:07:05.353473+00:00",
+  "owner": "zed122",
+  "model": "Qwen2.5-0.5B-W4A16-G128",
+  "swarms": [
+    {
+      "id": "4a83cc02-7bfb-4409-9ef0-2867eb80082f",
+      "revision": "81d555396d2a485c5365708783da27262a5deaf2",
+      "magnet": "magnet:?xt=urn:btih:068d5cd9ead0eb5dafe9da7c8be1827e7c3698bd&xt=urn:btmh:1220468b8d0c7f91ecdcf36d466a5285ed4aae967e74ff4bd9e491797fec0a811ff5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2FQwen2.5-0.5B-W4A16-G128%2F81d555396d2a485c5365708783da27262a5deaf2%2F",
+      "infohash": "068d5cd9ead0eb5dafe9da7c8be1827e7c3698bd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T06:55:06.760Z",
+      "infohashV2": "468b8d0c7f91ecdcf36d466a5285ed4aae967e74ff4bd9e491797fec0a811ff5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "81d555396d2a485c5365708783da27262a5deaf2",
+      "infohash": "068d5cd9ead0eb5dafe9da7c8be1827e7c3698bd",
+      "infohash_v2": "468b8d0c7f91ecdcf36d466a5285ed4aae967e74ff4bd9e491797fec0a811ff5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T06:55:06.760Z",
+      "magnet": "magnet:?xt=urn:btih:068d5cd9ead0eb5dafe9da7c8be1827e7c3698bd&xt=urn:btmh:1220468b8d0c7f91ecdcf36d466a5285ed4aae967e74ff4bd9e491797fec0a811ff5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2FQwen2.5-0.5B-W4A16-G128%2F81d555396d2a485c5365708783da27262a5deaf2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:068d5cd9ead0eb5dafe9da7c8be1827e7c3698bd&xt=urn:btmh:1220468b8d0c7f91ecdcf36d466a5285ed4aae967e74ff4bd9e491797fec0a811ff5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2FQwen2.5-0.5B-W4A16-G128%2F81d555396d2a485c5365708783da27262a5deaf2%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yurih/gemma4-utilitarianism-v1-lora",
+  "fetched_at": "2026-12-19T08:36:54.882503+00:00",
+  "owner": "yurih",
+  "model": "gemma4-utilitarianism-v1-lora",
+  "swarms": [
+    {
+      "id": "35f5f0d6-5333-48bf-8c33-fb21ea248c6b",
+      "revision": "a98ff23bfbf5ed105b5635f37d3c5bae7e77cea5",
+      "magnet": "magnet:?xt=urn:btih:c003639f74666b9e70d8cf95a6f120cdb8197768&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyurih%2Fgemma4-utilitarianism-v1-lora%2Fa98ff23bfbf5ed105b5635f37d3c5bae7e77cea5%2F",
+      "infohash": "c003639f74666b9e70d8cf95a6f120cdb8197768",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-17T08:57:33.243Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a98ff23bfbf5ed105b5635f37d3c5bae7e77cea5",
+      "infohash": "c003639f74666b9e70d8cf95a6f120cdb8197768",
+      "infohash_v2": null,
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-17T08:57:33.243Z",
+      "magnet": "magnet:?xt=urn:btih:c003639f74666b9e70d8cf95a6f120cdb8197768&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyurih%2Fgemma4-utilitarianism-v1-lora%2Fa98ff23bfbf5ed105b5635f37d3c5bae7e77cea5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c003639f74666b9e70d8cf95a6f120cdb8197768&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyurih%2Fgemma4-utilitarianism-v1-lora%2Fa98ff23bfbf5ed105b5635f37d3c5bae7e77cea5%2F"
+  ],
+  "torrents": []
+}

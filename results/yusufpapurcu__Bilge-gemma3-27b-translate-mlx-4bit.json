@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yusufpapurcu/Bilge-gemma3-27b-translate-mlx-4bit",
+  "fetched_at": "2026-12-19T08:39:34.371053+00:00",
+  "owner": "yusufpapurcu",
+  "model": "Bilge-gemma3-27b-translate-mlx-4bit",
+  "swarms": [
+    {
+      "id": "b525716a-da56-4c69-beee-a5f53c8a184b",
+      "revision": "de2bbf8ecdab0b2c1ee6a4d8839eda2dc64c7c04",
+      "magnet": "",
+      "infohash": "70e72028a2f588885834867b7c5134b391b1ac5a",
+      "license": "gemma",
+      "reviewedAt": "2026-12-11T11:48:28.064Z",
+      "infohashV2": "2bda8ba02dc3db2478d50e080f263216176dcb69908005ca6e7b5f84ec0e083c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "de2bbf8ecdab0b2c1ee6a4d8839eda2dc64c7c04",
+      "infohash": "70e72028a2f588885834867b7c5134b391b1ac5a",
+      "infohash_v2": "2bda8ba02dc3db2478d50e080f263216176dcb69908005ca6e7b5f84ec0e083c",
+      "license": "gemma",
+      "reviewed_at": "2026-12-11T11:48:28.064Z",
+      "magnet": "magnet:?xt=urn:btih:70e72028a2f588885834867b7c5134b391b1ac5a&dn=Bilge-gemma3-27b-translate-mlx-4bit"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:70e72028a2f588885834867b7c5134b391b1ac5a&dn=Bilge-gemma3-27b-translate-mlx-4bit"
+  ],
+  "torrents": []
+}

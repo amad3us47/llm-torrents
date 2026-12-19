@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuxi-liu-wired/CSD",
+  "fetched_at": "2026-12-19T08:43:40.021112+00:00",
+  "owner": "yuxi-liu-wired",
+  "model": "CSD",
+  "swarms": [
+    {
+      "id": "ac7bddd2-3baa-4bed-b5fc-86e1007e7994",
+      "revision": "cd2dac3ad9398e42906127bc44988a6de47abe68",
+      "magnet": "magnet:?xt=urn:btih:d2da6f6d670f6a453c528988f3131f8211b50948&xt=urn:btmh:122030cc406f85ab3f4d8ed865dc0d8db2ff1cf65f4e17c4b611c696783ff1bcd599&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxi-liu-wired%2FCSD%2Fcd2dac3ad9398e42906127bc44988a6de47abe68%2F",
+      "infohash": "d2da6f6d670f6a453c528988f3131f8211b50948",
+      "license": "mit",
+      "reviewedAt": "2026-12-01T02:26:32.522Z",
+      "infohashV2": "30cc406f85ab3f4d8ed865dc0d8db2ff1cf65f4e17c4b611c696783ff1bcd599",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cd2dac3ad9398e42906127bc44988a6de47abe68",
+      "infohash": "d2da6f6d670f6a453c528988f3131f8211b50948",
+      "infohash_v2": "30cc406f85ab3f4d8ed865dc0d8db2ff1cf65f4e17c4b611c696783ff1bcd599",
+      "license": "mit",
+      "reviewed_at": "2026-12-01T02:26:32.522Z",
+      "magnet": "magnet:?xt=urn:btih:d2da6f6d670f6a453c528988f3131f8211b50948&xt=urn:btmh:122030cc406f85ab3f4d8ed865dc0d8db2ff1cf65f4e17c4b611c696783ff1bcd599&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxi-liu-wired%2FCSD%2Fcd2dac3ad9398e42906127bc44988a6de47abe68%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d2da6f6d670f6a453c528988f3131f8211b50948&xt=urn:btmh:122030cc406f85ab3f4d8ed865dc0d8db2ff1cf65f4e17c4b611c696783ff1bcd599&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxi-liu-wired%2FCSD%2Fcd2dac3ad9398e42906127bc44988a6de47abe68%2F"
+  ],
+  "torrents": []
+}

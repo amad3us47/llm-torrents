@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yjkim0000/Qwen3-8B-Overlap-GGUF",
+  "fetched_at": "2026-12-19T07:25:11.862671+00:00",
+  "owner": "yjkim0000",
+  "model": "Qwen3-8B-Overlap-GGUF",
+  "swarms": [
+    {
+      "id": "a303aa84-fa24-47c0-839d-1050ad55c685",
+      "revision": "153b45655d4bde1336a43c9711ded312836298f5",
+      "magnet": "magnet:?xt=urn:btih:53bd80c20917a7900cb22314c6b1f5ebdb52b53d&xt=urn:btmh:12201e9174877706044091daefaca9aa4bd7e6624d0378253536481ba5ea06f60051&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjkim0000%2FQwen3-8B-Overlap-GGUF%2F153b45655d4bde1336a43c9711ded312836298f5%2F",
+      "infohash": "53bd80c20917a7900cb22314c6b1f5ebdb52b53d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T05:58:54.170Z",
+      "infohashV2": "1e9174877706044091daefaca9aa4bd7e6624d0378253536481ba5ea06f60051",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "153b45655d4bde1336a43c9711ded312836298f5",
+      "infohash": "53bd80c20917a7900cb22314c6b1f5ebdb52b53d",
+      "infohash_v2": "1e9174877706044091daefaca9aa4bd7e6624d0378253536481ba5ea06f60051",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T05:58:54.170Z",
+      "magnet": "magnet:?xt=urn:btih:53bd80c20917a7900cb22314c6b1f5ebdb52b53d&xt=urn:btmh:12201e9174877706044091daefaca9aa4bd7e6624d0378253536481ba5ea06f60051&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjkim0000%2FQwen3-8B-Overlap-GGUF%2F153b45655d4bde1336a43c9711ded312836298f5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:53bd80c20917a7900cb22314c6b1f5ebdb52b53d&xt=urn:btmh:12201e9174877706044091daefaca9aa4bd7e6624d0378253536481ba5ea06f60051&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjkim0000%2FQwen3-8B-Overlap-GGUF%2F153b45655d4bde1336a43c9711ded312836298f5%2F"
+  ],
+  "torrents": []
+}

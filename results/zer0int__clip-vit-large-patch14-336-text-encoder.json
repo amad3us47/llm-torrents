@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zer0int/clip-vit-large-patch14-336-text-encoder",
+  "fetched_at": "2026-12-19T09:19:26.695197+00:00",
+  "owner": "zer0int",
+  "model": "clip-vit-large-patch14-336-text-encoder",
+  "swarms": [
+    {
+      "id": "5acdd03e-a710-43a5-ac78-3ad43bf30aaf",
+      "revision": "c109d26fcd903b51fccc2ef80217f4424be0dd57",
+      "magnet": "magnet:?xt=urn:btih:d95d4c5dd83c57282fb964c99c6ecf04e1c8c463&xt=urn:btmh:12206a33cd141e7a521caf3fd3ce75dd9f44f6439c62a4ba7634b0ef02afa8096e1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2Fclip-vit-large-patch14-336-text-encoder%2Fc109d26fcd903b51fccc2ef80217f4424be0dd57%2F",
+      "infohash": "d95d4c5dd83c57282fb964c99c6ecf04e1c8c463",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T08:20:45.029Z",
+      "infohashV2": "6a33cd141e7a521caf3fd3ce75dd9f44f6439c62a4ba7634b0ef02afa8096e1b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c109d26fcd903b51fccc2ef80217f4424be0dd57",
+      "infohash": "d95d4c5dd83c57282fb964c99c6ecf04e1c8c463",
+      "infohash_v2": "6a33cd141e7a521caf3fd3ce75dd9f44f6439c62a4ba7634b0ef02afa8096e1b",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T08:20:45.029Z",
+      "magnet": "magnet:?xt=urn:btih:d95d4c5dd83c57282fb964c99c6ecf04e1c8c463&xt=urn:btmh:12206a33cd141e7a521caf3fd3ce75dd9f44f6439c62a4ba7634b0ef02afa8096e1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2Fclip-vit-large-patch14-336-text-encoder%2Fc109d26fcd903b51fccc2ef80217f4424be0dd57%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d95d4c5dd83c57282fb964c99c6ecf04e1c8c463&xt=urn:btmh:12206a33cd141e7a521caf3fd3ce75dd9f44f6439c62a4ba7634b0ef02afa8096e1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2Fclip-vit-large-patch14-336-text-encoder%2Fc109d26fcd903b51fccc2ef80217f4424be0dd57%2F"
+  ],
+  "torrents": []
+}

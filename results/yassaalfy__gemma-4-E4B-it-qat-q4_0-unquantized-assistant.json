@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yassaalfy/gemma-4-E4B-it-qat-q4_0-unquantized-assistant",
+  "fetched_at": "2026-12-19T06:53:08.688652+00:00",
+  "owner": "yassaalfy",
+  "model": "gemma-4-E4B-it-qat-q4_0-unquantized-assistant",
+  "swarms": [
+    {
+      "id": "5fcc8221-4087-4710-8d36-db2beaf6fe7f",
+      "revision": "6b32d1040bfabffa411b9ec6f782949cd211f720",
+      "magnet": "magnet:?xt=urn:btih:88422209fc72981ccbfaf73c32a62158f8dc4f94&xt=urn:btmh:122044320ef33893f492b054b4239215380256fa1578560582d566333e0d661120d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyassaalfy%2Fgemma-4-E4B-it-qat-q4_0-unquantized-assistant%2F6b32d1040bfabffa411b9ec6f782949cd211f720%2F",
+      "infohash": "88422209fc72981ccbfaf73c32a62158f8dc4f94",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T23:59:03.248Z",
+      "infohashV2": "44320ef33893f492b054b4239215380256fa1578560582d566333e0d661120d0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6b32d1040bfabffa411b9ec6f782949cd211f720",
+      "infohash": "88422209fc72981ccbfaf73c32a62158f8dc4f94",
+      "infohash_v2": "44320ef33893f492b054b4239215380256fa1578560582d566333e0d661120d0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T23:59:03.248Z",
+      "magnet": "magnet:?xt=urn:btih:88422209fc72981ccbfaf73c32a62158f8dc4f94&xt=urn:btmh:122044320ef33893f492b054b4239215380256fa1578560582d566333e0d661120d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyassaalfy%2Fgemma-4-E4B-it-qat-q4_0-unquantized-assistant%2F6b32d1040bfabffa411b9ec6f782949cd211f720%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:88422209fc72981ccbfaf73c32a62158f8dc4f94&xt=urn:btmh:122044320ef33893f492b054b4239215380256fa1578560582d566333e0d661120d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyassaalfy%2Fgemma-4-E4B-it-qat-q4_0-unquantized-assistant%2F6b32d1040bfabffa411b9ec6f782949cd211f720%2F"
+  ],
+  "torrents": []
+}

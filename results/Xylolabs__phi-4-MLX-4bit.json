@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/phi-4-MLX-4bit",
+  "fetched_at": "2026-12-19T06:05:35.054851+00:00",
+  "owner": "Xylolabs",
+  "model": "phi-4-MLX-4bit",
+  "swarms": [
+    {
+      "id": "dc89aab4-a3ce-4b44-ab87-66ded1e6d10f",
+      "revision": "92e4c16cf65458bd675c647fe2051e64b70dd04b",
+      "magnet": "magnet:?xt=urn:btih:85e455e0eefd3aaaa25b98607743cfd54da658db&xt=urn:btmh:1220908f0e1dbc5d187e0f995df9591b8b245cdf8256bc8b9b011e3acb11bb57d0e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fphi-4-MLX-4bit%2F92e4c16cf65458bd675c647fe2051e64b70dd04b%2F",
+      "infohash": "85e455e0eefd3aaaa25b98607743cfd54da658db",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T10:42:35.734Z",
+      "infohashV2": "908f0e1dbc5d187e0f995df9591b8b245cdf8256bc8b9b011e3acb11bb57d0e9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "92e4c16cf65458bd675c647fe2051e64b70dd04b",
+      "infohash": "85e455e0eefd3aaaa25b98607743cfd54da658db",
+      "infohash_v2": "908f0e1dbc5d187e0f995df9591b8b245cdf8256bc8b9b011e3acb11bb57d0e9",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T10:42:35.734Z",
+      "magnet": "magnet:?xt=urn:btih:85e455e0eefd3aaaa25b98607743cfd54da658db&xt=urn:btmh:1220908f0e1dbc5d187e0f995df9591b8b245cdf8256bc8b9b011e3acb11bb57d0e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fphi-4-MLX-4bit%2F92e4c16cf65458bd675c647fe2051e64b70dd04b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:85e455e0eefd3aaaa25b98607743cfd54da658db&xt=urn:btmh:1220908f0e1dbc5d187e0f995df9591b8b245cdf8256bc8b9b011e3acb11bb57d0e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fphi-4-MLX-4bit%2F92e4c16cf65458bd675c647fe2051e64b70dd04b%2F"
+  ],
+  "torrents": []
+}

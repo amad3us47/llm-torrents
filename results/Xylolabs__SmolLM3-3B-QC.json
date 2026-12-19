@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/SmolLM3-3B-QC",
+  "fetched_at": "2026-12-19T06:16:32.975493+00:00",
+  "owner": "Xylolabs",
+  "model": "SmolLM3-3B-QC",
+  "swarms": [
+    {
+      "id": "c28ffdc6-9f6b-4615-bbc7-8848cc0e4f83",
+      "revision": "527922f2c1b2eca4ee9d8b6dae2e4e357e8c3cf5",
+      "magnet": "magnet:?xt=urn:btih:6170c1ed90494bf422155d346335ecafcd16d92a&xt=urn:btmh:1220200b0766e1870a40662c09669162f8c2fb48d36077ebb9dce1fa9cf49ab38b82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolLM3-3B-QC%2F527922f2c1b2eca4ee9d8b6dae2e4e357e8c3cf5%2F",
+      "infohash": "6170c1ed90494bf422155d346335ecafcd16d92a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T18:58:59.777Z",
+      "infohashV2": "200b0766e1870a40662c09669162f8c2fb48d36077ebb9dce1fa9cf49ab38b82",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "527922f2c1b2eca4ee9d8b6dae2e4e357e8c3cf5",
+      "infohash": "6170c1ed90494bf422155d346335ecafcd16d92a",
+      "infohash_v2": "200b0766e1870a40662c09669162f8c2fb48d36077ebb9dce1fa9cf49ab38b82",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T18:58:59.777Z",
+      "magnet": "magnet:?xt=urn:btih:6170c1ed90494bf422155d346335ecafcd16d92a&xt=urn:btmh:1220200b0766e1870a40662c09669162f8c2fb48d36077ebb9dce1fa9cf49ab38b82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolLM3-3B-QC%2F527922f2c1b2eca4ee9d8b6dae2e4e357e8c3cf5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6170c1ed90494bf422155d346335ecafcd16d92a&xt=urn:btmh:1220200b0766e1870a40662c09669162f8c2fb48d36077ebb9dce1fa9cf49ab38b82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolLM3-3B-QC%2F527922f2c1b2eca4ee9d8b6dae2e4e357e8c3cf5%2F"
+  ],
+  "torrents": []
+}

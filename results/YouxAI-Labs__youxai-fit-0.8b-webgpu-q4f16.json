@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YouxAI-Labs/youxai-fit-0.8b-webgpu-q4f16",
+  "fetched_at": "2026-12-19T08:04:47.430996+00:00",
+  "owner": "YouxAI-Labs",
+  "model": "youxai-fit-0.8b-webgpu-q4f16",
+  "swarms": [
+    {
+      "id": "65279260-d6f8-49d2-918f-150b561b2e90",
+      "revision": "0a1cbbf15377954e682c24e33714735b22c498c8",
+      "magnet": "magnet:?xt=urn:btih:c7a73cf25d27092aa81c367a0bfa2abe27d1d9bb&xt=urn:btmh:1220a19a59c82cdbfabcbdabea237a00c606a09d61e5935b75da05cb740a56e7541d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouxAI-Labs%2Fyouxai-fit-0.8b-webgpu-q4f16%2F0a1cbbf15377954e682c24e33714735b22c498c8%2F",
+      "infohash": "c7a73cf25d27092aa81c367a0bfa2abe27d1d9bb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T18:48:38.873Z",
+      "infohashV2": "a19a59c82cdbfabcbdabea237a00c606a09d61e5935b75da05cb740a56e7541d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0a1cbbf15377954e682c24e33714735b22c498c8",
+      "infohash": "c7a73cf25d27092aa81c367a0bfa2abe27d1d9bb",
+      "infohash_v2": "a19a59c82cdbfabcbdabea237a00c606a09d61e5935b75da05cb740a56e7541d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T18:48:38.873Z",
+      "magnet": "magnet:?xt=urn:btih:c7a73cf25d27092aa81c367a0bfa2abe27d1d9bb&xt=urn:btmh:1220a19a59c82cdbfabcbdabea237a00c606a09d61e5935b75da05cb740a56e7541d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouxAI-Labs%2Fyouxai-fit-0.8b-webgpu-q4f16%2F0a1cbbf15377954e682c24e33714735b22c498c8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c7a73cf25d27092aa81c367a0bfa2abe27d1d9bb&xt=urn:btmh:1220a19a59c82cdbfabcbdabea237a00c606a09d61e5935b75da05cb740a56e7541d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouxAI-Labs%2Fyouxai-fit-0.8b-webgpu-q4f16%2F0a1cbbf15377954e682c24e33714735b22c498c8%2F"
+  ],
+  "torrents": []
+}

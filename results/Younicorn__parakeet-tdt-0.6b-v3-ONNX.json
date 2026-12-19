@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/parakeet-tdt-0.6b-v3-ONNX",
+  "fetched_at": "2026-12-19T07:55:13.903845+00:00",
+  "owner": "Younicorn",
+  "model": "parakeet-tdt-0.6b-v3-ONNX",
+  "swarms": [
+    {
+      "id": "5ae374d2-1c23-4a21-b434-4690c75446f4",
+      "revision": "58968ee630c378690af8d5f3c74713afb8b69b25",
+      "magnet": "magnet:?xt=urn:btih:4b76c041c5251f76b071cba69a65878c853105f1&xt=urn:btmh:1220aae08bd16292f1153798aaa6fd69483a5b665abe72569db9686bfae58c93b646&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fparakeet-tdt-0.6b-v3-ONNX%2F58968ee630c378690af8d5f3c74713afb8b69b25%2F",
+      "infohash": "4b76c041c5251f76b071cba69a65878c853105f1",
+      "license": "cc-by-4.0",
+      "reviewedAt": "2026-12-12T07:28:00.323Z",
+      "infohashV2": "aae08bd16292f1153798aaa6fd69483a5b665abe72569db9686bfae58c93b646",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "58968ee630c378690af8d5f3c74713afb8b69b25",
+      "infohash": "4b76c041c5251f76b071cba69a65878c853105f1",
+      "infohash_v2": "aae08bd16292f1153798aaa6fd69483a5b665abe72569db9686bfae58c93b646",
+      "license": "cc-by-4.0",
+      "reviewed_at": "2026-12-12T07:28:00.323Z",
+      "magnet": "magnet:?xt=urn:btih:4b76c041c5251f76b071cba69a65878c853105f1&xt=urn:btmh:1220aae08bd16292f1153798aaa6fd69483a5b665abe72569db9686bfae58c93b646&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fparakeet-tdt-0.6b-v3-ONNX%2F58968ee630c378690af8d5f3c74713afb8b69b25%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4b76c041c5251f76b071cba69a65878c853105f1&xt=urn:btmh:1220aae08bd16292f1153798aaa6fd69483a5b665abe72569db9686bfae58c93b646&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fparakeet-tdt-0.6b-v3-ONNX%2F58968ee630c378690af8d5f3c74713afb8b69b25%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelk12/MTM-Merge-gemma-2-9B",
+  "fetched_at": "2026-12-19T09:10:38.551580+00:00",
+  "owner": "zelk12",
+  "model": "MTM-Merge-gemma-2-9B",
+  "swarms": [
+    {
+      "id": "40f15175-65c5-41b3-98ea-63c460a6bf99",
+      "revision": "843f23c68cf50f5bdc0206f93e72ce0f9feeca6e",
+      "magnet": "",
+      "infohash": "a89572f9b5b9c608eb1e110706edaee17def3129",
+      "license": "gemma",
+      "reviewedAt": "2026-12-15T06:30:57.428Z",
+      "infohashV2": "0ef0f89159714d97eead8ee9f68113d86d342b650c397361855fe8b47c7f5fed",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "843f23c68cf50f5bdc0206f93e72ce0f9feeca6e",
+      "infohash": "a89572f9b5b9c608eb1e110706edaee17def3129",
+      "infohash_v2": "0ef0f89159714d97eead8ee9f68113d86d342b650c397361855fe8b47c7f5fed",
+      "license": "gemma",
+      "reviewed_at": "2026-12-15T06:30:57.428Z",
+      "magnet": "magnet:?xt=urn:btih:a89572f9b5b9c608eb1e110706edaee17def3129&dn=MTM-Merge-gemma-2-9B"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a89572f9b5b9c608eb1e110706edaee17def3129&dn=MTM-Merge-gemma-2-9B"
+  ],
+  "torrents": []
+}

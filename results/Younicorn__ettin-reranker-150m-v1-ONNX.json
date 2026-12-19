@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/ettin-reranker-150m-v1-ONNX",
+  "fetched_at": "2026-12-19T07:53:12.019280+00:00",
+  "owner": "Younicorn",
+  "model": "ettin-reranker-150m-v1-ONNX",
+  "swarms": [
+    {
+      "id": "6b42f5b0-7890-4e13-b608-b732dbd44912",
+      "revision": "64a4d249a6fdb9a0e8739a0cafdc28e63a397844",
+      "magnet": "magnet:?xt=urn:btih:d34efec04b9e748432c01cc3b61ca48b63f94155&xt=urn:btmh:1220e472babc1aa85d6b00a975ef5d8132539c903502ef9ab465294094fd9d490b35&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fettin-reranker-150m-v1-ONNX%2F64a4d249a6fdb9a0e8739a0cafdc28e63a397844%2F",
+      "infohash": "d34efec04b9e748432c01cc3b61ca48b63f94155",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T03:44:40.030Z",
+      "infohashV2": "e472babc1aa85d6b00a975ef5d8132539c903502ef9ab465294094fd9d490b35",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "64a4d249a6fdb9a0e8739a0cafdc28e63a397844",
+      "infohash": "d34efec04b9e748432c01cc3b61ca48b63f94155",
+      "infohash_v2": "e472babc1aa85d6b00a975ef5d8132539c903502ef9ab465294094fd9d490b35",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T03:44:40.030Z",
+      "magnet": "magnet:?xt=urn:btih:d34efec04b9e748432c01cc3b61ca48b63f94155&xt=urn:btmh:1220e472babc1aa85d6b00a975ef5d8132539c903502ef9ab465294094fd9d490b35&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fettin-reranker-150m-v1-ONNX%2F64a4d249a6fdb9a0e8739a0cafdc28e63a397844%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d34efec04b9e748432c01cc3b61ca48b63f94155&xt=urn:btmh:1220e472babc1aa85d6b00a975ef5d8132539c903502ef9ab465294094fd9d490b35&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fettin-reranker-150m-v1-ONNX%2F64a4d249a6fdb9a0e8739a0cafdc28e63a397844%2F"
+  ],
+  "torrents": []
+}

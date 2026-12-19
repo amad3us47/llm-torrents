@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykirpichev/distilhubert-finetuned-gtzan",
+  "fetched_at": "2026-12-19T07:28:27.061667+00:00",
+  "owner": "ykirpichev",
+  "model": "distilhubert-finetuned-gtzan",
+  "swarms": [
+    {
+      "id": "6c833ef9-1653-4f95-ab8c-0eb0890a846c",
+      "revision": "643ec31f3600fb7e610c1243a38a50ad7cab3a82",
+      "magnet": "magnet:?xt=urn:btih:157aafcdc1d1ccf09888cd316504d41e405a2326&xt=urn:btmh:1220e0a49e1679b8712572e79636b0d4788e681ba1918825280f9dde30437e8e671c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykirpichev%2Fdistilhubert-finetuned-gtzan%2F643ec31f3600fb7e610c1243a38a50ad7cab3a82%2F",
+      "infohash": "157aafcdc1d1ccf09888cd316504d41e405a2326",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T22:42:39.314Z",
+      "infohashV2": "e0a49e1679b8712572e79636b0d4788e681ba1918825280f9dde30437e8e671c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "643ec31f3600fb7e610c1243a38a50ad7cab3a82",
+      "infohash": "157aafcdc1d1ccf09888cd316504d41e405a2326",
+      "infohash_v2": "e0a49e1679b8712572e79636b0d4788e681ba1918825280f9dde30437e8e671c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T22:42:39.314Z",
+      "magnet": "magnet:?xt=urn:btih:157aafcdc1d1ccf09888cd316504d41e405a2326&xt=urn:btmh:1220e0a49e1679b8712572e79636b0d4788e681ba1918825280f9dde30437e8e671c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykirpichev%2Fdistilhubert-finetuned-gtzan%2F643ec31f3600fb7e610c1243a38a50ad7cab3a82%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:157aafcdc1d1ccf09888cd316504d41e405a2326&xt=urn:btmh:1220e0a49e1679b8712572e79636b0d4788e681ba1918825280f9dde30437e8e671c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykirpichev%2Fdistilhubert-finetuned-gtzan%2F643ec31f3600fb7e610c1243a38a50ad7cab3a82%2F"
+  ],
+  "torrents": []
+}

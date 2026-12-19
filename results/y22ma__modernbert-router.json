@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y22ma/modernbert-router",
+  "fetched_at": "2026-12-19T06:21:49.686304+00:00",
+  "owner": "y22ma",
+  "model": "modernbert-router",
+  "swarms": [
+    {
+      "id": "b5f7b90b-20fb-4b63-82cc-b2a44f893dd4",
+      "revision": "04f63144a9a36d13e966725e76d91013447d442e",
+      "magnet": "magnet:?xt=urn:btih:b0cb1db79db3ec0ee9f944395bc42105eb373d69&xt=urn:btmh:122079fad62650144c5b30b48862cd3ae88ab78e6e70cc3ac7387ed69115636e8675&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fmodernbert-router%2F04f63144a9a36d13e966725e76d91013447d442e%2F",
+      "infohash": "b0cb1db79db3ec0ee9f944395bc42105eb373d69",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:50:15.369Z",
+      "infohashV2": "79fad62650144c5b30b48862cd3ae88ab78e6e70cc3ac7387ed69115636e8675",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "04f63144a9a36d13e966725e76d91013447d442e",
+      "infohash": "b0cb1db79db3ec0ee9f944395bc42105eb373d69",
+      "infohash_v2": "79fad62650144c5b30b48862cd3ae88ab78e6e70cc3ac7387ed69115636e8675",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:50:15.369Z",
+      "magnet": "magnet:?xt=urn:btih:b0cb1db79db3ec0ee9f944395bc42105eb373d69&xt=urn:btmh:122079fad62650144c5b30b48862cd3ae88ab78e6e70cc3ac7387ed69115636e8675&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fmodernbert-router%2F04f63144a9a36d13e966725e76d91013447d442e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b0cb1db79db3ec0ee9f944395bc42105eb373d69&xt=urn:btmh:122079fad62650144c5b30b48862cd3ae88ab78e6e70cc3ac7387ed69115636e8675&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fmodernbert-router%2F04f63144a9a36d13e966725e76d91013447d442e%2F"
+  ],
+  "torrents": []
+}

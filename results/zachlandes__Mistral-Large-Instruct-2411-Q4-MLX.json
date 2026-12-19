@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zachlandes/Mistral-Large-Instruct-2411-Q4-MLX",
+  "fetched_at": "2026-12-19T08:50:34.073671+00:00",
+  "owner": "zachlandes",
+  "model": "Mistral-Large-Instruct-2411-Q4-MLX",
+  "swarms": [
+    {
+      "id": "62c71df7-ce3d-450e-a4a0-ff8aef5332b2",
+      "revision": "9d69491e16068d452038f5d53f391b07fc05c9bc",
+      "magnet": "magnet:?xt=urn:btih:db3006384eb710f870731275e4e7e5089d0c9f65&xt=urn:btmh:1220a1be66e3482c9210cea6ba44f59ae62df85796083b40fdbb24abb96d9e25251e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachlandes%2FMistral-Large-Instruct-2411-Q4-MLX%2F9d69491e16068d452038f5d53f391b07fc05c9bc%2F",
+      "infohash": "db3006384eb710f870731275e4e7e5089d0c9f65",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:39:19.383Z",
+      "infohashV2": "a1be66e3482c9210cea6ba44f59ae62df85796083b40fdbb24abb96d9e25251e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9d69491e16068d452038f5d53f391b07fc05c9bc",
+      "infohash": "db3006384eb710f870731275e4e7e5089d0c9f65",
+      "infohash_v2": "a1be66e3482c9210cea6ba44f59ae62df85796083b40fdbb24abb96d9e25251e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:39:19.383Z",
+      "magnet": "magnet:?xt=urn:btih:db3006384eb710f870731275e4e7e5089d0c9f65&xt=urn:btmh:1220a1be66e3482c9210cea6ba44f59ae62df85796083b40fdbb24abb96d9e25251e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachlandes%2FMistral-Large-Instruct-2411-Q4-MLX%2F9d69491e16068d452038f5d53f391b07fc05c9bc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:db3006384eb710f870731275e4e7e5089d0c9f65&xt=urn:btmh:1220a1be66e3482c9210cea6ba44f59ae62df85796083b40fdbb24abb96d9e25251e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachlandes%2FMistral-Large-Instruct-2411-Q4-MLX%2F9d69491e16068d452038f5d53f391b07fc05c9bc%2F"
+  ],
+  "torrents": []
+}

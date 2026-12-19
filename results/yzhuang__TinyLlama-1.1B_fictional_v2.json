@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yzhuang/TinyLlama-1.1B_fictional_v2",
+  "fetched_at": "2026-12-19T08:48:14.032720+00:00",
+  "owner": "yzhuang",
+  "model": "TinyLlama-1.1B_fictional_v2",
+  "swarms": [
+    {
+      "id": "923c04c4-d1ef-4719-9b31-459056363f07",
+      "revision": "964272af78d1d996d5eca9f44ffe7458ec576ce4",
+      "magnet": "magnet:?xt=urn:btih:35383a77526e46af55b5eec74434b5ecbe11cc7e&xt=urn:btmh:122042585baa3adafb56e237ad60efc3a90c3b39471ac414ca194ca87400b1a6f25d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzhuang%2FTinyLlama-1.1B_fictional_v2%2F964272af78d1d996d5eca9f44ffe7458ec576ce4%2F",
+      "infohash": "35383a77526e46af55b5eec74434b5ecbe11cc7e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:29:50.047Z",
+      "infohashV2": "42585baa3adafb56e237ad60efc3a90c3b39471ac414ca194ca87400b1a6f25d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "964272af78d1d996d5eca9f44ffe7458ec576ce4",
+      "infohash": "35383a77526e46af55b5eec74434b5ecbe11cc7e",
+      "infohash_v2": "42585baa3adafb56e237ad60efc3a90c3b39471ac414ca194ca87400b1a6f25d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:29:50.047Z",
+      "magnet": "magnet:?xt=urn:btih:35383a77526e46af55b5eec74434b5ecbe11cc7e&xt=urn:btmh:122042585baa3adafb56e237ad60efc3a90c3b39471ac414ca194ca87400b1a6f25d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzhuang%2FTinyLlama-1.1B_fictional_v2%2F964272af78d1d996d5eca9f44ffe7458ec576ce4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:35383a77526e46af55b5eec74434b5ecbe11cc7e&xt=urn:btmh:122042585baa3adafb56e237ad60efc3a90c3b39471ac414ca194ca87400b1a6f25d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzhuang%2FTinyLlama-1.1B_fictional_v2%2F964272af78d1d996d5eca9f44ffe7458ec576ce4%2F"
+  ],
+  "torrents": []
+}

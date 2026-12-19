@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Sophon-Realtime-4B-Flash-MLX-8bit",
+  "fetched_at": "2026-12-19T06:17:12.643490+00:00",
+  "owner": "Xylolabs",
+  "model": "Sophon-Realtime-4B-Flash-MLX-8bit",
+  "swarms": [
+    {
+      "id": "c8ec4a37-e2df-4f15-89e9-d47cc1eaa155",
+      "revision": "279117a4e5da338868e1bc8ea07cb2fe1d88f4fb",
+      "magnet": "magnet:?xt=urn:btih:6d77af248bf5ebcfdb9206830e14bc5742dbd88e&xt=urn:btmh:122048e771ea79ec275b44012834562ac668a5870d07d0b88173be44dbfde16bff0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSophon-Realtime-4B-Flash-MLX-8bit%2F279117a4e5da338868e1bc8ea07cb2fe1d88f4fb%2F",
+      "infohash": "6d77af248bf5ebcfdb9206830e14bc5742dbd88e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T07:41:40.148Z",
+      "infohashV2": "48e771ea79ec275b44012834562ac668a5870d07d0b88173be44dbfde16bff0e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "279117a4e5da338868e1bc8ea07cb2fe1d88f4fb",
+      "infohash": "6d77af248bf5ebcfdb9206830e14bc5742dbd88e",
+      "infohash_v2": "48e771ea79ec275b44012834562ac668a5870d07d0b88173be44dbfde16bff0e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T07:41:40.148Z",
+      "magnet": "magnet:?xt=urn:btih:6d77af248bf5ebcfdb9206830e14bc5742dbd88e&xt=urn:btmh:122048e771ea79ec275b44012834562ac668a5870d07d0b88173be44dbfde16bff0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSophon-Realtime-4B-Flash-MLX-8bit%2F279117a4e5da338868e1bc8ea07cb2fe1d88f4fb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6d77af248bf5ebcfdb9206830e14bc5742dbd88e&xt=urn:btmh:122048e771ea79ec275b44012834562ac668a5870d07d0b88173be44dbfde16bff0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSophon-Realtime-4B-Flash-MLX-8bit%2F279117a4e5da338868e1bc8ea07cb2fe1d88f4fb%2F"
+  ],
+  "torrents": []
+}

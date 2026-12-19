@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaindanaharper/qwen3.5-4b-mmbu-track3",
+  "fetched_at": "2026-12-19T08:52:56.395581+00:00",
+  "owner": "zaindanaharper",
+  "model": "qwen3.5-4b-mmbu-track3",
+  "swarms": [
+    {
+      "id": "5dbf172e-f171-4064-9194-929ff7deef45",
+      "revision": "3f0b350b12b5d59de4f9e1c6f4969037f47f2504",
+      "magnet": "magnet:?xt=urn:btih:b7a93868b57dbf497bea75bdf474552e2d29d4fc&xt=urn:btmh:1220d4fbc8b2081d34dda7a637b4ea97e9371d9bd0994365810ccdb813d1b4a8399f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaindanaharper%2Fqwen3.5-4b-mmbu-track3%2F3f0b350b12b5d59de4f9e1c6f4969037f47f2504%2F",
+      "infohash": "b7a93868b57dbf497bea75bdf474552e2d29d4fc",
+      "license": "cc-by-sa-4.0",
+      "reviewedAt": "2026-12-09T04:34:19.197Z",
+      "infohashV2": "d4fbc8b2081d34dda7a637b4ea97e9371d9bd0994365810ccdb813d1b4a8399f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3f0b350b12b5d59de4f9e1c6f4969037f47f2504",
+      "infohash": "b7a93868b57dbf497bea75bdf474552e2d29d4fc",
+      "infohash_v2": "d4fbc8b2081d34dda7a637b4ea97e9371d9bd0994365810ccdb813d1b4a8399f",
+      "license": "cc-by-sa-4.0",
+      "reviewed_at": "2026-12-09T04:34:19.197Z",
+      "magnet": "magnet:?xt=urn:btih:b7a93868b57dbf497bea75bdf474552e2d29d4fc&xt=urn:btmh:1220d4fbc8b2081d34dda7a637b4ea97e9371d9bd0994365810ccdb813d1b4a8399f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaindanaharper%2Fqwen3.5-4b-mmbu-track3%2F3f0b350b12b5d59de4f9e1c6f4969037f47f2504%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b7a93868b57dbf497bea75bdf474552e2d29d4fc&xt=urn:btmh:1220d4fbc8b2081d34dda7a637b4ea97e9371d9bd0994365810ccdb813d1b4a8399f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaindanaharper%2Fqwen3.5-4b-mmbu-track3%2F3f0b350b12b5d59de4f9e1c6f4969037f47f2504%2F"
+  ],
+  "torrents": []
+}

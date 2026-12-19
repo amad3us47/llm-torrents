@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/ResNet-50-QCS6490",
+  "fetched_at": "2026-12-19T06:14:58.801100+00:00",
+  "owner": "Xylolabs",
+  "model": "ResNet-50-QCS6490",
+  "swarms": [
+    {
+      "id": "7c8f85d9-e23a-451a-9d06-4a62e2794398",
+      "revision": "e63ffde055d21e9edd98b173a4ba3ce628f34f0c",
+      "magnet": "magnet:?xt=urn:btih:7cb4a99dd93270039dd6d630516ea93ae98c2a59&xt=urn:btmh:122096a9de374998e0f5ac7d848d52b4ead3634a5783c02d9341ce319b2badc02e0d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FResNet-50-QCS6490%2Fe63ffde055d21e9edd98b173a4ba3ce628f34f0c%2F",
+      "infohash": "7cb4a99dd93270039dd6d630516ea93ae98c2a59",
+      "license": "bsd-3-clause",
+      "reviewedAt": "2026-12-14T17:49:19.356Z",
+      "infohashV2": "96a9de374998e0f5ac7d848d52b4ead3634a5783c02d9341ce319b2badc02e0d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e63ffde055d21e9edd98b173a4ba3ce628f34f0c",
+      "infohash": "7cb4a99dd93270039dd6d630516ea93ae98c2a59",
+      "infohash_v2": "96a9de374998e0f5ac7d848d52b4ead3634a5783c02d9341ce319b2badc02e0d",
+      "license": "bsd-3-clause",
+      "reviewed_at": "2026-12-14T17:49:19.356Z",
+      "magnet": "magnet:?xt=urn:btih:7cb4a99dd93270039dd6d630516ea93ae98c2a59&xt=urn:btmh:122096a9de374998e0f5ac7d848d52b4ead3634a5783c02d9341ce319b2badc02e0d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FResNet-50-QCS6490%2Fe63ffde055d21e9edd98b173a4ba3ce628f34f0c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7cb4a99dd93270039dd6d630516ea93ae98c2a59&xt=urn:btmh:122096a9de374998e0f5ac7d848d52b4ead3634a5783c02d9341ce319b2badc02e0d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FResNet-50-QCS6490%2Fe63ffde055d21e9edd98b173a4ba3ce628f34f0c%2F"
+  ],
+  "torrents": []
+}

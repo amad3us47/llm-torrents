@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeungNLP/firefly-gemma-7b",
+  "fetched_at": "2026-12-19T07:10:47.493873+00:00",
+  "owner": "YeungNLP",
+  "model": "firefly-gemma-7b",
+  "swarms": [
+    {
+      "id": "eba62830-652d-4568-9307-cf3158968841",
+      "revision": "05eb5fd0f7e3ca301eb1c0bbdd84b60794572553",
+      "magnet": "magnet:?xt=urn:btih:a3b3f51d800cbfb1b73ee8d66a53789cdb20f34c&xt=urn:btmh:122004af91497f5874921f7532845037b72097981a089f8a576a712bef7e283026df&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeungNLP%2Ffirefly-gemma-7b%2F05eb5fd0f7e3ca301eb1c0bbdd84b60794572553%2F",
+      "infohash": "a3b3f51d800cbfb1b73ee8d66a53789cdb20f34c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T19:09:45.287Z",
+      "infohashV2": "04af91497f5874921f7532845037b72097981a089f8a576a712bef7e283026df",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "05eb5fd0f7e3ca301eb1c0bbdd84b60794572553",
+      "infohash": "a3b3f51d800cbfb1b73ee8d66a53789cdb20f34c",
+      "infohash_v2": "04af91497f5874921f7532845037b72097981a089f8a576a712bef7e283026df",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T19:09:45.287Z",
+      "magnet": "magnet:?xt=urn:btih:a3b3f51d800cbfb1b73ee8d66a53789cdb20f34c&xt=urn:btmh:122004af91497f5874921f7532845037b72097981a089f8a576a712bef7e283026df&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeungNLP%2Ffirefly-gemma-7b%2F05eb5fd0f7e3ca301eb1c0bbdd84b60794572553%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a3b3f51d800cbfb1b73ee8d66a53789cdb20f34c&xt=urn:btmh:122004af91497f5874921f7532845037b72097981a089f8a576a712bef7e283026df&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeungNLP%2Ffirefly-gemma-7b%2F05eb5fd0f7e3ca301eb1c0bbdd84b60794572553%2F"
+  ],
+  "torrents": []
+}

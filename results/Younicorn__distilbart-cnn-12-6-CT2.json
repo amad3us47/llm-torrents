@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/distilbart-cnn-12-6-CT2",
+  "fetched_at": "2026-12-19T07:52:49.392751+00:00",
+  "owner": "Younicorn",
+  "model": "distilbart-cnn-12-6-CT2",
+  "swarms": [
+    {
+      "id": "f92aa213-1f7c-47c8-a066-8fa867bbbb70",
+      "revision": "ecb1f0a659b1b138f33555c499e3d86e6ee9c3de",
+      "magnet": "magnet:?xt=urn:btih:1f74a542eaa9edfc516818c307be34af6f856fd0&xt=urn:btmh:1220c20808fda506c813890869155b365e9f5b2c25b6106ac9ebe08d45eb56ff4a1d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistilbart-cnn-12-6-CT2%2Fecb1f0a659b1b138f33555c499e3d86e6ee9c3de%2F",
+      "infohash": "1f74a542eaa9edfc516818c307be34af6f856fd0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T02:40:41.468Z",
+      "infohashV2": "c20808fda506c813890869155b365e9f5b2c25b6106ac9ebe08d45eb56ff4a1d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ecb1f0a659b1b138f33555c499e3d86e6ee9c3de",
+      "infohash": "1f74a542eaa9edfc516818c307be34af6f856fd0",
+      "infohash_v2": "c20808fda506c813890869155b365e9f5b2c25b6106ac9ebe08d45eb56ff4a1d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T02:40:41.468Z",
+      "magnet": "magnet:?xt=urn:btih:1f74a542eaa9edfc516818c307be34af6f856fd0&xt=urn:btmh:1220c20808fda506c813890869155b365e9f5b2c25b6106ac9ebe08d45eb56ff4a1d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistilbart-cnn-12-6-CT2%2Fecb1f0a659b1b138f33555c499e3d86e6ee9c3de%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1f74a542eaa9edfc516818c307be34af6f856fd0&xt=urn:btmh:1220c20808fda506c813890869155b365e9f5b2c25b6106ac9ebe08d45eb56ff4a1d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistilbart-cnn-12-6-CT2%2Fecb1f0a659b1b138f33555c499e3d86e6ee9c3de%2F"
+  ],
+  "torrents": []
+}

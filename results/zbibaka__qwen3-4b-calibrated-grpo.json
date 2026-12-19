@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zbibaka/qwen3-4b-calibrated-grpo",
+  "fetched_at": "2026-12-19T09:01:06.821810+00:00",
+  "owner": "zbibaka",
+  "model": "qwen3-4b-calibrated-grpo",
+  "swarms": [
+    {
+      "id": "d5f97f6e-b9d8-4392-a61f-d7d217f465a7",
+      "revision": "14e111579f328284b87d8b821da46ec9fed7a2fb",
+      "magnet": "magnet:?xt=urn:btih:2d83cf0cdcf1433fc8c502d98145c2ee7251b3eb&xt=urn:btmh:1220b651ea63039635da1b312cba3c504d0da682273d5dfbd9398b7bd9f08071bdaa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbibaka%2Fqwen3-4b-calibrated-grpo%2F14e111579f328284b87d8b821da46ec9fed7a2fb%2F",
+      "infohash": "2d83cf0cdcf1433fc8c502d98145c2ee7251b3eb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T04:29:54.883Z",
+      "infohashV2": "b651ea63039635da1b312cba3c504d0da682273d5dfbd9398b7bd9f08071bdaa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "14e111579f328284b87d8b821da46ec9fed7a2fb",
+      "infohash": "2d83cf0cdcf1433fc8c502d98145c2ee7251b3eb",
+      "infohash_v2": "b651ea63039635da1b312cba3c504d0da682273d5dfbd9398b7bd9f08071bdaa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T04:29:54.883Z",
+      "magnet": "magnet:?xt=urn:btih:2d83cf0cdcf1433fc8c502d98145c2ee7251b3eb&xt=urn:btmh:1220b651ea63039635da1b312cba3c504d0da682273d5dfbd9398b7bd9f08071bdaa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbibaka%2Fqwen3-4b-calibrated-grpo%2F14e111579f328284b87d8b821da46ec9fed7a2fb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2d83cf0cdcf1433fc8c502d98145c2ee7251b3eb&xt=urn:btmh:1220b651ea63039635da1b312cba3c504d0da682273d5dfbd9398b7bd9f08071bdaa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbibaka%2Fqwen3-4b-calibrated-grpo%2F14e111579f328284b87d8b821da46ec9fed7a2fb%2F"
+  ],
+  "torrents": []
+}

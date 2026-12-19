@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zamoranesis/clinical_bert",
+  "fetched_at": "2026-12-19T08:57:37.590442+00:00",
+  "owner": "Zamoranesis",
+  "model": "clinical_bert",
+  "swarms": [
+    {
+      "id": "0826a611-a013-441f-a1e7-6aec2df95852",
+      "revision": "dd5d077f5000c5cebc05475c74912b1b26d7dd01",
+      "magnet": "magnet:?xt=urn:btih:2e1fc88f724dd3a9a9be544250ffa67d684cac3d&xt=urn:btmh:122093a071cfc95a05c6aa4071dd7ee2d60a7ebe8555d7bfb662b9233423c1d1e0c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZamoranesis%2Fclinical_bert%2Fdd5d077f5000c5cebc05475c74912b1b26d7dd01%2F",
+      "infohash": "2e1fc88f724dd3a9a9be544250ffa67d684cac3d",
+      "license": "mit",
+      "reviewedAt": "2026-11-16T05:34:46.296Z",
+      "infohashV2": "93a071cfc95a05c6aa4071dd7ee2d60a7ebe8555d7bfb662b9233423c1d1e0c6",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dd5d077f5000c5cebc05475c74912b1b26d7dd01",
+      "infohash": "2e1fc88f724dd3a9a9be544250ffa67d684cac3d",
+      "infohash_v2": "93a071cfc95a05c6aa4071dd7ee2d60a7ebe8555d7bfb662b9233423c1d1e0c6",
+      "license": "mit",
+      "reviewed_at": "2026-11-16T05:34:46.296Z",
+      "magnet": "magnet:?xt=urn:btih:2e1fc88f724dd3a9a9be544250ffa67d684cac3d&xt=urn:btmh:122093a071cfc95a05c6aa4071dd7ee2d60a7ebe8555d7bfb662b9233423c1d1e0c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZamoranesis%2Fclinical_bert%2Fdd5d077f5000c5cebc05475c74912b1b26d7dd01%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2e1fc88f724dd3a9a9be544250ffa67d684cac3d&xt=urn:btmh:122093a071cfc95a05c6aa4071dd7ee2d60a7ebe8555d7bfb662b9233423c1d1e0c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZamoranesis%2Fclinical_bert%2Fdd5d077f5000c5cebc05475c74912b1b26d7dd01%2F"
+  ],
+  "torrents": []
+}

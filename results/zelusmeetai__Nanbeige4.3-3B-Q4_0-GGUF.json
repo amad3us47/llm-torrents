@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/Nanbeige4.3-3B-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:40.580609+00:00",
+  "owner": "zelusmeetai",
+  "model": "Nanbeige4.3-3B-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "9391b167-8ea7-42a5-a10e-bc973922d93b",
+      "revision": "5456bd6a1981b92405b346d3722be5b015af07ca",
+      "magnet": "magnet:?xt=urn:btih:ba7bab22a45986098114927551a1667ec66af427&xt=urn:btmh:12209fa04b8381a9c7bb15a7bd2d1728d26cb876c35e5073c997043fcd67139c631a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FNanbeige4.3-3B-Q4_0-GGUF%2F5456bd6a1981b92405b346d3722be5b015af07ca%2F",
+      "infohash": "ba7bab22a45986098114927551a1667ec66af427",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T12:00:55.086Z",
+      "infohashV2": "9fa04b8381a9c7bb15a7bd2d1728d26cb876c35e5073c997043fcd67139c631a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5456bd6a1981b92405b346d3722be5b015af07ca",
+      "infohash": "ba7bab22a45986098114927551a1667ec66af427",
+      "infohash_v2": "9fa04b8381a9c7bb15a7bd2d1728d26cb876c35e5073c997043fcd67139c631a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T12:00:55.086Z",
+      "magnet": "magnet:?xt=urn:btih:ba7bab22a45986098114927551a1667ec66af427&xt=urn:btmh:12209fa04b8381a9c7bb15a7bd2d1728d26cb876c35e5073c997043fcd67139c631a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FNanbeige4.3-3B-Q4_0-GGUF%2F5456bd6a1981b92405b346d3722be5b015af07ca%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ba7bab22a45986098114927551a1667ec66af427&xt=urn:btmh:12209fa04b8381a9c7bb15a7bd2d1728d26cb876c35e5073c997043fcd67139c631a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FNanbeige4.3-3B-Q4_0-GGUF%2F5456bd6a1981b92405b346d3722be5b015af07ca%2F"
+  ],
+  "torrents": []
+}

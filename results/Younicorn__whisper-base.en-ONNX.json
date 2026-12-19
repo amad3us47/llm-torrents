@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/whisper-base.en-ONNX",
+  "fetched_at": "2026-12-19T07:56:28.644608+00:00",
+  "owner": "Younicorn",
+  "model": "whisper-base.en-ONNX",
+  "swarms": [
+    {
+      "id": "ddce8c0e-5b15-4ee7-a283-674d8c78baa1",
+      "revision": "600efa666fd20f32743ce2b2e19ee34de8f37297",
+      "magnet": "magnet:?xt=urn:btih:6ae5878653a6f52a5fb29e34913284f8ddbe8837&xt=urn:btmh:1220ef523d2c4022ce5ef9b057a6d3ef10561abee419880978f8be88be067d5cca4c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-base.en-ONNX%2F600efa666fd20f32743ce2b2e19ee34de8f37297%2F",
+      "infohash": "6ae5878653a6f52a5fb29e34913284f8ddbe8837",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T02:40:21.192Z",
+      "infohashV2": "ef523d2c4022ce5ef9b057a6d3ef10561abee419880978f8be88be067d5cca4c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "600efa666fd20f32743ce2b2e19ee34de8f37297",
+      "infohash": "6ae5878653a6f52a5fb29e34913284f8ddbe8837",
+      "infohash_v2": "ef523d2c4022ce5ef9b057a6d3ef10561abee419880978f8be88be067d5cca4c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T02:40:21.192Z",
+      "magnet": "magnet:?xt=urn:btih:6ae5878653a6f52a5fb29e34913284f8ddbe8837&xt=urn:btmh:1220ef523d2c4022ce5ef9b057a6d3ef10561abee419880978f8be88be067d5cca4c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-base.en-ONNX%2F600efa666fd20f32743ce2b2e19ee34de8f37297%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6ae5878653a6f52a5fb29e34913284f8ddbe8837&xt=urn:btmh:1220ef523d2c4022ce5ef9b057a6d3ef10561abee419880978f8be88be067d5cca4c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-base.en-ONNX%2F600efa666fd20f32743ce2b2e19ee34de8f37297%2F"
+  ],
+  "torrents": []
+}

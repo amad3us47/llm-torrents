@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ycros/DonutHole-8x7B",
+  "fetched_at": "2026-12-19T07:00:28.063406+00:00",
+  "owner": "ycros",
+  "model": "DonutHole-8x7B",
+  "swarms": [
+    {
+      "id": "c019f229-3562-460a-928d-47f209548fd3",
+      "revision": "85546a315841e9b93172400f004c604df53f42ed",
+      "magnet": "magnet:?xt=urn:btih:4fa6816c738f48b713aa8dbfbfb80943c89070e2&xt=urn:btmh:1220e1efbb0bf4aa50bb90162d08f38f5f687c9224c386278f9f15b83f4b0a6f0c7a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fycros%2FDonutHole-8x7B%2F85546a315841e9b93172400f004c604df53f42ed%2F",
+      "infohash": "4fa6816c738f48b713aa8dbfbfb80943c89070e2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T22:29:51.473Z",
+      "infohashV2": "e1efbb0bf4aa50bb90162d08f38f5f687c9224c386278f9f15b83f4b0a6f0c7a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "85546a315841e9b93172400f004c604df53f42ed",
+      "infohash": "4fa6816c738f48b713aa8dbfbfb80943c89070e2",
+      "infohash_v2": "e1efbb0bf4aa50bb90162d08f38f5f687c9224c386278f9f15b83f4b0a6f0c7a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T22:29:51.473Z",
+      "magnet": "magnet:?xt=urn:btih:4fa6816c738f48b713aa8dbfbfb80943c89070e2&xt=urn:btmh:1220e1efbb0bf4aa50bb90162d08f38f5f687c9224c386278f9f15b83f4b0a6f0c7a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fycros%2FDonutHole-8x7B%2F85546a315841e9b93172400f004c604df53f42ed%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4fa6816c738f48b713aa8dbfbfb80943c89070e2&xt=urn:btmh:1220e1efbb0bf4aa50bb90162d08f38f5f687c9224c386278f9f15b83f4b0a6f0c7a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fycros%2FDonutHole-8x7B%2F85546a315841e9b93172400f004c604df53f42ed%2F"
+  ],
+  "torrents": []
+}

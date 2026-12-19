@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yorko/scibert_scivocab_uncased_long_4096",
+  "fetched_at": "2026-12-19T07:44:21.741354+00:00",
+  "owner": "yorko",
+  "model": "scibert_scivocab_uncased_long_4096",
+  "swarms": [
+    {
+      "id": "ba09b005-31f1-4ea2-964c-0b43847c272a",
+      "revision": "16c1dc8e7a4c93516036b3680f617142d2c6bac1",
+      "magnet": "magnet:?xt=urn:btih:a8872bbbd6c756f68d19531119377c213dd475ff&xt=urn:btmh:122000451d51ce878f82e1f5b1bc915dd48ecc6fbd04cffc265fb8b0727d1b7a05e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyorko%2Fscibert_scivocab_uncased_long_4096%2F16c1dc8e7a4c93516036b3680f617142d2c6bac1%2F",
+      "infohash": "a8872bbbd6c756f68d19531119377c213dd475ff",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T08:48:53.149Z",
+      "infohashV2": "00451d51ce878f82e1f5b1bc915dd48ecc6fbd04cffc265fb8b0727d1b7a05e9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "16c1dc8e7a4c93516036b3680f617142d2c6bac1",
+      "infohash": "a8872bbbd6c756f68d19531119377c213dd475ff",
+      "infohash_v2": "00451d51ce878f82e1f5b1bc915dd48ecc6fbd04cffc265fb8b0727d1b7a05e9",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T08:48:53.149Z",
+      "magnet": "magnet:?xt=urn:btih:a8872bbbd6c756f68d19531119377c213dd475ff&xt=urn:btmh:122000451d51ce878f82e1f5b1bc915dd48ecc6fbd04cffc265fb8b0727d1b7a05e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyorko%2Fscibert_scivocab_uncased_long_4096%2F16c1dc8e7a4c93516036b3680f617142d2c6bac1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a8872bbbd6c756f68d19531119377c213dd475ff&xt=urn:btmh:122000451d51ce878f82e1f5b1bc915dd48ecc6fbd04cffc265fb8b0727d1b7a05e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyorko%2Fscibert_scivocab_uncased_long_4096%2F16c1dc8e7a4c93516036b3680f617142d2c6bac1%2F"
+  ],
+  "torrents": []
+}

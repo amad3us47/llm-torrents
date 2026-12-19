@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yigit69/bert-base-uncased-finetuned-rte-run_3",
+  "fetched_at": "2026-12-19T07:16:18.596735+00:00",
+  "owner": "yigit69",
+  "model": "bert-base-uncased-finetuned-rte-run_3",
+  "swarms": [
+    {
+      "id": "f0b99733-921e-44e0-9b2e-20ec2b90e07c",
+      "revision": "500ac50da3e36bd35db7a85e2482c39885f26312",
+      "magnet": "magnet:?xt=urn:btih:5d8e7bce8db6e0547ab039e977de79171c3ce80b&xt=urn:btmh:12207742ac45066b72561bfcb5b4100e48b5391082a1056a8648b6b1edd4daadcdf0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyigit69%2Fbert-base-uncased-finetuned-rte-run_3%2F500ac50da3e36bd35db7a85e2482c39885f26312%2F",
+      "infohash": "5d8e7bce8db6e0547ab039e977de79171c3ce80b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T02:19:08.516Z",
+      "infohashV2": "7742ac45066b72561bfcb5b4100e48b5391082a1056a8648b6b1edd4daadcdf0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "500ac50da3e36bd35db7a85e2482c39885f26312",
+      "infohash": "5d8e7bce8db6e0547ab039e977de79171c3ce80b",
+      "infohash_v2": "7742ac45066b72561bfcb5b4100e48b5391082a1056a8648b6b1edd4daadcdf0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T02:19:08.516Z",
+      "magnet": "magnet:?xt=urn:btih:5d8e7bce8db6e0547ab039e977de79171c3ce80b&xt=urn:btmh:12207742ac45066b72561bfcb5b4100e48b5391082a1056a8648b6b1edd4daadcdf0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyigit69%2Fbert-base-uncased-finetuned-rte-run_3%2F500ac50da3e36bd35db7a85e2482c39885f26312%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5d8e7bce8db6e0547ab039e977de79171c3ce80b&xt=urn:btmh:12207742ac45066b72561bfcb5b4100e48b5391082a1056a8648b6b1edd4daadcdf0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyigit69%2Fbert-base-uncased-finetuned-rte-run_3%2F500ac50da3e36bd35db7a85e2482c39885f26312%2F"
+  ],
+  "torrents": []
+}

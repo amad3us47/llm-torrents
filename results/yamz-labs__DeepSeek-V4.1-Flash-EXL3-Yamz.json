@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yamz-labs/DeepSeek-V4.1-Flash-EXL3-Yamz",
+  "fetched_at": "2026-12-19T06:38:35.101402+00:00",
+  "owner": "yamz-labs",
+  "model": "DeepSeek-V4.1-Flash-EXL3-Yamz",
+  "swarms": [
+    {
+      "id": "46e3c503-76c6-48df-9f95-991df8e55089",
+      "revision": "ce3680d17b5b493ba80f1a4ae4f48bfe16187311",
+      "magnet": "magnet:?xt=urn:btih:f371173361004e751ef4ed342eafb8c02c08da38&xt=urn:btmh:1220d61dc5f1f9fac28533d4fcd45d90d7a09b20cfe95aa037f22fef9d25d8e84d85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamz-labs%2FDeepSeek-V4.1-Flash-EXL3-Yamz%2Fce3680d17b5b493ba80f1a4ae4f48bfe16187311%2F",
+      "infohash": "f371173361004e751ef4ed342eafb8c02c08da38",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T14:19:34.710Z",
+      "infohashV2": "d61dc5f1f9fac28533d4fcd45d90d7a09b20cfe95aa037f22fef9d25d8e84d85",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ce3680d17b5b493ba80f1a4ae4f48bfe16187311",
+      "infohash": "f371173361004e751ef4ed342eafb8c02c08da38",
+      "infohash_v2": "d61dc5f1f9fac28533d4fcd45d90d7a09b20cfe95aa037f22fef9d25d8e84d85",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T14:19:34.710Z",
+      "magnet": "magnet:?xt=urn:btih:f371173361004e751ef4ed342eafb8c02c08da38&xt=urn:btmh:1220d61dc5f1f9fac28533d4fcd45d90d7a09b20cfe95aa037f22fef9d25d8e84d85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamz-labs%2FDeepSeek-V4.1-Flash-EXL3-Yamz%2Fce3680d17b5b493ba80f1a4ae4f48bfe16187311%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f371173361004e751ef4ed342eafb8c02c08da38&xt=urn:btmh:1220d61dc5f1f9fac28533d4fcd45d90d7a09b20cfe95aa037f22fef9d25d8e84d85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamz-labs%2FDeepSeek-V4.1-Flash-EXL3-Yamz%2Fce3680d17b5b493ba80f1a4ae4f48bfe16187311%2F"
+  ],
+  "torrents": []
+}

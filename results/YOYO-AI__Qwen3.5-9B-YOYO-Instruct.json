@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/Qwen3.5-9B-YOYO-Instruct",
+  "fetched_at": "2026-12-19T08:06:09.366055+00:00",
+  "owner": "YOYO-AI",
+  "model": "Qwen3.5-9B-YOYO-Instruct",
+  "swarms": [
+    {
+      "id": "a8bdbc7f-f693-4cb3-a276-13a7650b70c0",
+      "revision": "ff0154bcecc37af26a4eefd1a1048ad8e1f00bbc",
+      "magnet": "magnet:?xt=urn:btih:8b57f8049716e7f78bacce483e926c26071163db&xt=urn:btmh:12200d9314f95b3ae9ba295f2dd93d997d20bd54120859e96252d8bd17aa31b9f522&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3.5-9B-YOYO-Instruct%2Fff0154bcecc37af26a4eefd1a1048ad8e1f00bbc%2F",
+      "infohash": "8b57f8049716e7f78bacce483e926c26071163db",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T11:36:17.049Z",
+      "infohashV2": "0d9314f95b3ae9ba295f2dd93d997d20bd54120859e96252d8bd17aa31b9f522",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ff0154bcecc37af26a4eefd1a1048ad8e1f00bbc",
+      "infohash": "8b57f8049716e7f78bacce483e926c26071163db",
+      "infohash_v2": "0d9314f95b3ae9ba295f2dd93d997d20bd54120859e96252d8bd17aa31b9f522",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T11:36:17.049Z",
+      "magnet": "magnet:?xt=urn:btih:8b57f8049716e7f78bacce483e926c26071163db&xt=urn:btmh:12200d9314f95b3ae9ba295f2dd93d997d20bd54120859e96252d8bd17aa31b9f522&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3.5-9B-YOYO-Instruct%2Fff0154bcecc37af26a4eefd1a1048ad8e1f00bbc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8b57f8049716e7f78bacce483e926c26071163db&xt=urn:btmh:12200d9314f95b3ae9ba295f2dd93d997d20bd54120859e96252d8bd17aa31b9f522&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3.5-9B-YOYO-Instruct%2Fff0154bcecc37af26a4eefd1a1048ad8e1f00bbc%2F"
+  ],
+  "torrents": []
+}

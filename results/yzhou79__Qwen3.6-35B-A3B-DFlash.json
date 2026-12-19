@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yzhou79/Qwen3.6-35B-A3B-DFlash",
+  "fetched_at": "2026-12-19T08:48:04.816259+00:00",
+  "owner": "yzhou79",
+  "model": "Qwen3.6-35B-A3B-DFlash",
+  "swarms": [
+    {
+      "id": "f4b5b251-17c6-4803-8946-f2457a01bb28",
+      "revision": "ea6bf2119d26826235edaab7aec4712cbd4747c3",
+      "magnet": "magnet:?xt=urn:btih:1426c1da17d581391097f0a2c8da40873382e732&xt=urn:btmh:1220cd4773c3690edfbc9343c3764bf25a6ec8c3a44cc1f4ef90a97d1b62343637a4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzhou79%2FQwen3.6-35B-A3B-DFlash%2Fea6bf2119d26826235edaab7aec4712cbd4747c3%2F",
+      "infohash": "1426c1da17d581391097f0a2c8da40873382e732",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T11:22:29.350Z",
+      "infohashV2": "cd4773c3690edfbc9343c3764bf25a6ec8c3a44cc1f4ef90a97d1b62343637a4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ea6bf2119d26826235edaab7aec4712cbd4747c3",
+      "infohash": "1426c1da17d581391097f0a2c8da40873382e732",
+      "infohash_v2": "cd4773c3690edfbc9343c3764bf25a6ec8c3a44cc1f4ef90a97d1b62343637a4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T11:22:29.350Z",
+      "magnet": "magnet:?xt=urn:btih:1426c1da17d581391097f0a2c8da40873382e732&xt=urn:btmh:1220cd4773c3690edfbc9343c3764bf25a6ec8c3a44cc1f4ef90a97d1b62343637a4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzhou79%2FQwen3.6-35B-A3B-DFlash%2Fea6bf2119d26826235edaab7aec4712cbd4747c3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1426c1da17d581391097f0a2c8da40873382e732&xt=urn:btmh:1220cd4773c3690edfbc9343c3764bf25a6ec8c3a44cc1f4ef90a97d1b62343637a4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzhou79%2FQwen3.6-35B-A3B-DFlash%2Fea6bf2119d26826235edaab7aec4712cbd4747c3%2F"
+  ],
+  "torrents": []
+}

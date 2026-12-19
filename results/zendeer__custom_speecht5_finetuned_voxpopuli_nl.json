@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zendeer/custom_speecht5_finetuned_voxpopuli_nl",
+  "fetched_at": "2026-12-19T09:12:48.704088+00:00",
+  "owner": "zendeer",
+  "model": "custom_speecht5_finetuned_voxpopuli_nl",
+  "swarms": [
+    {
+      "id": "5eee3548-c77b-4450-aa02-c24f2a9141a3",
+      "revision": "2e38379ad8e3f42a6bbba2f683eb5ca68c8baab5",
+      "magnet": "magnet:?xt=urn:btih:a4502403721fc832da6fbbb5772b38081811a282&xt=urn:btmh:122095687ed94e366d60832fc930505a1f8d367b69c331f54060ddd5e679eb052159&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzendeer%2Fcustom_speecht5_finetuned_voxpopuli_nl%2F2e38379ad8e3f42a6bbba2f683eb5ca68c8baab5%2F",
+      "infohash": "a4502403721fc832da6fbbb5772b38081811a282",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:43:24.023Z",
+      "infohashV2": "95687ed94e366d60832fc930505a1f8d367b69c331f54060ddd5e679eb052159",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2e38379ad8e3f42a6bbba2f683eb5ca68c8baab5",
+      "infohash": "a4502403721fc832da6fbbb5772b38081811a282",
+      "infohash_v2": "95687ed94e366d60832fc930505a1f8d367b69c331f54060ddd5e679eb052159",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:43:24.023Z",
+      "magnet": "magnet:?xt=urn:btih:a4502403721fc832da6fbbb5772b38081811a282&xt=urn:btmh:122095687ed94e366d60832fc930505a1f8d367b69c331f54060ddd5e679eb052159&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzendeer%2Fcustom_speecht5_finetuned_voxpopuli_nl%2F2e38379ad8e3f42a6bbba2f683eb5ca68c8baab5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a4502403721fc832da6fbbb5772b38081811a282&xt=urn:btmh:122095687ed94e366d60832fc930505a1f8d367b69c331f54060ddd5e679eb052159&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzendeer%2Fcustom_speecht5_finetuned_voxpopuli_nl%2F2e38379ad8e3f42a6bbba2f683eb5ca68c8baab5%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zed-industries/zeta",
+  "fetched_at": "2026-12-19T09:07:12.492921+00:00",
+  "owner": "zed-industries",
+  "model": "zeta",
+  "swarms": [
+    {
+      "id": "9b9f2010-b79e-4492-b48c-2928bf96b76a",
+      "revision": "80f73ce5ee059377ce0662ec5c45b592c3025ae5",
+      "magnet": "magnet:?xt=urn:btih:943e282af2676e5f976af23331e3c19df6cd2961&xt=urn:btmh:1220ac985ac974968a798adbf520033428608de928bef326c7ea6ea22521b46876b3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed-industries%2Fzeta%2F80f73ce5ee059377ce0662ec5c45b592c3025ae5%2F",
+      "infohash": "943e282af2676e5f976af23331e3c19df6cd2961",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-09-27T10:14:37.030Z",
+      "infohashV2": "ac985ac974968a798adbf520033428608de928bef326c7ea6ea22521b46876b3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "80f73ce5ee059377ce0662ec5c45b592c3025ae5",
+      "infohash": "943e282af2676e5f976af23331e3c19df6cd2961",
+      "infohash_v2": "ac985ac974968a798adbf520033428608de928bef326c7ea6ea22521b46876b3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-09-27T10:14:37.030Z",
+      "magnet": "magnet:?xt=urn:btih:943e282af2676e5f976af23331e3c19df6cd2961&xt=urn:btmh:1220ac985ac974968a798adbf520033428608de928bef326c7ea6ea22521b46876b3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed-industries%2Fzeta%2F80f73ce5ee059377ce0662ec5c45b592c3025ae5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:943e282af2676e5f976af23331e3c19df6cd2961&xt=urn:btmh:1220ac985ac974968a798adbf520033428608de928bef326c7ea6ea22521b46876b3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed-industries%2Fzeta%2F80f73ce5ee059377ce0662ec5c45b592c3025ae5%2F"
+  ],
+  "torrents": []
+}

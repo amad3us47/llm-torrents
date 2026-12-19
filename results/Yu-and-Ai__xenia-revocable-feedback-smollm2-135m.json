@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yu-and-Ai/xenia-revocable-feedback-smollm2-135m",
+  "fetched_at": "2026-12-19T08:22:08.297014+00:00",
+  "owner": "Yu-and-Ai",
+  "model": "xenia-revocable-feedback-smollm2-135m",
+  "swarms": [
+    {
+      "id": "792a90ad-c574-41b3-b96a-759024876020",
+      "revision": "7064e2e29f34a9519b57181fee10d233beba21f1",
+      "magnet": "magnet:?xt=urn:btih:bfd4145bb3abf065fac7197c7fd3c46054dda950&xt=urn:btmh:1220df55147d331ec331e405e3d8ff991fbdfb426b756bb19e4c25078345602808f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYu-and-Ai%2Fxenia-revocable-feedback-smollm2-135m%2F7064e2e29f34a9519b57181fee10d233beba21f1%2F",
+      "infohash": "bfd4145bb3abf065fac7197c7fd3c46054dda950",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T10:04:44.172Z",
+      "infohashV2": "df55147d331ec331e405e3d8ff991fbdfb426b756bb19e4c25078345602808f4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7064e2e29f34a9519b57181fee10d233beba21f1",
+      "infohash": "bfd4145bb3abf065fac7197c7fd3c46054dda950",
+      "infohash_v2": "df55147d331ec331e405e3d8ff991fbdfb426b756bb19e4c25078345602808f4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T10:04:44.172Z",
+      "magnet": "magnet:?xt=urn:btih:bfd4145bb3abf065fac7197c7fd3c46054dda950&xt=urn:btmh:1220df55147d331ec331e405e3d8ff991fbdfb426b756bb19e4c25078345602808f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYu-and-Ai%2Fxenia-revocable-feedback-smollm2-135m%2F7064e2e29f34a9519b57181fee10d233beba21f1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bfd4145bb3abf065fac7197c7fd3c46054dda950&xt=urn:btmh:1220df55147d331ec331e405e3d8ff991fbdfb426b756bb19e4c25078345602808f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYu-and-Ai%2Fxenia-revocable-feedback-smollm2-135m%2F7064e2e29f34a9519b57181fee10d233beba21f1%2F"
+  ],
+  "torrents": []
+}

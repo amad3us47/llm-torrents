@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yokko123/ctp-core-penumbra-nnunet",
+  "fetched_at": "2026-12-19T07:37:26.993488+00:00",
+  "owner": "yokko123",
+  "model": "ctp-core-penumbra-nnunet",
+  "swarms": [
+    {
+      "id": "eb111f5c-39b8-4da2-86f6-35086a072b0a",
+      "revision": "3ecac6d20727814ac0a47dd0892abfe2aa23b91f",
+      "magnet": "magnet:?xt=urn:btih:717c27a95e9766f5aefa9cb44b729e9a70a68df7&xt=urn:btmh:122002aa27ad03eddd3c88f5877ae66b5b5b48b580b4563f05c6e2bceb3654915d75&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokko123%2Fctp-core-penumbra-nnunet%2F3ecac6d20727814ac0a47dd0892abfe2aa23b91f%2F",
+      "infohash": "717c27a95e9766f5aefa9cb44b729e9a70a68df7",
+      "license": "mit",
+      "reviewedAt": "2026-11-08T07:11:30.648Z",
+      "infohashV2": "02aa27ad03eddd3c88f5877ae66b5b5b48b580b4563f05c6e2bceb3654915d75",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3ecac6d20727814ac0a47dd0892abfe2aa23b91f",
+      "infohash": "717c27a95e9766f5aefa9cb44b729e9a70a68df7",
+      "infohash_v2": "02aa27ad03eddd3c88f5877ae66b5b5b48b580b4563f05c6e2bceb3654915d75",
+      "license": "mit",
+      "reviewed_at": "2026-11-08T07:11:30.648Z",
+      "magnet": "magnet:?xt=urn:btih:717c27a95e9766f5aefa9cb44b729e9a70a68df7&xt=urn:btmh:122002aa27ad03eddd3c88f5877ae66b5b5b48b580b4563f05c6e2bceb3654915d75&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokko123%2Fctp-core-penumbra-nnunet%2F3ecac6d20727814ac0a47dd0892abfe2aa23b91f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:717c27a95e9766f5aefa9cb44b729e9a70a68df7&xt=urn:btmh:122002aa27ad03eddd3c88f5877ae66b5b5b48b580b4563f05c6e2bceb3654915d75&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokko123%2Fctp-core-penumbra-nnunet%2F3ecac6d20727814ac0a47dd0892abfe2aa23b91f%2F"
+  ],
+  "torrents": []
+}

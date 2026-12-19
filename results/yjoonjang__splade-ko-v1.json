@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yjoonjang/splade-ko-v1",
+  "fetched_at": "2026-12-19T07:25:46.825762+00:00",
+  "owner": "yjoonjang",
+  "model": "splade-ko-v1",
+  "swarms": [
+    {
+      "id": "e7a2476d-528c-44ea-8ac7-b5267358ca9d",
+      "revision": "2cb705944f55093475b3aaaca68e2cc31aaab65c",
+      "magnet": "magnet:?xt=urn:btih:61a9f364446ff6eb21615b1a2216d6b6aaa18e38&xt=urn:btmh:1220b8f1f425b5339eef5535c063a064ac645d5e1cab45718ab6b4a256d036160888&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjoonjang%2Fsplade-ko-v1%2F2cb705944f55093475b3aaaca68e2cc31aaab65c%2F",
+      "infohash": "61a9f364446ff6eb21615b1a2216d6b6aaa18e38",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T23:05:11.347Z",
+      "infohashV2": "b8f1f425b5339eef5535c063a064ac645d5e1cab45718ab6b4a256d036160888",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2cb705944f55093475b3aaaca68e2cc31aaab65c",
+      "infohash": "61a9f364446ff6eb21615b1a2216d6b6aaa18e38",
+      "infohash_v2": "b8f1f425b5339eef5535c063a064ac645d5e1cab45718ab6b4a256d036160888",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T23:05:11.347Z",
+      "magnet": "magnet:?xt=urn:btih:61a9f364446ff6eb21615b1a2216d6b6aaa18e38&xt=urn:btmh:1220b8f1f425b5339eef5535c063a064ac645d5e1cab45718ab6b4a256d036160888&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjoonjang%2Fsplade-ko-v1%2F2cb705944f55093475b3aaaca68e2cc31aaab65c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:61a9f364446ff6eb21615b1a2216d6b6aaa18e38&xt=urn:btmh:1220b8f1f425b5339eef5535c063a064ac645d5e1cab45718ab6b4a256d036160888&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjoonjang%2Fsplade-ko-v1%2F2cb705944f55093475b3aaaca68e2cc31aaab65c%2F"
+  ],
+  "torrents": []
+}

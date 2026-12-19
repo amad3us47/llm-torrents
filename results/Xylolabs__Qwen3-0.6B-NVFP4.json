@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-0.6B-NVFP4",
+  "fetched_at": "2026-12-19T06:07:31.769501+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-0.6B-NVFP4",
+  "swarms": [
+    {
+      "id": "72ababc1-7e78-4150-af19-0deeecd365e8",
+      "revision": "e4ee8b225297c9faabb594a1633780b36dff8b18",
+      "magnet": "magnet:?xt=urn:btih:694f7a05fe5b2a3cc3b58e4f7885565efd51a23b&xt=urn:btmh:122070b43389598c65a9e4a1bfdd0381ff706dd756f2e82e3fdea12b314e53bece30&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-0.6B-NVFP4%2Fe4ee8b225297c9faabb594a1633780b36dff8b18%2F",
+      "infohash": "694f7a05fe5b2a3cc3b58e4f7885565efd51a23b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T08:50:01.420Z",
+      "infohashV2": "70b43389598c65a9e4a1bfdd0381ff706dd756f2e82e3fdea12b314e53bece30",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e4ee8b225297c9faabb594a1633780b36dff8b18",
+      "infohash": "694f7a05fe5b2a3cc3b58e4f7885565efd51a23b",
+      "infohash_v2": "70b43389598c65a9e4a1bfdd0381ff706dd756f2e82e3fdea12b314e53bece30",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T08:50:01.420Z",
+      "magnet": "magnet:?xt=urn:btih:694f7a05fe5b2a3cc3b58e4f7885565efd51a23b&xt=urn:btmh:122070b43389598c65a9e4a1bfdd0381ff706dd756f2e82e3fdea12b314e53bece30&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-0.6B-NVFP4%2Fe4ee8b225297c9faabb594a1633780b36dff8b18%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:694f7a05fe5b2a3cc3b58e4f7885565efd51a23b&xt=urn:btmh:122070b43389598c65a9e4a1bfdd0381ff706dd756f2e82e3fdea12b314e53bece30&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-0.6B-NVFP4%2Fe4ee8b225297c9faabb594a1633780b36dff8b18%2F"
+  ],
+  "torrents": []
+}

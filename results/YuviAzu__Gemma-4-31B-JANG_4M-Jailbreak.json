@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuviAzu/Gemma-4-31B-JANG_4M-Jailbreak",
+  "fetched_at": "2026-12-19T08:41:23.310889+00:00",
+  "owner": "YuviAzu",
+  "model": "Gemma-4-31B-JANG_4M-Jailbreak",
+  "swarms": [
+    {
+      "id": "f8d5c266-5302-4aef-b3d7-2371b23b5c4e",
+      "revision": "b4242c9a42fe3a47f7de1d7817d5a06016d8e491",
+      "magnet": "",
+      "infohash": "9571b9ef0e1cb57d8aaaf5a7d13c0abdffae9841",
+      "license": "gemma",
+      "reviewedAt": "2026-12-13T10:28:50.390Z",
+      "infohashV2": "e838f08d5d226c3e462545ba4dec9573fb595da636acaf2209f7e0ce89efced2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b4242c9a42fe3a47f7de1d7817d5a06016d8e491",
+      "infohash": "9571b9ef0e1cb57d8aaaf5a7d13c0abdffae9841",
+      "infohash_v2": "e838f08d5d226c3e462545ba4dec9573fb595da636acaf2209f7e0ce89efced2",
+      "license": "gemma",
+      "reviewed_at": "2026-12-13T10:28:50.390Z",
+      "magnet": "magnet:?xt=urn:btih:9571b9ef0e1cb57d8aaaf5a7d13c0abdffae9841&dn=Gemma-4-31B-JANG_4M-Jailbreak"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9571b9ef0e1cb57d8aaaf5a7d13c0abdffae9841&dn=Gemma-4-31B-JANG_4M-Jailbreak"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/Hy-MT3-7B-heresy-ara-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:10.828877+00:00",
+  "owner": "zelusmeetai",
+  "model": "Hy-MT3-7B-heresy-ara-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "cc1c131c-da12-4988-a641-5e66e4ed627f",
+      "revision": "c98333630d7f728dec3c5658d9f66a33889d2482",
+      "magnet": "magnet:?xt=urn:btih:a334781f663f6e8a76df17c332d29653147a368f&xt=urn:btmh:1220d327ce3cb1ff2865cd611458d0a360fef7be68430c1aad8a6c093532253ea399&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FHy-MT3-7B-heresy-ara-Q4_0-GGUF%2Fc98333630d7f728dec3c5658d9f66a33889d2482%2F",
+      "infohash": "a334781f663f6e8a76df17c332d29653147a368f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T20:15:16.344Z",
+      "infohashV2": "d327ce3cb1ff2865cd611458d0a360fef7be68430c1aad8a6c093532253ea399",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c98333630d7f728dec3c5658d9f66a33889d2482",
+      "infohash": "a334781f663f6e8a76df17c332d29653147a368f",
+      "infohash_v2": "d327ce3cb1ff2865cd611458d0a360fef7be68430c1aad8a6c093532253ea399",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T20:15:16.344Z",
+      "magnet": "magnet:?xt=urn:btih:a334781f663f6e8a76df17c332d29653147a368f&xt=urn:btmh:1220d327ce3cb1ff2865cd611458d0a360fef7be68430c1aad8a6c093532253ea399&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FHy-MT3-7B-heresy-ara-Q4_0-GGUF%2Fc98333630d7f728dec3c5658d9f66a33889d2482%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a334781f663f6e8a76df17c332d29653147a368f&xt=urn:btmh:1220d327ce3cb1ff2865cd611458d0a360fef7be68430c1aad8a6c093532253ea399&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FHy-MT3-7B-heresy-ara-Q4_0-GGUF%2Fc98333630d7f728dec3c5658d9f66a33889d2482%2F"
+  ],
+  "torrents": []
+}

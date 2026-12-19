@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytfsic/LFM3-1.7B-Hindsight-Unified-v2-MLX-6bit-mixed",
+  "fetched_at": "2026-12-19T08:18:13.259039+00:00",
+  "owner": "ytfsic",
+  "model": "LFM3-1.7B-Hindsight-Unified-v2-MLX-6bit-mixed",
+  "swarms": [
+    {
+      "id": "2a3e5533-79db-4ee4-b8c5-76660e4608c2",
+      "revision": "a54adb4365ea6ae604fdc8dd624f1e1011ec49ac",
+      "magnet": "",
+      "infohash": "5e31adb775f499b465950b8c68c8addbfcf950b2",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-12T22:31:53.724Z",
+      "infohashV2": "ca5a5e45e9dc9e3510224f20882f1be7d9fe424fb7884b48f01ed6516412dbb6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a54adb4365ea6ae604fdc8dd624f1e1011ec49ac",
+      "infohash": "5e31adb775f499b465950b8c68c8addbfcf950b2",
+      "infohash_v2": "ca5a5e45e9dc9e3510224f20882f1be7d9fe424fb7884b48f01ed6516412dbb6",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-12T22:31:53.724Z",
+      "magnet": "magnet:?xt=urn:btih:5e31adb775f499b465950b8c68c8addbfcf950b2&dn=LFM3-1.7B-Hindsight-Unified-v2-MLX-6bit-mixed"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5e31adb775f499b465950b8c68c8addbfcf950b2&dn=LFM3-1.7B-Hindsight-Unified-v2-MLX-6bit-mixed"
+  ],
+  "torrents": []
+}

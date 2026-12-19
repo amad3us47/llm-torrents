@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yip-i/wav2vec2_large_copy",
+  "fetched_at": "2026-12-19T07:21:08.430113+00:00",
+  "owner": "yip-i",
+  "model": "wav2vec2_large_copy",
+  "swarms": [
+    {
+      "id": "81a0c514-c17f-4e9e-a1c8-b53ffefe9044",
+      "revision": "ec1512a70e7e92d1e02270eee026b4619a84653d",
+      "magnet": "magnet:?xt=urn:btih:c241051621e4dd8b152059fe656faffbb68ee2dd&xt=urn:btmh:1220383edd889542f34cae8d992be1b889d6a9b8e994d0d3fb6f6d05b601d47ef4c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyip-i%2Fwav2vec2_large_copy%2Fec1512a70e7e92d1e02270eee026b4619a84653d%2F",
+      "infohash": "c241051621e4dd8b152059fe656faffbb68ee2dd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T22:42:10.315Z",
+      "infohashV2": "383edd889542f34cae8d992be1b889d6a9b8e994d0d3fb6f6d05b601d47ef4c8",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ec1512a70e7e92d1e02270eee026b4619a84653d",
+      "infohash": "c241051621e4dd8b152059fe656faffbb68ee2dd",
+      "infohash_v2": "383edd889542f34cae8d992be1b889d6a9b8e994d0d3fb6f6d05b601d47ef4c8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T22:42:10.315Z",
+      "magnet": "magnet:?xt=urn:btih:c241051621e4dd8b152059fe656faffbb68ee2dd&xt=urn:btmh:1220383edd889542f34cae8d992be1b889d6a9b8e994d0d3fb6f6d05b601d47ef4c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyip-i%2Fwav2vec2_large_copy%2Fec1512a70e7e92d1e02270eee026b4619a84653d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c241051621e4dd8b152059fe656faffbb68ee2dd&xt=urn:btmh:1220383edd889542f34cae8d992be1b889d6a9b8e994d0d3fb6f6d05b601d47ef4c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyip-i%2Fwav2vec2_large_copy%2Fec1512a70e7e92d1e02270eee026b4619a84653d%2F"
+  ],
+  "torrents": []
+}

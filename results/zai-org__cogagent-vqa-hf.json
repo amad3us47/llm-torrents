@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/cogagent-vqa-hf",
+  "fetched_at": "2026-12-19T08:53:32.180830+00:00",
+  "owner": "zai-org",
+  "model": "cogagent-vqa-hf",
+  "swarms": [
+    {
+      "id": "f6ac748f-2be9-44de-8e1d-48b3bac0902d",
+      "revision": "9c742a5c237ff3911077a1847cf5db72bf8092f0",
+      "magnet": "magnet:?xt=urn:btih:27fd6d287f9d5ad4cc9dc9da4536669cc3fdf986&xt=urn:btmh:1220075f2eb822566e09cd85c750c0d40224399d9626040c3fe4a1a9d9a3208a8b0f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2Fcogagent-vqa-hf%2F9c742a5c237ff3911077a1847cf5db72bf8092f0%2F",
+      "infohash": "27fd6d287f9d5ad4cc9dc9da4536669cc3fdf986",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T22:29:19.732Z",
+      "infohashV2": "075f2eb822566e09cd85c750c0d40224399d9626040c3fe4a1a9d9a3208a8b0f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9c742a5c237ff3911077a1847cf5db72bf8092f0",
+      "infohash": "27fd6d287f9d5ad4cc9dc9da4536669cc3fdf986",
+      "infohash_v2": "075f2eb822566e09cd85c750c0d40224399d9626040c3fe4a1a9d9a3208a8b0f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T22:29:19.732Z",
+      "magnet": "magnet:?xt=urn:btih:27fd6d287f9d5ad4cc9dc9da4536669cc3fdf986&xt=urn:btmh:1220075f2eb822566e09cd85c750c0d40224399d9626040c3fe4a1a9d9a3208a8b0f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2Fcogagent-vqa-hf%2F9c742a5c237ff3911077a1847cf5db72bf8092f0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:27fd6d287f9d5ad4cc9dc9da4536669cc3fdf986&xt=urn:btmh:1220075f2eb822566e09cd85c750c0d40224399d9626040c3fe4a1a9d9a3208a8b0f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2Fcogagent-vqa-hf%2F9c742a5c237ff3911077a1847cf5db72bf8092f0%2F"
+  ],
+  "torrents": []
+}

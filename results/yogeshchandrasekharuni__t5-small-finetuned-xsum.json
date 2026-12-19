@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yogeshchandrasekharuni/t5-small-finetuned-xsum",
+  "fetched_at": "2026-12-19T07:35:50.247563+00:00",
+  "owner": "yogeshchandrasekharuni",
+  "model": "t5-small-finetuned-xsum",
+  "swarms": [
+    {
+      "id": "95d0b669-aea9-4038-8b31-e671e3bf65dc",
+      "revision": "806627cb27da1c29d4dfa02cbc4a6d1a2ba54e72",
+      "magnet": "magnet:?xt=urn:btih:db02c74a1490890a343baf724ab17a0dfba155eb&xt=urn:btmh:1220f8b987ec7cc333478de52b4f069cf454cf5dd60fc9bc5666f65bcd952f06ba29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeshchandrasekharuni%2Ft5-small-finetuned-xsum%2F806627cb27da1c29d4dfa02cbc4a6d1a2ba54e72%2F",
+      "infohash": "db02c74a1490890a343baf724ab17a0dfba155eb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T02:38:10.449Z",
+      "infohashV2": "f8b987ec7cc333478de52b4f069cf454cf5dd60fc9bc5666f65bcd952f06ba29",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "806627cb27da1c29d4dfa02cbc4a6d1a2ba54e72",
+      "infohash": "db02c74a1490890a343baf724ab17a0dfba155eb",
+      "infohash_v2": "f8b987ec7cc333478de52b4f069cf454cf5dd60fc9bc5666f65bcd952f06ba29",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T02:38:10.449Z",
+      "magnet": "magnet:?xt=urn:btih:db02c74a1490890a343baf724ab17a0dfba155eb&xt=urn:btmh:1220f8b987ec7cc333478de52b4f069cf454cf5dd60fc9bc5666f65bcd952f06ba29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeshchandrasekharuni%2Ft5-small-finetuned-xsum%2F806627cb27da1c29d4dfa02cbc4a6d1a2ba54e72%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:db02c74a1490890a343baf724ab17a0dfba155eb&xt=urn:btmh:1220f8b987ec7cc333478de52b4f069cf454cf5dd60fc9bc5666f65bcd952f06ba29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeshchandrasekharuni%2Ft5-small-finetuned-xsum%2F806627cb27da1c29d4dfa02cbc4a6d1a2ba54e72%2F"
+  ],
+  "torrents": []
+}

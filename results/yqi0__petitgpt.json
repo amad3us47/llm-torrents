@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yqi0/petitgpt",
+  "fetched_at": "2026-12-19T08:08:22.826837+00:00",
+  "owner": "yqi0",
+  "model": "petitgpt",
+  "swarms": [
+    {
+      "id": "e12bfc1d-57aa-46a5-8492-a909155f092d",
+      "revision": "7ae08edab72fd4a43c110b6c87c73671dac80f29",
+      "magnet": "magnet:?xt=urn:btih:8e22122b3bd2f88b283f520765318d7b43933e2b&xt=urn:btmh:12200ac9c02f2233df38d3005a8d1d01cc51472097521a98eb2c857e196a55877540&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyqi0%2Fpetitgpt%2F7ae08edab72fd4a43c110b6c87c73671dac80f29%2F",
+      "infohash": "8e22122b3bd2f88b283f520765318d7b43933e2b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-09-20T10:47:51.940Z",
+      "infohashV2": "0ac9c02f2233df38d3005a8d1d01cc51472097521a98eb2c857e196a55877540",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7ae08edab72fd4a43c110b6c87c73671dac80f29",
+      "infohash": "8e22122b3bd2f88b283f520765318d7b43933e2b",
+      "infohash_v2": "0ac9c02f2233df38d3005a8d1d01cc51472097521a98eb2c857e196a55877540",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-09-20T10:47:51.940Z",
+      "magnet": "magnet:?xt=urn:btih:8e22122b3bd2f88b283f520765318d7b43933e2b&xt=urn:btmh:12200ac9c02f2233df38d3005a8d1d01cc51472097521a98eb2c857e196a55877540&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyqi0%2Fpetitgpt%2F7ae08edab72fd4a43c110b6c87c73671dac80f29%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8e22122b3bd2f88b283f520765318d7b43933e2b&xt=urn:btmh:12200ac9c02f2233df38d3005a8d1d01cc51472097521a98eb2c857e196a55877540&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyqi0%2Fpetitgpt%2F7ae08edab72fd4a43c110b6c87c73671dac80f29%2F"
+  ],
+  "torrents": []
+}

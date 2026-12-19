@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashwork-byte/indic-conformer-600m-int8-onnx",
+  "fetched_at": "2026-12-19T06:52:12.077147+00:00",
+  "owner": "yashwork-byte",
+  "model": "indic-conformer-600m-int8-onnx",
+  "swarms": [
+    {
+      "id": "b8f39a28-699b-41c3-a699-72d3b46d03f4",
+      "revision": "9c590ef62f537c30de47df62e525539938549f13",
+      "magnet": "magnet:?xt=urn:btih:30b95c7facfbbcc6f0f01879d632337f36bcb32e&xt=urn:btmh:1220c1e73cdd7ff574745f8dbe13e69aadf1ecdb0f1daf3082c61290a333c53cc16d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashwork-byte%2Findic-conformer-600m-int8-onnx%2F9c590ef62f537c30de47df62e525539938549f13%2F",
+      "infohash": "30b95c7facfbbcc6f0f01879d632337f36bcb32e",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T11:53:50.101Z",
+      "infohashV2": "c1e73cdd7ff574745f8dbe13e69aadf1ecdb0f1daf3082c61290a333c53cc16d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9c590ef62f537c30de47df62e525539938549f13",
+      "infohash": "30b95c7facfbbcc6f0f01879d632337f36bcb32e",
+      "infohash_v2": "c1e73cdd7ff574745f8dbe13e69aadf1ecdb0f1daf3082c61290a333c53cc16d",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T11:53:50.101Z",
+      "magnet": "magnet:?xt=urn:btih:30b95c7facfbbcc6f0f01879d632337f36bcb32e&xt=urn:btmh:1220c1e73cdd7ff574745f8dbe13e69aadf1ecdb0f1daf3082c61290a333c53cc16d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashwork-byte%2Findic-conformer-600m-int8-onnx%2F9c590ef62f537c30de47df62e525539938549f13%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:30b95c7facfbbcc6f0f01879d632337f36bcb32e&xt=urn:btmh:1220c1e73cdd7ff574745f8dbe13e69aadf1ecdb0f1daf3082c61290a333c53cc16d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashwork-byte%2Findic-conformer-600m-int8-onnx%2F9c590ef62f537c30de47df62e525539938549f13%2F"
+  ],
+  "torrents": []
+}

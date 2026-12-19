@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youmans/espaloma-onnx",
+  "fetched_at": "2026-12-19T07:49:44.145314+00:00",
+  "owner": "youmans",
+  "model": "espaloma-onnx",
+  "swarms": [
+    {
+      "id": "e98df833-c951-4973-8a71-9ca8d7b7e0b6",
+      "revision": "685e460662d682a14220df8242ad39deff608781",
+      "magnet": "magnet:?xt=urn:btih:87e0d33e6ac9ac367a03f5a07d51ba2062e6ba44&xt=urn:btmh:12200d22ae566c71514ec30732fa2a035b3929cf682a296f59f6afbc080779f0f84d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoumans%2Fespaloma-onnx%2F685e460662d682a14220df8242ad39deff608781%2F",
+      "infohash": "87e0d33e6ac9ac367a03f5a07d51ba2062e6ba44",
+      "license": "mit",
+      "reviewedAt": "2026-11-16T17:00:13.659Z",
+      "infohashV2": "0d22ae566c71514ec30732fa2a035b3929cf682a296f59f6afbc080779f0f84d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "685e460662d682a14220df8242ad39deff608781",
+      "infohash": "87e0d33e6ac9ac367a03f5a07d51ba2062e6ba44",
+      "infohash_v2": "0d22ae566c71514ec30732fa2a035b3929cf682a296f59f6afbc080779f0f84d",
+      "license": "mit",
+      "reviewed_at": "2026-11-16T17:00:13.659Z",
+      "magnet": "magnet:?xt=urn:btih:87e0d33e6ac9ac367a03f5a07d51ba2062e6ba44&xt=urn:btmh:12200d22ae566c71514ec30732fa2a035b3929cf682a296f59f6afbc080779f0f84d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoumans%2Fespaloma-onnx%2F685e460662d682a14220df8242ad39deff608781%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:87e0d33e6ac9ac367a03f5a07d51ba2062e6ba44&xt=urn:btmh:12200d22ae566c71514ec30732fa2a035b3929cf682a296f59f6afbc080779f0f84d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoumans%2Fespaloma-onnx%2F685e460662d682a14220df8242ad39deff608781%2F"
+  ],
+  "torrents": []
+}

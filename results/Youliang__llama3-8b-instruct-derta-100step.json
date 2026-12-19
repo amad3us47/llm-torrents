@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youliang/llama3-8b-instruct-derta-100step",
+  "fetched_at": "2026-12-19T07:49:14.717784+00:00",
+  "owner": "Youliang",
+  "model": "llama3-8b-instruct-derta-100step",
+  "swarms": [
+    {
+      "id": "70852207-154d-4c66-b52a-871ed6fc2b02",
+      "revision": "815bb6a3f3d64ab9370f86871c1f2ac774939268",
+      "magnet": "magnet:?xt=urn:btih:a812bea863af9d8edc38699158b0cddd23f86642&xt=urn:btmh:1220fd82358f25a54cd4a887a81bfa6211a562ccdd63fa0afb2869d0d66bf6ee3e47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-8b-instruct-derta-100step%2F815bb6a3f3d64ab9370f86871c1f2ac774939268%2F",
+      "infohash": "a812bea863af9d8edc38699158b0cddd23f86642",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T01:10:24.555Z",
+      "infohashV2": "fd82358f25a54cd4a887a81bfa6211a562ccdd63fa0afb2869d0d66bf6ee3e47",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "815bb6a3f3d64ab9370f86871c1f2ac774939268",
+      "infohash": "a812bea863af9d8edc38699158b0cddd23f86642",
+      "infohash_v2": "fd82358f25a54cd4a887a81bfa6211a562ccdd63fa0afb2869d0d66bf6ee3e47",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T01:10:24.555Z",
+      "magnet": "magnet:?xt=urn:btih:a812bea863af9d8edc38699158b0cddd23f86642&xt=urn:btmh:1220fd82358f25a54cd4a887a81bfa6211a562ccdd63fa0afb2869d0d66bf6ee3e47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-8b-instruct-derta-100step%2F815bb6a3f3d64ab9370f86871c1f2ac774939268%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a812bea863af9d8edc38699158b0cddd23f86642&xt=urn:btmh:1220fd82358f25a54cd4a887a81bfa6211a562ccdd63fa0afb2869d0d66bf6ee3e47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-8b-instruct-derta-100step%2F815bb6a3f3d64ab9370f86871c1f2ac774939268%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-ASR-1.7B-QC",
+  "fetched_at": "2026-12-19T06:12:25.979764+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-ASR-1.7B-QC",
+  "swarms": [
+    {
+      "id": "e0157671-5737-4112-9e2d-7f3e12e159ab",
+      "revision": "e15c00d755f1ddc2fd3298ec4fb056d4e537b120",
+      "magnet": "magnet:?xt=urn:btih:5c57445599366c83186870c0be1cdce102714ca7&xt=urn:btmh:122064dccc707b0a3e9954e45613e0395007f7470a5612c047dcfe5a35ad5648ae7f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-ASR-1.7B-QC%2Fe15c00d755f1ddc2fd3298ec4fb056d4e537b120%2F",
+      "infohash": "5c57445599366c83186870c0be1cdce102714ca7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T19:39:23.783Z",
+      "infohashV2": "64dccc707b0a3e9954e45613e0395007f7470a5612c047dcfe5a35ad5648ae7f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e15c00d755f1ddc2fd3298ec4fb056d4e537b120",
+      "infohash": "5c57445599366c83186870c0be1cdce102714ca7",
+      "infohash_v2": "64dccc707b0a3e9954e45613e0395007f7470a5612c047dcfe5a35ad5648ae7f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T19:39:23.783Z",
+      "magnet": "magnet:?xt=urn:btih:5c57445599366c83186870c0be1cdce102714ca7&xt=urn:btmh:122064dccc707b0a3e9954e45613e0395007f7470a5612c047dcfe5a35ad5648ae7f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-ASR-1.7B-QC%2Fe15c00d755f1ddc2fd3298ec4fb056d4e537b120%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5c57445599366c83186870c0be1cdce102714ca7&xt=urn:btmh:122064dccc707b0a3e9954e45613e0395007f7470a5612c047dcfe5a35ad5648ae7f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-ASR-1.7B-QC%2Fe15c00d755f1ddc2fd3298ec4fb056d4e537b120%2F"
+  ],
+  "torrents": []
+}

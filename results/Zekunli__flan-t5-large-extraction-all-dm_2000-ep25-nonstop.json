@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zekunli/flan-t5-large-extraction-all-dm_2000-ep25-nonstop",
+  "fetched_at": "2026-12-19T09:08:46.290847+00:00",
+  "owner": "Zekunli",
+  "model": "flan-t5-large-extraction-all-dm_2000-ep25-nonstop",
+  "swarms": [
+    {
+      "id": "33a67efc-60ed-4bc7-b5a9-9bac4daa183f",
+      "revision": "06174d33fa02d705530e25803ee6b340c7f00794",
+      "magnet": "magnet:?xt=urn:btih:aa88e6744e499c873d759bd1738369a974289120&xt=urn:btmh:12206ecd63342f73280fd862b71533f8162c1b0b8dff5598c0d26f5072acc64eada3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-large-extraction-all-dm_2000-ep25-nonstop%2F06174d33fa02d705530e25803ee6b340c7f00794%2F",
+      "infohash": "aa88e6744e499c873d759bd1738369a974289120",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T03:22:53.803Z",
+      "infohashV2": "6ecd63342f73280fd862b71533f8162c1b0b8dff5598c0d26f5072acc64eada3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "06174d33fa02d705530e25803ee6b340c7f00794",
+      "infohash": "aa88e6744e499c873d759bd1738369a974289120",
+      "infohash_v2": "6ecd63342f73280fd862b71533f8162c1b0b8dff5598c0d26f5072acc64eada3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T03:22:53.803Z",
+      "magnet": "magnet:?xt=urn:btih:aa88e6744e499c873d759bd1738369a974289120&xt=urn:btmh:12206ecd63342f73280fd862b71533f8162c1b0b8dff5598c0d26f5072acc64eada3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-large-extraction-all-dm_2000-ep25-nonstop%2F06174d33fa02d705530e25803ee6b340c7f00794%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aa88e6744e499c873d759bd1738369a974289120&xt=urn:btmh:12206ecd63342f73280fd862b71533f8162c1b0b8dff5598c0d26f5072acc64eada3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-large-extraction-all-dm_2000-ep25-nonstop%2F06174d33fa02d705530e25803ee6b340c7f00794%2F"
+  ],
+  "torrents": []
+}

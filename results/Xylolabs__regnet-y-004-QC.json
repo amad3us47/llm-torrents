@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/regnet-y-004-QC",
+  "fetched_at": "2026-12-19T06:14:37.142376+00:00",
+  "owner": "Xylolabs",
+  "model": "regnet-y-004-QC",
+  "swarms": [
+    {
+      "id": "693f23e5-9f3c-4fdb-a3ed-de4b0ff77466",
+      "revision": "c8b5c2fa4c810e76ec195ddcb4ad9876cf330d8e",
+      "magnet": "magnet:?xt=urn:btih:d92e9bbcb6c44c7d0e94a8dd8ed097fe4bedc14d&xt=urn:btmh:1220921715f6e29de8498b42c91d8e150d58580ca490da75b9f69dde32fedf2e5a6b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fregnet-y-004-QC%2Fc8b5c2fa4c810e76ec195ddcb4ad9876cf330d8e%2F",
+      "infohash": "d92e9bbcb6c44c7d0e94a8dd8ed097fe4bedc14d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T22:39:15.912Z",
+      "infohashV2": "921715f6e29de8498b42c91d8e150d58580ca490da75b9f69dde32fedf2e5a6b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c8b5c2fa4c810e76ec195ddcb4ad9876cf330d8e",
+      "infohash": "d92e9bbcb6c44c7d0e94a8dd8ed097fe4bedc14d",
+      "infohash_v2": "921715f6e29de8498b42c91d8e150d58580ca490da75b9f69dde32fedf2e5a6b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T22:39:15.912Z",
+      "magnet": "magnet:?xt=urn:btih:d92e9bbcb6c44c7d0e94a8dd8ed097fe4bedc14d&xt=urn:btmh:1220921715f6e29de8498b42c91d8e150d58580ca490da75b9f69dde32fedf2e5a6b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fregnet-y-004-QC%2Fc8b5c2fa4c810e76ec195ddcb4ad9876cf330d8e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d92e9bbcb6c44c7d0e94a8dd8ed097fe4bedc14d&xt=urn:btmh:1220921715f6e29de8498b42c91d8e150d58580ca490da75b9f69dde32fedf2e5a6b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fregnet-y-004-QC%2Fc8b5c2fa4c810e76ec195ddcb4ad9876cf330d8e%2F"
+  ],
+  "torrents": []
+}

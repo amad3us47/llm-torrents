@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuhuanstudio/Yunmo-Next-1B-Instruct-INT8",
+  "fetched_at": "2026-12-19T08:28:21.483807+00:00",
+  "owner": "yuhuanstudio",
+  "model": "Yunmo-Next-1B-Instruct-INT8",
+  "swarms": [
+    {
+      "id": "8a8bb1c6-2cc0-411c-b186-156be8ae7844",
+      "revision": "8a7bcdb2cb212b7632d04e128e5b96ee6347975f",
+      "magnet": "magnet:?xt=urn:btih:de7353de5d8ceeee12dd161f994c03444fa5c4d4&xt=urn:btmh:122028e28b33a9e750c1a033d9f6ac6e36b308b3c1f36a7bf30cef4213833eb9a1e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Instruct-INT8%2F8a7bcdb2cb212b7632d04e128e5b96ee6347975f%2F",
+      "infohash": "de7353de5d8ceeee12dd161f994c03444fa5c4d4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T14:24:20.471Z",
+      "infohashV2": "28e28b33a9e750c1a033d9f6ac6e36b308b3c1f36a7bf30cef4213833eb9a1e7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8a7bcdb2cb212b7632d04e128e5b96ee6347975f",
+      "infohash": "de7353de5d8ceeee12dd161f994c03444fa5c4d4",
+      "infohash_v2": "28e28b33a9e750c1a033d9f6ac6e36b308b3c1f36a7bf30cef4213833eb9a1e7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T14:24:20.471Z",
+      "magnet": "magnet:?xt=urn:btih:de7353de5d8ceeee12dd161f994c03444fa5c4d4&xt=urn:btmh:122028e28b33a9e750c1a033d9f6ac6e36b308b3c1f36a7bf30cef4213833eb9a1e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Instruct-INT8%2F8a7bcdb2cb212b7632d04e128e5b96ee6347975f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:de7353de5d8ceeee12dd161f994c03444fa5c4d4&xt=urn:btmh:122028e28b33a9e750c1a033d9f6ac6e36b308b3c1f36a7bf30cef4213833eb9a1e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Instruct-INT8%2F8a7bcdb2cb212b7632d04e128e5b96ee6347975f%2F"
+  ],
+  "torrents": []
+}

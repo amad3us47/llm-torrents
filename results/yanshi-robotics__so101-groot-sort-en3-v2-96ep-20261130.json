@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanshi-robotics/so101-groot-sort-en3-v2-96ep-20261130",
+  "fetched_at": "2026-12-19T06:47:46.384909+00:00",
+  "owner": "yanshi-robotics",
+  "model": "so101-groot-sort-en3-v2-96ep-20261130",
+  "swarms": [
+    {
+      "id": "23bb3c9e-4241-44d3-8bb5-312f24b4e362",
+      "revision": "07dc165aba54180d0e74a9e6e8e903ffe73fd9f0",
+      "magnet": "magnet:?xt=urn:btih:0ce2cc7a211ff68d15ff763f4c8531be3ad99a9c&xt=urn:btmh:1220a2a0c566501f0a15047fde5abb7597eb9cf917f54a00f633434cb29df8a3b4f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanshi-robotics%2Fso101-groot-sort-en3-v2-96ep-20261130%2F07dc165aba54180d0e74a9e6e8e903ffe73fd9f0%2F",
+      "infohash": "0ce2cc7a211ff68d15ff763f4c8531be3ad99a9c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T07:54:12.787Z",
+      "infohashV2": "a2a0c566501f0a15047fde5abb7597eb9cf917f54a00f633434cb29df8a3b4f6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "07dc165aba54180d0e74a9e6e8e903ffe73fd9f0",
+      "infohash": "0ce2cc7a211ff68d15ff763f4c8531be3ad99a9c",
+      "infohash_v2": "a2a0c566501f0a15047fde5abb7597eb9cf917f54a00f633434cb29df8a3b4f6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T07:54:12.787Z",
+      "magnet": "magnet:?xt=urn:btih:0ce2cc7a211ff68d15ff763f4c8531be3ad99a9c&xt=urn:btmh:1220a2a0c566501f0a15047fde5abb7597eb9cf917f54a00f633434cb29df8a3b4f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanshi-robotics%2Fso101-groot-sort-en3-v2-96ep-20261130%2F07dc165aba54180d0e74a9e6e8e903ffe73fd9f0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0ce2cc7a211ff68d15ff763f4c8531be3ad99a9c&xt=urn:btmh:1220a2a0c566501f0a15047fde5abb7597eb9cf917f54a00f633434cb29df8a3b4f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanshi-robotics%2Fso101-groot-sort-en3-v2-96ep-20261130%2F07dc165aba54180d0e74a9e6e8e903ffe73fd9f0%2F"
+  ],
+  "torrents": []
+}

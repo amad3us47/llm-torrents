@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenvex-hf/semantic-chunk-boundary-bert",
+  "fetched_at": "2026-12-19T09:18:12.766331+00:00",
+  "owner": "zenvex-hf",
+  "model": "semantic-chunk-boundary-bert",
+  "swarms": [
+    {
+      "id": "a5a4e684-8790-48cf-bd63-efb10364f90d",
+      "revision": "2cf28284e53d20a696ce4111f368d312fef5399b",
+      "magnet": "magnet:?xt=urn:btih:830f2532fa5eb1ec05b87ae6373201a7c950aaab&xt=urn:btmh:12207075c33c1ff5a6de2eed32fd981950da901fd47155487366365d549fcd0d2f98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenvex-hf%2Fsemantic-chunk-boundary-bert%2F2cf28284e53d20a696ce4111f368d312fef5399b%2F",
+      "infohash": "830f2532fa5eb1ec05b87ae6373201a7c950aaab",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T13:09:35.580Z",
+      "infohashV2": "7075c33c1ff5a6de2eed32fd981950da901fd47155487366365d549fcd0d2f98",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2cf28284e53d20a696ce4111f368d312fef5399b",
+      "infohash": "830f2532fa5eb1ec05b87ae6373201a7c950aaab",
+      "infohash_v2": "7075c33c1ff5a6de2eed32fd981950da901fd47155487366365d549fcd0d2f98",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T13:09:35.580Z",
+      "magnet": "magnet:?xt=urn:btih:830f2532fa5eb1ec05b87ae6373201a7c950aaab&xt=urn:btmh:12207075c33c1ff5a6de2eed32fd981950da901fd47155487366365d549fcd0d2f98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenvex-hf%2Fsemantic-chunk-boundary-bert%2F2cf28284e53d20a696ce4111f368d312fef5399b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:830f2532fa5eb1ec05b87ae6373201a7c950aaab&xt=urn:btmh:12207075c33c1ff5a6de2eed32fd981950da901fd47155487366365d549fcd0d2f98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenvex-hf%2Fsemantic-chunk-boundary-bert%2F2cf28284e53d20a696ce4111f368d312fef5399b%2F"
+  ],
+  "torrents": []
+}

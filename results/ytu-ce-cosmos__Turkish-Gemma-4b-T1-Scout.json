@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/Turkish-Gemma-4b-T1-Scout",
+  "fetched_at": "2026-12-19T08:19:31.188293+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "Turkish-Gemma-4b-T1-Scout",
+  "swarms": [
+    {
+      "id": "172924f6-e728-44d5-9674-3b4425ec4b6d",
+      "revision": "68d2528af26a096cf396878f35468dee699879ce",
+      "magnet": "",
+      "infohash": "e8a3587023c1f6c4beb666740192e41c837db77b",
+      "license": "gemma",
+      "reviewedAt": "2026-12-01T09:39:57.859Z",
+      "infohashV2": "7f9dc26d4afc45754ff55c8ce3cea492aa49d7087a70114e6f78accf7bd27d55",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "68d2528af26a096cf396878f35468dee699879ce",
+      "infohash": "e8a3587023c1f6c4beb666740192e41c837db77b",
+      "infohash_v2": "7f9dc26d4afc45754ff55c8ce3cea492aa49d7087a70114e6f78accf7bd27d55",
+      "license": "gemma",
+      "reviewed_at": "2026-12-01T09:39:57.859Z",
+      "magnet": "magnet:?xt=urn:btih:e8a3587023c1f6c4beb666740192e41c837db77b&dn=Turkish-Gemma-4b-T1-Scout"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e8a3587023c1f6c4beb666740192e41c837db77b&dn=Turkish-Gemma-4b-T1-Scout"
+  ],
+  "torrents": []
+}

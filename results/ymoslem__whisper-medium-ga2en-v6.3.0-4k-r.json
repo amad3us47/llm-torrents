@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymoslem/whisper-medium-ga2en-v6.3.0-4k-r",
+  "fetched_at": "2026-12-19T07:32:06.001756+00:00",
+  "owner": "ymoslem",
+  "model": "whisper-medium-ga2en-v6.3.0-4k-r",
+  "swarms": [
+    {
+      "id": "d0219689-eb10-4644-96f7-3b679c8ab9b4",
+      "revision": "3b30e078e2282235a50671d33113aaba2fbf2924",
+      "magnet": "magnet:?xt=urn:btih:78ed67243309db1d8db525e04a5e7ccd4cc8300d&xt=urn:btmh:1220792b62e1a25d8a0bd5f160a96f70782075e8456dd16536121c4ca922c915e757&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-medium-ga2en-v6.3.0-4k-r%2F3b30e078e2282235a50671d33113aaba2fbf2924%2F",
+      "infohash": "78ed67243309db1d8db525e04a5e7ccd4cc8300d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:08:46.736Z",
+      "infohashV2": "792b62e1a25d8a0bd5f160a96f70782075e8456dd16536121c4ca922c915e757",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3b30e078e2282235a50671d33113aaba2fbf2924",
+      "infohash": "78ed67243309db1d8db525e04a5e7ccd4cc8300d",
+      "infohash_v2": "792b62e1a25d8a0bd5f160a96f70782075e8456dd16536121c4ca922c915e757",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:08:46.736Z",
+      "magnet": "magnet:?xt=urn:btih:78ed67243309db1d8db525e04a5e7ccd4cc8300d&xt=urn:btmh:1220792b62e1a25d8a0bd5f160a96f70782075e8456dd16536121c4ca922c915e757&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-medium-ga2en-v6.3.0-4k-r%2F3b30e078e2282235a50671d33113aaba2fbf2924%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:78ed67243309db1d8db525e04a5e7ccd4cc8300d&xt=urn:btmh:1220792b62e1a25d8a0bd5f160a96f70782075e8456dd16536121c4ca922c915e757&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-medium-ga2en-v6.3.0-4k-r%2F3b30e078e2282235a50671d33113aaba2fbf2924%2F"
+  ],
+  "torrents": []
+}

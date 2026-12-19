@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Ynir/custom_rickbot_v10_01",
+  "fetched_at": "2026-12-19T07:33:41.898839+00:00",
+  "owner": "Ynir",
+  "model": "custom_rickbot_v10_01",
+  "swarms": [
+    {
+      "id": "755e4e1c-4461-40fd-8fb5-3eafe1a0dfce",
+      "revision": "01b8098ea949a721b227ae92addfe25ba6066bc0",
+      "magnet": "magnet:?xt=urn:btih:d5d360cceb98c43114d5e77197f4926a75dc98bf&xt=urn:btmh:1220801da456a1ab1d58b6dfbf052dc01aa6b01368c304f2b2b7f859410f67651738&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYnir%2Fcustom_rickbot_v10_01%2F01b8098ea949a721b227ae92addfe25ba6066bc0%2F",
+      "infohash": "d5d360cceb98c43114d5e77197f4926a75dc98bf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T04:59:20.262Z",
+      "infohashV2": "801da456a1ab1d58b6dfbf052dc01aa6b01368c304f2b2b7f859410f67651738",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "01b8098ea949a721b227ae92addfe25ba6066bc0",
+      "infohash": "d5d360cceb98c43114d5e77197f4926a75dc98bf",
+      "infohash_v2": "801da456a1ab1d58b6dfbf052dc01aa6b01368c304f2b2b7f859410f67651738",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T04:59:20.262Z",
+      "magnet": "magnet:?xt=urn:btih:d5d360cceb98c43114d5e77197f4926a75dc98bf&xt=urn:btmh:1220801da456a1ab1d58b6dfbf052dc01aa6b01368c304f2b2b7f859410f67651738&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYnir%2Fcustom_rickbot_v10_01%2F01b8098ea949a721b227ae92addfe25ba6066bc0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d5d360cceb98c43114d5e77197f4926a75dc98bf&xt=urn:btmh:1220801da456a1ab1d58b6dfbf052dc01aa6b01368c304f2b2b7f859410f67651738&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYnir%2Fcustom_rickbot_v10_01%2F01b8098ea949a721b227ae92addfe25ba6066bc0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuh56/distilbert-base-uncased-finetuned-identitfy-standpoints",
+  "fetched_at": "2026-12-19T08:27:50.087560+00:00",
+  "owner": "yuh56",
+  "model": "distilbert-base-uncased-finetuned-identitfy-standpoints",
+  "swarms": [
+    {
+      "id": "28cae78b-da96-409c-bc19-985c7f4e16ab",
+      "revision": "d6b376315a90d04466dc01b58bbad0532d0f2e54",
+      "magnet": "magnet:?xt=urn:btih:4c3fc7b1ad429d069b7e48b7b84922625807ed0c&xt=urn:btmh:122004f70ad511bdd59b077adff7892b33e18e35c9a0eb32e00f1b23d136955a5fab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuh56%2Fdistilbert-base-uncased-finetuned-identitfy-standpoints%2Fd6b376315a90d04466dc01b58bbad0532d0f2e54%2F",
+      "infohash": "4c3fc7b1ad429d069b7e48b7b84922625807ed0c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T00:25:45.393Z",
+      "infohashV2": "04f70ad511bdd59b077adff7892b33e18e35c9a0eb32e00f1b23d136955a5fab",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d6b376315a90d04466dc01b58bbad0532d0f2e54",
+      "infohash": "4c3fc7b1ad429d069b7e48b7b84922625807ed0c",
+      "infohash_v2": "04f70ad511bdd59b077adff7892b33e18e35c9a0eb32e00f1b23d136955a5fab",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T00:25:45.393Z",
+      "magnet": "magnet:?xt=urn:btih:4c3fc7b1ad429d069b7e48b7b84922625807ed0c&xt=urn:btmh:122004f70ad511bdd59b077adff7892b33e18e35c9a0eb32e00f1b23d136955a5fab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuh56%2Fdistilbert-base-uncased-finetuned-identitfy-standpoints%2Fd6b376315a90d04466dc01b58bbad0532d0f2e54%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4c3fc7b1ad429d069b7e48b7b84922625807ed0c&xt=urn:btmh:122004f70ad511bdd59b077adff7892b33e18e35c9a0eb32e00f1b23d136955a5fab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuh56%2Fdistilbert-base-uncased-finetuned-identitfy-standpoints%2Fd6b376315a90d04466dc01b58bbad0532d0f2e54%2F"
+  ],
+  "torrents": []
+}

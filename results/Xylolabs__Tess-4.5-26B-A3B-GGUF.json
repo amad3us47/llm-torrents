@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Tess-4.5-26B-A3B-GGUF",
+  "fetched_at": "2026-12-19T06:17:53.791721+00:00",
+  "owner": "Xylolabs",
+  "model": "Tess-4.5-26B-A3B-GGUF",
+  "swarms": [
+    {
+      "id": "8c18040d-b810-4629-b984-b3bb85402fa9",
+      "revision": "98bc6e6ecb5923cc9e2d1aaff2ce0ecdfc1f7189",
+      "magnet": "magnet:?xt=urn:btih:44ae23cad39b90b4f2076da07bcc702a4a006fe4&xt=urn:btmh:12203e70507da07745dc2f156ded3e06d51bcf58d5bbb56721188c8d25ff538ec4f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTess-4.5-26B-A3B-GGUF%2F98bc6e6ecb5923cc9e2d1aaff2ce0ecdfc1f7189%2F",
+      "infohash": "44ae23cad39b90b4f2076da07bcc702a4a006fe4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T01:50:51.969Z",
+      "infohashV2": "3e70507da07745dc2f156ded3e06d51bcf58d5bbb56721188c8d25ff538ec4f6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "98bc6e6ecb5923cc9e2d1aaff2ce0ecdfc1f7189",
+      "infohash": "44ae23cad39b90b4f2076da07bcc702a4a006fe4",
+      "infohash_v2": "3e70507da07745dc2f156ded3e06d51bcf58d5bbb56721188c8d25ff538ec4f6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T01:50:51.969Z",
+      "magnet": "magnet:?xt=urn:btih:44ae23cad39b90b4f2076da07bcc702a4a006fe4&xt=urn:btmh:12203e70507da07745dc2f156ded3e06d51bcf58d5bbb56721188c8d25ff538ec4f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTess-4.5-26B-A3B-GGUF%2F98bc6e6ecb5923cc9e2d1aaff2ce0ecdfc1f7189%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:44ae23cad39b90b4f2076da07bcc702a4a006fe4&xt=urn:btmh:12203e70507da07745dc2f156ded3e06d51bcf58d5bbb56721188c8d25ff538ec4f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTess-4.5-26B-A3B-GGUF%2F98bc6e6ecb5923cc9e2d1aaff2ce0ecdfc1f7189%2F"
+  ],
+  "torrents": []
+}

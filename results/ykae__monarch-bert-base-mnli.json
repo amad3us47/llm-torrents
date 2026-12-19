@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykae/monarch-bert-base-mnli",
+  "fetched_at": "2026-12-19T07:26:08.469512+00:00",
+  "owner": "ykae",
+  "model": "monarch-bert-base-mnli",
+  "swarms": [
+    {
+      "id": "aaccd3b6-6f22-4c42-9e4f-9869295cf20e",
+      "revision": "22bae58d12ecdf6571b00aab547c17d52e1b1c61",
+      "magnet": "magnet:?xt=urn:btih:ed8d8e3bbcc4856ff19bc60bcb5d6a0762b8ea53&xt=urn:btmh:1220be42433911efe8d0d5f81977e76ea9f6931e8099e9fbe27a50a0b0590c6bb865&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykae%2Fmonarch-bert-base-mnli%2F22bae58d12ecdf6571b00aab547c17d52e1b1c61%2F",
+      "infohash": "ed8d8e3bbcc4856ff19bc60bcb5d6a0762b8ea53",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T18:19:57.158Z",
+      "infohashV2": "be42433911efe8d0d5f81977e76ea9f6931e8099e9fbe27a50a0b0590c6bb865",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "22bae58d12ecdf6571b00aab547c17d52e1b1c61",
+      "infohash": "ed8d8e3bbcc4856ff19bc60bcb5d6a0762b8ea53",
+      "infohash_v2": "be42433911efe8d0d5f81977e76ea9f6931e8099e9fbe27a50a0b0590c6bb865",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T18:19:57.158Z",
+      "magnet": "magnet:?xt=urn:btih:ed8d8e3bbcc4856ff19bc60bcb5d6a0762b8ea53&xt=urn:btmh:1220be42433911efe8d0d5f81977e76ea9f6931e8099e9fbe27a50a0b0590c6bb865&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykae%2Fmonarch-bert-base-mnli%2F22bae58d12ecdf6571b00aab547c17d52e1b1c61%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ed8d8e3bbcc4856ff19bc60bcb5d6a0762b8ea53&xt=urn:btmh:1220be42433911efe8d0d5f81977e76ea9f6931e8099e9fbe27a50a0b0590c6bb865&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykae%2Fmonarch-bert-base-mnli%2F22bae58d12ecdf6571b00aab547c17d52e1b1c61%2F"
+  ],
+  "torrents": []
+}

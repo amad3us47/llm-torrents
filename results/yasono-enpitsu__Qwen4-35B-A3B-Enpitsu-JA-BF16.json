@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-BF16",
+  "fetched_at": "2026-12-19T06:52:55.708782+00:00",
+  "owner": "yasono-enpitsu",
+  "model": "Qwen4-35B-A3B-Enpitsu-JA-BF16",
+  "swarms": [
+    {
+      "id": "aee97ab9-74e3-4889-a69d-d323579f1a91",
+      "revision": "00c55aa492375bf24d94609e6ffa6d9a44d03016",
+      "magnet": "magnet:?xt=urn:btih:2cf4dac8f42c7a12e5dc227ef39edf2d68cd3d7b&xt=urn:btmh:12208784017f4bbd5fc65849c02a94090a91f0b2d914473d14d4742e552372c693ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasono-enpitsu%2FQwen4-35B-A3B-Enpitsu-JA-BF16%2F00c55aa492375bf24d94609e6ffa6d9a44d03016%2F",
+      "infohash": "2cf4dac8f42c7a12e5dc227ef39edf2d68cd3d7b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T23:10:10.737Z",
+      "infohashV2": "8784017f4bbd5fc65849c02a94090a91f0b2d914473d14d4742e552372c693ad",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "00c55aa492375bf24d94609e6ffa6d9a44d03016",
+      "infohash": "2cf4dac8f42c7a12e5dc227ef39edf2d68cd3d7b",
+      "infohash_v2": "8784017f4bbd5fc65849c02a94090a91f0b2d914473d14d4742e552372c693ad",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T23:10:10.737Z",
+      "magnet": "magnet:?xt=urn:btih:2cf4dac8f42c7a12e5dc227ef39edf2d68cd3d7b&xt=urn:btmh:12208784017f4bbd5fc65849c02a94090a91f0b2d914473d14d4742e552372c693ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasono-enpitsu%2FQwen4-35B-A3B-Enpitsu-JA-BF16%2F00c55aa492375bf24d94609e6ffa6d9a44d03016%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2cf4dac8f42c7a12e5dc227ef39edf2d68cd3d7b&xt=urn:btmh:12208784017f4bbd5fc65849c02a94090a91f0b2d914473d14d4742e552372c693ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasono-enpitsu%2FQwen4-35B-A3B-Enpitsu-JA-BF16%2F00c55aa492375bf24d94609e6ffa6d9a44d03016%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youssefhl/distilbert-imdb-sentiment",
+  "fetched_at": "2026-12-19T08:00:23.971927+00:00",
+  "owner": "youssefhl",
+  "model": "distilbert-imdb-sentiment",
+  "swarms": [
+    {
+      "id": "7eed0b7b-0e90-436d-8a2e-ba3891c111f7",
+      "revision": "2b4901455cd8f68432184543dee216b117249101",
+      "magnet": "magnet:?xt=urn:btih:e78fcaef33f494721b88af0bfb20cdcd634e8828&xt=urn:btmh:1220d5d6a49a873e48cb2c14b7ce981e366fcd0eac6132f42f391aadf76f1d05bc11&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefhl%2Fdistilbert-imdb-sentiment%2F2b4901455cd8f68432184543dee216b117249101%2F",
+      "infohash": "e78fcaef33f494721b88af0bfb20cdcd634e8828",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T03:19:06.546Z",
+      "infohashV2": "d5d6a49a873e48cb2c14b7ce981e366fcd0eac6132f42f391aadf76f1d05bc11",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2b4901455cd8f68432184543dee216b117249101",
+      "infohash": "e78fcaef33f494721b88af0bfb20cdcd634e8828",
+      "infohash_v2": "d5d6a49a873e48cb2c14b7ce981e366fcd0eac6132f42f391aadf76f1d05bc11",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T03:19:06.546Z",
+      "magnet": "magnet:?xt=urn:btih:e78fcaef33f494721b88af0bfb20cdcd634e8828&xt=urn:btmh:1220d5d6a49a873e48cb2c14b7ce981e366fcd0eac6132f42f391aadf76f1d05bc11&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefhl%2Fdistilbert-imdb-sentiment%2F2b4901455cd8f68432184543dee216b117249101%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e78fcaef33f494721b88af0bfb20cdcd634e8828&xt=urn:btmh:1220d5d6a49a873e48cb2c14b7ce981e366fcd0eac6132f42f391aadf76f1d05bc11&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefhl%2Fdistilbert-imdb-sentiment%2F2b4901455cd8f68432184543dee216b117249101%2F"
+  ],
+  "torrents": []
+}

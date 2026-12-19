@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/privacy-filter-ONNX",
+  "fetched_at": "2026-12-19T06:54:11.050481+00:00",
+  "owner": "yasserrmd",
+  "model": "privacy-filter-ONNX",
+  "swarms": [
+    {
+      "id": "b49c3990-1f29-42a5-8969-43dd1653cf71",
+      "revision": "b64db112795bab9c2986ea9a6adf9ff31f412c78",
+      "magnet": "magnet:?xt=urn:btih:484d3161bd1b8eaa3a3b79f41d3cd711cae2b562&xt=urn:btmh:1220434102dff04a4875ab0befb55ac4eb737a3454a3ac2bd536efe803eec12c1636&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fprivacy-filter-ONNX%2Fb64db112795bab9c2986ea9a6adf9ff31f412c78%2F",
+      "infohash": "484d3161bd1b8eaa3a3b79f41d3cd711cae2b562",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T02:23:34.532Z",
+      "infohashV2": "434102dff04a4875ab0befb55ac4eb737a3454a3ac2bd536efe803eec12c1636",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b64db112795bab9c2986ea9a6adf9ff31f412c78",
+      "infohash": "484d3161bd1b8eaa3a3b79f41d3cd711cae2b562",
+      "infohash_v2": "434102dff04a4875ab0befb55ac4eb737a3454a3ac2bd536efe803eec12c1636",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T02:23:34.532Z",
+      "magnet": "magnet:?xt=urn:btih:484d3161bd1b8eaa3a3b79f41d3cd711cae2b562&xt=urn:btmh:1220434102dff04a4875ab0befb55ac4eb737a3454a3ac2bd536efe803eec12c1636&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fprivacy-filter-ONNX%2Fb64db112795bab9c2986ea9a6adf9ff31f412c78%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:484d3161bd1b8eaa3a3b79f41d3cd711cae2b562&xt=urn:btmh:1220434102dff04a4875ab0befb55ac4eb737a3454a3ac2bd536efe803eec12c1636&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fprivacy-filter-ONNX%2Fb64db112795bab9c2986ea9a6adf9ff31f412c78%2F"
+  ],
+  "torrents": []
+}

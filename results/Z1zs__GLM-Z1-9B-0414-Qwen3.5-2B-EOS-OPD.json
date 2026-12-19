@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Z1zs/GLM-Z1-9B-0414-Qwen3.5-2B-EOS-OPD",
+  "fetched_at": "2026-12-19T08:48:38.850424+00:00",
+  "owner": "Z1zs",
+  "model": "GLM-Z1-9B-0414-Qwen3.5-2B-EOS-OPD",
+  "swarms": [
+    {
+      "id": "eb3fb5d2-91b5-4fee-ad71-6c8d18eb2446",
+      "revision": "b3f67b15531891fc9db010834033aaed601240b2",
+      "magnet": "magnet:?xt=urn:btih:3a638fd5422e8b1b895643f93fc7a4daf64d0c12&xt=urn:btmh:12206f862019505c6b7df84caf7c34b0853ffdea10a709722ff2a918a6131aae6840&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ1zs%2FGLM-Z1-9B-0414-Qwen3.5-2B-EOS-OPD%2Fb3f67b15531891fc9db010834033aaed601240b2%2F",
+      "infohash": "3a638fd5422e8b1b895643f93fc7a4daf64d0c12",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T12:12:57.483Z",
+      "infohashV2": "6f862019505c6b7df84caf7c34b0853ffdea10a709722ff2a918a6131aae6840",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b3f67b15531891fc9db010834033aaed601240b2",
+      "infohash": "3a638fd5422e8b1b895643f93fc7a4daf64d0c12",
+      "infohash_v2": "6f862019505c6b7df84caf7c34b0853ffdea10a709722ff2a918a6131aae6840",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T12:12:57.483Z",
+      "magnet": "magnet:?xt=urn:btih:3a638fd5422e8b1b895643f93fc7a4daf64d0c12&xt=urn:btmh:12206f862019505c6b7df84caf7c34b0853ffdea10a709722ff2a918a6131aae6840&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ1zs%2FGLM-Z1-9B-0414-Qwen3.5-2B-EOS-OPD%2Fb3f67b15531891fc9db010834033aaed601240b2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3a638fd5422e8b1b895643f93fc7a4daf64d0c12&xt=urn:btmh:12206f862019505c6b7df84caf7c34b0853ffdea10a709722ff2a918a6131aae6840&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ1zs%2FGLM-Z1-9B-0414-Qwen3.5-2B-EOS-OPD%2Fb3f67b15531891fc9db010834033aaed601240b2%2F"
+  ],
+  "torrents": []
+}

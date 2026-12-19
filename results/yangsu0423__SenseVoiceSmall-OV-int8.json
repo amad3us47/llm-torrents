@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangsu0423/SenseVoiceSmall-OV-int8",
+  "fetched_at": "2026-12-19T06:44:14.340246+00:00",
+  "owner": "yangsu0423",
+  "model": "SenseVoiceSmall-OV-int8",
+  "swarms": [
+    {
+      "id": "5127a102-37d4-43ec-a080-885c8994fd44",
+      "revision": "65135c0664239b3d42688ea1b9d1ca733a41c378",
+      "magnet": "magnet:?xt=urn:btih:447fe45d3b1bbc4d6557a4db398dd42af344062f&xt=urn:btmh:12206bb8148c9eb955ed3b7a26dfebcecf80279324409a24f3834520bcc3147b36f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangsu0423%2FSenseVoiceSmall-OV-int8%2F65135c0664239b3d42688ea1b9d1ca733a41c378%2F",
+      "infohash": "447fe45d3b1bbc4d6557a4db398dd42af344062f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T14:08:55.738Z",
+      "infohashV2": "6bb8148c9eb955ed3b7a26dfebcecf80279324409a24f3834520bcc3147b36f6",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "65135c0664239b3d42688ea1b9d1ca733a41c378",
+      "infohash": "447fe45d3b1bbc4d6557a4db398dd42af344062f",
+      "infohash_v2": "6bb8148c9eb955ed3b7a26dfebcecf80279324409a24f3834520bcc3147b36f6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T14:08:55.738Z",
+      "magnet": "magnet:?xt=urn:btih:447fe45d3b1bbc4d6557a4db398dd42af344062f&xt=urn:btmh:12206bb8148c9eb955ed3b7a26dfebcecf80279324409a24f3834520bcc3147b36f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangsu0423%2FSenseVoiceSmall-OV-int8%2F65135c0664239b3d42688ea1b9d1ca733a41c378%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:447fe45d3b1bbc4d6557a4db398dd42af344062f&xt=urn:btmh:12206bb8148c9eb955ed3b7a26dfebcecf80279324409a24f3834520bcc3147b36f6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangsu0423%2FSenseVoiceSmall-OV-int8%2F65135c0664239b3d42688ea1b9d1ca733a41c378%2F"
+  ],
+  "torrents": []
+}

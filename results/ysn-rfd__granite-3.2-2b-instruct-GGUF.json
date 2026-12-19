@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/granite-3.2-2b-instruct-GGUF",
+  "fetched_at": "2026-12-19T08:14:20.967763+00:00",
+  "owner": "ysn-rfd",
+  "model": "granite-3.2-2b-instruct-GGUF",
+  "swarms": [
+    {
+      "id": "335fddcb-5720-4b71-8321-55cc45a39d0b",
+      "revision": "fe099439e9c24025440297167c1eae09861fd8a8",
+      "magnet": "magnet:?xt=urn:btih:8b3d5c40855eebd00fbd8c0bf0c5d5452654b9c1&xt=urn:btmh:12208e9a38de67945d69ae70696a2c8dfd7a7c3fc67eb77560f0b552d06d88040450&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgranite-3.2-2b-instruct-GGUF%2Ffe099439e9c24025440297167c1eae09861fd8a8%2F",
+      "infohash": "8b3d5c40855eebd00fbd8c0bf0c5d5452654b9c1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T11:09:24.196Z",
+      "infohashV2": "8e9a38de67945d69ae70696a2c8dfd7a7c3fc67eb77560f0b552d06d88040450",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fe099439e9c24025440297167c1eae09861fd8a8",
+      "infohash": "8b3d5c40855eebd00fbd8c0bf0c5d5452654b9c1",
+      "infohash_v2": "8e9a38de67945d69ae70696a2c8dfd7a7c3fc67eb77560f0b552d06d88040450",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T11:09:24.196Z",
+      "magnet": "magnet:?xt=urn:btih:8b3d5c40855eebd00fbd8c0bf0c5d5452654b9c1&xt=urn:btmh:12208e9a38de67945d69ae70696a2c8dfd7a7c3fc67eb77560f0b552d06d88040450&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgranite-3.2-2b-instruct-GGUF%2Ffe099439e9c24025440297167c1eae09861fd8a8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8b3d5c40855eebd00fbd8c0bf0c5d5452654b9c1&xt=urn:btmh:12208e9a38de67945d69ae70696a2c8dfd7a7c3fc67eb77560f0b552d06d88040450&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgranite-3.2-2b-instruct-GGUF%2Ffe099439e9c24025440297167c1eae09861fd8a8%2F"
+  ],
+  "torrents": []
+}

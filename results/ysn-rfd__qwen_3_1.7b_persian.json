@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/qwen_3_1.7b_persian",
+  "fetched_at": "2026-12-19T08:14:44.786449+00:00",
+  "owner": "ysn-rfd",
+  "model": "qwen_3_1.7b_persian",
+  "swarms": [
+    {
+      "id": "66751759-cfac-465c-9f29-44c37aa82b50",
+      "revision": "e966b8d69685831f7c70d62ad3893895656d70e7",
+      "magnet": "magnet:?xt=urn:btih:c21db3e08b2bbeeb6b56cdb0456d5f7a082e08be&xt=urn:btmh:1220d8a7edb45d1b9ad9be81011a98200005e4088726b5d4aa4974fc7b0f00f486e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fqwen_3_1.7b_persian%2Fe966b8d69685831f7c70d62ad3893895656d70e7%2F",
+      "infohash": "c21db3e08b2bbeeb6b56cdb0456d5f7a082e08be",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T03:57:46.023Z",
+      "infohashV2": "d8a7edb45d1b9ad9be81011a98200005e4088726b5d4aa4974fc7b0f00f486e8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e966b8d69685831f7c70d62ad3893895656d70e7",
+      "infohash": "c21db3e08b2bbeeb6b56cdb0456d5f7a082e08be",
+      "infohash_v2": "d8a7edb45d1b9ad9be81011a98200005e4088726b5d4aa4974fc7b0f00f486e8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T03:57:46.023Z",
+      "magnet": "magnet:?xt=urn:btih:c21db3e08b2bbeeb6b56cdb0456d5f7a082e08be&xt=urn:btmh:1220d8a7edb45d1b9ad9be81011a98200005e4088726b5d4aa4974fc7b0f00f486e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fqwen_3_1.7b_persian%2Fe966b8d69685831f7c70d62ad3893895656d70e7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c21db3e08b2bbeeb6b56cdb0456d5f7a082e08be&xt=urn:btmh:1220d8a7edb45d1b9ad9be81011a98200005e4088726b5d4aa4974fc7b0f00f486e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fqwen_3_1.7b_persian%2Fe966b8d69685831f7c70d62ad3893895656d70e7%2F"
+  ],
+  "torrents": []
+}

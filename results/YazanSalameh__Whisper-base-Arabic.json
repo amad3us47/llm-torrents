@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YazanSalameh/Whisper-base-Arabic",
+  "fetched_at": "2026-12-19T06:57:44.411549+00:00",
+  "owner": "YazanSalameh",
+  "model": "Whisper-base-Arabic",
+  "swarms": [
+    {
+      "id": "4fc28461-84eb-4d70-9091-63e3d5457a51",
+      "revision": "0a61996ff8cf25d36d1565fecfe94238a111def8",
+      "magnet": "magnet:?xt=urn:btih:c6cead45cccaa8b5ddb0d92c42911a6700764ed5&xt=urn:btmh:12204e9b6fe0ba8111d2b5b42482d75f80811ae893484c74370030dd133a8a155a0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYazanSalameh%2FWhisper-base-Arabic%2F0a61996ff8cf25d36d1565fecfe94238a111def8%2F",
+      "infohash": "c6cead45cccaa8b5ddb0d92c42911a6700764ed5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T09:22:17.891Z",
+      "infohashV2": "4e9b6fe0ba8111d2b5b42482d75f80811ae893484c74370030dd133a8a155a0c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0a61996ff8cf25d36d1565fecfe94238a111def8",
+      "infohash": "c6cead45cccaa8b5ddb0d92c42911a6700764ed5",
+      "infohash_v2": "4e9b6fe0ba8111d2b5b42482d75f80811ae893484c74370030dd133a8a155a0c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T09:22:17.891Z",
+      "magnet": "magnet:?xt=urn:btih:c6cead45cccaa8b5ddb0d92c42911a6700764ed5&xt=urn:btmh:12204e9b6fe0ba8111d2b5b42482d75f80811ae893484c74370030dd133a8a155a0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYazanSalameh%2FWhisper-base-Arabic%2F0a61996ff8cf25d36d1565fecfe94238a111def8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c6cead45cccaa8b5ddb0d92c42911a6700764ed5&xt=urn:btmh:12204e9b6fe0ba8111d2b5b42482d75f80811ae893484c74370030dd133a8a155a0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYazanSalameh%2FWhisper-base-Arabic%2F0a61996ff8cf25d36d1565fecfe94238a111def8%2F"
+  ],
+  "torrents": []
+}

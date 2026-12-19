@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelapi/lilo",
+  "fetched_at": "2026-12-19T09:09:27.981769+00:00",
+  "owner": "zelapi",
+  "model": "lilo",
+  "swarms": [
+    {
+      "id": "47a08363-1092-47d8-b7c5-6fc28d422100",
+      "revision": "3506c365fe999f8ec23499dcb21c31304443dcda",
+      "magnet": "magnet:?xt=urn:btih:8df5f7780ee009087a1de2968c1984a4aa48e80d&xt=urn:btmh:122099f20df6dea68d262bcfc963ffeffa905ebaa9c7f6658be385d8cfbd1dcf5f7d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelapi%2Flilo%2F3506c365fe999f8ec23499dcb21c31304443dcda%2F",
+      "infohash": "8df5f7780ee009087a1de2968c1984a4aa48e80d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T17:44:08.433Z",
+      "infohashV2": "99f20df6dea68d262bcfc963ffeffa905ebaa9c7f6658be385d8cfbd1dcf5f7d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3506c365fe999f8ec23499dcb21c31304443dcda",
+      "infohash": "8df5f7780ee009087a1de2968c1984a4aa48e80d",
+      "infohash_v2": "99f20df6dea68d262bcfc963ffeffa905ebaa9c7f6658be385d8cfbd1dcf5f7d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T17:44:08.433Z",
+      "magnet": "magnet:?xt=urn:btih:8df5f7780ee009087a1de2968c1984a4aa48e80d&xt=urn:btmh:122099f20df6dea68d262bcfc963ffeffa905ebaa9c7f6658be385d8cfbd1dcf5f7d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelapi%2Flilo%2F3506c365fe999f8ec23499dcb21c31304443dcda%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8df5f7780ee009087a1de2968c1984a4aa48e80d&xt=urn:btmh:122099f20df6dea68d262bcfc963ffeffa905ebaa9c7f6658be385d8cfbd1dcf5f7d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelapi%2Flilo%2F3506c365fe999f8ec23499dcb21c31304443dcda%2F"
+  ],
+  "torrents": []
+}

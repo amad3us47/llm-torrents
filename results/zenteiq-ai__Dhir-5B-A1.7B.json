@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenteiq-ai/Dhir-5B-A1.7B",
+  "fetched_at": "2026-12-19T09:17:20.625221+00:00",
+  "owner": "zenteiq-ai",
+  "model": "Dhir-5B-A1.7B",
+  "swarms": [
+    {
+      "id": "6d26111f-cfaf-4cf1-9eaf-d415fd0f1f66",
+      "revision": "b2e70cd2c335dd9758983992fcc734574dba866e",
+      "magnet": "magnet:?xt=urn:btih:f68b285c7bc4448952d7250a012f3a8f8ed5264d&xt=urn:btmh:12202d025413c7456d27c202f72aeec86a31587679cdc9df7d4f972415677121e379&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-5B-A1.7B%2Fb2e70cd2c335dd9758983992fcc734574dba866e%2F",
+      "infohash": "f68b285c7bc4448952d7250a012f3a8f8ed5264d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T06:26:10.865Z",
+      "infohashV2": "2d025413c7456d27c202f72aeec86a31587679cdc9df7d4f972415677121e379",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b2e70cd2c335dd9758983992fcc734574dba866e",
+      "infohash": "f68b285c7bc4448952d7250a012f3a8f8ed5264d",
+      "infohash_v2": "2d025413c7456d27c202f72aeec86a31587679cdc9df7d4f972415677121e379",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T06:26:10.865Z",
+      "magnet": "magnet:?xt=urn:btih:f68b285c7bc4448952d7250a012f3a8f8ed5264d&xt=urn:btmh:12202d025413c7456d27c202f72aeec86a31587679cdc9df7d4f972415677121e379&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-5B-A1.7B%2Fb2e70cd2c335dd9758983992fcc734574dba866e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f68b285c7bc4448952d7250a012f3a8f8ed5264d&xt=urn:btmh:12202d025413c7456d27c202f72aeec86a31587679cdc9df7d4f972415677121e379&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-5B-A1.7B%2Fb2e70cd2c335dd9758983992fcc734574dba866e%2F"
+  ],
+  "torrents": []
+}

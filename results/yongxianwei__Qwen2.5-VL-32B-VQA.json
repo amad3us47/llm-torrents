@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yongxianwei/Qwen2.5-VL-32B-VQA",
+  "fetched_at": "2026-12-19T07:40:13.727332+00:00",
+  "owner": "yongxianwei",
+  "model": "Qwen2.5-VL-32B-VQA",
+  "swarms": [
+    {
+      "id": "dafc2dbd-4a19-4d9d-bedb-26107a7385de",
+      "revision": "cd797f836ddf9a993a8a8436b4a02e993fbf8e77",
+      "magnet": "magnet:?xt=urn:btih:751849daa5579fc494af9c40404958360211a07d&xt=urn:btmh:1220f0f146c862479f0221e158ded282b45130a051cbb462961a9c465906ca6e27c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongxianwei%2FQwen2.5-VL-32B-VQA%2Fcd797f836ddf9a993a8a8436b4a02e993fbf8e77%2F",
+      "infohash": "751849daa5579fc494af9c40404958360211a07d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:05:08.757Z",
+      "infohashV2": "f0f146c862479f0221e158ded282b45130a051cbb462961a9c465906ca6e27c1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cd797f836ddf9a993a8a8436b4a02e993fbf8e77",
+      "infohash": "751849daa5579fc494af9c40404958360211a07d",
+      "infohash_v2": "f0f146c862479f0221e158ded282b45130a051cbb462961a9c465906ca6e27c1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:05:08.757Z",
+      "magnet": "magnet:?xt=urn:btih:751849daa5579fc494af9c40404958360211a07d&xt=urn:btmh:1220f0f146c862479f0221e158ded282b45130a051cbb462961a9c465906ca6e27c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongxianwei%2FQwen2.5-VL-32B-VQA%2Fcd797f836ddf9a993a8a8436b4a02e993fbf8e77%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:751849daa5579fc494af9c40404958360211a07d&xt=urn:btmh:1220f0f146c862479f0221e158ded282b45130a051cbb462961a9c465906ca6e27c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongxianwei%2FQwen2.5-VL-32B-VQA%2Fcd797f836ddf9a993a8a8436b4a02e993fbf8e77%2F"
+  ],
+  "torrents": []
+}

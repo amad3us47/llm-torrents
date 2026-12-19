@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zaixi/STELLA-RSI-27b",
+  "fetched_at": "2026-12-19T08:56:27.081843+00:00",
+  "owner": "Zaixi",
+  "model": "STELLA-RSI-27b",
+  "swarms": [
+    {
+      "id": "d688983c-0282-4af0-aafd-8232a147cfd5",
+      "revision": "e1c9f338c35772cb21f4e01e6e952fa865e4692b",
+      "magnet": "magnet:?xt=urn:btih:4d53543d7f09d676f037caffe9fe37a2a95420e3&xt=urn:btmh:1220e317fe1787f3b352cd84f66d9cc742e4835e025e1323243b3e9bbab782b7712e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaixi%2FSTELLA-RSI-27b%2Fe1c9f338c35772cb21f4e01e6e952fa865e4692b%2F",
+      "infohash": "4d53543d7f09d676f037caffe9fe37a2a95420e3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T08:59:08.090Z",
+      "infohashV2": "e317fe1787f3b352cd84f66d9cc742e4835e025e1323243b3e9bbab782b7712e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e1c9f338c35772cb21f4e01e6e952fa865e4692b",
+      "infohash": "4d53543d7f09d676f037caffe9fe37a2a95420e3",
+      "infohash_v2": "e317fe1787f3b352cd84f66d9cc742e4835e025e1323243b3e9bbab782b7712e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T08:59:08.090Z",
+      "magnet": "magnet:?xt=urn:btih:4d53543d7f09d676f037caffe9fe37a2a95420e3&xt=urn:btmh:1220e317fe1787f3b352cd84f66d9cc742e4835e025e1323243b3e9bbab782b7712e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaixi%2FSTELLA-RSI-27b%2Fe1c9f338c35772cb21f4e01e6e952fa865e4692b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4d53543d7f09d676f037caffe9fe37a2a95420e3&xt=urn:btmh:1220e317fe1787f3b352cd84f66d9cc742e4835e025e1323243b3e9bbab782b7712e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaixi%2FSTELLA-RSI-27b%2Fe1c9f338c35772cb21f4e01e6e952fa865e4692b%2F"
+  ],
+  "torrents": []
+}

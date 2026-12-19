@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yujiepan/test.mobilebert-uncased-12blks-squadv1-int8-f1-90.31",
+  "fetched_at": "2026-12-19T08:30:21.331285+00:00",
+  "owner": "yujiepan",
+  "model": "test.mobilebert-uncased-12blks-squadv1-int8-f1-90.31",
+  "swarms": [
+    {
+      "id": "7f24d017-71e9-4571-836d-7803af368424",
+      "revision": "863be7ec85a7c5b65a09c5d54e987c246f75938f",
+      "magnet": "magnet:?xt=urn:btih:0c908b5d1f0210027fb549b68d504b351ce850c1&xt=urn:btmh:1220f72a04246c792e48b637d44342ff3bb12844f7d9fba9f9ca7ee050314eea9c16&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Ftest.mobilebert-uncased-12blks-squadv1-int8-f1-90.31%2F863be7ec85a7c5b65a09c5d54e987c246f75938f%2F",
+      "infohash": "0c908b5d1f0210027fb549b68d504b351ce850c1",
+      "license": "mit",
+      "reviewedAt": "2026-11-01T18:18:30.310Z",
+      "infohashV2": "f72a04246c792e48b637d44342ff3bb12844f7d9fba9f9ca7ee050314eea9c16",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "863be7ec85a7c5b65a09c5d54e987c246f75938f",
+      "infohash": "0c908b5d1f0210027fb549b68d504b351ce850c1",
+      "infohash_v2": "f72a04246c792e48b637d44342ff3bb12844f7d9fba9f9ca7ee050314eea9c16",
+      "license": "mit",
+      "reviewed_at": "2026-11-01T18:18:30.310Z",
+      "magnet": "magnet:?xt=urn:btih:0c908b5d1f0210027fb549b68d504b351ce850c1&xt=urn:btmh:1220f72a04246c792e48b637d44342ff3bb12844f7d9fba9f9ca7ee050314eea9c16&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Ftest.mobilebert-uncased-12blks-squadv1-int8-f1-90.31%2F863be7ec85a7c5b65a09c5d54e987c246f75938f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0c908b5d1f0210027fb549b68d504b351ce850c1&xt=urn:btmh:1220f72a04246c792e48b637d44342ff3bb12844f7d9fba9f9ca7ee050314eea9c16&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Ftest.mobilebert-uncased-12blks-squadv1-int8-f1-90.31%2F863be7ec85a7c5b65a09c5d54e987c246f75938f%2F"
+  ],
+  "torrents": []
+}

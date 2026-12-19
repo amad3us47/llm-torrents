@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yillint/all-mpnet-base-v2",
+  "fetched_at": "2026-12-19T07:17:48.190413+00:00",
+  "owner": "yillint",
+  "model": "all-mpnet-base-v2",
+  "swarms": [
+    {
+      "id": "a4b6a2fe-a8fb-4a68-9492-e73402e1df36",
+      "revision": "f8565648162d8969ce96b46ab70418f8b52697a8",
+      "magnet": "magnet:?xt=urn:btih:32d85505b00514180c3e829f924cbef27ac6c475&xt=urn:btmh:1220b249cfc0ffea4f93c26f042d30c157fe64464838bd2d59025ae99262c71d2491&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyillint%2Fall-mpnet-base-v2%2Ff8565648162d8969ce96b46ab70418f8b52697a8%2F",
+      "infohash": "32d85505b00514180c3e829f924cbef27ac6c475",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T18:39:04.124Z",
+      "infohashV2": "b249cfc0ffea4f93c26f042d30c157fe64464838bd2d59025ae99262c71d2491",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f8565648162d8969ce96b46ab70418f8b52697a8",
+      "infohash": "32d85505b00514180c3e829f924cbef27ac6c475",
+      "infohash_v2": "b249cfc0ffea4f93c26f042d30c157fe64464838bd2d59025ae99262c71d2491",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T18:39:04.124Z",
+      "magnet": "magnet:?xt=urn:btih:32d85505b00514180c3e829f924cbef27ac6c475&xt=urn:btmh:1220b249cfc0ffea4f93c26f042d30c157fe64464838bd2d59025ae99262c71d2491&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyillint%2Fall-mpnet-base-v2%2Ff8565648162d8969ce96b46ab70418f8b52697a8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:32d85505b00514180c3e829f924cbef27ac6c475&xt=urn:btmh:1220b249cfc0ffea4f93c26f042d30c157fe64464838bd2d59025ae99262c71d2491&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyillint%2Fall-mpnet-base-v2%2Ff8565648162d8969ce96b46ab70418f8b52697a8%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yumenoandy/Qwen4-35B-A3B-HINT8-4-YAQA",
+  "fetched_at": "2026-12-19T08:33:25.311283+00:00",
+  "owner": "yumenoandy",
+  "model": "Qwen4-35B-A3B-HINT8-4-YAQA",
+  "swarms": [
+    {
+      "id": "5781e320-ce09-4767-b127-a3b14c771c98",
+      "revision": "38100aed101f31054262808f3b1993b75ee456d3",
+      "magnet": "magnet:?xt=urn:btih:2efa4f6485bf7f5d99f02f866c28ac7f7808b2f6&xt=urn:btmh:1220836b1199110e1298f29dfec4db8704a5f08df2827b720a1a3a109ebd58474b57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumenoandy%2FQwen4-35B-A3B-HINT8-4-YAQA%2F38100aed101f31054262808f3b1993b75ee456d3%2F",
+      "infohash": "2efa4f6485bf7f5d99f02f866c28ac7f7808b2f6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T04:57:30.893Z",
+      "infohashV2": "836b1199110e1298f29dfec4db8704a5f08df2827b720a1a3a109ebd58474b57",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "38100aed101f31054262808f3b1993b75ee456d3",
+      "infohash": "2efa4f6485bf7f5d99f02f866c28ac7f7808b2f6",
+      "infohash_v2": "836b1199110e1298f29dfec4db8704a5f08df2827b720a1a3a109ebd58474b57",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T04:57:30.893Z",
+      "magnet": "magnet:?xt=urn:btih:2efa4f6485bf7f5d99f02f866c28ac7f7808b2f6&xt=urn:btmh:1220836b1199110e1298f29dfec4db8704a5f08df2827b720a1a3a109ebd58474b57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumenoandy%2FQwen4-35B-A3B-HINT8-4-YAQA%2F38100aed101f31054262808f3b1993b75ee456d3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2efa4f6485bf7f5d99f02f866c28ac7f7808b2f6&xt=urn:btmh:1220836b1199110e1298f29dfec4db8704a5f08df2827b720a1a3a109ebd58474b57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumenoandy%2FQwen4-35B-A3B-HINT8-4-YAQA%2F38100aed101f31054262808f3b1993b75ee456d3%2F"
+  ],
+  "torrents": []
+}

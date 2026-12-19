@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yoshiii/opt-6.7b-lora",
+  "fetched_at": "2026-12-19T07:45:57.259599+00:00",
+  "owner": "Yoshiii",
+  "model": "opt-6.7b-lora",
+  "swarms": [
+    {
+      "id": "527cb182-4ce4-4726-b0d5-eb7fa5c6af6c",
+      "revision": "70c3583de71b7c8d8e18abf8f1a83144a67c2e77",
+      "magnet": "magnet:?xt=urn:btih:d9fb77a40b700f8d1f0bf8f768b32ad02039cd2e&xt=urn:btmh:122042e180e7000cc8d7e73aab54fc02bc3aeffc946f335f4e0b06f2d0f33fa71022&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoshiii%2Fopt-6.7b-lora%2F70c3583de71b7c8d8e18abf8f1a83144a67c2e77%2F",
+      "infohash": "d9fb77a40b700f8d1f0bf8f768b32ad02039cd2e",
+      "license": "unlicense",
+      "reviewedAt": "2026-12-14T15:35:35.426Z",
+      "infohashV2": "42e180e7000cc8d7e73aab54fc02bc3aeffc946f335f4e0b06f2d0f33fa71022",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "70c3583de71b7c8d8e18abf8f1a83144a67c2e77",
+      "infohash": "d9fb77a40b700f8d1f0bf8f768b32ad02039cd2e",
+      "infohash_v2": "42e180e7000cc8d7e73aab54fc02bc3aeffc946f335f4e0b06f2d0f33fa71022",
+      "license": "unlicense",
+      "reviewed_at": "2026-12-14T15:35:35.426Z",
+      "magnet": "magnet:?xt=urn:btih:d9fb77a40b700f8d1f0bf8f768b32ad02039cd2e&xt=urn:btmh:122042e180e7000cc8d7e73aab54fc02bc3aeffc946f335f4e0b06f2d0f33fa71022&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoshiii%2Fopt-6.7b-lora%2F70c3583de71b7c8d8e18abf8f1a83144a67c2e77%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d9fb77a40b700f8d1f0bf8f768b32ad02039cd2e&xt=urn:btmh:122042e180e7000cc8d7e73aab54fc02bc3aeffc946f335f4e0b06f2d0f33fa71022&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoshiii%2Fopt-6.7b-lora%2F70c3583de71b7c8d8e18abf8f1a83144a67c2e77%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeonwooSung/Qwen3-0.6B-Base-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T07:07:34.918997+00:00",
+  "owner": "YeonwooSung",
+  "model": "Qwen3-0.6B-Base-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "684228bf-095b-4fb5-a3bd-6e173d16a3b1",
+      "revision": "3495e112feab55e7ee5fe843eacf403e2ac95c50",
+      "magnet": "magnet:?xt=urn:btih:81d7dcec72e49378c8454bb43ba983512ba93c28&xt=urn:btmh:1220d62872840ad61a1dd0de74e57a9aa6c67b7a9ebb00d3b65865560b87fc7d129b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeonwooSung%2FQwen3-0.6B-Base-Q4_K_M-GGUF%2F3495e112feab55e7ee5fe843eacf403e2ac95c50%2F",
+      "infohash": "81d7dcec72e49378c8454bb43ba983512ba93c28",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T05:25:00.191Z",
+      "infohashV2": "d62872840ad61a1dd0de74e57a9aa6c67b7a9ebb00d3b65865560b87fc7d129b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3495e112feab55e7ee5fe843eacf403e2ac95c50",
+      "infohash": "81d7dcec72e49378c8454bb43ba983512ba93c28",
+      "infohash_v2": "d62872840ad61a1dd0de74e57a9aa6c67b7a9ebb00d3b65865560b87fc7d129b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T05:25:00.191Z",
+      "magnet": "magnet:?xt=urn:btih:81d7dcec72e49378c8454bb43ba983512ba93c28&xt=urn:btmh:1220d62872840ad61a1dd0de74e57a9aa6c67b7a9ebb00d3b65865560b87fc7d129b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeonwooSung%2FQwen3-0.6B-Base-Q4_K_M-GGUF%2F3495e112feab55e7ee5fe843eacf403e2ac95c50%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:81d7dcec72e49378c8454bb43ba983512ba93c28&xt=urn:btmh:1220d62872840ad61a1dd0de74e57a9aa6c67b7a9ebb00d3b65865560b87fc7d129b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeonwooSung%2FQwen3-0.6B-Base-Q4_K_M-GGUF%2F3495e112feab55e7ee5fe843eacf403e2ac95c50%2F"
+  ],
+  "torrents": []
+}

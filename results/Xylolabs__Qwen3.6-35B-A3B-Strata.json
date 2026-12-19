@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3.6-35B-A3B-Strata",
+  "fetched_at": "2026-12-19T06:11:21.631226+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3.6-35B-A3B-Strata",
+  "swarms": [
+    {
+      "id": "9afaedae-3bb6-4a97-8beb-d8c64cf9fc4c",
+      "revision": "0a143fb217761a29ec1b6694c12b61049656a01b",
+      "magnet": "magnet:?xt=urn:btih:13f8c4298c3fa44fe50cdf33f115fe4997e80c7b&xt=urn:btmh:1220ca4eb1ed7470ee06743b87a90ab24cf05cc40eed4bd637e8e2015325fb5a1a66&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.6-35B-A3B-Strata%2F0a143fb217761a29ec1b6694c12b61049656a01b%2F",
+      "infohash": "13f8c4298c3fa44fe50cdf33f115fe4997e80c7b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T02:02:03.357Z",
+      "infohashV2": "ca4eb1ed7470ee06743b87a90ab24cf05cc40eed4bd637e8e2015325fb5a1a66",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0a143fb217761a29ec1b6694c12b61049656a01b",
+      "infohash": "13f8c4298c3fa44fe50cdf33f115fe4997e80c7b",
+      "infohash_v2": "ca4eb1ed7470ee06743b87a90ab24cf05cc40eed4bd637e8e2015325fb5a1a66",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T02:02:03.357Z",
+      "magnet": "magnet:?xt=urn:btih:13f8c4298c3fa44fe50cdf33f115fe4997e80c7b&xt=urn:btmh:1220ca4eb1ed7470ee06743b87a90ab24cf05cc40eed4bd637e8e2015325fb5a1a66&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.6-35B-A3B-Strata%2F0a143fb217761a29ec1b6694c12b61049656a01b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:13f8c4298c3fa44fe50cdf33f115fe4997e80c7b&xt=urn:btmh:1220ca4eb1ed7470ee06743b87a90ab24cf05cc40eed4bd637e8e2015325fb5a1a66&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.6-35B-A3B-Strata%2F0a143fb217761a29ec1b6694c12b61049656a01b%2F"
+  ],
+  "torrents": []
+}

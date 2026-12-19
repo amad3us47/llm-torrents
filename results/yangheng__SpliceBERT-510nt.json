@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangheng/SpliceBERT-510nt",
+  "fetched_at": "2026-12-19T06:44:01.266589+00:00",
+  "owner": "yangheng",
+  "model": "SpliceBERT-510nt",
+  "swarms": [
+    {
+      "id": "64d63900-2513-40f9-812f-400985b15496",
+      "revision": "62ab4cc076c95ca7e1bd9c4fa2c842913a500288",
+      "magnet": "magnet:?xt=urn:btih:bf28e746ec28817874d6992e9a54d9e14b233c50&xt=urn:btmh:12208716d62324d638b46bd9f1aa853ca4e21e651ab5544f58c44fea809f9ee24ef1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FSpliceBERT-510nt%2F62ab4cc076c95ca7e1bd9c4fa2c842913a500288%2F",
+      "infohash": "bf28e746ec28817874d6992e9a54d9e14b233c50",
+      "license": "mit",
+      "reviewedAt": "2026-11-28T17:35:51.861Z",
+      "infohashV2": "8716d62324d638b46bd9f1aa853ca4e21e651ab5544f58c44fea809f9ee24ef1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "62ab4cc076c95ca7e1bd9c4fa2c842913a500288",
+      "infohash": "bf28e746ec28817874d6992e9a54d9e14b233c50",
+      "infohash_v2": "8716d62324d638b46bd9f1aa853ca4e21e651ab5544f58c44fea809f9ee24ef1",
+      "license": "mit",
+      "reviewed_at": "2026-11-28T17:35:51.861Z",
+      "magnet": "magnet:?xt=urn:btih:bf28e746ec28817874d6992e9a54d9e14b233c50&xt=urn:btmh:12208716d62324d638b46bd9f1aa853ca4e21e651ab5544f58c44fea809f9ee24ef1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FSpliceBERT-510nt%2F62ab4cc076c95ca7e1bd9c4fa2c842913a500288%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bf28e746ec28817874d6992e9a54d9e14b233c50&xt=urn:btmh:12208716d62324d638b46bd9f1aa853ca4e21e651ab5544f58c44fea809f9ee24ef1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FSpliceBERT-510nt%2F62ab4cc076c95ca7e1bd9c4fa2c842913a500288%2F"
+  ],
+  "torrents": []
+}

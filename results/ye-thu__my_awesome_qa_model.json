@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ye-thu/my_awesome_qa_model",
+  "fetched_at": "2026-12-19T07:10:44.763498+00:00",
+  "owner": "ye-thu",
+  "model": "my_awesome_qa_model",
+  "swarms": [
+    {
+      "id": "9281b4db-13fa-4b5e-8ceb-7fb1871013c2",
+      "revision": "f852cfa77e09440a5efa9d0e29b6dd0e92222362",
+      "magnet": "magnet:?xt=urn:btih:de54a41ca26ebb9f24bd5b6c7bb5bc942a5cb682&xt=urn:btmh:1220eea16156199c8d915e5f63582ec9d3a3309272524c320172514cd673669538c3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fye-thu%2Fmy_awesome_qa_model%2Ff852cfa77e09440a5efa9d0e29b6dd0e92222362%2F",
+      "infohash": "de54a41ca26ebb9f24bd5b6c7bb5bc942a5cb682",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T06:11:42.248Z",
+      "infohashV2": "eea16156199c8d915e5f63582ec9d3a3309272524c320172514cd673669538c3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f852cfa77e09440a5efa9d0e29b6dd0e92222362",
+      "infohash": "de54a41ca26ebb9f24bd5b6c7bb5bc942a5cb682",
+      "infohash_v2": "eea16156199c8d915e5f63582ec9d3a3309272524c320172514cd673669538c3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T06:11:42.248Z",
+      "magnet": "magnet:?xt=urn:btih:de54a41ca26ebb9f24bd5b6c7bb5bc942a5cb682&xt=urn:btmh:1220eea16156199c8d915e5f63582ec9d3a3309272524c320172514cd673669538c3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fye-thu%2Fmy_awesome_qa_model%2Ff852cfa77e09440a5efa9d0e29b6dd0e92222362%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:de54a41ca26ebb9f24bd5b6c7bb5bc942a5cb682&xt=urn:btmh:1220eea16156199c8d915e5f63582ec9d3a3309272524c320172514cd673669538c3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fye-thu%2Fmy_awesome_qa_model%2Ff852cfa77e09440a5efa9d0e29b6dd0e92222362%2F"
+  ],
+  "torrents": []
+}

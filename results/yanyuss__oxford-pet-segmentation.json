@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanyuss/oxford-pet-segmentation",
+  "fetched_at": "2026-12-19T06:48:18.008137+00:00",
+  "owner": "yanyuss",
+  "model": "oxford-pet-segmentation",
+  "swarms": [
+    {
+      "id": "b73852b5-3322-4f19-838a-ee1c759b4151",
+      "revision": "6fc6b6fc9820e2c1732c0fc35bb9d6aa46600109",
+      "magnet": "magnet:?xt=urn:btih:55fa51c5331346dff2787723b0f2f49c6ae9d291&xt=urn:btmh:122057e8c73a5a152896a64f94e7a560552ca2a64a884b129df91db4ceec7d3d9f36&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanyuss%2Foxford-pet-segmentation%2F6fc6b6fc9820e2c1732c0fc35bb9d6aa46600109%2F",
+      "infohash": "55fa51c5331346dff2787723b0f2f49c6ae9d291",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T05:14:36.839Z",
+      "infohashV2": "57e8c73a5a152896a64f94e7a560552ca2a64a884b129df91db4ceec7d3d9f36",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6fc6b6fc9820e2c1732c0fc35bb9d6aa46600109",
+      "infohash": "55fa51c5331346dff2787723b0f2f49c6ae9d291",
+      "infohash_v2": "57e8c73a5a152896a64f94e7a560552ca2a64a884b129df91db4ceec7d3d9f36",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T05:14:36.839Z",
+      "magnet": "magnet:?xt=urn:btih:55fa51c5331346dff2787723b0f2f49c6ae9d291&xt=urn:btmh:122057e8c73a5a152896a64f94e7a560552ca2a64a884b129df91db4ceec7d3d9f36&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanyuss%2Foxford-pet-segmentation%2F6fc6b6fc9820e2c1732c0fc35bb9d6aa46600109%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:55fa51c5331346dff2787723b0f2f49c6ae9d291&xt=urn:btmh:122057e8c73a5a152896a64f94e7a560552ca2a64a884b129df91db4ceec7d3d9f36&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanyuss%2Foxford-pet-segmentation%2F6fc6b6fc9820e2c1732c0fc35bb9d6aa46600109%2F"
+  ],
+  "torrents": []
+}

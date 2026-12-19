@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZenZoran/esg-bert-chinese",
+  "fetched_at": "2026-12-19T09:18:18.829518+00:00",
+  "owner": "ZenZoran",
+  "model": "esg-bert-chinese",
+  "swarms": [
+    {
+      "id": "ae0ec302-f9ef-4bac-ac50-4d2ff242f1aa",
+      "revision": "3b14e3ecb09ef3dffbf4964243257f2008f3551c",
+      "magnet": "magnet:?xt=urn:btih:e94751eaaa52d3de305518874e5b8273dca463b7&xt=urn:btmh:12203d5fb996ad67d7e76a275259f266c03a55a080a554dcdcb75a3a333ca11b38ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenZoran%2Fesg-bert-chinese%2F3b14e3ecb09ef3dffbf4964243257f2008f3551c%2F",
+      "infohash": "e94751eaaa52d3de305518874e5b8273dca463b7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T21:17:07.938Z",
+      "infohashV2": "3d5fb996ad67d7e76a275259f266c03a55a080a554dcdcb75a3a333ca11b38ce",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3b14e3ecb09ef3dffbf4964243257f2008f3551c",
+      "infohash": "e94751eaaa52d3de305518874e5b8273dca463b7",
+      "infohash_v2": "3d5fb996ad67d7e76a275259f266c03a55a080a554dcdcb75a3a333ca11b38ce",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T21:17:07.938Z",
+      "magnet": "magnet:?xt=urn:btih:e94751eaaa52d3de305518874e5b8273dca463b7&xt=urn:btmh:12203d5fb996ad67d7e76a275259f266c03a55a080a554dcdcb75a3a333ca11b38ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenZoran%2Fesg-bert-chinese%2F3b14e3ecb09ef3dffbf4964243257f2008f3551c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e94751eaaa52d3de305518874e5b8273dca463b7&xt=urn:btmh:12203d5fb996ad67d7e76a275259f266c03a55a080a554dcdcb75a3a333ca11b38ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenZoran%2Fesg-bert-chinese%2F3b14e3ecb09ef3dffbf4964243257f2008f3551c%2F"
+  ],
+  "torrents": []
+}

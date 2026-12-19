@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/multilingual-e5-base-QC",
+  "fetched_at": "2026-12-19T06:03:21.159406+00:00",
+  "owner": "Xylolabs",
+  "model": "multilingual-e5-base-QC",
+  "swarms": [
+    {
+      "id": "87f70abb-9e6b-4132-85ca-717a02551dbf",
+      "revision": "22a9762f7ec5f9f4c14a90ee4b99464f11b270fb",
+      "magnet": "magnet:?xt=urn:btih:94f08eadee4c0628d7859f5f687fadd65999db71&xt=urn:btmh:1220fd12e3d48486f19c2df73aaa53c5c09d7f1472ea9a3d4b350f9382fb43d92257&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmultilingual-e5-base-QC%2F22a9762f7ec5f9f4c14a90ee4b99464f11b270fb%2F",
+      "infohash": "94f08eadee4c0628d7859f5f687fadd65999db71",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T19:46:34.706Z",
+      "infohashV2": "fd12e3d48486f19c2df73aaa53c5c09d7f1472ea9a3d4b350f9382fb43d92257",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "22a9762f7ec5f9f4c14a90ee4b99464f11b270fb",
+      "infohash": "94f08eadee4c0628d7859f5f687fadd65999db71",
+      "infohash_v2": "fd12e3d48486f19c2df73aaa53c5c09d7f1472ea9a3d4b350f9382fb43d92257",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T19:46:34.706Z",
+      "magnet": "magnet:?xt=urn:btih:94f08eadee4c0628d7859f5f687fadd65999db71&xt=urn:btmh:1220fd12e3d48486f19c2df73aaa53c5c09d7f1472ea9a3d4b350f9382fb43d92257&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmultilingual-e5-base-QC%2F22a9762f7ec5f9f4c14a90ee4b99464f11b270fb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:94f08eadee4c0628d7859f5f687fadd65999db71&xt=urn:btmh:1220fd12e3d48486f19c2df73aaa53c5c09d7f1472ea9a3d4b350f9382fb43d92257&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmultilingual-e5-base-QC%2F22a9762f7ec5f9f4c14a90ee4b99464f11b270fb%2F"
+  ],
+  "torrents": []
+}

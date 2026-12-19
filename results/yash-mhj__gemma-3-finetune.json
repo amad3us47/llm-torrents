@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yash-mhj/gemma-3-finetune",
+  "fetched_at": "2026-12-19T06:51:12.697143+00:00",
+  "owner": "yash-mhj",
+  "model": "gemma-3-finetune",
+  "swarms": [
+    {
+      "id": "c13146e7-380a-4c76-bb10-2502b740cd81",
+      "revision": "f37ed29c9ccd1eec3350026e7e2052906738e285",
+      "magnet": "magnet:?xt=urn:btih:9d89f83a13747b207773bdfcdb1a2d1a0bce9e2a&xt=urn:btmh:12202bc942ffc711eaadcd5ced20ff149f0eb4fad228eb84d6636834cafb203d4dda&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyash-mhj%2Fgemma-3-finetune%2Ff37ed29c9ccd1eec3350026e7e2052906738e285%2F",
+      "infohash": "9d89f83a13747b207773bdfcdb1a2d1a0bce9e2a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T03:12:40.165Z",
+      "infohashV2": "2bc942ffc711eaadcd5ced20ff149f0eb4fad228eb84d6636834cafb203d4dda",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f37ed29c9ccd1eec3350026e7e2052906738e285",
+      "infohash": "9d89f83a13747b207773bdfcdb1a2d1a0bce9e2a",
+      "infohash_v2": "2bc942ffc711eaadcd5ced20ff149f0eb4fad228eb84d6636834cafb203d4dda",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T03:12:40.165Z",
+      "magnet": "magnet:?xt=urn:btih:9d89f83a13747b207773bdfcdb1a2d1a0bce9e2a&xt=urn:btmh:12202bc942ffc711eaadcd5ced20ff149f0eb4fad228eb84d6636834cafb203d4dda&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyash-mhj%2Fgemma-3-finetune%2Ff37ed29c9ccd1eec3350026e7e2052906738e285%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9d89f83a13747b207773bdfcdb1a2d1a0bce9e2a&xt=urn:btmh:12202bc942ffc711eaadcd5ced20ff149f0eb4fad228eb84d6636834cafb203d4dda&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyash-mhj%2Fgemma-3-finetune%2Ff37ed29c9ccd1eec3350026e7e2052906738e285%2F"
+  ],
+  "torrents": []
+}

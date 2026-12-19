@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YTan2000/Qwen3.6-35B-A3B-TQ3_4S",
+  "fetched_at": "2026-12-19T08:17:36.596792+00:00",
+  "owner": "YTan2000",
+  "model": "Qwen3.6-35B-A3B-TQ3_4S",
+  "swarms": [
+    {
+      "id": "971b38ac-0d37-48f9-8bcc-c433c8c02caf",
+      "revision": "9ff6f7c85f789f7514405831c3a05d6c7a4087af",
+      "magnet": "magnet:?xt=urn:btih:af8d53a767f15f861c127866dc0d41e5943bceea&xt=urn:btmh:12202ce2e64819c96d6b754396e118591a311a4980b3428cb341315960a087ae9150&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen3.6-35B-A3B-TQ3_4S%2F9ff6f7c85f789f7514405831c3a05d6c7a4087af%2F",
+      "infohash": "af8d53a767f15f861c127866dc0d41e5943bceea",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T16:07:00.420Z",
+      "infohashV2": "2ce2e64819c96d6b754396e118591a311a4980b3428cb341315960a087ae9150",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9ff6f7c85f789f7514405831c3a05d6c7a4087af",
+      "infohash": "af8d53a767f15f861c127866dc0d41e5943bceea",
+      "infohash_v2": "2ce2e64819c96d6b754396e118591a311a4980b3428cb341315960a087ae9150",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T16:07:00.420Z",
+      "magnet": "magnet:?xt=urn:btih:af8d53a767f15f861c127866dc0d41e5943bceea&xt=urn:btmh:12202ce2e64819c96d6b754396e118591a311a4980b3428cb341315960a087ae9150&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen3.6-35B-A3B-TQ3_4S%2F9ff6f7c85f789f7514405831c3a05d6c7a4087af%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:af8d53a767f15f861c127866dc0d41e5943bceea&xt=urn:btmh:12202ce2e64819c96d6b754396e118591a311a4980b3428cb341315960a087ae9150&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen3.6-35B-A3B-TQ3_4S%2F9ff6f7c85f789f7514405831c3a05d6c7a4087af%2F"
+  ],
+  "torrents": []
+}

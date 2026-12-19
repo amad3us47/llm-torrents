@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Spark-X2.6-4B-GGUF",
+  "fetched_at": "2026-12-19T06:17:27.714608+00:00",
+  "owner": "Xylolabs",
+  "model": "Spark-X2.6-4B-GGUF",
+  "swarms": [
+    {
+      "id": "134c873a-3021-4018-923f-e64e1240a147",
+      "revision": "6491909540ff33fd03a797fe3cbfb02208e1bf13",
+      "magnet": "magnet:?xt=urn:btih:fce3fc61ba1e020a9e15c56e511b1cab8c0afec2&xt=urn:btmh:122094f32cc1f8cb551676a4de5fa92c7cd63275e9abe9e892a1786064d7082967c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-GGUF%2F6491909540ff33fd03a797fe3cbfb02208e1bf13%2F",
+      "infohash": "fce3fc61ba1e020a9e15c56e511b1cab8c0afec2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T05:50:28.219Z",
+      "infohashV2": "94f32cc1f8cb551676a4de5fa92c7cd63275e9abe9e892a1786064d7082967c8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6491909540ff33fd03a797fe3cbfb02208e1bf13",
+      "infohash": "fce3fc61ba1e020a9e15c56e511b1cab8c0afec2",
+      "infohash_v2": "94f32cc1f8cb551676a4de5fa92c7cd63275e9abe9e892a1786064d7082967c8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T05:50:28.219Z",
+      "magnet": "magnet:?xt=urn:btih:fce3fc61ba1e020a9e15c56e511b1cab8c0afec2&xt=urn:btmh:122094f32cc1f8cb551676a4de5fa92c7cd63275e9abe9e892a1786064d7082967c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-GGUF%2F6491909540ff33fd03a797fe3cbfb02208e1bf13%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fce3fc61ba1e020a9e15c56e511b1cab8c0afec2&xt=urn:btmh:122094f32cc1f8cb551676a4de5fa92c7cd63275e9abe9e892a1786064d7082967c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-GGUF%2F6491909540ff33fd03a797fe3cbfb02208e1bf13%2F"
+  ],
+  "torrents": []
+}

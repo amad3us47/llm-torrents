@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanolja/Bookworm-10.7B-v0.4-DPO",
+  "fetched_at": "2026-12-19T06:46:38.142891+00:00",
+  "owner": "yanolja",
+  "model": "Bookworm-10.7B-v0.4-DPO",
+  "swarms": [
+    {
+      "id": "3738a5aa-f6b9-430a-a58a-25553f764746",
+      "revision": "5807ef01a569e3ecda619af66f98271d6bf872f7",
+      "magnet": "magnet:?xt=urn:btih:5278f38746b188784eae386cedcceacc84061131&xt=urn:btmh:1220a09bfb3c3edefc9a9ff02a817ecaf5fa58e6bf60b46de8220dfd15bc9e45c12d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FBookworm-10.7B-v0.4-DPO%2F5807ef01a569e3ecda619af66f98271d6bf872f7%2F",
+      "infohash": "5278f38746b188784eae386cedcceacc84061131",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T08:18:39.686Z",
+      "infohashV2": "a09bfb3c3edefc9a9ff02a817ecaf5fa58e6bf60b46de8220dfd15bc9e45c12d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5807ef01a569e3ecda619af66f98271d6bf872f7",
+      "infohash": "5278f38746b188784eae386cedcceacc84061131",
+      "infohash_v2": "a09bfb3c3edefc9a9ff02a817ecaf5fa58e6bf60b46de8220dfd15bc9e45c12d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T08:18:39.686Z",
+      "magnet": "magnet:?xt=urn:btih:5278f38746b188784eae386cedcceacc84061131&xt=urn:btmh:1220a09bfb3c3edefc9a9ff02a817ecaf5fa58e6bf60b46de8220dfd15bc9e45c12d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FBookworm-10.7B-v0.4-DPO%2F5807ef01a569e3ecda619af66f98271d6bf872f7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5278f38746b188784eae386cedcceacc84061131&xt=urn:btmh:1220a09bfb3c3edefc9a9ff02a817ecaf5fa58e6bf60b46de8220dfd15bc9e45c12d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FBookworm-10.7B-v0.4-DPO%2F5807ef01a569e3ecda619af66f98271d6bf872f7%2F"
+  ],
+  "torrents": []
+}

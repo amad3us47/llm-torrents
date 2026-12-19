@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yip-i/wav2vec2-demo-F04-2",
+  "fetched_at": "2026-12-19T07:20:39.547487+00:00",
+  "owner": "yip-i",
+  "model": "wav2vec2-demo-F04-2",
+  "swarms": [
+    {
+      "id": "b2aba42d-8269-4a43-b904-e5a8eb4f0a89",
+      "revision": "c1a75708b7c47592d21baabcc5cc11e9e87400ce",
+      "magnet": "magnet:?xt=urn:btih:6765e60c45a0ad62367c201ce94a64219ee5c90f&xt=urn:btmh:1220ce75009c6de8a19d67ee6fcf1468c3de6ab5233300e1950ce604716a5ed55fb6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyip-i%2Fwav2vec2-demo-F04-2%2Fc1a75708b7c47592d21baabcc5cc11e9e87400ce%2F",
+      "infohash": "6765e60c45a0ad62367c201ce94a64219ee5c90f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T22:44:32.689Z",
+      "infohashV2": "ce75009c6de8a19d67ee6fcf1468c3de6ab5233300e1950ce604716a5ed55fb6",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c1a75708b7c47592d21baabcc5cc11e9e87400ce",
+      "infohash": "6765e60c45a0ad62367c201ce94a64219ee5c90f",
+      "infohash_v2": "ce75009c6de8a19d67ee6fcf1468c3de6ab5233300e1950ce604716a5ed55fb6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T22:44:32.689Z",
+      "magnet": "magnet:?xt=urn:btih:6765e60c45a0ad62367c201ce94a64219ee5c90f&xt=urn:btmh:1220ce75009c6de8a19d67ee6fcf1468c3de6ab5233300e1950ce604716a5ed55fb6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyip-i%2Fwav2vec2-demo-F04-2%2Fc1a75708b7c47592d21baabcc5cc11e9e87400ce%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6765e60c45a0ad62367c201ce94a64219ee5c90f&xt=urn:btmh:1220ce75009c6de8a19d67ee6fcf1468c3de6ab5233300e1950ce604716a5ed55fb6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyip-i%2Fwav2vec2-demo-F04-2%2Fc1a75708b7c47592d21baabcc5cc11e9e87400ce%2F"
+  ],
+  "torrents": []
+}

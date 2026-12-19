@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yun94/gemma4-e4b-heretic-ko-rp-litertlm",
+  "fetched_at": "2026-12-19T08:33:42.293655+00:00",
+  "owner": "yun94",
+  "model": "gemma4-e4b-heretic-ko-rp-litertlm",
+  "swarms": [
+    {
+      "id": "7c734cc0-974a-49e1-8668-8943eb6e8294",
+      "revision": "8517668e49b75e4daf1f36672797ba8d2d3c94d7",
+      "magnet": "",
+      "infohash": "426bb13a4c29768cce002802cd70e56bf1699ef7",
+      "license": "gemma",
+      "reviewedAt": "2026-12-09T13:40:02.087Z",
+      "infohashV2": "951a38c4d00bd0dfb1695b30faf73ae26f5285728ab89650442e420338c0ca13",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8517668e49b75e4daf1f36672797ba8d2d3c94d7",
+      "infohash": "426bb13a4c29768cce002802cd70e56bf1699ef7",
+      "infohash_v2": "951a38c4d00bd0dfb1695b30faf73ae26f5285728ab89650442e420338c0ca13",
+      "license": "gemma",
+      "reviewed_at": "2026-12-09T13:40:02.087Z",
+      "magnet": "magnet:?xt=urn:btih:426bb13a4c29768cce002802cd70e56bf1699ef7&dn=gemma4-e4b-heretic-ko-rp-litertlm"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:426bb13a4c29768cce002802cd70e56bf1699ef7&dn=gemma4-e4b-heretic-ko-rp-litertlm"
+  ],
+  "torrents": []
+}

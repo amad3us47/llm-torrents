@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
+  "fetched_at": "2026-12-19T06:04:03.922311+00:00",
+  "owner": "Xylolabs",
+  "model": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
+  "swarms": [
+    {
+      "id": "0b8cee69-fd9d-45f5-9fe7-0ff79c77153c",
+      "revision": "cd2d19402e93397bdd024cbc9e174d5b035d1450",
+      "magnet": "magnet:?xt=urn:btih:821c0c56bbfa60c6a0a3788d4c5ea85fa1707d2d&xt=urn:btmh:1220ece5c39a3bfe55c9d5a9401d8cb02d9324fa282a93a9fe483e57d9eba1f520b6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF%2Fcd2d19402e93397bdd024cbc9e174d5b035d1450%2F",
+      "infohash": "821c0c56bbfa60c6a0a3788d4c5ea85fa1707d2d",
+      "license": "openmdw-1.1",
+      "reviewedAt": "2026-12-10T11:08:44.509Z",
+      "infohashV2": "ece5c39a3bfe55c9d5a9401d8cb02d9324fa282a93a9fe483e57d9eba1f520b6",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cd2d19402e93397bdd024cbc9e174d5b035d1450",
+      "infohash": "821c0c56bbfa60c6a0a3788d4c5ea85fa1707d2d",
+      "infohash_v2": "ece5c39a3bfe55c9d5a9401d8cb02d9324fa282a93a9fe483e57d9eba1f520b6",
+      "license": "openmdw-1.1",
+      "reviewed_at": "2026-12-10T11:08:44.509Z",
+      "magnet": "magnet:?xt=urn:btih:821c0c56bbfa60c6a0a3788d4c5ea85fa1707d2d&xt=urn:btmh:1220ece5c39a3bfe55c9d5a9401d8cb02d9324fa282a93a9fe483e57d9eba1f520b6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF%2Fcd2d19402e93397bdd024cbc9e174d5b035d1450%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:821c0c56bbfa60c6a0a3788d4c5ea85fa1707d2d&xt=urn:btmh:1220ece5c39a3bfe55c9d5a9401d8cb02d9324fa282a93a9fe483e57d9eba1f520b6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF%2Fcd2d19402e93397bdd024cbc9e174d5b035d1450%2F"
+  ],
+  "torrents": []
+}

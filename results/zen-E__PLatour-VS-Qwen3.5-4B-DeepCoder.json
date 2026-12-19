@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zen-E/PLatour-VS-Qwen3.5-4B-DeepCoder",
+  "fetched_at": "2026-12-19T09:13:48.269428+00:00",
+  "owner": "zen-E",
+  "model": "PLatour-VS-Qwen3.5-4B-DeepCoder",
+  "swarms": [
+    {
+      "id": "943d901d-fa2a-4f9e-b540-7bce97302fd0",
+      "revision": "c521678b568ac0854d5561b1dd6d026acb4ad7c8",
+      "magnet": "magnet:?xt=urn:btih:b007052b4fb381d523ade9aa361b61b693307027&xt=urn:btmh:1220365d12e004e6114e36b2397e4ef1ff6dd21458c6ce7a6a1b823ed01eef899d14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-VS-Qwen3.5-4B-DeepCoder%2Fc521678b568ac0854d5561b1dd6d026acb4ad7c8%2F",
+      "infohash": "b007052b4fb381d523ade9aa361b61b693307027",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T03:20:08.226Z",
+      "infohashV2": "365d12e004e6114e36b2397e4ef1ff6dd21458c6ce7a6a1b823ed01eef899d14",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c521678b568ac0854d5561b1dd6d026acb4ad7c8",
+      "infohash": "b007052b4fb381d523ade9aa361b61b693307027",
+      "infohash_v2": "365d12e004e6114e36b2397e4ef1ff6dd21458c6ce7a6a1b823ed01eef899d14",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T03:20:08.226Z",
+      "magnet": "magnet:?xt=urn:btih:b007052b4fb381d523ade9aa361b61b693307027&xt=urn:btmh:1220365d12e004e6114e36b2397e4ef1ff6dd21458c6ce7a6a1b823ed01eef899d14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-VS-Qwen3.5-4B-DeepCoder%2Fc521678b568ac0854d5561b1dd6d026acb4ad7c8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b007052b4fb381d523ade9aa361b61b693307027&xt=urn:btmh:1220365d12e004e6114e36b2397e4ef1ff6dd21458c6ce7a6a1b823ed01eef899d14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-VS-Qwen3.5-4B-DeepCoder%2Fc521678b568ac0854d5561b1dd6d026acb4ad7c8%2F"
+  ],
+  "torrents": []
+}

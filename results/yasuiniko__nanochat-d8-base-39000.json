@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasuiniko/nanochat-d8-base-39000",
+  "fetched_at": "2026-12-19T06:55:11.599280+00:00",
+  "owner": "yasuiniko",
+  "model": "nanochat-d8-base-39000",
+  "swarms": [
+    {
+      "id": "901e8c26-a167-48ed-bdd3-3502c4b99d97",
+      "revision": "fb88027fddc0fe13758ff2ba8520b35d77d4a827",
+      "magnet": "magnet:?xt=urn:btih:0660a35ac90814a787487fe30ed2415040b386d4&xt=urn:btmh:1220f862b8f492473fe3ca722f1909157d6bbcc19823fba414b063ef62b24d8e2bba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasuiniko%2Fnanochat-d8-base-39000%2Ffb88027fddc0fe13758ff2ba8520b35d77d4a827%2F",
+      "infohash": "0660a35ac90814a787487fe30ed2415040b386d4",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T07:25:06.335Z",
+      "infohashV2": "f862b8f492473fe3ca722f1909157d6bbcc19823fba414b063ef62b24d8e2bba",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fb88027fddc0fe13758ff2ba8520b35d77d4a827",
+      "infohash": "0660a35ac90814a787487fe30ed2415040b386d4",
+      "infohash_v2": "f862b8f492473fe3ca722f1909157d6bbcc19823fba414b063ef62b24d8e2bba",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T07:25:06.335Z",
+      "magnet": "magnet:?xt=urn:btih:0660a35ac90814a787487fe30ed2415040b386d4&xt=urn:btmh:1220f862b8f492473fe3ca722f1909157d6bbcc19823fba414b063ef62b24d8e2bba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasuiniko%2Fnanochat-d8-base-39000%2Ffb88027fddc0fe13758ff2ba8520b35d77d4a827%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0660a35ac90814a787487fe30ed2415040b386d4&xt=urn:btmh:1220f862b8f492473fe3ca722f1909157d6bbcc19823fba414b063ef62b24d8e2bba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasuiniko%2Fnanochat-d8-base-39000%2Ffb88027fddc0fe13758ff2ba8520b35d77d4a827%2F"
+  ],
+  "torrents": []
+}

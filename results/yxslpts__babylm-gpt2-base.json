@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yxslpts/babylm-gpt2-base",
+  "fetched_at": "2026-12-19T08:46:41.825073+00:00",
+  "owner": "yxslpts",
+  "model": "babylm-gpt2-base",
+  "swarms": [
+    {
+      "id": "dcd424d6-3d57-4d43-81ea-08588acf13d6",
+      "revision": "df3d9c30c16072d66053caa79dca538b63128acd",
+      "magnet": "magnet:?xt=urn:btih:7365dbb9ce787d2115c643f58ac2519e7a948ef8&xt=urn:btmh:1220c736460eb978de994798fe20153b3df1de49b14707f2e380c5cc98b095c48099&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyxslpts%2Fbabylm-gpt2-base%2Fdf3d9c30c16072d66053caa79dca538b63128acd%2F",
+      "infohash": "7365dbb9ce787d2115c643f58ac2519e7a948ef8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T09:30:37.893Z",
+      "infohashV2": "c736460eb978de994798fe20153b3df1de49b14707f2e380c5cc98b095c48099",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "df3d9c30c16072d66053caa79dca538b63128acd",
+      "infohash": "7365dbb9ce787d2115c643f58ac2519e7a948ef8",
+      "infohash_v2": "c736460eb978de994798fe20153b3df1de49b14707f2e380c5cc98b095c48099",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T09:30:37.893Z",
+      "magnet": "magnet:?xt=urn:btih:7365dbb9ce787d2115c643f58ac2519e7a948ef8&xt=urn:btmh:1220c736460eb978de994798fe20153b3df1de49b14707f2e380c5cc98b095c48099&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyxslpts%2Fbabylm-gpt2-base%2Fdf3d9c30c16072d66053caa79dca538b63128acd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7365dbb9ce787d2115c643f58ac2519e7a948ef8&xt=urn:btmh:1220c736460eb978de994798fe20153b3df1de49b14707f2e380c5cc98b095c48099&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyxslpts%2Fbabylm-gpt2-base%2Fdf3d9c30c16072d66053caa79dca538b63128acd%2F"
+  ],
+  "torrents": []
+}

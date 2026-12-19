@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zardian/cyber_assist1.0",
+  "fetched_at": "2026-12-19T08:58:58.061634+00:00",
+  "owner": "Zardian",
+  "model": "cyber_assist1.0",
+  "swarms": [
+    {
+      "id": "830dd50e-088b-421e-9d82-48db7695d547",
+      "revision": "6c37ace3e22713fee363485fb896566f2085d386",
+      "magnet": "magnet:?xt=urn:btih:5052ccc2cca73a7af98eab3a18b77b42a5f375ac&xt=urn:btmh:1220ec700d93f1866671aba9592c52305a3ec5a9c006b7cb312b10de2adb5005db47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZardian%2Fcyber_assist1.0%2F6c37ace3e22713fee363485fb896566f2085d386%2F",
+      "infohash": "5052ccc2cca73a7af98eab3a18b77b42a5f375ac",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T19:25:24.253Z",
+      "infohashV2": "ec700d93f1866671aba9592c52305a3ec5a9c006b7cb312b10de2adb5005db47",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6c37ace3e22713fee363485fb896566f2085d386",
+      "infohash": "5052ccc2cca73a7af98eab3a18b77b42a5f375ac",
+      "infohash_v2": "ec700d93f1866671aba9592c52305a3ec5a9c006b7cb312b10de2adb5005db47",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T19:25:24.253Z",
+      "magnet": "magnet:?xt=urn:btih:5052ccc2cca73a7af98eab3a18b77b42a5f375ac&xt=urn:btmh:1220ec700d93f1866671aba9592c52305a3ec5a9c006b7cb312b10de2adb5005db47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZardian%2Fcyber_assist1.0%2F6c37ace3e22713fee363485fb896566f2085d386%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5052ccc2cca73a7af98eab3a18b77b42a5f375ac&xt=urn:btmh:1220ec700d93f1866671aba9592c52305a3ec5a9c006b7cb312b10de2adb5005db47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZardian%2Fcyber_assist1.0%2F6c37ace3e22713fee363485fb896566f2085d386%2F"
+  ],
+  "torrents": []
+}

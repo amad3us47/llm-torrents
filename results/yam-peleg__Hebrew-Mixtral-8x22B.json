@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yam-peleg/Hebrew-Mixtral-8x22B",
+  "fetched_at": "2026-12-19T06:38:29.468813+00:00",
+  "owner": "yam-peleg",
+  "model": "Hebrew-Mixtral-8x22B",
+  "swarms": [
+    {
+      "id": "bc055d46-b146-439f-94f8-83c34666f6bc",
+      "revision": "fc39c988fff2288645d791dc75c0df26711aed92",
+      "magnet": "magnet:?xt=urn:btih:93e3db9accf5fa49953b4f22866a65906e505dde&xt=urn:btmh:1220e9db3ae80511cf028d9e96e2d735e58f1dd750db900895e2ce329a9145d3a9b0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyam-peleg%2FHebrew-Mixtral-8x22B%2Ffc39c988fff2288645d791dc75c0df26711aed92%2F",
+      "infohash": "93e3db9accf5fa49953b4f22866a65906e505dde",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T21:02:14.676Z",
+      "infohashV2": "e9db3ae80511cf028d9e96e2d735e58f1dd750db900895e2ce329a9145d3a9b0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fc39c988fff2288645d791dc75c0df26711aed92",
+      "infohash": "93e3db9accf5fa49953b4f22866a65906e505dde",
+      "infohash_v2": "e9db3ae80511cf028d9e96e2d735e58f1dd750db900895e2ce329a9145d3a9b0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T21:02:14.676Z",
+      "magnet": "magnet:?xt=urn:btih:93e3db9accf5fa49953b4f22866a65906e505dde&xt=urn:btmh:1220e9db3ae80511cf028d9e96e2d735e58f1dd750db900895e2ce329a9145d3a9b0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyam-peleg%2FHebrew-Mixtral-8x22B%2Ffc39c988fff2288645d791dc75c0df26711aed92%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:93e3db9accf5fa49953b4f22866a65906e505dde&xt=urn:btmh:1220e9db3ae80511cf028d9e96e2d735e58f1dd750db900895e2ce329a9145d3a9b0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyam-peleg%2FHebrew-Mixtral-8x22B%2Ffc39c988fff2288645d791dc75c0df26711aed92%2F"
+  ],
+  "torrents": []
+}

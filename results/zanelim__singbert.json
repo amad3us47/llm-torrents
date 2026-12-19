@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zanelim/singbert",
+  "fetched_at": "2026-12-19T08:58:01.827221+00:00",
+  "owner": "zanelim",
+  "model": "singbert",
+  "swarms": [
+    {
+      "id": "93e3bb98-4ce1-4271-a1dc-4e69c833d2cc",
+      "revision": "79cafd739beff7d1768a3ef32149c15f75c1013f",
+      "magnet": "magnet:?xt=urn:btih:3807ea3c125680faf48bdf97e988cc18ff467b67&xt=urn:btmh:12203fcb7f403116bfc677e397159cdd2902a0ca3c390f06a3659ef51346fd8f6486&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanelim%2Fsingbert%2F79cafd739beff7d1768a3ef32149c15f75c1013f%2F",
+      "infohash": "3807ea3c125680faf48bdf97e988cc18ff467b67",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T05:59:25.945Z",
+      "infohashV2": "3fcb7f403116bfc677e397159cdd2902a0ca3c390f06a3659ef51346fd8f6486",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "79cafd739beff7d1768a3ef32149c15f75c1013f",
+      "infohash": "3807ea3c125680faf48bdf97e988cc18ff467b67",
+      "infohash_v2": "3fcb7f403116bfc677e397159cdd2902a0ca3c390f06a3659ef51346fd8f6486",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T05:59:25.945Z",
+      "magnet": "magnet:?xt=urn:btih:3807ea3c125680faf48bdf97e988cc18ff467b67&xt=urn:btmh:12203fcb7f403116bfc677e397159cdd2902a0ca3c390f06a3659ef51346fd8f6486&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanelim%2Fsingbert%2F79cafd739beff7d1768a3ef32149c15f75c1013f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3807ea3c125680faf48bdf97e988cc18ff467b67&xt=urn:btmh:12203fcb7f403116bfc677e397159cdd2902a0ca3c390f06a3659ef51346fd8f6486&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanelim%2Fsingbert%2F79cafd739beff7d1768a3ef32149c15f75c1013f%2F"
+  ],
+  "torrents": []
+}

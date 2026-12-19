@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZenoDivergent/zeno-divergent-candidate-v040",
+  "fetched_at": "2026-12-19T09:16:20.230450+00:00",
+  "owner": "ZenoDivergent",
+  "model": "zeno-divergent-candidate-v040",
+  "swarms": [
+    {
+      "id": "0a76f078-8c3d-493d-bf26-3dde21fc716b",
+      "revision": "73545a29eae0293a1b6a2c42027e0d55f57fc95f",
+      "magnet": "magnet:?xt=urn:btih:a32b7169aeb64e48eda619d7a7819cee4a61e12f&xt=urn:btmh:1220b593d5fae7f76a6ac68e94239fbedcca4903978e7519c379aa3841470dc3298a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-candidate-v040%2F73545a29eae0293a1b6a2c42027e0d55f57fc95f%2F",
+      "infohash": "a32b7169aeb64e48eda619d7a7819cee4a61e12f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T04:21:09.847Z",
+      "infohashV2": "b593d5fae7f76a6ac68e94239fbedcca4903978e7519c379aa3841470dc3298a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "73545a29eae0293a1b6a2c42027e0d55f57fc95f",
+      "infohash": "a32b7169aeb64e48eda619d7a7819cee4a61e12f",
+      "infohash_v2": "b593d5fae7f76a6ac68e94239fbedcca4903978e7519c379aa3841470dc3298a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T04:21:09.847Z",
+      "magnet": "magnet:?xt=urn:btih:a32b7169aeb64e48eda619d7a7819cee4a61e12f&xt=urn:btmh:1220b593d5fae7f76a6ac68e94239fbedcca4903978e7519c379aa3841470dc3298a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-candidate-v040%2F73545a29eae0293a1b6a2c42027e0d55f57fc95f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a32b7169aeb64e48eda619d7a7819cee4a61e12f&xt=urn:btmh:1220b593d5fae7f76a6ac68e94239fbedcca4903978e7519c379aa3841470dc3298a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-candidate-v040%2F73545a29eae0293a1b6a2c42027e0d55f57fc95f%2F"
+  ],
+  "torrents": []
+}

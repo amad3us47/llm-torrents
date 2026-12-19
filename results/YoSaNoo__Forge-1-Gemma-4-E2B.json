@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoSaNoo/Forge-1-Gemma-4-E2B",
+  "fetched_at": "2026-12-19T07:44:34.082462+00:00",
+  "owner": "YoSaNoo",
+  "model": "Forge-1-Gemma-4-E2B",
+  "swarms": [
+    {
+      "id": "4d922410-514f-4bc1-bb88-cedef07049a3",
+      "revision": "15ea28c60cd809890e76114c09676c5e237a8765",
+      "magnet": "magnet:?xt=urn:btih:2913e05be62166ea03e9c5a6947519977a593853&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoSaNoo%2FForge-1-Gemma-4-E2B%2F15ea28c60cd809890e76114c09676c5e237a8765%2F",
+      "infohash": "2913e05be62166ea03e9c5a6947519977a593853",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-23T03:13:24.799Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "15ea28c60cd809890e76114c09676c5e237a8765",
+      "infohash": "2913e05be62166ea03e9c5a6947519977a593853",
+      "infohash_v2": null,
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-23T03:13:24.799Z",
+      "magnet": "magnet:?xt=urn:btih:2913e05be62166ea03e9c5a6947519977a593853&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoSaNoo%2FForge-1-Gemma-4-E2B%2F15ea28c60cd809890e76114c09676c5e237a8765%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2913e05be62166ea03e9c5a6947519977a593853&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoSaNoo%2FForge-1-Gemma-4-E2B%2F15ea28c60cd809890e76114c09676c5e237a8765%2F"
+  ],
+  "torrents": []
+}

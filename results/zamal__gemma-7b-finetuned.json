@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zamal/gemma-7b-finetuned",
+  "fetched_at": "2026-12-19T08:57:33.735868+00:00",
+  "owner": "zamal",
+  "model": "gemma-7b-finetuned",
+  "swarms": [
+    {
+      "id": "611771fe-3689-4a87-825d-0caa1811b60f",
+      "revision": "eb25c174bec09df1803bba97db21692ca96f1047",
+      "magnet": "magnet:?xt=urn:btih:d35784de373c89e3420caf69f7594bae58f566bd&xt=urn:btmh:1220e5f8489544386c24e7b62cba1f09132962f9649750d8fb39d366e5fd82b1485e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzamal%2Fgemma-7b-finetuned%2Feb25c174bec09df1803bba97db21692ca96f1047%2F",
+      "infohash": "d35784de373c89e3420caf69f7594bae58f566bd",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T05:53:44.045Z",
+      "infohashV2": "e5f8489544386c24e7b62cba1f09132962f9649750d8fb39d366e5fd82b1485e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eb25c174bec09df1803bba97db21692ca96f1047",
+      "infohash": "d35784de373c89e3420caf69f7594bae58f566bd",
+      "infohash_v2": "e5f8489544386c24e7b62cba1f09132962f9649750d8fb39d366e5fd82b1485e",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T05:53:44.045Z",
+      "magnet": "magnet:?xt=urn:btih:d35784de373c89e3420caf69f7594bae58f566bd&xt=urn:btmh:1220e5f8489544386c24e7b62cba1f09132962f9649750d8fb39d366e5fd82b1485e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzamal%2Fgemma-7b-finetuned%2Feb25c174bec09df1803bba97db21692ca96f1047%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d35784de373c89e3420caf69f7594bae58f566bd&xt=urn:btmh:1220e5f8489544386c24e7b62cba1f09132962f9649750d8fb39d366e5fd82b1485e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzamal%2Fgemma-7b-finetuned%2Feb25c174bec09df1803bba97db21692ca96f1047%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeoghurt/pathmnist-resnet18",
+  "fetched_at": "2026-12-19T07:06:53.693087+00:00",
+  "owner": "yeoghurt",
+  "model": "pathmnist-resnet18",
+  "swarms": [
+    {
+      "id": "997124a0-6cf4-4632-8320-82a1d60c1425",
+      "revision": "6903bab499384d05ee2b3d367f3966e6c1895db8",
+      "magnet": "magnet:?xt=urn:btih:a929d27020104afef245a009ba713caa9d63dfcf&xt=urn:btmh:1220cd17aff520d32d0beff61fd0518f35114ba9f49d832a0376aff3292234d8e7ab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeoghurt%2Fpathmnist-resnet18%2F6903bab499384d05ee2b3d367f3966e6c1895db8%2F",
+      "infohash": "a929d27020104afef245a009ba713caa9d63dfcf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T22:31:43.660Z",
+      "infohashV2": "cd17aff520d32d0beff61fd0518f35114ba9f49d832a0376aff3292234d8e7ab",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6903bab499384d05ee2b3d367f3966e6c1895db8",
+      "infohash": "a929d27020104afef245a009ba713caa9d63dfcf",
+      "infohash_v2": "cd17aff520d32d0beff61fd0518f35114ba9f49d832a0376aff3292234d8e7ab",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T22:31:43.660Z",
+      "magnet": "magnet:?xt=urn:btih:a929d27020104afef245a009ba713caa9d63dfcf&xt=urn:btmh:1220cd17aff520d32d0beff61fd0518f35114ba9f49d832a0376aff3292234d8e7ab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeoghurt%2Fpathmnist-resnet18%2F6903bab499384d05ee2b3d367f3966e6c1895db8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a929d27020104afef245a009ba713caa9d63dfcf&xt=urn:btmh:1220cd17aff520d32d0beff61fd0518f35114ba9f49d832a0376aff3292234d8e7ab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeoghurt%2Fpathmnist-resnet18%2F6903bab499384d05ee2b3d367f3966e6c1895db8%2F"
+  ],
+  "torrents": []
+}

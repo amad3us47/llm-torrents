@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YTan2000/Qwen3.6-27B-MTP-TQ3_4S-mmproj",
+  "fetched_at": "2026-12-19T08:16:25.924649+00:00",
+  "owner": "YTan2000",
+  "model": "Qwen3.6-27B-MTP-TQ3_4S-mmproj",
+  "swarms": [
+    {
+      "id": "403550d3-a803-4a70-8050-81bb28f6346c",
+      "revision": "cdeec8b326b0f8e0a667cbc54fa4b583074d760e",
+      "magnet": "magnet:?xt=urn:btih:291add1ea7e0b6248569f08f3f21d64416db7035&xt=urn:btmh:12205872b3c8c2da9d50a5db1833faa3e6294adef9420f49b96f4ad20896bb4be12a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen3.6-27B-MTP-TQ3_4S-mmproj%2Fcdeec8b326b0f8e0a667cbc54fa4b583074d760e%2F",
+      "infohash": "291add1ea7e0b6248569f08f3f21d64416db7035",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:18:41.822Z",
+      "infohashV2": "5872b3c8c2da9d50a5db1833faa3e6294adef9420f49b96f4ad20896bb4be12a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cdeec8b326b0f8e0a667cbc54fa4b583074d760e",
+      "infohash": "291add1ea7e0b6248569f08f3f21d64416db7035",
+      "infohash_v2": "5872b3c8c2da9d50a5db1833faa3e6294adef9420f49b96f4ad20896bb4be12a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:18:41.822Z",
+      "magnet": "magnet:?xt=urn:btih:291add1ea7e0b6248569f08f3f21d64416db7035&xt=urn:btmh:12205872b3c8c2da9d50a5db1833faa3e6294adef9420f49b96f4ad20896bb4be12a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen3.6-27B-MTP-TQ3_4S-mmproj%2Fcdeec8b326b0f8e0a667cbc54fa4b583074d760e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:291add1ea7e0b6248569f08f3f21d64416db7035&xt=urn:btmh:12205872b3c8c2da9d50a5db1833faa3e6294adef9420f49b96f4ad20896bb4be12a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen3.6-27B-MTP-TQ3_4S-mmproj%2Fcdeec8b326b0f8e0a667cbc54fa4b583074d760e%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosefw/SPLADE-BERT-Tiny-BS256",
+  "fetched_at": "2026-12-19T07:45:46.966994+00:00",
+  "owner": "yosefw",
+  "model": "SPLADE-BERT-Tiny-BS256",
+  "swarms": [
+    {
+      "id": "91ef8d2a-3b44-41e6-b3a6-58ce014a4661",
+      "revision": "73f8942efc11434ff7bfff3dcf233cfcbb0723d3",
+      "magnet": "magnet:?xt=urn:btih:62edbd67812575b4b236baa13f0e226677f37751&xt=urn:btmh:1220770c3d3590fe378184f035d5dd2b8a302b72efdd3afa98142020553243bad918&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FSPLADE-BERT-Tiny-BS256%2F73f8942efc11434ff7bfff3dcf233cfcbb0723d3%2F",
+      "infohash": "62edbd67812575b4b236baa13f0e226677f37751",
+      "license": "mit",
+      "reviewedAt": "2026-10-31T20:50:16.123Z",
+      "infohashV2": "770c3d3590fe378184f035d5dd2b8a302b72efdd3afa98142020553243bad918",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "73f8942efc11434ff7bfff3dcf233cfcbb0723d3",
+      "infohash": "62edbd67812575b4b236baa13f0e226677f37751",
+      "infohash_v2": "770c3d3590fe378184f035d5dd2b8a302b72efdd3afa98142020553243bad918",
+      "license": "mit",
+      "reviewed_at": "2026-10-31T20:50:16.123Z",
+      "magnet": "magnet:?xt=urn:btih:62edbd67812575b4b236baa13f0e226677f37751&xt=urn:btmh:1220770c3d3590fe378184f035d5dd2b8a302b72efdd3afa98142020553243bad918&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FSPLADE-BERT-Tiny-BS256%2F73f8942efc11434ff7bfff3dcf233cfcbb0723d3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:62edbd67812575b4b236baa13f0e226677f37751&xt=urn:btmh:1220770c3d3590fe378184f035d5dd2b8a302b72efdd3afa98142020553243bad918&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FSPLADE-BERT-Tiny-BS256%2F73f8942efc11434ff7bfff3dcf233cfcbb0723d3%2F"
+  ],
+  "torrents": []
+}

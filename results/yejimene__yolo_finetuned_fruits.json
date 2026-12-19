@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yejimene/yolo_finetuned_fruits",
+  "fetched_at": "2026-12-19T07:03:48.417249+00:00",
+  "owner": "yejimene",
+  "model": "yolo_finetuned_fruits",
+  "swarms": [
+    {
+      "id": "024b685c-fb21-49a2-8053-4c4e4d45fadb",
+      "revision": "589486fda26b2515bcb220a96ce6bf1b0f711ff3",
+      "magnet": "magnet:?xt=urn:btih:83ad607a48ab7ca130033b831d27e50b28bb70eb&xt=urn:btmh:122015e8a01709ff63a2b3d78379bb475b449025800f1e714da5d8ceb986094e0edb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyejimene%2Fyolo_finetuned_fruits%2F589486fda26b2515bcb220a96ce6bf1b0f711ff3%2F",
+      "infohash": "83ad607a48ab7ca130033b831d27e50b28bb70eb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T11:43:28.968Z",
+      "infohashV2": "15e8a01709ff63a2b3d78379bb475b449025800f1e714da5d8ceb986094e0edb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "589486fda26b2515bcb220a96ce6bf1b0f711ff3",
+      "infohash": "83ad607a48ab7ca130033b831d27e50b28bb70eb",
+      "infohash_v2": "15e8a01709ff63a2b3d78379bb475b449025800f1e714da5d8ceb986094e0edb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T11:43:28.968Z",
+      "magnet": "magnet:?xt=urn:btih:83ad607a48ab7ca130033b831d27e50b28bb70eb&xt=urn:btmh:122015e8a01709ff63a2b3d78379bb475b449025800f1e714da5d8ceb986094e0edb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyejimene%2Fyolo_finetuned_fruits%2F589486fda26b2515bcb220a96ce6bf1b0f711ff3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:83ad607a48ab7ca130033b831d27e50b28bb70eb&xt=urn:btmh:122015e8a01709ff63a2b3d78379bb475b449025800f1e714da5d8ceb986094e0edb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyejimene%2Fyolo_finetuned_fruits%2F589486fda26b2515bcb220a96ce6bf1b0f711ff3%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysong21/gemma-4-12B-it-qat-assistant-MTP-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T08:15:19.193945+00:00",
+  "owner": "ysong21",
+  "model": "gemma-4-12B-it-qat-assistant-MTP-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "6784e51f-2438-4b43-872f-907da93ebab4",
+      "revision": "1eff2fa0af45a185f4a236902e1a89544a8ef8cb",
+      "magnet": "magnet:?xt=urn:btih:04287902860e3b6929a8d5e38df3e0409c27843a&xt=urn:btmh:1220ed7299667a46a2c461a439d66dc05d34eb67b9bdb194243241a49e0b4b3ea176&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysong21%2Fgemma-4-12B-it-qat-assistant-MTP-Q4_0-GGUF%2F1eff2fa0af45a185f4a236902e1a89544a8ef8cb%2F",
+      "infohash": "04287902860e3b6929a8d5e38df3e0409c27843a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:19:44.334Z",
+      "infohashV2": "ed7299667a46a2c461a439d66dc05d34eb67b9bdb194243241a49e0b4b3ea176",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1eff2fa0af45a185f4a236902e1a89544a8ef8cb",
+      "infohash": "04287902860e3b6929a8d5e38df3e0409c27843a",
+      "infohash_v2": "ed7299667a46a2c461a439d66dc05d34eb67b9bdb194243241a49e0b4b3ea176",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:19:44.334Z",
+      "magnet": "magnet:?xt=urn:btih:04287902860e3b6929a8d5e38df3e0409c27843a&xt=urn:btmh:1220ed7299667a46a2c461a439d66dc05d34eb67b9bdb194243241a49e0b4b3ea176&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysong21%2Fgemma-4-12B-it-qat-assistant-MTP-Q4_0-GGUF%2F1eff2fa0af45a185f4a236902e1a89544a8ef8cb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:04287902860e3b6929a8d5e38df3e0409c27843a&xt=urn:btmh:1220ed7299667a46a2c461a439d66dc05d34eb67b9bdb194243241a49e0b4b3ea176&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysong21%2Fgemma-4-12B-it-qat-assistant-MTP-Q4_0-GGUF%2F1eff2fa0af45a185f4a236902e1a89544a8ef8cb%2F"
+  ],
+  "torrents": []
+}

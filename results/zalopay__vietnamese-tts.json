@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zalopay/vietnamese-tts",
+  "fetched_at": "2026-12-19T08:57:25.485921+00:00",
+  "owner": "zalopay",
+  "model": "vietnamese-tts",
+  "swarms": [
+    {
+      "id": "0a649f3d-13b6-493e-984c-6399e8f4d01b",
+      "revision": "1dc4967edb4549e40d820429e487eeeacee8bc08",
+      "magnet": "magnet:?xt=urn:btih:0a422596c679e50f2aa3f8a78a62830fc4386006&xt=urn:btmh:1220a0250ed9e1b62579e82969dd8958103c512c97a01d8f193fe8ec023b055e05fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzalopay%2Fvietnamese-tts%2F1dc4967edb4549e40d820429e487eeeacee8bc08%2F",
+      "infohash": "0a422596c679e50f2aa3f8a78a62830fc4386006",
+      "license": "cc-by-4.0",
+      "reviewedAt": "2026-12-08T15:44:26.023Z",
+      "infohashV2": "a0250ed9e1b62579e82969dd8958103c512c97a01d8f193fe8ec023b055e05fa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1dc4967edb4549e40d820429e487eeeacee8bc08",
+      "infohash": "0a422596c679e50f2aa3f8a78a62830fc4386006",
+      "infohash_v2": "a0250ed9e1b62579e82969dd8958103c512c97a01d8f193fe8ec023b055e05fa",
+      "license": "cc-by-4.0",
+      "reviewed_at": "2026-12-08T15:44:26.023Z",
+      "magnet": "magnet:?xt=urn:btih:0a422596c679e50f2aa3f8a78a62830fc4386006&xt=urn:btmh:1220a0250ed9e1b62579e82969dd8958103c512c97a01d8f193fe8ec023b055e05fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzalopay%2Fvietnamese-tts%2F1dc4967edb4549e40d820429e487eeeacee8bc08%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0a422596c679e50f2aa3f8a78a62830fc4386006&xt=urn:btmh:1220a0250ed9e1b62579e82969dd8958103c512c97a01d8f193fe8ec023b055e05fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzalopay%2Fvietnamese-tts%2F1dc4967edb4549e40d820429e487eeeacee8bc08%2F"
+  ],
+  "torrents": []
+}

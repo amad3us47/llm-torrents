@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuanhau/commit-messages",
+  "fetched_at": "2026-12-19T08:22:23.063179+00:00",
+  "owner": "yuanhau",
+  "model": "commit-messages",
+  "swarms": [
+    {
+      "id": "51c652bf-66a2-429a-9cda-6283302c1457",
+      "revision": "260204af9376a19ae46b1978dc8ab29b91ab59b0",
+      "magnet": "magnet:?xt=urn:btih:36aa9416a064f9ca51fa9fc3b668066c06e4001c&xt=urn:btmh:1220e889cb443a7aa404af2d40ef3dfe69001405be6a87ddf40d08f9c37a1e324488&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanhau%2Fcommit-messages%2F260204af9376a19ae46b1978dc8ab29b91ab59b0%2F",
+      "infohash": "36aa9416a064f9ca51fa9fc3b668066c06e4001c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T16:42:50.006Z",
+      "infohashV2": "e889cb443a7aa404af2d40ef3dfe69001405be6a87ddf40d08f9c37a1e324488",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "260204af9376a19ae46b1978dc8ab29b91ab59b0",
+      "infohash": "36aa9416a064f9ca51fa9fc3b668066c06e4001c",
+      "infohash_v2": "e889cb443a7aa404af2d40ef3dfe69001405be6a87ddf40d08f9c37a1e324488",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T16:42:50.006Z",
+      "magnet": "magnet:?xt=urn:btih:36aa9416a064f9ca51fa9fc3b668066c06e4001c&xt=urn:btmh:1220e889cb443a7aa404af2d40ef3dfe69001405be6a87ddf40d08f9c37a1e324488&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanhau%2Fcommit-messages%2F260204af9376a19ae46b1978dc8ab29b91ab59b0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:36aa9416a064f9ca51fa9fc3b668066c06e4001c&xt=urn:btmh:1220e889cb443a7aa404af2d40ef3dfe69001405be6a87ddf40d08f9c37a1e324488&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanhau%2Fcommit-messages%2F260204af9376a19ae46b1978dc8ab29b91ab59b0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yusin/ReTokenGS-dens",
+  "fetched_at": "2026-12-19T08:39:00.532607+00:00",
+  "owner": "Yusin",
+  "model": "ReTokenGS-dens",
+  "swarms": [
+    {
+      "id": "49e62ba1-0f32-41f9-a200-f741e0f33dcb",
+      "revision": "d70de1512296dbf27be395cc62bfd06dc1a78708",
+      "magnet": "magnet:?xt=urn:btih:bc970128afb56ceeeb4631a705ba1de2a81af32e&xt=urn:btmh:12209f749e473b8b3f29a2128bbad3041a9db44752b650e52f15b9dc4c321b38d695&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYusin%2FReTokenGS-dens%2Fd70de1512296dbf27be395cc62bfd06dc1a78708%2F",
+      "infohash": "bc970128afb56ceeeb4631a705ba1de2a81af32e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:51:34.246Z",
+      "infohashV2": "9f749e473b8b3f29a2128bbad3041a9db44752b650e52f15b9dc4c321b38d695",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d70de1512296dbf27be395cc62bfd06dc1a78708",
+      "infohash": "bc970128afb56ceeeb4631a705ba1de2a81af32e",
+      "infohash_v2": "9f749e473b8b3f29a2128bbad3041a9db44752b650e52f15b9dc4c321b38d695",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:51:34.246Z",
+      "magnet": "magnet:?xt=urn:btih:bc970128afb56ceeeb4631a705ba1de2a81af32e&xt=urn:btmh:12209f749e473b8b3f29a2128bbad3041a9db44752b650e52f15b9dc4c321b38d695&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYusin%2FReTokenGS-dens%2Fd70de1512296dbf27be395cc62bfd06dc1a78708%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bc970128afb56ceeeb4631a705ba1de2a81af32e&xt=urn:btmh:12209f749e473b8b3f29a2128bbad3041a9db44752b650e52f15b9dc4c321b38d695&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYusin%2FReTokenGS-dens%2Fd70de1512296dbf27be395cc62bfd06dc1a78708%2F"
+  ],
+  "torrents": []
+}

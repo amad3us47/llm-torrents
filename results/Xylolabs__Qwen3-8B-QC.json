@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-8B-QC",
+  "fetched_at": "2026-12-19T06:12:19.205941+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-8B-QC",
+  "swarms": [
+    {
+      "id": "be801186-4b95-460c-9bc4-3aa11c0938e6",
+      "revision": "a83bd96450286cddbfea5910398cf760a88ab880",
+      "magnet": "magnet:?xt=urn:btih:e1b08fbfabfcf56c7470eb4af4354b37e6c1dc61&xt=urn:btmh:12206eb05af97267164965c0fac745fec3941413f20bc5dd604cc01dcb567032bc5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-8B-QC%2Fa83bd96450286cddbfea5910398cf760a88ab880%2F",
+      "infohash": "e1b08fbfabfcf56c7470eb4af4354b37e6c1dc61",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T02:15:05.479Z",
+      "infohashV2": "6eb05af97267164965c0fac745fec3941413f20bc5dd604cc01dcb567032bc5b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a83bd96450286cddbfea5910398cf760a88ab880",
+      "infohash": "e1b08fbfabfcf56c7470eb4af4354b37e6c1dc61",
+      "infohash_v2": "6eb05af97267164965c0fac745fec3941413f20bc5dd604cc01dcb567032bc5b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T02:15:05.479Z",
+      "magnet": "magnet:?xt=urn:btih:e1b08fbfabfcf56c7470eb4af4354b37e6c1dc61&xt=urn:btmh:12206eb05af97267164965c0fac745fec3941413f20bc5dd604cc01dcb567032bc5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-8B-QC%2Fa83bd96450286cddbfea5910398cf760a88ab880%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e1b08fbfabfcf56c7470eb4af4354b37e6c1dc61&xt=urn:btmh:12206eb05af97267164965c0fac745fec3941413f20bc5dd604cc01dcb567032bc5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-8B-QC%2Fa83bd96450286cddbfea5910398cf760a88ab880%2F"
+  ],
+  "torrents": []
+}

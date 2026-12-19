@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelk12/MT-Gen6fix-gemma-2-9B",
+  "fetched_at": "2026-12-19T09:10:23.222930+00:00",
+  "owner": "zelk12",
+  "model": "MT-Gen6fix-gemma-2-9B",
+  "swarms": [
+    {
+      "id": "85213916-936e-4dea-b340-91a5cb553adb",
+      "revision": "928a4f5f95176b0c5ba70ac0cc59c48648a58db4",
+      "magnet": "",
+      "infohash": "5d4db79d8277e6b9df21d8a03e0544a109276d71",
+      "license": "gemma",
+      "reviewedAt": "2026-12-15T07:53:55.420Z",
+      "infohashV2": "c64dbbac202f496673984a6c0292fc61b5fcdcdea75596e09e4adb261761941e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "928a4f5f95176b0c5ba70ac0cc59c48648a58db4",
+      "infohash": "5d4db79d8277e6b9df21d8a03e0544a109276d71",
+      "infohash_v2": "c64dbbac202f496673984a6c0292fc61b5fcdcdea75596e09e4adb261761941e",
+      "license": "gemma",
+      "reviewed_at": "2026-12-15T07:53:55.420Z",
+      "magnet": "magnet:?xt=urn:btih:5d4db79d8277e6b9df21d8a03e0544a109276d71&dn=MT-Gen6fix-gemma-2-9B"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5d4db79d8277e6b9df21d8a03e0544a109276d71&dn=MT-Gen6fix-gemma-2-9B"
+  ],
+  "torrents": []
+}

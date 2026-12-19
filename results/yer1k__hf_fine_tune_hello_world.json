@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yer1k/hf_fine_tune_hello_world",
+  "fetched_at": "2026-12-19T07:08:07.901957+00:00",
+  "owner": "yer1k",
+  "model": "hf_fine_tune_hello_world",
+  "swarms": [
+    {
+      "id": "3407d822-1533-4a2d-b15d-bcc2e510f262",
+      "revision": "2a3f9835089549057188b1bedc1e8bda7d0239b0",
+      "magnet": "magnet:?xt=urn:btih:38bc89ea8a47a49d9b68a497ec8f3906a716713c&xt=urn:btmh:1220ee6d52cc5a1e56eab77b266256d88221b33c89ae212e46bb2573833355f57746&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyer1k%2Fhf_fine_tune_hello_world%2F2a3f9835089549057188b1bedc1e8bda7d0239b0%2F",
+      "infohash": "38bc89ea8a47a49d9b68a497ec8f3906a716713c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T01:57:41.484Z",
+      "infohashV2": "ee6d52cc5a1e56eab77b266256d88221b33c89ae212e46bb2573833355f57746",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2a3f9835089549057188b1bedc1e8bda7d0239b0",
+      "infohash": "38bc89ea8a47a49d9b68a497ec8f3906a716713c",
+      "infohash_v2": "ee6d52cc5a1e56eab77b266256d88221b33c89ae212e46bb2573833355f57746",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T01:57:41.484Z",
+      "magnet": "magnet:?xt=urn:btih:38bc89ea8a47a49d9b68a497ec8f3906a716713c&xt=urn:btmh:1220ee6d52cc5a1e56eab77b266256d88221b33c89ae212e46bb2573833355f57746&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyer1k%2Fhf_fine_tune_hello_world%2F2a3f9835089549057188b1bedc1e8bda7d0239b0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:38bc89ea8a47a49d9b68a497ec8f3906a716713c&xt=urn:btmh:1220ee6d52cc5a1e56eab77b266256d88221b33c89ae212e46bb2573833355f57746&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyer1k%2Fhf_fine_tune_hello_world%2F2a3f9835089549057188b1bedc1e8bda7d0239b0%2F"
+  ],
+  "torrents": []
+}

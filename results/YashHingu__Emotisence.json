@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YashHingu/Emotisence",
+  "fetched_at": "2026-12-19T06:50:45.078115+00:00",
+  "owner": "YashHingu",
+  "model": "Emotisence",
+  "swarms": [
+    {
+      "id": "d62f9cbe-b3bf-4666-93a5-70fa45673f2c",
+      "revision": "130c37d327c459268e7a6d92ec3277a28aaa17bd",
+      "magnet": "magnet:?xt=urn:btih:76de6f25a03af37941d437a3afda8682f7d64158&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYashHingu%2FEmotisence%2F130c37d327c459268e7a6d92ec3277a28aaa17bd%2F",
+      "infohash": "76de6f25a03af37941d437a3afda8682f7d64158",
+      "license": "mit",
+      "reviewedAt": "2026-10-19T15:21:07.554Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "130c37d327c459268e7a6d92ec3277a28aaa17bd",
+      "infohash": "76de6f25a03af37941d437a3afda8682f7d64158",
+      "infohash_v2": null,
+      "license": "mit",
+      "reviewed_at": "2026-10-19T15:21:07.554Z",
+      "magnet": "magnet:?xt=urn:btih:76de6f25a03af37941d437a3afda8682f7d64158&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYashHingu%2FEmotisence%2F130c37d327c459268e7a6d92ec3277a28aaa17bd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:76de6f25a03af37941d437a3afda8682f7d64158&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYashHingu%2FEmotisence%2F130c37d327c459268e7a6d92ec3277a28aaa17bd%2F"
+  ],
+  "torrents": []
+}

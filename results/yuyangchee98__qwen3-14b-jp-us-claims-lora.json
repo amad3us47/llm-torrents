@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuyangchee98/qwen3-14b-jp-us-claims-lora",
+  "fetched_at": "2026-12-19T08:44:24.991643+00:00",
+  "owner": "yuyangchee98",
+  "model": "qwen3-14b-jp-us-claims-lora",
+  "swarms": [
+    {
+      "id": "250f9889-8bc1-4aba-a086-391c9909f833",
+      "revision": "60dd1f0ddcbbe597cb6a93ec1d2174ef8390571a",
+      "magnet": "magnet:?xt=urn:btih:0925681030fc6f90ed9e322134534b2d0bfd9764&xt=urn:btmh:1220d273ed27ecfebea0e9946d52fb64eaeec04af0971805a15bf918f023af2f2495&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyangchee98%2Fqwen3-14b-jp-us-claims-lora%2F60dd1f0ddcbbe597cb6a93ec1d2174ef8390571a%2F",
+      "infohash": "0925681030fc6f90ed9e322134534b2d0bfd9764",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T22:31:20.047Z",
+      "infohashV2": "d273ed27ecfebea0e9946d52fb64eaeec04af0971805a15bf918f023af2f2495",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "60dd1f0ddcbbe597cb6a93ec1d2174ef8390571a",
+      "infohash": "0925681030fc6f90ed9e322134534b2d0bfd9764",
+      "infohash_v2": "d273ed27ecfebea0e9946d52fb64eaeec04af0971805a15bf918f023af2f2495",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T22:31:20.047Z",
+      "magnet": "magnet:?xt=urn:btih:0925681030fc6f90ed9e322134534b2d0bfd9764&xt=urn:btmh:1220d273ed27ecfebea0e9946d52fb64eaeec04af0971805a15bf918f023af2f2495&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyangchee98%2Fqwen3-14b-jp-us-claims-lora%2F60dd1f0ddcbbe597cb6a93ec1d2174ef8390571a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0925681030fc6f90ed9e322134534b2d0bfd9764&xt=urn:btmh:1220d273ed27ecfebea0e9946d52fb64eaeec04af0971805a15bf918f023af2f2495&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyangchee98%2Fqwen3-14b-jp-us-claims-lora%2F60dd1f0ddcbbe597cb6a93ec1d2174ef8390571a%2F"
+  ],
+  "torrents": []
+}

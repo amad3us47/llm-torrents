@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/yolo26l-ONNX",
+  "fetched_at": "2026-12-19T07:56:56.964909+00:00",
+  "owner": "Younicorn",
+  "model": "yolo26l-ONNX",
+  "swarms": [
+    {
+      "id": "6a105453-9c4d-4a95-8dac-c0a02d4da51f",
+      "revision": "9d4f98700808b72f5ac75c4fd713a001ea341c5c",
+      "magnet": "magnet:?xt=urn:btih:864379d660cbc41f14cd251496dd32e4cb6dbf70&xt=urn:btmh:1220468eb9153fc3400917b2b16571d4424c3a19fc4eae4d13c8e4046c730066fad6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo26l-ONNX%2F9d4f98700808b72f5ac75c4fd713a001ea341c5c%2F",
+      "infohash": "864379d660cbc41f14cd251496dd32e4cb6dbf70",
+      "license": "agpl-3.0",
+      "reviewedAt": "2026-12-12T01:40:10.412Z",
+      "infohashV2": "468eb9153fc3400917b2b16571d4424c3a19fc4eae4d13c8e4046c730066fad6",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9d4f98700808b72f5ac75c4fd713a001ea341c5c",
+      "infohash": "864379d660cbc41f14cd251496dd32e4cb6dbf70",
+      "infohash_v2": "468eb9153fc3400917b2b16571d4424c3a19fc4eae4d13c8e4046c730066fad6",
+      "license": "agpl-3.0",
+      "reviewed_at": "2026-12-12T01:40:10.412Z",
+      "magnet": "magnet:?xt=urn:btih:864379d660cbc41f14cd251496dd32e4cb6dbf70&xt=urn:btmh:1220468eb9153fc3400917b2b16571d4424c3a19fc4eae4d13c8e4046c730066fad6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo26l-ONNX%2F9d4f98700808b72f5ac75c4fd713a001ea341c5c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:864379d660cbc41f14cd251496dd32e4cb6dbf70&xt=urn:btmh:1220468eb9153fc3400917b2b16571d4424c3a19fc4eae4d13c8e4046c730066fad6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo26l-ONNX%2F9d4f98700808b72f5ac75c4fd713a001ea341c5c%2F"
+  ],
+  "torrents": []
+}

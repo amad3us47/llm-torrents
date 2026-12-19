@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuan-yang/Tiger-IPJ-8B",
+  "fetched_at": "2026-12-19T08:23:05.700972+00:00",
+  "owner": "yuan-yang",
+  "model": "Tiger-IPJ-8B",
+  "swarms": [
+    {
+      "id": "fb6d0b56-b448-4d99-a2f2-cead97f1e47e",
+      "revision": "eae06b59b6dc95de9f691fcfc7f1db623b268ca9",
+      "magnet": "magnet:?xt=urn:btih:90dbf204856a2c1fafe657361aef486f10ae127c&xt=urn:btmh:12204e8e22c587313c35595badde1243ef9ebebacbac77eb6a631c346e3a4f6a0229&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan-yang%2FTiger-IPJ-8B%2Feae06b59b6dc95de9f691fcfc7f1db623b268ca9%2F",
+      "infohash": "90dbf204856a2c1fafe657361aef486f10ae127c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T23:35:27.940Z",
+      "infohashV2": "4e8e22c587313c35595badde1243ef9ebebacbac77eb6a631c346e3a4f6a0229",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eae06b59b6dc95de9f691fcfc7f1db623b268ca9",
+      "infohash": "90dbf204856a2c1fafe657361aef486f10ae127c",
+      "infohash_v2": "4e8e22c587313c35595badde1243ef9ebebacbac77eb6a631c346e3a4f6a0229",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T23:35:27.940Z",
+      "magnet": "magnet:?xt=urn:btih:90dbf204856a2c1fafe657361aef486f10ae127c&xt=urn:btmh:12204e8e22c587313c35595badde1243ef9ebebacbac77eb6a631c346e3a4f6a0229&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan-yang%2FTiger-IPJ-8B%2Feae06b59b6dc95de9f691fcfc7f1db623b268ca9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:90dbf204856a2c1fafe657361aef486f10ae127c&xt=urn:btmh:12204e8e22c587313c35595badde1243ef9ebebacbac77eb6a631c346e3a4f6a0229&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan-yang%2FTiger-IPJ-8B%2Feae06b59b6dc95de9f691fcfc7f1db623b268ca9%2F"
+  ],
+  "torrents": []
+}

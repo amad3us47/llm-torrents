@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/granite-vision-5.0-4b-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:08.393609+00:00",
+  "owner": "zelusmeetai",
+  "model": "granite-vision-5.0-4b-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "6e828b74-f9a2-450d-910f-814230d55617",
+      "revision": "f337e6ac22b6bba87aa90a7bbd2abfa6fce49c27",
+      "magnet": "magnet:?xt=urn:btih:b4a4a17cb3c34db169538ce932c45c133162385d&xt=urn:btmh:12202b2b733526087573611dde883a698163a584a59d9aa3975f0f94eba2ebf732c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2Fgranite-vision-5.0-4b-Q4_0-GGUF%2Ff337e6ac22b6bba87aa90a7bbd2abfa6fce49c27%2F",
+      "infohash": "b4a4a17cb3c34db169538ce932c45c133162385d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T19:11:23.166Z",
+      "infohashV2": "2b2b733526087573611dde883a698163a584a59d9aa3975f0f94eba2ebf732c5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f337e6ac22b6bba87aa90a7bbd2abfa6fce49c27",
+      "infohash": "b4a4a17cb3c34db169538ce932c45c133162385d",
+      "infohash_v2": "2b2b733526087573611dde883a698163a584a59d9aa3975f0f94eba2ebf732c5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T19:11:23.166Z",
+      "magnet": "magnet:?xt=urn:btih:b4a4a17cb3c34db169538ce932c45c133162385d&xt=urn:btmh:12202b2b733526087573611dde883a698163a584a59d9aa3975f0f94eba2ebf732c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2Fgranite-vision-5.0-4b-Q4_0-GGUF%2Ff337e6ac22b6bba87aa90a7bbd2abfa6fce49c27%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b4a4a17cb3c34db169538ce932c45c133162385d&xt=urn:btmh:12202b2b733526087573611dde883a698163a584a59d9aa3975f0f94eba2ebf732c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2Fgranite-vision-5.0-4b-Q4_0-GGUF%2Ff337e6ac22b6bba87aa90a7bbd2abfa6fce49c27%2F"
+  ],
+  "torrents": []
+}

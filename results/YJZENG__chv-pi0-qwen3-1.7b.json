@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YJZENG/chv-pi0-qwen3-1.7b",
+  "fetched_at": "2026-12-19T07:25:57.723095+00:00",
+  "owner": "YJZENG",
+  "model": "chv-pi0-qwen3-1.7b",
+  "swarms": [
+    {
+      "id": "18d6430c-d45f-4bab-968c-40011063024f",
+      "revision": "0e246baf98de3f07aed1c693537fe08f738ea098",
+      "magnet": "magnet:?xt=urn:btih:9da56595241d8fcabb68f71051b984a5185897be&xt=urn:btmh:12206a96b6d31962c4cf9e2ce58f4c029b75e551e4966859ae3174c1be567a90e48f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYJZENG%2Fchv-pi0-qwen3-1.7b%2F0e246baf98de3f07aed1c693537fe08f738ea098%2F",
+      "infohash": "9da56595241d8fcabb68f71051b984a5185897be",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T00:55:37.419Z",
+      "infohashV2": "6a96b6d31962c4cf9e2ce58f4c029b75e551e4966859ae3174c1be567a90e48f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0e246baf98de3f07aed1c693537fe08f738ea098",
+      "infohash": "9da56595241d8fcabb68f71051b984a5185897be",
+      "infohash_v2": "6a96b6d31962c4cf9e2ce58f4c029b75e551e4966859ae3174c1be567a90e48f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T00:55:37.419Z",
+      "magnet": "magnet:?xt=urn:btih:9da56595241d8fcabb68f71051b984a5185897be&xt=urn:btmh:12206a96b6d31962c4cf9e2ce58f4c029b75e551e4966859ae3174c1be567a90e48f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYJZENG%2Fchv-pi0-qwen3-1.7b%2F0e246baf98de3f07aed1c693537fe08f738ea098%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9da56595241d8fcabb68f71051b984a5185897be&xt=urn:btmh:12206a96b6d31962c4cf9e2ce58f4c029b75e551e4966859ae3174c1be567a90e48f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYJZENG%2Fchv-pi0-qwen3-1.7b%2F0e246baf98de3f07aed1c693537fe08f738ea098%2F"
+  ],
+  "torrents": []
+}

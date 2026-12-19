@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangboyuan/vivit-b-16x2-kinetics400-finetuned-vivit-diagnose",
+  "fetched_at": "2026-12-19T06:43:17.074380+00:00",
+  "owner": "yangboyuan",
+  "model": "vivit-b-16x2-kinetics400-finetuned-vivit-diagnose",
+  "swarms": [
+    {
+      "id": "5ac6c286-4627-4e8a-b64f-f713b279e7a9",
+      "revision": "02ffff0d7e260b5e3c4a548d65073aae3c7d49b3",
+      "magnet": "magnet:?xt=urn:btih:0ca6e9a7660ad0a383a6d8c1acbbb66029072cf3&xt=urn:btmh:12209d9ca468aede007ec776e6fec8433861f6a47c74be1667ccbb6db92850ea4963&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangboyuan%2Fvivit-b-16x2-kinetics400-finetuned-vivit-diagnose%2F02ffff0d7e260b5e3c4a548d65073aae3c7d49b3%2F",
+      "infohash": "0ca6e9a7660ad0a383a6d8c1acbbb66029072cf3",
+      "license": "mit",
+      "reviewedAt": "2026-11-26T15:00:17.622Z",
+      "infohashV2": "9d9ca468aede007ec776e6fec8433861f6a47c74be1667ccbb6db92850ea4963",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "02ffff0d7e260b5e3c4a548d65073aae3c7d49b3",
+      "infohash": "0ca6e9a7660ad0a383a6d8c1acbbb66029072cf3",
+      "infohash_v2": "9d9ca468aede007ec776e6fec8433861f6a47c74be1667ccbb6db92850ea4963",
+      "license": "mit",
+      "reviewed_at": "2026-11-26T15:00:17.622Z",
+      "magnet": "magnet:?xt=urn:btih:0ca6e9a7660ad0a383a6d8c1acbbb66029072cf3&xt=urn:btmh:12209d9ca468aede007ec776e6fec8433861f6a47c74be1667ccbb6db92850ea4963&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangboyuan%2Fvivit-b-16x2-kinetics400-finetuned-vivit-diagnose%2F02ffff0d7e260b5e3c4a548d65073aae3c7d49b3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0ca6e9a7660ad0a383a6d8c1acbbb66029072cf3&xt=urn:btmh:12209d9ca468aede007ec776e6fec8433861f6a47c74be1667ccbb6db92850ea4963&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangboyuan%2Fvivit-b-16x2-kinetics400-finetuned-vivit-diagnose%2F02ffff0d7e260b5e3c4a548d65073aae3c7d49b3%2F"
+  ],
+  "torrents": []
+}

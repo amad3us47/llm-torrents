@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelaki/REPA-XL-2-EQ-VAE",
+  "fetched_at": "2026-12-19T09:09:26.063957+00:00",
+  "owner": "zelaki",
+  "model": "REPA-XL-2-EQ-VAE",
+  "swarms": [
+    {
+      "id": "39b3bcb5-4a4b-4fe2-b902-49348d0045b8",
+      "revision": "077353584fdc396dcf451c0d8f8d444e1dc611d1",
+      "magnet": "magnet:?xt=urn:btih:eb2f3a64ea1865eb050302f1aa4c1ff4c83f5d3a&xt=urn:btmh:122076f4cdb965e6e994bf1bb18d5819201b6736dc37d06d2d41b319d64779806ae1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelaki%2FREPA-XL-2-EQ-VAE%2F077353584fdc396dcf451c0d8f8d444e1dc611d1%2F",
+      "infohash": "eb2f3a64ea1865eb050302f1aa4c1ff4c83f5d3a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T13:49:10.968Z",
+      "infohashV2": "76f4cdb965e6e994bf1bb18d5819201b6736dc37d06d2d41b319d64779806ae1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "077353584fdc396dcf451c0d8f8d444e1dc611d1",
+      "infohash": "eb2f3a64ea1865eb050302f1aa4c1ff4c83f5d3a",
+      "infohash_v2": "76f4cdb965e6e994bf1bb18d5819201b6736dc37d06d2d41b319d64779806ae1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T13:49:10.968Z",
+      "magnet": "magnet:?xt=urn:btih:eb2f3a64ea1865eb050302f1aa4c1ff4c83f5d3a&xt=urn:btmh:122076f4cdb965e6e994bf1bb18d5819201b6736dc37d06d2d41b319d64779806ae1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelaki%2FREPA-XL-2-EQ-VAE%2F077353584fdc396dcf451c0d8f8d444e1dc611d1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eb2f3a64ea1865eb050302f1aa4c1ff4c83f5d3a&xt=urn:btmh:122076f4cdb965e6e994bf1bb18d5819201b6736dc37d06d2d41b319d64779806ae1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelaki%2FREPA-XL-2-EQ-VAE%2F077353584fdc396dcf451c0d8f8d444e1dc611d1%2F"
+  ],
+  "torrents": []
+}

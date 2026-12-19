@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen2.5-Coder-14B-Instruct-NVFP4",
+  "fetched_at": "2026-12-19T06:07:15.500798+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen2.5-Coder-14B-Instruct-NVFP4",
+  "swarms": [
+    {
+      "id": "545a8ca8-ec87-4fa6-a785-ff8cafd5906e",
+      "revision": "5997fd0a3125a5499f88a38f8130ea135e86d76a",
+      "magnet": "magnet:?xt=urn:btih:49b71382a5505c84ddf088bd83f9ae59b8d8f233&xt=urn:btmh:12208f83ce8eaae758ec77c0fee3637b7b9aecd988f3caec3a7b0bc755b1b8247a29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Coder-14B-Instruct-NVFP4%2F5997fd0a3125a5499f88a38f8130ea135e86d76a%2F",
+      "infohash": "49b71382a5505c84ddf088bd83f9ae59b8d8f233",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T21:02:37.503Z",
+      "infohashV2": "8f83ce8eaae758ec77c0fee3637b7b9aecd988f3caec3a7b0bc755b1b8247a29",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5997fd0a3125a5499f88a38f8130ea135e86d76a",
+      "infohash": "49b71382a5505c84ddf088bd83f9ae59b8d8f233",
+      "infohash_v2": "8f83ce8eaae758ec77c0fee3637b7b9aecd988f3caec3a7b0bc755b1b8247a29",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T21:02:37.503Z",
+      "magnet": "magnet:?xt=urn:btih:49b71382a5505c84ddf088bd83f9ae59b8d8f233&xt=urn:btmh:12208f83ce8eaae758ec77c0fee3637b7b9aecd988f3caec3a7b0bc755b1b8247a29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Coder-14B-Instruct-NVFP4%2F5997fd0a3125a5499f88a38f8130ea135e86d76a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:49b71382a5505c84ddf088bd83f9ae59b8d8f233&xt=urn:btmh:12208f83ce8eaae758ec77c0fee3637b7b9aecd988f3caec3a7b0bc755b1b8247a29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Coder-14B-Instruct-NVFP4%2F5997fd0a3125a5499f88a38f8130ea135e86d76a%2F"
+  ],
+  "torrents": []
+}

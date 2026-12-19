@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenoverflow/madlad400-3b-mt-int8-float32",
+  "fetched_at": "2026-12-19T09:16:56.861453+00:00",
+  "owner": "zenoverflow",
+  "model": "madlad400-3b-mt-int8-float32",
+  "swarms": [
+    {
+      "id": "5f17c6d9-0aac-4564-823f-b11f4588475e",
+      "revision": "1fc4bdce0fd3e9c169cfaecfd1bf17a3f9f1a3a1",
+      "magnet": "magnet:?xt=urn:btih:5b8fce04f7480d8bcb3016ddcff2b3dba5a9a72a&xt=urn:btmh:1220066d1bbba908832b218bce918a5e788fddebf13f21d8cefb7e142d94c8a94a2e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenoverflow%2Fmadlad400-3b-mt-int8-float32%2F1fc4bdce0fd3e9c169cfaecfd1bf17a3f9f1a3a1%2F",
+      "infohash": "5b8fce04f7480d8bcb3016ddcff2b3dba5a9a72a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T16:36:18.347Z",
+      "infohashV2": "066d1bbba908832b218bce918a5e788fddebf13f21d8cefb7e142d94c8a94a2e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1fc4bdce0fd3e9c169cfaecfd1bf17a3f9f1a3a1",
+      "infohash": "5b8fce04f7480d8bcb3016ddcff2b3dba5a9a72a",
+      "infohash_v2": "066d1bbba908832b218bce918a5e788fddebf13f21d8cefb7e142d94c8a94a2e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T16:36:18.347Z",
+      "magnet": "magnet:?xt=urn:btih:5b8fce04f7480d8bcb3016ddcff2b3dba5a9a72a&xt=urn:btmh:1220066d1bbba908832b218bce918a5e788fddebf13f21d8cefb7e142d94c8a94a2e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenoverflow%2Fmadlad400-3b-mt-int8-float32%2F1fc4bdce0fd3e9c169cfaecfd1bf17a3f9f1a3a1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5b8fce04f7480d8bcb3016ddcff2b3dba5a9a72a&xt=urn:btmh:1220066d1bbba908832b218bce918a5e788fddebf13f21d8cefb7e142d94c8a94a2e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenoverflow%2Fmadlad400-3b-mt-int8-float32%2F1fc4bdce0fd3e9c169cfaecfd1bf17a3f9f1a3a1%2F"
+  ],
+  "torrents": []
+}

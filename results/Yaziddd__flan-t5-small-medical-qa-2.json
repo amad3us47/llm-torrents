@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yaziddd/flan-t5-small-medical-qa-2",
+  "fetched_at": "2026-12-19T06:58:34.489993+00:00",
+  "owner": "Yaziddd",
+  "model": "flan-t5-small-medical-qa-2",
+  "swarms": [
+    {
+      "id": "419732a3-35c8-4356-87c6-5484111247be",
+      "revision": "337efddc91c9d045461795464a84b35798edb113",
+      "magnet": "magnet:?xt=urn:btih:88ddf4c2a0dc3d6347bf8767417630ad4bc5fb78&xt=urn:btmh:1220c31d5a0a78fcfa3d986b0cbac0ef1cd383d25cb9fed9e2067ab9b8dbf5f9c1bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaziddd%2Fflan-t5-small-medical-qa-2%2F337efddc91c9d045461795464a84b35798edb113%2F",
+      "infohash": "88ddf4c2a0dc3d6347bf8767417630ad4bc5fb78",
+      "license": "mit",
+      "reviewedAt": "2026-11-16T13:07:19.601Z",
+      "infohashV2": "c31d5a0a78fcfa3d986b0cbac0ef1cd383d25cb9fed9e2067ab9b8dbf5f9c1bd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "337efddc91c9d045461795464a84b35798edb113",
+      "infohash": "88ddf4c2a0dc3d6347bf8767417630ad4bc5fb78",
+      "infohash_v2": "c31d5a0a78fcfa3d986b0cbac0ef1cd383d25cb9fed9e2067ab9b8dbf5f9c1bd",
+      "license": "mit",
+      "reviewed_at": "2026-11-16T13:07:19.601Z",
+      "magnet": "magnet:?xt=urn:btih:88ddf4c2a0dc3d6347bf8767417630ad4bc5fb78&xt=urn:btmh:1220c31d5a0a78fcfa3d986b0cbac0ef1cd383d25cb9fed9e2067ab9b8dbf5f9c1bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaziddd%2Fflan-t5-small-medical-qa-2%2F337efddc91c9d045461795464a84b35798edb113%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:88ddf4c2a0dc3d6347bf8767417630ad4bc5fb78&xt=urn:btmh:1220c31d5a0a78fcfa3d986b0cbac0ef1cd383d25cb9fed9e2067ab9b8dbf5f9c1bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaziddd%2Fflan-t5-small-medical-qa-2%2F337efddc91c9d045461795464a84b35798edb113%2F"
+  ],
+  "torrents": []
+}

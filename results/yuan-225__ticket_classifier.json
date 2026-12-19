@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuan-225/ticket_classifier",
+  "fetched_at": "2026-12-19T08:20:42.851503+00:00",
+  "owner": "yuan-225",
+  "model": "ticket_classifier",
+  "swarms": [
+    {
+      "id": "20f285e0-c190-4b0f-9f3d-450db17fbbad",
+      "revision": "3d2317fac0580f63620085cd69de21f2f23b7e7f",
+      "magnet": "magnet:?xt=urn:btih:50ca8e09de6b5981277c9520143c4dd72c76b636&xt=urn:btmh:1220de687c21c83038f812a38786ac51c1ef746c172a70b0dd1f212d7bba72f7db85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan-225%2Fticket_classifier%2F3d2317fac0580f63620085cd69de21f2f23b7e7f%2F",
+      "infohash": "50ca8e09de6b5981277c9520143c4dd72c76b636",
+      "license": "mit",
+      "reviewedAt": "2026-11-28T02:33:06.485Z",
+      "infohashV2": "de687c21c83038f812a38786ac51c1ef746c172a70b0dd1f212d7bba72f7db85",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3d2317fac0580f63620085cd69de21f2f23b7e7f",
+      "infohash": "50ca8e09de6b5981277c9520143c4dd72c76b636",
+      "infohash_v2": "de687c21c83038f812a38786ac51c1ef746c172a70b0dd1f212d7bba72f7db85",
+      "license": "mit",
+      "reviewed_at": "2026-11-28T02:33:06.485Z",
+      "magnet": "magnet:?xt=urn:btih:50ca8e09de6b5981277c9520143c4dd72c76b636&xt=urn:btmh:1220de687c21c83038f812a38786ac51c1ef746c172a70b0dd1f212d7bba72f7db85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan-225%2Fticket_classifier%2F3d2317fac0580f63620085cd69de21f2f23b7e7f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:50ca8e09de6b5981277c9520143c4dd72c76b636&xt=urn:btmh:1220de687c21c83038f812a38786ac51c1ef746c172a70b0dd1f212d7bba72f7db85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan-225%2Fticket_classifier%2F3d2317fac0580f63620085cd69de21f2f23b7e7f%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/LlamaCorn-1.1B-Chat-GGUF",
+  "fetched_at": "2026-12-19T08:14:23.032119+00:00",
+  "owner": "ysn-rfd",
+  "model": "LlamaCorn-1.1B-Chat-GGUF",
+  "swarms": [
+    {
+      "id": "b5d4524d-cede-40c3-b42f-4a51f6d82991",
+      "revision": "199e4cb7cf992bf9ab7a4437a80e48a35dba0441",
+      "magnet": "magnet:?xt=urn:btih:8f9b89805c8692ecb58f75a044dc7edd80f54ad3&xt=urn:btmh:1220bffdbf9e70f78533dfea3914f9bc8915804db9d21d281b0711b911fb89203b6d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FLlamaCorn-1.1B-Chat-GGUF%2F199e4cb7cf992bf9ab7a4437a80e48a35dba0441%2F",
+      "infohash": "8f9b89805c8692ecb58f75a044dc7edd80f54ad3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T11:18:12.349Z",
+      "infohashV2": "bffdbf9e70f78533dfea3914f9bc8915804db9d21d281b0711b911fb89203b6d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "199e4cb7cf992bf9ab7a4437a80e48a35dba0441",
+      "infohash": "8f9b89805c8692ecb58f75a044dc7edd80f54ad3",
+      "infohash_v2": "bffdbf9e70f78533dfea3914f9bc8915804db9d21d281b0711b911fb89203b6d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T11:18:12.349Z",
+      "magnet": "magnet:?xt=urn:btih:8f9b89805c8692ecb58f75a044dc7edd80f54ad3&xt=urn:btmh:1220bffdbf9e70f78533dfea3914f9bc8915804db9d21d281b0711b911fb89203b6d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FLlamaCorn-1.1B-Chat-GGUF%2F199e4cb7cf992bf9ab7a4437a80e48a35dba0441%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8f9b89805c8692ecb58f75a044dc7edd80f54ad3&xt=urn:btmh:1220bffdbf9e70f78533dfea3914f9bc8915804db9d21d281b0711b911fb89203b6d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FLlamaCorn-1.1B-Chat-GGUF%2F199e4cb7cf992bf9ab7a4437a80e48a35dba0441%2F"
+  ],
+  "torrents": []
+}

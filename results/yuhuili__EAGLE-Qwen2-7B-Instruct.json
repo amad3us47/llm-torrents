@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuhuili/EAGLE-Qwen2-7B-Instruct",
+  "fetched_at": "2026-12-19T08:28:57.281148+00:00",
+  "owner": "yuhuili",
+  "model": "EAGLE-Qwen2-7B-Instruct",
+  "swarms": [
+    {
+      "id": "e587b866-b37a-45ef-a251-4ab01004b30a",
+      "revision": "1b9c01aa0c354e16e38ac6dd6b2b0b230be31e9f",
+      "magnet": "magnet:?xt=urn:btih:2644e13d291dd68f01e4d80d28568134f290c12c&xt=urn:btmh:12206c9b155a26793757970d38c248a123de9fcd2a8fbd11b4c4251ac17a254e3b57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE-Qwen2-7B-Instruct%2F1b9c01aa0c354e16e38ac6dd6b2b0b230be31e9f%2F",
+      "infohash": "2644e13d291dd68f01e4d80d28568134f290c12c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T03:44:43.359Z",
+      "infohashV2": "6c9b155a26793757970d38c248a123de9fcd2a8fbd11b4c4251ac17a254e3b57",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1b9c01aa0c354e16e38ac6dd6b2b0b230be31e9f",
+      "infohash": "2644e13d291dd68f01e4d80d28568134f290c12c",
+      "infohash_v2": "6c9b155a26793757970d38c248a123de9fcd2a8fbd11b4c4251ac17a254e3b57",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T03:44:43.359Z",
+      "magnet": "magnet:?xt=urn:btih:2644e13d291dd68f01e4d80d28568134f290c12c&xt=urn:btmh:12206c9b155a26793757970d38c248a123de9fcd2a8fbd11b4c4251ac17a254e3b57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE-Qwen2-7B-Instruct%2F1b9c01aa0c354e16e38ac6dd6b2b0b230be31e9f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2644e13d291dd68f01e4d80d28568134f290c12c&xt=urn:btmh:12206c9b155a26793757970d38c248a123de9fcd2a8fbd11b4c4251ac17a254e3b57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE-Qwen2-7B-Instruct%2F1b9c01aa0c354e16e38ac6dd6b2b0b230be31e9f%2F"
+  ],
+  "torrents": []
+}

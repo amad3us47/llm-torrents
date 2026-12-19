@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/Oc-e-Non-v1-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:51.463176+00:00",
+  "owner": "zelusmeetai",
+  "model": "Oc-e-Non-v1-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "fabd3d0b-0f0d-4013-a491-8344051c9443",
+      "revision": "5f349019bc04eaa58fb06b91dbf30fad08dfc985",
+      "magnet": "magnet:?xt=urn:btih:6f25251b44f3f7982ac8946905c9e2bab4063eb8&xt=urn:btmh:122082a516fc1a1498a869788e1dd6641c636fe302b47290cbc1ea68d3f8cede3490&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FOc-e-Non-v1-Q4_0-GGUF%2F5f349019bc04eaa58fb06b91dbf30fad08dfc985%2F",
+      "infohash": "6f25251b44f3f7982ac8946905c9e2bab4063eb8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T21:06:35.775Z",
+      "infohashV2": "82a516fc1a1498a869788e1dd6641c636fe302b47290cbc1ea68d3f8cede3490",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5f349019bc04eaa58fb06b91dbf30fad08dfc985",
+      "infohash": "6f25251b44f3f7982ac8946905c9e2bab4063eb8",
+      "infohash_v2": "82a516fc1a1498a869788e1dd6641c636fe302b47290cbc1ea68d3f8cede3490",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T21:06:35.775Z",
+      "magnet": "magnet:?xt=urn:btih:6f25251b44f3f7982ac8946905c9e2bab4063eb8&xt=urn:btmh:122082a516fc1a1498a869788e1dd6641c636fe302b47290cbc1ea68d3f8cede3490&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FOc-e-Non-v1-Q4_0-GGUF%2F5f349019bc04eaa58fb06b91dbf30fad08dfc985%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6f25251b44f3f7982ac8946905c9e2bab4063eb8&xt=urn:btmh:122082a516fc1a1498a869788e1dd6641c636fe302b47290cbc1ea68d3f8cede3490&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FOc-e-Non-v1-Q4_0-GGUF%2F5f349019bc04eaa58fb06b91dbf30fad08dfc985%2F"
+  ],
+  "torrents": []
+}

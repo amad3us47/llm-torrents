@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangzhang33/bert-base-uncased-finetuned-mol-mlm-0.3",
+  "fetched_at": "2026-12-19T06:44:51.247805+00:00",
+  "owner": "yangzhang33",
+  "model": "bert-base-uncased-finetuned-mol-mlm-0.3",
+  "swarms": [
+    {
+      "id": "1cf45f95-dcb4-46cb-835c-a3dd5bece847",
+      "revision": "7fa4aaadd4e7b42d1ba8258afd38fb53a2564d19",
+      "magnet": "magnet:?xt=urn:btih:2ed582e8f61e9c291a21a4df50b65091ba80d20a&xt=urn:btmh:1220ddcafd985b233e728910bf63db3f9eab4f83dfb2c87f8525245385dfe8e032f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangzhang33%2Fbert-base-uncased-finetuned-mol-mlm-0.3%2F7fa4aaadd4e7b42d1ba8258afd38fb53a2564d19%2F",
+      "infohash": "2ed582e8f61e9c291a21a4df50b65091ba80d20a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T19:29:54.842Z",
+      "infohashV2": "ddcafd985b233e728910bf63db3f9eab4f83dfb2c87f8525245385dfe8e032f9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7fa4aaadd4e7b42d1ba8258afd38fb53a2564d19",
+      "infohash": "2ed582e8f61e9c291a21a4df50b65091ba80d20a",
+      "infohash_v2": "ddcafd985b233e728910bf63db3f9eab4f83dfb2c87f8525245385dfe8e032f9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T19:29:54.842Z",
+      "magnet": "magnet:?xt=urn:btih:2ed582e8f61e9c291a21a4df50b65091ba80d20a&xt=urn:btmh:1220ddcafd985b233e728910bf63db3f9eab4f83dfb2c87f8525245385dfe8e032f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangzhang33%2Fbert-base-uncased-finetuned-mol-mlm-0.3%2F7fa4aaadd4e7b42d1ba8258afd38fb53a2564d19%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2ed582e8f61e9c291a21a4df50b65091ba80d20a&xt=urn:btmh:1220ddcafd985b233e728910bf63db3f9eab4f83dfb2c87f8525245385dfe8e032f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangzhang33%2Fbert-base-uncased-finetuned-mol-mlm-0.3%2F7fa4aaadd4e7b42d1ba8258afd38fb53a2564d19%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yanishdd/vit-beans-demo",
+  "fetched_at": "2026-12-19T06:45:06.293847+00:00",
+  "owner": "Yanishdd",
+  "model": "vit-beans-demo",
+  "swarms": [
+    {
+      "id": "40771480-5368-4ebd-a2fd-f9006f635949",
+      "revision": "1c59258f6d1771f23f3f7fa4b2c48815e4ebb360",
+      "magnet": "magnet:?xt=urn:btih:31f045289ad52d0ed82e5a4909756cbb3c1a44db&xt=urn:btmh:12200172da472e00ad972d4c37b33044ef9d9635253c60fde1399e0827fc6ad0f418&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanishdd%2Fvit-beans-demo%2F1c59258f6d1771f23f3f7fa4b2c48815e4ebb360%2F",
+      "infohash": "31f045289ad52d0ed82e5a4909756cbb3c1a44db",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T06:51:52.276Z",
+      "infohashV2": "0172da472e00ad972d4c37b33044ef9d9635253c60fde1399e0827fc6ad0f418",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1c59258f6d1771f23f3f7fa4b2c48815e4ebb360",
+      "infohash": "31f045289ad52d0ed82e5a4909756cbb3c1a44db",
+      "infohash_v2": "0172da472e00ad972d4c37b33044ef9d9635253c60fde1399e0827fc6ad0f418",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T06:51:52.276Z",
+      "magnet": "magnet:?xt=urn:btih:31f045289ad52d0ed82e5a4909756cbb3c1a44db&xt=urn:btmh:12200172da472e00ad972d4c37b33044ef9d9635253c60fde1399e0827fc6ad0f418&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanishdd%2Fvit-beans-demo%2F1c59258f6d1771f23f3f7fa4b2c48815e4ebb360%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:31f045289ad52d0ed82e5a4909756cbb3c1a44db&xt=urn:btmh:12200172da472e00ad972d4c37b33044ef9d9635253c60fde1399e0827fc6ad0f418&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanishdd%2Fvit-beans-demo%2F1c59258f6d1771f23f3f7fa4b2c48815e4ebb360%2F"
+  ],
+  "torrents": []
+}

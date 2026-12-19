@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yhyu13/chimera-inst-chat-13b-gptq-4bit",
+  "fetched_at": "2026-12-19T07:14:06.696280+00:00",
+  "owner": "Yhyu13",
+  "model": "chimera-inst-chat-13b-gptq-4bit",
+  "swarms": [
+    {
+      "id": "073bf760-c3e0-4a47-ab8f-57faed0b9149",
+      "revision": "b4314829342ecf3cc7be7197b57e076c6c487f31",
+      "magnet": "magnet:?xt=urn:btih:a128aca795d6ca5bd79e31f9ffc583a16a8c5a7a&xt=urn:btmh:1220bb92b8d7d9249cfbb9de667382590d4f044af07edca5a68b6df963c5e66abb8c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fchimera-inst-chat-13b-gptq-4bit%2Fb4314829342ecf3cc7be7197b57e076c6c487f31%2F",
+      "infohash": "a128aca795d6ca5bd79e31f9ffc583a16a8c5a7a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T04:44:38.029Z",
+      "infohashV2": "bb92b8d7d9249cfbb9de667382590d4f044af07edca5a68b6df963c5e66abb8c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b4314829342ecf3cc7be7197b57e076c6c487f31",
+      "infohash": "a128aca795d6ca5bd79e31f9ffc583a16a8c5a7a",
+      "infohash_v2": "bb92b8d7d9249cfbb9de667382590d4f044af07edca5a68b6df963c5e66abb8c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T04:44:38.029Z",
+      "magnet": "magnet:?xt=urn:btih:a128aca795d6ca5bd79e31f9ffc583a16a8c5a7a&xt=urn:btmh:1220bb92b8d7d9249cfbb9de667382590d4f044af07edca5a68b6df963c5e66abb8c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fchimera-inst-chat-13b-gptq-4bit%2Fb4314829342ecf3cc7be7197b57e076c6c487f31%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a128aca795d6ca5bd79e31f9ffc583a16a8c5a7a&xt=urn:btmh:1220bb92b8d7d9249cfbb9de667382590d4f044af07edca5a68b6df963c5e66abb8c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fchimera-inst-chat-13b-gptq-4bit%2Fb4314829342ecf3cc7be7197b57e076c6c487f31%2F"
+  ],
+  "torrents": []
+}

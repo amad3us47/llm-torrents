@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/phi-4-deepseek-reasoning",
+  "fetched_at": "2026-12-19T07:27:23.729778+00:00",
+  "owner": "ykarout",
+  "model": "phi-4-deepseek-reasoning",
+  "swarms": [
+    {
+      "id": "9ff17c12-a015-4062-8296-de2e7562d3cf",
+      "revision": "8b8d4e1f565029e8c04cac0267f48ab1f2c94d6b",
+      "magnet": "magnet:?xt=urn:btih:c59f47d0f152adb7d8b106d2baf8eabecd43bcef&xt=urn:btmh:1220af9aa13c901b1ccbddb19042cadcd2c052dff8e1f8e68a980c74c52ba21de61b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi-4-deepseek-reasoning%2F8b8d4e1f565029e8c04cac0267f48ab1f2c94d6b%2F",
+      "infohash": "c59f47d0f152adb7d8b106d2baf8eabecd43bcef",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:18:58.273Z",
+      "infohashV2": "af9aa13c901b1ccbddb19042cadcd2c052dff8e1f8e68a980c74c52ba21de61b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8b8d4e1f565029e8c04cac0267f48ab1f2c94d6b",
+      "infohash": "c59f47d0f152adb7d8b106d2baf8eabecd43bcef",
+      "infohash_v2": "af9aa13c901b1ccbddb19042cadcd2c052dff8e1f8e68a980c74c52ba21de61b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:18:58.273Z",
+      "magnet": "magnet:?xt=urn:btih:c59f47d0f152adb7d8b106d2baf8eabecd43bcef&xt=urn:btmh:1220af9aa13c901b1ccbddb19042cadcd2c052dff8e1f8e68a980c74c52ba21de61b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi-4-deepseek-reasoning%2F8b8d4e1f565029e8c04cac0267f48ab1f2c94d6b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c59f47d0f152adb7d8b106d2baf8eabecd43bcef&xt=urn:btmh:1220af9aa13c901b1ccbddb19042cadcd2c052dff8e1f8e68a980c74c52ba21de61b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi-4-deepseek-reasoning%2F8b8d4e1f565029e8c04cac0267f48ab1f2c94d6b%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yabs/gemma-2-27b-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T06:22:26.048188+00:00",
+  "owner": "yabs",
+  "model": "gemma-2-27b-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "1b32a6fa-7452-4e61-83fa-116d54c966e1",
+      "revision": "7f40079230e6edf9df49ac417edb521340428f75",
+      "magnet": "",
+      "infohash": "bb22e685a0f3e5b7f2dc4e14c5637003de469fc4",
+      "license": "gemma",
+      "reviewedAt": "2026-12-19T01:00:11.266Z",
+      "infohashV2": "c9f058019d61ed3b281818c6d399671ace8b56de00356e29a3a29a3003ca5eae",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7f40079230e6edf9df49ac417edb521340428f75",
+      "infohash": "bb22e685a0f3e5b7f2dc4e14c5637003de469fc4",
+      "infohash_v2": "c9f058019d61ed3b281818c6d399671ace8b56de00356e29a3a29a3003ca5eae",
+      "license": "gemma",
+      "reviewed_at": "2026-12-19T01:00:11.266Z",
+      "magnet": "magnet:?xt=urn:btih:bb22e685a0f3e5b7f2dc4e14c5637003de469fc4&dn=gemma-2-27b-Q4_K_M-GGUF"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bb22e685a0f3e5b7f2dc4e14c5637003de469fc4&dn=gemma-2-27b-Q4_K_M-GGUF"
+  ],
+  "torrents": []
+}

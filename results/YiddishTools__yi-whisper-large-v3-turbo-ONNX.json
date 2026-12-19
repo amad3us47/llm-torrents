@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YiddishTools/yi-whisper-large-v3-turbo-ONNX",
+  "fetched_at": "2026-12-19T07:15:20.217717+00:00",
+  "owner": "YiddishTools",
+  "model": "yi-whisper-large-v3-turbo-ONNX",
+  "swarms": [
+    {
+      "id": "5d54d4bf-8655-4f2d-ba2e-874a21b4358d",
+      "revision": "1301edc0614b218ba4c16010add48210afa918eb",
+      "magnet": "magnet:?xt=urn:btih:513734e6496e17a12e8999f12a25e9e7c7b0836e&xt=urn:btmh:1220649350b352043a7549e3ee669e29088297fe06dec1ec012c7507464408aef420&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiddishTools%2Fyi-whisper-large-v3-turbo-ONNX%2F1301edc0614b218ba4c16010add48210afa918eb%2F",
+      "infohash": "513734e6496e17a12e8999f12a25e9e7c7b0836e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T04:54:21.851Z",
+      "infohashV2": "649350b352043a7549e3ee669e29088297fe06dec1ec012c7507464408aef420",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1301edc0614b218ba4c16010add48210afa918eb",
+      "infohash": "513734e6496e17a12e8999f12a25e9e7c7b0836e",
+      "infohash_v2": "649350b352043a7549e3ee669e29088297fe06dec1ec012c7507464408aef420",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T04:54:21.851Z",
+      "magnet": "magnet:?xt=urn:btih:513734e6496e17a12e8999f12a25e9e7c7b0836e&xt=urn:btmh:1220649350b352043a7549e3ee669e29088297fe06dec1ec012c7507464408aef420&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiddishTools%2Fyi-whisper-large-v3-turbo-ONNX%2F1301edc0614b218ba4c16010add48210afa918eb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:513734e6496e17a12e8999f12a25e9e7c7b0836e&xt=urn:btmh:1220649350b352043a7549e3ee669e29088297fe06dec1ec012c7507464408aef420&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiddishTools%2Fyi-whisper-large-v3-turbo-ONNX%2F1301edc0614b218ba4c16010add48210afa918eb%2F"
+  ],
+  "torrents": []
+}

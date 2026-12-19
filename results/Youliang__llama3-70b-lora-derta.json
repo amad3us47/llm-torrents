@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youliang/llama3-70b-lora-derta",
+  "fetched_at": "2026-12-19T07:49:10.028765+00:00",
+  "owner": "Youliang",
+  "model": "llama3-70b-lora-derta",
+  "swarms": [
+    {
+      "id": "76f8367d-8992-4136-a25a-1c252ec704f1",
+      "revision": "39b370a94f4787b14e5675275a782149bdce9f6e",
+      "magnet": "magnet:?xt=urn:btih:11d572f38f07c02fa1c58c5268ed6c388ba74592&xt=urn:btmh:122094d1586043c2e4bbd1f9e0365d413aba0c87d97bc4df1a53db04c080ca9f6d7c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-70b-lora-derta%2F39b370a94f4787b14e5675275a782149bdce9f6e%2F",
+      "infohash": "11d572f38f07c02fa1c58c5268ed6c388ba74592",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T00:25:53.198Z",
+      "infohashV2": "94d1586043c2e4bbd1f9e0365d413aba0c87d97bc4df1a53db04c080ca9f6d7c",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "39b370a94f4787b14e5675275a782149bdce9f6e",
+      "infohash": "11d572f38f07c02fa1c58c5268ed6c388ba74592",
+      "infohash_v2": "94d1586043c2e4bbd1f9e0365d413aba0c87d97bc4df1a53db04c080ca9f6d7c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T00:25:53.198Z",
+      "magnet": "magnet:?xt=urn:btih:11d572f38f07c02fa1c58c5268ed6c388ba74592&xt=urn:btmh:122094d1586043c2e4bbd1f9e0365d413aba0c87d97bc4df1a53db04c080ca9f6d7c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-70b-lora-derta%2F39b370a94f4787b14e5675275a782149bdce9f6e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:11d572f38f07c02fa1c58c5268ed6c388ba74592&xt=urn:btmh:122094d1586043c2e4bbd1f9e0365d413aba0c87d97bc4df1a53db04c080ca9f6d7c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-70b-lora-derta%2F39b370a94f4787b14e5675275a782149bdce9f6e%2F"
+  ],
+  "torrents": []
+}

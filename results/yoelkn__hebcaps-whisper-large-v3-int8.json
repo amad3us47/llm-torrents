@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoelkn/hebcaps-whisper-large-v3-int8",
+  "fetched_at": "2026-12-19T07:34:59.015601+00:00",
+  "owner": "yoelkn",
+  "model": "hebcaps-whisper-large-v3-int8",
+  "swarms": [
+    {
+      "id": "72b7a822-7602-4310-bd1f-db8b537bb86a",
+      "revision": "b9dda0be9597e374aab347b3fb5af57625d08599",
+      "magnet": "magnet:?xt=urn:btih:9dc2a1a2c7fa565c4fbeda31f475aadec08dee40&xt=urn:btmh:122089aa4bf4d1c1590363887034bb40fd1f5bb18de301efe93b4f454edb86a9fcde&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoelkn%2Fhebcaps-whisper-large-v3-int8%2Fb9dda0be9597e374aab347b3fb5af57625d08599%2F",
+      "infohash": "9dc2a1a2c7fa565c4fbeda31f475aadec08dee40",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T02:07:41.363Z",
+      "infohashV2": "89aa4bf4d1c1590363887034bb40fd1f5bb18de301efe93b4f454edb86a9fcde",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b9dda0be9597e374aab347b3fb5af57625d08599",
+      "infohash": "9dc2a1a2c7fa565c4fbeda31f475aadec08dee40",
+      "infohash_v2": "89aa4bf4d1c1590363887034bb40fd1f5bb18de301efe93b4f454edb86a9fcde",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T02:07:41.363Z",
+      "magnet": "magnet:?xt=urn:btih:9dc2a1a2c7fa565c4fbeda31f475aadec08dee40&xt=urn:btmh:122089aa4bf4d1c1590363887034bb40fd1f5bb18de301efe93b4f454edb86a9fcde&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoelkn%2Fhebcaps-whisper-large-v3-int8%2Fb9dda0be9597e374aab347b3fb5af57625d08599%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9dc2a1a2c7fa565c4fbeda31f475aadec08dee40&xt=urn:btmh:122089aa4bf4d1c1590363887034bb40fd1f5bb18de301efe93b4f454edb86a9fcde&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoelkn%2Fhebcaps-whisper-large-v3-int8%2Fb9dda0be9597e374aab347b3fb5af57625d08599%2F"
+  ],
+  "torrents": []
+}

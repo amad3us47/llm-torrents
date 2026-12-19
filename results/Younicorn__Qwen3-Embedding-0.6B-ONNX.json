@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/Qwen3-Embedding-0.6B-ONNX",
+  "fetched_at": "2026-12-19T07:55:40.279685+00:00",
+  "owner": "Younicorn",
+  "model": "Qwen3-Embedding-0.6B-ONNX",
+  "swarms": [
+    {
+      "id": "5a9df54d-739f-40ab-832e-6e93b4725e69",
+      "revision": "6c15fff57fa097dffed0ca74ae7b3b4d4c0a8f3c",
+      "magnet": "magnet:?xt=urn:btih:b545d55cfd1e07b3e541828b03a7a2ef1a559ac2&xt=urn:btmh:122055b1400bd1524c2c877e41d49556da79c0dc233c7fc3c9c659e76663291f74eb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FQwen3-Embedding-0.6B-ONNX%2F6c15fff57fa097dffed0ca74ae7b3b4d4c0a8f3c%2F",
+      "infohash": "b545d55cfd1e07b3e541828b03a7a2ef1a559ac2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T03:54:31.802Z",
+      "infohashV2": "55b1400bd1524c2c877e41d49556da79c0dc233c7fc3c9c659e76663291f74eb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6c15fff57fa097dffed0ca74ae7b3b4d4c0a8f3c",
+      "infohash": "b545d55cfd1e07b3e541828b03a7a2ef1a559ac2",
+      "infohash_v2": "55b1400bd1524c2c877e41d49556da79c0dc233c7fc3c9c659e76663291f74eb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T03:54:31.802Z",
+      "magnet": "magnet:?xt=urn:btih:b545d55cfd1e07b3e541828b03a7a2ef1a559ac2&xt=urn:btmh:122055b1400bd1524c2c877e41d49556da79c0dc233c7fc3c9c659e76663291f74eb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FQwen3-Embedding-0.6B-ONNX%2F6c15fff57fa097dffed0ca74ae7b3b4d4c0a8f3c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b545d55cfd1e07b3e541828b03a7a2ef1a559ac2&xt=urn:btmh:122055b1400bd1524c2c877e41d49556da79c0dc233c7fc3c9c659e76663291f74eb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FQwen3-Embedding-0.6B-ONNX%2F6c15fff57fa097dffed0ca74ae7b3b4d4c0a8f3c%2F"
+  ],
+  "torrents": []
+}

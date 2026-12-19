@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaql/CustomYOLOModels",
+  "fetched_at": "2026-12-19T08:58:49.995160+00:00",
+  "owner": "zaql",
+  "model": "CustomYOLOModels",
+  "swarms": [
+    {
+      "id": "b13eadeb-85d3-413d-9f50-087a20377108",
+      "revision": "e14b6d4482b01a754a82a89354b16866bf361752",
+      "magnet": "magnet:?xt=urn:btih:9055bda0c19c14484f3616ace910964205b15455&xt=urn:btmh:1220e32539ec6d4089b9c8fac924e54c4b696d19bc5c48950a14486278fd972ae6f3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaql%2FCustomYOLOModels%2Fe14b6d4482b01a754a82a89354b16866bf361752%2F",
+      "infohash": "9055bda0c19c14484f3616ace910964205b15455",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T05:44:05.246Z",
+      "infohashV2": "e32539ec6d4089b9c8fac924e54c4b696d19bc5c48950a14486278fd972ae6f3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e14b6d4482b01a754a82a89354b16866bf361752",
+      "infohash": "9055bda0c19c14484f3616ace910964205b15455",
+      "infohash_v2": "e32539ec6d4089b9c8fac924e54c4b696d19bc5c48950a14486278fd972ae6f3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T05:44:05.246Z",
+      "magnet": "magnet:?xt=urn:btih:9055bda0c19c14484f3616ace910964205b15455&xt=urn:btmh:1220e32539ec6d4089b9c8fac924e54c4b696d19bc5c48950a14486278fd972ae6f3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaql%2FCustomYOLOModels%2Fe14b6d4482b01a754a82a89354b16866bf361752%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9055bda0c19c14484f3616ace910964205b15455&xt=urn:btmh:1220e32539ec6d4089b9c8fac924e54c4b696d19bc5c48950a14486278fd972ae6f3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaql%2FCustomYOLOModels%2Fe14b6d4482b01a754a82a89354b16866bf361752%2F"
+  ],
+  "torrents": []
+}

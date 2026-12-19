@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YEqiaosir/Mistral-dolphin-2.8-grok-instract-2-7B-slerp",
+  "fetched_at": "2026-12-19T07:08:04.915827+00:00",
+  "owner": "YEqiaosir",
+  "model": "Mistral-dolphin-2.8-grok-instract-2-7B-slerp",
+  "swarms": [
+    {
+      "id": "1f39d4ea-2b5f-416c-9d4e-b0c12a4d2fc8",
+      "revision": "435e89e9c0d9c3056d732533709397f57863cdce",
+      "magnet": "magnet:?xt=urn:btih:f35a708dc41f57f04baf8dbdad7b84b51bf66e71&xt=urn:btmh:12204fa50179a8fecce9c80249594a3f5bd79e966edb522a8d2e30b0d218f9f4fc62&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYEqiaosir%2FMistral-dolphin-2.8-grok-instract-2-7B-slerp%2F435e89e9c0d9c3056d732533709397f57863cdce%2F",
+      "infohash": "f35a708dc41f57f04baf8dbdad7b84b51bf66e71",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:30:33.548Z",
+      "infohashV2": "4fa50179a8fecce9c80249594a3f5bd79e966edb522a8d2e30b0d218f9f4fc62",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "435e89e9c0d9c3056d732533709397f57863cdce",
+      "infohash": "f35a708dc41f57f04baf8dbdad7b84b51bf66e71",
+      "infohash_v2": "4fa50179a8fecce9c80249594a3f5bd79e966edb522a8d2e30b0d218f9f4fc62",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:30:33.548Z",
+      "magnet": "magnet:?xt=urn:btih:f35a708dc41f57f04baf8dbdad7b84b51bf66e71&xt=urn:btmh:12204fa50179a8fecce9c80249594a3f5bd79e966edb522a8d2e30b0d218f9f4fc62&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYEqiaosir%2FMistral-dolphin-2.8-grok-instract-2-7B-slerp%2F435e89e9c0d9c3056d732533709397f57863cdce%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f35a708dc41f57f04baf8dbdad7b84b51bf66e71&xt=urn:btmh:12204fa50179a8fecce9c80249594a3f5bd79e966edb522a8d2e30b0d218f9f4fc62&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYEqiaosir%2FMistral-dolphin-2.8-grok-instract-2-7B-slerp%2F435e89e9c0d9c3056d732533709397f57863cdce%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Raon-1-nano-MLX-4bit",
+  "fetched_at": "2026-12-19T06:14:25.898036+00:00",
+  "owner": "Xylolabs",
+  "model": "Raon-1-nano-MLX-4bit",
+  "swarms": [
+    {
+      "id": "d45aa155-b665-4cd3-bdbe-4d2c33550cb8",
+      "revision": "a052e35122ae50aafbf2c095d4b644889fb11532",
+      "magnet": "magnet:?xt=urn:btih:ef083cbc9a6da754d4615c640e979946b1d309be&xt=urn:btmh:122077a1eec3c35a43db5ecae25776808ae83aae2c94938af1e0ead76480115e84a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-nano-MLX-4bit%2Fa052e35122ae50aafbf2c095d4b644889fb11532%2F",
+      "infohash": "ef083cbc9a6da754d4615c640e979946b1d309be",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T01:30:25.285Z",
+      "infohashV2": "77a1eec3c35a43db5ecae25776808ae83aae2c94938af1e0ead76480115e84a8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a052e35122ae50aafbf2c095d4b644889fb11532",
+      "infohash": "ef083cbc9a6da754d4615c640e979946b1d309be",
+      "infohash_v2": "77a1eec3c35a43db5ecae25776808ae83aae2c94938af1e0ead76480115e84a8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T01:30:25.285Z",
+      "magnet": "magnet:?xt=urn:btih:ef083cbc9a6da754d4615c640e979946b1d309be&xt=urn:btmh:122077a1eec3c35a43db5ecae25776808ae83aae2c94938af1e0ead76480115e84a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-nano-MLX-4bit%2Fa052e35122ae50aafbf2c095d4b644889fb11532%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ef083cbc9a6da754d4615c640e979946b1d309be&xt=urn:btmh:122077a1eec3c35a43db5ecae25776808ae83aae2c94938af1e0ead76480115e84a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-nano-MLX-4bit%2Fa052e35122ae50aafbf2c095d4b644889fb11532%2F"
+  ],
+  "torrents": []
+}

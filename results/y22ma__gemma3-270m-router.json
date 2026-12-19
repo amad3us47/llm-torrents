@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y22ma/gemma3-270m-router",
+  "fetched_at": "2026-12-19T06:21:38.632240+00:00",
+  "owner": "y22ma",
+  "model": "gemma3-270m-router",
+  "swarms": [
+    {
+      "id": "aaf3cdf6-69f4-43e9-83e0-9c16fc3bca45",
+      "revision": "348370f2e8c81c58f8617a11d4cd62a294492a4f",
+      "magnet": "magnet:?xt=urn:btih:524d3e3f21a9843b6291db1830af6c6d7dede620&xt=urn:btmh:12201afb2391a3d75805869c82f3d84a9df982c5af83d88ac0065abd1f3da4c4004e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fgemma3-270m-router%2F348370f2e8c81c58f8617a11d4cd62a294492a4f%2F",
+      "infohash": "524d3e3f21a9843b6291db1830af6c6d7dede620",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:45:28.517Z",
+      "infohashV2": "1afb2391a3d75805869c82f3d84a9df982c5af83d88ac0065abd1f3da4c4004e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "348370f2e8c81c58f8617a11d4cd62a294492a4f",
+      "infohash": "524d3e3f21a9843b6291db1830af6c6d7dede620",
+      "infohash_v2": "1afb2391a3d75805869c82f3d84a9df982c5af83d88ac0065abd1f3da4c4004e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:45:28.517Z",
+      "magnet": "magnet:?xt=urn:btih:524d3e3f21a9843b6291db1830af6c6d7dede620&xt=urn:btmh:12201afb2391a3d75805869c82f3d84a9df982c5af83d88ac0065abd1f3da4c4004e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fgemma3-270m-router%2F348370f2e8c81c58f8617a11d4cd62a294492a4f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:524d3e3f21a9843b6291db1830af6c6d7dede620&xt=urn:btmh:12201afb2391a3d75805869c82f3d84a9df982c5af83d88ac0065abd1f3da4c4004e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fgemma3-270m-router%2F348370f2e8c81c58f8617a11d4cd62a294492a4f%2F"
+  ],
+  "torrents": []
+}

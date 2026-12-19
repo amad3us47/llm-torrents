@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuhuili/EAGLE3-DeepSeek-R1-Distill-LLaMA-8B",
+  "fetched_at": "2026-12-19T08:28:40.045854+00:00",
+  "owner": "yuhuili",
+  "model": "EAGLE3-DeepSeek-R1-Distill-LLaMA-8B",
+  "swarms": [
+    {
+      "id": "49975194-a26b-4ba6-b2bf-aee7878fa1ca",
+      "revision": "62c24adb7fc53013f6443327e9021188f2adea58",
+      "magnet": "magnet:?xt=urn:btih:011abc88a046d61697977522adce6289f2b2cbf5&xt=urn:btmh:122030038f510d7bb05a561ea9a8d7eae30d8b0bebe84f564286532da706b0a1e5c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE3-DeepSeek-R1-Distill-LLaMA-8B%2F62c24adb7fc53013f6443327e9021188f2adea58%2F",
+      "infohash": "011abc88a046d61697977522adce6289f2b2cbf5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T05:26:10.387Z",
+      "infohashV2": "30038f510d7bb05a561ea9a8d7eae30d8b0bebe84f564286532da706b0a1e5c9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "62c24adb7fc53013f6443327e9021188f2adea58",
+      "infohash": "011abc88a046d61697977522adce6289f2b2cbf5",
+      "infohash_v2": "30038f510d7bb05a561ea9a8d7eae30d8b0bebe84f564286532da706b0a1e5c9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T05:26:10.387Z",
+      "magnet": "magnet:?xt=urn:btih:011abc88a046d61697977522adce6289f2b2cbf5&xt=urn:btmh:122030038f510d7bb05a561ea9a8d7eae30d8b0bebe84f564286532da706b0a1e5c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE3-DeepSeek-R1-Distill-LLaMA-8B%2F62c24adb7fc53013f6443327e9021188f2adea58%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:011abc88a046d61697977522adce6289f2b2cbf5&xt=urn:btmh:122030038f510d7bb05a561ea9a8d7eae30d8b0bebe84f564286532da706b0a1e5c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE3-DeepSeek-R1-Distill-LLaMA-8B%2F62c24adb7fc53013f6443327e9021188f2adea58%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-designer-235b-a22b-instruct",
+  "fetched_at": "2026-12-19T09:15:19.982346+00:00",
+  "owner": "zenlm",
+  "model": "zen-designer-235b-a22b-instruct",
+  "swarms": [
+    {
+      "id": "4bd14826-1dae-4e0e-a535-bf88bf62d70e",
+      "revision": "e347d889bc666622b35d8a0368c342f70d6daf8f",
+      "magnet": "magnet:?xt=urn:btih:df1371855ba4be852371432791debb30aec37c43&xt=urn:btmh:1220c38618eeb6c102a5f60788a20da8810bbd78c723b70210de0a13b8d06d723e69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-designer-235b-a22b-instruct%2Fe347d889bc666622b35d8a0368c342f70d6daf8f%2F",
+      "infohash": "df1371855ba4be852371432791debb30aec37c43",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:20:12.479Z",
+      "infohashV2": "c38618eeb6c102a5f60788a20da8810bbd78c723b70210de0a13b8d06d723e69",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e347d889bc666622b35d8a0368c342f70d6daf8f",
+      "infohash": "df1371855ba4be852371432791debb30aec37c43",
+      "infohash_v2": "c38618eeb6c102a5f60788a20da8810bbd78c723b70210de0a13b8d06d723e69",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:20:12.479Z",
+      "magnet": "magnet:?xt=urn:btih:df1371855ba4be852371432791debb30aec37c43&xt=urn:btmh:1220c38618eeb6c102a5f60788a20da8810bbd78c723b70210de0a13b8d06d723e69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-designer-235b-a22b-instruct%2Fe347d889bc666622b35d8a0368c342f70d6daf8f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:df1371855ba4be852371432791debb30aec37c43&xt=urn:btmh:1220c38618eeb6c102a5f60788a20da8810bbd78c723b70210de0a13b8d06d723e69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-designer-235b-a22b-instruct%2Fe347d889bc666622b35d8a0368c342f70d6daf8f%2F"
+  ],
+  "torrents": []
+}

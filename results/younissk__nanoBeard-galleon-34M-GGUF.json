@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/younissk/nanoBeard-galleon-34M-GGUF",
+  "fetched_at": "2026-12-19T07:58:19.378071+00:00",
+  "owner": "younissk",
+  "model": "nanoBeard-galleon-34M-GGUF",
+  "swarms": [
+    {
+      "id": "fcc974e2-779d-4d3f-bdee-b3c155b25c2f",
+      "revision": "5d6df26c79e8bad402d2754f348dbaee37e7851c",
+      "magnet": "magnet:?xt=urn:btih:0fae9d9538bbed1000cc0d077f3d02d12ac961ee&xt=urn:btmh:1220f995df0040d0d303e3b5613c64db00c83f421df2eb7dc402ec855de7f5e48495&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounissk%2FnanoBeard-galleon-34M-GGUF%2F5d6df26c79e8bad402d2754f348dbaee37e7851c%2F",
+      "infohash": "0fae9d9538bbed1000cc0d077f3d02d12ac961ee",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:10:25.813Z",
+      "infohashV2": "f995df0040d0d303e3b5613c64db00c83f421df2eb7dc402ec855de7f5e48495",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5d6df26c79e8bad402d2754f348dbaee37e7851c",
+      "infohash": "0fae9d9538bbed1000cc0d077f3d02d12ac961ee",
+      "infohash_v2": "f995df0040d0d303e3b5613c64db00c83f421df2eb7dc402ec855de7f5e48495",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:10:25.813Z",
+      "magnet": "magnet:?xt=urn:btih:0fae9d9538bbed1000cc0d077f3d02d12ac961ee&xt=urn:btmh:1220f995df0040d0d303e3b5613c64db00c83f421df2eb7dc402ec855de7f5e48495&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounissk%2FnanoBeard-galleon-34M-GGUF%2F5d6df26c79e8bad402d2754f348dbaee37e7851c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0fae9d9538bbed1000cc0d077f3d02d12ac961ee&xt=urn:btmh:1220f995df0040d0d303e3b5613c64db00c83f421df2eb7dc402ec855de7f5e48495&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounissk%2FnanoBeard-galleon-34M-GGUF%2F5d6df26c79e8bad402d2754f348dbaee37e7851c%2F"
+  ],
+  "torrents": []
+}

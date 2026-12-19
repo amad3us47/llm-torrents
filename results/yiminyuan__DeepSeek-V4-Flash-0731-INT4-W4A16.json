@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yiminyuan/DeepSeek-V4-Flash-0731-INT4-W4A16",
+  "fetched_at": "2026-12-19T07:18:00.598711+00:00",
+  "owner": "yiminyuan",
+  "model": "DeepSeek-V4-Flash-0731-INT4-W4A16",
+  "swarms": [
+    {
+      "id": "e56cac9f-5095-42ab-80f9-a9585ab24355",
+      "revision": "64700592cadaf205fe0c13202061ff4b45afbfd0",
+      "magnet": "magnet:?xt=urn:btih:eeb2e468c89da611b3354cdb48c087adabbebb16&xt=urn:btmh:1220e0db944f40488761c5689aaa86ec3104340b66af5f62d0d01782d1276284ca1c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiminyuan%2FDeepSeek-V4-Flash-0731-INT4-W4A16%2F64700592cadaf205fe0c13202061ff4b45afbfd0%2F",
+      "infohash": "eeb2e468c89da611b3354cdb48c087adabbebb16",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T13:10:22.333Z",
+      "infohashV2": "e0db944f40488761c5689aaa86ec3104340b66af5f62d0d01782d1276284ca1c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "64700592cadaf205fe0c13202061ff4b45afbfd0",
+      "infohash": "eeb2e468c89da611b3354cdb48c087adabbebb16",
+      "infohash_v2": "e0db944f40488761c5689aaa86ec3104340b66af5f62d0d01782d1276284ca1c",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T13:10:22.333Z",
+      "magnet": "magnet:?xt=urn:btih:eeb2e468c89da611b3354cdb48c087adabbebb16&xt=urn:btmh:1220e0db944f40488761c5689aaa86ec3104340b66af5f62d0d01782d1276284ca1c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiminyuan%2FDeepSeek-V4-Flash-0731-INT4-W4A16%2F64700592cadaf205fe0c13202061ff4b45afbfd0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eeb2e468c89da611b3354cdb48c087adabbebb16&xt=urn:btmh:1220e0db944f40488761c5689aaa86ec3104340b66af5f62d0d01782d1276284ca1c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiminyuan%2FDeepSeek-V4-Flash-0731-INT4-W4A16%2F64700592cadaf205fe0c13202061ff4b45afbfd0%2F"
+  ],
+  "torrents": []
+}

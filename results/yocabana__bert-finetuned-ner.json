@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yocabana/bert-finetuned-ner",
+  "fetched_at": "2026-12-19T07:34:39.925266+00:00",
+  "owner": "yocabana",
+  "model": "bert-finetuned-ner",
+  "swarms": [
+    {
+      "id": "a12298a0-e0e8-4998-8da0-61442611c5e4",
+      "revision": "436a184cb78aad57a622ef723790bbe1a3846891",
+      "magnet": "magnet:?xt=urn:btih:3e931dea95b4168643f44888bbfef06c9cd9332d&xt=urn:btmh:1220df6a682067a746097c600501ed8bdfc825fd9fad0863e647a1ed81d3a400ffdb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyocabana%2Fbert-finetuned-ner%2F436a184cb78aad57a622ef723790bbe1a3846891%2F",
+      "infohash": "3e931dea95b4168643f44888bbfef06c9cd9332d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T15:58:09.760Z",
+      "infohashV2": "df6a682067a746097c600501ed8bdfc825fd9fad0863e647a1ed81d3a400ffdb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "436a184cb78aad57a622ef723790bbe1a3846891",
+      "infohash": "3e931dea95b4168643f44888bbfef06c9cd9332d",
+      "infohash_v2": "df6a682067a746097c600501ed8bdfc825fd9fad0863e647a1ed81d3a400ffdb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T15:58:09.760Z",
+      "magnet": "magnet:?xt=urn:btih:3e931dea95b4168643f44888bbfef06c9cd9332d&xt=urn:btmh:1220df6a682067a746097c600501ed8bdfc825fd9fad0863e647a1ed81d3a400ffdb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyocabana%2Fbert-finetuned-ner%2F436a184cb78aad57a622ef723790bbe1a3846891%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3e931dea95b4168643f44888bbfef06c9cd9332d&xt=urn:btmh:1220df6a682067a746097c600501ed8bdfc825fd9fad0863e647a1ed81d3a400ffdb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyocabana%2Fbert-finetuned-ner%2F436a184cb78aad57a622ef723790bbe1a3846891%2F"
+  ],
+  "torrents": []
+}

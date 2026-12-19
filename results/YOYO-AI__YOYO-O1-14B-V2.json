@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/YOYO-O1-14B-V2",
+  "fetched_at": "2026-12-19T08:06:33.996962+00:00",
+  "owner": "YOYO-AI",
+  "model": "YOYO-O1-14B-V2",
+  "swarms": [
+    {
+      "id": "e45883c3-007e-4878-a87e-5f8b880d3d3f",
+      "revision": "df8ba1a416e425678240d200c15df1ec493d40c0",
+      "magnet": "magnet:?xt=urn:btih:7689b26f59eed26bf6d456c043695c2611157134&xt=urn:btmh:122052a468f567cbf2aa2abd907670f7d186067f2c90d7dbf0163167794394c1505b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FYOYO-O1-14B-V2%2Fdf8ba1a416e425678240d200c15df1ec493d40c0%2F",
+      "infohash": "7689b26f59eed26bf6d456c043695c2611157134",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:46:35.487Z",
+      "infohashV2": "52a468f567cbf2aa2abd907670f7d186067f2c90d7dbf0163167794394c1505b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "df8ba1a416e425678240d200c15df1ec493d40c0",
+      "infohash": "7689b26f59eed26bf6d456c043695c2611157134",
+      "infohash_v2": "52a468f567cbf2aa2abd907670f7d186067f2c90d7dbf0163167794394c1505b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:46:35.487Z",
+      "magnet": "magnet:?xt=urn:btih:7689b26f59eed26bf6d456c043695c2611157134&xt=urn:btmh:122052a468f567cbf2aa2abd907670f7d186067f2c90d7dbf0163167794394c1505b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FYOYO-O1-14B-V2%2Fdf8ba1a416e425678240d200c15df1ec493d40c0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7689b26f59eed26bf6d456c043695c2611157134&xt=urn:btmh:122052a468f567cbf2aa2abd907670f7d186067f2c90d7dbf0163167794394c1505b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FYOYO-O1-14B-V2%2Fdf8ba1a416e425678240d200c15df1ec493d40c0%2F"
+  ],
+  "torrents": []
+}

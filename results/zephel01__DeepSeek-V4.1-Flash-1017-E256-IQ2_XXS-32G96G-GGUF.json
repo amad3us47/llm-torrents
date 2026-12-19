@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zephel01/DeepSeek-V4.1-Flash-1017-E256-IQ2_XXS-32G96G-GGUF",
+  "fetched_at": "2026-12-19T09:18:38.953841+00:00",
+  "owner": "zephel01",
+  "model": "DeepSeek-V4.1-Flash-1017-E256-IQ2_XXS-32G96G-GGUF",
+  "swarms": [
+    {
+      "id": "46658fb0-89a5-4088-bf8b-0c35b16f475f",
+      "revision": "b6084a369b067705152c0fc07c3eb67b43f3fb98",
+      "magnet": "magnet:?xt=urn:btih:564f0193eb0c930fb5eb641da52b43d9ccc31170&xt=urn:btmh:122040af10a5636f817073818ce1e914910a11efe2614a34b7801b79573a501f9b21&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FDeepSeek-V4.1-Flash-1017-E256-IQ2_XXS-32G96G-GGUF%2Fb6084a369b067705152c0fc07c3eb67b43f3fb98%2F",
+      "infohash": "564f0193eb0c930fb5eb641da52b43d9ccc31170",
+      "license": "mit",
+      "reviewedAt": "2026-11-19T06:42:41.524Z",
+      "infohashV2": "40af10a5636f817073818ce1e914910a11efe2614a34b7801b79573a501f9b21",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b6084a369b067705152c0fc07c3eb67b43f3fb98",
+      "infohash": "564f0193eb0c930fb5eb641da52b43d9ccc31170",
+      "infohash_v2": "40af10a5636f817073818ce1e914910a11efe2614a34b7801b79573a501f9b21",
+      "license": "mit",
+      "reviewed_at": "2026-11-19T06:42:41.524Z",
+      "magnet": "magnet:?xt=urn:btih:564f0193eb0c930fb5eb641da52b43d9ccc31170&xt=urn:btmh:122040af10a5636f817073818ce1e914910a11efe2614a34b7801b79573a501f9b21&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FDeepSeek-V4.1-Flash-1017-E256-IQ2_XXS-32G96G-GGUF%2Fb6084a369b067705152c0fc07c3eb67b43f3fb98%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:564f0193eb0c930fb5eb641da52b43d9ccc31170&xt=urn:btmh:122040af10a5636f817073818ce1e914910a11efe2614a34b7801b79573a501f9b21&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FDeepSeek-V4.1-Flash-1017-E256-IQ2_XXS-32G96G-GGUF%2Fb6084a369b067705152c0fc07c3eb67b43f3fb98%2F"
+  ],
+  "torrents": []
+}

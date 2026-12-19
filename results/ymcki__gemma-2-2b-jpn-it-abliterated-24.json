@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymcki/gemma-2-2b-jpn-it-abliterated-24",
+  "fetched_at": "2026-12-19T07:30:20.495252+00:00",
+  "owner": "ymcki",
+  "model": "gemma-2-2b-jpn-it-abliterated-24",
+  "swarms": [
+    {
+      "id": "ef275700-8756-4653-8528-49a80a1cb605",
+      "revision": "710ef35c4e7949f583988a0164daf8d5a5ab4b45",
+      "magnet": "",
+      "infohash": "988ce01ae32e30e87b846096a64cadd9f1ac143c",
+      "license": "gemma",
+      "reviewedAt": "2026-12-19T04:11:55.462Z",
+      "infohashV2": "15b57b3b6895fa552c6195f7075f389b0774bd541359d8c1d06ee039ab1916f9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "710ef35c4e7949f583988a0164daf8d5a5ab4b45",
+      "infohash": "988ce01ae32e30e87b846096a64cadd9f1ac143c",
+      "infohash_v2": "15b57b3b6895fa552c6195f7075f389b0774bd541359d8c1d06ee039ab1916f9",
+      "license": "gemma",
+      "reviewed_at": "2026-12-19T04:11:55.462Z",
+      "magnet": "magnet:?xt=urn:btih:988ce01ae32e30e87b846096a64cadd9f1ac143c&dn=gemma-2-2b-jpn-it-abliterated-24"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:988ce01ae32e30e87b846096a64cadd9f1ac143c&dn=gemma-2-2b-jpn-it-abliterated-24"
+  ],
+  "torrents": []
+}

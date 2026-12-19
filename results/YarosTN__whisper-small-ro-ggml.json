@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YarosTN/whisper-small-ro-ggml",
+  "fetched_at": "2026-12-19T06:49:50.469916+00:00",
+  "owner": "YarosTN",
+  "model": "whisper-small-ro-ggml",
+  "swarms": [
+    {
+      "id": "e1adc478-4ae3-4b02-ac45-d3c7e49227c2",
+      "revision": "3d6b491946ccd96457d0e4a3c50a58af79bceb4f",
+      "magnet": "magnet:?xt=urn:btih:df6e54f3494e9d7cb0859cc6d4d331e7d881d481&xt=urn:btmh:122034cd238e8ecf1ff7f1e12563ce48ab217e1dc6401b4ae94a1fc28da92559d10d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYarosTN%2Fwhisper-small-ro-ggml%2F3d6b491946ccd96457d0e4a3c50a58af79bceb4f%2F",
+      "infohash": "df6e54f3494e9d7cb0859cc6d4d331e7d881d481",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T23:30:01.003Z",
+      "infohashV2": "34cd238e8ecf1ff7f1e12563ce48ab217e1dc6401b4ae94a1fc28da92559d10d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3d6b491946ccd96457d0e4a3c50a58af79bceb4f",
+      "infohash": "df6e54f3494e9d7cb0859cc6d4d331e7d881d481",
+      "infohash_v2": "34cd238e8ecf1ff7f1e12563ce48ab217e1dc6401b4ae94a1fc28da92559d10d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T23:30:01.003Z",
+      "magnet": "magnet:?xt=urn:btih:df6e54f3494e9d7cb0859cc6d4d331e7d881d481&xt=urn:btmh:122034cd238e8ecf1ff7f1e12563ce48ab217e1dc6401b4ae94a1fc28da92559d10d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYarosTN%2Fwhisper-small-ro-ggml%2F3d6b491946ccd96457d0e4a3c50a58af79bceb4f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:df6e54f3494e9d7cb0859cc6d4d331e7d881d481&xt=urn:btmh:122034cd238e8ecf1ff7f1e12563ce48ab217e1dc6401b4ae94a1fc28da92559d10d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYarosTN%2Fwhisper-small-ro-ggml%2F3d6b491946ccd96457d0e4a3c50a58af79bceb4f%2F"
+  ],
+  "torrents": []
+}

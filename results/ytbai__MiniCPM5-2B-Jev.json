@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytbai/MiniCPM5-2B-Jev",
+  "fetched_at": "2026-12-19T08:18:00.668551+00:00",
+  "owner": "ytbai",
+  "model": "MiniCPM5-2B-Jev",
+  "swarms": [
+    {
+      "id": "c57690b3-0254-4895-931c-1aacc7d6ac5a",
+      "revision": "27afc6f17ceb7eb95b6442047ec54e43fbed5ed1",
+      "magnet": "magnet:?xt=urn:btih:497aee2ed6f887aa3920e7232ab5a0a7e1aa3171&xt=urn:btmh:1220ccd7b051739313d3bdaa120d9dcac5f8e065b11e3a9f5b2e9c960db57725410d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytbai%2FMiniCPM5-2B-Jev%2F27afc6f17ceb7eb95b6442047ec54e43fbed5ed1%2F",
+      "infohash": "497aee2ed6f887aa3920e7232ab5a0a7e1aa3171",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T20:05:50.866Z",
+      "infohashV2": "ccd7b051739313d3bdaa120d9dcac5f8e065b11e3a9f5b2e9c960db57725410d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "27afc6f17ceb7eb95b6442047ec54e43fbed5ed1",
+      "infohash": "497aee2ed6f887aa3920e7232ab5a0a7e1aa3171",
+      "infohash_v2": "ccd7b051739313d3bdaa120d9dcac5f8e065b11e3a9f5b2e9c960db57725410d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T20:05:50.866Z",
+      "magnet": "magnet:?xt=urn:btih:497aee2ed6f887aa3920e7232ab5a0a7e1aa3171&xt=urn:btmh:1220ccd7b051739313d3bdaa120d9dcac5f8e065b11e3a9f5b2e9c960db57725410d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytbai%2FMiniCPM5-2B-Jev%2F27afc6f17ceb7eb95b6442047ec54e43fbed5ed1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:497aee2ed6f887aa3920e7232ab5a0a7e1aa3171&xt=urn:btmh:1220ccd7b051739313d3bdaa120d9dcac5f8e065b11e3a9f5b2e9c960db57725410d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytbai%2FMiniCPM5-2B-Jev%2F27afc6f17ceb7eb95b6442047ec54e43fbed5ed1%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Ornith-1.5-9B-NVFP4",
+  "fetched_at": "2026-12-19T06:04:57.202465+00:00",
+  "owner": "Xylolabs",
+  "model": "Ornith-1.5-9B-NVFP4",
+  "swarms": [
+    {
+      "id": "0841a810-b30b-4f6f-99ee-e459eebe3946",
+      "revision": "ad66eb259c7330702a568286e986dbfce8a50a69",
+      "magnet": "magnet:?xt=urn:btih:4e7c03efc751bf7d8bce4faa60de680835092c3a&xt=urn:btmh:1220a9b607d944750209a9b179e78714c3acf1d90a3a1e4e41c1f181bc8b33da32f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-9B-NVFP4%2Fad66eb259c7330702a568286e986dbfce8a50a69%2F",
+      "infohash": "4e7c03efc751bf7d8bce4faa60de680835092c3a",
+      "license": "mit",
+      "reviewedAt": "2026-12-11T20:54:27.753Z",
+      "infohashV2": "a9b607d944750209a9b179e78714c3acf1d90a3a1e4e41c1f181bc8b33da32f8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ad66eb259c7330702a568286e986dbfce8a50a69",
+      "infohash": "4e7c03efc751bf7d8bce4faa60de680835092c3a",
+      "infohash_v2": "a9b607d944750209a9b179e78714c3acf1d90a3a1e4e41c1f181bc8b33da32f8",
+      "license": "mit",
+      "reviewed_at": "2026-12-11T20:54:27.753Z",
+      "magnet": "magnet:?xt=urn:btih:4e7c03efc751bf7d8bce4faa60de680835092c3a&xt=urn:btmh:1220a9b607d944750209a9b179e78714c3acf1d90a3a1e4e41c1f181bc8b33da32f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-9B-NVFP4%2Fad66eb259c7330702a568286e986dbfce8a50a69%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4e7c03efc751bf7d8bce4faa60de680835092c3a&xt=urn:btmh:1220a9b607d944750209a9b179e78714c3acf1d90a3a1e4e41c1f181bc8b33da32f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-9B-NVFP4%2Fad66eb259c7330702a568286e986dbfce8a50a69%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenmagnets/Imajev-4B-FP8-SM120",
+  "fetched_at": "2026-12-19T09:15:52.797722+00:00",
+  "owner": "zenmagnets",
+  "model": "Imajev-4B-FP8-SM120",
+  "swarms": [
+    {
+      "id": "9c28f191-c791-4ee9-88a2-aaccfd40d151",
+      "revision": "82fbb46e4c596762126c5011e1c3ef59baa3a790",
+      "magnet": "magnet:?xt=urn:btih:a3153bf5e5482c831907b25f8683dd8da1d42e87&xt=urn:btmh:1220bf3f8a8c48da45d1b0ba4aec9b6a06ba80b29f7a8f869ccadc4a948aea296566&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenmagnets%2FImajev-4B-FP8-SM120%2F82fbb46e4c596762126c5011e1c3ef59baa3a790%2F",
+      "infohash": "a3153bf5e5482c831907b25f8683dd8da1d42e87",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T17:31:05.137Z",
+      "infohashV2": "bf3f8a8c48da45d1b0ba4aec9b6a06ba80b29f7a8f869ccadc4a948aea296566",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "82fbb46e4c596762126c5011e1c3ef59baa3a790",
+      "infohash": "a3153bf5e5482c831907b25f8683dd8da1d42e87",
+      "infohash_v2": "bf3f8a8c48da45d1b0ba4aec9b6a06ba80b29f7a8f869ccadc4a948aea296566",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T17:31:05.137Z",
+      "magnet": "magnet:?xt=urn:btih:a3153bf5e5482c831907b25f8683dd8da1d42e87&xt=urn:btmh:1220bf3f8a8c48da45d1b0ba4aec9b6a06ba80b29f7a8f869ccadc4a948aea296566&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenmagnets%2FImajev-4B-FP8-SM120%2F82fbb46e4c596762126c5011e1c3ef59baa3a790%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a3153bf5e5482c831907b25f8683dd8da1d42e87&xt=urn:btmh:1220bf3f8a8c48da45d1b0ba4aec9b6a06ba80b29f7a8f869ccadc4a948aea296566&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenmagnets%2FImajev-4B-FP8-SM120%2F82fbb46e4c596762126c5011e1c3ef59baa3a790%2F"
+  ],
+  "torrents": []
+}

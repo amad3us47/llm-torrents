@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuchenlin/Rex-v0.1-0.5B",
+  "fetched_at": "2026-12-19T08:24:16.552975+00:00",
+  "owner": "yuchenlin",
+  "model": "Rex-v0.1-0.5B",
+  "swarms": [
+    {
+      "id": "b7ee1a91-4289-4846-8ef9-2df7f834e077",
+      "revision": "710ecc89c51cfecead57f54a2abe476a5440fc97",
+      "magnet": "magnet:?xt=urn:btih:54dbeb94f61f4cd7a35d67e70cd9402f2b06bc01&xt=urn:btmh:12201e12f9a3a0e608c02bf9e8c39c4bcb83ff0e58fc320c4a80476b3eadad2ba067&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchenlin%2FRex-v0.1-0.5B%2F710ecc89c51cfecead57f54a2abe476a5440fc97%2F",
+      "infohash": "54dbeb94f61f4cd7a35d67e70cd9402f2b06bc01",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:20:09.013Z",
+      "infohashV2": "1e12f9a3a0e608c02bf9e8c39c4bcb83ff0e58fc320c4a80476b3eadad2ba067",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "710ecc89c51cfecead57f54a2abe476a5440fc97",
+      "infohash": "54dbeb94f61f4cd7a35d67e70cd9402f2b06bc01",
+      "infohash_v2": "1e12f9a3a0e608c02bf9e8c39c4bcb83ff0e58fc320c4a80476b3eadad2ba067",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:20:09.013Z",
+      "magnet": "magnet:?xt=urn:btih:54dbeb94f61f4cd7a35d67e70cd9402f2b06bc01&xt=urn:btmh:12201e12f9a3a0e608c02bf9e8c39c4bcb83ff0e58fc320c4a80476b3eadad2ba067&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchenlin%2FRex-v0.1-0.5B%2F710ecc89c51cfecead57f54a2abe476a5440fc97%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:54dbeb94f61f4cd7a35d67e70cd9402f2b06bc01&xt=urn:btmh:12201e12f9a3a0e608c02bf9e8c39c4bcb83ff0e58fc320c4a80476b3eadad2ba067&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchenlin%2FRex-v0.1-0.5B%2F710ecc89c51cfecead57f54a2abe476a5440fc97%2F"
+  ],
+  "torrents": []
+}

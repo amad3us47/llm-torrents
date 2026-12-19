@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yennhi0907/citation_discovery_scidoca_2025_gemma4_e4b_lora_47k_seed42",
+  "fetched_at": "2026-12-19T07:05:49.950164+00:00",
+  "owner": "yennhi0907",
+  "model": "citation_discovery_scidoca_2025_gemma4_e4b_lora_47k_seed42",
+  "swarms": [
+    {
+      "id": "53586485-6336-417e-95fd-7c5ff1569dae",
+      "revision": "84f94f7a0bb442472d096c51fe2668b182a57f81",
+      "magnet": "",
+      "infohash": "1a494ed2100411d42b001a731e1b170b9722bad7",
+      "license": "gemma",
+      "reviewedAt": "2026-11-17T15:59:34.423Z",
+      "infohashV2": "c36922b7893950eec4b07cc26de6070ae6a1a5b098475e5f1873c36601699d5f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "84f94f7a0bb442472d096c51fe2668b182a57f81",
+      "infohash": "1a494ed2100411d42b001a731e1b170b9722bad7",
+      "infohash_v2": "c36922b7893950eec4b07cc26de6070ae6a1a5b098475e5f1873c36601699d5f",
+      "license": "gemma",
+      "reviewed_at": "2026-11-17T15:59:34.423Z",
+      "magnet": "magnet:?xt=urn:btih:1a494ed2100411d42b001a731e1b170b9722bad7&dn=citation_discovery_scidoca_2025_gemma4_e4b_lora_47k_seed42"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1a494ed2100411d42b001a731e1b170b9722bad7&dn=citation_discovery_scidoca_2025_gemma4_e4b_lora_47k_seed42"
+  ],
+  "torrents": []
+}

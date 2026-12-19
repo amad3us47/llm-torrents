@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/llama3-deepseek-gguf",
+  "fetched_at": "2026-12-19T07:26:35.891635+00:00",
+  "owner": "ykarout",
+  "model": "llama3-deepseek-gguf",
+  "swarms": [
+    {
+      "id": "89897e0d-8ed0-4c0b-af44-a862ee5390ec",
+      "revision": "7fff8925a209858e8a86abe56e37b8beee3c244d",
+      "magnet": "magnet:?xt=urn:btih:a5cc2410e40817d0041160bc3f74e1b3acfe3e39&xt=urn:btmh:122097c648b88617b4b725784c74226a81fc39fec58c6f3a88a4dfe0bfae49591a77&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fllama3-deepseek-gguf%2F7fff8925a209858e8a86abe56e37b8beee3c244d%2F",
+      "infohash": "a5cc2410e40817d0041160bc3f74e1b3acfe3e39",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:03:47.513Z",
+      "infohashV2": "97c648b88617b4b725784c74226a81fc39fec58c6f3a88a4dfe0bfae49591a77",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7fff8925a209858e8a86abe56e37b8beee3c244d",
+      "infohash": "a5cc2410e40817d0041160bc3f74e1b3acfe3e39",
+      "infohash_v2": "97c648b88617b4b725784c74226a81fc39fec58c6f3a88a4dfe0bfae49591a77",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:03:47.513Z",
+      "magnet": "magnet:?xt=urn:btih:a5cc2410e40817d0041160bc3f74e1b3acfe3e39&xt=urn:btmh:122097c648b88617b4b725784c74226a81fc39fec58c6f3a88a4dfe0bfae49591a77&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fllama3-deepseek-gguf%2F7fff8925a209858e8a86abe56e37b8beee3c244d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a5cc2410e40817d0041160bc3f74e1b3acfe3e39&xt=urn:btmh:122097c648b88617b4b725784c74226a81fc39fec58c6f3a88a4dfe0bfae49591a77&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fllama3-deepseek-gguf%2F7fff8925a209858e8a86abe56e37b8beee3c244d%2F"
+  ],
+  "torrents": []
+}

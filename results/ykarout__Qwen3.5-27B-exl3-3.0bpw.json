@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/Qwen3.5-27B-exl3-3.0bpw",
+  "fetched_at": "2026-12-19T07:28:05.025656+00:00",
+  "owner": "ykarout",
+  "model": "Qwen3.5-27B-exl3-3.0bpw",
+  "swarms": [
+    {
+      "id": "9a06418c-7add-41ac-9a59-9209f38a63f4",
+      "revision": "1dfea5261bbe3c3f14c8db30e3ad9bf32207f59c",
+      "magnet": "magnet:?xt=urn:btih:d2d56f7be44b34459be1333926e08bb1ce4500cb&xt=urn:btmh:12203497c19bfc360c9c4a482828b6ebe605841708c65480b8329b6970ce6c3e8182&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FQwen3.5-27B-exl3-3.0bpw%2F1dfea5261bbe3c3f14c8db30e3ad9bf32207f59c%2F",
+      "infohash": "d2d56f7be44b34459be1333926e08bb1ce4500cb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:01:11.450Z",
+      "infohashV2": "3497c19bfc360c9c4a482828b6ebe605841708c65480b8329b6970ce6c3e8182",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1dfea5261bbe3c3f14c8db30e3ad9bf32207f59c",
+      "infohash": "d2d56f7be44b34459be1333926e08bb1ce4500cb",
+      "infohash_v2": "3497c19bfc360c9c4a482828b6ebe605841708c65480b8329b6970ce6c3e8182",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:01:11.450Z",
+      "magnet": "magnet:?xt=urn:btih:d2d56f7be44b34459be1333926e08bb1ce4500cb&xt=urn:btmh:12203497c19bfc360c9c4a482828b6ebe605841708c65480b8329b6970ce6c3e8182&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FQwen3.5-27B-exl3-3.0bpw%2F1dfea5261bbe3c3f14c8db30e3ad9bf32207f59c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d2d56f7be44b34459be1333926e08bb1ce4500cb&xt=urn:btmh:12203497c19bfc360c9c4a482828b6ebe605841708c65480b8329b6970ce6c3e8182&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FQwen3.5-27B-exl3-3.0bpw%2F1dfea5261bbe3c3f14c8db30e3ad9bf32207f59c%2F"
+  ],
+  "torrents": []
+}

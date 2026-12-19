@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanshi-robotics/so101-ppo-cn2-direct-grasp-v2-20261203",
+  "fetched_at": "2026-12-19T06:47:51.059182+00:00",
+  "owner": "yanshi-robotics",
+  "model": "so101-ppo-cn2-direct-grasp-v2-20261203",
+  "swarms": [
+    {
+      "id": "afce92b2-1651-43bd-8e3c-50478b424c87",
+      "revision": "955eb011c4118802c323c3d0d60403125a8a5b2d",
+      "magnet": "magnet:?xt=urn:btih:eb0b19d876ed3b008f32dc36956b5b41bade7a27&xt=urn:btmh:1220519efe37369b2585fc520d76c2c9affbc63753e1d0936be79a24f71adb54d477&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanshi-robotics%2Fso101-ppo-cn2-direct-grasp-v2-20261203%2F955eb011c4118802c323c3d0d60403125a8a5b2d%2F",
+      "infohash": "eb0b19d876ed3b008f32dc36956b5b41bade7a27",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T14:46:14.606Z",
+      "infohashV2": "519efe37369b2585fc520d76c2c9affbc63753e1d0936be79a24f71adb54d477",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "955eb011c4118802c323c3d0d60403125a8a5b2d",
+      "infohash": "eb0b19d876ed3b008f32dc36956b5b41bade7a27",
+      "infohash_v2": "519efe37369b2585fc520d76c2c9affbc63753e1d0936be79a24f71adb54d477",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T14:46:14.606Z",
+      "magnet": "magnet:?xt=urn:btih:eb0b19d876ed3b008f32dc36956b5b41bade7a27&xt=urn:btmh:1220519efe37369b2585fc520d76c2c9affbc63753e1d0936be79a24f71adb54d477&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanshi-robotics%2Fso101-ppo-cn2-direct-grasp-v2-20261203%2F955eb011c4118802c323c3d0d60403125a8a5b2d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eb0b19d876ed3b008f32dc36956b5b41bade7a27&xt=urn:btmh:1220519efe37369b2585fc520d76c2c9affbc63753e1d0936be79a24f71adb54d477&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanshi-robotics%2Fso101-ppo-cn2-direct-grasp-v2-20261203%2F955eb011c4118802c323c3d0d60403125a8a5b2d%2F"
+  ],
+  "torrents": []
+}

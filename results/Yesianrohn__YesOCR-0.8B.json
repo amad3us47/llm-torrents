@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yesianrohn/YesOCR-0.8B",
+  "fetched_at": "2026-12-19T07:10:11.786707+00:00",
+  "owner": "Yesianrohn",
+  "model": "YesOCR-0.8B",
+  "swarms": [
+    {
+      "id": "e2611dad-6d39-4b82-87b9-7bec37d44255",
+      "revision": "8e734cf3fd84900b52658a7964fed3fa2b782751",
+      "magnet": "magnet:?xt=urn:btih:eba93ecfc2bacd97bfbb1b87f1329ef053d1a6c6&xt=urn:btmh:1220ffab27804e2fd92d1bcefeda30d8a98587a64706373fe9310897e6053561e3df&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYesianrohn%2FYesOCR-0.8B%2F8e734cf3fd84900b52658a7964fed3fa2b782751%2F",
+      "infohash": "eba93ecfc2bacd97bfbb1b87f1329ef053d1a6c6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T10:39:42.085Z",
+      "infohashV2": "ffab27804e2fd92d1bcefeda30d8a98587a64706373fe9310897e6053561e3df",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8e734cf3fd84900b52658a7964fed3fa2b782751",
+      "infohash": "eba93ecfc2bacd97bfbb1b87f1329ef053d1a6c6",
+      "infohash_v2": "ffab27804e2fd92d1bcefeda30d8a98587a64706373fe9310897e6053561e3df",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T10:39:42.085Z",
+      "magnet": "magnet:?xt=urn:btih:eba93ecfc2bacd97bfbb1b87f1329ef053d1a6c6&xt=urn:btmh:1220ffab27804e2fd92d1bcefeda30d8a98587a64706373fe9310897e6053561e3df&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYesianrohn%2FYesOCR-0.8B%2F8e734cf3fd84900b52658a7964fed3fa2b782751%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eba93ecfc2bacd97bfbb1b87f1329ef053d1a6c6&xt=urn:btmh:1220ffab27804e2fd92d1bcefeda30d8a98587a64706373fe9310897e6053561e3df&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYesianrohn%2FYesOCR-0.8B%2F8e734cf3fd84900b52658a7964fed3fa2b782751%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yannelli/cli-command-risk-v1.5-GGUF",
+  "fetched_at": "2026-12-19T06:45:54.981622+00:00",
+  "owner": "yannelli",
+  "model": "cli-command-risk-v1.5-GGUF",
+  "swarms": [
+    {
+      "id": "26a760bb-0aac-4c8b-a939-edeb9ac2ceed",
+      "revision": "e7f9d3aa53be3ce3c4d05fd5eb3eaa40493c422c",
+      "magnet": "",
+      "infohash": "3e1aa2fb248b9f78760bde48adbe9d1e565e59c0",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-17T19:29:41.989Z",
+      "infohashV2": "0ea67dd21d8f6e3daac2d8df32e61dafbab1c80da2a7268e8d80ff7272b1a5dc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e7f9d3aa53be3ce3c4d05fd5eb3eaa40493c422c",
+      "infohash": "3e1aa2fb248b9f78760bde48adbe9d1e565e59c0",
+      "infohash_v2": "0ea67dd21d8f6e3daac2d8df32e61dafbab1c80da2a7268e8d80ff7272b1a5dc",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-17T19:29:41.989Z",
+      "magnet": "magnet:?xt=urn:btih:3e1aa2fb248b9f78760bde48adbe9d1e565e59c0&dn=cli-command-risk-v1.5-GGUF"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3e1aa2fb248b9f78760bde48adbe9d1e565e59c0&dn=cli-command-risk-v1.5-GGUF"
+  ],
+  "torrents": []
+}

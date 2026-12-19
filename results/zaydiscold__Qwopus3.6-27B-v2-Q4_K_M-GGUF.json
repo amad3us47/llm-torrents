@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaydiscold/Qwopus3.6-27B-v2-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T09:00:31.595005+00:00",
+  "owner": "zaydiscold",
+  "model": "Qwopus3.6-27B-v2-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "e3b8154f-47e2-4dbe-9f00-ea3bc12d85c8",
+      "revision": "5bd7432f8612eddfcbd65f3206ddaf9fe68d4fc4",
+      "magnet": "magnet:?xt=urn:btih:2cb722ae95c9ca21acf8ffd85fee6d58c854ceb8&xt=urn:btmh:12201bff81d4389dd000a579a5a8a40dbb478bec3d252fd42aba78cbd38931205e30&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaydiscold%2FQwopus3.6-27B-v2-Q4_K_M-GGUF%2F5bd7432f8612eddfcbd65f3206ddaf9fe68d4fc4%2F",
+      "infohash": "2cb722ae95c9ca21acf8ffd85fee6d58c854ceb8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:44:42.138Z",
+      "infohashV2": "1bff81d4389dd000a579a5a8a40dbb478bec3d252fd42aba78cbd38931205e30",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5bd7432f8612eddfcbd65f3206ddaf9fe68d4fc4",
+      "infohash": "2cb722ae95c9ca21acf8ffd85fee6d58c854ceb8",
+      "infohash_v2": "1bff81d4389dd000a579a5a8a40dbb478bec3d252fd42aba78cbd38931205e30",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:44:42.138Z",
+      "magnet": "magnet:?xt=urn:btih:2cb722ae95c9ca21acf8ffd85fee6d58c854ceb8&xt=urn:btmh:12201bff81d4389dd000a579a5a8a40dbb478bec3d252fd42aba78cbd38931205e30&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaydiscold%2FQwopus3.6-27B-v2-Q4_K_M-GGUF%2F5bd7432f8612eddfcbd65f3206ddaf9fe68d4fc4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2cb722ae95c9ca21acf8ffd85fee6d58c854ceb8&xt=urn:btmh:12201bff81d4389dd000a579a5a8a40dbb478bec3d252fd42aba78cbd38931205e30&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaydiscold%2FQwopus3.6-27B-v2-Q4_K_M-GGUF%2F5bd7432f8612eddfcbd65f3206ddaf9fe68d4fc4%2F"
+  ],
+  "torrents": []
+}

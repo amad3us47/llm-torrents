@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youssefAma/speecht5_finetuned_emirhan_tr",
+  "fetched_at": "2026-12-19T07:59:53.431649+00:00",
+  "owner": "youssefAma",
+  "model": "speecht5_finetuned_emirhan_tr",
+  "swarms": [
+    {
+      "id": "76781c85-f990-4253-9bff-cad82a41f0c4",
+      "revision": "011856d0d5b3406aa923264fe839df704fc3d997",
+      "magnet": "magnet:?xt=urn:btih:0de94be908612a934c7b61934ce78e81b15237f7&xt=urn:btmh:1220c925ce6ca24b876f3aa8a41309386d95b335ac3f5b940bc40164cf90df27dd6a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyoussefAma%2Fspeecht5_finetuned_emirhan_tr%2F011856d0d5b3406aa923264fe839df704fc3d997%2F",
+      "infohash": "0de94be908612a934c7b61934ce78e81b15237f7",
+      "license": "mit",
+      "reviewedAt": "2026-11-14T22:44:29.866Z",
+      "infohashV2": "c925ce6ca24b876f3aa8a41309386d95b335ac3f5b940bc40164cf90df27dd6a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "011856d0d5b3406aa923264fe839df704fc3d997",
+      "infohash": "0de94be908612a934c7b61934ce78e81b15237f7",
+      "infohash_v2": "c925ce6ca24b876f3aa8a41309386d95b335ac3f5b940bc40164cf90df27dd6a",
+      "license": "mit",
+      "reviewed_at": "2026-11-14T22:44:29.866Z",
+      "magnet": "magnet:?xt=urn:btih:0de94be908612a934c7b61934ce78e81b15237f7&xt=urn:btmh:1220c925ce6ca24b876f3aa8a41309386d95b335ac3f5b940bc40164cf90df27dd6a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyoussefAma%2Fspeecht5_finetuned_emirhan_tr%2F011856d0d5b3406aa923264fe839df704fc3d997%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0de94be908612a934c7b61934ce78e81b15237f7&xt=urn:btmh:1220c925ce6ca24b876f3aa8a41309386d95b335ac3f5b940bc40164cf90df27dd6a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyoussefAma%2Fspeecht5_finetuned_emirhan_tr%2F011856d0d5b3406aa923264fe839df704fc3d997%2F"
+  ],
+  "torrents": []
+}

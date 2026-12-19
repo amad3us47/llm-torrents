@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yogitha-u/my_awesome_eli5_clm-model",
+  "fetched_at": "2026-12-19T07:36:08.627056+00:00",
+  "owner": "yogitha-u",
+  "model": "my_awesome_eli5_clm-model",
+  "swarms": [
+    {
+      "id": "c8a846af-7721-42fa-a688-00e6c9d9df1b",
+      "revision": "6736744ccadfbe63be0eb79eed95e8f73e74b67e",
+      "magnet": "magnet:?xt=urn:btih:2999513842e3f7c4ffcb8bf10a548f3b5ee08a7c&xt=urn:btmh:1220afdac00c2994f875b91af2afbaf5b77fbcf0f88587023668cc3bbe2cf96dddc6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogitha-u%2Fmy_awesome_eli5_clm-model%2F6736744ccadfbe63be0eb79eed95e8f73e74b67e%2F",
+      "infohash": "2999513842e3f7c4ffcb8bf10a548f3b5ee08a7c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T18:01:43.360Z",
+      "infohashV2": "afdac00c2994f875b91af2afbaf5b77fbcf0f88587023668cc3bbe2cf96dddc6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6736744ccadfbe63be0eb79eed95e8f73e74b67e",
+      "infohash": "2999513842e3f7c4ffcb8bf10a548f3b5ee08a7c",
+      "infohash_v2": "afdac00c2994f875b91af2afbaf5b77fbcf0f88587023668cc3bbe2cf96dddc6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T18:01:43.360Z",
+      "magnet": "magnet:?xt=urn:btih:2999513842e3f7c4ffcb8bf10a548f3b5ee08a7c&xt=urn:btmh:1220afdac00c2994f875b91af2afbaf5b77fbcf0f88587023668cc3bbe2cf96dddc6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogitha-u%2Fmy_awesome_eli5_clm-model%2F6736744ccadfbe63be0eb79eed95e8f73e74b67e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2999513842e3f7c4ffcb8bf10a548f3b5ee08a7c&xt=urn:btmh:1220afdac00c2994f875b91af2afbaf5b77fbcf0f88587023668cc3bbe2cf96dddc6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogitha-u%2Fmy_awesome_eli5_clm-model%2F6736744ccadfbe63be0eb79eed95e8f73e74b67e%2F"
+  ],
+  "torrents": []
+}

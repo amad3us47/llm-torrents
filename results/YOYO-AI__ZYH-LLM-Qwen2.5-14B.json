@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/ZYH-LLM-Qwen2.5-14B",
+  "fetched_at": "2026-12-19T08:06:36.026015+00:00",
+  "owner": "YOYO-AI",
+  "model": "ZYH-LLM-Qwen2.5-14B",
+  "swarms": [
+    {
+      "id": "ed36b59c-e6ad-4cc5-997f-bdbf3bd84971",
+      "revision": "02ef6c647259792a69ffabed585070aafc112330",
+      "magnet": "magnet:?xt=urn:btih:f6a96a3a8c6ef06c7c6d8e5849fa0fa0426f6c8b&xt=urn:btmh:1220733d8a5cef43ef0d9eec35f206812b07ea589d46f7bfb7d2999ded0b7cab187f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FZYH-LLM-Qwen2.5-14B%2F02ef6c647259792a69ffabed585070aafc112330%2F",
+      "infohash": "f6a96a3a8c6ef06c7c6d8e5849fa0fa0426f6c8b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T05:26:17.937Z",
+      "infohashV2": "733d8a5cef43ef0d9eec35f206812b07ea589d46f7bfb7d2999ded0b7cab187f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "02ef6c647259792a69ffabed585070aafc112330",
+      "infohash": "f6a96a3a8c6ef06c7c6d8e5849fa0fa0426f6c8b",
+      "infohash_v2": "733d8a5cef43ef0d9eec35f206812b07ea589d46f7bfb7d2999ded0b7cab187f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T05:26:17.937Z",
+      "magnet": "magnet:?xt=urn:btih:f6a96a3a8c6ef06c7c6d8e5849fa0fa0426f6c8b&xt=urn:btmh:1220733d8a5cef43ef0d9eec35f206812b07ea589d46f7bfb7d2999ded0b7cab187f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FZYH-LLM-Qwen2.5-14B%2F02ef6c647259792a69ffabed585070aafc112330%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f6a96a3a8c6ef06c7c6d8e5849fa0fa0426f6c8b&xt=urn:btmh:1220733d8a5cef43ef0d9eec35f206812b07ea589d46f7bfb7d2999ded0b7cab187f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FZYH-LLM-Qwen2.5-14B%2F02ef6c647259792a69ffabed585070aafc112330%2F"
+  ],
+  "torrents": []
+}

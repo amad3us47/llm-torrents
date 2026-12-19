@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaninip/qwen3-1.7b-eco2mix-sql",
+  "fetched_at": "2026-12-19T08:58:16.813403+00:00",
+  "owner": "zaninip",
+  "model": "qwen3-1.7b-eco2mix-sql",
+  "swarms": [
+    {
+      "id": "59e76f2c-19c4-4a59-a9a3-87625e167e73",
+      "revision": "58f246695b5045c3d0f6ea53ec9774c877fdb398",
+      "magnet": "magnet:?xt=urn:btih:2b921ed8ce93a9505bf3c6c44c7147b89039ae77&xt=urn:btmh:1220df92b641c3534600d756d8091a1b0a1d928bfccb0d4a39766222ba8538a1ef4e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaninip%2Fqwen3-1.7b-eco2mix-sql%2F58f246695b5045c3d0f6ea53ec9774c877fdb398%2F",
+      "infohash": "2b921ed8ce93a9505bf3c6c44c7147b89039ae77",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T06:38:17.233Z",
+      "infohashV2": "df92b641c3534600d756d8091a1b0a1d928bfccb0d4a39766222ba8538a1ef4e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "58f246695b5045c3d0f6ea53ec9774c877fdb398",
+      "infohash": "2b921ed8ce93a9505bf3c6c44c7147b89039ae77",
+      "infohash_v2": "df92b641c3534600d756d8091a1b0a1d928bfccb0d4a39766222ba8538a1ef4e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T06:38:17.233Z",
+      "magnet": "magnet:?xt=urn:btih:2b921ed8ce93a9505bf3c6c44c7147b89039ae77&xt=urn:btmh:1220df92b641c3534600d756d8091a1b0a1d928bfccb0d4a39766222ba8538a1ef4e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaninip%2Fqwen3-1.7b-eco2mix-sql%2F58f246695b5045c3d0f6ea53ec9774c877fdb398%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2b921ed8ce93a9505bf3c6c44c7147b89039ae77&xt=urn:btmh:1220df92b641c3534600d756d8091a1b0a1d928bfccb0d4a39766222ba8538a1ef4e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaninip%2Fqwen3-1.7b-eco2mix-sql%2F58f246695b5045c3d0f6ea53ec9774c877fdb398%2F"
+  ],
+  "torrents": []
+}

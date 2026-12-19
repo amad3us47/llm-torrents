@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YecoAI/piemontese-gioan",
+  "fetched_at": "2026-12-19T07:02:09.469751+00:00",
+  "owner": "YecoAI",
+  "model": "piemontese-gioan",
+  "swarms": [
+    {
+      "id": "2d481fa3-db34-455b-92ce-6ebcebb21b60",
+      "revision": "aada66e7551a1f158904994c15a745757be8b03a",
+      "magnet": "magnet:?xt=urn:btih:7488885020b3b3ce8401398f99dd745bb3aa1d3d&xt=urn:btmh:1220a2d58990f969906458ed7978e6e31bc94419e435cf4496a2a11d3217932c20e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYecoAI%2Fpiemontese-gioan%2Faada66e7551a1f158904994c15a745757be8b03a%2F",
+      "infohash": "7488885020b3b3ce8401398f99dd745bb3aa1d3d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T10:19:46.188Z",
+      "infohashV2": "a2d58990f969906458ed7978e6e31bc94419e435cf4496a2a11d3217932c20e7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "aada66e7551a1f158904994c15a745757be8b03a",
+      "infohash": "7488885020b3b3ce8401398f99dd745bb3aa1d3d",
+      "infohash_v2": "a2d58990f969906458ed7978e6e31bc94419e435cf4496a2a11d3217932c20e7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T10:19:46.188Z",
+      "magnet": "magnet:?xt=urn:btih:7488885020b3b3ce8401398f99dd745bb3aa1d3d&xt=urn:btmh:1220a2d58990f969906458ed7978e6e31bc94419e435cf4496a2a11d3217932c20e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYecoAI%2Fpiemontese-gioan%2Faada66e7551a1f158904994c15a745757be8b03a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7488885020b3b3ce8401398f99dd745bb3aa1d3d&xt=urn:btmh:1220a2d58990f969906458ed7978e6e31bc94419e435cf4496a2a11d3217932c20e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYecoAI%2Fpiemontese-gioan%2Faada66e7551a1f158904994c15a745757be8b03a%2F"
+  ],
+  "torrents": []
+}

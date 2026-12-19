@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-5bit-int5-affine",
+  "fetched_at": "2026-12-19T09:05:03.226312+00:00",
+  "owner": "zecanard",
+  "model": "gemma-4-31b-it-uncensored-heretic-ara-MLX-5bit-int5-affine",
+  "swarms": [
+    {
+      "id": "007268b3-1bb7-449b-aa7e-751a36db1c6c",
+      "revision": "8a2165602a1e80db4206cda9948e9701874097a4",
+      "magnet": "magnet:?xt=urn:btih:17a6e96fa9429c1a73764368171c878c8d92396f&xt=urn:btmh:12204a7ad3076c1c255346d0f660a056c96944f0afcf7e0c0e9802be49bc34e8e4ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-31b-it-uncensored-heretic-ara-MLX-5bit-int5-affine%2F8a2165602a1e80db4206cda9948e9701874097a4%2F",
+      "infohash": "17a6e96fa9429c1a73764368171c878c8d92396f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:58:58.566Z",
+      "infohashV2": "4a7ad3076c1c255346d0f660a056c96944f0afcf7e0c0e9802be49bc34e8e4ca",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8a2165602a1e80db4206cda9948e9701874097a4",
+      "infohash": "17a6e96fa9429c1a73764368171c878c8d92396f",
+      "infohash_v2": "4a7ad3076c1c255346d0f660a056c96944f0afcf7e0c0e9802be49bc34e8e4ca",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:58:58.566Z",
+      "magnet": "magnet:?xt=urn:btih:17a6e96fa9429c1a73764368171c878c8d92396f&xt=urn:btmh:12204a7ad3076c1c255346d0f660a056c96944f0afcf7e0c0e9802be49bc34e8e4ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-31b-it-uncensored-heretic-ara-MLX-5bit-int5-affine%2F8a2165602a1e80db4206cda9948e9701874097a4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:17a6e96fa9429c1a73764368171c878c8d92396f&xt=urn:btmh:12204a7ad3076c1c255346d0f660a056c96944f0afcf7e0c0e9802be49bc34e8e4ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-31b-it-uncensored-heretic-ara-MLX-5bit-int5-affine%2F8a2165602a1e80db4206cda9948e9701874097a4%2F"
+  ],
+  "torrents": []
+}

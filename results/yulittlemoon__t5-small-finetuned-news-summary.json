@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yulittlemoon/t5-small-finetuned-news-summary",
+  "fetched_at": "2026-12-19T08:32:59.840565+00:00",
+  "owner": "yulittlemoon",
+  "model": "t5-small-finetuned-news-summary",
+  "swarms": [
+    {
+      "id": "369ac22e-1da0-456d-ae8b-179258ec9927",
+      "revision": "63caca8463bc4a9259c7080c0832452e01e5c1b2",
+      "magnet": "magnet:?xt=urn:btih:c755171c3a2216d037aa5ccdcff329edc3d1ac90&xt=urn:btmh:1220153d06272ad3a170b3f20745eef872e674ce41c97f57a626bff5bca4044e8821&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulittlemoon%2Ft5-small-finetuned-news-summary%2F63caca8463bc4a9259c7080c0832452e01e5c1b2%2F",
+      "infohash": "c755171c3a2216d037aa5ccdcff329edc3d1ac90",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T13:14:51.971Z",
+      "infohashV2": "153d06272ad3a170b3f20745eef872e674ce41c97f57a626bff5bca4044e8821",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "63caca8463bc4a9259c7080c0832452e01e5c1b2",
+      "infohash": "c755171c3a2216d037aa5ccdcff329edc3d1ac90",
+      "infohash_v2": "153d06272ad3a170b3f20745eef872e674ce41c97f57a626bff5bca4044e8821",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T13:14:51.971Z",
+      "magnet": "magnet:?xt=urn:btih:c755171c3a2216d037aa5ccdcff329edc3d1ac90&xt=urn:btmh:1220153d06272ad3a170b3f20745eef872e674ce41c97f57a626bff5bca4044e8821&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulittlemoon%2Ft5-small-finetuned-news-summary%2F63caca8463bc4a9259c7080c0832452e01e5c1b2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c755171c3a2216d037aa5ccdcff329edc3d1ac90&xt=urn:btmh:1220153d06272ad3a170b3f20745eef872e674ce41c97f57a626bff5bca4044e8821&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulittlemoon%2Ft5-small-finetuned-news-summary%2F63caca8463bc4a9259c7080c0832452e01e5c1b2%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/whisper-small.en-ONNX",
+  "fetched_at": "2026-12-19T07:56:42.426561+00:00",
+  "owner": "Younicorn",
+  "model": "whisper-small.en-ONNX",
+  "swarms": [
+    {
+      "id": "f009729f-6274-4ed1-92a4-771ca8bb6bda",
+      "revision": "42161bd1753493deb1b2e1a237b697a0527ab6ad",
+      "magnet": "magnet:?xt=urn:btih:ec14126e1d75e5cd930d5b5e2b2f31ae35feddda&xt=urn:btmh:1220b66fe4cf402121579eba180d3fc3879f27502e282612d17c19a8d3b9e94fc8fc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-small.en-ONNX%2F42161bd1753493deb1b2e1a237b697a0527ab6ad%2F",
+      "infohash": "ec14126e1d75e5cd930d5b5e2b2f31ae35feddda",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T03:43:37.359Z",
+      "infohashV2": "b66fe4cf402121579eba180d3fc3879f27502e282612d17c19a8d3b9e94fc8fc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "42161bd1753493deb1b2e1a237b697a0527ab6ad",
+      "infohash": "ec14126e1d75e5cd930d5b5e2b2f31ae35feddda",
+      "infohash_v2": "b66fe4cf402121579eba180d3fc3879f27502e282612d17c19a8d3b9e94fc8fc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T03:43:37.359Z",
+      "magnet": "magnet:?xt=urn:btih:ec14126e1d75e5cd930d5b5e2b2f31ae35feddda&xt=urn:btmh:1220b66fe4cf402121579eba180d3fc3879f27502e282612d17c19a8d3b9e94fc8fc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-small.en-ONNX%2F42161bd1753493deb1b2e1a237b697a0527ab6ad%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ec14126e1d75e5cd930d5b5e2b2f31ae35feddda&xt=urn:btmh:1220b66fe4cf402121579eba180d3fc3879f27502e282612d17c19a8d3b9e94fc8fc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-small.en-ONNX%2F42161bd1753493deb1b2e1a237b697a0527ab6ad%2F"
+  ],
+  "torrents": []
+}

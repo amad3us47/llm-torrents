@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasakani-dev/Qwen3.8-27B-YASAKANI-max-quality",
+  "fetched_at": "2026-12-19T06:49:59.012075+00:00",
+  "owner": "yasakani-dev",
+  "model": "Qwen3.8-27B-YASAKANI-max-quality",
+  "swarms": [
+    {
+      "id": "105eb08b-516a-4e88-ad54-fb00d232dc03",
+      "revision": "dadac839443c2ebfd776fe034f0770a602c02601",
+      "magnet": "magnet:?xt=urn:btih:8aa23ec4f60cd2585edb6632795a995032bae1b6&xt=urn:btmh:1220524624e6bc04310f6dd1c88d2d16479f4572861ab731efcc00294965ff1bcb80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasakani-dev%2FQwen3.8-27B-YASAKANI-max-quality%2Fdadac839443c2ebfd776fe034f0770a602c02601%2F",
+      "infohash": "8aa23ec4f60cd2585edb6632795a995032bae1b6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T10:09:33.728Z",
+      "infohashV2": "524624e6bc04310f6dd1c88d2d16479f4572861ab731efcc00294965ff1bcb80",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dadac839443c2ebfd776fe034f0770a602c02601",
+      "infohash": "8aa23ec4f60cd2585edb6632795a995032bae1b6",
+      "infohash_v2": "524624e6bc04310f6dd1c88d2d16479f4572861ab731efcc00294965ff1bcb80",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T10:09:33.728Z",
+      "magnet": "magnet:?xt=urn:btih:8aa23ec4f60cd2585edb6632795a995032bae1b6&xt=urn:btmh:1220524624e6bc04310f6dd1c88d2d16479f4572861ab731efcc00294965ff1bcb80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasakani-dev%2FQwen3.8-27B-YASAKANI-max-quality%2Fdadac839443c2ebfd776fe034f0770a602c02601%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8aa23ec4f60cd2585edb6632795a995032bae1b6&xt=urn:btmh:1220524624e6bc04310f6dd1c88d2d16479f4572861ab731efcc00294965ff1bcb80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasakani-dev%2FQwen3.8-27B-YASAKANI-max-quality%2Fdadac839443c2ebfd776fe034f0770a602c02601%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/t5-v1_1-base-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T08:14:46.734618+00:00",
+  "owner": "ysn-rfd",
+  "model": "t5-v1_1-base-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "c21fa89f-fdda-4fa6-88a1-765154a46202",
+      "revision": "d9a5678f5a48c7d4c90c483ef4cacb8d50c9562b",
+      "magnet": "magnet:?xt=urn:btih:df513786d41985438648a4eb4e30adddc85f1907&xt=urn:btmh:1220c4ac3dcc799fdf8e1bcf607dbfc232f9e41a0d0d57f9b3d3a0178c169ff57c9e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Ft5-v1_1-base-Q8_0-GGUF%2Fd9a5678f5a48c7d4c90c483ef4cacb8d50c9562b%2F",
+      "infohash": "df513786d41985438648a4eb4e30adddc85f1907",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T08:07:04.727Z",
+      "infohashV2": "c4ac3dcc799fdf8e1bcf607dbfc232f9e41a0d0d57f9b3d3a0178c169ff57c9e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d9a5678f5a48c7d4c90c483ef4cacb8d50c9562b",
+      "infohash": "df513786d41985438648a4eb4e30adddc85f1907",
+      "infohash_v2": "c4ac3dcc799fdf8e1bcf607dbfc232f9e41a0d0d57f9b3d3a0178c169ff57c9e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T08:07:04.727Z",
+      "magnet": "magnet:?xt=urn:btih:df513786d41985438648a4eb4e30adddc85f1907&xt=urn:btmh:1220c4ac3dcc799fdf8e1bcf607dbfc232f9e41a0d0d57f9b3d3a0178c169ff57c9e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Ft5-v1_1-base-Q8_0-GGUF%2Fd9a5678f5a48c7d4c90c483ef4cacb8d50c9562b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:df513786d41985438648a4eb4e30adddc85f1907&xt=urn:btmh:1220c4ac3dcc799fdf8e1bcf607dbfc232f9e41a0d0d57f9b3d3a0178c169ff57c9e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Ft5-v1_1-base-Q8_0-GGUF%2Fd9a5678f5a48c7d4c90c483ef4cacb8d50c9562b%2F"
+  ],
+  "torrents": []
+}

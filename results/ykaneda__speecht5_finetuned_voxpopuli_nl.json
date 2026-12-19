@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykaneda/speecht5_finetuned_voxpopuli_nl",
+  "fetched_at": "2026-12-19T07:26:18.547286+00:00",
+  "owner": "ykaneda",
+  "model": "speecht5_finetuned_voxpopuli_nl",
+  "swarms": [
+    {
+      "id": "a3379c4e-1a11-4703-82a1-09440fcbef2e",
+      "revision": "e7307fdc8820d83992aa7967aff155ed12d3a806",
+      "magnet": "magnet:?xt=urn:btih:4dd47b00ea27f103857c043a1da73b7bd47e4547&xt=urn:btmh:12201f96c1adf6255d811a52d78b878b2a968e871d0724ae4418e325628e56fa0945&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykaneda%2Fspeecht5_finetuned_voxpopuli_nl%2Fe7307fdc8820d83992aa7967aff155ed12d3a806%2F",
+      "infohash": "4dd47b00ea27f103857c043a1da73b7bd47e4547",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T04:33:27.551Z",
+      "infohashV2": "1f96c1adf6255d811a52d78b878b2a968e871d0724ae4418e325628e56fa0945",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e7307fdc8820d83992aa7967aff155ed12d3a806",
+      "infohash": "4dd47b00ea27f103857c043a1da73b7bd47e4547",
+      "infohash_v2": "1f96c1adf6255d811a52d78b878b2a968e871d0724ae4418e325628e56fa0945",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T04:33:27.551Z",
+      "magnet": "magnet:?xt=urn:btih:4dd47b00ea27f103857c043a1da73b7bd47e4547&xt=urn:btmh:12201f96c1adf6255d811a52d78b878b2a968e871d0724ae4418e325628e56fa0945&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykaneda%2Fspeecht5_finetuned_voxpopuli_nl%2Fe7307fdc8820d83992aa7967aff155ed12d3a806%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4dd47b00ea27f103857c043a1da73b7bd47e4547&xt=urn:btmh:12201f96c1adf6255d811a52d78b878b2a968e871d0724ae4418e325628e56fa0945&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykaneda%2Fspeecht5_finetuned_voxpopuli_nl%2Fe7307fdc8820d83992aa7967aff155ed12d3a806%2F"
+  ],
+  "torrents": []
+}

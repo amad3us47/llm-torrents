@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/Mellum2.1-12B-A2.5B-Thinking-MTP-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:26.785475+00:00",
+  "owner": "zelusmeetai",
+  "model": "Mellum2.1-12B-A2.5B-Thinking-MTP-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "4c74b48d-1415-4c13-bf9d-344822c10081",
+      "revision": "b878815ecee845f663b0d13f35a7047764ca154e",
+      "magnet": "magnet:?xt=urn:btih:3c121ac0e45d1e8e6fff67f7ea4121949754f7b8&xt=urn:btmh:12202446b46986dbc85eab1fe19cee1747ba1f1ca58da597066e9495b484e4d6ab80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMellum2.1-12B-A2.5B-Thinking-MTP-Q4_0-GGUF%2Fb878815ecee845f663b0d13f35a7047764ca154e%2F",
+      "infohash": "3c121ac0e45d1e8e6fff67f7ea4121949754f7b8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T21:09:58.964Z",
+      "infohashV2": "2446b46986dbc85eab1fe19cee1747ba1f1ca58da597066e9495b484e4d6ab80",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b878815ecee845f663b0d13f35a7047764ca154e",
+      "infohash": "3c121ac0e45d1e8e6fff67f7ea4121949754f7b8",
+      "infohash_v2": "2446b46986dbc85eab1fe19cee1747ba1f1ca58da597066e9495b484e4d6ab80",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T21:09:58.964Z",
+      "magnet": "magnet:?xt=urn:btih:3c121ac0e45d1e8e6fff67f7ea4121949754f7b8&xt=urn:btmh:12202446b46986dbc85eab1fe19cee1747ba1f1ca58da597066e9495b484e4d6ab80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMellum2.1-12B-A2.5B-Thinking-MTP-Q4_0-GGUF%2Fb878815ecee845f663b0d13f35a7047764ca154e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3c121ac0e45d1e8e6fff67f7ea4121949754f7b8&xt=urn:btmh:12202446b46986dbc85eab1fe19cee1747ba1f1ca58da597066e9495b484e4d6ab80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMellum2.1-12B-A2.5B-Thinking-MTP-Q4_0-GGUF%2Fb878815ecee845f663b0d13f35a7047764ca154e%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yours-research/Pragma-1-4B",
+  "fetched_at": "2026-12-19T07:58:42.707624+00:00",
+  "owner": "yours-research",
+  "model": "Pragma-1-4B",
+  "swarms": [
+    {
+      "id": "7570ba2c-e0bb-41fd-ba31-2bdc2a90fed2",
+      "revision": "d24ec03bdba50a3bf0ed2df710e856241f92de02",
+      "magnet": "magnet:?xt=urn:btih:474c373babb19a18f381c67960a56ff150364027&xt=urn:btmh:12205d38dd871a29d156a6387dc04f3bee044a903b861adb0bb52569fc28e4903dad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyours-research%2FPragma-1-4B%2Fd24ec03bdba50a3bf0ed2df710e856241f92de02%2F",
+      "infohash": "474c373babb19a18f381c67960a56ff150364027",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T20:39:56.179Z",
+      "infohashV2": "5d38dd871a29d156a6387dc04f3bee044a903b861adb0bb52569fc28e4903dad",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d24ec03bdba50a3bf0ed2df710e856241f92de02",
+      "infohash": "474c373babb19a18f381c67960a56ff150364027",
+      "infohash_v2": "5d38dd871a29d156a6387dc04f3bee044a903b861adb0bb52569fc28e4903dad",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T20:39:56.179Z",
+      "magnet": "magnet:?xt=urn:btih:474c373babb19a18f381c67960a56ff150364027&xt=urn:btmh:12205d38dd871a29d156a6387dc04f3bee044a903b861adb0bb52569fc28e4903dad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyours-research%2FPragma-1-4B%2Fd24ec03bdba50a3bf0ed2df710e856241f92de02%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:474c373babb19a18f381c67960a56ff150364027&xt=urn:btmh:12205d38dd871a29d156a6387dc04f3bee044a903b861adb0bb52569fc28e4903dad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyours-research%2FPragma-1-4B%2Fd24ec03bdba50a3bf0ed2df710e856241f92de02%2F"
+  ],
+  "torrents": []
+}

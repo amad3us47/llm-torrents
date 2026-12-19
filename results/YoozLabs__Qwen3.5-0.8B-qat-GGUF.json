@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoozLabs/Qwen3.5-0.8B-qat-GGUF",
+  "fetched_at": "2026-12-19T07:42:20.536261+00:00",
+  "owner": "YoozLabs",
+  "model": "Qwen3.5-0.8B-qat-GGUF",
+  "swarms": [
+    {
+      "id": "13953984-77be-4a28-b2a0-600f8cd04eee",
+      "revision": "078b637ae52dae5773e3159de9c1d691ed771837",
+      "magnet": "magnet:?xt=urn:btih:ec32efe861d8323379ebc9bfb01d0eb053c189d6&xt=urn:btmh:12205bb660c01eafd4fc7594a66e6b162a4d312046d7d7c3f5c70c5587b676400dad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FQwen3.5-0.8B-qat-GGUF%2F078b637ae52dae5773e3159de9c1d691ed771837%2F",
+      "infohash": "ec32efe861d8323379ebc9bfb01d0eb053c189d6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T23:46:42.247Z",
+      "infohashV2": "5bb660c01eafd4fc7594a66e6b162a4d312046d7d7c3f5c70c5587b676400dad",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "078b637ae52dae5773e3159de9c1d691ed771837",
+      "infohash": "ec32efe861d8323379ebc9bfb01d0eb053c189d6",
+      "infohash_v2": "5bb660c01eafd4fc7594a66e6b162a4d312046d7d7c3f5c70c5587b676400dad",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T23:46:42.247Z",
+      "magnet": "magnet:?xt=urn:btih:ec32efe861d8323379ebc9bfb01d0eb053c189d6&xt=urn:btmh:12205bb660c01eafd4fc7594a66e6b162a4d312046d7d7c3f5c70c5587b676400dad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FQwen3.5-0.8B-qat-GGUF%2F078b637ae52dae5773e3159de9c1d691ed771837%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ec32efe861d8323379ebc9bfb01d0eb053c189d6&xt=urn:btmh:12205bb660c01eafd4fc7594a66e6b162a4d312046d7d7c3f5c70c5587b676400dad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FQwen3.5-0.8B-qat-GGUF%2F078b637ae52dae5773e3159de9c1d691ed771837%2F"
+  ],
+  "torrents": []
+}

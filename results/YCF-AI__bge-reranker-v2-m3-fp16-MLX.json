@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YCF-AI/bge-reranker-v2-m3-fp16-MLX",
+  "fetched_at": "2026-12-19T06:59:27.208395+00:00",
+  "owner": "YCF-AI",
+  "model": "bge-reranker-v2-m3-fp16-MLX",
+  "swarms": [
+    {
+      "id": "0dda7f40-4d7e-4534-915b-412fcec36f86",
+      "revision": "2fc0f601e5d26f823889fd4d52877c03ca74f58e",
+      "magnet": "magnet:?xt=urn:btih:8763b64f42d07d7cf45f634efc384845c594e76c&xt=urn:btmh:122048bc2fcba8a9c8be90bcb67539d98096a0c41d7f0af663fec8817749d4a2e976&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2Fbge-reranker-v2-m3-fp16-MLX%2F2fc0f601e5d26f823889fd4d52877c03ca74f58e%2F",
+      "infohash": "8763b64f42d07d7cf45f634efc384845c594e76c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T18:26:33.269Z",
+      "infohashV2": "48bc2fcba8a9c8be90bcb67539d98096a0c41d7f0af663fec8817749d4a2e976",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2fc0f601e5d26f823889fd4d52877c03ca74f58e",
+      "infohash": "8763b64f42d07d7cf45f634efc384845c594e76c",
+      "infohash_v2": "48bc2fcba8a9c8be90bcb67539d98096a0c41d7f0af663fec8817749d4a2e976",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T18:26:33.269Z",
+      "magnet": "magnet:?xt=urn:btih:8763b64f42d07d7cf45f634efc384845c594e76c&xt=urn:btmh:122048bc2fcba8a9c8be90bcb67539d98096a0c41d7f0af663fec8817749d4a2e976&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2Fbge-reranker-v2-m3-fp16-MLX%2F2fc0f601e5d26f823889fd4d52877c03ca74f58e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8763b64f42d07d7cf45f634efc384845c594e76c&xt=urn:btmh:122048bc2fcba8a9c8be90bcb67539d98096a0c41d7f0af663fec8817749d4a2e976&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2Fbge-reranker-v2-m3-fp16-MLX%2F2fc0f601e5d26f823889fd4d52877c03ca74f58e%2F"
+  ],
+  "torrents": []
+}

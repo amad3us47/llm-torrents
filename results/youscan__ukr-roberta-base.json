@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youscan/ukr-roberta-base",
+  "fetched_at": "2026-12-19T07:58:49.717324+00:00",
+  "owner": "youscan",
+  "model": "ukr-roberta-base",
+  "swarms": [
+    {
+      "id": "4c8f58d5-03f9-4140-9445-9a1fa8f647c2",
+      "revision": "8149bde480a6df9014aa934c3f8af30858dea5a6",
+      "magnet": "magnet:?xt=urn:btih:59e5845d96ef8eeed630efae6b81f2ab3c9ea319&xt=urn:btmh:1220c64fbd25d6e2ca84231abf1eada515ee59a53fd4d9a59facc9b623d532922e54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouscan%2Fukr-roberta-base%2F8149bde480a6df9014aa934c3f8af30858dea5a6%2F",
+      "infohash": "59e5845d96ef8eeed630efae6b81f2ab3c9ea319",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-14T09:44:47.383Z",
+      "infohashV2": "c64fbd25d6e2ca84231abf1eada515ee59a53fd4d9a59facc9b623d532922e54",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8149bde480a6df9014aa934c3f8af30858dea5a6",
+      "infohash": "59e5845d96ef8eeed630efae6b81f2ab3c9ea319",
+      "infohash_v2": "c64fbd25d6e2ca84231abf1eada515ee59a53fd4d9a59facc9b623d532922e54",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-14T09:44:47.383Z",
+      "magnet": "magnet:?xt=urn:btih:59e5845d96ef8eeed630efae6b81f2ab3c9ea319&xt=urn:btmh:1220c64fbd25d6e2ca84231abf1eada515ee59a53fd4d9a59facc9b623d532922e54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouscan%2Fukr-roberta-base%2F8149bde480a6df9014aa934c3f8af30858dea5a6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:59e5845d96ef8eeed630efae6b81f2ab3c9ea319&xt=urn:btmh:1220c64fbd25d6e2ca84231abf1eada515ee59a53fd4d9a59facc9b623d532922e54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouscan%2Fukr-roberta-base%2F8149bde480a6df9014aa934c3f8af30858dea5a6%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yusuklee/hayai-ocr-v2.5-nova-fp16",
+  "fetched_at": "2026-12-19T08:39:50.415539+00:00",
+  "owner": "yusuklee",
+  "model": "hayai-ocr-v2.5-nova-fp16",
+  "swarms": [
+    {
+      "id": "b1d04732-2097-4392-94ba-a5eb5a4fd9c2",
+      "revision": "f41549c9bb5eef527aa0ea34bd30a750ceee54a8",
+      "magnet": "magnet:?xt=urn:btih:494123e96b33f402efa76f2535c52ebf30db72da&xt=urn:btmh:1220842389dfcd87218763727346d0aa2dbcacaa62e0489b5556fc4fe05688e016a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusuklee%2Fhayai-ocr-v2.5-nova-fp16%2Ff41549c9bb5eef527aa0ea34bd30a750ceee54a8%2F",
+      "infohash": "494123e96b33f402efa76f2535c52ebf30db72da",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T09:28:01.371Z",
+      "infohashV2": "842389dfcd87218763727346d0aa2dbcacaa62e0489b5556fc4fe05688e016a8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f41549c9bb5eef527aa0ea34bd30a750ceee54a8",
+      "infohash": "494123e96b33f402efa76f2535c52ebf30db72da",
+      "infohash_v2": "842389dfcd87218763727346d0aa2dbcacaa62e0489b5556fc4fe05688e016a8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T09:28:01.371Z",
+      "magnet": "magnet:?xt=urn:btih:494123e96b33f402efa76f2535c52ebf30db72da&xt=urn:btmh:1220842389dfcd87218763727346d0aa2dbcacaa62e0489b5556fc4fe05688e016a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusuklee%2Fhayai-ocr-v2.5-nova-fp16%2Ff41549c9bb5eef527aa0ea34bd30a750ceee54a8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:494123e96b33f402efa76f2535c52ebf30db72da&xt=urn:btmh:1220842389dfcd87218763727346d0aa2dbcacaa62e0489b5556fc4fe05688e016a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusuklee%2Fhayai-ocr-v2.5-nova-fp16%2Ff41549c9bb5eef527aa0ea34bd30a750ceee54a8%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerolith-semantics/ALL-Qwen4-35B-A3B-FP8",
+  "fetched_at": "2026-12-19T09:23:50.894691+00:00",
+  "owner": "zerolith-semantics",
+  "model": "ALL-Qwen4-35B-A3B-FP8",
+  "swarms": [
+    {
+      "id": "c93fb952-080f-40b3-be7b-79081f13a64e",
+      "revision": "bea901540cc0e0ec2dd72599c7a9f7d82c589c01",
+      "magnet": "magnet:?xt=urn:btih:8aaa9b63c18516f1f419ab4d2955697c88588e3a&xt=urn:btmh:1220121132d59e79c948c2be234d4f6de442d394f83734888a6e8ca30dcbf76878c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolith-semantics%2FALL-Qwen4-35B-A3B-FP8%2Fbea901540cc0e0ec2dd72599c7a9f7d82c589c01%2F",
+      "infohash": "8aaa9b63c18516f1f419ab4d2955697c88588e3a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T14:20:16.875Z",
+      "infohashV2": "121132d59e79c948c2be234d4f6de442d394f83734888a6e8ca30dcbf76878c8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bea901540cc0e0ec2dd72599c7a9f7d82c589c01",
+      "infohash": "8aaa9b63c18516f1f419ab4d2955697c88588e3a",
+      "infohash_v2": "121132d59e79c948c2be234d4f6de442d394f83734888a6e8ca30dcbf76878c8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T14:20:16.875Z",
+      "magnet": "magnet:?xt=urn:btih:8aaa9b63c18516f1f419ab4d2955697c88588e3a&xt=urn:btmh:1220121132d59e79c948c2be234d4f6de442d394f83734888a6e8ca30dcbf76878c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolith-semantics%2FALL-Qwen4-35B-A3B-FP8%2Fbea901540cc0e0ec2dd72599c7a9f7d82c589c01%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8aaa9b63c18516f1f419ab4d2955697c88588e3a&xt=urn:btmh:1220121132d59e79c948c2be234d4f6de442d394f83734888a6e8ca30dcbf76878c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolith-semantics%2FALL-Qwen4-35B-A3B-FP8%2Fbea901540cc0e0ec2dd72599c7a9f7d82c589c01%2F"
+  ],
+  "torrents": []
+}

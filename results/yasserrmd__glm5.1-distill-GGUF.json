@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/glm5.1-distill-GGUF",
+  "fetched_at": "2026-12-19T06:53:47.951962+00:00",
+  "owner": "yasserrmd",
+  "model": "glm5.1-distill-GGUF",
+  "swarms": [
+    {
+      "id": "f15e419b-06a7-41de-b994-0e428c7a39f9",
+      "revision": "26ae888b5922467e5eaae75b8d91db614873d4d7",
+      "magnet": "magnet:?xt=urn:btih:1cbe4cc8cebdf25083c5e0ab508fe2bab5df2633&xt=urn:btmh:1220d063357bc8f1dc4487a210e99984c4b9b9986d8ae524136d82c876401f791c80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fglm5.1-distill-GGUF%2F26ae888b5922467e5eaae75b8d91db614873d4d7%2F",
+      "infohash": "1cbe4cc8cebdf25083c5e0ab508fe2bab5df2633",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:01:07.390Z",
+      "infohashV2": "d063357bc8f1dc4487a210e99984c4b9b9986d8ae524136d82c876401f791c80",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "26ae888b5922467e5eaae75b8d91db614873d4d7",
+      "infohash": "1cbe4cc8cebdf25083c5e0ab508fe2bab5df2633",
+      "infohash_v2": "d063357bc8f1dc4487a210e99984c4b9b9986d8ae524136d82c876401f791c80",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:01:07.390Z",
+      "magnet": "magnet:?xt=urn:btih:1cbe4cc8cebdf25083c5e0ab508fe2bab5df2633&xt=urn:btmh:1220d063357bc8f1dc4487a210e99984c4b9b9986d8ae524136d82c876401f791c80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fglm5.1-distill-GGUF%2F26ae888b5922467e5eaae75b8d91db614873d4d7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1cbe4cc8cebdf25083c5e0ab508fe2bab5df2633&xt=urn:btmh:1220d063357bc8f1dc4487a210e99984c4b9b9986d8ae524136d82c876401f791c80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fglm5.1-distill-GGUF%2F26ae888b5922467e5eaae75b8d91db614873d4d7%2F"
+  ],
+  "torrents": []
+}

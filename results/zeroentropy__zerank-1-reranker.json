@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeroentropy/zerank-1-reranker",
+  "fetched_at": "2026-12-19T09:22:08.594957+00:00",
+  "owner": "zeroentropy",
+  "model": "zerank-1-reranker",
+  "swarms": [
+    {
+      "id": "9a6e3255-8021-4073-b0eb-88d5b4da5e15",
+      "revision": "d03c467e29e29c0a16a130a86ce3b62d30116a2c",
+      "magnet": "magnet:?xt=urn:btih:3f6e888e64fd8960a5bd76190431a8f2b437c909&xt=urn:btmh:1220d8bb34ff3bfece1c974cbc11db974e56f4013a88d80e6456863a857340b4c8ac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeroentropy%2Fzerank-1-reranker%2Fd03c467e29e29c0a16a130a86ce3b62d30116a2c%2F",
+      "infohash": "3f6e888e64fd8960a5bd76190431a8f2b437c909",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T21:09:41.399Z",
+      "infohashV2": "d8bb34ff3bfece1c974cbc11db974e56f4013a88d80e6456863a857340b4c8ac",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d03c467e29e29c0a16a130a86ce3b62d30116a2c",
+      "infohash": "3f6e888e64fd8960a5bd76190431a8f2b437c909",
+      "infohash_v2": "d8bb34ff3bfece1c974cbc11db974e56f4013a88d80e6456863a857340b4c8ac",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T21:09:41.399Z",
+      "magnet": "magnet:?xt=urn:btih:3f6e888e64fd8960a5bd76190431a8f2b437c909&xt=urn:btmh:1220d8bb34ff3bfece1c974cbc11db974e56f4013a88d80e6456863a857340b4c8ac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeroentropy%2Fzerank-1-reranker%2Fd03c467e29e29c0a16a130a86ce3b62d30116a2c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3f6e888e64fd8960a5bd76190431a8f2b437c909&xt=urn:btmh:1220d8bb34ff3bfece1c974cbc11db974e56f4013a88d80e6456863a857340b4c8ac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeroentropy%2Fzerank-1-reranker%2Fd03c467e29e29c0a16a130a86ce3b62d30116a2c%2F"
+  ],
+  "torrents": []
+}

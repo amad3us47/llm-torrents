@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuriyvnv/whisper-large-v3-slovenian",
+  "fetched_at": "2026-12-19T08:37:35.077166+00:00",
+  "owner": "yuriyvnv",
+  "model": "whisper-large-v3-slovenian",
+  "swarms": [
+    {
+      "id": "10d169db-e18f-4ac8-ad00-5242f42f839b",
+      "revision": "dfe65bd899b4677574d573bd768639d4f71b979b",
+      "magnet": "magnet:?xt=urn:btih:30dc8065f32161d06bccddd3f46602c779315b5d&xt=urn:btmh:12203c10f1394c9b073b786758277fb249d079a6ca57d927405811b8e153d0914f14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-large-v3-slovenian%2Fdfe65bd899b4677574d573bd768639d4f71b979b%2F",
+      "infohash": "30dc8065f32161d06bccddd3f46602c779315b5d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-14T15:17:14.821Z",
+      "infohashV2": "3c10f1394c9b073b786758277fb249d079a6ca57d927405811b8e153d0914f14",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dfe65bd899b4677574d573bd768639d4f71b979b",
+      "infohash": "30dc8065f32161d06bccddd3f46602c779315b5d",
+      "infohash_v2": "3c10f1394c9b073b786758277fb249d079a6ca57d927405811b8e153d0914f14",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-14T15:17:14.821Z",
+      "magnet": "magnet:?xt=urn:btih:30dc8065f32161d06bccddd3f46602c779315b5d&xt=urn:btmh:12203c10f1394c9b073b786758277fb249d079a6ca57d927405811b8e153d0914f14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-large-v3-slovenian%2Fdfe65bd899b4677574d573bd768639d4f71b979b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:30dc8065f32161d06bccddd3f46602c779315b5d&xt=urn:btmh:12203c10f1394c9b073b786758277fb249d079a6ca57d927405811b8e153d0914f14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-large-v3-slovenian%2Fdfe65bd899b4677574d573bd768639d4f71b979b%2F"
+  ],
+  "torrents": []
+}

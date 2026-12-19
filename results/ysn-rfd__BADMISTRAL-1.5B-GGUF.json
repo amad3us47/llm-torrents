@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/BADMISTRAL-1.5B-GGUF",
+  "fetched_at": "2026-12-19T08:12:31.190520+00:00",
+  "owner": "ysn-rfd",
+  "model": "BADMISTRAL-1.5B-GGUF",
+  "swarms": [
+    {
+      "id": "fbef633c-ef6c-45dd-835e-94ae4cf37f90",
+      "revision": "22548916717f8f7451b2b0f9bb90897be9b1c225",
+      "magnet": "magnet:?xt=urn:btih:48fe4506c7ccc4fd07731ee198391ce12b5799c7&xt=urn:btmh:1220c26bc3697ddffba800f6a7dfb40c4cb2dd679769abdb0e32d569124ad33cfbeb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FBADMISTRAL-1.5B-GGUF%2F22548916717f8f7451b2b0f9bb90897be9b1c225%2F",
+      "infohash": "48fe4506c7ccc4fd07731ee198391ce12b5799c7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T10:50:28.342Z",
+      "infohashV2": "c26bc3697ddffba800f6a7dfb40c4cb2dd679769abdb0e32d569124ad33cfbeb",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "22548916717f8f7451b2b0f9bb90897be9b1c225",
+      "infohash": "48fe4506c7ccc4fd07731ee198391ce12b5799c7",
+      "infohash_v2": "c26bc3697ddffba800f6a7dfb40c4cb2dd679769abdb0e32d569124ad33cfbeb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T10:50:28.342Z",
+      "magnet": "magnet:?xt=urn:btih:48fe4506c7ccc4fd07731ee198391ce12b5799c7&xt=urn:btmh:1220c26bc3697ddffba800f6a7dfb40c4cb2dd679769abdb0e32d569124ad33cfbeb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FBADMISTRAL-1.5B-GGUF%2F22548916717f8f7451b2b0f9bb90897be9b1c225%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:48fe4506c7ccc4fd07731ee198391ce12b5799c7&xt=urn:btmh:1220c26bc3697ddffba800f6a7dfb40c4cb2dd679769abdb0e32d569124ad33cfbeb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FBADMISTRAL-1.5B-GGUF%2F22548916717f8f7451b2b0f9bb90897be9b1c225%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zakarth/violet-1b4-onnx",
+  "fetched_at": "2026-12-19T08:56:50.432427+00:00",
+  "owner": "zakarth",
+  "model": "violet-1b4-onnx",
+  "swarms": [
+    {
+      "id": "d1045574-0e47-436b-910d-4d8e832004b9",
+      "revision": "08396acdf060f34d1e38a765d21af667ebfe82b7",
+      "magnet": "magnet:?xt=urn:btih:2b7e8e1626b447b6bcf859ff503cbecf3dbbe0dd&xt=urn:btmh:122024381351b9d00f678b9f47b1a1623981e017f84170c71764f951d8d7a1574510&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakarth%2Fviolet-1b4-onnx%2F08396acdf060f34d1e38a765d21af667ebfe82b7%2F",
+      "infohash": "2b7e8e1626b447b6bcf859ff503cbecf3dbbe0dd",
+      "license": "cc0-1.0",
+      "reviewedAt": "2026-12-15T05:09:35.767Z",
+      "infohashV2": "24381351b9d00f678b9f47b1a1623981e017f84170c71764f951d8d7a1574510",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "08396acdf060f34d1e38a765d21af667ebfe82b7",
+      "infohash": "2b7e8e1626b447b6bcf859ff503cbecf3dbbe0dd",
+      "infohash_v2": "24381351b9d00f678b9f47b1a1623981e017f84170c71764f951d8d7a1574510",
+      "license": "cc0-1.0",
+      "reviewed_at": "2026-12-15T05:09:35.767Z",
+      "magnet": "magnet:?xt=urn:btih:2b7e8e1626b447b6bcf859ff503cbecf3dbbe0dd&xt=urn:btmh:122024381351b9d00f678b9f47b1a1623981e017f84170c71764f951d8d7a1574510&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakarth%2Fviolet-1b4-onnx%2F08396acdf060f34d1e38a765d21af667ebfe82b7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2b7e8e1626b447b6bcf859ff503cbecf3dbbe0dd&xt=urn:btmh:122024381351b9d00f678b9f47b1a1623981e017f84170c71764f951d8d7a1574510&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakarth%2Fviolet-1b4-onnx%2F08396acdf060f34d1e38a765d21af667ebfe82b7%2F"
+  ],
+  "torrents": []
+}

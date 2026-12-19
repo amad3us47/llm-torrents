@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yiriru/gemma-4-26B-A4B-it-qat-GGUF",
+  "fetched_at": "2026-12-19T07:21:51.336285+00:00",
+  "owner": "Yiriru",
+  "model": "gemma-4-26B-A4B-it-qat-GGUF",
+  "swarms": [
+    {
+      "id": "8dd003c6-758b-484c-a25a-5df8d2903acb",
+      "revision": "419d356149d2b4967874fc0576158100e0ecd6a8",
+      "magnet": "magnet:?xt=urn:btih:fd9eae562699861c182002966a5db5e071df554d&xt=urn:btmh:12201787d2458092efa0284e65f77605b252180d377e1a245f0aa960651902b6e44e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiriru%2Fgemma-4-26B-A4B-it-qat-GGUF%2F419d356149d2b4967874fc0576158100e0ecd6a8%2F",
+      "infohash": "fd9eae562699861c182002966a5db5e071df554d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T22:17:08.613Z",
+      "infohashV2": "1787d2458092efa0284e65f77605b252180d377e1a245f0aa960651902b6e44e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "419d356149d2b4967874fc0576158100e0ecd6a8",
+      "infohash": "fd9eae562699861c182002966a5db5e071df554d",
+      "infohash_v2": "1787d2458092efa0284e65f77605b252180d377e1a245f0aa960651902b6e44e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T22:17:08.613Z",
+      "magnet": "magnet:?xt=urn:btih:fd9eae562699861c182002966a5db5e071df554d&xt=urn:btmh:12201787d2458092efa0284e65f77605b252180d377e1a245f0aa960651902b6e44e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiriru%2Fgemma-4-26B-A4B-it-qat-GGUF%2F419d356149d2b4967874fc0576158100e0ecd6a8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fd9eae562699861c182002966a5db5e071df554d&xt=urn:btmh:12201787d2458092efa0284e65f77605b252180d377e1a245f0aa960651902b6e44e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiriru%2Fgemma-4-26B-A4B-it-qat-GGUF%2F419d356149d2b4967874fc0576158100e0ecd6a8%2F"
+  ],
+  "torrents": []
+}

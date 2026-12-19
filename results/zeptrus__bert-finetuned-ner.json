@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeptrus/bert-finetuned-ner",
+  "fetched_at": "2026-12-19T09:19:07.997950+00:00",
+  "owner": "zeptrus",
+  "model": "bert-finetuned-ner",
+  "swarms": [
+    {
+      "id": "9a737196-a419-459e-8b6a-121f0d6b5eec",
+      "revision": "15e48fda65a6a350044a9e66415a187f64a44da9",
+      "magnet": "magnet:?xt=urn:btih:6814c13829997600ff85cc431bfe30c39e9bdc9f&xt=urn:btmh:122026d39fa843bbf9432fa2a1fa9cd674c1703ce85aeea61b941e06033185391dea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeptrus%2Fbert-finetuned-ner%2F15e48fda65a6a350044a9e66415a187f64a44da9%2F",
+      "infohash": "6814c13829997600ff85cc431bfe30c39e9bdc9f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T00:14:07.863Z",
+      "infohashV2": "26d39fa843bbf9432fa2a1fa9cd674c1703ce85aeea61b941e06033185391dea",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "15e48fda65a6a350044a9e66415a187f64a44da9",
+      "infohash": "6814c13829997600ff85cc431bfe30c39e9bdc9f",
+      "infohash_v2": "26d39fa843bbf9432fa2a1fa9cd674c1703ce85aeea61b941e06033185391dea",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T00:14:07.863Z",
+      "magnet": "magnet:?xt=urn:btih:6814c13829997600ff85cc431bfe30c39e9bdc9f&xt=urn:btmh:122026d39fa843bbf9432fa2a1fa9cd674c1703ce85aeea61b941e06033185391dea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeptrus%2Fbert-finetuned-ner%2F15e48fda65a6a350044a9e66415a187f64a44da9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6814c13829997600ff85cc431bfe30c39e9bdc9f&xt=urn:btmh:122026d39fa843bbf9432fa2a1fa9cd674c1703ce85aeea61b941e06033185391dea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeptrus%2Fbert-finetuned-ner%2F15e48fda65a6a350044a9e66415a187f64a44da9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/whisper-large-v3-turbo-CT2",
+  "fetched_at": "2026-12-19T07:56:35.966104+00:00",
+  "owner": "Younicorn",
+  "model": "whisper-large-v3-turbo-CT2",
+  "swarms": [
+    {
+      "id": "359a8865-072c-45a7-a9ce-6be935a1718b",
+      "revision": "06b43193a94180a0bad3cdf7853059bc581cf1ed",
+      "magnet": "magnet:?xt=urn:btih:d334554984996b28bbd102a50fb3809bd033ce7b&xt=urn:btmh:1220936c72f9c041303bf2cdb9d61c480a983a9d80b0de505cba0f7b05a6455ebcf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-large-v3-turbo-CT2%2F06b43193a94180a0bad3cdf7853059bc581cf1ed%2F",
+      "infohash": "d334554984996b28bbd102a50fb3809bd033ce7b",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T03:43:37.011Z",
+      "infohashV2": "936c72f9c041303bf2cdb9d61c480a983a9d80b0de505cba0f7b05a6455ebcf9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "06b43193a94180a0bad3cdf7853059bc581cf1ed",
+      "infohash": "d334554984996b28bbd102a50fb3809bd033ce7b",
+      "infohash_v2": "936c72f9c041303bf2cdb9d61c480a983a9d80b0de505cba0f7b05a6455ebcf9",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T03:43:37.011Z",
+      "magnet": "magnet:?xt=urn:btih:d334554984996b28bbd102a50fb3809bd033ce7b&xt=urn:btmh:1220936c72f9c041303bf2cdb9d61c480a983a9d80b0de505cba0f7b05a6455ebcf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-large-v3-turbo-CT2%2F06b43193a94180a0bad3cdf7853059bc581cf1ed%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d334554984996b28bbd102a50fb3809bd033ce7b&xt=urn:btmh:1220936c72f9c041303bf2cdb9d61c480a983a9d80b0de505cba0f7b05a6455ebcf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-large-v3-turbo-CT2%2F06b43193a94180a0bad3cdf7853059bc581cf1ed%2F"
+  ],
+  "torrents": []
+}

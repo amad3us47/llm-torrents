@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/moonshine-tiny-ONNX",
+  "fetched_at": "2026-12-19T07:54:03.858094+00:00",
+  "owner": "Younicorn",
+  "model": "moonshine-tiny-ONNX",
+  "swarms": [
+    {
+      "id": "7218fd69-d75b-40f5-bd8d-ead5517fb4eb",
+      "revision": "f0382def6812d992f21189642ebad7de5e780152",
+      "magnet": "magnet:?xt=urn:btih:ccb99e6ff87c72dfaaf0253d3ef53b4036d1d422&xt=urn:btmh:122070e804ed28545aedb84a36a7c13e500baca3abc452391184355950a81c1f3938&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmoonshine-tiny-ONNX%2Ff0382def6812d992f21189642ebad7de5e780152%2F",
+      "infohash": "ccb99e6ff87c72dfaaf0253d3ef53b4036d1d422",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T02:42:11.709Z",
+      "infohashV2": "70e804ed28545aedb84a36a7c13e500baca3abc452391184355950a81c1f3938",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f0382def6812d992f21189642ebad7de5e780152",
+      "infohash": "ccb99e6ff87c72dfaaf0253d3ef53b4036d1d422",
+      "infohash_v2": "70e804ed28545aedb84a36a7c13e500baca3abc452391184355950a81c1f3938",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T02:42:11.709Z",
+      "magnet": "magnet:?xt=urn:btih:ccb99e6ff87c72dfaaf0253d3ef53b4036d1d422&xt=urn:btmh:122070e804ed28545aedb84a36a7c13e500baca3abc452391184355950a81c1f3938&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmoonshine-tiny-ONNX%2Ff0382def6812d992f21189642ebad7de5e780152%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ccb99e6ff87c72dfaaf0253d3ef53b4036d1d422&xt=urn:btmh:122070e804ed28545aedb84a36a7c13e500baca3abc452391184355950a81c1f3938&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmoonshine-tiny-ONNX%2Ff0382def6812d992f21189642ebad7de5e780152%2F"
+  ],
+  "torrents": []
+}

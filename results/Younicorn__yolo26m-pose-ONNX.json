@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/yolo26m-pose-ONNX",
+  "fetched_at": "2026-12-19T07:57:11.514073+00:00",
+  "owner": "Younicorn",
+  "model": "yolo26m-pose-ONNX",
+  "swarms": [
+    {
+      "id": "55d09dbc-e339-4306-bf00-91322b9a5d01",
+      "revision": "163252c8b756bba902953cae9ab06921c9ff5aa8",
+      "magnet": "magnet:?xt=urn:btih:670c60943d76947857a839ea7e8a0e175ee829df&xt=urn:btmh:1220b0501d65d8dbc726512714b01907fd711f5ae4b51bdd1de4a14c3f4454c92cc6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo26m-pose-ONNX%2F163252c8b756bba902953cae9ab06921c9ff5aa8%2F",
+      "infohash": "670c60943d76947857a839ea7e8a0e175ee829df",
+      "license": "agpl-3.0",
+      "reviewedAt": "2026-12-12T01:40:12.422Z",
+      "infohashV2": "b0501d65d8dbc726512714b01907fd711f5ae4b51bdd1de4a14c3f4454c92cc6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "163252c8b756bba902953cae9ab06921c9ff5aa8",
+      "infohash": "670c60943d76947857a839ea7e8a0e175ee829df",
+      "infohash_v2": "b0501d65d8dbc726512714b01907fd711f5ae4b51bdd1de4a14c3f4454c92cc6",
+      "license": "agpl-3.0",
+      "reviewed_at": "2026-12-12T01:40:12.422Z",
+      "magnet": "magnet:?xt=urn:btih:670c60943d76947857a839ea7e8a0e175ee829df&xt=urn:btmh:1220b0501d65d8dbc726512714b01907fd711f5ae4b51bdd1de4a14c3f4454c92cc6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo26m-pose-ONNX%2F163252c8b756bba902953cae9ab06921c9ff5aa8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:670c60943d76947857a839ea7e8a0e175ee829df&xt=urn:btmh:1220b0501d65d8dbc726512714b01907fd711f5ae4b51bdd1de4a14c3f4454c92cc6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo26m-pose-ONNX%2F163252c8b756bba902953cae9ab06921c9ff5aa8%2F"
+  ],
+  "torrents": []
+}

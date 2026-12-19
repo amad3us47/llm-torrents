@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-30B-A3B-Instruct-2507-NVFP4",
+  "fetched_at": "2026-12-19T06:07:57.592608+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-30B-A3B-Instruct-2507-NVFP4",
+  "swarms": [
+    {
+      "id": "e28385bd-a7f9-46a0-8d0a-aed2a374b11d",
+      "revision": "39feeb49d7c33a9720906b8e41468af470e29287",
+      "magnet": "magnet:?xt=urn:btih:5df2333796b4d9add6cca827447b7034adc17d02&xt=urn:btmh:1220fcbe2f5d58d85bdfb849c0eb0115a2f8e98320c39383b50f302a7baf4246a543&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-30B-A3B-Instruct-2507-NVFP4%2F39feeb49d7c33a9720906b8e41468af470e29287%2F",
+      "infohash": "5df2333796b4d9add6cca827447b7034adc17d02",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T20:59:58.491Z",
+      "infohashV2": "fcbe2f5d58d85bdfb849c0eb0115a2f8e98320c39383b50f302a7baf4246a543",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "39feeb49d7c33a9720906b8e41468af470e29287",
+      "infohash": "5df2333796b4d9add6cca827447b7034adc17d02",
+      "infohash_v2": "fcbe2f5d58d85bdfb849c0eb0115a2f8e98320c39383b50f302a7baf4246a543",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T20:59:58.491Z",
+      "magnet": "magnet:?xt=urn:btih:5df2333796b4d9add6cca827447b7034adc17d02&xt=urn:btmh:1220fcbe2f5d58d85bdfb849c0eb0115a2f8e98320c39383b50f302a7baf4246a543&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-30B-A3B-Instruct-2507-NVFP4%2F39feeb49d7c33a9720906b8e41468af470e29287%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5df2333796b4d9add6cca827447b7034adc17d02&xt=urn:btmh:1220fcbe2f5d58d85bdfb849c0eb0115a2f8e98320c39383b50f302a7baf4246a543&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-30B-A3B-Instruct-2507-NVFP4%2F39feeb49d7c33a9720906b8e41468af470e29287%2F"
+  ],
+  "torrents": []
+}

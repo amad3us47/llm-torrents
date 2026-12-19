@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yomilimi/ko_Jeolla_test",
+  "fetched_at": "2026-12-19T07:38:56.941790+00:00",
+  "owner": "yomilimi",
+  "model": "ko_Jeolla_test",
+  "swarms": [
+    {
+      "id": "58df28ab-c1b2-4194-8316-77c3e560980d",
+      "revision": "7beda000aac6809604bd2e468040f877afb12394",
+      "magnet": "magnet:?xt=urn:btih:81f079a2094c03b63f3737f06ba2d1c7ff1d9efb&xt=urn:btmh:1220c1fa59884fa0f3ec4ab72026b375e74d554c6dd5f4fe137db0845d691cf9aae6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyomilimi%2Fko_Jeolla_test%2F7beda000aac6809604bd2e468040f877afb12394%2F",
+      "infohash": "81f079a2094c03b63f3737f06ba2d1c7ff1d9efb",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T19:23:14.244Z",
+      "infohashV2": "c1fa59884fa0f3ec4ab72026b375e74d554c6dd5f4fe137db0845d691cf9aae6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7beda000aac6809604bd2e468040f877afb12394",
+      "infohash": "81f079a2094c03b63f3737f06ba2d1c7ff1d9efb",
+      "infohash_v2": "c1fa59884fa0f3ec4ab72026b375e74d554c6dd5f4fe137db0845d691cf9aae6",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T19:23:14.244Z",
+      "magnet": "magnet:?xt=urn:btih:81f079a2094c03b63f3737f06ba2d1c7ff1d9efb&xt=urn:btmh:1220c1fa59884fa0f3ec4ab72026b375e74d554c6dd5f4fe137db0845d691cf9aae6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyomilimi%2Fko_Jeolla_test%2F7beda000aac6809604bd2e468040f877afb12394%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:81f079a2094c03b63f3737f06ba2d1c7ff1d9efb&xt=urn:btmh:1220c1fa59884fa0f3ec4ab72026b375e74d554c6dd5f4fe137db0845d691cf9aae6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyomilimi%2Fko_Jeolla_test%2F7beda000aac6809604bd2e468040f877afb12394%2F"
+  ],
+  "torrents": []
+}

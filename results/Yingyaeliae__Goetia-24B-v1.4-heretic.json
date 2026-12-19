@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yingyaeliae/Goetia-24B-v1.4-heretic",
+  "fetched_at": "2026-12-19T07:19:23.200412+00:00",
+  "owner": "Yingyaeliae",
+  "model": "Goetia-24B-v1.4-heretic",
+  "swarms": [
+    {
+      "id": "f18ea956-8a53-41ce-825c-56125399e42e",
+      "revision": "d3020a5a3a456a1ef62d65d6446b455fb6437c7f",
+      "magnet": "magnet:?xt=urn:btih:17b19c122dc178bdc8608da1c9751ff055672232&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYingyaeliae%2FGoetia-24B-v1.4-heretic%2Fd3020a5a3a456a1ef62d65d6446b455fb6437c7f%2F",
+      "infohash": "17b19c122dc178bdc8608da1c9751ff055672232",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-01T04:28:07.414Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d3020a5a3a456a1ef62d65d6446b455fb6437c7f",
+      "infohash": "17b19c122dc178bdc8608da1c9751ff055672232",
+      "infohash_v2": null,
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-01T04:28:07.414Z",
+      "magnet": "magnet:?xt=urn:btih:17b19c122dc178bdc8608da1c9751ff055672232&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYingyaeliae%2FGoetia-24B-v1.4-heretic%2Fd3020a5a3a456a1ef62d65d6446b455fb6437c7f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:17b19c122dc178bdc8608da1c9751ff055672232&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYingyaeliae%2FGoetia-24B-v1.4-heretic%2Fd3020a5a3a456a1ef62d65d6446b455fb6437c7f%2F"
+  ],
+  "torrents": []
+}

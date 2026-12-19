@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yirenl2/esconv-bart-large",
+  "fetched_at": "2026-12-19T07:21:37.496649+00:00",
+  "owner": "yirenl2",
+  "model": "esconv-bart-large",
+  "swarms": [
+    {
+      "id": "fc7cc10b-ee90-471a-94da-bee5b5917b21",
+      "revision": "51cdaf4eed77a30f80bc0111d3d0f6579bd5c389",
+      "magnet": "magnet:?xt=urn:btih:09ec6ed1895c121dbf2d3d09b5aa35bd5d8705b8&xt=urn:btmh:122076152a49d659d54bf8f80759acfa64b06bc4af50ad1bfb4bc6d9512b657e9a97&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyirenl2%2Fesconv-bart-large%2F51cdaf4eed77a30f80bc0111d3d0f6579bd5c389%2F",
+      "infohash": "09ec6ed1895c121dbf2d3d09b5aa35bd5d8705b8",
+      "license": "mit",
+      "reviewedAt": "2026-11-28T17:41:17.770Z",
+      "infohashV2": "76152a49d659d54bf8f80759acfa64b06bc4af50ad1bfb4bc6d9512b657e9a97",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "51cdaf4eed77a30f80bc0111d3d0f6579bd5c389",
+      "infohash": "09ec6ed1895c121dbf2d3d09b5aa35bd5d8705b8",
+      "infohash_v2": "76152a49d659d54bf8f80759acfa64b06bc4af50ad1bfb4bc6d9512b657e9a97",
+      "license": "mit",
+      "reviewed_at": "2026-11-28T17:41:17.770Z",
+      "magnet": "magnet:?xt=urn:btih:09ec6ed1895c121dbf2d3d09b5aa35bd5d8705b8&xt=urn:btmh:122076152a49d659d54bf8f80759acfa64b06bc4af50ad1bfb4bc6d9512b657e9a97&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyirenl2%2Fesconv-bart-large%2F51cdaf4eed77a30f80bc0111d3d0f6579bd5c389%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:09ec6ed1895c121dbf2d3d09b5aa35bd5d8705b8&xt=urn:btmh:122076152a49d659d54bf8f80759acfa64b06bc4af50ad1bfb4bc6d9512b657e9a97&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyirenl2%2Fesconv-bart-large%2F51cdaf4eed77a30f80bc0111d3d0f6579bd5c389%2F"
+  ],
+  "torrents": []
+}

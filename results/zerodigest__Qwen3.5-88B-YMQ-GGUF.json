@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodigest/Qwen3.5-88B-YMQ-GGUF",
+  "fetched_at": "2026-12-19T09:21:48.637051+00:00",
+  "owner": "zerodigest",
+  "model": "Qwen3.5-88B-YMQ-GGUF",
+  "swarms": [
+    {
+      "id": "354c02a7-f320-4dc0-b18a-8bbbd0385da2",
+      "revision": "3db535e350c290da2d17dc6f3022753530d9e123",
+      "magnet": "magnet:?xt=urn:btih:b23a78c1e33390a39a49f5bca911a6765e85ea01&xt=urn:btmh:1220bb0898e9c72a25af16fbfecd2e534c4126b1ce10e373a4c99b923c2d25c337b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.5-88B-YMQ-GGUF%2F3db535e350c290da2d17dc6f3022753530d9e123%2F",
+      "infohash": "b23a78c1e33390a39a49f5bca911a6765e85ea01",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:49:19.420Z",
+      "infohashV2": "bb0898e9c72a25af16fbfecd2e534c4126b1ce10e373a4c99b923c2d25c337b2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3db535e350c290da2d17dc6f3022753530d9e123",
+      "infohash": "b23a78c1e33390a39a49f5bca911a6765e85ea01",
+      "infohash_v2": "bb0898e9c72a25af16fbfecd2e534c4126b1ce10e373a4c99b923c2d25c337b2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:49:19.420Z",
+      "magnet": "magnet:?xt=urn:btih:b23a78c1e33390a39a49f5bca911a6765e85ea01&xt=urn:btmh:1220bb0898e9c72a25af16fbfecd2e534c4126b1ce10e373a4c99b923c2d25c337b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.5-88B-YMQ-GGUF%2F3db535e350c290da2d17dc6f3022753530d9e123%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b23a78c1e33390a39a49f5bca911a6765e85ea01&xt=urn:btmh:1220bb0898e9c72a25af16fbfecd2e534c4126b1ce10e373a4c99b923c2d25c337b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.5-88B-YMQ-GGUF%2F3db535e350c290da2d17dc6f3022753530d9e123%2F"
+  ],
+  "torrents": []
+}

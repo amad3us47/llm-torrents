@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaakirio/gemma-4-12b-it-uncensored",
+  "fetched_at": "2026-12-19T08:49:16.757294+00:00",
+  "owner": "zaakirio",
+  "model": "gemma-4-12b-it-uncensored",
+  "swarms": [
+    {
+      "id": "74ec2e85-dc6c-4347-88bf-a2bff62cea59",
+      "revision": "5fdfef5f3aa9dd3c680a22078f2aa97b4a31c919",
+      "magnet": "",
+      "infohash": "ac772850b6fbd8218903b0cfa580d89fdb070fc7",
+      "license": "gemma",
+      "reviewedAt": "2026-12-08T12:45:49.701Z",
+      "infohashV2": "2caa70dd6ef38e0ca5605f6d1035b0f9946e7362171d65d6e413b0a434d1f3e6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5fdfef5f3aa9dd3c680a22078f2aa97b4a31c919",
+      "infohash": "ac772850b6fbd8218903b0cfa580d89fdb070fc7",
+      "infohash_v2": "2caa70dd6ef38e0ca5605f6d1035b0f9946e7362171d65d6e413b0a434d1f3e6",
+      "license": "gemma",
+      "reviewed_at": "2026-12-08T12:45:49.701Z",
+      "magnet": "magnet:?xt=urn:btih:ac772850b6fbd8218903b0cfa580d89fdb070fc7&dn=gemma-4-12b-it-uncensored"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ac772850b6fbd8218903b0cfa580d89fdb070fc7&dn=gemma-4-12b-it-uncensored"
+  ],
+  "torrents": []
+}

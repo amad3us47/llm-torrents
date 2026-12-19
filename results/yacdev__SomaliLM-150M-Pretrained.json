@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yacdev/SomaliLM-150M-Pretrained",
+  "fetched_at": "2026-12-19T06:22:28.070347+00:00",
+  "owner": "yacdev",
+  "model": "SomaliLM-150M-Pretrained",
+  "swarms": [
+    {
+      "id": "0e4c7271-fa12-4a1a-9cf8-67cff8a45db9",
+      "revision": "fd3de6729d2e3e3d77884baebe0198eb4bd4b248",
+      "magnet": "magnet:?xt=urn:btih:37a4198a1c3afce7bbd5e1345d9abeae61504d23&xt=urn:btmh:1220182c69167feb91d9c7324a3745c593d4439a6f32f58f5d24ad8e14ee2baf179f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyacdev%2FSomaliLM-150M-Pretrained%2Ffd3de6729d2e3e3d77884baebe0198eb4bd4b248%2F",
+      "infohash": "37a4198a1c3afce7bbd5e1345d9abeae61504d23",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T19:44:05.037Z",
+      "infohashV2": "182c69167feb91d9c7324a3745c593d4439a6f32f58f5d24ad8e14ee2baf179f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fd3de6729d2e3e3d77884baebe0198eb4bd4b248",
+      "infohash": "37a4198a1c3afce7bbd5e1345d9abeae61504d23",
+      "infohash_v2": "182c69167feb91d9c7324a3745c593d4439a6f32f58f5d24ad8e14ee2baf179f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T19:44:05.037Z",
+      "magnet": "magnet:?xt=urn:btih:37a4198a1c3afce7bbd5e1345d9abeae61504d23&xt=urn:btmh:1220182c69167feb91d9c7324a3745c593d4439a6f32f58f5d24ad8e14ee2baf179f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyacdev%2FSomaliLM-150M-Pretrained%2Ffd3de6729d2e3e3d77884baebe0198eb4bd4b248%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:37a4198a1c3afce7bbd5e1345d9abeae61504d23&xt=urn:btmh:1220182c69167feb91d9c7324a3745c593d4439a6f32f58f5d24ad8e14ee2baf179f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyacdev%2FSomaliLM-150M-Pretrained%2Ffd3de6729d2e3e3d77884baebe0198eb4bd4b248%2F"
+  ],
+  "torrents": []
+}

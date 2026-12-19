@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yevhenkost/claim-detection-claimbuster-binary-TinyBERT_General_4L_312D",
+  "fetched_at": "2026-12-19T07:11:04.955400+00:00",
+  "owner": "yevhenkost",
+  "model": "claim-detection-claimbuster-binary-TinyBERT_General_4L_312D",
+  "swarms": [
+    {
+      "id": "cdd03e3e-a57f-4260-9e3d-63b59e912642",
+      "revision": "54519653400fb03f65b6de7dfe434dbf826343a4",
+      "magnet": "magnet:?xt=urn:btih:00fe30fa6a1ce1f93d393ea80611c685ae11429a&xt=urn:btmh:12207b65e122ea7ff4db12f89b62ba521966403be6780b26b79ba1f68e82d95a32c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyevhenkost%2Fclaim-detection-claimbuster-binary-TinyBERT_General_4L_312D%2F54519653400fb03f65b6de7dfe434dbf826343a4%2F",
+      "infohash": "00fe30fa6a1ce1f93d393ea80611c685ae11429a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-31T23:36:39.282Z",
+      "infohashV2": "7b65e122ea7ff4db12f89b62ba521966403be6780b26b79ba1f68e82d95a32c2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "54519653400fb03f65b6de7dfe434dbf826343a4",
+      "infohash": "00fe30fa6a1ce1f93d393ea80611c685ae11429a",
+      "infohash_v2": "7b65e122ea7ff4db12f89b62ba521966403be6780b26b79ba1f68e82d95a32c2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-31T23:36:39.282Z",
+      "magnet": "magnet:?xt=urn:btih:00fe30fa6a1ce1f93d393ea80611c685ae11429a&xt=urn:btmh:12207b65e122ea7ff4db12f89b62ba521966403be6780b26b79ba1f68e82d95a32c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyevhenkost%2Fclaim-detection-claimbuster-binary-TinyBERT_General_4L_312D%2F54519653400fb03f65b6de7dfe434dbf826343a4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:00fe30fa6a1ce1f93d393ea80611c685ae11429a&xt=urn:btmh:12207b65e122ea7ff4db12f89b62ba521966403be6780b26b79ba1f68e82d95a32c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyevhenkost%2Fclaim-detection-claimbuster-binary-TinyBERT_General_4L_312D%2F54519653400fb03f65b6de7dfe434dbf826343a4%2F"
+  ],
+  "torrents": []
+}

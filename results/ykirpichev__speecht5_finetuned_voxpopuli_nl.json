@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykirpichev/speecht5_finetuned_voxpopuli_nl",
+  "fetched_at": "2026-12-19T07:28:30.625302+00:00",
+  "owner": "ykirpichev",
+  "model": "speecht5_finetuned_voxpopuli_nl",
+  "swarms": [
+    {
+      "id": "3f72e012-2657-43c2-bd1a-c5173a6bcd8e",
+      "revision": "3e27a3e8db04135280b16a6f8b7aae3509f8f118",
+      "magnet": "magnet:?xt=urn:btih:4985a821f66864b6448ccbb51c4b1e70190b7f9f&xt=urn:btmh:12205eee5629684e00c36195aa111bff8fa07a2e203ef1cd4c0327dbcbc17117a1e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykirpichev%2Fspeecht5_finetuned_voxpopuli_nl%2F3e27a3e8db04135280b16a6f8b7aae3509f8f118%2F",
+      "infohash": "4985a821f66864b6448ccbb51c4b1e70190b7f9f",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T05:12:55.904Z",
+      "infohashV2": "5eee5629684e00c36195aa111bff8fa07a2e203ef1cd4c0327dbcbc17117a1e2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3e27a3e8db04135280b16a6f8b7aae3509f8f118",
+      "infohash": "4985a821f66864b6448ccbb51c4b1e70190b7f9f",
+      "infohash_v2": "5eee5629684e00c36195aa111bff8fa07a2e203ef1cd4c0327dbcbc17117a1e2",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T05:12:55.904Z",
+      "magnet": "magnet:?xt=urn:btih:4985a821f66864b6448ccbb51c4b1e70190b7f9f&xt=urn:btmh:12205eee5629684e00c36195aa111bff8fa07a2e203ef1cd4c0327dbcbc17117a1e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykirpichev%2Fspeecht5_finetuned_voxpopuli_nl%2F3e27a3e8db04135280b16a6f8b7aae3509f8f118%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4985a821f66864b6448ccbb51c4b1e70190b7f9f&xt=urn:btmh:12205eee5629684e00c36195aa111bff8fa07a2e203ef1cd4c0327dbcbc17117a1e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykirpichev%2Fspeecht5_finetuned_voxpopuli_nl%2F3e27a3e8db04135280b16a6f8b7aae3509f8f118%2F"
+  ],
+  "torrents": []
+}

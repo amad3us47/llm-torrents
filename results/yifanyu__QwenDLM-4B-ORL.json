@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yifanyu/QwenDLM-4B-ORL",
+  "fetched_at": "2026-12-19T07:15:43.547532+00:00",
+  "owner": "yifanyu",
+  "model": "QwenDLM-4B-ORL",
+  "swarms": [
+    {
+      "id": "8ad97f03-00ba-4dc2-93dc-ea75cbdf11ee",
+      "revision": "80cb0fe1bbab6b5171957c2da63db45953459a94",
+      "magnet": "magnet:?xt=urn:btih:809b2e79ff6e8e74b65efd1edcecd7909c31e8f2&xt=urn:btmh:1220b9b97554bd220cb78277429bddcc5b1679c7e59c5d1a0db02ffdefd8d4657fe7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FQwenDLM-4B-ORL%2F80cb0fe1bbab6b5171957c2da63db45953459a94%2F",
+      "infohash": "809b2e79ff6e8e74b65efd1edcecd7909c31e8f2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T14:29:54.659Z",
+      "infohashV2": "b9b97554bd220cb78277429bddcc5b1679c7e59c5d1a0db02ffdefd8d4657fe7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "80cb0fe1bbab6b5171957c2da63db45953459a94",
+      "infohash": "809b2e79ff6e8e74b65efd1edcecd7909c31e8f2",
+      "infohash_v2": "b9b97554bd220cb78277429bddcc5b1679c7e59c5d1a0db02ffdefd8d4657fe7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T14:29:54.659Z",
+      "magnet": "magnet:?xt=urn:btih:809b2e79ff6e8e74b65efd1edcecd7909c31e8f2&xt=urn:btmh:1220b9b97554bd220cb78277429bddcc5b1679c7e59c5d1a0db02ffdefd8d4657fe7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FQwenDLM-4B-ORL%2F80cb0fe1bbab6b5171957c2da63db45953459a94%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:809b2e79ff6e8e74b65efd1edcecd7909c31e8f2&xt=urn:btmh:1220b9b97554bd220cb78277429bddcc5b1679c7e59c5d1a0db02ffdefd8d4657fe7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FQwenDLM-4B-ORL%2F80cb0fe1bbab6b5171957c2da63db45953459a94%2F"
+  ],
+  "torrents": []
+}

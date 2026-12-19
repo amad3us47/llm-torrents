@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YCF-AI/MiniCPM-V-4.6-Huihui-abliterated-8bit-MLX",
+  "fetched_at": "2026-12-19T06:59:32.580788+00:00",
+  "owner": "YCF-AI",
+  "model": "MiniCPM-V-4.6-Huihui-abliterated-8bit-MLX",
+  "swarms": [
+    {
+      "id": "8ac0620c-e4d7-4516-b9c1-41ffb299e99d",
+      "revision": "846372430beef7f7d10a1229417422ec60531b45",
+      "magnet": "magnet:?xt=urn:btih:854d4cbf460bbf93c3ca9dd6eab3e7d78320d10e&xt=urn:btmh:122024dbcf2d9ff0bb7bd1122fa6fed39ae034a9ff565b6b99fde0938e62d235d554&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FMiniCPM-V-4.6-Huihui-abliterated-8bit-MLX%2F846372430beef7f7d10a1229417422ec60531b45%2F",
+      "infohash": "854d4cbf460bbf93c3ca9dd6eab3e7d78320d10e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T00:50:03.060Z",
+      "infohashV2": "24dbcf2d9ff0bb7bd1122fa6fed39ae034a9ff565b6b99fde0938e62d235d554",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "846372430beef7f7d10a1229417422ec60531b45",
+      "infohash": "854d4cbf460bbf93c3ca9dd6eab3e7d78320d10e",
+      "infohash_v2": "24dbcf2d9ff0bb7bd1122fa6fed39ae034a9ff565b6b99fde0938e62d235d554",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T00:50:03.060Z",
+      "magnet": "magnet:?xt=urn:btih:854d4cbf460bbf93c3ca9dd6eab3e7d78320d10e&xt=urn:btmh:122024dbcf2d9ff0bb7bd1122fa6fed39ae034a9ff565b6b99fde0938e62d235d554&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FMiniCPM-V-4.6-Huihui-abliterated-8bit-MLX%2F846372430beef7f7d10a1229417422ec60531b45%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:854d4cbf460bbf93c3ca9dd6eab3e7d78320d10e&xt=urn:btmh:122024dbcf2d9ff0bb7bd1122fa6fed39ae034a9ff565b6b99fde0938e62d235d554&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FMiniCPM-V-4.6-Huihui-abliterated-8bit-MLX%2F846372430beef7f7d10a1229417422ec60531b45%2F"
+  ],
+  "torrents": []
+}

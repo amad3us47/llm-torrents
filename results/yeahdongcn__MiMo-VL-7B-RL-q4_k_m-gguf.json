@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeahdongcn/MiMo-VL-7B-RL-q4_k_m-gguf",
+  "fetched_at": "2026-12-19T07:01:22.618098+00:00",
+  "owner": "yeahdongcn",
+  "model": "MiMo-VL-7B-RL-q4_k_m-gguf",
+  "swarms": [
+    {
+      "id": "a1bb343e-cf64-4c49-a0d4-8791b5e9debd",
+      "revision": "619d61057b68a2eb35f8caf9064bce4c240345e0",
+      "magnet": "magnet:?xt=urn:btih:6d0a111395235c7b02c72f52009af130de89b27d&xt=urn:btmh:122066948559d674d4fb99fb2d4f83369187a9a5705bcce0b371af37a63c633955ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahdongcn%2FMiMo-VL-7B-RL-q4_k_m-gguf%2F619d61057b68a2eb35f8caf9064bce4c240345e0%2F",
+      "infohash": "6d0a111395235c7b02c72f52009af130de89b27d",
+      "license": "mit",
+      "reviewedAt": "2026-11-23T17:42:34.387Z",
+      "infohashV2": "66948559d674d4fb99fb2d4f83369187a9a5705bcce0b371af37a63c633955ce",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "619d61057b68a2eb35f8caf9064bce4c240345e0",
+      "infohash": "6d0a111395235c7b02c72f52009af130de89b27d",
+      "infohash_v2": "66948559d674d4fb99fb2d4f83369187a9a5705bcce0b371af37a63c633955ce",
+      "license": "mit",
+      "reviewed_at": "2026-11-23T17:42:34.387Z",
+      "magnet": "magnet:?xt=urn:btih:6d0a111395235c7b02c72f52009af130de89b27d&xt=urn:btmh:122066948559d674d4fb99fb2d4f83369187a9a5705bcce0b371af37a63c633955ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahdongcn%2FMiMo-VL-7B-RL-q4_k_m-gguf%2F619d61057b68a2eb35f8caf9064bce4c240345e0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6d0a111395235c7b02c72f52009af130de89b27d&xt=urn:btmh:122066948559d674d4fb99fb2d4f83369187a9a5705bcce0b371af37a63c633955ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahdongcn%2FMiMo-VL-7B-RL-q4_k_m-gguf%2F619d61057b68a2eb35f8caf9064bce4c240345e0%2F"
+  ],
+  "torrents": []
+}

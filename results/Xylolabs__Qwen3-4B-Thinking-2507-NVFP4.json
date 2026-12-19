@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-4B-Thinking-2507-NVFP4",
+  "fetched_at": "2026-12-19T06:09:03.550737+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-4B-Thinking-2507-NVFP4",
+  "swarms": [
+    {
+      "id": "29f0669f-6782-4072-acd5-fae12c0a08df",
+      "revision": "dd6a23febfa972902c67b5b01dd26d39f61457a2",
+      "magnet": "magnet:?xt=urn:btih:f4ae7e64d75b4febc2e5783f8e3aafef3f232d8a&xt=urn:btmh:122022a59b4200b25468de7fa6c9db8dbf79982ef9579640d3d6887f71970e1c6c23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Thinking-2507-NVFP4%2Fdd6a23febfa972902c67b5b01dd26d39f61457a2%2F",
+      "infohash": "f4ae7e64d75b4febc2e5783f8e3aafef3f232d8a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T18:25:48.390Z",
+      "infohashV2": "22a59b4200b25468de7fa6c9db8dbf79982ef9579640d3d6887f71970e1c6c23",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dd6a23febfa972902c67b5b01dd26d39f61457a2",
+      "infohash": "f4ae7e64d75b4febc2e5783f8e3aafef3f232d8a",
+      "infohash_v2": "22a59b4200b25468de7fa6c9db8dbf79982ef9579640d3d6887f71970e1c6c23",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T18:25:48.390Z",
+      "magnet": "magnet:?xt=urn:btih:f4ae7e64d75b4febc2e5783f8e3aafef3f232d8a&xt=urn:btmh:122022a59b4200b25468de7fa6c9db8dbf79982ef9579640d3d6887f71970e1c6c23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Thinking-2507-NVFP4%2Fdd6a23febfa972902c67b5b01dd26d39f61457a2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f4ae7e64d75b4febc2e5783f8e3aafef3f232d8a&xt=urn:btmh:122022a59b4200b25468de7fa6c9db8dbf79982ef9579640d3d6887f71970e1c6c23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Thinking-2507-NVFP4%2Fdd6a23febfa972902c67b5b01dd26d39f61457a2%2F"
+  ],
+  "torrents": []
+}

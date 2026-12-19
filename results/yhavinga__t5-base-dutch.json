@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhavinga/t5-base-dutch",
+  "fetched_at": "2026-12-19T07:13:13.044820+00:00",
+  "owner": "yhavinga",
+  "model": "t5-base-dutch",
+  "swarms": [
+    {
+      "id": "633c7728-8acf-455e-8369-d50aced885bd",
+      "revision": "2857f72a2b0b9a9ad4c994665db707d537a43ea0",
+      "magnet": "magnet:?xt=urn:btih:e6c39cf31c0c953f29b5810c3e119d02976786d1&xt=urn:btmh:1220198e9a9fe554bf10b08f0be6d58ecfc4c381c9d532a238c9031ad55969a8a3c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-base-dutch%2F2857f72a2b0b9a9ad4c994665db707d537a43ea0%2F",
+      "infohash": "e6c39cf31c0c953f29b5810c3e119d02976786d1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:32:18.285Z",
+      "infohashV2": "198e9a9fe554bf10b08f0be6d58ecfc4c381c9d532a238c9031ad55969a8a3c4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2857f72a2b0b9a9ad4c994665db707d537a43ea0",
+      "infohash": "e6c39cf31c0c953f29b5810c3e119d02976786d1",
+      "infohash_v2": "198e9a9fe554bf10b08f0be6d58ecfc4c381c9d532a238c9031ad55969a8a3c4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:32:18.285Z",
+      "magnet": "magnet:?xt=urn:btih:e6c39cf31c0c953f29b5810c3e119d02976786d1&xt=urn:btmh:1220198e9a9fe554bf10b08f0be6d58ecfc4c381c9d532a238c9031ad55969a8a3c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-base-dutch%2F2857f72a2b0b9a9ad4c994665db707d537a43ea0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e6c39cf31c0c953f29b5810c3e119d02976786d1&xt=urn:btmh:1220198e9a9fe554bf10b08f0be6d58ecfc4c381c9d532a238c9031ad55969a8a3c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-base-dutch%2F2857f72a2b0b9a9ad4c994665db707d537a43ea0%2F"
+  ],
+  "torrents": []
+}

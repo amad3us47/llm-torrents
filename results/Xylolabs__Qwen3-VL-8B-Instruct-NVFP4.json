@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-VL-8B-Instruct-NVFP4",
+  "fetched_at": "2026-12-19T06:13:33.073851+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-VL-8B-Instruct-NVFP4",
+  "swarms": [
+    {
+      "id": "00ec339b-f202-4242-acac-69d63d5fe15a",
+      "revision": "654cecfbf550ec38ee70c54869654a0401f718c5",
+      "magnet": "magnet:?xt=urn:btih:937cdcb206c173b4703998aebd07098816ea3f06&xt=urn:btmh:1220863c3e96889bde7cd3826b91c775919e88faeeab6b1042607707418ff5e5e9ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-8B-Instruct-NVFP4%2F654cecfbf550ec38ee70c54869654a0401f718c5%2F",
+      "infohash": "937cdcb206c173b4703998aebd07098816ea3f06",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T08:39:37.851Z",
+      "infohashV2": "863c3e96889bde7cd3826b91c775919e88faeeab6b1042607707418ff5e5e9ec",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "654cecfbf550ec38ee70c54869654a0401f718c5",
+      "infohash": "937cdcb206c173b4703998aebd07098816ea3f06",
+      "infohash_v2": "863c3e96889bde7cd3826b91c775919e88faeeab6b1042607707418ff5e5e9ec",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T08:39:37.851Z",
+      "magnet": "magnet:?xt=urn:btih:937cdcb206c173b4703998aebd07098816ea3f06&xt=urn:btmh:1220863c3e96889bde7cd3826b91c775919e88faeeab6b1042607707418ff5e5e9ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-8B-Instruct-NVFP4%2F654cecfbf550ec38ee70c54869654a0401f718c5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:937cdcb206c173b4703998aebd07098816ea3f06&xt=urn:btmh:1220863c3e96889bde7cd3826b91c775919e88faeeab6b1042607707418ff5e5e9ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-8B-Instruct-NVFP4%2F654cecfbf550ec38ee70c54869654a0401f718c5%2F"
+  ],
+  "torrents": []
+}

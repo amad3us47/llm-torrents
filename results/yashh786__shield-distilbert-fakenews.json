@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashh786/shield-distilbert-fakenews",
+  "fetched_at": "2026-12-19T06:50:43.179736+00:00",
+  "owner": "yashh786",
+  "model": "shield-distilbert-fakenews",
+  "swarms": [
+    {
+      "id": "c4066684-a78c-4137-bf3e-5190713d4d01",
+      "revision": "3ddc1c5c01f8a678d108dc278545d8e07da490b5",
+      "magnet": "magnet:?xt=urn:btih:6c1c777410bf98fc529ade002508892d1eab8ac6&xt=urn:btmh:122001a07041b6b78e1d6927e19e92068e2174445980fe985df288fd41b56097e624&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashh786%2Fshield-distilbert-fakenews%2F3ddc1c5c01f8a678d108dc278545d8e07da490b5%2F",
+      "infohash": "6c1c777410bf98fc529ade002508892d1eab8ac6",
+      "license": "mit",
+      "reviewedAt": "2026-11-29T18:25:51.589Z",
+      "infohashV2": "01a07041b6b78e1d6927e19e92068e2174445980fe985df288fd41b56097e624",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3ddc1c5c01f8a678d108dc278545d8e07da490b5",
+      "infohash": "6c1c777410bf98fc529ade002508892d1eab8ac6",
+      "infohash_v2": "01a07041b6b78e1d6927e19e92068e2174445980fe985df288fd41b56097e624",
+      "license": "mit",
+      "reviewed_at": "2026-11-29T18:25:51.589Z",
+      "magnet": "magnet:?xt=urn:btih:6c1c777410bf98fc529ade002508892d1eab8ac6&xt=urn:btmh:122001a07041b6b78e1d6927e19e92068e2174445980fe985df288fd41b56097e624&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashh786%2Fshield-distilbert-fakenews%2F3ddc1c5c01f8a678d108dc278545d8e07da490b5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6c1c777410bf98fc529ade002508892d1eab8ac6&xt=urn:btmh:122001a07041b6b78e1d6927e19e92068e2174445980fe985df288fd41b56097e624&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashh786%2Fshield-distilbert-fakenews%2F3ddc1c5c01f8a678d108dc278545d8e07da490b5%2F"
+  ],
+  "torrents": []
+}

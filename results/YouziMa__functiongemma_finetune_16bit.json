@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YouziMa/functiongemma_finetune_16bit",
+  "fetched_at": "2026-12-19T08:04:52.888085+00:00",
+  "owner": "YouziMa",
+  "model": "functiongemma_finetune_16bit",
+  "swarms": [
+    {
+      "id": "36b3271b-a3ab-46f8-ab72-bbb4d05f500a",
+      "revision": "4cc311d45add7e0f1770c51559d8b4cb95b15c5e",
+      "magnet": "magnet:?xt=urn:btih:0cc6317faa4a03e36e83d1ebebeb4f7a39aabe11&xt=urn:btmh:12205557cc4b3ff2dd57ea57391f202d5ce7f000ca71b52aa5fdae1df4497d172bfa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouziMa%2Ffunctiongemma_finetune_16bit%2F4cc311d45add7e0f1770c51559d8b4cb95b15c5e%2F",
+      "infohash": "0cc6317faa4a03e36e83d1ebebeb4f7a39aabe11",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-07T11:28:46.269Z",
+      "infohashV2": "5557cc4b3ff2dd57ea57391f202d5ce7f000ca71b52aa5fdae1df4497d172bfa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4cc311d45add7e0f1770c51559d8b4cb95b15c5e",
+      "infohash": "0cc6317faa4a03e36e83d1ebebeb4f7a39aabe11",
+      "infohash_v2": "5557cc4b3ff2dd57ea57391f202d5ce7f000ca71b52aa5fdae1df4497d172bfa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-07T11:28:46.269Z",
+      "magnet": "magnet:?xt=urn:btih:0cc6317faa4a03e36e83d1ebebeb4f7a39aabe11&xt=urn:btmh:12205557cc4b3ff2dd57ea57391f202d5ce7f000ca71b52aa5fdae1df4497d172bfa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouziMa%2Ffunctiongemma_finetune_16bit%2F4cc311d45add7e0f1770c51559d8b4cb95b15c5e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0cc6317faa4a03e36e83d1ebebeb4f7a39aabe11&xt=urn:btmh:12205557cc4b3ff2dd57ea57391f202d5ce7f000ca71b52aa5fdae1df4497d172bfa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouziMa%2Ffunctiongemma_finetune_16bit%2F4cc311d45add7e0f1770c51559d8b4cb95b15c5e%2F"
+  ],
+  "torrents": []
+}

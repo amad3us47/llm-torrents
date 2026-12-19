@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yanni8/bert-emotions",
+  "fetched_at": "2026-12-19T06:46:03.715285+00:00",
+  "owner": "Yanni8",
+  "model": "bert-emotions",
+  "swarms": [
+    {
+      "id": "67662895-535e-43c3-878f-f8dc9edf4f72",
+      "revision": "2b7ad8331c0d4b468a31b914725007a3595fc6a8",
+      "magnet": "magnet:?xt=urn:btih:ea7a754e9657a7e3fa7c7400c4498b2e95b07cab&xt=urn:btmh:12203854eacfdaddc4a874108b0461ae9f7a68fb5253da35338324f6646acbfbfb57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanni8%2Fbert-emotions%2F2b7ad8331c0d4b468a31b914725007a3595fc6a8%2F",
+      "infohash": "ea7a754e9657a7e3fa7c7400c4498b2e95b07cab",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T17:50:56.373Z",
+      "infohashV2": "3854eacfdaddc4a874108b0461ae9f7a68fb5253da35338324f6646acbfbfb57",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2b7ad8331c0d4b468a31b914725007a3595fc6a8",
+      "infohash": "ea7a754e9657a7e3fa7c7400c4498b2e95b07cab",
+      "infohash_v2": "3854eacfdaddc4a874108b0461ae9f7a68fb5253da35338324f6646acbfbfb57",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T17:50:56.373Z",
+      "magnet": "magnet:?xt=urn:btih:ea7a754e9657a7e3fa7c7400c4498b2e95b07cab&xt=urn:btmh:12203854eacfdaddc4a874108b0461ae9f7a68fb5253da35338324f6646acbfbfb57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanni8%2Fbert-emotions%2F2b7ad8331c0d4b468a31b914725007a3595fc6a8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ea7a754e9657a7e3fa7c7400c4498b2e95b07cab&xt=urn:btmh:12203854eacfdaddc4a874108b0461ae9f7a68fb5253da35338324f6646acbfbfb57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanni8%2Fbert-emotions%2F2b7ad8331c0d4b468a31b914725007a3595fc6a8%2F"
+  ],
+  "torrents": []
+}

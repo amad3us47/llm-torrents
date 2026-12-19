@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymcki/gemma-2-2b-jpn-it-GGUF",
+  "fetched_at": "2026-12-19T07:30:22.522023+00:00",
+  "owner": "ymcki",
+  "model": "gemma-2-2b-jpn-it-GGUF",
+  "swarms": [
+    {
+      "id": "577ab764-51bb-409b-8b91-26683ec7db71",
+      "revision": "120c59f586d0a7ffa7223228b936e01f4e4ee52b",
+      "magnet": "",
+      "infohash": "3bac76a754fb876c054733f5044bd6ab2927a5dd",
+      "license": "gemma",
+      "reviewedAt": "2026-12-19T03:38:50.259Z",
+      "infohashV2": "103929eeb5eb18f5e8a0dbc393640975bbbcff3317b6108df870defb719449e1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "120c59f586d0a7ffa7223228b936e01f4e4ee52b",
+      "infohash": "3bac76a754fb876c054733f5044bd6ab2927a5dd",
+      "infohash_v2": "103929eeb5eb18f5e8a0dbc393640975bbbcff3317b6108df870defb719449e1",
+      "license": "gemma",
+      "reviewed_at": "2026-12-19T03:38:50.259Z",
+      "magnet": "magnet:?xt=urn:btih:3bac76a754fb876c054733f5044bd6ab2927a5dd&dn=gemma-2-2b-jpn-it-GGUF"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3bac76a754fb876c054733f5044bd6ab2927a5dd&dn=gemma-2-2b-jpn-it-GGUF"
+  ],
+  "torrents": []
+}

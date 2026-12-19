@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zed-industries/zeta-2.1",
+  "fetched_at": "2026-12-19T09:07:18.509011+00:00",
+  "owner": "zed-industries",
+  "model": "zeta-2.1",
+  "swarms": [
+    {
+      "id": "97640b82-85e2-4316-b2e0-e7008400b40c",
+      "revision": "9a83b321df711c0d207a1c23a92534337798c2ab",
+      "magnet": "magnet:?xt=urn:btih:41a0335edbe205152d8e71e037ca5b649e60d8e7&xt=urn:btmh:1220e4bdfb938307de5ea34182005f1a532f991280f12405ab8fe2b2861d787b24c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed-industries%2Fzeta-2.1%2F9a83b321df711c0d207a1c23a92534337798c2ab%2F",
+      "infohash": "41a0335edbe205152d8e71e037ca5b649e60d8e7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T16:00:11.001Z",
+      "infohashV2": "e4bdfb938307de5ea34182005f1a532f991280f12405ab8fe2b2861d787b24c4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9a83b321df711c0d207a1c23a92534337798c2ab",
+      "infohash": "41a0335edbe205152d8e71e037ca5b649e60d8e7",
+      "infohash_v2": "e4bdfb938307de5ea34182005f1a532f991280f12405ab8fe2b2861d787b24c4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T16:00:11.001Z",
+      "magnet": "magnet:?xt=urn:btih:41a0335edbe205152d8e71e037ca5b649e60d8e7&xt=urn:btmh:1220e4bdfb938307de5ea34182005f1a532f991280f12405ab8fe2b2861d787b24c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed-industries%2Fzeta-2.1%2F9a83b321df711c0d207a1c23a92534337798c2ab%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:41a0335edbe205152d8e71e037ca5b649e60d8e7&xt=urn:btmh:1220e4bdfb938307de5ea34182005f1a532f991280f12405ab8fe2b2861d787b24c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed-industries%2Fzeta-2.1%2F9a83b321df711c0d207a1c23a92534337798c2ab%2F"
+  ],
+  "torrents": []
+}

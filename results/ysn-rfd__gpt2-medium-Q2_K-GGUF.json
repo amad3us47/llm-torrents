@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/gpt2-medium-Q2_K-GGUF",
+  "fetched_at": "2026-12-19T08:14:03.164987+00:00",
+  "owner": "ysn-rfd",
+  "model": "gpt2-medium-Q2_K-GGUF",
+  "swarms": [
+    {
+      "id": "a41484b8-a0a8-421b-9b49-1cadba4f7f3b",
+      "revision": "7bbc33c3f9aee4406fd76f6a303a42f2d707710b",
+      "magnet": "magnet:?xt=urn:btih:bb14d30c86676877c70a3df18e49d7348caf9888&xt=urn:btmh:12206a9cf9a3f5c60a651f1b2dd10eb4d6d4411c87a88ff421fdb6db2b500b75559d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt2-medium-Q2_K-GGUF%2F7bbc33c3f9aee4406fd76f6a303a42f2d707710b%2F",
+      "infohash": "bb14d30c86676877c70a3df18e49d7348caf9888",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:19:13.529Z",
+      "infohashV2": "6a9cf9a3f5c60a651f1b2dd10eb4d6d4411c87a88ff421fdb6db2b500b75559d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7bbc33c3f9aee4406fd76f6a303a42f2d707710b",
+      "infohash": "bb14d30c86676877c70a3df18e49d7348caf9888",
+      "infohash_v2": "6a9cf9a3f5c60a651f1b2dd10eb4d6d4411c87a88ff421fdb6db2b500b75559d",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:19:13.529Z",
+      "magnet": "magnet:?xt=urn:btih:bb14d30c86676877c70a3df18e49d7348caf9888&xt=urn:btmh:12206a9cf9a3f5c60a651f1b2dd10eb4d6d4411c87a88ff421fdb6db2b500b75559d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt2-medium-Q2_K-GGUF%2F7bbc33c3f9aee4406fd76f6a303a42f2d707710b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bb14d30c86676877c70a3df18e49d7348caf9888&xt=urn:btmh:12206a9cf9a3f5c60a651f1b2dd10eb4d6d4411c87a88ff421fdb6db2b500b75559d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt2-medium-Q2_K-GGUF%2F7bbc33c3f9aee4406fd76f6a303a42f2d707710b%2F"
+  ],
+  "torrents": []
+}

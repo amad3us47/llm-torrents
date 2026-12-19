@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yash2dx/rt_detrv2_finetuned_trashify_box_detector_v1",
+  "fetched_at": "2026-12-19T06:50:26.180329+00:00",
+  "owner": "Yash2dx",
+  "model": "rt_detrv2_finetuned_trashify_box_detector_v1",
+  "swarms": [
+    {
+      "id": "b8565553-6ea8-4e4d-986f-4300706b9c18",
+      "revision": "5767696b7563ffefe7f70e38ad44c25c3bde83f6",
+      "magnet": "magnet:?xt=urn:btih:b86c827f1c50702d8db5528c12039a21e0487077&xt=urn:btmh:1220b9d5bf150517f1f90358aa5b41d39a13bb98caf2242bfd148899f534c84a5aee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYash2dx%2Frt_detrv2_finetuned_trashify_box_detector_v1%2F5767696b7563ffefe7f70e38ad44c25c3bde83f6%2F",
+      "infohash": "b86c827f1c50702d8db5528c12039a21e0487077",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T05:34:05.774Z",
+      "infohashV2": "b9d5bf150517f1f90358aa5b41d39a13bb98caf2242bfd148899f534c84a5aee",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5767696b7563ffefe7f70e38ad44c25c3bde83f6",
+      "infohash": "b86c827f1c50702d8db5528c12039a21e0487077",
+      "infohash_v2": "b9d5bf150517f1f90358aa5b41d39a13bb98caf2242bfd148899f534c84a5aee",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T05:34:05.774Z",
+      "magnet": "magnet:?xt=urn:btih:b86c827f1c50702d8db5528c12039a21e0487077&xt=urn:btmh:1220b9d5bf150517f1f90358aa5b41d39a13bb98caf2242bfd148899f534c84a5aee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYash2dx%2Frt_detrv2_finetuned_trashify_box_detector_v1%2F5767696b7563ffefe7f70e38ad44c25c3bde83f6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b86c827f1c50702d8db5528c12039a21e0487077&xt=urn:btmh:1220b9d5bf150517f1f90358aa5b41d39a13bb98caf2242bfd148899f534c84a5aee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYash2dx%2Frt_detrv2_finetuned_trashify_box_detector_v1%2F5767696b7563ffefe7f70e38ad44c25c3bde83f6%2F"
+  ],
+  "torrents": []
+}

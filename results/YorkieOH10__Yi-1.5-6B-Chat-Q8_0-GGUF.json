@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YorkieOH10/Yi-1.5-6B-Chat-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T07:44:16.487525+00:00",
+  "owner": "YorkieOH10",
+  "model": "Yi-1.5-6B-Chat-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "6a1fda14-9e99-4e11-b60b-0595adf7bc7e",
+      "revision": "7cdc81645758f24c98a91dcb0e54011766241aa5",
+      "magnet": "magnet:?xt=urn:btih:93b7143f2a4c50cd0fbe6775e8da83be350566ac&xt=urn:btmh:1220729d8d0cc323f2e12ec34372a0c4a4a96fd0369195f4fa5bb17765237f152efd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FYi-1.5-6B-Chat-Q8_0-GGUF%2F7cdc81645758f24c98a91dcb0e54011766241aa5%2F",
+      "infohash": "93b7143f2a4c50cd0fbe6775e8da83be350566ac",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T21:40:26.178Z",
+      "infohashV2": "729d8d0cc323f2e12ec34372a0c4a4a96fd0369195f4fa5bb17765237f152efd",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7cdc81645758f24c98a91dcb0e54011766241aa5",
+      "infohash": "93b7143f2a4c50cd0fbe6775e8da83be350566ac",
+      "infohash_v2": "729d8d0cc323f2e12ec34372a0c4a4a96fd0369195f4fa5bb17765237f152efd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T21:40:26.178Z",
+      "magnet": "magnet:?xt=urn:btih:93b7143f2a4c50cd0fbe6775e8da83be350566ac&xt=urn:btmh:1220729d8d0cc323f2e12ec34372a0c4a4a96fd0369195f4fa5bb17765237f152efd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FYi-1.5-6B-Chat-Q8_0-GGUF%2F7cdc81645758f24c98a91dcb0e54011766241aa5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:93b7143f2a4c50cd0fbe6775e8da83be350566ac&xt=urn:btmh:1220729d8d0cc323f2e12ec34372a0c4a4a96fd0369195f4fa5bb17765237f152efd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FYi-1.5-6B-Chat-Q8_0-GGUF%2F7cdc81645758f24c98a91dcb0e54011766241aa5%2F"
+  ],
+  "torrents": []
+}

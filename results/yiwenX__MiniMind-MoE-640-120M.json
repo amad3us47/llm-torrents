@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yiwenX/MiniMind-MoE-640-120M",
+  "fetched_at": "2026-12-19T07:23:38.765426+00:00",
+  "owner": "yiwenX",
+  "model": "MiniMind-MoE-640-120M",
+  "swarms": [
+    {
+      "id": "51dc8240-c241-46cf-8b2c-fdbc21c0e707",
+      "revision": "3255d25b45de1a29dd60598bb767fd99cab143ad",
+      "magnet": "magnet:?xt=urn:btih:d11ff293a79d3202f0579fe3286dc576c907ceff&xt=urn:btmh:12207c2a1e094b7bb4daf8a18153ce58f9a1cd74f494c9c945f83262756a1f0b18c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyiwenX%2FMiniMind-MoE-640-120M%2F3255d25b45de1a29dd60598bb767fd99cab143ad%2F",
+      "infohash": "d11ff293a79d3202f0579fe3286dc576c907ceff",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T05:25:10.686Z",
+      "infohashV2": "7c2a1e094b7bb4daf8a18153ce58f9a1cd74f494c9c945f83262756a1f0b18c9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3255d25b45de1a29dd60598bb767fd99cab143ad",
+      "infohash": "d11ff293a79d3202f0579fe3286dc576c907ceff",
+      "infohash_v2": "7c2a1e094b7bb4daf8a18153ce58f9a1cd74f494c9c945f83262756a1f0b18c9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T05:25:10.686Z",
+      "magnet": "magnet:?xt=urn:btih:d11ff293a79d3202f0579fe3286dc576c907ceff&xt=urn:btmh:12207c2a1e094b7bb4daf8a18153ce58f9a1cd74f494c9c945f83262756a1f0b18c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyiwenX%2FMiniMind-MoE-640-120M%2F3255d25b45de1a29dd60598bb767fd99cab143ad%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d11ff293a79d3202f0579fe3286dc576c907ceff&xt=urn:btmh:12207c2a1e094b7bb4daf8a18153ce58f9a1cd74f494c9c945f83262756a1f0b18c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyiwenX%2FMiniMind-MoE-640-120M%2F3255d25b45de1a29dd60598bb767fd99cab143ad%2F"
+  ],
+  "torrents": []
+}

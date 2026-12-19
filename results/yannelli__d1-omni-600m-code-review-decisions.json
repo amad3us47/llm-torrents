@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yannelli/d1-omni-600m-code-review-decisions",
+  "fetched_at": "2026-12-19T06:46:00.255693+00:00",
+  "owner": "yannelli",
+  "model": "d1-omni-600m-code-review-decisions",
+  "swarms": [
+    {
+      "id": "e3db9e21-e390-48be-a247-8fe0d9c8de80",
+      "revision": "c60c9596b3aabd7379f8fa242c239b1394d1eb49",
+      "magnet": "",
+      "infohash": "5d6a948b4cb63b6865cb93a60e8f09136232e984",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-11-28T21:28:16.171Z",
+      "infohashV2": "80aa25d087b7d49ff5e0dc3c311b2b730c457b439eff5844bc3a072f9c970693",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c60c9596b3aabd7379f8fa242c239b1394d1eb49",
+      "infohash": "5d6a948b4cb63b6865cb93a60e8f09136232e984",
+      "infohash_v2": "80aa25d087b7d49ff5e0dc3c311b2b730c457b439eff5844bc3a072f9c970693",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-11-28T21:28:16.171Z",
+      "magnet": "magnet:?xt=urn:btih:5d6a948b4cb63b6865cb93a60e8f09136232e984&dn=d1-omni-600m-code-review-decisions"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5d6a948b4cb63b6865cb93a60e8f09136232e984&dn=d1-omni-600m-code-review-decisions"
+  ],
+  "torrents": []
+}

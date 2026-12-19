@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yancong/distilbert-base-uncased-finetuned-existence",
+  "fetched_at": "2026-12-19T06:42:19.860156+00:00",
+  "owner": "yancong",
+  "model": "distilbert-base-uncased-finetuned-existence",
+  "swarms": [
+    {
+      "id": "8b93bc06-cc5e-4e7c-9d4b-2d685953090a",
+      "revision": "e8526ad32154696a132c0bf6b3f740e0a3af132e",
+      "magnet": "magnet:?xt=urn:btih:66e48a452d3cc47fd453b3fccbee7d53a442ca31&xt=urn:btmh:1220492a62d25f336a5193e29a6ad034f3eaeb3eecd5fbf20b14d3041f1af13a69b0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyancong%2Fdistilbert-base-uncased-finetuned-existence%2Fe8526ad32154696a132c0bf6b3f740e0a3af132e%2F",
+      "infohash": "66e48a452d3cc47fd453b3fccbee7d53a442ca31",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:23:51.468Z",
+      "infohashV2": "492a62d25f336a5193e29a6ad034f3eaeb3eecd5fbf20b14d3041f1af13a69b0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e8526ad32154696a132c0bf6b3f740e0a3af132e",
+      "infohash": "66e48a452d3cc47fd453b3fccbee7d53a442ca31",
+      "infohash_v2": "492a62d25f336a5193e29a6ad034f3eaeb3eecd5fbf20b14d3041f1af13a69b0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:23:51.468Z",
+      "magnet": "magnet:?xt=urn:btih:66e48a452d3cc47fd453b3fccbee7d53a442ca31&xt=urn:btmh:1220492a62d25f336a5193e29a6ad034f3eaeb3eecd5fbf20b14d3041f1af13a69b0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyancong%2Fdistilbert-base-uncased-finetuned-existence%2Fe8526ad32154696a132c0bf6b3f740e0a3af132e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:66e48a452d3cc47fd453b3fccbee7d53a442ca31&xt=urn:btmh:1220492a62d25f336a5193e29a6ad034f3eaeb3eecd5fbf20b14d3041f1af13a69b0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyancong%2Fdistilbert-base-uncased-finetuned-existence%2Fe8526ad32154696a132c0bf6b3f740e0a3af132e%2F"
+  ],
+  "torrents": []
+}

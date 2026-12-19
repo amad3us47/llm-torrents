@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YureiYuri/empathy",
+  "fetched_at": "2026-12-19T08:36:42.844968+00:00",
+  "owner": "YureiYuri",
+  "model": "empathy",
+  "swarms": [
+    {
+      "id": "9f61874d-add9-4883-ab54-b364f210472f",
+      "revision": "f7b7b9876a028a74d249e689ce2f54f3f8683255",
+      "magnet": "magnet:?xt=urn:btih:972b0ac067d9b80853ecfbc1aa5117a84941b73a&xt=urn:btmh:1220adec8d1858d226333cda831c7b22f2079fe66ed04d2505482f95553aaf9dfc39&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYureiYuri%2Fempathy%2Ff7b7b9876a028a74d249e689ce2f54f3f8683255%2F",
+      "infohash": "972b0ac067d9b80853ecfbc1aa5117a84941b73a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T10:25:13.077Z",
+      "infohashV2": "adec8d1858d226333cda831c7b22f2079fe66ed04d2505482f95553aaf9dfc39",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f7b7b9876a028a74d249e689ce2f54f3f8683255",
+      "infohash": "972b0ac067d9b80853ecfbc1aa5117a84941b73a",
+      "infohash_v2": "adec8d1858d226333cda831c7b22f2079fe66ed04d2505482f95553aaf9dfc39",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T10:25:13.077Z",
+      "magnet": "magnet:?xt=urn:btih:972b0ac067d9b80853ecfbc1aa5117a84941b73a&xt=urn:btmh:1220adec8d1858d226333cda831c7b22f2079fe66ed04d2505482f95553aaf9dfc39&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYureiYuri%2Fempathy%2Ff7b7b9876a028a74d249e689ce2f54f3f8683255%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:972b0ac067d9b80853ecfbc1aa5117a84941b73a&xt=urn:btmh:1220adec8d1858d226333cda831c7b22f2079fe66ed04d2505482f95553aaf9dfc39&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYureiYuri%2Fempathy%2Ff7b7b9876a028a74d249e689ce2f54f3f8683255%2F"
+  ],
+  "torrents": []
+}

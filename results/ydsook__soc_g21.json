@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ydsook/soc_g21",
+  "fetched_at": "2026-12-19T07:01:06.288372+00:00",
+  "owner": "ydsook",
+  "model": "soc_g21",
+  "swarms": [
+    {
+      "id": "f43e1d35-1004-469b-a33c-8ec9b53cf08b",
+      "revision": "360c4ac464ea1603dbc5598ec9673f010b721a7e",
+      "magnet": "",
+      "infohash": "d5297e8436634b093a4384aef964dbe8115557e3",
+      "license": "gemma",
+      "reviewedAt": "2026-12-03T04:26:39.570Z",
+      "infohashV2": "1ef61ea87b1238a5e5b3742cfc6c5be6d3fc847d6039705d0be745a2a4a67be3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "360c4ac464ea1603dbc5598ec9673f010b721a7e",
+      "infohash": "d5297e8436634b093a4384aef964dbe8115557e3",
+      "infohash_v2": "1ef61ea87b1238a5e5b3742cfc6c5be6d3fc847d6039705d0be745a2a4a67be3",
+      "license": "gemma",
+      "reviewed_at": "2026-12-03T04:26:39.570Z",
+      "magnet": "magnet:?xt=urn:btih:d5297e8436634b093a4384aef964dbe8115557e3&dn=soc_g21"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d5297e8436634b093a4384aef964dbe8115557e3&dn=soc_g21"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuanlin2004/Qwen3.8-27B-Chisel-DFlash2-NVFP4-drafter",
+  "fetched_at": "2026-12-19T08:22:36.770071+00:00",
+  "owner": "yuanlin2004",
+  "model": "Qwen3.8-27B-Chisel-DFlash2-NVFP4-drafter",
+  "swarms": [
+    {
+      "id": "805cae44-ad15-41fe-9857-3dfc61e78a2e",
+      "revision": "57697fc07c2f7e6475017afbba088caa6cce4a6c",
+      "magnet": "magnet:?xt=urn:btih:6b80ba3597634a3faa637405a4e7a7208c5e4e02&xt=urn:btmh:1220d78d95bfd03b227de32f1479bc162a236e3479897bb8811e447a9da3e0d5daef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanlin2004%2FQwen3.8-27B-Chisel-DFlash2-NVFP4-drafter%2F57697fc07c2f7e6475017afbba088caa6cce4a6c%2F",
+      "infohash": "6b80ba3597634a3faa637405a4e7a7208c5e4e02",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T15:25:57.377Z",
+      "infohashV2": "d78d95bfd03b227de32f1479bc162a236e3479897bb8811e447a9da3e0d5daef",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "57697fc07c2f7e6475017afbba088caa6cce4a6c",
+      "infohash": "6b80ba3597634a3faa637405a4e7a7208c5e4e02",
+      "infohash_v2": "d78d95bfd03b227de32f1479bc162a236e3479897bb8811e447a9da3e0d5daef",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T15:25:57.377Z",
+      "magnet": "magnet:?xt=urn:btih:6b80ba3597634a3faa637405a4e7a7208c5e4e02&xt=urn:btmh:1220d78d95bfd03b227de32f1479bc162a236e3479897bb8811e447a9da3e0d5daef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanlin2004%2FQwen3.8-27B-Chisel-DFlash2-NVFP4-drafter%2F57697fc07c2f7e6475017afbba088caa6cce4a6c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6b80ba3597634a3faa637405a4e7a7208c5e4e02&xt=urn:btmh:1220d78d95bfd03b227de32f1479bc162a236e3479897bb8811e447a9da3e0d5daef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanlin2004%2FQwen3.8-27B-Chisel-DFlash2-NVFP4-drafter%2F57697fc07c2f7e6475017afbba088caa6cce4a6c%2F"
+  ],
+  "torrents": []
+}

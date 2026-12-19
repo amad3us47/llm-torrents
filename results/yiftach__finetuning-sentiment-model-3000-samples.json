@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yiftach/finetuning-sentiment-model-3000-samples",
+  "fetched_at": "2026-12-19T07:16:07.294749+00:00",
+  "owner": "yiftach",
+  "model": "finetuning-sentiment-model-3000-samples",
+  "swarms": [
+    {
+      "id": "b4022929-6467-49ac-a44f-b949c0d40c4e",
+      "revision": "552acfef53660a55bcaf563e73730871f4544494",
+      "magnet": "magnet:?xt=urn:btih:03743f1a642b66b3b9ae926edae0287ebc02f7d5&xt=urn:btmh:122041bb91d05af49fc09dd904c92de58bb4fb4197ff11d1e0ced5a58e390e14006b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiftach%2Ffinetuning-sentiment-model-3000-samples%2F552acfef53660a55bcaf563e73730871f4544494%2F",
+      "infohash": "03743f1a642b66b3b9ae926edae0287ebc02f7d5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T03:14:51.844Z",
+      "infohashV2": "41bb91d05af49fc09dd904c92de58bb4fb4197ff11d1e0ced5a58e390e14006b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "552acfef53660a55bcaf563e73730871f4544494",
+      "infohash": "03743f1a642b66b3b9ae926edae0287ebc02f7d5",
+      "infohash_v2": "41bb91d05af49fc09dd904c92de58bb4fb4197ff11d1e0ced5a58e390e14006b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T03:14:51.844Z",
+      "magnet": "magnet:?xt=urn:btih:03743f1a642b66b3b9ae926edae0287ebc02f7d5&xt=urn:btmh:122041bb91d05af49fc09dd904c92de58bb4fb4197ff11d1e0ced5a58e390e14006b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiftach%2Ffinetuning-sentiment-model-3000-samples%2F552acfef53660a55bcaf563e73730871f4544494%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:03743f1a642b66b3b9ae926edae0287ebc02f7d5&xt=urn:btmh:122041bb91d05af49fc09dd904c92de58bb4fb4197ff11d1e0ced5a58e390e14006b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiftach%2Ffinetuning-sentiment-model-3000-samples%2F552acfef53660a55bcaf563e73730871f4544494%2F"
+  ],
+  "torrents": []
+}

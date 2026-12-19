@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/XythicK/Qwen3-1.7B-GGUF",
+  "fetched_at": "2026-12-19T06:20:15.992820+00:00",
+  "owner": "XythicK",
+  "model": "Qwen3-1.7B-GGUF",
+  "swarms": [
+    {
+      "id": "4daac111-0370-4b2b-a32b-490965fcf176",
+      "revision": "19e90241009d779bf8b0db7d58fad9a3cfd0d0c1",
+      "magnet": "magnet:?xt=urn:btih:7138b75cf0c448e57c6f95f71038c678d644bc69&xt=urn:btmh:1220f02bb32b430b49ef331f462412c82b30e509467073bfb35b37a678f36d16f93a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXythicK%2FQwen3-1.7B-GGUF%2F19e90241009d779bf8b0db7d58fad9a3cfd0d0c1%2F",
+      "infohash": "7138b75cf0c448e57c6f95f71038c678d644bc69",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T08:49:28.667Z",
+      "infohashV2": "f02bb32b430b49ef331f462412c82b30e509467073bfb35b37a678f36d16f93a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "19e90241009d779bf8b0db7d58fad9a3cfd0d0c1",
+      "infohash": "7138b75cf0c448e57c6f95f71038c678d644bc69",
+      "infohash_v2": "f02bb32b430b49ef331f462412c82b30e509467073bfb35b37a678f36d16f93a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T08:49:28.667Z",
+      "magnet": "magnet:?xt=urn:btih:7138b75cf0c448e57c6f95f71038c678d644bc69&xt=urn:btmh:1220f02bb32b430b49ef331f462412c82b30e509467073bfb35b37a678f36d16f93a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXythicK%2FQwen3-1.7B-GGUF%2F19e90241009d779bf8b0db7d58fad9a3cfd0d0c1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7138b75cf0c448e57c6f95f71038c678d644bc69&xt=urn:btmh:1220f02bb32b430b49ef331f462412c82b30e509467073bfb35b37a678f36d16f93a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXythicK%2FQwen3-1.7B-GGUF%2F19e90241009d779bf8b0db7d58fad9a3cfd0d0c1%2F"
+  ],
+  "torrents": []
+}

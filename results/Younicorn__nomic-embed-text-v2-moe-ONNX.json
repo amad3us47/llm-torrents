@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/nomic-embed-text-v2-moe-ONNX",
+  "fetched_at": "2026-12-19T07:54:42.642722+00:00",
+  "owner": "Younicorn",
+  "model": "nomic-embed-text-v2-moe-ONNX",
+  "swarms": [
+    {
+      "id": "b8fc160d-736a-4fc7-9dff-096ddd7fe060",
+      "revision": "133d3513323a4e60051b405f2c381d8e6ed51203",
+      "magnet": "magnet:?xt=urn:btih:389bceabf958e7dbebb2dee565a3956dcc50ad68&xt=urn:btmh:1220a3304a357faa404c2a73ace7542248278d47e0e16fe6ea10580680ab4bbfe4c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fnomic-embed-text-v2-moe-ONNX%2F133d3513323a4e60051b405f2c381d8e6ed51203%2F",
+      "infohash": "389bceabf958e7dbebb2dee565a3956dcc50ad68",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T07:24:53.345Z",
+      "infohashV2": "a3304a357faa404c2a73ace7542248278d47e0e16fe6ea10580680ab4bbfe4c5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "133d3513323a4e60051b405f2c381d8e6ed51203",
+      "infohash": "389bceabf958e7dbebb2dee565a3956dcc50ad68",
+      "infohash_v2": "a3304a357faa404c2a73ace7542248278d47e0e16fe6ea10580680ab4bbfe4c5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T07:24:53.345Z",
+      "magnet": "magnet:?xt=urn:btih:389bceabf958e7dbebb2dee565a3956dcc50ad68&xt=urn:btmh:1220a3304a357faa404c2a73ace7542248278d47e0e16fe6ea10580680ab4bbfe4c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fnomic-embed-text-v2-moe-ONNX%2F133d3513323a4e60051b405f2c381d8e6ed51203%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:389bceabf958e7dbebb2dee565a3956dcc50ad68&xt=urn:btmh:1220a3304a357faa404c2a73ace7542248278d47e0e16fe6ea10580680ab4bbfe4c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fnomic-embed-text-v2-moe-ONNX%2F133d3513323a4e60051b405f2c381d8e6ed51203%2F"
+  ],
+  "torrents": []
+}

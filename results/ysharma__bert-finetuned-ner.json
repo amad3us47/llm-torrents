@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysharma/bert-finetuned-ner",
+  "fetched_at": "2026-12-19T08:11:31.889246+00:00",
+  "owner": "ysharma",
+  "model": "bert-finetuned-ner",
+  "swarms": [
+    {
+      "id": "a2e64b6d-7841-4e6f-adb5-b9403c4666de",
+      "revision": "edcb7f843376ad26576ca391d021d49fdc4eba30",
+      "magnet": "magnet:?xt=urn:btih:fe87be48b1533c198e15ae7bcc3643da8611ec9c&xt=urn:btmh:1220d85a79bc311eea4773cf26efbba77a4c9171c68ab91929a56ddc99047e7b7e08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysharma%2Fbert-finetuned-ner%2Fedcb7f843376ad26576ca391d021d49fdc4eba30%2F",
+      "infohash": "fe87be48b1533c198e15ae7bcc3643da8611ec9c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T17:41:29.041Z",
+      "infohashV2": "d85a79bc311eea4773cf26efbba77a4c9171c68ab91929a56ddc99047e7b7e08",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "edcb7f843376ad26576ca391d021d49fdc4eba30",
+      "infohash": "fe87be48b1533c198e15ae7bcc3643da8611ec9c",
+      "infohash_v2": "d85a79bc311eea4773cf26efbba77a4c9171c68ab91929a56ddc99047e7b7e08",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T17:41:29.041Z",
+      "magnet": "magnet:?xt=urn:btih:fe87be48b1533c198e15ae7bcc3643da8611ec9c&xt=urn:btmh:1220d85a79bc311eea4773cf26efbba77a4c9171c68ab91929a56ddc99047e7b7e08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysharma%2Fbert-finetuned-ner%2Fedcb7f843376ad26576ca391d021d49fdc4eba30%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fe87be48b1533c198e15ae7bcc3643da8611ec9c&xt=urn:btmh:1220d85a79bc311eea4773cf26efbba77a4c9171c68ab91929a56ddc99047e7b7e08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysharma%2Fbert-finetuned-ner%2Fedcb7f843376ad26576ca391d021d49fdc4eba30%2F"
+  ],
+  "torrents": []
+}

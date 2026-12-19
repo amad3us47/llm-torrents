@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yujiepan/internal.wav2vec2-base-superb-ks-int8-structured64-quantize-inputs",
+  "fetched_at": "2026-12-19T08:30:09.029035+00:00",
+  "owner": "yujiepan",
+  "model": "internal.wav2vec2-base-superb-ks-int8-structured64-quantize-inputs",
+  "swarms": [
+    {
+      "id": "0c591619-163c-49de-baaa-35fce74cce58",
+      "revision": "f528c28976539b0a3711e5390d59df336a89becf",
+      "magnet": "magnet:?xt=urn:btih:5ba6ba3819fc507174effdbbad362a60eaf06127&xt=urn:btmh:1220dea5f8d1a543f67d79799f68640bd68998a1fa2dc47d25747e3f80412ec83de1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Finternal.wav2vec2-base-superb-ks-int8-structured64-quantize-inputs%2Ff528c28976539b0a3711e5390d59df336a89becf%2F",
+      "infohash": "5ba6ba3819fc507174effdbbad362a60eaf06127",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T00:58:12.241Z",
+      "infohashV2": "dea5f8d1a543f67d79799f68640bd68998a1fa2dc47d25747e3f80412ec83de1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f528c28976539b0a3711e5390d59df336a89becf",
+      "infohash": "5ba6ba3819fc507174effdbbad362a60eaf06127",
+      "infohash_v2": "dea5f8d1a543f67d79799f68640bd68998a1fa2dc47d25747e3f80412ec83de1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T00:58:12.241Z",
+      "magnet": "magnet:?xt=urn:btih:5ba6ba3819fc507174effdbbad362a60eaf06127&xt=urn:btmh:1220dea5f8d1a543f67d79799f68640bd68998a1fa2dc47d25747e3f80412ec83de1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Finternal.wav2vec2-base-superb-ks-int8-structured64-quantize-inputs%2Ff528c28976539b0a3711e5390d59df336a89becf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5ba6ba3819fc507174effdbbad362a60eaf06127&xt=urn:btmh:1220dea5f8d1a543f67d79799f68640bd68998a1fa2dc47d25747e3f80412ec83de1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Finternal.wav2vec2-base-superb-ks-int8-structured64-quantize-inputs%2Ff528c28976539b0a3711e5390d59df336a89becf%2F"
+  ],
+  "torrents": []
+}

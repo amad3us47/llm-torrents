@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerolabllc/TeaAI-Nemo-12B-mini-GGUF",
+  "fetched_at": "2026-12-19T09:23:43.214487+00:00",
+  "owner": "zerolabllc",
+  "model": "TeaAI-Nemo-12B-mini-GGUF",
+  "swarms": [
+    {
+      "id": "a9028efe-1354-4fd5-9ddd-9982f850694d",
+      "revision": "56739fc5888cfb776e25e0e17d8201066f0cc5a1",
+      "magnet": "magnet:?xt=urn:btih:f9bfd210d5d8970e0f8eec595525626ce8af597a&xt=urn:btmh:122092affeff1951b8c0979e2ea67694538377bcf4192d122d89e93470160d26d085&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolabllc%2FTeaAI-Nemo-12B-mini-GGUF%2F56739fc5888cfb776e25e0e17d8201066f0cc5a1%2F",
+      "infohash": "f9bfd210d5d8970e0f8eec595525626ce8af597a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T18:24:25.240Z",
+      "infohashV2": "92affeff1951b8c0979e2ea67694538377bcf4192d122d89e93470160d26d085",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "56739fc5888cfb776e25e0e17d8201066f0cc5a1",
+      "infohash": "f9bfd210d5d8970e0f8eec595525626ce8af597a",
+      "infohash_v2": "92affeff1951b8c0979e2ea67694538377bcf4192d122d89e93470160d26d085",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T18:24:25.240Z",
+      "magnet": "magnet:?xt=urn:btih:f9bfd210d5d8970e0f8eec595525626ce8af597a&xt=urn:btmh:122092affeff1951b8c0979e2ea67694538377bcf4192d122d89e93470160d26d085&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolabllc%2FTeaAI-Nemo-12B-mini-GGUF%2F56739fc5888cfb776e25e0e17d8201066f0cc5a1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f9bfd210d5d8970e0f8eec595525626ce8af597a&xt=urn:btmh:122092affeff1951b8c0979e2ea67694538377bcf4192d122d89e93470160d26d085&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolabllc%2FTeaAI-Nemo-12B-mini-GGUF%2F56739fc5888cfb776e25e0e17d8201066f0cc5a1%2F"
+  ],
+  "torrents": []
+}

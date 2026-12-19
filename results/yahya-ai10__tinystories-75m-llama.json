@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yahya-ai10/tinystories-75m-llama",
+  "fetched_at": "2026-12-19T06:25:08.461305+00:00",
+  "owner": "yahya-ai10",
+  "model": "tinystories-75m-llama",
+  "swarms": [
+    {
+      "id": "4ae5c83d-0c2e-4036-96ec-a2540fde496c",
+      "revision": "d4784bd6d3a6bd8019169b44f5d403a89cdd77cb",
+      "magnet": "magnet:?xt=urn:btih:c049d86da5df2f1d7ab89afeba0ca9f08091ff48&xt=urn:btmh:12200fd2c9ec8187680172f78f265ad36385a105232299adeece0bd87c5a6d76fe32&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyahya-ai10%2Ftinystories-75m-llama%2Fd4784bd6d3a6bd8019169b44f5d403a89cdd77cb%2F",
+      "infohash": "c049d86da5df2f1d7ab89afeba0ca9f08091ff48",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T22:35:55.742Z",
+      "infohashV2": "0fd2c9ec8187680172f78f265ad36385a105232299adeece0bd87c5a6d76fe32",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d4784bd6d3a6bd8019169b44f5d403a89cdd77cb",
+      "infohash": "c049d86da5df2f1d7ab89afeba0ca9f08091ff48",
+      "infohash_v2": "0fd2c9ec8187680172f78f265ad36385a105232299adeece0bd87c5a6d76fe32",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T22:35:55.742Z",
+      "magnet": "magnet:?xt=urn:btih:c049d86da5df2f1d7ab89afeba0ca9f08091ff48&xt=urn:btmh:12200fd2c9ec8187680172f78f265ad36385a105232299adeece0bd87c5a6d76fe32&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyahya-ai10%2Ftinystories-75m-llama%2Fd4784bd6d3a6bd8019169b44f5d403a89cdd77cb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c049d86da5df2f1d7ab89afeba0ca9f08091ff48&xt=urn:btmh:12200fd2c9ec8187680172f78f265ad36385a105232299adeece0bd87c5a6d76fe32&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyahya-ai10%2Ftinystories-75m-llama%2Fd4784bd6d3a6bd8019169b44f5d403a89cdd77cb%2F"
+  ],
+  "torrents": []
+}

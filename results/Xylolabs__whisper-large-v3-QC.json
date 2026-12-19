@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/whisper-large-v3-QC",
+  "fetched_at": "2026-12-19T06:18:52.094212+00:00",
+  "owner": "Xylolabs",
+  "model": "whisper-large-v3-QC",
+  "swarms": [
+    {
+      "id": "6c776c8e-df77-49c1-a168-eed7a311de00",
+      "revision": "64b6a366cce555d91e49b03c491340a988b848cd",
+      "magnet": "magnet:?xt=urn:btih:caf110b9ff16c02c401570b68c770ca92871e259&xt=urn:btmh:12206ac84936c25cb4d03ce775a93772c7f36bf539775333ac9ca9a1a4ac746b1265&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-large-v3-QC%2F64b6a366cce555d91e49b03c491340a988b848cd%2F",
+      "infohash": "caf110b9ff16c02c401570b68c770ca92871e259",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T19:46:34.192Z",
+      "infohashV2": "6ac84936c25cb4d03ce775a93772c7f36bf539775333ac9ca9a1a4ac746b1265",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "64b6a366cce555d91e49b03c491340a988b848cd",
+      "infohash": "caf110b9ff16c02c401570b68c770ca92871e259",
+      "infohash_v2": "6ac84936c25cb4d03ce775a93772c7f36bf539775333ac9ca9a1a4ac746b1265",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T19:46:34.192Z",
+      "magnet": "magnet:?xt=urn:btih:caf110b9ff16c02c401570b68c770ca92871e259&xt=urn:btmh:12206ac84936c25cb4d03ce775a93772c7f36bf539775333ac9ca9a1a4ac746b1265&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-large-v3-QC%2F64b6a366cce555d91e49b03c491340a988b848cd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:caf110b9ff16c02c401570b68c770ca92871e259&xt=urn:btmh:12206ac84936c25cb4d03ce775a93772c7f36bf539775333ac9ca9a1a4ac746b1265&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-large-v3-QC%2F64b6a366cce555d91e49b03c491340a988b848cd%2F"
+  ],
+  "torrents": []
+}

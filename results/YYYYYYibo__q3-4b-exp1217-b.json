@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YYYYYYibo/q3-4b-exp1217-b",
+  "fetched_at": "2026-12-19T08:47:47.213419+00:00",
+  "owner": "YYYYYYibo",
+  "model": "q3-4b-exp1217-b",
+  "swarms": [
+    {
+      "id": "21648352-0928-41f4-ba78-6a48a765e9ec",
+      "revision": "5d4aa11a84d4854a17b83a194bc86f7e8813c314",
+      "magnet": "magnet:?xt=urn:btih:463b91328c8047aceb20f534a478834bcc99f15a&xt=urn:btmh:122031e5927d2eba73e51f73179e51bbbb78a3debb9c0bdb13b9c2e4757e1396c4e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYYYYYYibo%2Fq3-4b-exp1217-b%2F5d4aa11a84d4854a17b83a194bc86f7e8813c314%2F",
+      "infohash": "463b91328c8047aceb20f534a478834bcc99f15a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T04:54:06.933Z",
+      "infohashV2": "31e5927d2eba73e51f73179e51bbbb78a3debb9c0bdb13b9c2e4757e1396c4e9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5d4aa11a84d4854a17b83a194bc86f7e8813c314",
+      "infohash": "463b91328c8047aceb20f534a478834bcc99f15a",
+      "infohash_v2": "31e5927d2eba73e51f73179e51bbbb78a3debb9c0bdb13b9c2e4757e1396c4e9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T04:54:06.933Z",
+      "magnet": "magnet:?xt=urn:btih:463b91328c8047aceb20f534a478834bcc99f15a&xt=urn:btmh:122031e5927d2eba73e51f73179e51bbbb78a3debb9c0bdb13b9c2e4757e1396c4e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYYYYYYibo%2Fq3-4b-exp1217-b%2F5d4aa11a84d4854a17b83a194bc86f7e8813c314%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:463b91328c8047aceb20f534a478834bcc99f15a&xt=urn:btmh:122031e5927d2eba73e51f73179e51bbbb78a3debb9c0bdb13b9c2e4757e1396c4e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYYYYYYibo%2Fq3-4b-exp1217-b%2F5d4aa11a84d4854a17b83a194bc86f7e8813c314%2F"
+  ],
+  "torrents": []
+}

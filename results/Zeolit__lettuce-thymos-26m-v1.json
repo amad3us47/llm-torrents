@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zeolit/lettuce-thymos-26m-v1",
+  "fetched_at": "2026-12-19T09:18:28.693826+00:00",
+  "owner": "Zeolit",
+  "model": "lettuce-thymos-26m-v1",
+  "swarms": [
+    {
+      "id": "1c676c5c-2503-4c35-bfa9-834ed6235039",
+      "revision": "57219928da2daf26201012d0aafcc3d58dea74d0",
+      "magnet": "magnet:?xt=urn:btih:63a6132f67ded72abe6842820624dbc3d8cdc03d&xt=urn:btmh:1220569e323490ca7ecba5493c0128cc9a360ecb0f0b2d6ee66267d00b6935958215&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeolit%2Flettuce-thymos-26m-v1%2F57219928da2daf26201012d0aafcc3d58dea74d0%2F",
+      "infohash": "63a6132f67ded72abe6842820624dbc3d8cdc03d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-12T10:11:22.073Z",
+      "infohashV2": "569e323490ca7ecba5493c0128cc9a360ecb0f0b2d6ee66267d00b6935958215",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "57219928da2daf26201012d0aafcc3d58dea74d0",
+      "infohash": "63a6132f67ded72abe6842820624dbc3d8cdc03d",
+      "infohash_v2": "569e323490ca7ecba5493c0128cc9a360ecb0f0b2d6ee66267d00b6935958215",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-12T10:11:22.073Z",
+      "magnet": "magnet:?xt=urn:btih:63a6132f67ded72abe6842820624dbc3d8cdc03d&xt=urn:btmh:1220569e323490ca7ecba5493c0128cc9a360ecb0f0b2d6ee66267d00b6935958215&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeolit%2Flettuce-thymos-26m-v1%2F57219928da2daf26201012d0aafcc3d58dea74d0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:63a6132f67ded72abe6842820624dbc3d8cdc03d&xt=urn:btmh:1220569e323490ca7ecba5493c0128cc9a360ecb0f0b2d6ee66267d00b6935958215&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeolit%2Flettuce-thymos-26m-v1%2F57219928da2daf26201012d0aafcc3d58dea74d0%2F"
+  ],
+  "torrents": []
+}

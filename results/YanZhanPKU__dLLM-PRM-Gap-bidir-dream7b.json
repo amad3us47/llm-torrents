@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanZhanPKU/dLLM-PRM-Gap-bidir-dream7b",
+  "fetched_at": "2026-12-19T06:48:23.863775+00:00",
+  "owner": "YanZhanPKU",
+  "model": "dLLM-PRM-Gap-bidir-dream7b",
+  "swarms": [
+    {
+      "id": "4932dbe7-6a03-48d2-a366-b29f75bcf16b",
+      "revision": "3c14026543077372dc4dec1733c56bab30a42679",
+      "magnet": "magnet:?xt=urn:btih:24e3f4e218ada841ff597d9281230ff369a59704&xt=urn:btmh:122082637c60a1833ddf15cf8fffb00cab8b884eaf1d75c72f89894e4423356a4eb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanZhanPKU%2FdLLM-PRM-Gap-bidir-dream7b%2F3c14026543077372dc4dec1733c56bab30a42679%2F",
+      "infohash": "24e3f4e218ada841ff597d9281230ff369a59704",
+      "license": "mit",
+      "reviewedAt": "2026-12-05T14:26:12.450Z",
+      "infohashV2": "82637c60a1833ddf15cf8fffb00cab8b884eaf1d75c72f89894e4423356a4eb1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3c14026543077372dc4dec1733c56bab30a42679",
+      "infohash": "24e3f4e218ada841ff597d9281230ff369a59704",
+      "infohash_v2": "82637c60a1833ddf15cf8fffb00cab8b884eaf1d75c72f89894e4423356a4eb1",
+      "license": "mit",
+      "reviewed_at": "2026-12-05T14:26:12.450Z",
+      "magnet": "magnet:?xt=urn:btih:24e3f4e218ada841ff597d9281230ff369a59704&xt=urn:btmh:122082637c60a1833ddf15cf8fffb00cab8b884eaf1d75c72f89894e4423356a4eb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanZhanPKU%2FdLLM-PRM-Gap-bidir-dream7b%2F3c14026543077372dc4dec1733c56bab30a42679%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:24e3f4e218ada841ff597d9281230ff369a59704&xt=urn:btmh:122082637c60a1833ddf15cf8fffb00cab8b884eaf1d75c72f89894e4423356a4eb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanZhanPKU%2FdLLM-PRM-Gap-bidir-dream7b%2F3c14026543077372dc4dec1733c56bab30a42679%2F"
+  ],
+  "torrents": []
+}

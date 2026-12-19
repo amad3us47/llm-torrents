@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/MegaSciMoE-1.2B",
+  "fetched_at": "2026-12-19T06:54:03.189218+00:00",
+  "owner": "yasserrmd",
+  "model": "MegaSciMoE-1.2B",
+  "swarms": [
+    {
+      "id": "19cdfdad-1abe-4695-9202-cb86db60a5a3",
+      "revision": "1461956c00aecb105e0285810ac5c7ec3dce77d9",
+      "magnet": "magnet:?xt=urn:btih:116905580f7062fbccfca439ed196e6af1164863&xt=urn:btmh:12205463d68223d228c05f1355de2edc13b3629fb0633aed57d829f04f78cdafecb0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FMegaSciMoE-1.2B%2F1461956c00aecb105e0285810ac5c7ec3dce77d9%2F",
+      "infohash": "116905580f7062fbccfca439ed196e6af1164863",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T20:19:29.895Z",
+      "infohashV2": "5463d68223d228c05f1355de2edc13b3629fb0633aed57d829f04f78cdafecb0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1461956c00aecb105e0285810ac5c7ec3dce77d9",
+      "infohash": "116905580f7062fbccfca439ed196e6af1164863",
+      "infohash_v2": "5463d68223d228c05f1355de2edc13b3629fb0633aed57d829f04f78cdafecb0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T20:19:29.895Z",
+      "magnet": "magnet:?xt=urn:btih:116905580f7062fbccfca439ed196e6af1164863&xt=urn:btmh:12205463d68223d228c05f1355de2edc13b3629fb0633aed57d829f04f78cdafecb0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FMegaSciMoE-1.2B%2F1461956c00aecb105e0285810ac5c7ec3dce77d9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:116905580f7062fbccfca439ed196e6af1164863&xt=urn:btmh:12205463d68223d228c05f1355de2edc13b3629fb0633aed57d829f04f78cdafecb0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FMegaSciMoE-1.2B%2F1461956c00aecb105e0285810ac5c7ec3dce77d9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenmagnets/Nemotron-3-Embed-1B-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T09:15:54.751115+00:00",
+  "owner": "zenmagnets",
+  "model": "Nemotron-3-Embed-1B-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "9e84b2aa-c3ea-4fba-9eb7-8ed3769a4275",
+      "revision": "06df1fde6f7009c91f6cc3cd520081921929a678",
+      "magnet": "magnet:?xt=urn:btih:4d59cb4901d94ab21bfe4fd01e4e2e04524d6aa1&xt=urn:btmh:122078a3981da812aed5ae81a18b364d49c38fe507fb32e4b3c36297636916c33c53&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenmagnets%2FNemotron-3-Embed-1B-Q4_K_M-GGUF%2F06df1fde6f7009c91f6cc3cd520081921929a678%2F",
+      "infohash": "4d59cb4901d94ab21bfe4fd01e4e2e04524d6aa1",
+      "license": "openmdw-1.1",
+      "reviewedAt": "2026-11-11T23:49:02.796Z",
+      "infohashV2": "78a3981da812aed5ae81a18b364d49c38fe507fb32e4b3c36297636916c33c53",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "06df1fde6f7009c91f6cc3cd520081921929a678",
+      "infohash": "4d59cb4901d94ab21bfe4fd01e4e2e04524d6aa1",
+      "infohash_v2": "78a3981da812aed5ae81a18b364d49c38fe507fb32e4b3c36297636916c33c53",
+      "license": "openmdw-1.1",
+      "reviewed_at": "2026-11-11T23:49:02.796Z",
+      "magnet": "magnet:?xt=urn:btih:4d59cb4901d94ab21bfe4fd01e4e2e04524d6aa1&xt=urn:btmh:122078a3981da812aed5ae81a18b364d49c38fe507fb32e4b3c36297636916c33c53&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenmagnets%2FNemotron-3-Embed-1B-Q4_K_M-GGUF%2F06df1fde6f7009c91f6cc3cd520081921929a678%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4d59cb4901d94ab21bfe4fd01e4e2e04524d6aa1&xt=urn:btmh:122078a3981da812aed5ae81a18b364d49c38fe507fb32e4b3c36297636916c33c53&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenmagnets%2FNemotron-3-Embed-1B-Q4_K_M-GGUF%2F06df1fde6f7009c91f6cc3cd520081921929a678%2F"
+  ],
+  "torrents": []
+}

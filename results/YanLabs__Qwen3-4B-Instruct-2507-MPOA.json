@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanLabs/Qwen3-4B-Instruct-2507-MPOA",
+  "fetched_at": "2026-12-19T06:45:39.118504+00:00",
+  "owner": "YanLabs",
+  "model": "Qwen3-4B-Instruct-2507-MPOA",
+  "swarms": [
+    {
+      "id": "c43fb836-504d-47aa-a803-0e416197aaff",
+      "revision": "51adb1900f8f3ef029cab8300f8027114c8dcc7e",
+      "magnet": "magnet:?xt=urn:btih:afca342bb45ffb61645b8e5bc41b27a2d5271211&xt=urn:btmh:1220f77e9fca4a127546c4faf56782bd3b0d3cf2dda145e0fa1cab95e40c4bf35696&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FQwen3-4B-Instruct-2507-MPOA%2F51adb1900f8f3ef029cab8300f8027114c8dcc7e%2F",
+      "infohash": "afca342bb45ffb61645b8e5bc41b27a2d5271211",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T08:19:37.377Z",
+      "infohashV2": "f77e9fca4a127546c4faf56782bd3b0d3cf2dda145e0fa1cab95e40c4bf35696",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "51adb1900f8f3ef029cab8300f8027114c8dcc7e",
+      "infohash": "afca342bb45ffb61645b8e5bc41b27a2d5271211",
+      "infohash_v2": "f77e9fca4a127546c4faf56782bd3b0d3cf2dda145e0fa1cab95e40c4bf35696",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T08:19:37.377Z",
+      "magnet": "magnet:?xt=urn:btih:afca342bb45ffb61645b8e5bc41b27a2d5271211&xt=urn:btmh:1220f77e9fca4a127546c4faf56782bd3b0d3cf2dda145e0fa1cab95e40c4bf35696&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FQwen3-4B-Instruct-2507-MPOA%2F51adb1900f8f3ef029cab8300f8027114c8dcc7e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:afca342bb45ffb61645b8e5bc41b27a2d5271211&xt=urn:btmh:1220f77e9fca4a127546c4faf56782bd3b0d3cf2dda145e0fa1cab95e40c4bf35696&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FQwen3-4B-Instruct-2507-MPOA%2F51adb1900f8f3ef029cab8300f8027114c8dcc7e%2F"
+  ],
+  "torrents": []
+}

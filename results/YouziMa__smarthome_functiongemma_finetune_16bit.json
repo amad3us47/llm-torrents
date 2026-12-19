@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YouziMa/smarthome_functiongemma_finetune_16bit",
+  "fetched_at": "2026-12-19T08:04:54.851181+00:00",
+  "owner": "YouziMa",
+  "model": "smarthome_functiongemma_finetune_16bit",
+  "swarms": [
+    {
+      "id": "fcd61df7-2d92-49c2-8843-69572bf13b78",
+      "revision": "6d9de19ba7e1e907fc7cde50b5b87d17218f3c3b",
+      "magnet": "magnet:?xt=urn:btih:d0c6a03c0693b8a96ccc35a205e512a7881e7bc7&xt=urn:btmh:1220714815464c28ba13ff47038780b4c60fd53fdefcf60289bbc1357500cbbf3953&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouziMa%2Fsmarthome_functiongemma_finetune_16bit%2F6d9de19ba7e1e907fc7cde50b5b87d17218f3c3b%2F",
+      "infohash": "d0c6a03c0693b8a96ccc35a205e512a7881e7bc7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T04:14:05.848Z",
+      "infohashV2": "714815464c28ba13ff47038780b4c60fd53fdefcf60289bbc1357500cbbf3953",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6d9de19ba7e1e907fc7cde50b5b87d17218f3c3b",
+      "infohash": "d0c6a03c0693b8a96ccc35a205e512a7881e7bc7",
+      "infohash_v2": "714815464c28ba13ff47038780b4c60fd53fdefcf60289bbc1357500cbbf3953",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T04:14:05.848Z",
+      "magnet": "magnet:?xt=urn:btih:d0c6a03c0693b8a96ccc35a205e512a7881e7bc7&xt=urn:btmh:1220714815464c28ba13ff47038780b4c60fd53fdefcf60289bbc1357500cbbf3953&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouziMa%2Fsmarthome_functiongemma_finetune_16bit%2F6d9de19ba7e1e907fc7cde50b5b87d17218f3c3b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d0c6a03c0693b8a96ccc35a205e512a7881e7bc7&xt=urn:btmh:1220714815464c28ba13ff47038780b4c60fd53fdefcf60289bbc1357500cbbf3953&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouziMa%2Fsmarthome_functiongemma_finetune_16bit%2F6d9de19ba7e1e907fc7cde50b5b87d17218f3c3b%2F"
+  ],
+  "torrents": []
+}

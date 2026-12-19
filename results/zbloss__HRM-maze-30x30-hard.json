@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zbloss/HRM-maze-30x30-hard",
+  "fetched_at": "2026-12-19T09:01:10.508772+00:00",
+  "owner": "zbloss",
+  "model": "HRM-maze-30x30-hard",
+  "swarms": [
+    {
+      "id": "45a60105-be04-417b-a931-aff71399db79",
+      "revision": "53d144624b4dc0e6b3c36f09b8b8a4b5b1c945dd",
+      "magnet": "magnet:?xt=urn:btih:bed17cd4629bc4384091ef748514ce1a305c06c3&xt=urn:btmh:12201409af216c28f5a9be6408376e401dfcc3f532f91149d2e675cfa3684a8f3215&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbloss%2FHRM-maze-30x30-hard%2F53d144624b4dc0e6b3c36f09b8b8a4b5b1c945dd%2F",
+      "infohash": "bed17cd4629bc4384091ef748514ce1a305c06c3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T21:50:02.072Z",
+      "infohashV2": "1409af216c28f5a9be6408376e401dfcc3f532f91149d2e675cfa3684a8f3215",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "53d144624b4dc0e6b3c36f09b8b8a4b5b1c945dd",
+      "infohash": "bed17cd4629bc4384091ef748514ce1a305c06c3",
+      "infohash_v2": "1409af216c28f5a9be6408376e401dfcc3f532f91149d2e675cfa3684a8f3215",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T21:50:02.072Z",
+      "magnet": "magnet:?xt=urn:btih:bed17cd4629bc4384091ef748514ce1a305c06c3&xt=urn:btmh:12201409af216c28f5a9be6408376e401dfcc3f532f91149d2e675cfa3684a8f3215&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbloss%2FHRM-maze-30x30-hard%2F53d144624b4dc0e6b3c36f09b8b8a4b5b1c945dd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bed17cd4629bc4384091ef748514ce1a305c06c3&xt=urn:btmh:12201409af216c28f5a9be6408376e401dfcc3f532f91149d2e675cfa3684a8f3215&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbloss%2FHRM-maze-30x30-hard%2F53d144624b4dc0e6b3c36f09b8b8a4b5b1c945dd%2F"
+  ],
+  "torrents": []
+}

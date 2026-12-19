@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/turkish-gpt2",
+  "fetched_at": "2026-12-19T08:19:37.220107+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "turkish-gpt2",
+  "swarms": [
+    {
+      "id": "3a0a854e-75b4-41b8-b4c8-4a2762b99632",
+      "revision": "683453f58f3615e597c2608c710b82ed96b74f90",
+      "magnet": "magnet:?xt=urn:btih:456f7c5b0bff2db46c3ab402df3613155edfdfc2&xt=urn:btmh:122022d20f71c9231284d44f92b43cb2da8f32fefa008d09844087930ea102f949e0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-gpt2%2F683453f58f3615e597c2608c710b82ed96b74f90%2F",
+      "infohash": "456f7c5b0bff2db46c3ab402df3613155edfdfc2",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T04:09:07.237Z",
+      "infohashV2": "22d20f71c9231284d44f92b43cb2da8f32fefa008d09844087930ea102f949e0",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "683453f58f3615e597c2608c710b82ed96b74f90",
+      "infohash": "456f7c5b0bff2db46c3ab402df3613155edfdfc2",
+      "infohash_v2": "22d20f71c9231284d44f92b43cb2da8f32fefa008d09844087930ea102f949e0",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T04:09:07.237Z",
+      "magnet": "magnet:?xt=urn:btih:456f7c5b0bff2db46c3ab402df3613155edfdfc2&xt=urn:btmh:122022d20f71c9231284d44f92b43cb2da8f32fefa008d09844087930ea102f949e0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-gpt2%2F683453f58f3615e597c2608c710b82ed96b74f90%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:456f7c5b0bff2db46c3ab402df3613155edfdfc2&xt=urn:btmh:122022d20f71c9231284d44f92b43cb2da8f32fefa008d09844087930ea102f949e0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-gpt2%2F683453f58f3615e597c2608c710b82ed96b74f90%2F"
+  ],
+  "torrents": []
+}

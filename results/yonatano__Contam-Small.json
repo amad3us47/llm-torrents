@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yonatano/Contam-Small",
+  "fetched_at": "2026-12-19T07:39:07.682436+00:00",
+  "owner": "yonatano",
+  "model": "Contam-Small",
+  "swarms": [
+    {
+      "id": "287e3e21-32f5-4d61-ae7d-3f0441e40521",
+      "revision": "2f135350024d10f149b9e016cdd54ef94795d9d2",
+      "magnet": "magnet:?xt=urn:btih:0af9fcbee9a4b92e61f51e2d2489189d5e0aa0ed&xt=urn:btmh:1220c6ccbb4e561a9dfcf65651c2b69c15363244713f339f0c0469f67cd529a08014&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonatano%2FContam-Small%2F2f135350024d10f149b9e016cdd54ef94795d9d2%2F",
+      "infohash": "0af9fcbee9a4b92e61f51e2d2489189d5e0aa0ed",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T11:31:53.622Z",
+      "infohashV2": "c6ccbb4e561a9dfcf65651c2b69c15363244713f339f0c0469f67cd529a08014",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2f135350024d10f149b9e016cdd54ef94795d9d2",
+      "infohash": "0af9fcbee9a4b92e61f51e2d2489189d5e0aa0ed",
+      "infohash_v2": "c6ccbb4e561a9dfcf65651c2b69c15363244713f339f0c0469f67cd529a08014",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T11:31:53.622Z",
+      "magnet": "magnet:?xt=urn:btih:0af9fcbee9a4b92e61f51e2d2489189d5e0aa0ed&xt=urn:btmh:1220c6ccbb4e561a9dfcf65651c2b69c15363244713f339f0c0469f67cd529a08014&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonatano%2FContam-Small%2F2f135350024d10f149b9e016cdd54ef94795d9d2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0af9fcbee9a4b92e61f51e2d2489189d5e0aa0ed&xt=urn:btmh:1220c6ccbb4e561a9dfcf65651c2b69c15363244713f339f0c0469f67cd529a08014&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonatano%2FContam-Small%2F2f135350024d10f149b9e016cdd54ef94795d9d2%2F"
+  ],
+  "torrents": []
+}

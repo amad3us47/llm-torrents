@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yukihamada/bimspec-qwen3.6-27b",
+  "fetched_at": "2026-12-19T08:31:27.633032+00:00",
+  "owner": "yukihamada",
+  "model": "bimspec-qwen3.6-27b",
+  "swarms": [
+    {
+      "id": "6e8e6301-8bdb-422b-947c-544b466ae01b",
+      "revision": "95f7a3687731eb3841aa2d98d48db0548a48f385",
+      "magnet": "magnet:?xt=urn:btih:150caeaa930f933bbba01287cd737743fdd7b95d&xt=urn:btmh:122031f5d3feb600fe41355ccb7d9f26a0730692ababa7921e065fba8057ec336f47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukihamada%2Fbimspec-qwen3.6-27b%2F95f7a3687731eb3841aa2d98d48db0548a48f385%2F",
+      "infohash": "150caeaa930f933bbba01287cd737743fdd7b95d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:29:57.399Z",
+      "infohashV2": "31f5d3feb600fe41355ccb7d9f26a0730692ababa7921e065fba8057ec336f47",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "95f7a3687731eb3841aa2d98d48db0548a48f385",
+      "infohash": "150caeaa930f933bbba01287cd737743fdd7b95d",
+      "infohash_v2": "31f5d3feb600fe41355ccb7d9f26a0730692ababa7921e065fba8057ec336f47",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:29:57.399Z",
+      "magnet": "magnet:?xt=urn:btih:150caeaa930f933bbba01287cd737743fdd7b95d&xt=urn:btmh:122031f5d3feb600fe41355ccb7d9f26a0730692ababa7921e065fba8057ec336f47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukihamada%2Fbimspec-qwen3.6-27b%2F95f7a3687731eb3841aa2d98d48db0548a48f385%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:150caeaa930f933bbba01287cd737743fdd7b95d&xt=urn:btmh:122031f5d3feb600fe41355ccb7d9f26a0730692ababa7921e065fba8057ec336f47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukihamada%2Fbimspec-qwen3.6-27b%2F95f7a3687731eb3841aa2d98d48db0548a48f385%2F"
+  ],
+  "torrents": []
+}

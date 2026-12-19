@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yali98/rag-assign-cross-encoder",
+  "fetched_at": "2026-12-19T06:37:27.449564+00:00",
+  "owner": "yali98",
+  "model": "rag-assign-cross-encoder",
+  "swarms": [
+    {
+      "id": "87aa4570-e169-4223-9bf2-5fbdd96a6f33",
+      "revision": "348e5cc7d9d357c1691e3a34a1c4fb96c75cf51f",
+      "magnet": "magnet:?xt=urn:btih:a46efb0d0d8c450e76123712c7c4adcb342f3b98&xt=urn:btmh:12200e35eb93ca03bc11f7f584e3e3506ea49b7c6cda78c060a69077969f2a35f0e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyali98%2Frag-assign-cross-encoder%2F348e5cc7d9d357c1691e3a34a1c4fb96c75cf51f%2F",
+      "infohash": "a46efb0d0d8c450e76123712c7c4adcb342f3b98",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T07:27:16.596Z",
+      "infohashV2": "0e35eb93ca03bc11f7f584e3e3506ea49b7c6cda78c060a69077969f2a35f0e8",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "348e5cc7d9d357c1691e3a34a1c4fb96c75cf51f",
+      "infohash": "a46efb0d0d8c450e76123712c7c4adcb342f3b98",
+      "infohash_v2": "0e35eb93ca03bc11f7f584e3e3506ea49b7c6cda78c060a69077969f2a35f0e8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T07:27:16.596Z",
+      "magnet": "magnet:?xt=urn:btih:a46efb0d0d8c450e76123712c7c4adcb342f3b98&xt=urn:btmh:12200e35eb93ca03bc11f7f584e3e3506ea49b7c6cda78c060a69077969f2a35f0e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyali98%2Frag-assign-cross-encoder%2F348e5cc7d9d357c1691e3a34a1c4fb96c75cf51f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a46efb0d0d8c450e76123712c7c4adcb342f3b98&xt=urn:btmh:12200e35eb93ca03bc11f7f584e3e3506ea49b7c6cda78c060a69077969f2a35f0e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyali98%2Frag-assign-cross-encoder%2F348e5cc7d9d357c1691e3a34a1c4fb96c75cf51f%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymao20/contextcrumb-32m",
+  "fetched_at": "2026-12-19T07:29:55.795833+00:00",
+  "owner": "ymao20",
+  "model": "contextcrumb-32m",
+  "swarms": [
+    {
+      "id": "f16a9890-bd7a-4087-a485-0e3475902711",
+      "revision": "13a8464dea7ae45ca496d7901f65015077619896",
+      "magnet": "magnet:?xt=urn:btih:8e79e905c0795d783183c0741651343000e5effd&xt=urn:btmh:122052e4d158e17a82ea47119a178da4aa3ce7ac4f4a2913e59270c8308713dcd0ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymao20%2Fcontextcrumb-32m%2F13a8464dea7ae45ca496d7901f65015077619896%2F",
+      "infohash": "8e79e905c0795d783183c0741651343000e5effd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T08:08:46.866Z",
+      "infohashV2": "52e4d158e17a82ea47119a178da4aa3ce7ac4f4a2913e59270c8308713dcd0ce",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "13a8464dea7ae45ca496d7901f65015077619896",
+      "infohash": "8e79e905c0795d783183c0741651343000e5effd",
+      "infohash_v2": "52e4d158e17a82ea47119a178da4aa3ce7ac4f4a2913e59270c8308713dcd0ce",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T08:08:46.866Z",
+      "magnet": "magnet:?xt=urn:btih:8e79e905c0795d783183c0741651343000e5effd&xt=urn:btmh:122052e4d158e17a82ea47119a178da4aa3ce7ac4f4a2913e59270c8308713dcd0ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymao20%2Fcontextcrumb-32m%2F13a8464dea7ae45ca496d7901f65015077619896%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8e79e905c0795d783183c0741651343000e5effd&xt=urn:btmh:122052e4d158e17a82ea47119a178da4aa3ce7ac4f4a2913e59270c8308713dcd0ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymao20%2Fcontextcrumb-32m%2F13a8464dea7ae45ca496d7901f65015077619896%2F"
+  ],
+  "torrents": []
+}

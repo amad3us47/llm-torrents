@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuriyvnv/Qwen3-ASR-1.7B-NL",
+  "fetched_at": "2026-12-19T08:37:09.554916+00:00",
+  "owner": "yuriyvnv",
+  "model": "Qwen3-ASR-1.7B-NL",
+  "swarms": [
+    {
+      "id": "2f6378d0-ebb6-4ed0-8d8d-528ba38f0987",
+      "revision": "d063cc9ebbebfac1c1a45cfcd6b9c06cee528ced",
+      "magnet": "magnet:?xt=urn:btih:bfd6770709465203ab1a32a18d29fd138011471a&xt=urn:btmh:1220f12d7d2528ff4c071985f2ce51a2faad7ae0f3ba05a4930f55eb95085deb662c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2FQwen3-ASR-1.7B-NL%2Fd063cc9ebbebfac1c1a45cfcd6b9c06cee528ced%2F",
+      "infohash": "bfd6770709465203ab1a32a18d29fd138011471a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:48:32.342Z",
+      "infohashV2": "f12d7d2528ff4c071985f2ce51a2faad7ae0f3ba05a4930f55eb95085deb662c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d063cc9ebbebfac1c1a45cfcd6b9c06cee528ced",
+      "infohash": "bfd6770709465203ab1a32a18d29fd138011471a",
+      "infohash_v2": "f12d7d2528ff4c071985f2ce51a2faad7ae0f3ba05a4930f55eb95085deb662c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:48:32.342Z",
+      "magnet": "magnet:?xt=urn:btih:bfd6770709465203ab1a32a18d29fd138011471a&xt=urn:btmh:1220f12d7d2528ff4c071985f2ce51a2faad7ae0f3ba05a4930f55eb95085deb662c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2FQwen3-ASR-1.7B-NL%2Fd063cc9ebbebfac1c1a45cfcd6b9c06cee528ced%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bfd6770709465203ab1a32a18d29fd138011471a&xt=urn:btmh:1220f12d7d2528ff4c071985f2ce51a2faad7ae0f3ba05a4930f55eb95085deb662c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2FQwen3-ASR-1.7B-NL%2Fd063cc9ebbebfac1c1a45cfcd6b9c06cee528ced%2F"
+  ],
+  "torrents": []
+}

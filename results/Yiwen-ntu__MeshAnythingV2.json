@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yiwen-ntu/MeshAnythingV2",
+  "fetched_at": "2026-12-19T07:23:31.720190+00:00",
+  "owner": "Yiwen-ntu",
+  "model": "MeshAnythingV2",
+  "swarms": [
+    {
+      "id": "459b34f0-2c3a-42bf-9458-0b4080a73ca2",
+      "revision": "eaa7704d9d0c58456ab415e880e3fb82db9b3c81",
+      "magnet": "magnet:?xt=urn:btih:dd125ad012dbe286fa43f902323fbe6e64610752&xt=urn:btmh:1220e95a898a3d90a954ba717874f8b4088144501b290f3bb995ba4132af2d9dac49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiwen-ntu%2FMeshAnythingV2%2Feaa7704d9d0c58456ab415e880e3fb82db9b3c81%2F",
+      "infohash": "dd125ad012dbe286fa43f902323fbe6e64610752",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T21:08:55.706Z",
+      "infohashV2": "e95a898a3d90a954ba717874f8b4088144501b290f3bb995ba4132af2d9dac49",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eaa7704d9d0c58456ab415e880e3fb82db9b3c81",
+      "infohash": "dd125ad012dbe286fa43f902323fbe6e64610752",
+      "infohash_v2": "e95a898a3d90a954ba717874f8b4088144501b290f3bb995ba4132af2d9dac49",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T21:08:55.706Z",
+      "magnet": "magnet:?xt=urn:btih:dd125ad012dbe286fa43f902323fbe6e64610752&xt=urn:btmh:1220e95a898a3d90a954ba717874f8b4088144501b290f3bb995ba4132af2d9dac49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiwen-ntu%2FMeshAnythingV2%2Feaa7704d9d0c58456ab415e880e3fb82db9b3c81%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dd125ad012dbe286fa43f902323fbe6e64610752&xt=urn:btmh:1220e95a898a3d90a954ba717874f8b4088144501b290f3bb995ba4132af2d9dac49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiwen-ntu%2FMeshAnythingV2%2Feaa7704d9d0c58456ab415e880e3fb82db9b3c81%2F"
+  ],
+  "torrents": []
+}

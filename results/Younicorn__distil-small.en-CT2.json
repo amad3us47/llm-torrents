@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/distil-small.en-CT2",
+  "fetched_at": "2026-12-19T07:53:05.117859+00:00",
+  "owner": "Younicorn",
+  "model": "distil-small.en-CT2",
+  "swarms": [
+    {
+      "id": "3690dca5-565b-40d7-bcdd-99bd98465b95",
+      "revision": "493b8a7fbb3bc02dc1b6e0762eb43eed5bf340fc",
+      "magnet": "magnet:?xt=urn:btih:0f1792bc6425c602ad315f8b93401c26a14cd666&xt=urn:btmh:12207061c711064329a07caa88ec04e4c812e3f1dcbaedfb9368dc6b959212cf21e0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistil-small.en-CT2%2F493b8a7fbb3bc02dc1b6e0762eb43eed5bf340fc%2F",
+      "infohash": "0f1792bc6425c602ad315f8b93401c26a14cd666",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T02:41:39.879Z",
+      "infohashV2": "7061c711064329a07caa88ec04e4c812e3f1dcbaedfb9368dc6b959212cf21e0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "493b8a7fbb3bc02dc1b6e0762eb43eed5bf340fc",
+      "infohash": "0f1792bc6425c602ad315f8b93401c26a14cd666",
+      "infohash_v2": "7061c711064329a07caa88ec04e4c812e3f1dcbaedfb9368dc6b959212cf21e0",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T02:41:39.879Z",
+      "magnet": "magnet:?xt=urn:btih:0f1792bc6425c602ad315f8b93401c26a14cd666&xt=urn:btmh:12207061c711064329a07caa88ec04e4c812e3f1dcbaedfb9368dc6b959212cf21e0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistil-small.en-CT2%2F493b8a7fbb3bc02dc1b6e0762eb43eed5bf340fc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0f1792bc6425c602ad315f8b93401c26a14cd666&xt=urn:btmh:12207061c711064329a07caa88ec04e4c812e3f1dcbaedfb9368dc6b959212cf21e0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistil-small.en-CT2%2F493b8a7fbb3bc02dc1b6e0762eb43eed5bf340fc%2F"
+  ],
+  "torrents": []
+}

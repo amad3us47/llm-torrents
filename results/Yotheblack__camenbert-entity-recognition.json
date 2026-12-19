@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yotheblack/camenbert-entity-recognition",
+  "fetched_at": "2026-12-19T07:47:58.812455+00:00",
+  "owner": "Yotheblack",
+  "model": "camenbert-entity-recognition",
+  "swarms": [
+    {
+      "id": "407c7231-70f0-4f49-92b9-b6a4f4eb5ad1",
+      "revision": "6cb678af2b2b7eb12130613d854ca59a81f4447f",
+      "magnet": "magnet:?xt=urn:btih:ed6024f84891ac01885f4791b0ed130249e312bb&xt=urn:btmh:12200d43ac9f31e8c920bc1125dabf072022016ef91eac03a8b70047a84d2cb6af92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYotheblack%2Fcamenbert-entity-recognition%2F6cb678af2b2b7eb12130613d854ca59a81f4447f%2F",
+      "infohash": "ed6024f84891ac01885f4791b0ed130249e312bb",
+      "license": "mit",
+      "reviewedAt": "2026-11-29T03:58:21.175Z",
+      "infohashV2": "0d43ac9f31e8c920bc1125dabf072022016ef91eac03a8b70047a84d2cb6af92",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6cb678af2b2b7eb12130613d854ca59a81f4447f",
+      "infohash": "ed6024f84891ac01885f4791b0ed130249e312bb",
+      "infohash_v2": "0d43ac9f31e8c920bc1125dabf072022016ef91eac03a8b70047a84d2cb6af92",
+      "license": "mit",
+      "reviewed_at": "2026-11-29T03:58:21.175Z",
+      "magnet": "magnet:?xt=urn:btih:ed6024f84891ac01885f4791b0ed130249e312bb&xt=urn:btmh:12200d43ac9f31e8c920bc1125dabf072022016ef91eac03a8b70047a84d2cb6af92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYotheblack%2Fcamenbert-entity-recognition%2F6cb678af2b2b7eb12130613d854ca59a81f4447f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ed6024f84891ac01885f4791b0ed130249e312bb&xt=urn:btmh:12200d43ac9f31e8c920bc1125dabf072022016ef91eac03a8b70047a84d2cb6af92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYotheblack%2Fcamenbert-entity-recognition%2F6cb678af2b2b7eb12130613d854ca59a81f4447f%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yamz-labs/MiMo-V2.6-Flash-MOPD-EXL3-Yamz",
+  "fetched_at": "2026-12-19T06:38:42.376736+00:00",
+  "owner": "yamz-labs",
+  "model": "MiMo-V2.6-Flash-MOPD-EXL3-Yamz",
+  "swarms": [
+    {
+      "id": "f02e1f2a-4c16-4366-af85-f7f035645a73",
+      "revision": "91cee71e83edb7a9bdae85d64cb43d5fcdfc0382",
+      "magnet": "magnet:?xt=urn:btih:835be7836eb5be4dbad0781a7cf58941f200693c&xt=urn:btmh:1220f919cc2adaaa791d5ef7e7c08290080d1edd7c432d0d18142812c05607981071&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamz-labs%2FMiMo-V2.6-Flash-MOPD-EXL3-Yamz%2F91cee71e83edb7a9bdae85d64cb43d5fcdfc0382%2F",
+      "infohash": "835be7836eb5be4dbad0781a7cf58941f200693c",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T21:47:48.873Z",
+      "infohashV2": "f919cc2adaaa791d5ef7e7c08290080d1edd7c432d0d18142812c05607981071",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "91cee71e83edb7a9bdae85d64cb43d5fcdfc0382",
+      "infohash": "835be7836eb5be4dbad0781a7cf58941f200693c",
+      "infohash_v2": "f919cc2adaaa791d5ef7e7c08290080d1edd7c432d0d18142812c05607981071",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T21:47:48.873Z",
+      "magnet": "magnet:?xt=urn:btih:835be7836eb5be4dbad0781a7cf58941f200693c&xt=urn:btmh:1220f919cc2adaaa791d5ef7e7c08290080d1edd7c432d0d18142812c05607981071&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamz-labs%2FMiMo-V2.6-Flash-MOPD-EXL3-Yamz%2F91cee71e83edb7a9bdae85d64cb43d5fcdfc0382%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:835be7836eb5be4dbad0781a7cf58941f200693c&xt=urn:btmh:1220f919cc2adaaa791d5ef7e7c08290080d1edd7c432d0d18142812c05607981071&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamz-labs%2FMiMo-V2.6-Flash-MOPD-EXL3-Yamz%2F91cee71e83edb7a9bdae85d64cb43d5fcdfc0382%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y0uq/Groot-65B-A6B-261023-MTP-Q2_RS_MSE",
+  "fetched_at": "2026-12-19T06:21:16.802290+00:00",
+  "owner": "y0uq",
+  "model": "Groot-65B-A6B-261023-MTP-Q2_RS_MSE",
+  "swarms": [
+    {
+      "id": "1513d3f7-9f98-46e1-9985-da068c1bd2b6",
+      "revision": "0e24c8b99409a38ad22582640fc27acaa840f210",
+      "magnet": "",
+      "infohash": "e58731d7fea9bf6ac00f49c2a905d6491a23f03d",
+      "license": "qwen-community-1.0",
+      "reviewedAt": "2026-12-08T13:55:26.952Z",
+      "infohashV2": "9a322166d280a013af408123f0d2578e1b71a4397eb9c0e60d64dc4e01cf2b45",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0e24c8b99409a38ad22582640fc27acaa840f210",
+      "infohash": "e58731d7fea9bf6ac00f49c2a905d6491a23f03d",
+      "infohash_v2": "9a322166d280a013af408123f0d2578e1b71a4397eb9c0e60d64dc4e01cf2b45",
+      "license": "qwen-community-1.0",
+      "reviewed_at": "2026-12-08T13:55:26.952Z",
+      "magnet": "magnet:?xt=urn:btih:e58731d7fea9bf6ac00f49c2a905d6491a23f03d&dn=Groot-65B-A6B-261023-MTP-Q2_RS_MSE"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e58731d7fea9bf6ac00f49c2a905d6491a23f03d&dn=Groot-65B-A6B-261023-MTP-Q2_RS_MSE"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/TinySwallow-1.5B-Instruct-GGUF",
+  "fetched_at": "2026-12-19T08:15:03.831530+00:00",
+  "owner": "ysn-rfd",
+  "model": "TinySwallow-1.5B-Instruct-GGUF",
+  "swarms": [
+    {
+      "id": "1f1f632e-f492-4b01-b676-ad3d28dc76ba",
+      "revision": "f8cc9a24eac8e63dc1eb960aee2661255ac4b67e",
+      "magnet": "magnet:?xt=urn:btih:5dccc929e5edafebfa47ca8fc47094760cb755db&xt=urn:btmh:1220e031b3040a8b175ea9f0dbf7deaff8e272576401764a9640cef227fbffe99a72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTinySwallow-1.5B-Instruct-GGUF%2Ff8cc9a24eac8e63dc1eb960aee2661255ac4b67e%2F",
+      "infohash": "5dccc929e5edafebfa47ca8fc47094760cb755db",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T03:59:25.113Z",
+      "infohashV2": "e031b3040a8b175ea9f0dbf7deaff8e272576401764a9640cef227fbffe99a72",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f8cc9a24eac8e63dc1eb960aee2661255ac4b67e",
+      "infohash": "5dccc929e5edafebfa47ca8fc47094760cb755db",
+      "infohash_v2": "e031b3040a8b175ea9f0dbf7deaff8e272576401764a9640cef227fbffe99a72",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T03:59:25.113Z",
+      "magnet": "magnet:?xt=urn:btih:5dccc929e5edafebfa47ca8fc47094760cb755db&xt=urn:btmh:1220e031b3040a8b175ea9f0dbf7deaff8e272576401764a9640cef227fbffe99a72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTinySwallow-1.5B-Instruct-GGUF%2Ff8cc9a24eac8e63dc1eb960aee2661255ac4b67e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5dccc929e5edafebfa47ca8fc47094760cb755db&xt=urn:btmh:1220e031b3040a8b175ea9f0dbf7deaff8e272576401764a9640cef227fbffe99a72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTinySwallow-1.5B-Instruct-GGUF%2Ff8cc9a24eac8e63dc1eb960aee2661255ac4b67e%2F"
+  ],
+  "torrents": []
+}

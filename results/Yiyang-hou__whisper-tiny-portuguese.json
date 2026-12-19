@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yiyang-hou/whisper-tiny-portuguese",
+  "fetched_at": "2026-12-19T07:24:04.685014+00:00",
+  "owner": "Yiyang-hou",
+  "model": "whisper-tiny-portuguese",
+  "swarms": [
+    {
+      "id": "0c083db9-03f6-42a3-8a06-a14697683c1e",
+      "revision": "caa19b0a61917bdd8902f707840741203f6daa1a",
+      "magnet": "magnet:?xt=urn:btih:45a8504d37cb959f064983e064e22b3f79489567&xt=urn:btmh:12206eb01a4d7bc1cd66c1cc0733e66237a0da5b85d4ccbe5c3130d347850baa6972&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-portuguese%2Fcaa19b0a61917bdd8902f707840741203f6daa1a%2F",
+      "infohash": "45a8504d37cb959f064983e064e22b3f79489567",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-03T17:49:47.310Z",
+      "infohashV2": "6eb01a4d7bc1cd66c1cc0733e66237a0da5b85d4ccbe5c3130d347850baa6972",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "caa19b0a61917bdd8902f707840741203f6daa1a",
+      "infohash": "45a8504d37cb959f064983e064e22b3f79489567",
+      "infohash_v2": "6eb01a4d7bc1cd66c1cc0733e66237a0da5b85d4ccbe5c3130d347850baa6972",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-03T17:49:47.310Z",
+      "magnet": "magnet:?xt=urn:btih:45a8504d37cb959f064983e064e22b3f79489567&xt=urn:btmh:12206eb01a4d7bc1cd66c1cc0733e66237a0da5b85d4ccbe5c3130d347850baa6972&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-portuguese%2Fcaa19b0a61917bdd8902f707840741203f6daa1a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:45a8504d37cb959f064983e064e22b3f79489567&xt=urn:btmh:12206eb01a4d7bc1cd66c1cc0733e66237a0da5b85d4ccbe5c3130d347850baa6972&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-portuguese%2Fcaa19b0a61917bdd8902f707840741203f6daa1a%2F"
+  ],
+  "torrents": []
+}

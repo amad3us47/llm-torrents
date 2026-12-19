@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YayaMe13/Qwen-3.6-27B-German-Clinical-Letters-LoRA",
+  "fetched_at": "2026-12-19T06:57:23.652347+00:00",
+  "owner": "YayaMe13",
+  "model": "Qwen-3.6-27B-German-Clinical-Letters-LoRA",
+  "swarms": [
+    {
+      "id": "94b1f70c-3f76-4c2a-af4b-a73bf48f5669",
+      "revision": "1addedebb88ce4ef91309b011a4e175719bba3fd",
+      "magnet": "magnet:?xt=urn:btih:fb326bb9c29ff10b12e431abda36c00d9d6dda9a&xt=urn:btmh:122021488b0385c03def8b298e762427b105246e406bef6a212cdd069a868ab290cf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYayaMe13%2FQwen-3.6-27B-German-Clinical-Letters-LoRA%2F1addedebb88ce4ef91309b011a4e175719bba3fd%2F",
+      "infohash": "fb326bb9c29ff10b12e431abda36c00d9d6dda9a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T09:38:55.857Z",
+      "infohashV2": "21488b0385c03def8b298e762427b105246e406bef6a212cdd069a868ab290cf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1addedebb88ce4ef91309b011a4e175719bba3fd",
+      "infohash": "fb326bb9c29ff10b12e431abda36c00d9d6dda9a",
+      "infohash_v2": "21488b0385c03def8b298e762427b105246e406bef6a212cdd069a868ab290cf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T09:38:55.857Z",
+      "magnet": "magnet:?xt=urn:btih:fb326bb9c29ff10b12e431abda36c00d9d6dda9a&xt=urn:btmh:122021488b0385c03def8b298e762427b105246e406bef6a212cdd069a868ab290cf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYayaMe13%2FQwen-3.6-27B-German-Clinical-Letters-LoRA%2F1addedebb88ce4ef91309b011a4e175719bba3fd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fb326bb9c29ff10b12e431abda36c00d9d6dda9a&xt=urn:btmh:122021488b0385c03def8b298e762427b105246e406bef6a212cdd069a868ab290cf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYayaMe13%2FQwen-3.6-27B-German-Clinical-Letters-LoRA%2F1addedebb88ce4ef91309b011a4e175719bba3fd%2F"
+  ],
+  "torrents": []
+}

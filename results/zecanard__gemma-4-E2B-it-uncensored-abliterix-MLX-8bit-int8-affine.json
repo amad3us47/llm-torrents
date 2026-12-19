@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zecanard/gemma-4-E2B-it-uncensored-abliterix-MLX-8bit-int8-affine",
+  "fetched_at": "2026-12-19T09:05:14.631632+00:00",
+  "owner": "zecanard",
+  "model": "gemma-4-E2B-it-uncensored-abliterix-MLX-8bit-int8-affine",
+  "swarms": [
+    {
+      "id": "aa1ae07d-3b76-4be2-8768-7bc76b2f0609",
+      "revision": "3d119e74abc3fb1d6d8c556c464e769e3579a07a",
+      "magnet": "",
+      "infohash": "3fc8fe6ba80686222b6295d9f9fc4c029fa50444",
+      "license": "gemma",
+      "reviewedAt": "2026-12-08T12:41:09.334Z",
+      "infohashV2": "19ee6209292dd218e0d89caf2c744315fb5c5b1546f03a6b6f61ae7d75ac2808",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3d119e74abc3fb1d6d8c556c464e769e3579a07a",
+      "infohash": "3fc8fe6ba80686222b6295d9f9fc4c029fa50444",
+      "infohash_v2": "19ee6209292dd218e0d89caf2c744315fb5c5b1546f03a6b6f61ae7d75ac2808",
+      "license": "gemma",
+      "reviewed_at": "2026-12-08T12:41:09.334Z",
+      "magnet": "magnet:?xt=urn:btih:3fc8fe6ba80686222b6295d9f9fc4c029fa50444&dn=gemma-4-E2B-it-uncensored-abliterix-MLX-8bit-int8-affine"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3fc8fe6ba80686222b6295d9f9fc4c029fa50444&dn=gemma-4-E2B-it-uncensored-abliterix-MLX-8bit-int8-affine"
+  ],
+  "torrents": []
+}

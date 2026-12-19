@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoozLabs/Qwen3.8-27B-lean-4bit-mlx",
+  "fetched_at": "2026-12-19T07:42:32.023603+00:00",
+  "owner": "YoozLabs",
+  "model": "Qwen3.8-27B-lean-4bit-mlx",
+  "swarms": [
+    {
+      "id": "b4fcb0df-b43a-4d39-8a81-c8e67aabd09b",
+      "revision": "55c317fadb679431afef61ddd97a4ac2522ca420",
+      "magnet": "magnet:?xt=urn:btih:5f7aa9c2c01a919f20d54b1ba6f504087d6d311a&xt=urn:btmh:1220cea8a74c165d58b778d3026595b7f34f5d16e09c09d8942292732ea592ac3d42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FQwen3.8-27B-lean-4bit-mlx%2F55c317fadb679431afef61ddd97a4ac2522ca420%2F",
+      "infohash": "5f7aa9c2c01a919f20d54b1ba6f504087d6d311a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T12:39:43.725Z",
+      "infohashV2": "cea8a74c165d58b778d3026595b7f34f5d16e09c09d8942292732ea592ac3d42",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "55c317fadb679431afef61ddd97a4ac2522ca420",
+      "infohash": "5f7aa9c2c01a919f20d54b1ba6f504087d6d311a",
+      "infohash_v2": "cea8a74c165d58b778d3026595b7f34f5d16e09c09d8942292732ea592ac3d42",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T12:39:43.725Z",
+      "magnet": "magnet:?xt=urn:btih:5f7aa9c2c01a919f20d54b1ba6f504087d6d311a&xt=urn:btmh:1220cea8a74c165d58b778d3026595b7f34f5d16e09c09d8942292732ea592ac3d42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FQwen3.8-27B-lean-4bit-mlx%2F55c317fadb679431afef61ddd97a4ac2522ca420%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5f7aa9c2c01a919f20d54b1ba6f504087d6d311a&xt=urn:btmh:1220cea8a74c165d58b778d3026595b7f34f5d16e09c09d8942292732ea592ac3d42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FQwen3.8-27B-lean-4bit-mlx%2F55c317fadb679431afef61ddd97a4ac2522ca420%2F"
+  ],
+  "torrents": []
+}

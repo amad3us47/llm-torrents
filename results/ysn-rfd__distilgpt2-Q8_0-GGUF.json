@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/distilgpt2-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T08:13:50.039449+00:00",
+  "owner": "ysn-rfd",
+  "model": "distilgpt2-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "b676cc60-a7f6-4900-b132-d1ba6e94202a",
+      "revision": "058c267dc01b0485695c5bb678e54e0ce3f4b7e9",
+      "magnet": "magnet:?xt=urn:btih:94e5be99fc339ce851967a4b74ba590cf4ea84b6&xt=urn:btmh:1220543bbbed74214cc22e19e97c4ace7c0ce18ea010fc886b6f036b4e2a5ea3a6ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fdistilgpt2-Q8_0-GGUF%2F058c267dc01b0485695c5bb678e54e0ce3f4b7e9%2F",
+      "infohash": "94e5be99fc339ce851967a4b74ba590cf4ea84b6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T22:46:10.095Z",
+      "infohashV2": "543bbbed74214cc22e19e97c4ace7c0ce18ea010fc886b6f036b4e2a5ea3a6ce",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "058c267dc01b0485695c5bb678e54e0ce3f4b7e9",
+      "infohash": "94e5be99fc339ce851967a4b74ba590cf4ea84b6",
+      "infohash_v2": "543bbbed74214cc22e19e97c4ace7c0ce18ea010fc886b6f036b4e2a5ea3a6ce",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T22:46:10.095Z",
+      "magnet": "magnet:?xt=urn:btih:94e5be99fc339ce851967a4b74ba590cf4ea84b6&xt=urn:btmh:1220543bbbed74214cc22e19e97c4ace7c0ce18ea010fc886b6f036b4e2a5ea3a6ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fdistilgpt2-Q8_0-GGUF%2F058c267dc01b0485695c5bb678e54e0ce3f4b7e9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:94e5be99fc339ce851967a4b74ba590cf4ea84b6&xt=urn:btmh:1220543bbbed74214cc22e19e97c4ace7c0ce18ea010fc886b6f036b4e2a5ea3a6ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fdistilgpt2-Q8_0-GGUF%2F058c267dc01b0485695c5bb678e54e0ce3f4b7e9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YokaiOfDusk/Qwen3.6-27b-A3B-HauhauCS-TTQ-RU",
+  "fetched_at": "2026-12-19T07:37:18.336369+00:00",
+  "owner": "YokaiOfDusk",
+  "model": "Qwen3.6-27b-A3B-HauhauCS-TTQ-RU",
+  "swarms": [
+    {
+      "id": "0d780a8b-8bb3-4013-971b-3cb1ef9a6e77",
+      "revision": "1fcc3d922834627b46ae980f92e7c4f8ce013262",
+      "magnet": "magnet:?xt=urn:btih:0b7c0dda0a99ef5bae48aac2d4b13391d8889873&xt=urn:btmh:12208801c5e4274073c32f36f783154e277b15b40272dc2a8fa913ea8994eaa29757&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYokaiOfDusk%2FQwen3.6-27b-A3B-HauhauCS-TTQ-RU%2F1fcc3d922834627b46ae980f92e7c4f8ce013262%2F",
+      "infohash": "0b7c0dda0a99ef5bae48aac2d4b13391d8889873",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T17:00:53.199Z",
+      "infohashV2": "8801c5e4274073c32f36f783154e277b15b40272dc2a8fa913ea8994eaa29757",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1fcc3d922834627b46ae980f92e7c4f8ce013262",
+      "infohash": "0b7c0dda0a99ef5bae48aac2d4b13391d8889873",
+      "infohash_v2": "8801c5e4274073c32f36f783154e277b15b40272dc2a8fa913ea8994eaa29757",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T17:00:53.199Z",
+      "magnet": "magnet:?xt=urn:btih:0b7c0dda0a99ef5bae48aac2d4b13391d8889873&xt=urn:btmh:12208801c5e4274073c32f36f783154e277b15b40272dc2a8fa913ea8994eaa29757&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYokaiOfDusk%2FQwen3.6-27b-A3B-HauhauCS-TTQ-RU%2F1fcc3d922834627b46ae980f92e7c4f8ce013262%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0b7c0dda0a99ef5bae48aac2d4b13391d8889873&xt=urn:btmh:12208801c5e4274073c32f36f783154e277b15b40272dc2a8fa913ea8994eaa29757&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYokaiOfDusk%2FQwen3.6-27b-A3B-HauhauCS-TTQ-RU%2F1fcc3d922834627b46ae980f92e7c4f8ce013262%2F"
+  ],
+  "torrents": []
+}

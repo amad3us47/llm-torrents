@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashwantk/distilbert-base-uncased-finetuned-squad",
+  "fetched_at": "2026-12-19T06:52:08.207016+00:00",
+  "owner": "yashwantk",
+  "model": "distilbert-base-uncased-finetuned-squad",
+  "swarms": [
+    {
+      "id": "38fc0e58-8292-4b01-928c-259fb9fae833",
+      "revision": "c372a31b553b559cb1ad081c939e66c99bee56d8",
+      "magnet": "magnet:?xt=urn:btih:1e867222dc2276493b20d9498548a61961cbeb8a&xt=urn:btmh:1220828da6f749b837186b41f844e1a8489e1b4c7ad04e8e1bc54ad817730dc602e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashwantk%2Fdistilbert-base-uncased-finetuned-squad%2Fc372a31b553b559cb1ad081c939e66c99bee56d8%2F",
+      "infohash": "1e867222dc2276493b20d9498548a61961cbeb8a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T10:50:53.422Z",
+      "infohashV2": "828da6f749b837186b41f844e1a8489e1b4c7ad04e8e1bc54ad817730dc602e2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c372a31b553b559cb1ad081c939e66c99bee56d8",
+      "infohash": "1e867222dc2276493b20d9498548a61961cbeb8a",
+      "infohash_v2": "828da6f749b837186b41f844e1a8489e1b4c7ad04e8e1bc54ad817730dc602e2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T10:50:53.422Z",
+      "magnet": "magnet:?xt=urn:btih:1e867222dc2276493b20d9498548a61961cbeb8a&xt=urn:btmh:1220828da6f749b837186b41f844e1a8489e1b4c7ad04e8e1bc54ad817730dc602e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashwantk%2Fdistilbert-base-uncased-finetuned-squad%2Fc372a31b553b559cb1ad081c939e66c99bee56d8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1e867222dc2276493b20d9498548a61961cbeb8a&xt=urn:btmh:1220828da6f749b837186b41f844e1a8489e1b4c7ad04e8e1bc54ad817730dc602e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashwantk%2Fdistilbert-base-uncased-finetuned-squad%2Fc372a31b553b559cb1ad081c939e66c99bee56d8%2F"
+  ],
+  "torrents": []
+}

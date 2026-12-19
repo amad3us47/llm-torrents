@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ydeng9/OpenVLThinker-7B-v1.2",
+  "fetched_at": "2026-12-19T07:00:51.091432+00:00",
+  "owner": "ydeng9",
+  "model": "OpenVLThinker-7B-v1.2",
+  "swarms": [
+    {
+      "id": "16a34264-5148-4781-b805-0fd1a010e34d",
+      "revision": "9e53a22e31cb081664528f5877e0c202beb3bd3e",
+      "magnet": "magnet:?xt=urn:btih:8953b06e322014725ea6271d7c437dccb260941f&xt=urn:btmh:122099eb6f307eb673ac3bedb8f22a1e3967f950c3a92b863cf8ad65d14bd3f90fa8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydeng9%2FOpenVLThinker-7B-v1.2%2F9e53a22e31cb081664528f5877e0c202beb3bd3e%2F",
+      "infohash": "8953b06e322014725ea6271d7c437dccb260941f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T06:22:22.367Z",
+      "infohashV2": "99eb6f307eb673ac3bedb8f22a1e3967f950c3a92b863cf8ad65d14bd3f90fa8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9e53a22e31cb081664528f5877e0c202beb3bd3e",
+      "infohash": "8953b06e322014725ea6271d7c437dccb260941f",
+      "infohash_v2": "99eb6f307eb673ac3bedb8f22a1e3967f950c3a92b863cf8ad65d14bd3f90fa8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T06:22:22.367Z",
+      "magnet": "magnet:?xt=urn:btih:8953b06e322014725ea6271d7c437dccb260941f&xt=urn:btmh:122099eb6f307eb673ac3bedb8f22a1e3967f950c3a92b863cf8ad65d14bd3f90fa8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydeng9%2FOpenVLThinker-7B-v1.2%2F9e53a22e31cb081664528f5877e0c202beb3bd3e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8953b06e322014725ea6271d7c437dccb260941f&xt=urn:btmh:122099eb6f307eb673ac3bedb8f22a1e3967f950c3a92b863cf8ad65d14bd3f90fa8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydeng9%2FOpenVLThinker-7B-v1.2%2F9e53a22e31cb081664528f5877e0c202beb3bd3e%2F"
+  ],
+  "torrents": []
+}

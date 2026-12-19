@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ywan/unite-up",
+  "fetched_at": "2026-12-19T08:46:24.778922+00:00",
+  "owner": "ywan",
+  "model": "unite-up",
+  "swarms": [
+    {
+      "id": "6ac203a9-694e-4c55-9849-679b64845348",
+      "revision": "970bfcf85d82315f6f3522a1fedf76b44e0252ad",
+      "magnet": "magnet:?xt=urn:btih:8a89e694916ed346d581c362e310c33ef9cf4d61&xt=urn:btmh:122070bf9713d8c8e17210fefe3b05f7769736a04f857097a1daaa8da02883d01f36&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fywan%2Funite-up%2F970bfcf85d82315f6f3522a1fedf76b44e0252ad%2F",
+      "infohash": "8a89e694916ed346d581c362e310c33ef9cf4d61",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T19:01:36.864Z",
+      "infohashV2": "70bf9713d8c8e17210fefe3b05f7769736a04f857097a1daaa8da02883d01f36",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "970bfcf85d82315f6f3522a1fedf76b44e0252ad",
+      "infohash": "8a89e694916ed346d581c362e310c33ef9cf4d61",
+      "infohash_v2": "70bf9713d8c8e17210fefe3b05f7769736a04f857097a1daaa8da02883d01f36",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T19:01:36.864Z",
+      "magnet": "magnet:?xt=urn:btih:8a89e694916ed346d581c362e310c33ef9cf4d61&xt=urn:btmh:122070bf9713d8c8e17210fefe3b05f7769736a04f857097a1daaa8da02883d01f36&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fywan%2Funite-up%2F970bfcf85d82315f6f3522a1fedf76b44e0252ad%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8a89e694916ed346d581c362e310c33ef9cf4d61&xt=urn:btmh:122070bf9713d8c8e17210fefe3b05f7769736a04f857097a1daaa8da02883d01f36&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fywan%2Funite-up%2F970bfcf85d82315f6f3522a1fedf76b44e0252ad%2F"
+  ],
+  "torrents": []
+}

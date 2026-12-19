@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymoslem/whisper-small-ga2en-v1.7-r",
+  "fetched_at": "2026-12-19T07:32:31.595170+00:00",
+  "owner": "ymoslem",
+  "model": "whisper-small-ga2en-v1.7-r",
+  "swarms": [
+    {
+      "id": "73036d28-8512-49da-b268-00aef74cd6d3",
+      "revision": "eeea5add8960d209d44a197725031dd3d1b22de1",
+      "magnet": "magnet:?xt=urn:btih:51ebe3db197423e15a4c930ff44b5c51575c707f&xt=urn:btmh:1220b35bb321efe1f4a7d0039ec4943cff975e481fa4839a6a6343ad71cb5db4a0b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-small-ga2en-v1.7-r%2Feeea5add8960d209d44a197725031dd3d1b22de1%2F",
+      "infohash": "51ebe3db197423e15a4c930ff44b5c51575c707f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T08:15:52.364Z",
+      "infohashV2": "b35bb321efe1f4a7d0039ec4943cff975e481fa4839a6a6343ad71cb5db4a0b2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eeea5add8960d209d44a197725031dd3d1b22de1",
+      "infohash": "51ebe3db197423e15a4c930ff44b5c51575c707f",
+      "infohash_v2": "b35bb321efe1f4a7d0039ec4943cff975e481fa4839a6a6343ad71cb5db4a0b2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T08:15:52.364Z",
+      "magnet": "magnet:?xt=urn:btih:51ebe3db197423e15a4c930ff44b5c51575c707f&xt=urn:btmh:1220b35bb321efe1f4a7d0039ec4943cff975e481fa4839a6a6343ad71cb5db4a0b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-small-ga2en-v1.7-r%2Feeea5add8960d209d44a197725031dd3d1b22de1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:51ebe3db197423e15a4c930ff44b5c51575c707f&xt=urn:btmh:1220b35bb321efe1f4a7d0039ec4943cff975e481fa4839a6a6343ad71cb5db4a0b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-small-ga2en-v1.7-r%2Feeea5add8960d209d44a197725031dd3d1b22de1%2F"
+  ],
+  "torrents": []
+}

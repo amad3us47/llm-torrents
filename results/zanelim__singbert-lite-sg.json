@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zanelim/singbert-lite-sg",
+  "fetched_at": "2026-12-19T08:58:05.579090+00:00",
+  "owner": "zanelim",
+  "model": "singbert-lite-sg",
+  "swarms": [
+    {
+      "id": "b883c9fd-465b-4dd9-b365-95777d23bb6b",
+      "revision": "74e501f6729ad50522c3d5f4a5793b770ab21f30",
+      "magnet": "magnet:?xt=urn:btih:420d60e019526672e03aed73ef4ce7b5b1c9a347&xt=urn:btmh:122035ec0effce8942e55539013d93b9e64d9ea13dcfb6a0780ea21187661d022727&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanelim%2Fsingbert-lite-sg%2F74e501f6729ad50522c3d5f4a5793b770ab21f30%2F",
+      "infohash": "420d60e019526672e03aed73ef4ce7b5b1c9a347",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T05:59:02.677Z",
+      "infohashV2": "35ec0effce8942e55539013d93b9e64d9ea13dcfb6a0780ea21187661d022727",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "74e501f6729ad50522c3d5f4a5793b770ab21f30",
+      "infohash": "420d60e019526672e03aed73ef4ce7b5b1c9a347",
+      "infohash_v2": "35ec0effce8942e55539013d93b9e64d9ea13dcfb6a0780ea21187661d022727",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T05:59:02.677Z",
+      "magnet": "magnet:?xt=urn:btih:420d60e019526672e03aed73ef4ce7b5b1c9a347&xt=urn:btmh:122035ec0effce8942e55539013d93b9e64d9ea13dcfb6a0780ea21187661d022727&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanelim%2Fsingbert-lite-sg%2F74e501f6729ad50522c3d5f4a5793b770ab21f30%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:420d60e019526672e03aed73ef4ce7b5b1c9a347&xt=urn:btmh:122035ec0effce8942e55539013d93b9e64d9ea13dcfb6a0780ea21187661d022727&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanelim%2Fsingbert-lite-sg%2F74e501f6729ad50522c3d5f4a5793b770ab21f30%2F"
+  ],
+  "torrents": []
+}

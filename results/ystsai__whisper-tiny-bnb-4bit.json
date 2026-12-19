@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ystsai/whisper-tiny-bnb-4bit",
+  "fetched_at": "2026-12-19T08:15:37.586422+00:00",
+  "owner": "ystsai",
+  "model": "whisper-tiny-bnb-4bit",
+  "swarms": [
+    {
+      "id": "6e792ac4-f9b0-4442-bbd7-f9ce313c63aa",
+      "revision": "07e6e68a3459f600e4f00840d5474e737e7c8b86",
+      "magnet": "magnet:?xt=urn:btih:2013d86220ab50fa9cf125312212687db6b4b423&xt=urn:btmh:122015753e95d5ba23f8f0240ceb4aa88b19351e3b2d064ebf3ec96c089b0e4d3741&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fystsai%2Fwhisper-tiny-bnb-4bit%2F07e6e68a3459f600e4f00840d5474e737e7c8b86%2F",
+      "infohash": "2013d86220ab50fa9cf125312212687db6b4b423",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-02T23:25:01.709Z",
+      "infohashV2": "15753e95d5ba23f8f0240ceb4aa88b19351e3b2d064ebf3ec96c089b0e4d3741",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "07e6e68a3459f600e4f00840d5474e737e7c8b86",
+      "infohash": "2013d86220ab50fa9cf125312212687db6b4b423",
+      "infohash_v2": "15753e95d5ba23f8f0240ceb4aa88b19351e3b2d064ebf3ec96c089b0e4d3741",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-02T23:25:01.709Z",
+      "magnet": "magnet:?xt=urn:btih:2013d86220ab50fa9cf125312212687db6b4b423&xt=urn:btmh:122015753e95d5ba23f8f0240ceb4aa88b19351e3b2d064ebf3ec96c089b0e4d3741&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fystsai%2Fwhisper-tiny-bnb-4bit%2F07e6e68a3459f600e4f00840d5474e737e7c8b86%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2013d86220ab50fa9cf125312212687db6b4b423&xt=urn:btmh:122015753e95d5ba23f8f0240ceb4aa88b19351e3b2d064ebf3ec96c089b0e4d3741&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fystsai%2Fwhisper-tiny-bnb-4bit%2F07e6e68a3459f600e4f00840d5474e737e7c8b86%2F"
+  ],
+  "torrents": []
+}

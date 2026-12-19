@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangheng/OmniGenome-v1.5",
+  "fetched_at": "2026-12-19T06:43:55.981143+00:00",
+  "owner": "yangheng",
+  "model": "OmniGenome-v1.5",
+  "swarms": [
+    {
+      "id": "c34b56dc-bc36-460a-a3c8-cc8bd4b9c5de",
+      "revision": "150ac9a76537e2b08411ec9cf3437a5079e94065",
+      "magnet": "magnet:?xt=urn:btih:afa1056da6546b795c985c3bf83de209b6272640&xt=urn:btmh:1220958055bf682edc72f13f2a2eaae8cefe3947071b8fcd4159ebb6f7525923b55f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FOmniGenome-v1.5%2F150ac9a76537e2b08411ec9cf3437a5079e94065%2F",
+      "infohash": "afa1056da6546b795c985c3bf83de209b6272640",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T07:22:02.969Z",
+      "infohashV2": "958055bf682edc72f13f2a2eaae8cefe3947071b8fcd4159ebb6f7525923b55f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "150ac9a76537e2b08411ec9cf3437a5079e94065",
+      "infohash": "afa1056da6546b795c985c3bf83de209b6272640",
+      "infohash_v2": "958055bf682edc72f13f2a2eaae8cefe3947071b8fcd4159ebb6f7525923b55f",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T07:22:02.969Z",
+      "magnet": "magnet:?xt=urn:btih:afa1056da6546b795c985c3bf83de209b6272640&xt=urn:btmh:1220958055bf682edc72f13f2a2eaae8cefe3947071b8fcd4159ebb6f7525923b55f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FOmniGenome-v1.5%2F150ac9a76537e2b08411ec9cf3437a5079e94065%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:afa1056da6546b795c985c3bf83de209b6272640&xt=urn:btmh:1220958055bf682edc72f13f2a2eaae8cefe3947071b8fcd4159ebb6f7525923b55f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FOmniGenome-v1.5%2F150ac9a76537e2b08411ec9cf3437a5079e94065%2F"
+  ],
+  "torrents": []
+}

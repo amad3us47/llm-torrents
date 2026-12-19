@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yaongi/HybriKo-117M-ToolLLaMA-SFT",
+  "fetched_at": "2026-12-19T06:49:02.975200+00:00",
+  "owner": "Yaongi",
+  "model": "HybriKo-117M-ToolLLaMA-SFT",
+  "swarms": [
+    {
+      "id": "d0bb0710-ad76-4bdc-bd88-c95a3cb78113",
+      "revision": "8c5846062e7182481c6b4fb6fb42125936ede12a",
+      "magnet": "magnet:?xt=urn:btih:1b9571dc58b894d70d9bae7e39c0db88ca174afe&xt=urn:btmh:122005746bd2d17fb9c7a1e091726aff2ae38f2357dffdb4e3833e11e8a253197371&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaongi%2FHybriKo-117M-ToolLLaMA-SFT%2F8c5846062e7182481c6b4fb6fb42125936ede12a%2F",
+      "infohash": "1b9571dc58b894d70d9bae7e39c0db88ca174afe",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T16:47:06.894Z",
+      "infohashV2": "05746bd2d17fb9c7a1e091726aff2ae38f2357dffdb4e3833e11e8a253197371",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8c5846062e7182481c6b4fb6fb42125936ede12a",
+      "infohash": "1b9571dc58b894d70d9bae7e39c0db88ca174afe",
+      "infohash_v2": "05746bd2d17fb9c7a1e091726aff2ae38f2357dffdb4e3833e11e8a253197371",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T16:47:06.894Z",
+      "magnet": "magnet:?xt=urn:btih:1b9571dc58b894d70d9bae7e39c0db88ca174afe&xt=urn:btmh:122005746bd2d17fb9c7a1e091726aff2ae38f2357dffdb4e3833e11e8a253197371&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaongi%2FHybriKo-117M-ToolLLaMA-SFT%2F8c5846062e7182481c6b4fb6fb42125936ede12a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1b9571dc58b894d70d9bae7e39c0db88ca174afe&xt=urn:btmh:122005746bd2d17fb9c7a1e091726aff2ae38f2357dffdb4e3833e11e8a253197371&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaongi%2FHybriKo-117M-ToolLLaMA-SFT%2F8c5846062e7182481c6b4fb6fb42125936ede12a%2F"
+  ],
+  "torrents": []
+}

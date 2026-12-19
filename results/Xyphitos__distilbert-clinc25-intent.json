@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xyphitos/distilbert-clinc25-intent",
+  "fetched_at": "2026-12-19T06:19:54.250918+00:00",
+  "owner": "Xyphitos",
+  "model": "distilbert-clinc25-intent",
+  "swarms": [
+    {
+      "id": "a5513e42-9577-4fc3-90f7-53d92de4a61d",
+      "revision": "493dacddfd187d479a6f36faffaed26099aef20c",
+      "magnet": "magnet:?xt=urn:btih:b595d4e72ad566197f27ed67b10f8c1045350042&xt=urn:btmh:1220686b723de1e7f073fa0c9d2783a14b996cc4491573697fb332a9942eb5f99b17&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXyphitos%2Fdistilbert-clinc25-intent%2F493dacddfd187d479a6f36faffaed26099aef20c%2F",
+      "infohash": "b595d4e72ad566197f27ed67b10f8c1045350042",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-14T18:41:53.580Z",
+      "infohashV2": "686b723de1e7f073fa0c9d2783a14b996cc4491573697fb332a9942eb5f99b17",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "493dacddfd187d479a6f36faffaed26099aef20c",
+      "infohash": "b595d4e72ad566197f27ed67b10f8c1045350042",
+      "infohash_v2": "686b723de1e7f073fa0c9d2783a14b996cc4491573697fb332a9942eb5f99b17",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-14T18:41:53.580Z",
+      "magnet": "magnet:?xt=urn:btih:b595d4e72ad566197f27ed67b10f8c1045350042&xt=urn:btmh:1220686b723de1e7f073fa0c9d2783a14b996cc4491573697fb332a9942eb5f99b17&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXyphitos%2Fdistilbert-clinc25-intent%2F493dacddfd187d479a6f36faffaed26099aef20c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b595d4e72ad566197f27ed67b10f8c1045350042&xt=urn:btmh:1220686b723de1e7f073fa0c9d2783a14b996cc4491573697fb332a9942eb5f99b17&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXyphitos%2Fdistilbert-clinc25-intent%2F493dacddfd187d479a6f36faffaed26099aef20c%2F"
+  ],
+  "torrents": []
+}

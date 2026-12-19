@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yujin-ai26/qwen3.5-0.8b-labor-lora",
+  "fetched_at": "2026-12-19T08:30:36.265100+00:00",
+  "owner": "yujin-ai26",
+  "model": "qwen3.5-0.8b-labor-lora",
+  "swarms": [
+    {
+      "id": "8d963555-0f9b-4045-adbd-aaa487131186",
+      "revision": "124b2b1759256049bc8852d92a8c5dd3f624d993",
+      "magnet": "magnet:?xt=urn:btih:4ea84a68cfb3ead3d049ba3877ef0e2e1097b667&xt=urn:btmh:12202d8601bfa4beedc3a85400fbf70a116bb4b2bbf8a1a41f94b2dea22120b3c8c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujin-ai26%2Fqwen3.5-0.8b-labor-lora%2F124b2b1759256049bc8852d92a8c5dd3f624d993%2F",
+      "infohash": "4ea84a68cfb3ead3d049ba3877ef0e2e1097b667",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T00:22:19.438Z",
+      "infohashV2": "2d8601bfa4beedc3a85400fbf70a116bb4b2bbf8a1a41f94b2dea22120b3c8c9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "124b2b1759256049bc8852d92a8c5dd3f624d993",
+      "infohash": "4ea84a68cfb3ead3d049ba3877ef0e2e1097b667",
+      "infohash_v2": "2d8601bfa4beedc3a85400fbf70a116bb4b2bbf8a1a41f94b2dea22120b3c8c9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T00:22:19.438Z",
+      "magnet": "magnet:?xt=urn:btih:4ea84a68cfb3ead3d049ba3877ef0e2e1097b667&xt=urn:btmh:12202d8601bfa4beedc3a85400fbf70a116bb4b2bbf8a1a41f94b2dea22120b3c8c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujin-ai26%2Fqwen3.5-0.8b-labor-lora%2F124b2b1759256049bc8852d92a8c5dd3f624d993%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4ea84a68cfb3ead3d049ba3877ef0e2e1097b667&xt=urn:btmh:12202d8601bfa4beedc3a85400fbf70a116bb4b2bbf8a1a41f94b2dea22120b3c8c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujin-ai26%2Fqwen3.5-0.8b-labor-lora%2F124b2b1759256049bc8852d92a8c5dd3f624d993%2F"
+  ],
+  "torrents": []
+}

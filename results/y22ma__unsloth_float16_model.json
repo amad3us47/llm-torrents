@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y22ma/unsloth_float16_model",
+  "fetched_at": "2026-12-19T06:21:55.089279+00:00",
+  "owner": "y22ma",
+  "model": "unsloth_float16_model",
+  "swarms": [
+    {
+      "id": "013ff19e-b6f8-4da2-84d7-fd4624063f9a",
+      "revision": "61a92fb039c2411983141cd595b46fbee1ac5ce6",
+      "magnet": "magnet:?xt=urn:btih:793584418a87b5abb9ae4bb8d4ca0d8d39884ee0&xt=urn:btmh:1220b67dba0644691671c7a57b915fe1192f33ae928c7264ed8d5acb1de82b2992ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Funsloth_float16_model%2F61a92fb039c2411983141cd595b46fbee1ac5ce6%2F",
+      "infohash": "793584418a87b5abb9ae4bb8d4ca0d8d39884ee0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:49:45.257Z",
+      "infohashV2": "b67dba0644691671c7a57b915fe1192f33ae928c7264ed8d5acb1de82b2992ff",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "61a92fb039c2411983141cd595b46fbee1ac5ce6",
+      "infohash": "793584418a87b5abb9ae4bb8d4ca0d8d39884ee0",
+      "infohash_v2": "b67dba0644691671c7a57b915fe1192f33ae928c7264ed8d5acb1de82b2992ff",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:49:45.257Z",
+      "magnet": "magnet:?xt=urn:btih:793584418a87b5abb9ae4bb8d4ca0d8d39884ee0&xt=urn:btmh:1220b67dba0644691671c7a57b915fe1192f33ae928c7264ed8d5acb1de82b2992ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Funsloth_float16_model%2F61a92fb039c2411983141cd595b46fbee1ac5ce6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:793584418a87b5abb9ae4bb8d4ca0d8d39884ee0&xt=urn:btmh:1220b67dba0644691671c7a57b915fe1192f33ae928c7264ed8d5acb1de82b2992ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Funsloth_float16_model%2F61a92fb039c2411983141cd595b46fbee1ac5ce6%2F"
+  ],
+  "torrents": []
+}

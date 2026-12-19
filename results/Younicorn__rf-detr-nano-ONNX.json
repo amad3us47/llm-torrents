@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/rf-detr-nano-ONNX",
+  "fetched_at": "2026-12-19T07:55:52.124815+00:00",
+  "owner": "Younicorn",
+  "model": "rf-detr-nano-ONNX",
+  "swarms": [
+    {
+      "id": "29016313-c085-4d43-ada9-fbfbb984eec6",
+      "revision": "c8350154ff015dc948afe21ffafede9ca82b1136",
+      "magnet": "magnet:?xt=urn:btih:d6fccc9ae2ba2631c3ff02f87e7f0f0ec45b34b7&xt=urn:btmh:1220d84c0ce69be667275b309941aca8fb11b3f4e54afe20bea352778f7afabec579&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frf-detr-nano-ONNX%2Fc8350154ff015dc948afe21ffafede9ca82b1136%2F",
+      "infohash": "d6fccc9ae2ba2631c3ff02f87e7f0f0ec45b34b7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T01:39:48.891Z",
+      "infohashV2": "d84c0ce69be667275b309941aca8fb11b3f4e54afe20bea352778f7afabec579",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c8350154ff015dc948afe21ffafede9ca82b1136",
+      "infohash": "d6fccc9ae2ba2631c3ff02f87e7f0f0ec45b34b7",
+      "infohash_v2": "d84c0ce69be667275b309941aca8fb11b3f4e54afe20bea352778f7afabec579",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T01:39:48.891Z",
+      "magnet": "magnet:?xt=urn:btih:d6fccc9ae2ba2631c3ff02f87e7f0f0ec45b34b7&xt=urn:btmh:1220d84c0ce69be667275b309941aca8fb11b3f4e54afe20bea352778f7afabec579&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frf-detr-nano-ONNX%2Fc8350154ff015dc948afe21ffafede9ca82b1136%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d6fccc9ae2ba2631c3ff02f87e7f0f0ec45b34b7&xt=urn:btmh:1220d84c0ce69be667275b309941aca8fb11b3f4e54afe20bea352778f7afabec579&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frf-detr-nano-ONNX%2Fc8350154ff015dc948afe21ffafede9ca82b1136%2F"
+  ],
+  "torrents": []
+}

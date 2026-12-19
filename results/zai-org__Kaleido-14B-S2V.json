@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/Kaleido-14B-S2V",
+  "fetched_at": "2026-12-19T08:55:45.593988+00:00",
+  "owner": "zai-org",
+  "model": "Kaleido-14B-S2V",
+  "swarms": [
+    {
+      "id": "4e22d29e-85bb-43b3-b334-db110628e504",
+      "revision": "cc0ad2468e16819c4ed5cfe3a74705cbdd778a1f",
+      "magnet": "magnet:?xt=urn:btih:0a2957ff4ef7e2d442707677a57f26e2258ce007&xt=urn:btmh:1220cce0c3226806cb3cac74ed6a3df89a9fae76ba911d83ab75738a58f716e74d35&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FKaleido-14B-S2V%2Fcc0ad2468e16819c4ed5cfe3a74705cbdd778a1f%2F",
+      "infohash": "0a2957ff4ef7e2d442707677a57f26e2258ce007",
+      "license": "mit",
+      "reviewedAt": "2026-11-30T20:20:26.152Z",
+      "infohashV2": "cce0c3226806cb3cac74ed6a3df89a9fae76ba911d83ab75738a58f716e74d35",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cc0ad2468e16819c4ed5cfe3a74705cbdd778a1f",
+      "infohash": "0a2957ff4ef7e2d442707677a57f26e2258ce007",
+      "infohash_v2": "cce0c3226806cb3cac74ed6a3df89a9fae76ba911d83ab75738a58f716e74d35",
+      "license": "mit",
+      "reviewed_at": "2026-11-30T20:20:26.152Z",
+      "magnet": "magnet:?xt=urn:btih:0a2957ff4ef7e2d442707677a57f26e2258ce007&xt=urn:btmh:1220cce0c3226806cb3cac74ed6a3df89a9fae76ba911d83ab75738a58f716e74d35&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FKaleido-14B-S2V%2Fcc0ad2468e16819c4ed5cfe3a74705cbdd778a1f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0a2957ff4ef7e2d442707677a57f26e2258ce007&xt=urn:btmh:1220cce0c3226806cb3cac74ed6a3df89a9fae76ba911d83ab75738a58f716e74d35&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FKaleido-14B-S2V%2Fcc0ad2468e16819c4ed5cfe3a74705cbdd778a1f%2F"
+  ],
+  "torrents": []
+}

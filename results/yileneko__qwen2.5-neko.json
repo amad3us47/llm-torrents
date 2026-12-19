@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yileneko/qwen2.5-neko",
+  "fetched_at": "2026-12-19T07:17:38.012992+00:00",
+  "owner": "yileneko",
+  "model": "qwen2.5-neko",
+  "swarms": [
+    {
+      "id": "9fa2bce0-e55f-49c0-a790-ea7f3e33b028",
+      "revision": "9dc1d18201f2cff8e774bacfd2aee6c63ffa3993",
+      "magnet": "magnet:?xt=urn:btih:6741c6b3e61643342f26a751fe281832d3e6c7f5&xt=urn:btmh:12205609f3b8f9ab74cdd2c37d3b2cb30f8b202ec24c3a9673d4e9128927de8b6b3d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyileneko%2Fqwen2.5-neko%2F9dc1d18201f2cff8e774bacfd2aee6c63ffa3993%2F",
+      "infohash": "6741c6b3e61643342f26a751fe281832d3e6c7f5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T08:24:55.538Z",
+      "infohashV2": "5609f3b8f9ab74cdd2c37d3b2cb30f8b202ec24c3a9673d4e9128927de8b6b3d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9dc1d18201f2cff8e774bacfd2aee6c63ffa3993",
+      "infohash": "6741c6b3e61643342f26a751fe281832d3e6c7f5",
+      "infohash_v2": "5609f3b8f9ab74cdd2c37d3b2cb30f8b202ec24c3a9673d4e9128927de8b6b3d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T08:24:55.538Z",
+      "magnet": "magnet:?xt=urn:btih:6741c6b3e61643342f26a751fe281832d3e6c7f5&xt=urn:btmh:12205609f3b8f9ab74cdd2c37d3b2cb30f8b202ec24c3a9673d4e9128927de8b6b3d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyileneko%2Fqwen2.5-neko%2F9dc1d18201f2cff8e774bacfd2aee6c63ffa3993%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6741c6b3e61643342f26a751fe281832d3e6c7f5&xt=urn:btmh:12205609f3b8f9ab74cdd2c37d3b2cb30f8b202ec24c3a9673d4e9128927de8b6b3d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyileneko%2Fqwen2.5-neko%2F9dc1d18201f2cff8e774bacfd2aee6c63ffa3993%2F"
+  ],
+  "torrents": []
+}

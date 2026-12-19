@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/openpilot-driver-monitoring-MLX",
+  "fetched_at": "2026-12-19T06:04:23.470535+00:00",
+  "owner": "Xylolabs",
+  "model": "openpilot-driver-monitoring-MLX",
+  "swarms": [
+    {
+      "id": "9c5bdc79-36ca-4819-b17f-bce1ac111402",
+      "revision": "d65de1ed63b89b8b1832d0d1219fe4d3cc43e44f",
+      "magnet": "magnet:?xt=urn:btih:e91f754ea130c7cfd8fd6fe5cf69ca8a58268e98&xt=urn:btmh:12205c912fbfbc70edb9153272bda885fe5284e3c3c305aed227cf7eb34edf2327bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fopenpilot-driver-monitoring-MLX%2Fd65de1ed63b89b8b1832d0d1219fe4d3cc43e44f%2F",
+      "infohash": "e91f754ea130c7cfd8fd6fe5cf69ca8a58268e98",
+      "license": "mit",
+      "reviewedAt": "2026-12-03T03:42:56.474Z",
+      "infohashV2": "5c912fbfbc70edb9153272bda885fe5284e3c3c305aed227cf7eb34edf2327bb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d65de1ed63b89b8b1832d0d1219fe4d3cc43e44f",
+      "infohash": "e91f754ea130c7cfd8fd6fe5cf69ca8a58268e98",
+      "infohash_v2": "5c912fbfbc70edb9153272bda885fe5284e3c3c305aed227cf7eb34edf2327bb",
+      "license": "mit",
+      "reviewed_at": "2026-12-03T03:42:56.474Z",
+      "magnet": "magnet:?xt=urn:btih:e91f754ea130c7cfd8fd6fe5cf69ca8a58268e98&xt=urn:btmh:12205c912fbfbc70edb9153272bda885fe5284e3c3c305aed227cf7eb34edf2327bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fopenpilot-driver-monitoring-MLX%2Fd65de1ed63b89b8b1832d0d1219fe4d3cc43e44f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e91f754ea130c7cfd8fd6fe5cf69ca8a58268e98&xt=urn:btmh:12205c912fbfbc70edb9153272bda885fe5284e3c3c305aed227cf7eb34edf2327bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fopenpilot-driver-monitoring-MLX%2Fd65de1ed63b89b8b1832d0d1219fe4d3cc43e44f%2F"
+  ],
+  "torrents": []
+}

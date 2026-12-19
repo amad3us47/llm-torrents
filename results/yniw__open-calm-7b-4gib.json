@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yniw/open-calm-7b-4gib",
+  "fetched_at": "2026-12-19T07:33:44.894106+00:00",
+  "owner": "yniw",
+  "model": "open-calm-7b-4gib",
+  "swarms": [
+    {
+      "id": "8090b70c-7345-45e6-bd85-bcd98df73771",
+      "revision": "fa1ecefdf290959cc6afa1095ea7f6c9b3bed35d",
+      "magnet": "magnet:?xt=urn:btih:b2f2896649206c0846846e2182ad38236bc93b6b&xt=urn:btmh:12204ae92b42eabfbd1fd4f7804255ca0a6b8ce287971dedea1f22d04413299b9da8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyniw%2Fopen-calm-7b-4gib%2Ffa1ecefdf290959cc6afa1095ea7f6c9b3bed35d%2F",
+      "infohash": "b2f2896649206c0846846e2182ad38236bc93b6b",
+      "license": "cc-by-sa-4.0",
+      "reviewedAt": "2026-12-18T07:04:18.591Z",
+      "infohashV2": "4ae92b42eabfbd1fd4f7804255ca0a6b8ce287971dedea1f22d04413299b9da8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fa1ecefdf290959cc6afa1095ea7f6c9b3bed35d",
+      "infohash": "b2f2896649206c0846846e2182ad38236bc93b6b",
+      "infohash_v2": "4ae92b42eabfbd1fd4f7804255ca0a6b8ce287971dedea1f22d04413299b9da8",
+      "license": "cc-by-sa-4.0",
+      "reviewed_at": "2026-12-18T07:04:18.591Z",
+      "magnet": "magnet:?xt=urn:btih:b2f2896649206c0846846e2182ad38236bc93b6b&xt=urn:btmh:12204ae92b42eabfbd1fd4f7804255ca0a6b8ce287971dedea1f22d04413299b9da8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyniw%2Fopen-calm-7b-4gib%2Ffa1ecefdf290959cc6afa1095ea7f6c9b3bed35d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b2f2896649206c0846846e2182ad38236bc93b6b&xt=urn:btmh:12204ae92b42eabfbd1fd4f7804255ca0a6b8ce287971dedea1f22d04413299b9da8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyniw%2Fopen-calm-7b-4gib%2Ffa1ecefdf290959cc6afa1095ea7f6c9b3bed35d%2F"
+  ],
+  "torrents": []
+}

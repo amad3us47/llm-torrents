@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Sico-GUI-0.8B-NVFP4",
+  "fetched_at": "2026-12-19T06:15:13.481914+00:00",
+  "owner": "Xylolabs",
+  "model": "Sico-GUI-0.8B-NVFP4",
+  "swarms": [
+    {
+      "id": "31f10189-6d5f-4048-9ec8-c44d21893628",
+      "revision": "caf6e5f5bd507394bb88d8b41e27f5875a78dbd9",
+      "magnet": "magnet:?xt=urn:btih:21136aaa8775d9ecef6aca0a1bb4266cb8a5c5fb&xt=urn:btmh:12209622cf128861f21e20120a0f6c5c02166308074cc17479e5e28b169f928b9f18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-0.8B-NVFP4%2Fcaf6e5f5bd507394bb88d8b41e27f5875a78dbd9%2F",
+      "infohash": "21136aaa8775d9ecef6aca0a1bb4266cb8a5c5fb",
+      "license": "mit",
+      "reviewedAt": "2026-12-11T02:41:44.247Z",
+      "infohashV2": "9622cf128861f21e20120a0f6c5c02166308074cc17479e5e28b169f928b9f18",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "caf6e5f5bd507394bb88d8b41e27f5875a78dbd9",
+      "infohash": "21136aaa8775d9ecef6aca0a1bb4266cb8a5c5fb",
+      "infohash_v2": "9622cf128861f21e20120a0f6c5c02166308074cc17479e5e28b169f928b9f18",
+      "license": "mit",
+      "reviewed_at": "2026-12-11T02:41:44.247Z",
+      "magnet": "magnet:?xt=urn:btih:21136aaa8775d9ecef6aca0a1bb4266cb8a5c5fb&xt=urn:btmh:12209622cf128861f21e20120a0f6c5c02166308074cc17479e5e28b169f928b9f18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-0.8B-NVFP4%2Fcaf6e5f5bd507394bb88d8b41e27f5875a78dbd9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:21136aaa8775d9ecef6aca0a1bb4266cb8a5c5fb&xt=urn:btmh:12209622cf128861f21e20120a0f6c5c02166308074cc17479e5e28b169f928b9f18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-0.8B-NVFP4%2Fcaf6e5f5bd507394bb88d8b41e27f5875a78dbd9%2F"
+  ],
+  "torrents": []
+}

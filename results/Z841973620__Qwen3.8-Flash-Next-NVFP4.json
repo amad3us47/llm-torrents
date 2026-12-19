@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Z841973620/Qwen3.8-Flash-Next-NVFP4",
+  "fetched_at": "2026-12-19T08:48:58.184619+00:00",
+  "owner": "Z841973620",
+  "model": "Qwen3.8-Flash-Next-NVFP4",
+  "swarms": [
+    {
+      "id": "66f3344b-9c6d-4d9c-a001-3dfffadcbfe7",
+      "revision": "842b9a06147ccfce8840a1c2e80737ee17658ea1",
+      "magnet": "",
+      "infohash": "2df90b46bc6e04b166f9e76b7ccbb9226921a3f2",
+      "license": "qwen-community-1.0",
+      "reviewedAt": "2026-12-05T18:54:51.080Z",
+      "infohashV2": "467d68b1bca41ec0f47d89ae380b111534be8873ab64040f82b15024cb4d9bd8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "842b9a06147ccfce8840a1c2e80737ee17658ea1",
+      "infohash": "2df90b46bc6e04b166f9e76b7ccbb9226921a3f2",
+      "infohash_v2": "467d68b1bca41ec0f47d89ae380b111534be8873ab64040f82b15024cb4d9bd8",
+      "license": "qwen-community-1.0",
+      "reviewed_at": "2026-12-05T18:54:51.080Z",
+      "magnet": "magnet:?xt=urn:btih:2df90b46bc6e04b166f9e76b7ccbb9226921a3f2&dn=Qwen3.8-Flash-Next-NVFP4"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2df90b46bc6e04b166f9e76b7ccbb9226921a3f2&dn=Qwen3.8-Flash-Next-NVFP4"
+  ],
+  "torrents": []
+}

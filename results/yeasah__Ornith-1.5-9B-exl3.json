@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeasah/Ornith-1.5-9B-exl3",
+  "fetched_at": "2026-12-19T07:01:46.795829+00:00",
+  "owner": "yeasah",
+  "model": "Ornith-1.5-9B-exl3",
+  "swarms": [
+    {
+      "id": "01e3ac61-3573-4614-8a21-846a6f32a4a0",
+      "revision": "f41ee24dcb96e4a393d2a38e06f90c43d4541cb9",
+      "magnet": "magnet:?xt=urn:btih:f69fff5a1bac4db843bedb09d775df041fee6464&xt=urn:btmh:12205c5ad79612f93e1b9e045afb6ce3103f6de6256d7cac58295794e17a707cf790&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FOrnith-1.5-9B-exl3%2Ff41ee24dcb96e4a393d2a38e06f90c43d4541cb9%2F",
+      "infohash": "f69fff5a1bac4db843bedb09d775df041fee6464",
+      "license": "mit",
+      "reviewedAt": "2026-11-18T14:00:43.241Z",
+      "infohashV2": "5c5ad79612f93e1b9e045afb6ce3103f6de6256d7cac58295794e17a707cf790",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f41ee24dcb96e4a393d2a38e06f90c43d4541cb9",
+      "infohash": "f69fff5a1bac4db843bedb09d775df041fee6464",
+      "infohash_v2": "5c5ad79612f93e1b9e045afb6ce3103f6de6256d7cac58295794e17a707cf790",
+      "license": "mit",
+      "reviewed_at": "2026-11-18T14:00:43.241Z",
+      "magnet": "magnet:?xt=urn:btih:f69fff5a1bac4db843bedb09d775df041fee6464&xt=urn:btmh:12205c5ad79612f93e1b9e045afb6ce3103f6de6256d7cac58295794e17a707cf790&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FOrnith-1.5-9B-exl3%2Ff41ee24dcb96e4a393d2a38e06f90c43d4541cb9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f69fff5a1bac4db843bedb09d775df041fee6464&xt=urn:btmh:12205c5ad79612f93e1b9e045afb6ce3103f6de6256d7cac58295794e17a707cf790&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FOrnith-1.5-9B-exl3%2Ff41ee24dcb96e4a393d2a38e06f90c43d4541cb9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yueliu1999/GuardReasoner-VL-7B",
+  "fetched_at": "2026-12-19T08:26:18.352114+00:00",
+  "owner": "yueliu1999",
+  "model": "GuardReasoner-VL-7B",
+  "swarms": [
+    {
+      "id": "e367116c-5b09-4e77-86e8-b2f26056723a",
+      "revision": "6281a49a7d6e3b53ae63a0fd34039af232a3bbfe",
+      "magnet": "magnet:?xt=urn:btih:93a3e9fcfaaa3976b76a2ff9a1948c9357bb09b3&xt=urn:btmh:12203d74ce678c2445a66f4cd8ca8a76bd8c3a1eb6719023dcc87cafa637234a3bac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyueliu1999%2FGuardReasoner-VL-7B%2F6281a49a7d6e3b53ae63a0fd34039af232a3bbfe%2F",
+      "infohash": "93a3e9fcfaaa3976b76a2ff9a1948c9357bb09b3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T19:31:33.142Z",
+      "infohashV2": "3d74ce678c2445a66f4cd8ca8a76bd8c3a1eb6719023dcc87cafa637234a3bac",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6281a49a7d6e3b53ae63a0fd34039af232a3bbfe",
+      "infohash": "93a3e9fcfaaa3976b76a2ff9a1948c9357bb09b3",
+      "infohash_v2": "3d74ce678c2445a66f4cd8ca8a76bd8c3a1eb6719023dcc87cafa637234a3bac",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T19:31:33.142Z",
+      "magnet": "magnet:?xt=urn:btih:93a3e9fcfaaa3976b76a2ff9a1948c9357bb09b3&xt=urn:btmh:12203d74ce678c2445a66f4cd8ca8a76bd8c3a1eb6719023dcc87cafa637234a3bac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyueliu1999%2FGuardReasoner-VL-7B%2F6281a49a7d6e3b53ae63a0fd34039af232a3bbfe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:93a3e9fcfaaa3976b76a2ff9a1948c9357bb09b3&xt=urn:btmh:12203d74ce678c2445a66f4cd8ca8a76bd8c3a1eb6719023dcc87cafa637234a3bac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyueliu1999%2FGuardReasoner-VL-7B%2F6281a49a7d6e3b53ae63a0fd34039af232a3bbfe%2F"
+  ],
+  "torrents": []
+}

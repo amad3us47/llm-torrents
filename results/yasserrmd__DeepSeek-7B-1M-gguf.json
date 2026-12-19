@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/DeepSeek-7B-1M-gguf",
+  "fetched_at": "2026-12-19T06:53:28.193569+00:00",
+  "owner": "yasserrmd",
+  "model": "DeepSeek-7B-1M-gguf",
+  "swarms": [
+    {
+      "id": "cfad39d1-506e-4869-8208-1b0982ddc116",
+      "revision": "2580b4faa24591dbbca2fd5eec6a12cd688dd5af",
+      "magnet": "magnet:?xt=urn:btih:c65b379aa56e9807e3a935b685804e50bbc18caa&xt=urn:btmh:1220ec12a529d683e890d190d34a25321f8a7860b9e98c6c5735d5b75eea9e9212ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FDeepSeek-7B-1M-gguf%2F2580b4faa24591dbbca2fd5eec6a12cd688dd5af%2F",
+      "infohash": "c65b379aa56e9807e3a935b685804e50bbc18caa",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:56:10.535Z",
+      "infohashV2": "ec12a529d683e890d190d34a25321f8a7860b9e98c6c5735d5b75eea9e9212ca",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2580b4faa24591dbbca2fd5eec6a12cd688dd5af",
+      "infohash": "c65b379aa56e9807e3a935b685804e50bbc18caa",
+      "infohash_v2": "ec12a529d683e890d190d34a25321f8a7860b9e98c6c5735d5b75eea9e9212ca",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:56:10.535Z",
+      "magnet": "magnet:?xt=urn:btih:c65b379aa56e9807e3a935b685804e50bbc18caa&xt=urn:btmh:1220ec12a529d683e890d190d34a25321f8a7860b9e98c6c5735d5b75eea9e9212ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FDeepSeek-7B-1M-gguf%2F2580b4faa24591dbbca2fd5eec6a12cd688dd5af%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c65b379aa56e9807e3a935b685804e50bbc18caa&xt=urn:btmh:1220ec12a529d683e890d190d34a25321f8a7860b9e98c6c5735d5b75eea9e9212ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FDeepSeek-7B-1M-gguf%2F2580b4faa24591dbbca2fd5eec6a12cd688dd5af%2F"
+  ],
+  "torrents": []
+}

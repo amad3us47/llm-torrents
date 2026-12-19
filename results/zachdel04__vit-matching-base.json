@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zachdel04/vit-matching-base",
+  "fetched_at": "2026-12-19T08:50:29.644618+00:00",
+  "owner": "zachdel04",
+  "model": "vit-matching-base",
+  "swarms": [
+    {
+      "id": "0f54b8c2-2209-4565-87ce-523134fdceeb",
+      "revision": "4f01450889acd0d300ac76ab49e5bd8bda31dccc",
+      "magnet": "magnet:?xt=urn:btih:e71aef1460b52d596527da0c736debaa41a00262&xt=urn:btmh:12207b8d53c0c4e9ece0fb39f97bc23935a717e5df595fefab9f6b2186b62fe88382&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachdel04%2Fvit-matching-base%2F4f01450889acd0d300ac76ab49e5bd8bda31dccc%2F",
+      "infohash": "e71aef1460b52d596527da0c736debaa41a00262",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T08:37:08.186Z",
+      "infohashV2": "7b8d53c0c4e9ece0fb39f97bc23935a717e5df595fefab9f6b2186b62fe88382",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4f01450889acd0d300ac76ab49e5bd8bda31dccc",
+      "infohash": "e71aef1460b52d596527da0c736debaa41a00262",
+      "infohash_v2": "7b8d53c0c4e9ece0fb39f97bc23935a717e5df595fefab9f6b2186b62fe88382",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T08:37:08.186Z",
+      "magnet": "magnet:?xt=urn:btih:e71aef1460b52d596527da0c736debaa41a00262&xt=urn:btmh:12207b8d53c0c4e9ece0fb39f97bc23935a717e5df595fefab9f6b2186b62fe88382&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachdel04%2Fvit-matching-base%2F4f01450889acd0d300ac76ab49e5bd8bda31dccc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e71aef1460b52d596527da0c736debaa41a00262&xt=urn:btmh:12207b8d53c0c4e9ece0fb39f97bc23935a717e5df595fefab9f6b2186b62fe88382&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachdel04%2Fvit-matching-base%2F4f01450889acd0d300ac76ab49e5bd8bda31dccc%2F"
+  ],
+  "torrents": []
+}

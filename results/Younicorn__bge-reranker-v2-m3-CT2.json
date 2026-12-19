@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/bge-reranker-v2-m3-CT2",
+  "fetched_at": "2026-12-19T07:52:32.810111+00:00",
+  "owner": "Younicorn",
+  "model": "bge-reranker-v2-m3-CT2",
+  "swarms": [
+    {
+      "id": "60812617-95b0-44b5-af59-5965995270ca",
+      "revision": "1dcfc4b721212e670b54ae94cf9625d3bdeb9fad",
+      "magnet": "magnet:?xt=urn:btih:386ad54547cafa486f9b9f398a9043c32efbd2a8&xt=urn:btmh:12200fd5f9b5bcbee545fe07739490f9f9df2bd572c02e6e6f4088fa811f91961096&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fbge-reranker-v2-m3-CT2%2F1dcfc4b721212e670b54ae94cf9625d3bdeb9fad%2F",
+      "infohash": "386ad54547cafa486f9b9f398a9043c32efbd2a8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T03:45:12.637Z",
+      "infohashV2": "0fd5f9b5bcbee545fe07739490f9f9df2bd572c02e6e6f4088fa811f91961096",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1dcfc4b721212e670b54ae94cf9625d3bdeb9fad",
+      "infohash": "386ad54547cafa486f9b9f398a9043c32efbd2a8",
+      "infohash_v2": "0fd5f9b5bcbee545fe07739490f9f9df2bd572c02e6e6f4088fa811f91961096",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T03:45:12.637Z",
+      "magnet": "magnet:?xt=urn:btih:386ad54547cafa486f9b9f398a9043c32efbd2a8&xt=urn:btmh:12200fd5f9b5bcbee545fe07739490f9f9df2bd572c02e6e6f4088fa811f91961096&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fbge-reranker-v2-m3-CT2%2F1dcfc4b721212e670b54ae94cf9625d3bdeb9fad%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:386ad54547cafa486f9b9f398a9043c32efbd2a8&xt=urn:btmh:12200fd5f9b5bcbee545fe07739490f9f9df2bd572c02e6e6f4088fa811f91961096&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fbge-reranker-v2-m3-CT2%2F1dcfc4b721212e670b54ae94cf9625d3bdeb9fad%2F"
+  ],
+  "torrents": []
+}

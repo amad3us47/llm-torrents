@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Sico-GUI-0.8B-MLX-3bit",
+  "fetched_at": "2026-12-19T06:15:04.121612+00:00",
+  "owner": "Xylolabs",
+  "model": "Sico-GUI-0.8B-MLX-3bit",
+  "swarms": [
+    {
+      "id": "d153fe18-cbde-4087-a0ab-5aacf9e4e55f",
+      "revision": "bef8b8541966fe3b5c719f020be0dd7bb2e093ba",
+      "magnet": "magnet:?xt=urn:btih:355a3fdfce42a03e70f19071dfe52c9317354761&xt=urn:btmh:1220f05d5d0b090323110f63d83c9046ce01ca13cd68f07c3d85923caf541c446a40&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-0.8B-MLX-3bit%2Fbef8b8541966fe3b5c719f020be0dd7bb2e093ba%2F",
+      "infohash": "355a3fdfce42a03e70f19071dfe52c9317354761",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T09:46:38.050Z",
+      "infohashV2": "f05d5d0b090323110f63d83c9046ce01ca13cd68f07c3d85923caf541c446a40",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bef8b8541966fe3b5c719f020be0dd7bb2e093ba",
+      "infohash": "355a3fdfce42a03e70f19071dfe52c9317354761",
+      "infohash_v2": "f05d5d0b090323110f63d83c9046ce01ca13cd68f07c3d85923caf541c446a40",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T09:46:38.050Z",
+      "magnet": "magnet:?xt=urn:btih:355a3fdfce42a03e70f19071dfe52c9317354761&xt=urn:btmh:1220f05d5d0b090323110f63d83c9046ce01ca13cd68f07c3d85923caf541c446a40&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-0.8B-MLX-3bit%2Fbef8b8541966fe3b5c719f020be0dd7bb2e093ba%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:355a3fdfce42a03e70f19071dfe52c9317354761&xt=urn:btmh:1220f05d5d0b090323110f63d83c9046ce01ca13cd68f07c3d85923caf541c446a40&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-0.8B-MLX-3bit%2Fbef8b8541966fe3b5c719f020be0dd7bb2e093ba%2F"
+  ],
+  "torrents": []
+}

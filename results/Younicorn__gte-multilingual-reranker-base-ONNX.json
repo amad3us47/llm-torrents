@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/gte-multilingual-reranker-base-ONNX",
+  "fetched_at": "2026-12-19T07:53:42.663207+00:00",
+  "owner": "Younicorn",
+  "model": "gte-multilingual-reranker-base-ONNX",
+  "swarms": [
+    {
+      "id": "77d2ada3-9cd2-46e0-be0a-ffc47c11647d",
+      "revision": "82652bbb877dd34e63c9bcb3d3e9919fbf307b2d",
+      "magnet": "magnet:?xt=urn:btih:8d57b57a47dda65b91c0b80032f5c2398746f31e&xt=urn:btmh:1220ecc24565cdbe8789eb4ecb7f85109fa72f77962a6dd9bc022713d16fb30fe155&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fgte-multilingual-reranker-base-ONNX%2F82652bbb877dd34e63c9bcb3d3e9919fbf307b2d%2F",
+      "infohash": "8d57b57a47dda65b91c0b80032f5c2398746f31e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T04:04:56.014Z",
+      "infohashV2": "ecc24565cdbe8789eb4ecb7f85109fa72f77962a6dd9bc022713d16fb30fe155",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "82652bbb877dd34e63c9bcb3d3e9919fbf307b2d",
+      "infohash": "8d57b57a47dda65b91c0b80032f5c2398746f31e",
+      "infohash_v2": "ecc24565cdbe8789eb4ecb7f85109fa72f77962a6dd9bc022713d16fb30fe155",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T04:04:56.014Z",
+      "magnet": "magnet:?xt=urn:btih:8d57b57a47dda65b91c0b80032f5c2398746f31e&xt=urn:btmh:1220ecc24565cdbe8789eb4ecb7f85109fa72f77962a6dd9bc022713d16fb30fe155&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fgte-multilingual-reranker-base-ONNX%2F82652bbb877dd34e63c9bcb3d3e9919fbf307b2d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8d57b57a47dda65b91c0b80032f5c2398746f31e&xt=urn:btmh:1220ecc24565cdbe8789eb4ecb7f85109fa72f77962a6dd9bc022713d16fb30fe155&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fgte-multilingual-reranker-base-ONNX%2F82652bbb877dd34e63c9bcb3d3e9919fbf307b2d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerolimites/BitNet-TinyDialogues-1.58b",
+  "fetched_at": "2026-12-19T09:23:47.162142+00:00",
+  "owner": "zerolimites",
+  "model": "BitNet-TinyDialogues-1.58b",
+  "swarms": [
+    {
+      "id": "85cf43c7-56b3-4c19-a83e-419d22078cdf",
+      "revision": "655f931b7a5d22d0257d1aecf7f5472d85bd131a",
+      "magnet": "magnet:?xt=urn:btih:022c13cacb63858ca02966c3a7cbf06012107f74&xt=urn:btmh:1220550916c6f8f9870ab085baa2e039b0480ef71353d7fc1c207ba29a807088b6f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolimites%2FBitNet-TinyDialogues-1.58b%2F655f931b7a5d22d0257d1aecf7f5472d85bd131a%2F",
+      "infohash": "022c13cacb63858ca02966c3a7cbf06012107f74",
+      "license": "mit",
+      "reviewedAt": "2026-11-05T03:08:31.155Z",
+      "infohashV2": "550916c6f8f9870ab085baa2e039b0480ef71353d7fc1c207ba29a807088b6f9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "655f931b7a5d22d0257d1aecf7f5472d85bd131a",
+      "infohash": "022c13cacb63858ca02966c3a7cbf06012107f74",
+      "infohash_v2": "550916c6f8f9870ab085baa2e039b0480ef71353d7fc1c207ba29a807088b6f9",
+      "license": "mit",
+      "reviewed_at": "2026-11-05T03:08:31.155Z",
+      "magnet": "magnet:?xt=urn:btih:022c13cacb63858ca02966c3a7cbf06012107f74&xt=urn:btmh:1220550916c6f8f9870ab085baa2e039b0480ef71353d7fc1c207ba29a807088b6f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolimites%2FBitNet-TinyDialogues-1.58b%2F655f931b7a5d22d0257d1aecf7f5472d85bd131a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:022c13cacb63858ca02966c3a7cbf06012107f74&xt=urn:btmh:1220550916c6f8f9870ab085baa2e039b0480ef71353d7fc1c207ba29a807088b6f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolimites%2FBitNet-TinyDialogues-1.58b%2F655f931b7a5d22d0257d1aecf7f5472d85bd131a%2F"
+  ],
+  "torrents": []
+}

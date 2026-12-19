@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/Test_FIBO_IDEN_FFN",
+  "fetched_at": "2026-12-19T08:14:53.646359+00:00",
+  "owner": "ysn-rfd",
+  "model": "Test_FIBO_IDEN_FFN",
+  "swarms": [
+    {
+      "id": "76a7c78c-28cd-46b2-b89b-9f0e46774933",
+      "revision": "aeed00530ec469c10d2ecd1cc66447c02ac59d27",
+      "magnet": "magnet:?xt=urn:btih:879f60e03b8dfade80875a098c18b9cc7a655c72&xt=urn:btmh:12207a0b85b7e8dead071fe96f0264b104e23998ce7523ab98ad7b5bf11a1770b044&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTest_FIBO_IDEN_FFN%2Faeed00530ec469c10d2ecd1cc66447c02ac59d27%2F",
+      "infohash": "879f60e03b8dfade80875a098c18b9cc7a655c72",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T17:37:40.835Z",
+      "infohashV2": "7a0b85b7e8dead071fe96f0264b104e23998ce7523ab98ad7b5bf11a1770b044",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "aeed00530ec469c10d2ecd1cc66447c02ac59d27",
+      "infohash": "879f60e03b8dfade80875a098c18b9cc7a655c72",
+      "infohash_v2": "7a0b85b7e8dead071fe96f0264b104e23998ce7523ab98ad7b5bf11a1770b044",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T17:37:40.835Z",
+      "magnet": "magnet:?xt=urn:btih:879f60e03b8dfade80875a098c18b9cc7a655c72&xt=urn:btmh:12207a0b85b7e8dead071fe96f0264b104e23998ce7523ab98ad7b5bf11a1770b044&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTest_FIBO_IDEN_FFN%2Faeed00530ec469c10d2ecd1cc66447c02ac59d27%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:879f60e03b8dfade80875a098c18b9cc7a655c72&xt=urn:btmh:12207a0b85b7e8dead071fe96f0264b104e23998ce7523ab98ad7b5bf11a1770b044&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTest_FIBO_IDEN_FFN%2Faeed00530ec469c10d2ecd1cc66447c02ac59d27%2F"
+  ],
+  "torrents": []
+}

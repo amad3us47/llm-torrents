@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Ornith-1.5-9B-MLX-6bit",
+  "fetched_at": "2026-12-19T06:04:53.719718+00:00",
+  "owner": "Xylolabs",
+  "model": "Ornith-1.5-9B-MLX-6bit",
+  "swarms": [
+    {
+      "id": "c87e1831-ff8a-4a76-a655-f87c993b1331",
+      "revision": "b21961d63bb6836e2b59cff45a6007022abb88fe",
+      "magnet": "magnet:?xt=urn:btih:8d2738ac2cf66d0ac6a46aec1d9a9c59014152ef&xt=urn:btmh:1220b4765b49353d509461ec3387b6b34f1794ad21c7f9ed715f0566ca0c52509f3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-9B-MLX-6bit%2Fb21961d63bb6836e2b59cff45a6007022abb88fe%2F",
+      "infohash": "8d2738ac2cf66d0ac6a46aec1d9a9c59014152ef",
+      "license": "mit",
+      "reviewedAt": "2026-12-11T11:09:06.746Z",
+      "infohashV2": "b4765b49353d509461ec3387b6b34f1794ad21c7f9ed715f0566ca0c52509f3c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b21961d63bb6836e2b59cff45a6007022abb88fe",
+      "infohash": "8d2738ac2cf66d0ac6a46aec1d9a9c59014152ef",
+      "infohash_v2": "b4765b49353d509461ec3387b6b34f1794ad21c7f9ed715f0566ca0c52509f3c",
+      "license": "mit",
+      "reviewed_at": "2026-12-11T11:09:06.746Z",
+      "magnet": "magnet:?xt=urn:btih:8d2738ac2cf66d0ac6a46aec1d9a9c59014152ef&xt=urn:btmh:1220b4765b49353d509461ec3387b6b34f1794ad21c7f9ed715f0566ca0c52509f3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-9B-MLX-6bit%2Fb21961d63bb6836e2b59cff45a6007022abb88fe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8d2738ac2cf66d0ac6a46aec1d9a9c59014152ef&xt=urn:btmh:1220b4765b49353d509461ec3387b6b34f1794ad21c7f9ed715f0566ca0c52509f3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-9B-MLX-6bit%2Fb21961d63bb6836e2b59cff45a6007022abb88fe%2F"
+  ],
+  "torrents": []
+}

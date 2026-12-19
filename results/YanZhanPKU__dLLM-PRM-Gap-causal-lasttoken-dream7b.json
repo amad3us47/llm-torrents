@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanZhanPKU/dLLM-PRM-Gap-causal-lasttoken-dream7b",
+  "fetched_at": "2026-12-19T06:48:27.864777+00:00",
+  "owner": "YanZhanPKU",
+  "model": "dLLM-PRM-Gap-causal-lasttoken-dream7b",
+  "swarms": [
+    {
+      "id": "0d40d46b-205e-4691-9bad-0f6a344eb86d",
+      "revision": "e3c2959f531590eb308a6eb51a9e652a2df90219",
+      "magnet": "magnet:?xt=urn:btih:85be1d0e9a9e5b1dcfc5b1b7e08bc23df79657ed&xt=urn:btmh:12204670d7c3f811ae39ea1f28d9e6796bc596f596ccf1ab52234b04ce0f6dce837f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanZhanPKU%2FdLLM-PRM-Gap-causal-lasttoken-dream7b%2Fe3c2959f531590eb308a6eb51a9e652a2df90219%2F",
+      "infohash": "85be1d0e9a9e5b1dcfc5b1b7e08bc23df79657ed",
+      "license": "mit",
+      "reviewedAt": "2026-12-05T14:26:31.046Z",
+      "infohashV2": "4670d7c3f811ae39ea1f28d9e6796bc596f596ccf1ab52234b04ce0f6dce837f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e3c2959f531590eb308a6eb51a9e652a2df90219",
+      "infohash": "85be1d0e9a9e5b1dcfc5b1b7e08bc23df79657ed",
+      "infohash_v2": "4670d7c3f811ae39ea1f28d9e6796bc596f596ccf1ab52234b04ce0f6dce837f",
+      "license": "mit",
+      "reviewed_at": "2026-12-05T14:26:31.046Z",
+      "magnet": "magnet:?xt=urn:btih:85be1d0e9a9e5b1dcfc5b1b7e08bc23df79657ed&xt=urn:btmh:12204670d7c3f811ae39ea1f28d9e6796bc596f596ccf1ab52234b04ce0f6dce837f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanZhanPKU%2FdLLM-PRM-Gap-causal-lasttoken-dream7b%2Fe3c2959f531590eb308a6eb51a9e652a2df90219%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:85be1d0e9a9e5b1dcfc5b1b7e08bc23df79657ed&xt=urn:btmh:12204670d7c3f811ae39ea1f28d9e6796bc596f596ccf1ab52234b04ce0f6dce837f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanZhanPKU%2FdLLM-PRM-Gap-causal-lasttoken-dream7b%2Fe3c2959f531590eb308a6eb51a9e652a2df90219%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytgui/Search-R3.0-Small",
+  "fetched_at": "2026-12-19T08:18:35.150423+00:00",
+  "owner": "ytgui",
+  "model": "Search-R3.0-Small",
+  "swarms": [
+    {
+      "id": "2a3e24e2-1870-46ce-9383-c3861fe27fc6",
+      "revision": "ee89f981a176d9c194f6634e247ac02fea8ad8f4",
+      "magnet": "magnet:?xt=urn:btih:ae7f3ff0a08f5cd0c485e400d6faead49aa12692&xt=urn:btmh:1220c4833cc6c217144112b7795d827a215afb98c7468728cf2f424bf1bc73d53b86&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytgui%2FSearch-R3.0-Small%2Fee89f981a176d9c194f6634e247ac02fea8ad8f4%2F",
+      "infohash": "ae7f3ff0a08f5cd0c485e400d6faead49aa12692",
+      "license": "afl-3.0",
+      "reviewedAt": "2026-12-13T20:31:48.769Z",
+      "infohashV2": "c4833cc6c217144112b7795d827a215afb98c7468728cf2f424bf1bc73d53b86",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ee89f981a176d9c194f6634e247ac02fea8ad8f4",
+      "infohash": "ae7f3ff0a08f5cd0c485e400d6faead49aa12692",
+      "infohash_v2": "c4833cc6c217144112b7795d827a215afb98c7468728cf2f424bf1bc73d53b86",
+      "license": "afl-3.0",
+      "reviewed_at": "2026-12-13T20:31:48.769Z",
+      "magnet": "magnet:?xt=urn:btih:ae7f3ff0a08f5cd0c485e400d6faead49aa12692&xt=urn:btmh:1220c4833cc6c217144112b7795d827a215afb98c7468728cf2f424bf1bc73d53b86&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytgui%2FSearch-R3.0-Small%2Fee89f981a176d9c194f6634e247ac02fea8ad8f4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ae7f3ff0a08f5cd0c485e400d6faead49aa12692&xt=urn:btmh:1220c4833cc6c217144112b7795d827a215afb98c7468728cf2f424bf1bc73d53b86&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytgui%2FSearch-R3.0-Small%2Fee89f981a176d9c194f6634e247ac02fea8ad8f4%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yaanfpv/Vayaan-Qwen3.5-9B-OmniClaw-VL-MLX-4bit",
+  "fetched_at": "2026-12-19T06:22:13.687764+00:00",
+  "owner": "yaanfpv",
+  "model": "Vayaan-Qwen3.5-9B-OmniClaw-VL-MLX-4bit",
+  "swarms": [
+    {
+      "id": "e6d0849e-40de-4ccb-b665-ab192f5d0b16",
+      "revision": "dc5e967a4ec914cb1e805e4e282189c87911489b",
+      "magnet": "magnet:?xt=urn:btih:9d4fd81bdc5116280ebe2d0df2f34e8aff99c48e&xt=urn:btmh:12203b3b9c1529aa48f9a2aaed4ade04a7c1577b093ed8a73bdfbd725f4d99cda8d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaanfpv%2FVayaan-Qwen3.5-9B-OmniClaw-VL-MLX-4bit%2Fdc5e967a4ec914cb1e805e4e282189c87911489b%2F",
+      "infohash": "9d4fd81bdc5116280ebe2d0df2f34e8aff99c48e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:50:13.004Z",
+      "infohashV2": "3b3b9c1529aa48f9a2aaed4ade04a7c1577b093ed8a73bdfbd725f4d99cda8d7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dc5e967a4ec914cb1e805e4e282189c87911489b",
+      "infohash": "9d4fd81bdc5116280ebe2d0df2f34e8aff99c48e",
+      "infohash_v2": "3b3b9c1529aa48f9a2aaed4ade04a7c1577b093ed8a73bdfbd725f4d99cda8d7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:50:13.004Z",
+      "magnet": "magnet:?xt=urn:btih:9d4fd81bdc5116280ebe2d0df2f34e8aff99c48e&xt=urn:btmh:12203b3b9c1529aa48f9a2aaed4ade04a7c1577b093ed8a73bdfbd725f4d99cda8d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaanfpv%2FVayaan-Qwen3.5-9B-OmniClaw-VL-MLX-4bit%2Fdc5e967a4ec914cb1e805e4e282189c87911489b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9d4fd81bdc5116280ebe2d0df2f34e8aff99c48e&xt=urn:btmh:12203b3b9c1529aa48f9a2aaed4ade04a7c1577b093ed8a73bdfbd725f4d99cda8d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaanfpv%2FVayaan-Qwen3.5-9B-OmniClaw-VL-MLX-4bit%2Fdc5e967a4ec914cb1e805e4e282189c87911489b%2F"
+  ],
+  "torrents": []
+}

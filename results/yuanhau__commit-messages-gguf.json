@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuanhau/commit-messages-gguf",
+  "fetched_at": "2026-12-19T08:22:26.253174+00:00",
+  "owner": "yuanhau",
+  "model": "commit-messages-gguf",
+  "swarms": [
+    {
+      "id": "6812217a-9923-4dd9-985b-7593e4d00c3f",
+      "revision": "47ce1fd5f261090110208c3b36830066df5176d7",
+      "magnet": "magnet:?xt=urn:btih:06b3759d10255b087f311d4a549b74d9579f6cd6&xt=urn:btmh:1220542d3088367936abb8f546492d3c1453b006a6f0c5bac46c2ec1ef03afbd0f1a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanhau%2Fcommit-messages-gguf%2F47ce1fd5f261090110208c3b36830066df5176d7%2F",
+      "infohash": "06b3759d10255b087f311d4a549b74d9579f6cd6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T09:28:49.376Z",
+      "infohashV2": "542d3088367936abb8f546492d3c1453b006a6f0c5bac46c2ec1ef03afbd0f1a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "47ce1fd5f261090110208c3b36830066df5176d7",
+      "infohash": "06b3759d10255b087f311d4a549b74d9579f6cd6",
+      "infohash_v2": "542d3088367936abb8f546492d3c1453b006a6f0c5bac46c2ec1ef03afbd0f1a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T09:28:49.376Z",
+      "magnet": "magnet:?xt=urn:btih:06b3759d10255b087f311d4a549b74d9579f6cd6&xt=urn:btmh:1220542d3088367936abb8f546492d3c1453b006a6f0c5bac46c2ec1ef03afbd0f1a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanhau%2Fcommit-messages-gguf%2F47ce1fd5f261090110208c3b36830066df5176d7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:06b3759d10255b087f311d4a549b74d9579f6cd6&xt=urn:btmh:1220542d3088367936abb8f546492d3c1453b006a6f0c5bac46c2ec1ef03afbd0f1a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanhau%2Fcommit-messages-gguf%2F47ce1fd5f261090110208c3b36830066df5176d7%2F"
+  ],
+  "torrents": []
+}

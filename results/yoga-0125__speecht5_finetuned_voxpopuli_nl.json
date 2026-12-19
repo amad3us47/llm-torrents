@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoga-0125/speecht5_finetuned_voxpopuli_nl",
+  "fetched_at": "2026-12-19T07:35:14.426481+00:00",
+  "owner": "yoga-0125",
+  "model": "speecht5_finetuned_voxpopuli_nl",
+  "swarms": [
+    {
+      "id": "1f5d2b2a-abe8-4c01-b758-e99f64bdedff",
+      "revision": "4b9f1c7c11f2ad0fd5e35a41943e0a9498be2ba8",
+      "magnet": "magnet:?xt=urn:btih:8fedf6db0946fb8e15f91442ee07722d88fad060&xt=urn:btmh:12209f663b7ce7d2b8c2aad3859440ec14eeb3baae1345c3e2b9740e1a62fd450bb0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoga-0125%2Fspeecht5_finetuned_voxpopuli_nl%2F4b9f1c7c11f2ad0fd5e35a41943e0a9498be2ba8%2F",
+      "infohash": "8fedf6db0946fb8e15f91442ee07722d88fad060",
+      "license": "mit",
+      "reviewedAt": "2026-11-16T22:58:23.437Z",
+      "infohashV2": "9f663b7ce7d2b8c2aad3859440ec14eeb3baae1345c3e2b9740e1a62fd450bb0",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4b9f1c7c11f2ad0fd5e35a41943e0a9498be2ba8",
+      "infohash": "8fedf6db0946fb8e15f91442ee07722d88fad060",
+      "infohash_v2": "9f663b7ce7d2b8c2aad3859440ec14eeb3baae1345c3e2b9740e1a62fd450bb0",
+      "license": "mit",
+      "reviewed_at": "2026-11-16T22:58:23.437Z",
+      "magnet": "magnet:?xt=urn:btih:8fedf6db0946fb8e15f91442ee07722d88fad060&xt=urn:btmh:12209f663b7ce7d2b8c2aad3859440ec14eeb3baae1345c3e2b9740e1a62fd450bb0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoga-0125%2Fspeecht5_finetuned_voxpopuli_nl%2F4b9f1c7c11f2ad0fd5e35a41943e0a9498be2ba8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8fedf6db0946fb8e15f91442ee07722d88fad060&xt=urn:btmh:12209f663b7ce7d2b8c2aad3859440ec14eeb3baae1345c3e2b9740e1a62fd450bb0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoga-0125%2Fspeecht5_finetuned_voxpopuli_nl%2F4b9f1c7c11f2ad0fd5e35a41943e0a9498be2ba8%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yomexa/xlm-roberta-base-finetuned-panx-de",
+  "fetched_at": "2026-12-19T07:38:40.375215+00:00",
+  "owner": "yomexa",
+  "model": "xlm-roberta-base-finetuned-panx-de",
+  "swarms": [
+    {
+      "id": "c06ce526-8216-4b9f-ace6-f4d41f7ed240",
+      "revision": "ee8c3993333e5db3b686a80bdd5e2cdd3a929780",
+      "magnet": "magnet:?xt=urn:btih:8da72c10021eda1e09d05b40318707a57f3eb558&xt=urn:btmh:12204395e605b872e51593f61e78f2ea51114c7a77e6c1a7b09bc50535a1193a64b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyomexa%2Fxlm-roberta-base-finetuned-panx-de%2Fee8c3993333e5db3b686a80bdd5e2cdd3a929780%2F",
+      "infohash": "8da72c10021eda1e09d05b40318707a57f3eb558",
+      "license": "mit",
+      "reviewedAt": "2026-11-22T02:09:16.605Z",
+      "infohashV2": "4395e605b872e51593f61e78f2ea51114c7a77e6c1a7b09bc50535a1193a64b2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ee8c3993333e5db3b686a80bdd5e2cdd3a929780",
+      "infohash": "8da72c10021eda1e09d05b40318707a57f3eb558",
+      "infohash_v2": "4395e605b872e51593f61e78f2ea51114c7a77e6c1a7b09bc50535a1193a64b2",
+      "license": "mit",
+      "reviewed_at": "2026-11-22T02:09:16.605Z",
+      "magnet": "magnet:?xt=urn:btih:8da72c10021eda1e09d05b40318707a57f3eb558&xt=urn:btmh:12204395e605b872e51593f61e78f2ea51114c7a77e6c1a7b09bc50535a1193a64b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyomexa%2Fxlm-roberta-base-finetuned-panx-de%2Fee8c3993333e5db3b686a80bdd5e2cdd3a929780%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8da72c10021eda1e09d05b40318707a57f3eb558&xt=urn:btmh:12204395e605b872e51593f61e78f2ea51114c7a77e6c1a7b09bc50535a1193a64b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyomexa%2Fxlm-roberta-base-finetuned-panx-de%2Fee8c3993333e5db3b686a80bdd5e2cdd3a929780%2F"
+  ],
+  "torrents": []
+}

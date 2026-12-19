@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuCollection/gemma-4-E4B-it-assistant-bf16",
+  "fetched_at": "2026-12-19T08:25:00.670689+00:00",
+  "owner": "YuCollection",
+  "model": "gemma-4-E4B-it-assistant-bf16",
+  "swarms": [
+    {
+      "id": "3be4e06a-8ee8-420a-a070-09f52c999409",
+      "revision": "12b31d6750ed2228e1665010527623fdf5560453",
+      "magnet": "magnet:?xt=urn:btih:c53a7b68fd8089dbb92e03b93662feb4652b8369&xt=urn:btmh:12206a942bd27f5c9989ca883ef1f330daab0b6e74c0a95cbd65354c1b3b1f80850e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2Fgemma-4-E4B-it-assistant-bf16%2F12b31d6750ed2228e1665010527623fdf5560453%2F",
+      "infohash": "c53a7b68fd8089dbb92e03b93662feb4652b8369",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T13:50:24.669Z",
+      "infohashV2": "6a942bd27f5c9989ca883ef1f330daab0b6e74c0a95cbd65354c1b3b1f80850e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "12b31d6750ed2228e1665010527623fdf5560453",
+      "infohash": "c53a7b68fd8089dbb92e03b93662feb4652b8369",
+      "infohash_v2": "6a942bd27f5c9989ca883ef1f330daab0b6e74c0a95cbd65354c1b3b1f80850e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T13:50:24.669Z",
+      "magnet": "magnet:?xt=urn:btih:c53a7b68fd8089dbb92e03b93662feb4652b8369&xt=urn:btmh:12206a942bd27f5c9989ca883ef1f330daab0b6e74c0a95cbd65354c1b3b1f80850e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2Fgemma-4-E4B-it-assistant-bf16%2F12b31d6750ed2228e1665010527623fdf5560453%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c53a7b68fd8089dbb92e03b93662feb4652b8369&xt=urn:btmh:12206a942bd27f5c9989ca883ef1f330daab0b6e74c0a95cbd65354c1b3b1f80850e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2Fgemma-4-E4B-it-assistant-bf16%2F12b31d6750ed2228e1665010527623fdf5560453%2F"
+  ],
+  "torrents": []
+}

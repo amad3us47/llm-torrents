@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/Test_FIBO_IDEN_FFN-GGUF",
+  "fetched_at": "2026-12-19T08:14:55.755296+00:00",
+  "owner": "ysn-rfd",
+  "model": "Test_FIBO_IDEN_FFN-GGUF",
+  "swarms": [
+    {
+      "id": "5cd0cb12-8745-4af3-851f-5459bb7edf4f",
+      "revision": "6f60b7bfa9a0fb85661101f78e6bd159b691b55e",
+      "magnet": "magnet:?xt=urn:btih:9ee30265a1dad06be2d42e072110832d5157655c&xt=urn:btmh:122029a7cd259888bef243354c3af8298a12e614a845bc3a2e651cead768df944772&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTest_FIBO_IDEN_FFN-GGUF%2F6f60b7bfa9a0fb85661101f78e6bd159b691b55e%2F",
+      "infohash": "9ee30265a1dad06be2d42e072110832d5157655c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T18:06:08.409Z",
+      "infohashV2": "29a7cd259888bef243354c3af8298a12e614a845bc3a2e651cead768df944772",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6f60b7bfa9a0fb85661101f78e6bd159b691b55e",
+      "infohash": "9ee30265a1dad06be2d42e072110832d5157655c",
+      "infohash_v2": "29a7cd259888bef243354c3af8298a12e614a845bc3a2e651cead768df944772",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T18:06:08.409Z",
+      "magnet": "magnet:?xt=urn:btih:9ee30265a1dad06be2d42e072110832d5157655c&xt=urn:btmh:122029a7cd259888bef243354c3af8298a12e614a845bc3a2e651cead768df944772&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTest_FIBO_IDEN_FFN-GGUF%2F6f60b7bfa9a0fb85661101f78e6bd159b691b55e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9ee30265a1dad06be2d42e072110832d5157655c&xt=urn:btmh:122029a7cd259888bef243354c3af8298a12e614a845bc3a2e651cead768df944772&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTest_FIBO_IDEN_FFN-GGUF%2F6f60b7bfa9a0fb85661101f78e6bd159b691b55e%2F"
+  ],
+  "torrents": []
+}

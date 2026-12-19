@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yky-h/japanese-hubert-base",
+  "fetched_at": "2026-12-19T07:28:53.563567+00:00",
+  "owner": "yky-h",
+  "model": "japanese-hubert-base",
+  "swarms": [
+    {
+      "id": "fa15ce4b-e758-4234-8696-5f2d1c7182f8",
+      "revision": "9c86c1a3424e8cddca3e59d01c2ed5477e628fcc",
+      "magnet": "magnet:?xt=urn:btih:90495768f886a2bbdc02915b4c2496b4b9d14dcf&xt=urn:btmh:1220799aaba0b0358a958f9593253bca1b50e1ff009c372ddbb47ed456db69aee383&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyky-h%2Fjapanese-hubert-base%2F9c86c1a3424e8cddca3e59d01c2ed5477e628fcc%2F",
+      "infohash": "90495768f886a2bbdc02915b4c2496b4b9d14dcf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-13T06:45:28.162Z",
+      "infohashV2": "799aaba0b0358a958f9593253bca1b50e1ff009c372ddbb47ed456db69aee383",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9c86c1a3424e8cddca3e59d01c2ed5477e628fcc",
+      "infohash": "90495768f886a2bbdc02915b4c2496b4b9d14dcf",
+      "infohash_v2": "799aaba0b0358a958f9593253bca1b50e1ff009c372ddbb47ed456db69aee383",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-13T06:45:28.162Z",
+      "magnet": "magnet:?xt=urn:btih:90495768f886a2bbdc02915b4c2496b4b9d14dcf&xt=urn:btmh:1220799aaba0b0358a958f9593253bca1b50e1ff009c372ddbb47ed456db69aee383&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyky-h%2Fjapanese-hubert-base%2F9c86c1a3424e8cddca3e59d01c2ed5477e628fcc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:90495768f886a2bbdc02915b4c2496b4b9d14dcf&xt=urn:btmh:1220799aaba0b0358a958f9593253bca1b50e1ff009c372ddbb47ed456db69aee383&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyky-h%2Fjapanese-hubert-base%2F9c86c1a3424e8cddca3e59d01c2ed5477e628fcc%2F"
+  ],
+  "torrents": []
+}

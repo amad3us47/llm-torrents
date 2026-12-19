@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zem214/pyannote-segmentation-3.0",
+  "fetched_at": "2026-12-19T09:12:17.527515+00:00",
+  "owner": "zem214",
+  "model": "pyannote-segmentation-3.0",
+  "swarms": [
+    {
+      "id": "0262edfb-aad5-468e-b259-297e653dc408",
+      "revision": "4842e6ff6e4e78b8e0475954280adf1127710480",
+      "magnet": "magnet:?xt=urn:btih:567731ebc5f07b871f66f8d588daa43406a29cf4&xt=urn:btmh:1220f400bf7ea4ecb8f98824fffa628441dd334c952a44fc78d4fa3345841fbc1d9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzem214%2Fpyannote-segmentation-3.0%2F4842e6ff6e4e78b8e0475954280adf1127710480%2F",
+      "infohash": "567731ebc5f07b871f66f8d588daa43406a29cf4",
+      "license": "mit",
+      "reviewedAt": "2026-11-26T02:09:23.074Z",
+      "infohashV2": "f400bf7ea4ecb8f98824fffa628441dd334c952a44fc78d4fa3345841fbc1d9c",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4842e6ff6e4e78b8e0475954280adf1127710480",
+      "infohash": "567731ebc5f07b871f66f8d588daa43406a29cf4",
+      "infohash_v2": "f400bf7ea4ecb8f98824fffa628441dd334c952a44fc78d4fa3345841fbc1d9c",
+      "license": "mit",
+      "reviewed_at": "2026-11-26T02:09:23.074Z",
+      "magnet": "magnet:?xt=urn:btih:567731ebc5f07b871f66f8d588daa43406a29cf4&xt=urn:btmh:1220f400bf7ea4ecb8f98824fffa628441dd334c952a44fc78d4fa3345841fbc1d9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzem214%2Fpyannote-segmentation-3.0%2F4842e6ff6e4e78b8e0475954280adf1127710480%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:567731ebc5f07b871f66f8d588daa43406a29cf4&xt=urn:btmh:1220f400bf7ea4ecb8f98824fffa628441dd334c952a44fc78d4fa3345841fbc1d9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzem214%2Fpyannote-segmentation-3.0%2F4842e6ff6e4e78b8e0475954280adf1127710480%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerofata/GLM-4.5-Iceblink-v2-106B-A12B",
+  "fetched_at": "2026-12-19T09:22:35.981436+00:00",
+  "owner": "zerofata",
+  "model": "GLM-4.5-Iceblink-v2-106B-A12B",
+  "swarms": [
+    {
+      "id": "e94f81c7-6117-4569-a709-f57489ee2469",
+      "revision": "2d0164f6a486792a20a5f7ca96c3eddb59d16692",
+      "magnet": "magnet:?xt=urn:btih:23c95538f593febd23a3c34a1f222c47d675dcdf&xt=urn:btmh:1220d83bb919147e236b8cbc2fb8c92443163ef074fdf965591e9c668a1c69a83b07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FGLM-4.5-Iceblink-v2-106B-A12B%2F2d0164f6a486792a20a5f7ca96c3eddb59d16692%2F",
+      "infohash": "23c95538f593febd23a3c34a1f222c47d675dcdf",
+      "license": "mit",
+      "reviewedAt": "2026-11-30T10:13:35.404Z",
+      "infohashV2": "d83bb919147e236b8cbc2fb8c92443163ef074fdf965591e9c668a1c69a83b07",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2d0164f6a486792a20a5f7ca96c3eddb59d16692",
+      "infohash": "23c95538f593febd23a3c34a1f222c47d675dcdf",
+      "infohash_v2": "d83bb919147e236b8cbc2fb8c92443163ef074fdf965591e9c668a1c69a83b07",
+      "license": "mit",
+      "reviewed_at": "2026-11-30T10:13:35.404Z",
+      "magnet": "magnet:?xt=urn:btih:23c95538f593febd23a3c34a1f222c47d675dcdf&xt=urn:btmh:1220d83bb919147e236b8cbc2fb8c92443163ef074fdf965591e9c668a1c69a83b07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FGLM-4.5-Iceblink-v2-106B-A12B%2F2d0164f6a486792a20a5f7ca96c3eddb59d16692%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:23c95538f593febd23a3c34a1f222c47d675dcdf&xt=urn:btmh:1220d83bb919147e236b8cbc2fb8c92443163ef074fdf965591e9c668a1c69a83b07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FGLM-4.5-Iceblink-v2-106B-A12B%2F2d0164f6a486792a20a5f7ca96c3eddb59d16692%2F"
+  ],
+  "torrents": []
+}

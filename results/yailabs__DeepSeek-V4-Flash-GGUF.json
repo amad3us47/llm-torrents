@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yailabs/DeepSeek-V4-Flash-GGUF",
+  "fetched_at": "2026-12-19T06:25:20.416692+00:00",
+  "owner": "yailabs",
+  "model": "DeepSeek-V4-Flash-GGUF",
+  "swarms": [
+    {
+      "id": "b6e9655b-c7df-4d44-ac2a-81f2a4c0c390",
+      "revision": "27f47038c02c0746dd570fe72228eb27ad2c476f",
+      "magnet": "magnet:?xt=urn:btih:46636d6c250b4ff246051816b7863ad61d526199&xt=urn:btmh:1220ad7d7742b845908fec8ad32574538c90f904a5bf370e662064b3124e108bd910&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyailabs%2FDeepSeek-V4-Flash-GGUF%2F27f47038c02c0746dd570fe72228eb27ad2c476f%2F",
+      "infohash": "46636d6c250b4ff246051816b7863ad61d526199",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:26:03.658Z",
+      "infohashV2": "ad7d7742b845908fec8ad32574538c90f904a5bf370e662064b3124e108bd910",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "27f47038c02c0746dd570fe72228eb27ad2c476f",
+      "infohash": "46636d6c250b4ff246051816b7863ad61d526199",
+      "infohash_v2": "ad7d7742b845908fec8ad32574538c90f904a5bf370e662064b3124e108bd910",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:26:03.658Z",
+      "magnet": "magnet:?xt=urn:btih:46636d6c250b4ff246051816b7863ad61d526199&xt=urn:btmh:1220ad7d7742b845908fec8ad32574538c90f904a5bf370e662064b3124e108bd910&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyailabs%2FDeepSeek-V4-Flash-GGUF%2F27f47038c02c0746dd570fe72228eb27ad2c476f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:46636d6c250b4ff246051816b7863ad61d526199&xt=urn:btmh:1220ad7d7742b845908fec8ad32574538c90f904a5bf370e662064b3124e108bd910&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyailabs%2FDeepSeek-V4-Flash-GGUF%2F27f47038c02c0746dd570fe72228eb27ad2c476f%2F"
+  ],
+  "torrents": []
+}

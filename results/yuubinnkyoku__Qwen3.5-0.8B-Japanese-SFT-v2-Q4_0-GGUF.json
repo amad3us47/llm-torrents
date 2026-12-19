@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuubinnkyoku/Qwen3.5-0.8B-Japanese-SFT-v2-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T08:40:45.467817+00:00",
+  "owner": "yuubinnkyoku",
+  "model": "Qwen3.5-0.8B-Japanese-SFT-v2-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "7f340c0e-df0e-44c4-bb52-88de3ce6d964",
+      "revision": "f2b3c519184506cbac15ed7bc0dcae36a52c27ec",
+      "magnet": "magnet:?xt=urn:btih:aa175cf95c1bc6cbc30fec08d70c6f3885fc3b00&xt=urn:btmh:12201fa5ada3a1ebcfa7bc0651f58bb450829f18bdbf7235b5e389a40f74feed9af0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuubinnkyoku%2FQwen3.5-0.8B-Japanese-SFT-v2-Q4_0-GGUF%2Ff2b3c519184506cbac15ed7bc0dcae36a52c27ec%2F",
+      "infohash": "aa175cf95c1bc6cbc30fec08d70c6f3885fc3b00",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T02:43:36.525Z",
+      "infohashV2": "1fa5ada3a1ebcfa7bc0651f58bb450829f18bdbf7235b5e389a40f74feed9af0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f2b3c519184506cbac15ed7bc0dcae36a52c27ec",
+      "infohash": "aa175cf95c1bc6cbc30fec08d70c6f3885fc3b00",
+      "infohash_v2": "1fa5ada3a1ebcfa7bc0651f58bb450829f18bdbf7235b5e389a40f74feed9af0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T02:43:36.525Z",
+      "magnet": "magnet:?xt=urn:btih:aa175cf95c1bc6cbc30fec08d70c6f3885fc3b00&xt=urn:btmh:12201fa5ada3a1ebcfa7bc0651f58bb450829f18bdbf7235b5e389a40f74feed9af0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuubinnkyoku%2FQwen3.5-0.8B-Japanese-SFT-v2-Q4_0-GGUF%2Ff2b3c519184506cbac15ed7bc0dcae36a52c27ec%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aa175cf95c1bc6cbc30fec08d70c6f3885fc3b00&xt=urn:btmh:12201fa5ada3a1ebcfa7bc0651f58bb450829f18bdbf7235b5e389a40f74feed9af0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuubinnkyoku%2FQwen3.5-0.8B-Japanese-SFT-v2-Q4_0-GGUF%2Ff2b3c519184506cbac15ed7bc0dcae36a52c27ec%2F"
+  ],
+  "torrents": []
+}

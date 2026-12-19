@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ybracke/transnormer-19c-beta-v01",
+  "fetched_at": "2026-12-19T06:59:11.450111+00:00",
+  "owner": "ybracke",
+  "model": "transnormer-19c-beta-v01",
+  "swarms": [
+    {
+      "id": "a3aa2578-5423-4792-bac0-a1b7ce370022",
+      "revision": "2fc9cdaa72e5432e32e99abf2e171718a1936847",
+      "magnet": "magnet:?xt=urn:btih:4666a8d8650d269d8cd5be7223eb73d2410972e0&xt=urn:btmh:12202f99dd239be3ebd5e8657d69174a245384f8ad351529abb9980cccc7040eb93d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybracke%2Ftransnormer-19c-beta-v01%2F2fc9cdaa72e5432e32e99abf2e171718a1936847%2F",
+      "infohash": "4666a8d8650d269d8cd5be7223eb73d2410972e0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T20:35:38.418Z",
+      "infohashV2": "2f99dd239be3ebd5e8657d69174a245384f8ad351529abb9980cccc7040eb93d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2fc9cdaa72e5432e32e99abf2e171718a1936847",
+      "infohash": "4666a8d8650d269d8cd5be7223eb73d2410972e0",
+      "infohash_v2": "2f99dd239be3ebd5e8657d69174a245384f8ad351529abb9980cccc7040eb93d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T20:35:38.418Z",
+      "magnet": "magnet:?xt=urn:btih:4666a8d8650d269d8cd5be7223eb73d2410972e0&xt=urn:btmh:12202f99dd239be3ebd5e8657d69174a245384f8ad351529abb9980cccc7040eb93d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybracke%2Ftransnormer-19c-beta-v01%2F2fc9cdaa72e5432e32e99abf2e171718a1936847%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4666a8d8650d269d8cd5be7223eb73d2410972e0&xt=urn:btmh:12202f99dd239be3ebd5e8657d69174a245384f8ad351529abb9980cccc7040eb93d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybracke%2Ftransnormer-19c-beta-v01%2F2fc9cdaa72e5432e32e99abf2e171718a1936847%2F"
+  ],
+  "torrents": []
+}

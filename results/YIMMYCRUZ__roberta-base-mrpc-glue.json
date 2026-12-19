@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YIMMYCRUZ/roberta-base-mrpc-glue",
+  "fetched_at": "2026-12-19T07:18:14.968672+00:00",
+  "owner": "YIMMYCRUZ",
+  "model": "roberta-base-mrpc-glue",
+  "swarms": [
+    {
+      "id": "ca8d26d9-d74f-43e8-8452-8246fc00da41",
+      "revision": "79c3d7a81055bda10abcfc5c6630f6d737245e4c",
+      "magnet": "magnet:?xt=urn:btih:dd943ff2413a29a4907f038a20082e8906973c4b&xt=urn:btmh:1220818684c54f44ca859f6caf45b6315aca06526de24f4ac763b6a398fb10b388b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYIMMYCRUZ%2Froberta-base-mrpc-glue%2F79c3d7a81055bda10abcfc5c6630f6d737245e4c%2F",
+      "infohash": "dd943ff2413a29a4907f038a20082e8906973c4b",
+      "license": "mit",
+      "reviewedAt": "2026-11-27T00:04:57.232Z",
+      "infohashV2": "818684c54f44ca859f6caf45b6315aca06526de24f4ac763b6a398fb10b388b5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "79c3d7a81055bda10abcfc5c6630f6d737245e4c",
+      "infohash": "dd943ff2413a29a4907f038a20082e8906973c4b",
+      "infohash_v2": "818684c54f44ca859f6caf45b6315aca06526de24f4ac763b6a398fb10b388b5",
+      "license": "mit",
+      "reviewed_at": "2026-11-27T00:04:57.232Z",
+      "magnet": "magnet:?xt=urn:btih:dd943ff2413a29a4907f038a20082e8906973c4b&xt=urn:btmh:1220818684c54f44ca859f6caf45b6315aca06526de24f4ac763b6a398fb10b388b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYIMMYCRUZ%2Froberta-base-mrpc-glue%2F79c3d7a81055bda10abcfc5c6630f6d737245e4c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dd943ff2413a29a4907f038a20082e8906973c4b&xt=urn:btmh:1220818684c54f44ca859f6caf45b6315aca06526de24f4ac763b6a398fb10b388b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYIMMYCRUZ%2Froberta-base-mrpc-glue%2F79c3d7a81055bda10abcfc5c6630f6d737245e4c%2F"
+  ],
+  "torrents": []
+}

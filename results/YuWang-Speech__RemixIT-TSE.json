@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuWang-Speech/RemixIT-TSE",
+  "fetched_at": "2026-12-19T08:43:15.845978+00:00",
+  "owner": "YuWang-Speech",
+  "model": "RemixIT-TSE",
+  "swarms": [
+    {
+      "id": "5b099064-bcc6-4e82-beb2-ea11f9a0a98d",
+      "revision": "c338ed4f394adb8616b13c25e605c7dc6edb76cb",
+      "magnet": "magnet:?xt=urn:btih:d85f422568b50611960d47b6e4d5cc904eefa053&xt=urn:btmh:12205b20efbe63491a745542873b11379c35014dacbd73f2bd9e9d97240f35a2ccd4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuWang-Speech%2FRemixIT-TSE%2Fc338ed4f394adb8616b13c25e605c7dc6edb76cb%2F",
+      "infohash": "d85f422568b50611960d47b6e4d5cc904eefa053",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T05:10:18.517Z",
+      "infohashV2": "5b20efbe63491a745542873b11379c35014dacbd73f2bd9e9d97240f35a2ccd4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c338ed4f394adb8616b13c25e605c7dc6edb76cb",
+      "infohash": "d85f422568b50611960d47b6e4d5cc904eefa053",
+      "infohash_v2": "5b20efbe63491a745542873b11379c35014dacbd73f2bd9e9d97240f35a2ccd4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T05:10:18.517Z",
+      "magnet": "magnet:?xt=urn:btih:d85f422568b50611960d47b6e4d5cc904eefa053&xt=urn:btmh:12205b20efbe63491a745542873b11379c35014dacbd73f2bd9e9d97240f35a2ccd4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuWang-Speech%2FRemixIT-TSE%2Fc338ed4f394adb8616b13c25e605c7dc6edb76cb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d85f422568b50611960d47b6e4d5cc904eefa053&xt=urn:btmh:12205b20efbe63491a745542873b11379c35014dacbd73f2bd9e9d97240f35a2ccd4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuWang-Speech%2FRemixIT-TSE%2Fc338ed4f394adb8616b13c25e605c7dc6edb76cb%2F"
+  ],
+  "torrents": []
+}

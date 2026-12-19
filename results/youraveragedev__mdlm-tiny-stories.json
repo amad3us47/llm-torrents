@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youraveragedev/mdlm-tiny-stories",
+  "fetched_at": "2026-12-19T07:58:24.260410+00:00",
+  "owner": "youraveragedev",
+  "model": "mdlm-tiny-stories",
+  "swarms": [
+    {
+      "id": "e772a7da-64df-44b5-ad1d-c3398d3ba3ca",
+      "revision": "fce42b0345e4cbd51937d765a99792b920a01d58",
+      "magnet": "magnet:?xt=urn:btih:abf5bf4146908033f918d37a33dfbc83ecc09be8&xt=urn:btmh:12208d8a615619208649dcf1eb54a4e31383229efb21c635238956358893500fe7a9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouraveragedev%2Fmdlm-tiny-stories%2Ffce42b0345e4cbd51937d765a99792b920a01d58%2F",
+      "infohash": "abf5bf4146908033f918d37a33dfbc83ecc09be8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T18:57:20.325Z",
+      "infohashV2": "8d8a615619208649dcf1eb54a4e31383229efb21c635238956358893500fe7a9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fce42b0345e4cbd51937d765a99792b920a01d58",
+      "infohash": "abf5bf4146908033f918d37a33dfbc83ecc09be8",
+      "infohash_v2": "8d8a615619208649dcf1eb54a4e31383229efb21c635238956358893500fe7a9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T18:57:20.325Z",
+      "magnet": "magnet:?xt=urn:btih:abf5bf4146908033f918d37a33dfbc83ecc09be8&xt=urn:btmh:12208d8a615619208649dcf1eb54a4e31383229efb21c635238956358893500fe7a9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouraveragedev%2Fmdlm-tiny-stories%2Ffce42b0345e4cbd51937d765a99792b920a01d58%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:abf5bf4146908033f918d37a33dfbc83ecc09be8&xt=urn:btmh:12208d8a615619208649dcf1eb54a4e31383229efb21c635238956358893500fe7a9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouraveragedev%2Fmdlm-tiny-stories%2Ffce42b0345e4cbd51937d765a99792b920a01d58%2F"
+  ],
+  "torrents": []
+}

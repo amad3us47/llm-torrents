@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/omnivla-edge-Tenstorrent-Tensix-FP32-Components",
+  "fetched_at": "2026-12-19T06:04:17.763939+00:00",
+  "owner": "Xylolabs",
+  "model": "omnivla-edge-Tenstorrent-Tensix-FP32-Components",
+  "swarms": [
+    {
+      "id": "30793338-543a-4efd-9803-7008c485b477",
+      "revision": "ca2da8debf201055edaeaefc7d6d5e2ffe5e78b7",
+      "magnet": "magnet:?xt=urn:btih:482c7de7cbbaa2ed2f1bce0761c262ea109b6cae&xt=urn:btmh:122063c231f1c79e75ffca20a682de382cd069644c7d319f24186281cfc96f24557e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fomnivla-edge-Tenstorrent-Tensix-FP32-Components%2Fca2da8debf201055edaeaefc7d6d5e2ffe5e78b7%2F",
+      "infohash": "482c7de7cbbaa2ed2f1bce0761c262ea109b6cae",
+      "license": "mit",
+      "reviewedAt": "2026-11-17T15:50:13.624Z",
+      "infohashV2": "63c231f1c79e75ffca20a682de382cd069644c7d319f24186281cfc96f24557e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ca2da8debf201055edaeaefc7d6d5e2ffe5e78b7",
+      "infohash": "482c7de7cbbaa2ed2f1bce0761c262ea109b6cae",
+      "infohash_v2": "63c231f1c79e75ffca20a682de382cd069644c7d319f24186281cfc96f24557e",
+      "license": "mit",
+      "reviewed_at": "2026-11-17T15:50:13.624Z",
+      "magnet": "magnet:?xt=urn:btih:482c7de7cbbaa2ed2f1bce0761c262ea109b6cae&xt=urn:btmh:122063c231f1c79e75ffca20a682de382cd069644c7d319f24186281cfc96f24557e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fomnivla-edge-Tenstorrent-Tensix-FP32-Components%2Fca2da8debf201055edaeaefc7d6d5e2ffe5e78b7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:482c7de7cbbaa2ed2f1bce0761c262ea109b6cae&xt=urn:btmh:122063c231f1c79e75ffca20a682de382cd069644c7d319f24186281cfc96f24557e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fomnivla-edge-Tenstorrent-Tensix-FP32-Components%2Fca2da8debf201055edaeaefc7d6d5e2ffe5e78b7%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YJZENG/chv-stage1-pi0-qwen3-1.7b",
+  "fetched_at": "2026-12-19T07:25:59.461663+00:00",
+  "owner": "YJZENG",
+  "model": "chv-stage1-pi0-qwen3-1.7b",
+  "swarms": [
+    {
+      "id": "2190bcba-d021-4761-8ec6-87d0bd92204a",
+      "revision": "75dfee3ae6d359434af37c0a642e06ab7599105b",
+      "magnet": "magnet:?xt=urn:btih:7eff02bce041d3937bb80c70269249c4b369ddad&xt=urn:btmh:1220e0fa1cfd8219b23413c8e77ab97d4333eb7e0da8bcdc98de7da076514ded5144&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYJZENG%2Fchv-stage1-pi0-qwen3-1.7b%2F75dfee3ae6d359434af37c0a642e06ab7599105b%2F",
+      "infohash": "7eff02bce041d3937bb80c70269249c4b369ddad",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-02T22:52:17.169Z",
+      "infohashV2": "e0fa1cfd8219b23413c8e77ab97d4333eb7e0da8bcdc98de7da076514ded5144",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "75dfee3ae6d359434af37c0a642e06ab7599105b",
+      "infohash": "7eff02bce041d3937bb80c70269249c4b369ddad",
+      "infohash_v2": "e0fa1cfd8219b23413c8e77ab97d4333eb7e0da8bcdc98de7da076514ded5144",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-02T22:52:17.169Z",
+      "magnet": "magnet:?xt=urn:btih:7eff02bce041d3937bb80c70269249c4b369ddad&xt=urn:btmh:1220e0fa1cfd8219b23413c8e77ab97d4333eb7e0da8bcdc98de7da076514ded5144&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYJZENG%2Fchv-stage1-pi0-qwen3-1.7b%2F75dfee3ae6d359434af37c0a642e06ab7599105b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7eff02bce041d3937bb80c70269249c4b369ddad&xt=urn:btmh:1220e0fa1cfd8219b23413c8e77ab97d4333eb7e0da8bcdc98de7da076514ded5144&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYJZENG%2Fchv-stage1-pi0-qwen3-1.7b%2F75dfee3ae6d359434af37c0a642e06ab7599105b%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zekunli/flan-t5-large-da-multiwoz2.1_400-ep10-nonstop",
+  "fetched_at": "2026-12-19T09:08:44.501208+00:00",
+  "owner": "Zekunli",
+  "model": "flan-t5-large-da-multiwoz2.1_400-ep10-nonstop",
+  "swarms": [
+    {
+      "id": "4463309e-b089-473b-8f7b-3983352818b4",
+      "revision": "0cbf8aa6da908f69183301bb11daf4ed3d0e3f57",
+      "magnet": "magnet:?xt=urn:btih:aa99085d47c5c3408c2bc12c0fe649925a6670d5&xt=urn:btmh:1220f7f36afe8021d7b6293c6f36808c3670907abc054034c62edcbc34281e27838c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-large-da-multiwoz2.1_400-ep10-nonstop%2F0cbf8aa6da908f69183301bb11daf4ed3d0e3f57%2F",
+      "infohash": "aa99085d47c5c3408c2bc12c0fe649925a6670d5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T03:21:21.206Z",
+      "infohashV2": "f7f36afe8021d7b6293c6f36808c3670907abc054034c62edcbc34281e27838c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0cbf8aa6da908f69183301bb11daf4ed3d0e3f57",
+      "infohash": "aa99085d47c5c3408c2bc12c0fe649925a6670d5",
+      "infohash_v2": "f7f36afe8021d7b6293c6f36808c3670907abc054034c62edcbc34281e27838c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T03:21:21.206Z",
+      "magnet": "magnet:?xt=urn:btih:aa99085d47c5c3408c2bc12c0fe649925a6670d5&xt=urn:btmh:1220f7f36afe8021d7b6293c6f36808c3670907abc054034c62edcbc34281e27838c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-large-da-multiwoz2.1_400-ep10-nonstop%2F0cbf8aa6da908f69183301bb11daf4ed3d0e3f57%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aa99085d47c5c3408c2bc12c0fe649925a6670d5&xt=urn:btmh:1220f7f36afe8021d7b6293c6f36808c3670907abc054034c62edcbc34281e27838c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-large-da-multiwoz2.1_400-ep10-nonstop%2F0cbf8aa6da908f69183301bb11daf4ed3d0e3f57%2F"
+  ],
+  "torrents": []
+}

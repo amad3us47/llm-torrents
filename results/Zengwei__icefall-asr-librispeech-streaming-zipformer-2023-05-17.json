@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zengwei/icefall-asr-librispeech-streaming-zipformer-2023-05-17",
+  "fetched_at": "2026-12-19T09:14:02.182387+00:00",
+  "owner": "Zengwei",
+  "model": "icefall-asr-librispeech-streaming-zipformer-2023-05-17",
+  "swarms": [
+    {
+      "id": "27ac17af-b631-46de-8835-ee569f824bdf",
+      "revision": "e9bb301533e57188f8d0010a40e0ca55151dacdb",
+      "magnet": "magnet:?xt=urn:btih:1e1fb8acb8117df15b8693ff1da41f1635f4d732&xt=urn:btmh:122016c05f35c88314e54a3ffbdc40301860742c08c2d5acb06b1d3c0d4d3e085604&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZengwei%2Ficefall-asr-librispeech-streaming-zipformer-2023-05-17%2Fe9bb301533e57188f8d0010a40e0ca55151dacdb%2F",
+      "infohash": "1e1fb8acb8117df15b8693ff1da41f1635f4d732",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T06:01:22.959Z",
+      "infohashV2": "16c05f35c88314e54a3ffbdc40301860742c08c2d5acb06b1d3c0d4d3e085604",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e9bb301533e57188f8d0010a40e0ca55151dacdb",
+      "infohash": "1e1fb8acb8117df15b8693ff1da41f1635f4d732",
+      "infohash_v2": "16c05f35c88314e54a3ffbdc40301860742c08c2d5acb06b1d3c0d4d3e085604",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T06:01:22.959Z",
+      "magnet": "magnet:?xt=urn:btih:1e1fb8acb8117df15b8693ff1da41f1635f4d732&xt=urn:btmh:122016c05f35c88314e54a3ffbdc40301860742c08c2d5acb06b1d3c0d4d3e085604&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZengwei%2Ficefall-asr-librispeech-streaming-zipformer-2023-05-17%2Fe9bb301533e57188f8d0010a40e0ca55151dacdb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1e1fb8acb8117df15b8693ff1da41f1635f4d732&xt=urn:btmh:122016c05f35c88314e54a3ffbdc40301860742c08c2d5acb06b1d3c0d4d3e085604&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZengwei%2Ficefall-asr-librispeech-streaming-zipformer-2023-05-17%2Fe9bb301533e57188f8d0010a40e0ca55151dacdb%2F"
+  ],
+  "torrents": []
+}

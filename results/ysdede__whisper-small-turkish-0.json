@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysdede/whisper-small-turkish-0",
+  "fetched_at": "2026-12-19T08:11:17.881313+00:00",
+  "owner": "ysdede",
+  "model": "whisper-small-turkish-0",
+  "swarms": [
+    {
+      "id": "38791fe1-82ce-4b1e-8e64-8f6c39db3d1f",
+      "revision": "d196fd1be160d2c242228283123607edd4f21d59",
+      "magnet": "magnet:?xt=urn:btih:ef69c344406c6ae54a43f2ba4f45754179ee5cf5&xt=urn:btmh:1220f3abafd366cdbfb55931d9343e9acabc4c04dfee81e00ca62c988f2bf2d11cdf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fwhisper-small-turkish-0%2Fd196fd1be160d2c242228283123607edd4f21d59%2F",
+      "infohash": "ef69c344406c6ae54a43f2ba4f45754179ee5cf5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-05T08:15:41.578Z",
+      "infohashV2": "f3abafd366cdbfb55931d9343e9acabc4c04dfee81e00ca62c988f2bf2d11cdf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d196fd1be160d2c242228283123607edd4f21d59",
+      "infohash": "ef69c344406c6ae54a43f2ba4f45754179ee5cf5",
+      "infohash_v2": "f3abafd366cdbfb55931d9343e9acabc4c04dfee81e00ca62c988f2bf2d11cdf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-05T08:15:41.578Z",
+      "magnet": "magnet:?xt=urn:btih:ef69c344406c6ae54a43f2ba4f45754179ee5cf5&xt=urn:btmh:1220f3abafd366cdbfb55931d9343e9acabc4c04dfee81e00ca62c988f2bf2d11cdf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fwhisper-small-turkish-0%2Fd196fd1be160d2c242228283123607edd4f21d59%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ef69c344406c6ae54a43f2ba4f45754179ee5cf5&xt=urn:btmh:1220f3abafd366cdbfb55931d9343e9acabc4c04dfee81e00ca62c988f2bf2d11cdf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fwhisper-small-turkish-0%2Fd196fd1be160d2c242228283123607edd4f21d59%2F"
+  ],
+  "torrents": []
+}

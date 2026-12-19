@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/SmolVLM2-256M-Video-Instruct-QC",
+  "fetched_at": "2026-12-19T06:16:37.456191+00:00",
+  "owner": "Xylolabs",
+  "model": "SmolVLM2-256M-Video-Instruct-QC",
+  "swarms": [
+    {
+      "id": "782e306e-cef8-4570-8087-9b137b94905e",
+      "revision": "2613b74ab2d2960f25cdb272899c978ecb25310e",
+      "magnet": "magnet:?xt=urn:btih:87da9451b6df646056fd7cbad8cae8f4e25af1df&xt=urn:btmh:122026d4c4f2da932cef8af5ce55a3737bc0e1c0e743936a35ed654430a5aa7c4880&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolVLM2-256M-Video-Instruct-QC%2F2613b74ab2d2960f25cdb272899c978ecb25310e%2F",
+      "infohash": "87da9451b6df646056fd7cbad8cae8f4e25af1df",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T01:19:58.580Z",
+      "infohashV2": "26d4c4f2da932cef8af5ce55a3737bc0e1c0e743936a35ed654430a5aa7c4880",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2613b74ab2d2960f25cdb272899c978ecb25310e",
+      "infohash": "87da9451b6df646056fd7cbad8cae8f4e25af1df",
+      "infohash_v2": "26d4c4f2da932cef8af5ce55a3737bc0e1c0e743936a35ed654430a5aa7c4880",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T01:19:58.580Z",
+      "magnet": "magnet:?xt=urn:btih:87da9451b6df646056fd7cbad8cae8f4e25af1df&xt=urn:btmh:122026d4c4f2da932cef8af5ce55a3737bc0e1c0e743936a35ed654430a5aa7c4880&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolVLM2-256M-Video-Instruct-QC%2F2613b74ab2d2960f25cdb272899c978ecb25310e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:87da9451b6df646056fd7cbad8cae8f4e25af1df&xt=urn:btmh:122026d4c4f2da932cef8af5ce55a3737bc0e1c0e743936a35ed654430a5aa7c4880&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolVLM2-256M-Video-Instruct-QC%2F2613b74ab2d2960f25cdb272899c978ecb25310e%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ynclinebk/phobert_finetuned",
+  "fetched_at": "2026-12-19T07:33:32.802533+00:00",
+  "owner": "ynclinebk",
+  "model": "phobert_finetuned",
+  "swarms": [
+    {
+      "id": "5cb6760d-3975-489e-9b16-8569302cc71e",
+      "revision": "93628405bf39a08e2f2cd346d872e545122691e9",
+      "magnet": "magnet:?xt=urn:btih:ac46128488d9f2fc17b1f862b8d9c520a7fb4428&xt=urn:btmh:122074cd0090448be9289ebd1c80203438e7b64c3c9b76bdcc7c23ba759b411324a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynclinebk%2Fphobert_finetuned%2F93628405bf39a08e2f2cd346d872e545122691e9%2F",
+      "infohash": "ac46128488d9f2fc17b1f862b8d9c520a7fb4428",
+      "license": "mit",
+      "reviewedAt": "2026-11-26T07:08:40.629Z",
+      "infohashV2": "74cd0090448be9289ebd1c80203438e7b64c3c9b76bdcc7c23ba759b411324a5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "93628405bf39a08e2f2cd346d872e545122691e9",
+      "infohash": "ac46128488d9f2fc17b1f862b8d9c520a7fb4428",
+      "infohash_v2": "74cd0090448be9289ebd1c80203438e7b64c3c9b76bdcc7c23ba759b411324a5",
+      "license": "mit",
+      "reviewed_at": "2026-11-26T07:08:40.629Z",
+      "magnet": "magnet:?xt=urn:btih:ac46128488d9f2fc17b1f862b8d9c520a7fb4428&xt=urn:btmh:122074cd0090448be9289ebd1c80203438e7b64c3c9b76bdcc7c23ba759b411324a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynclinebk%2Fphobert_finetuned%2F93628405bf39a08e2f2cd346d872e545122691e9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ac46128488d9f2fc17b1f862b8d9c520a7fb4428&xt=urn:btmh:122074cd0090448be9289ebd1c80203438e7b64c3c9b76bdcc7c23ba759b411324a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynclinebk%2Fphobert_finetuned%2F93628405bf39a08e2f2cd346d872e545122691e9%2F"
+  ],
+  "torrents": []
+}

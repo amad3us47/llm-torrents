@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/ReaderLM-v2-gguf",
+  "fetched_at": "2026-12-19T06:54:20.213133+00:00",
+  "owner": "yasserrmd",
+  "model": "ReaderLM-v2-gguf",
+  "swarms": [
+    {
+      "id": "01dad0fe-2013-4f0e-9a5d-0e5dcfd87678",
+      "revision": "818a7a19cb95b938d2542e3951c925315c517f0b",
+      "magnet": "magnet:?xt=urn:btih:82f3c6e29d48d2b260b9bad20b91228c807099ab&xt=urn:btmh:1220f52075bde79e0ccfab87997e790e7f2c5452930a991a78e75f13cbf7023de8c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FReaderLM-v2-gguf%2F818a7a19cb95b938d2542e3951c925315c517f0b%2F",
+      "infohash": "82f3c6e29d48d2b260b9bad20b91228c807099ab",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:59:21.778Z",
+      "infohashV2": "f52075bde79e0ccfab87997e790e7f2c5452930a991a78e75f13cbf7023de8c8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "818a7a19cb95b938d2542e3951c925315c517f0b",
+      "infohash": "82f3c6e29d48d2b260b9bad20b91228c807099ab",
+      "infohash_v2": "f52075bde79e0ccfab87997e790e7f2c5452930a991a78e75f13cbf7023de8c8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:59:21.778Z",
+      "magnet": "magnet:?xt=urn:btih:82f3c6e29d48d2b260b9bad20b91228c807099ab&xt=urn:btmh:1220f52075bde79e0ccfab87997e790e7f2c5452930a991a78e75f13cbf7023de8c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FReaderLM-v2-gguf%2F818a7a19cb95b938d2542e3951c925315c517f0b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:82f3c6e29d48d2b260b9bad20b91228c807099ab&xt=urn:btmh:1220f52075bde79e0ccfab87997e790e7f2c5452930a991a78e75f13cbf7023de8c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FReaderLM-v2-gguf%2F818a7a19cb95b938d2542e3951c925315c517f0b%2F"
+  ],
+  "torrents": []
+}

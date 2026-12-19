@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yaxili96/FactCG-DeBERTa-v3-Large",
+  "fetched_at": "2026-12-19T06:56:40.151131+00:00",
+  "owner": "yaxili96",
+  "model": "FactCG-DeBERTa-v3-Large",
+  "swarms": [
+    {
+      "id": "86337136-53a2-4e2a-80e8-707c7988e22a",
+      "revision": "0430e3509dbd28d2dff7a117c0eae25359ff3e80",
+      "magnet": "magnet:?xt=urn:btih:fecfda8a9a2c15399c172136ed6892c19b448aad&xt=urn:btmh:1220d641d5021571774a3a71056e6c5c806001dc7a8f954b5c8b0c5cdff4219f632c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaxili96%2FFactCG-DeBERTa-v3-Large%2F0430e3509dbd28d2dff7a117c0eae25359ff3e80%2F",
+      "infohash": "fecfda8a9a2c15399c172136ed6892c19b448aad",
+      "license": "mit",
+      "reviewedAt": "2026-11-18T12:33:57.072Z",
+      "infohashV2": "d641d5021571774a3a71056e6c5c806001dc7a8f954b5c8b0c5cdff4219f632c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0430e3509dbd28d2dff7a117c0eae25359ff3e80",
+      "infohash": "fecfda8a9a2c15399c172136ed6892c19b448aad",
+      "infohash_v2": "d641d5021571774a3a71056e6c5c806001dc7a8f954b5c8b0c5cdff4219f632c",
+      "license": "mit",
+      "reviewed_at": "2026-11-18T12:33:57.072Z",
+      "magnet": "magnet:?xt=urn:btih:fecfda8a9a2c15399c172136ed6892c19b448aad&xt=urn:btmh:1220d641d5021571774a3a71056e6c5c806001dc7a8f954b5c8b0c5cdff4219f632c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaxili96%2FFactCG-DeBERTa-v3-Large%2F0430e3509dbd28d2dff7a117c0eae25359ff3e80%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fecfda8a9a2c15399c172136ed6892c19b448aad&xt=urn:btmh:1220d641d5021571774a3a71056e6c5c806001dc7a8f954b5c8b0c5cdff4219f632c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaxili96%2FFactCG-DeBERTa-v3-Large%2F0430e3509dbd28d2dff7a117c0eae25359ff3e80%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yaya-sy/BaldGemma3-140m",
+  "fetched_at": "2026-12-19T06:57:26.645222+00:00",
+  "owner": "yaya-sy",
+  "model": "BaldGemma3-140m",
+  "swarms": [
+    {
+      "id": "cb1b168e-b0b5-46e9-a023-0b0551ce37b8",
+      "revision": "4623b494a0de63fcb93710c594c71a401f3d07dd",
+      "magnet": "",
+      "infohash": "186377703a208855906acd0e32c1bd23b496b585",
+      "license": "gemma",
+      "reviewedAt": "2026-12-13T20:12:15.256Z",
+      "infohashV2": "32baf33a5a359574e1e43f8e5ce3fb3a00af3ba2860739796f1c4c9568fd6f91",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4623b494a0de63fcb93710c594c71a401f3d07dd",
+      "infohash": "186377703a208855906acd0e32c1bd23b496b585",
+      "infohash_v2": "32baf33a5a359574e1e43f8e5ce3fb3a00af3ba2860739796f1c4c9568fd6f91",
+      "license": "gemma",
+      "reviewed_at": "2026-12-13T20:12:15.256Z",
+      "magnet": "magnet:?xt=urn:btih:186377703a208855906acd0e32c1bd23b496b585&dn=BaldGemma3-140m"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:186377703a208855906acd0e32c1bd23b496b585&dn=BaldGemma3-140m"
+  ],
+  "torrents": []
+}

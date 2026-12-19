@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Ornith-1.5-35B-A3B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:04:46.527096+00:00",
+  "owner": "Xylolabs",
+  "model": "Ornith-1.5-35B-A3B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "830b034c-68e3-4b03-8f80-41b9bda5405d",
+      "revision": "c892c7016ab04a8335d37a2cbaa38bf1ea2e3f50",
+      "magnet": "magnet:?xt=urn:btih:4390e9a006c5560b3c1053750d05ba715be7acf3&xt=urn:btmh:122005119514f1503aa53ee041f09e62803707fbe3e2154fd54581e575fcf6d96a54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-35B-A3B-Tenstorrent-Tensix%2Fc892c7016ab04a8335d37a2cbaa38bf1ea2e3f50%2F",
+      "infohash": "4390e9a006c5560b3c1053750d05ba715be7acf3",
+      "license": "mit",
+      "reviewedAt": "2026-12-11T12:58:55.674Z",
+      "infohashV2": "05119514f1503aa53ee041f09e62803707fbe3e2154fd54581e575fcf6d96a54",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c892c7016ab04a8335d37a2cbaa38bf1ea2e3f50",
+      "infohash": "4390e9a006c5560b3c1053750d05ba715be7acf3",
+      "infohash_v2": "05119514f1503aa53ee041f09e62803707fbe3e2154fd54581e575fcf6d96a54",
+      "license": "mit",
+      "reviewed_at": "2026-12-11T12:58:55.674Z",
+      "magnet": "magnet:?xt=urn:btih:4390e9a006c5560b3c1053750d05ba715be7acf3&xt=urn:btmh:122005119514f1503aa53ee041f09e62803707fbe3e2154fd54581e575fcf6d96a54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-35B-A3B-Tenstorrent-Tensix%2Fc892c7016ab04a8335d37a2cbaa38bf1ea2e3f50%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4390e9a006c5560b3c1053750d05ba715be7acf3&xt=urn:btmh:122005119514f1503aa53ee041f09e62803707fbe3e2154fd54581e575fcf6d96a54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-35B-A3B-Tenstorrent-Tensix%2Fc892c7016ab04a8335d37a2cbaa38bf1ea2e3f50%2F"
+  ],
+  "torrents": []
+}

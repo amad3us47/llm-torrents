@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yingfanbot/gsm-cot-gpt2",
+  "fetched_at": "2026-12-19T07:18:40.007901+00:00",
+  "owner": "yingfanbot",
+  "model": "gsm-cot-gpt2",
+  "swarms": [
+    {
+      "id": "dc80c696-9d4d-4081-a058-28748345e94c",
+      "revision": "e0ef1887404adbf6c531d2cac7804694321f87bd",
+      "magnet": "magnet:?xt=urn:btih:3e2acf5e0fce2a68cd3654cdee7b66819bd2ee63&xt=urn:btmh:1220710e10d660455560ac031bc5b9ab716baa6ba5c205bf1cf14f78efadea66e5c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingfanbot%2Fgsm-cot-gpt2%2Fe0ef1887404adbf6c531d2cac7804694321f87bd%2F",
+      "infohash": "3e2acf5e0fce2a68cd3654cdee7b66819bd2ee63",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T23:16:52.618Z",
+      "infohashV2": "710e10d660455560ac031bc5b9ab716baa6ba5c205bf1cf14f78efadea66e5c8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e0ef1887404adbf6c531d2cac7804694321f87bd",
+      "infohash": "3e2acf5e0fce2a68cd3654cdee7b66819bd2ee63",
+      "infohash_v2": "710e10d660455560ac031bc5b9ab716baa6ba5c205bf1cf14f78efadea66e5c8",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T23:16:52.618Z",
+      "magnet": "magnet:?xt=urn:btih:3e2acf5e0fce2a68cd3654cdee7b66819bd2ee63&xt=urn:btmh:1220710e10d660455560ac031bc5b9ab716baa6ba5c205bf1cf14f78efadea66e5c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingfanbot%2Fgsm-cot-gpt2%2Fe0ef1887404adbf6c531d2cac7804694321f87bd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3e2acf5e0fce2a68cd3654cdee7b66819bd2ee63&xt=urn:btmh:1220710e10d660455560ac031bc5b9ab716baa6ba5c205bf1cf14f78efadea66e5c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingfanbot%2Fgsm-cot-gpt2%2Fe0ef1887404adbf6c531d2cac7804694321f87bd%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/mcp-instruct-v1",
+  "fetched_at": "2026-12-19T06:53:59.545887+00:00",
+  "owner": "yasserrmd",
+  "model": "mcp-instruct-v1",
+  "swarms": [
+    {
+      "id": "1351fda1-6ec0-4452-98dc-cf7c39adacb8",
+      "revision": "80bceee2b93f81085e2950808ed22ba500d54ed4",
+      "magnet": "magnet:?xt=urn:btih:ca36272253557377aa41fc151ef83b8a2bc98839&xt=urn:btmh:122062adf595ef3ed994ab8ddce3efbfefcbecd6b87e622d243e0d148a1d4787e47a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fmcp-instruct-v1%2F80bceee2b93f81085e2950808ed22ba500d54ed4%2F",
+      "infohash": "ca36272253557377aa41fc151ef83b8a2bc98839",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T15:52:34.535Z",
+      "infohashV2": "62adf595ef3ed994ab8ddce3efbfefcbecd6b87e622d243e0d148a1d4787e47a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "80bceee2b93f81085e2950808ed22ba500d54ed4",
+      "infohash": "ca36272253557377aa41fc151ef83b8a2bc98839",
+      "infohash_v2": "62adf595ef3ed994ab8ddce3efbfefcbecd6b87e622d243e0d148a1d4787e47a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T15:52:34.535Z",
+      "magnet": "magnet:?xt=urn:btih:ca36272253557377aa41fc151ef83b8a2bc98839&xt=urn:btmh:122062adf595ef3ed994ab8ddce3efbfefcbecd6b87e622d243e0d148a1d4787e47a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fmcp-instruct-v1%2F80bceee2b93f81085e2950808ed22ba500d54ed4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ca36272253557377aa41fc151ef83b8a2bc98839&xt=urn:btmh:122062adf595ef3ed994ab8ddce3efbfefcbecd6b87e622d243e0d148a1d4787e47a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fmcp-instruct-v1%2F80bceee2b93f81085e2950808ed22ba500d54ed4%2F"
+  ],
+  "torrents": []
+}

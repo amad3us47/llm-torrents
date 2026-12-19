@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymoslem/whisper-small-ar-v2",
+  "fetched_at": "2026-12-19T07:32:12.267213+00:00",
+  "owner": "ymoslem",
+  "model": "whisper-small-ar-v2",
+  "swarms": [
+    {
+      "id": "6758df7b-cc4b-4246-83e3-77db50b7b37d",
+      "revision": "4a186a434d046154a247477dbfe0e344fd9b36a5",
+      "magnet": "magnet:?xt=urn:btih:ed6b0dd9e958f70faf7408b3c1910fe49704d86d&xt=urn:btmh:1220feeaa15378ac2400cbf383c4d743dc368d299ac084250e810473bac03edfe3fb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-small-ar-v2%2F4a186a434d046154a247477dbfe0e344fd9b36a5%2F",
+      "infohash": "ed6b0dd9e958f70faf7408b3c1910fe49704d86d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:07:46.475Z",
+      "infohashV2": "feeaa15378ac2400cbf383c4d743dc368d299ac084250e810473bac03edfe3fb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4a186a434d046154a247477dbfe0e344fd9b36a5",
+      "infohash": "ed6b0dd9e958f70faf7408b3c1910fe49704d86d",
+      "infohash_v2": "feeaa15378ac2400cbf383c4d743dc368d299ac084250e810473bac03edfe3fb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:07:46.475Z",
+      "magnet": "magnet:?xt=urn:btih:ed6b0dd9e958f70faf7408b3c1910fe49704d86d&xt=urn:btmh:1220feeaa15378ac2400cbf383c4d743dc368d299ac084250e810473bac03edfe3fb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-small-ar-v2%2F4a186a434d046154a247477dbfe0e344fd9b36a5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ed6b0dd9e958f70faf7408b3c1910fe49704d86d&xt=urn:btmh:1220feeaa15378ac2400cbf383c4d743dc368d299ac084250e810473bac03edfe3fb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-small-ar-v2%2F4a186a434d046154a247477dbfe0e344fd9b36a5%2F"
+  ],
+  "torrents": []
+}

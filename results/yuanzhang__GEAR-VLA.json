@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuanzhang/GEAR-VLA",
+  "fetched_at": "2026-12-19T08:23:11.547269+00:00",
+  "owner": "yuanzhang",
+  "model": "GEAR-VLA",
+  "swarms": [
+    {
+      "id": "7594e821-6112-47fb-85cb-d7c4557c6a71",
+      "revision": "976982873bc2a9b9de10896e8706929f3fc87f92",
+      "magnet": "magnet:?xt=urn:btih:6561cb50a434e3b527b5c7085f12c4ce84fce969&xt=urn:btmh:122002c7841e0ed2fa50ef589616645c33e5b744de179692267700af81a8f03bdee6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanzhang%2FGEAR-VLA%2F976982873bc2a9b9de10896e8706929f3fc87f92%2F",
+      "infohash": "6561cb50a434e3b527b5c7085f12c4ce84fce969",
+      "license": "mit",
+      "reviewedAt": "2026-12-03T01:05:45.734Z",
+      "infohashV2": "02c7841e0ed2fa50ef589616645c33e5b744de179692267700af81a8f03bdee6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "976982873bc2a9b9de10896e8706929f3fc87f92",
+      "infohash": "6561cb50a434e3b527b5c7085f12c4ce84fce969",
+      "infohash_v2": "02c7841e0ed2fa50ef589616645c33e5b744de179692267700af81a8f03bdee6",
+      "license": "mit",
+      "reviewed_at": "2026-12-03T01:05:45.734Z",
+      "magnet": "magnet:?xt=urn:btih:6561cb50a434e3b527b5c7085f12c4ce84fce969&xt=urn:btmh:122002c7841e0ed2fa50ef589616645c33e5b744de179692267700af81a8f03bdee6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanzhang%2FGEAR-VLA%2F976982873bc2a9b9de10896e8706929f3fc87f92%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6561cb50a434e3b527b5c7085f12c4ce84fce969&xt=urn:btmh:122002c7841e0ed2fa50ef589616645c33e5b744de179692267700af81a8f03bdee6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanzhang%2FGEAR-VLA%2F976982873bc2a9b9de10896e8706929f3fc87f92%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/OmniEVIE-4B-GGUF",
+  "fetched_at": "2026-12-19T06:04:08.979343+00:00",
+  "owner": "Xylolabs",
+  "model": "OmniEVIE-4B-GGUF",
+  "swarms": [
+    {
+      "id": "ffbb95ce-ff09-481a-8b30-f5c26e8da8b7",
+      "revision": "4e82a5d1630a8e3ae2a15c362d817258214d5127",
+      "magnet": "magnet:?xt=urn:btih:50da9da3b6efdfdc5de22e16a909cace0a1a7d13&xt=urn:btmh:1220f7ce7f0ae137fdd797360455182339fa75b561d0b52c20e3fd55f4c938009183&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOmniEVIE-4B-GGUF%2F4e82a5d1630a8e3ae2a15c362d817258214d5127%2F",
+      "infohash": "50da9da3b6efdfdc5de22e16a909cace0a1a7d13",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T11:41:47.429Z",
+      "infohashV2": "f7ce7f0ae137fdd797360455182339fa75b561d0b52c20e3fd55f4c938009183",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4e82a5d1630a8e3ae2a15c362d817258214d5127",
+      "infohash": "50da9da3b6efdfdc5de22e16a909cace0a1a7d13",
+      "infohash_v2": "f7ce7f0ae137fdd797360455182339fa75b561d0b52c20e3fd55f4c938009183",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T11:41:47.429Z",
+      "magnet": "magnet:?xt=urn:btih:50da9da3b6efdfdc5de22e16a909cace0a1a7d13&xt=urn:btmh:1220f7ce7f0ae137fdd797360455182339fa75b561d0b52c20e3fd55f4c938009183&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOmniEVIE-4B-GGUF%2F4e82a5d1630a8e3ae2a15c362d817258214d5127%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:50da9da3b6efdfdc5de22e16a909cace0a1a7d13&xt=urn:btmh:1220f7ce7f0ae137fdd797360455182339fa75b561d0b52c20e3fd55f4c938009183&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOmniEVIE-4B-GGUF%2F4e82a5d1630a8e3ae2a15c362d817258214d5127%2F"
+  ],
+  "torrents": []
+}

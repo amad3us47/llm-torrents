@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/OpenELM-3B-Instruct-GGUF",
+  "fetched_at": "2026-12-19T08:14:30.865305+00:00",
+  "owner": "ysn-rfd",
+  "model": "OpenELM-3B-Instruct-GGUF",
+  "swarms": [
+    {
+      "id": "13753d22-9be5-4a88-bcae-10d8413a9715",
+      "revision": "72f2ef889fd29feea7460b769ab72251f7536120",
+      "magnet": "magnet:?xt=urn:btih:4721ef5847b7f896e8844b2d4b6cad22fe5afec1&xt=urn:btmh:12200bc5050a602b98581fc78e500a542044c73f04b4c7a6a50751dc463bbc5c1130&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FOpenELM-3B-Instruct-GGUF%2F72f2ef889fd29feea7460b769ab72251f7536120%2F",
+      "infohash": "4721ef5847b7f896e8844b2d4b6cad22fe5afec1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T06:38:19.464Z",
+      "infohashV2": "0bc5050a602b98581fc78e500a542044c73f04b4c7a6a50751dc463bbc5c1130",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "72f2ef889fd29feea7460b769ab72251f7536120",
+      "infohash": "4721ef5847b7f896e8844b2d4b6cad22fe5afec1",
+      "infohash_v2": "0bc5050a602b98581fc78e500a542044c73f04b4c7a6a50751dc463bbc5c1130",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T06:38:19.464Z",
+      "magnet": "magnet:?xt=urn:btih:4721ef5847b7f896e8844b2d4b6cad22fe5afec1&xt=urn:btmh:12200bc5050a602b98581fc78e500a542044c73f04b4c7a6a50751dc463bbc5c1130&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FOpenELM-3B-Instruct-GGUF%2F72f2ef889fd29feea7460b769ab72251f7536120%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4721ef5847b7f896e8844b2d4b6cad22fe5afec1&xt=urn:btmh:12200bc5050a602b98581fc78e500a542044c73f04b4c7a6a50751dc463bbc5c1130&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FOpenELM-3B-Instruct-GGUF%2F72f2ef889fd29feea7460b769ab72251f7536120%2F"
+  ],
+  "torrents": []
+}

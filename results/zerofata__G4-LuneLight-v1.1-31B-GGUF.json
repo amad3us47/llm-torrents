@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerofata/G4-LuneLight-v1.1-31B-GGUF",
+  "fetched_at": "2026-12-19T09:22:20.293229+00:00",
+  "owner": "zerofata",
+  "model": "G4-LuneLight-v1.1-31B-GGUF",
+  "swarms": [
+    {
+      "id": "1993d9e8-ba0c-4e98-9baa-091d1b4e1aba",
+      "revision": "4fdd9b034eef32a4e0713eb6981d7b4a0d99abd5",
+      "magnet": "magnet:?xt=urn:btih:9306952d38f80b541192ae60f233333ed14a7fcb&xt=urn:btmh:12202e8ac6d3e20cbee25f1305fc94e33c0b92a4c84224efc59e60b1cd677df9135d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-LuneLight-v1.1-31B-GGUF%2F4fdd9b034eef32a4e0713eb6981d7b4a0d99abd5%2F",
+      "infohash": "9306952d38f80b541192ae60f233333ed14a7fcb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T11:47:06.277Z",
+      "infohashV2": "2e8ac6d3e20cbee25f1305fc94e33c0b92a4c84224efc59e60b1cd677df9135d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4fdd9b034eef32a4e0713eb6981d7b4a0d99abd5",
+      "infohash": "9306952d38f80b541192ae60f233333ed14a7fcb",
+      "infohash_v2": "2e8ac6d3e20cbee25f1305fc94e33c0b92a4c84224efc59e60b1cd677df9135d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T11:47:06.277Z",
+      "magnet": "magnet:?xt=urn:btih:9306952d38f80b541192ae60f233333ed14a7fcb&xt=urn:btmh:12202e8ac6d3e20cbee25f1305fc94e33c0b92a4c84224efc59e60b1cd677df9135d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-LuneLight-v1.1-31B-GGUF%2F4fdd9b034eef32a4e0713eb6981d7b4a0d99abd5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9306952d38f80b541192ae60f233333ed14a7fcb&xt=urn:btmh:12202e8ac6d3e20cbee25f1305fc94e33c0b92a4c84224efc59e60b1cd677df9135d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-LuneLight-v1.1-31B-GGUF%2F4fdd9b034eef32a4e0713eb6981d7b4a0d99abd5%2F"
+  ],
+  "torrents": []
+}

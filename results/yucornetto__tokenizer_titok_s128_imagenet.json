@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yucornetto/tokenizer_titok_s128_imagenet",
+  "fetched_at": "2026-12-19T08:25:16.437979+00:00",
+  "owner": "yucornetto",
+  "model": "tokenizer_titok_s128_imagenet",
+  "swarms": [
+    {
+      "id": "e395d29a-b102-47c3-8348-745bfb2849a1",
+      "revision": "aa8740991cc9e5965e6dea04caad8905193fc24b",
+      "magnet": "magnet:?xt=urn:btih:371a710bf6654e1affd155afa41ba43bf661168a&xt=urn:btmh:122067596a815ccbc5df0bbc515d7c9d52f35edda507ca2df7600ce956a3851c176c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyucornetto%2Ftokenizer_titok_s128_imagenet%2Faa8740991cc9e5965e6dea04caad8905193fc24b%2F",
+      "infohash": "371a710bf6654e1affd155afa41ba43bf661168a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T07:40:53.979Z",
+      "infohashV2": "67596a815ccbc5df0bbc515d7c9d52f35edda507ca2df7600ce956a3851c176c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "aa8740991cc9e5965e6dea04caad8905193fc24b",
+      "infohash": "371a710bf6654e1affd155afa41ba43bf661168a",
+      "infohash_v2": "67596a815ccbc5df0bbc515d7c9d52f35edda507ca2df7600ce956a3851c176c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T07:40:53.979Z",
+      "magnet": "magnet:?xt=urn:btih:371a710bf6654e1affd155afa41ba43bf661168a&xt=urn:btmh:122067596a815ccbc5df0bbc515d7c9d52f35edda507ca2df7600ce956a3851c176c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyucornetto%2Ftokenizer_titok_s128_imagenet%2Faa8740991cc9e5965e6dea04caad8905193fc24b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:371a710bf6654e1affd155afa41ba43bf661168a&xt=urn:btmh:122067596a815ccbc5df0bbc515d7c9d52f35edda507ca2df7600ce956a3851c176c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyucornetto%2Ftokenizer_titok_s128_imagenet%2Faa8740991cc9e5965e6dea04caad8905193fc24b%2F"
+  ],
+  "torrents": []
+}

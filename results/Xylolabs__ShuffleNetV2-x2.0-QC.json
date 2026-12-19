@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/ShuffleNetV2-x2.0-QC",
+  "fetched_at": "2026-12-19T06:15:00.688781+00:00",
+  "owner": "Xylolabs",
+  "model": "ShuffleNetV2-x2.0-QC",
+  "swarms": [
+    {
+      "id": "f0f2d137-b155-49ff-9bfd-bd953655f74c",
+      "revision": "7104b75ac3939920adf32d3b7e6c6f90d2e96a41",
+      "magnet": "magnet:?xt=urn:btih:6615d7eb5a6a2629c2fdefdd41e69d52235f26df&xt=urn:btmh:1220638ecc7f0d23cc7cbd443e8d3d861e4b62c50c0bcc7bb30b7320a2df371a4ee1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FShuffleNetV2-x2.0-QC%2F7104b75ac3939920adf32d3b7e6c6f90d2e96a41%2F",
+      "infohash": "6615d7eb5a6a2629c2fdefdd41e69d52235f26df",
+      "license": "bsd-3-clause",
+      "reviewedAt": "2026-12-17T03:15:23.010Z",
+      "infohashV2": "638ecc7f0d23cc7cbd443e8d3d861e4b62c50c0bcc7bb30b7320a2df371a4ee1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7104b75ac3939920adf32d3b7e6c6f90d2e96a41",
+      "infohash": "6615d7eb5a6a2629c2fdefdd41e69d52235f26df",
+      "infohash_v2": "638ecc7f0d23cc7cbd443e8d3d861e4b62c50c0bcc7bb30b7320a2df371a4ee1",
+      "license": "bsd-3-clause",
+      "reviewed_at": "2026-12-17T03:15:23.010Z",
+      "magnet": "magnet:?xt=urn:btih:6615d7eb5a6a2629c2fdefdd41e69d52235f26df&xt=urn:btmh:1220638ecc7f0d23cc7cbd443e8d3d861e4b62c50c0bcc7bb30b7320a2df371a4ee1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FShuffleNetV2-x2.0-QC%2F7104b75ac3939920adf32d3b7e6c6f90d2e96a41%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6615d7eb5a6a2629c2fdefdd41e69d52235f26df&xt=urn:btmh:1220638ecc7f0d23cc7cbd443e8d3d861e4b62c50c0bcc7bb30b7320a2df371a4ee1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FShuffleNetV2-x2.0-QC%2F7104b75ac3939920adf32d3b7e6c6f90d2e96a41%2F"
+  ],
+  "torrents": []
+}

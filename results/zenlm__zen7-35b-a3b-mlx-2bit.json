@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen7-35b-a3b-mlx-2bit",
+  "fetched_at": "2026-12-19T09:14:55.872732+00:00",
+  "owner": "zenlm",
+  "model": "zen7-35b-a3b-mlx-2bit",
+  "swarms": [
+    {
+      "id": "d4c7aa56-a037-4c67-a8d0-f1a3370418d0",
+      "revision": "56dc25709b413c57d37967ed150b3ccb13b5dc00",
+      "magnet": "magnet:?xt=urn:btih:752d4c0847475b27d180142f27dc0fed4c9fc8f9&xt=urn:btmh:12204f3f115461e2625c65fbfba6b9f15d591fc27f0e169cc42adee285e06c4bb036&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-35b-a3b-mlx-2bit%2F56dc25709b413c57d37967ed150b3ccb13b5dc00%2F",
+      "infohash": "752d4c0847475b27d180142f27dc0fed4c9fc8f9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T07:24:36.390Z",
+      "infohashV2": "4f3f115461e2625c65fbfba6b9f15d591fc27f0e169cc42adee285e06c4bb036",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "56dc25709b413c57d37967ed150b3ccb13b5dc00",
+      "infohash": "752d4c0847475b27d180142f27dc0fed4c9fc8f9",
+      "infohash_v2": "4f3f115461e2625c65fbfba6b9f15d591fc27f0e169cc42adee285e06c4bb036",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T07:24:36.390Z",
+      "magnet": "magnet:?xt=urn:btih:752d4c0847475b27d180142f27dc0fed4c9fc8f9&xt=urn:btmh:12204f3f115461e2625c65fbfba6b9f15d591fc27f0e169cc42adee285e06c4bb036&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-35b-a3b-mlx-2bit%2F56dc25709b413c57d37967ed150b3ccb13b5dc00%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:752d4c0847475b27d180142f27dc0fed4c9fc8f9&xt=urn:btmh:12204f3f115461e2625c65fbfba6b9f15d591fc27f0e169cc42adee285e06c4bb036&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-35b-a3b-mlx-2bit%2F56dc25709b413c57d37967ed150b3ccb13b5dc00%2F"
+  ],
+  "torrents": []
+}

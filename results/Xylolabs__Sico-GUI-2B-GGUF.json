@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Sico-GUI-2B-GGUF",
+  "fetched_at": "2026-12-19T06:15:18.565075+00:00",
+  "owner": "Xylolabs",
+  "model": "Sico-GUI-2B-GGUF",
+  "swarms": [
+    {
+      "id": "464017d5-090b-4e87-a83f-538c7db695cb",
+      "revision": "65643228048a0628bc15d7c5f417f8e7b631c188",
+      "magnet": "magnet:?xt=urn:btih:ba132fbccdfe84597930557c8ff4a174c8ffa393&xt=urn:btmh:122022b9ac6e31c60552637073805d823f684efca465351e9294bbfd67ac2930fcf6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-2B-GGUF%2F65643228048a0628bc15d7c5f417f8e7b631c188%2F",
+      "infohash": "ba132fbccdfe84597930557c8ff4a174c8ffa393",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T09:49:30.176Z",
+      "infohashV2": "22b9ac6e31c60552637073805d823f684efca465351e9294bbfd67ac2930fcf6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "65643228048a0628bc15d7c5f417f8e7b631c188",
+      "infohash": "ba132fbccdfe84597930557c8ff4a174c8ffa393",
+      "infohash_v2": "22b9ac6e31c60552637073805d823f684efca465351e9294bbfd67ac2930fcf6",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T09:49:30.176Z",
+      "magnet": "magnet:?xt=urn:btih:ba132fbccdfe84597930557c8ff4a174c8ffa393&xt=urn:btmh:122022b9ac6e31c60552637073805d823f684efca465351e9294bbfd67ac2930fcf6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-2B-GGUF%2F65643228048a0628bc15d7c5f417f8e7b631c188%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ba132fbccdfe84597930557c8ff4a174c8ffa393&xt=urn:btmh:122022b9ac6e31c60552637073805d823f684efca465351e9294bbfd67ac2930fcf6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-2B-GGUF%2F65643228048a0628bc15d7c5f417f8e7b631c188%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zer0int/CLIP-ViT-L-14-Cross-Attn-Read-NoRead-ModeMUX",
+  "fetched_at": "2026-12-19T09:19:24.676646+00:00",
+  "owner": "zer0int",
+  "model": "CLIP-ViT-L-14-Cross-Attn-Read-NoRead-ModeMUX",
+  "swarms": [
+    {
+      "id": "ffcd6d8c-7286-4782-aaf7-1313d4887834",
+      "revision": "98468a9533af1c850acec99e49a9a997dd5b40ae",
+      "magnet": "magnet:?xt=urn:btih:d4b045cf875d1e4b590ffdc59a967e6f6add70f5&xt=urn:btmh:1220a508cf6cff07769effd7da39af18160ab158f3bece6733285f03808152ce9f47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2FCLIP-ViT-L-14-Cross-Attn-Read-NoRead-ModeMUX%2F98468a9533af1c850acec99e49a9a997dd5b40ae%2F",
+      "infohash": "d4b045cf875d1e4b590ffdc59a967e6f6add70f5",
+      "license": "mit",
+      "reviewedAt": "2026-11-28T23:35:50.078Z",
+      "infohashV2": "a508cf6cff07769effd7da39af18160ab158f3bece6733285f03808152ce9f47",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "98468a9533af1c850acec99e49a9a997dd5b40ae",
+      "infohash": "d4b045cf875d1e4b590ffdc59a967e6f6add70f5",
+      "infohash_v2": "a508cf6cff07769effd7da39af18160ab158f3bece6733285f03808152ce9f47",
+      "license": "mit",
+      "reviewed_at": "2026-11-28T23:35:50.078Z",
+      "magnet": "magnet:?xt=urn:btih:d4b045cf875d1e4b590ffdc59a967e6f6add70f5&xt=urn:btmh:1220a508cf6cff07769effd7da39af18160ab158f3bece6733285f03808152ce9f47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2FCLIP-ViT-L-14-Cross-Attn-Read-NoRead-ModeMUX%2F98468a9533af1c850acec99e49a9a997dd5b40ae%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d4b045cf875d1e4b590ffdc59a967e6f6add70f5&xt=urn:btmh:1220a508cf6cff07769effd7da39af18160ab158f3bece6733285f03808152ce9f47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2FCLIP-ViT-L-14-Cross-Attn-Read-NoRead-ModeMUX%2F98468a9533af1c850acec99e49a9a997dd5b40ae%2F"
+  ],
+  "torrents": []
+}

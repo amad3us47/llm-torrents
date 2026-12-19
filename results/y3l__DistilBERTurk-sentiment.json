@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y3l/DistilBERTurk-sentiment",
+  "fetched_at": "2026-12-19T06:22:10.170429+00:00",
+  "owner": "y3l",
+  "model": "DistilBERTurk-sentiment",
+  "swarms": [
+    {
+      "id": "01689b27-94da-4f60-8869-b5c18d0b53f2",
+      "revision": "330cca8b21f412301cb247c07553dc6a94cc9dc1",
+      "magnet": "magnet:?xt=urn:btih:355026e030f986550e0b6ea7ac463b1b3770b3fb&xt=urn:btmh:122024c1035d337e7fee456e9fe2e778df06b7d7ea72023b7e6748b0c23516e85d49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy3l%2FDistilBERTurk-sentiment%2F330cca8b21f412301cb247c07553dc6a94cc9dc1%2F",
+      "infohash": "355026e030f986550e0b6ea7ac463b1b3770b3fb",
+      "license": "cc-by-sa-4.0",
+      "reviewedAt": "2026-12-11T12:11:23.218Z",
+      "infohashV2": "24c1035d337e7fee456e9fe2e778df06b7d7ea72023b7e6748b0c23516e85d49",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "330cca8b21f412301cb247c07553dc6a94cc9dc1",
+      "infohash": "355026e030f986550e0b6ea7ac463b1b3770b3fb",
+      "infohash_v2": "24c1035d337e7fee456e9fe2e778df06b7d7ea72023b7e6748b0c23516e85d49",
+      "license": "cc-by-sa-4.0",
+      "reviewed_at": "2026-12-11T12:11:23.218Z",
+      "magnet": "magnet:?xt=urn:btih:355026e030f986550e0b6ea7ac463b1b3770b3fb&xt=urn:btmh:122024c1035d337e7fee456e9fe2e778df06b7d7ea72023b7e6748b0c23516e85d49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy3l%2FDistilBERTurk-sentiment%2F330cca8b21f412301cb247c07553dc6a94cc9dc1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:355026e030f986550e0b6ea7ac463b1b3770b3fb&xt=urn:btmh:122024c1035d337e7fee456e9fe2e778df06b7d7ea72023b7e6748b0c23516e85d49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy3l%2FDistilBERTurk-sentiment%2F330cca8b21f412301cb247c07553dc6a94cc9dc1%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoga-0125/whisper-small-dv",
+  "fetched_at": "2026-12-19T07:35:17.098072+00:00",
+  "owner": "yoga-0125",
+  "model": "whisper-small-dv",
+  "swarms": [
+    {
+      "id": "1d486d32-8bbd-466d-a617-bef8f5f698f2",
+      "revision": "c033e243f67787692b99a3cc4f52a15b131b24fb",
+      "magnet": "magnet:?xt=urn:btih:4d630ffa60618b90d3f470338e05473f90296082&xt=urn:btmh:1220ae9beaf284ebdb60840c6d5025a500bc1ae5a2d5f044b253d1de136d2e54cedd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoga-0125%2Fwhisper-small-dv%2Fc033e243f67787692b99a3cc4f52a15b131b24fb%2F",
+      "infohash": "4d630ffa60618b90d3f470338e05473f90296082",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-05T00:06:03.709Z",
+      "infohashV2": "ae9beaf284ebdb60840c6d5025a500bc1ae5a2d5f044b253d1de136d2e54cedd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c033e243f67787692b99a3cc4f52a15b131b24fb",
+      "infohash": "4d630ffa60618b90d3f470338e05473f90296082",
+      "infohash_v2": "ae9beaf284ebdb60840c6d5025a500bc1ae5a2d5f044b253d1de136d2e54cedd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-05T00:06:03.709Z",
+      "magnet": "magnet:?xt=urn:btih:4d630ffa60618b90d3f470338e05473f90296082&xt=urn:btmh:1220ae9beaf284ebdb60840c6d5025a500bc1ae5a2d5f044b253d1de136d2e54cedd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoga-0125%2Fwhisper-small-dv%2Fc033e243f67787692b99a3cc4f52a15b131b24fb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4d630ffa60618b90d3f470338e05473f90296082&xt=urn:btmh:1220ae9beaf284ebdb60840c6d5025a500bc1ae5a2d5f044b253d1de136d2e54cedd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoga-0125%2Fwhisper-small-dv%2Fc033e243f67787692b99a3cc4f52a15b131b24fb%2F"
+  ],
+  "torrents": []
+}

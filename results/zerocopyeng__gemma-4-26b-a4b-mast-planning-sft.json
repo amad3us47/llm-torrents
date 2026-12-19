@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerocopyeng/gemma-4-26b-a4b-mast-planning-sft",
+  "fetched_at": "2026-12-19T09:21:19.345295+00:00",
+  "owner": "zerocopyeng",
+  "model": "gemma-4-26b-a4b-mast-planning-sft",
+  "swarms": [
+    {
+      "id": "64f6da35-c23c-4fdd-b47e-64e39f80d2e1",
+      "revision": "a02371e87b25d6f4dea41d35e234acb494ce9d6e",
+      "magnet": "magnet:?xt=urn:btih:c3b9effa4db743c0a342679eeac66b191b9b4505&xt=urn:btmh:12208462eb5df8c95508f8882453720a2d719f7eb7592fab93e79b428c6a2335280b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerocopyeng%2Fgemma-4-26b-a4b-mast-planning-sft%2Fa02371e87b25d6f4dea41d35e234acb494ce9d6e%2F",
+      "infohash": "c3b9effa4db743c0a342679eeac66b191b9b4505",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T16:10:14.664Z",
+      "infohashV2": "8462eb5df8c95508f8882453720a2d719f7eb7592fab93e79b428c6a2335280b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a02371e87b25d6f4dea41d35e234acb494ce9d6e",
+      "infohash": "c3b9effa4db743c0a342679eeac66b191b9b4505",
+      "infohash_v2": "8462eb5df8c95508f8882453720a2d719f7eb7592fab93e79b428c6a2335280b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T16:10:14.664Z",
+      "magnet": "magnet:?xt=urn:btih:c3b9effa4db743c0a342679eeac66b191b9b4505&xt=urn:btmh:12208462eb5df8c95508f8882453720a2d719f7eb7592fab93e79b428c6a2335280b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerocopyeng%2Fgemma-4-26b-a4b-mast-planning-sft%2Fa02371e87b25d6f4dea41d35e234acb494ce9d6e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c3b9effa4db743c0a342679eeac66b191b9b4505&xt=urn:btmh:12208462eb5df8c95508f8882453720a2d719f7eb7592fab93e79b428c6a2335280b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerocopyeng%2Fgemma-4-26b-a4b-mast-planning-sft%2Fa02371e87b25d6f4dea41d35e234acb494ce9d6e%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yemara/Qwen3-Omni-30B-A3B-Instruct-NVFP4",
+  "fetched_at": "2026-12-19T07:04:19.935722+00:00",
+  "owner": "yemara",
+  "model": "Qwen3-Omni-30B-A3B-Instruct-NVFP4",
+  "swarms": [
+    {
+      "id": "592b31b3-8768-424d-988f-ce89452d55bd",
+      "revision": "d8d5a59afe8f32c6e899c4761a77a795c56b82fc",
+      "magnet": "magnet:?xt=urn:btih:fb89bdac9adf7d9500d54b50eb0ebfdf7c3a67e3&xt=urn:btmh:1220c67a913c8bcec342b392cf7b1569f7739b21a7c893f539a1453a541669cfbecc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyemara%2FQwen3-Omni-30B-A3B-Instruct-NVFP4%2Fd8d5a59afe8f32c6e899c4761a77a795c56b82fc%2F",
+      "infohash": "fb89bdac9adf7d9500d54b50eb0ebfdf7c3a67e3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T02:16:29.251Z",
+      "infohashV2": "c67a913c8bcec342b392cf7b1569f7739b21a7c893f539a1453a541669cfbecc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d8d5a59afe8f32c6e899c4761a77a795c56b82fc",
+      "infohash": "fb89bdac9adf7d9500d54b50eb0ebfdf7c3a67e3",
+      "infohash_v2": "c67a913c8bcec342b392cf7b1569f7739b21a7c893f539a1453a541669cfbecc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T02:16:29.251Z",
+      "magnet": "magnet:?xt=urn:btih:fb89bdac9adf7d9500d54b50eb0ebfdf7c3a67e3&xt=urn:btmh:1220c67a913c8bcec342b392cf7b1569f7739b21a7c893f539a1453a541669cfbecc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyemara%2FQwen3-Omni-30B-A3B-Instruct-NVFP4%2Fd8d5a59afe8f32c6e899c4761a77a795c56b82fc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fb89bdac9adf7d9500d54b50eb0ebfdf7c3a67e3&xt=urn:btmh:1220c67a913c8bcec342b392cf7b1569f7739b21a7c893f539a1453a541669cfbecc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyemara%2FQwen3-Omni-30B-A3B-Instruct-NVFP4%2Fd8d5a59afe8f32c6e899c4761a77a795c56b82fc%2F"
+  ],
+  "torrents": []
+}

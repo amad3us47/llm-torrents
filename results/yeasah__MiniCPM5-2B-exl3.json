@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeasah/MiniCPM5-2B-exl3",
+  "fetched_at": "2026-12-19T07:01:41.932592+00:00",
+  "owner": "yeasah",
+  "model": "MiniCPM5-2B-exl3",
+  "swarms": [
+    {
+      "id": "e3beca60-bfec-4fbc-9923-3d1800b3885f",
+      "revision": "9a525db7e334b7765c6554d5a9142fe6af1e2967",
+      "magnet": "magnet:?xt=urn:btih:2071e4385a0fe4e3a7ab859bd6b778397e72f855&xt=urn:btmh:12203208896ae7372ec1f65b474f6123b43defb1e3ce6b96eb4865519fb93363452c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FMiniCPM5-2B-exl3%2F9a525db7e334b7765c6554d5a9142fe6af1e2967%2F",
+      "infohash": "2071e4385a0fe4e3a7ab859bd6b778397e72f855",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T10:43:14.687Z",
+      "infohashV2": "3208896ae7372ec1f65b474f6123b43defb1e3ce6b96eb4865519fb93363452c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9a525db7e334b7765c6554d5a9142fe6af1e2967",
+      "infohash": "2071e4385a0fe4e3a7ab859bd6b778397e72f855",
+      "infohash_v2": "3208896ae7372ec1f65b474f6123b43defb1e3ce6b96eb4865519fb93363452c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T10:43:14.687Z",
+      "magnet": "magnet:?xt=urn:btih:2071e4385a0fe4e3a7ab859bd6b778397e72f855&xt=urn:btmh:12203208896ae7372ec1f65b474f6123b43defb1e3ce6b96eb4865519fb93363452c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FMiniCPM5-2B-exl3%2F9a525db7e334b7765c6554d5a9142fe6af1e2967%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2071e4385a0fe4e3a7ab859bd6b778397e72f855&xt=urn:btmh:12203208896ae7372ec1f65b474f6123b43defb1e3ce6b96eb4865519fb93363452c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FMiniCPM5-2B-exl3%2F9a525db7e334b7765c6554d5a9142fe6af1e2967%2F"
+  ],
+  "torrents": []
+}

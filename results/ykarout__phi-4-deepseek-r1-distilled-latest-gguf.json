@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/phi-4-deepseek-r1-distilled-latest-gguf",
+  "fetched_at": "2026-12-19T07:27:08.857730+00:00",
+  "owner": "ykarout",
+  "model": "phi-4-deepseek-r1-distilled-latest-gguf",
+  "swarms": [
+    {
+      "id": "75cfb395-ad6f-4c6e-9052-fffd886dfa05",
+      "revision": "ffa4c7473bf11efcb745e9492d5dbad2d60b4cd0",
+      "magnet": "magnet:?xt=urn:btih:f7e2593d4d005767bcebb4d34ae7958cce6629e9&xt=urn:btmh:122044d38f44f9992c0f858307bf87c1dabc166ee87cd303474c90b8c6bf8368aa5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi-4-deepseek-r1-distilled-latest-gguf%2Fffa4c7473bf11efcb745e9492d5dbad2d60b4cd0%2F",
+      "infohash": "f7e2593d4d005767bcebb4d34ae7958cce6629e9",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:19:15.258Z",
+      "infohashV2": "44d38f44f9992c0f858307bf87c1dabc166ee87cd303474c90b8c6bf8368aa5a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ffa4c7473bf11efcb745e9492d5dbad2d60b4cd0",
+      "infohash": "f7e2593d4d005767bcebb4d34ae7958cce6629e9",
+      "infohash_v2": "44d38f44f9992c0f858307bf87c1dabc166ee87cd303474c90b8c6bf8368aa5a",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:19:15.258Z",
+      "magnet": "magnet:?xt=urn:btih:f7e2593d4d005767bcebb4d34ae7958cce6629e9&xt=urn:btmh:122044d38f44f9992c0f858307bf87c1dabc166ee87cd303474c90b8c6bf8368aa5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi-4-deepseek-r1-distilled-latest-gguf%2Fffa4c7473bf11efcb745e9492d5dbad2d60b4cd0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f7e2593d4d005767bcebb4d34ae7958cce6629e9&xt=urn:btmh:122044d38f44f9992c0f858307bf87c1dabc166ee87cd303474c90b8c6bf8368aa5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi-4-deepseek-r1-distilled-latest-gguf%2Fffa4c7473bf11efcb745e9492d5dbad2d60b4cd0%2F"
+  ],
+  "torrents": []
+}

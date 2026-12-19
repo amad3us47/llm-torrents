@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeroByte-ai/Qwen3.5-4B-heretic-antislop-es",
+  "fetched_at": "2026-12-19T09:21:07.694573+00:00",
+  "owner": "ZeroByte-ai",
+  "model": "Qwen3.5-4B-heretic-antislop-es",
+  "swarms": [
+    {
+      "id": "32ed5217-bcd2-472a-8153-f71208329b70",
+      "revision": "34c803d3533ea702268fa0607dd5ee9cb99ee2ec",
+      "magnet": "magnet:?xt=urn:btih:5960cee6dc34def012526c5b67639d67e275aec2&xt=urn:btmh:122041fbf02d470b064cbd87ab2359de5a70c50e0e889c6638c52cef3a43fa264ae7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroByte-ai%2FQwen3.5-4B-heretic-antislop-es%2F34c803d3533ea702268fa0607dd5ee9cb99ee2ec%2F",
+      "infohash": "5960cee6dc34def012526c5b67639d67e275aec2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T01:07:17.658Z",
+      "infohashV2": "41fbf02d470b064cbd87ab2359de5a70c50e0e889c6638c52cef3a43fa264ae7",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "34c803d3533ea702268fa0607dd5ee9cb99ee2ec",
+      "infohash": "5960cee6dc34def012526c5b67639d67e275aec2",
+      "infohash_v2": "41fbf02d470b064cbd87ab2359de5a70c50e0e889c6638c52cef3a43fa264ae7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T01:07:17.658Z",
+      "magnet": "magnet:?xt=urn:btih:5960cee6dc34def012526c5b67639d67e275aec2&xt=urn:btmh:122041fbf02d470b064cbd87ab2359de5a70c50e0e889c6638c52cef3a43fa264ae7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroByte-ai%2FQwen3.5-4B-heretic-antislop-es%2F34c803d3533ea702268fa0607dd5ee9cb99ee2ec%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5960cee6dc34def012526c5b67639d67e275aec2&xt=urn:btmh:122041fbf02d470b064cbd87ab2359de5a70c50e0e889c6638c52cef3a43fa264ae7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroByte-ai%2FQwen3.5-4B-heretic-antislop-es%2F34c803d3533ea702268fa0607dd5ee9cb99ee2ec%2F"
+  ],
+  "torrents": []
+}

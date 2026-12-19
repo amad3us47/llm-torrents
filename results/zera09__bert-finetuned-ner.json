@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zera09/bert-finetuned-ner",
+  "fetched_at": "2026-12-19T09:19:49.219346+00:00",
+  "owner": "zera09",
+  "model": "bert-finetuned-ner",
+  "swarms": [
+    {
+      "id": "75181ef2-a8a0-4ab1-b043-093f686aeddd",
+      "revision": "5e99320bbd6579202057ea80ae92abfcb97e93db",
+      "magnet": "magnet:?xt=urn:btih:de2130ba8dfef9c5994a3d03c9213300404cfdab&xt=urn:btmh:1220ac89d1b78fa247901132afc3e85a765ac362b44876a71592838a63a7c6437002&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzera09%2Fbert-finetuned-ner%2F5e99320bbd6579202057ea80ae92abfcb97e93db%2F",
+      "infohash": "de2130ba8dfef9c5994a3d03c9213300404cfdab",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T07:16:30.961Z",
+      "infohashV2": "ac89d1b78fa247901132afc3e85a765ac362b44876a71592838a63a7c6437002",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5e99320bbd6579202057ea80ae92abfcb97e93db",
+      "infohash": "de2130ba8dfef9c5994a3d03c9213300404cfdab",
+      "infohash_v2": "ac89d1b78fa247901132afc3e85a765ac362b44876a71592838a63a7c6437002",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T07:16:30.961Z",
+      "magnet": "magnet:?xt=urn:btih:de2130ba8dfef9c5994a3d03c9213300404cfdab&xt=urn:btmh:1220ac89d1b78fa247901132afc3e85a765ac362b44876a71592838a63a7c6437002&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzera09%2Fbert-finetuned-ner%2F5e99320bbd6579202057ea80ae92abfcb97e93db%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:de2130ba8dfef9c5994a3d03c9213300404cfdab&xt=urn:btmh:1220ac89d1b78fa247901132afc3e85a765ac362b44876a71592838a63a7c6437002&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzera09%2Fbert-finetuned-ner%2F5e99320bbd6579202057ea80ae92abfcb97e93db%2F"
+  ],
+  "torrents": []
+}

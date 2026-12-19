@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeonjoon-jung/FLUX.2-dev_FP8",
+  "fetched_at": "2026-12-19T07:07:18.972421+00:00",
+  "owner": "yeonjoon-jung",
+  "model": "FLUX.2-dev_FP8",
+  "swarms": [
+    {
+      "id": "95e79391-48b1-4832-9ed6-0f39d1b8661c",
+      "revision": "690230f96173d079a374e39c930032c00b38caa1",
+      "magnet": "magnet:?xt=urn:btih:eb8ce8d18faeb27386ea45207d76ef54783811b4&xt=urn:btmh:1220aad2ba34b730a97f34b47aa19ceefb9e0b7ae6163abab1d8cb9ada217191eab7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeonjoon-jung%2FFLUX.2-dev_FP8%2F690230f96173d079a374e39c930032c00b38caa1%2F",
+      "infohash": "eb8ce8d18faeb27386ea45207d76ef54783811b4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:35:03.272Z",
+      "infohashV2": "aad2ba34b730a97f34b47aa19ceefb9e0b7ae6163abab1d8cb9ada217191eab7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "690230f96173d079a374e39c930032c00b38caa1",
+      "infohash": "eb8ce8d18faeb27386ea45207d76ef54783811b4",
+      "infohash_v2": "aad2ba34b730a97f34b47aa19ceefb9e0b7ae6163abab1d8cb9ada217191eab7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:35:03.272Z",
+      "magnet": "magnet:?xt=urn:btih:eb8ce8d18faeb27386ea45207d76ef54783811b4&xt=urn:btmh:1220aad2ba34b730a97f34b47aa19ceefb9e0b7ae6163abab1d8cb9ada217191eab7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeonjoon-jung%2FFLUX.2-dev_FP8%2F690230f96173d079a374e39c930032c00b38caa1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eb8ce8d18faeb27386ea45207d76ef54783811b4&xt=urn:btmh:1220aad2ba34b730a97f34b47aa19ceefb9e0b7ae6163abab1d8cb9ada217191eab7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeonjoon-jung%2FFLUX.2-dev_FP8%2F690230f96173d079a374e39c930032c00b38caa1%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YawtTechnologies/yawtllm",
+  "fetched_at": "2026-12-19T06:56:37.272790+00:00",
+  "owner": "YawtTechnologies",
+  "model": "yawtllm",
+  "swarms": [
+    {
+      "id": "5f6e032f-8eb5-4f04-abc8-6d3fc9107a27",
+      "revision": "71ba351384478ae6f85e77025a03be22db5e3260",
+      "magnet": "magnet:?xt=urn:btih:bf75a3d6bc9222725a372fc89d7874503a368b8b&xt=urn:btmh:1220498cf63084ad57b99b08c9bee3717213929f3ca45ea152b406a18574e0bb6a1c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYawtTechnologies%2Fyawtllm%2F71ba351384478ae6f85e77025a03be22db5e3260%2F",
+      "infohash": "bf75a3d6bc9222725a372fc89d7874503a368b8b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T20:57:51.858Z",
+      "infohashV2": "498cf63084ad57b99b08c9bee3717213929f3ca45ea152b406a18574e0bb6a1c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "71ba351384478ae6f85e77025a03be22db5e3260",
+      "infohash": "bf75a3d6bc9222725a372fc89d7874503a368b8b",
+      "infohash_v2": "498cf63084ad57b99b08c9bee3717213929f3ca45ea152b406a18574e0bb6a1c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T20:57:51.858Z",
+      "magnet": "magnet:?xt=urn:btih:bf75a3d6bc9222725a372fc89d7874503a368b8b&xt=urn:btmh:1220498cf63084ad57b99b08c9bee3717213929f3ca45ea152b406a18574e0bb6a1c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYawtTechnologies%2Fyawtllm%2F71ba351384478ae6f85e77025a03be22db5e3260%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bf75a3d6bc9222725a372fc89d7874503a368b8b&xt=urn:btmh:1220498cf63084ad57b99b08c9bee3717213929f3ca45ea152b406a18574e0bb6a1c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYawtTechnologies%2Fyawtllm%2F71ba351384478ae6f85e77025a03be22db5e3260%2F"
+  ],
+  "torrents": []
+}

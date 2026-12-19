@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yarin-shaked/ft-qwen3-4b-base-lora",
+  "fetched_at": "2026-12-19T06:49:43.263308+00:00",
+  "owner": "yarin-shaked",
+  "model": "ft-qwen3-4b-base-lora",
+  "swarms": [
+    {
+      "id": "334fa8b1-617b-4f43-b573-9d36c07e90d5",
+      "revision": "dab15449878662e9a91be71ec4e2a47b08a3a739",
+      "magnet": "magnet:?xt=urn:btih:e42228e327f5092fef63b2e14f2e23b9ae49eca6&xt=urn:btmh:122066cdb8caa3e0b3d245dfda70f720b1276951c0d1937227413c7249838ce3fbed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyarin-shaked%2Fft-qwen3-4b-base-lora%2Fdab15449878662e9a91be71ec4e2a47b08a3a739%2F",
+      "infohash": "e42228e327f5092fef63b2e14f2e23b9ae49eca6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:02:17.117Z",
+      "infohashV2": "66cdb8caa3e0b3d245dfda70f720b1276951c0d1937227413c7249838ce3fbed",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dab15449878662e9a91be71ec4e2a47b08a3a739",
+      "infohash": "e42228e327f5092fef63b2e14f2e23b9ae49eca6",
+      "infohash_v2": "66cdb8caa3e0b3d245dfda70f720b1276951c0d1937227413c7249838ce3fbed",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:02:17.117Z",
+      "magnet": "magnet:?xt=urn:btih:e42228e327f5092fef63b2e14f2e23b9ae49eca6&xt=urn:btmh:122066cdb8caa3e0b3d245dfda70f720b1276951c0d1937227413c7249838ce3fbed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyarin-shaked%2Fft-qwen3-4b-base-lora%2Fdab15449878662e9a91be71ec4e2a47b08a3a739%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e42228e327f5092fef63b2e14f2e23b9ae49eca6&xt=urn:btmh:122066cdb8caa3e0b3d245dfda70f720b1276951c0d1937227413c7249838ce3fbed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyarin-shaked%2Fft-qwen3-4b-base-lora%2Fdab15449878662e9a91be71ec4e2a47b08a3a739%2F"
+  ],
+  "torrents": []
+}

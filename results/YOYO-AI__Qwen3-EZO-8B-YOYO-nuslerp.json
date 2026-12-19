@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/Qwen3-EZO-8B-YOYO-nuslerp",
+  "fetched_at": "2026-12-19T08:06:25.954355+00:00",
+  "owner": "YOYO-AI",
+  "model": "Qwen3-EZO-8B-YOYO-nuslerp",
+  "swarms": [
+    {
+      "id": "b5ee8763-7f74-4dcc-8d65-78cd640916b0",
+      "revision": "80b61411d35a791c4877c44b93a0bae438c21c03",
+      "magnet": "magnet:?xt=urn:btih:e4f5b84c91a36e02d35216be215e6521e4bda060&xt=urn:btmh:1220f273541e1d730da0fb16fbbe7c11a37121a05502e4f4eb9ccd5b32fe3f347294&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-EZO-8B-YOYO-nuslerp%2F80b61411d35a791c4877c44b93a0bae438c21c03%2F",
+      "infohash": "e4f5b84c91a36e02d35216be215e6521e4bda060",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T13:46:39.533Z",
+      "infohashV2": "f273541e1d730da0fb16fbbe7c11a37121a05502e4f4eb9ccd5b32fe3f347294",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "80b61411d35a791c4877c44b93a0bae438c21c03",
+      "infohash": "e4f5b84c91a36e02d35216be215e6521e4bda060",
+      "infohash_v2": "f273541e1d730da0fb16fbbe7c11a37121a05502e4f4eb9ccd5b32fe3f347294",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T13:46:39.533Z",
+      "magnet": "magnet:?xt=urn:btih:e4f5b84c91a36e02d35216be215e6521e4bda060&xt=urn:btmh:1220f273541e1d730da0fb16fbbe7c11a37121a05502e4f4eb9ccd5b32fe3f347294&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-EZO-8B-YOYO-nuslerp%2F80b61411d35a791c4877c44b93a0bae438c21c03%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e4f5b84c91a36e02d35216be215e6521e4bda060&xt=urn:btmh:1220f273541e1d730da0fb16fbbe7c11a37121a05502e4f4eb9ccd5b32fe3f347294&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-EZO-8B-YOYO-nuslerp%2F80b61411d35a791c4877c44b93a0bae438c21c03%2F"
+  ],
+  "torrents": []
+}

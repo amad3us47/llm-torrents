@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yaz12611/simcse-bert-base-snli100k-sup",
+  "fetched_at": "2026-12-19T06:57:41.377687+00:00",
+  "owner": "yaz12611",
+  "model": "simcse-bert-base-snli100k-sup",
+  "swarms": [
+    {
+      "id": "0a00338e-15ec-494b-a106-97584fe8aebe",
+      "revision": "60151d242019561e78155c8752a3268b4397604c",
+      "magnet": "magnet:?xt=urn:btih:2a71d4648b7379dd4c653ebfd9d9745e92a12985&xt=urn:btmh:12209d73f03d89923adb32f8801dfa53375f4918334cd732b9a6b48b182579b8f55e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaz12611%2Fsimcse-bert-base-snli100k-sup%2F60151d242019561e78155c8752a3268b4397604c%2F",
+      "infohash": "2a71d4648b7379dd4c653ebfd9d9745e92a12985",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T20:45:21.642Z",
+      "infohashV2": "9d73f03d89923adb32f8801dfa53375f4918334cd732b9a6b48b182579b8f55e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "60151d242019561e78155c8752a3268b4397604c",
+      "infohash": "2a71d4648b7379dd4c653ebfd9d9745e92a12985",
+      "infohash_v2": "9d73f03d89923adb32f8801dfa53375f4918334cd732b9a6b48b182579b8f55e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T20:45:21.642Z",
+      "magnet": "magnet:?xt=urn:btih:2a71d4648b7379dd4c653ebfd9d9745e92a12985&xt=urn:btmh:12209d73f03d89923adb32f8801dfa53375f4918334cd732b9a6b48b182579b8f55e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaz12611%2Fsimcse-bert-base-snli100k-sup%2F60151d242019561e78155c8752a3268b4397604c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2a71d4648b7379dd4c653ebfd9d9745e92a12985&xt=urn:btmh:12209d73f03d89923adb32f8801dfa53375f4918334cd732b9a6b48b182579b8f55e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaz12611%2Fsimcse-bert-base-snli100k-sup%2F60151d242019561e78155c8752a3268b4397604c%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/Qwen3-30B-A3B-YOYO-AutoThink",
+  "fetched_at": "2026-12-19T08:05:44.030773+00:00",
+  "owner": "YOYO-AI",
+  "model": "Qwen3-30B-A3B-YOYO-AutoThink",
+  "swarms": [
+    {
+      "id": "f8a249fc-3551-4a8e-81fa-66d936d86275",
+      "revision": "7c51f8ccd4fc1e9c3706afcedfed1af451de34ba",
+      "magnet": "magnet:?xt=urn:btih:bd002265db14183131dac02a9ea9979cf0669d88&xt=urn:btmh:122035fcd2f5195c5109e068eb18be85cd34eeb716fe22507383026933c236a4d644&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-30B-A3B-YOYO-AutoThink%2F7c51f8ccd4fc1e9c3706afcedfed1af451de34ba%2F",
+      "infohash": "bd002265db14183131dac02a9ea9979cf0669d88",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T17:49:41.260Z",
+      "infohashV2": "35fcd2f5195c5109e068eb18be85cd34eeb716fe22507383026933c236a4d644",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7c51f8ccd4fc1e9c3706afcedfed1af451de34ba",
+      "infohash": "bd002265db14183131dac02a9ea9979cf0669d88",
+      "infohash_v2": "35fcd2f5195c5109e068eb18be85cd34eeb716fe22507383026933c236a4d644",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T17:49:41.260Z",
+      "magnet": "magnet:?xt=urn:btih:bd002265db14183131dac02a9ea9979cf0669d88&xt=urn:btmh:122035fcd2f5195c5109e068eb18be85cd34eeb716fe22507383026933c236a4d644&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-30B-A3B-YOYO-AutoThink%2F7c51f8ccd4fc1e9c3706afcedfed1af451de34ba%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bd002265db14183131dac02a9ea9979cf0669d88&xt=urn:btmh:122035fcd2f5195c5109e068eb18be85cd34eeb716fe22507383026933c236a4d644&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-30B-A3B-YOYO-AutoThink%2F7c51f8ccd4fc1e9c3706afcedfed1af451de34ba%2F"
+  ],
+  "torrents": []
+}

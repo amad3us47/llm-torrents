@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ydmeira/segformer-b0-finetuned-pokemon",
+  "fetched_at": "2026-12-19T07:00:54.427795+00:00",
+  "owner": "ydmeira",
+  "model": "segformer-b0-finetuned-pokemon",
+  "swarms": [
+    {
+      "id": "458f85ef-33d9-43c2-a95d-ce7464b4b2c1",
+      "revision": "15cf68f18e7a2213986e369c0e535faf3599b31d",
+      "magnet": "magnet:?xt=urn:btih:9d23f9e502f497942a68952b7b4e12dfdbee6f9d&xt=urn:btmh:122007140892daf34a143430ab937c7978cff9a154ee7153a915903806867e052147&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydmeira%2Fsegformer-b0-finetuned-pokemon%2F15cf68f18e7a2213986e369c0e535faf3599b31d%2F",
+      "infohash": "9d23f9e502f497942a68952b7b4e12dfdbee6f9d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T01:15:28.083Z",
+      "infohashV2": "07140892daf34a143430ab937c7978cff9a154ee7153a915903806867e052147",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "15cf68f18e7a2213986e369c0e535faf3599b31d",
+      "infohash": "9d23f9e502f497942a68952b7b4e12dfdbee6f9d",
+      "infohash_v2": "07140892daf34a143430ab937c7978cff9a154ee7153a915903806867e052147",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T01:15:28.083Z",
+      "magnet": "magnet:?xt=urn:btih:9d23f9e502f497942a68952b7b4e12dfdbee6f9d&xt=urn:btmh:122007140892daf34a143430ab937c7978cff9a154ee7153a915903806867e052147&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydmeira%2Fsegformer-b0-finetuned-pokemon%2F15cf68f18e7a2213986e369c0e535faf3599b31d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9d23f9e502f497942a68952b7b4e12dfdbee6f9d&xt=urn:btmh:122007140892daf34a143430ab937c7978cff9a154ee7153a915903806867e052147&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydmeira%2Fsegformer-b0-finetuned-pokemon%2F15cf68f18e7a2213986e369c0e535faf3599b31d%2F"
+  ],
+  "torrents": []
+}

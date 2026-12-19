@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zackyalgiffari/nexus-decision-4b",
+  "fetched_at": "2026-12-19T08:51:05.667226+00:00",
+  "owner": "zackyalgiffari",
+  "model": "nexus-decision-4b",
+  "swarms": [
+    {
+      "id": "83900d29-d19b-4c4e-a427-604db0fe68a4",
+      "revision": "a82d53bb716548736ae13b0bbdce0ec168299e83",
+      "magnet": "magnet:?xt=urn:btih:e34aebc1a050666f926d007c8bad254cb1c17e5e&xt=urn:btmh:1220772d63723261e71dbdb02a5525547d7b13b53ca9c0c7bb1eee1490171099598d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzackyalgiffari%2Fnexus-decision-4b%2Fa82d53bb716548736ae13b0bbdce0ec168299e83%2F",
+      "infohash": "e34aebc1a050666f926d007c8bad254cb1c17e5e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T08:58:18.322Z",
+      "infohashV2": "772d63723261e71dbdb02a5525547d7b13b53ca9c0c7bb1eee1490171099598d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a82d53bb716548736ae13b0bbdce0ec168299e83",
+      "infohash": "e34aebc1a050666f926d007c8bad254cb1c17e5e",
+      "infohash_v2": "772d63723261e71dbdb02a5525547d7b13b53ca9c0c7bb1eee1490171099598d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T08:58:18.322Z",
+      "magnet": "magnet:?xt=urn:btih:e34aebc1a050666f926d007c8bad254cb1c17e5e&xt=urn:btmh:1220772d63723261e71dbdb02a5525547d7b13b53ca9c0c7bb1eee1490171099598d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzackyalgiffari%2Fnexus-decision-4b%2Fa82d53bb716548736ae13b0bbdce0ec168299e83%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e34aebc1a050666f926d007c8bad254cb1c17e5e&xt=urn:btmh:1220772d63723261e71dbdb02a5525547d7b13b53ca9c0c7bb1eee1490171099598d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzackyalgiffari%2Fnexus-decision-4b%2Fa82d53bb716548736ae13b0bbdce0ec168299e83%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/multilingual-e5-base-ONNX",
+  "fetched_at": "2026-12-19T07:54:16.025217+00:00",
+  "owner": "Younicorn",
+  "model": "multilingual-e5-base-ONNX",
+  "swarms": [
+    {
+      "id": "738f8f21-580d-40ca-b5b5-04a7fb997127",
+      "revision": "dc7e62a9a3cc25b826a1b06426f40dd539426781",
+      "magnet": "magnet:?xt=urn:btih:4e7cd5c4c55f4205de4947f708b7c4ea57bc0cbf&xt=urn:btmh:1220dda20084559739b48d3ba3a3ddfebaf93a7a36c00e95894a07d40feec2fd5e3f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmultilingual-e5-base-ONNX%2Fdc7e62a9a3cc25b826a1b06426f40dd539426781%2F",
+      "infohash": "4e7cd5c4c55f4205de4947f708b7c4ea57bc0cbf",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T03:43:04.489Z",
+      "infohashV2": "dda20084559739b48d3ba3a3ddfebaf93a7a36c00e95894a07d40feec2fd5e3f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dc7e62a9a3cc25b826a1b06426f40dd539426781",
+      "infohash": "4e7cd5c4c55f4205de4947f708b7c4ea57bc0cbf",
+      "infohash_v2": "dda20084559739b48d3ba3a3ddfebaf93a7a36c00e95894a07d40feec2fd5e3f",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T03:43:04.489Z",
+      "magnet": "magnet:?xt=urn:btih:4e7cd5c4c55f4205de4947f708b7c4ea57bc0cbf&xt=urn:btmh:1220dda20084559739b48d3ba3a3ddfebaf93a7a36c00e95894a07d40feec2fd5e3f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmultilingual-e5-base-ONNX%2Fdc7e62a9a3cc25b826a1b06426f40dd539426781%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4e7cd5c4c55f4205de4947f708b7c4ea57bc0cbf&xt=urn:btmh:1220dda20084559739b48d3ba3a3ddfebaf93a7a36c00e95894a07d40feec2fd5e3f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmultilingual-e5-base-ONNX%2Fdc7e62a9a3cc25b826a1b06426f40dd539426781%2F"
+  ],
+  "torrents": []
+}

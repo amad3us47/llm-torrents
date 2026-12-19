@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanchikDev/NanoMind1-10M",
+  "fetched_at": "2026-12-19T06:42:14.713723+00:00",
+  "owner": "YanchikDev",
+  "model": "NanoMind1-10M",
+  "swarms": [
+    {
+      "id": "9134bfba-905f-4a46-8e43-642b509c6ab5",
+      "revision": "b487bbc799e0e9b0e86a90940f009a3414ea9147",
+      "magnet": "magnet:?xt=urn:btih:8f69c4c9fd3aff84ce2811837dc38703d998e656&xt=urn:btmh:1220c10232f421c7c3f2b22664fedcfb9d9f759d696f3d3a0017c755296d84744fca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanchikDev%2FNanoMind1-10M%2Fb487bbc799e0e9b0e86a90940f009a3414ea9147%2F",
+      "infohash": "8f69c4c9fd3aff84ce2811837dc38703d998e656",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T05:01:13.553Z",
+      "infohashV2": "c10232f421c7c3f2b22664fedcfb9d9f759d696f3d3a0017c755296d84744fca",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b487bbc799e0e9b0e86a90940f009a3414ea9147",
+      "infohash": "8f69c4c9fd3aff84ce2811837dc38703d998e656",
+      "infohash_v2": "c10232f421c7c3f2b22664fedcfb9d9f759d696f3d3a0017c755296d84744fca",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T05:01:13.553Z",
+      "magnet": "magnet:?xt=urn:btih:8f69c4c9fd3aff84ce2811837dc38703d998e656&xt=urn:btmh:1220c10232f421c7c3f2b22664fedcfb9d9f759d696f3d3a0017c755296d84744fca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanchikDev%2FNanoMind1-10M%2Fb487bbc799e0e9b0e86a90940f009a3414ea9147%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8f69c4c9fd3aff84ce2811837dc38703d998e656&xt=urn:btmh:1220c10232f421c7c3f2b22664fedcfb9d9f759d696f3d3a0017c755296d84744fca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanchikDev%2FNanoMind1-10M%2Fb487bbc799e0e9b0e86a90940f009a3414ea9147%2F"
+  ],
+  "torrents": []
+}

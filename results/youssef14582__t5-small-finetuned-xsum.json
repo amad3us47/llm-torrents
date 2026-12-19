@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youssef14582/t5-small-finetuned-xsum",
+  "fetched_at": "2026-12-19T07:59:37.476745+00:00",
+  "owner": "youssef14582",
+  "model": "t5-small-finetuned-xsum",
+  "swarms": [
+    {
+      "id": "4298ce28-0f23-482c-9ede-5d01452d9a6f",
+      "revision": "14f24cacbac0418b74f8334e0ad4acde2f04876f",
+      "magnet": "magnet:?xt=urn:btih:956ae3f6270be5839d3a1bea2b181aed6505b12e&xt=urn:btmh:1220600fc44af1f421f6274e4d88180db310ad7587a52fc0d5c284578c45da1aa86e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussef14582%2Ft5-small-finetuned-xsum%2F14f24cacbac0418b74f8334e0ad4acde2f04876f%2F",
+      "infohash": "956ae3f6270be5839d3a1bea2b181aed6505b12e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T09:01:21.918Z",
+      "infohashV2": "600fc44af1f421f6274e4d88180db310ad7587a52fc0d5c284578c45da1aa86e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "14f24cacbac0418b74f8334e0ad4acde2f04876f",
+      "infohash": "956ae3f6270be5839d3a1bea2b181aed6505b12e",
+      "infohash_v2": "600fc44af1f421f6274e4d88180db310ad7587a52fc0d5c284578c45da1aa86e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T09:01:21.918Z",
+      "magnet": "magnet:?xt=urn:btih:956ae3f6270be5839d3a1bea2b181aed6505b12e&xt=urn:btmh:1220600fc44af1f421f6274e4d88180db310ad7587a52fc0d5c284578c45da1aa86e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussef14582%2Ft5-small-finetuned-xsum%2F14f24cacbac0418b74f8334e0ad4acde2f04876f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:956ae3f6270be5839d3a1bea2b181aed6505b12e&xt=urn:btmh:1220600fc44af1f421f6274e4d88180db310ad7587a52fc0d5c284578c45da1aa86e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussef14582%2Ft5-small-finetuned-xsum%2F14f24cacbac0418b74f8334e0ad4acde2f04876f%2F"
+  ],
+  "torrents": []
+}

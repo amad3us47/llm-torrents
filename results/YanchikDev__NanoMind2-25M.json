@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanchikDev/NanoMind2-25M",
+  "fetched_at": "2026-12-19T06:42:18.200228+00:00",
+  "owner": "YanchikDev",
+  "model": "NanoMind2-25M",
+  "swarms": [
+    {
+      "id": "0e0f3dda-7e39-4333-8fca-0777623ed32d",
+      "revision": "2633437d78d489334a0bf8c9e33cedbc675eb098",
+      "magnet": "magnet:?xt=urn:btih:b6f3487e2342260d880bf9a30c6d9fb5a98ece24&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanchikDev%2FNanoMind2-25M%2F2633437d78d489334a0bf8c9e33cedbc675eb098%2F",
+      "infohash": "b6f3487e2342260d880bf9a30c6d9fb5a98ece24",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-17T17:15:15.238Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2633437d78d489334a0bf8c9e33cedbc675eb098",
+      "infohash": "b6f3487e2342260d880bf9a30c6d9fb5a98ece24",
+      "infohash_v2": null,
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-17T17:15:15.238Z",
+      "magnet": "magnet:?xt=urn:btih:b6f3487e2342260d880bf9a30c6d9fb5a98ece24&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanchikDev%2FNanoMind2-25M%2F2633437d78d489334a0bf8c9e33cedbc675eb098%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b6f3487e2342260d880bf9a30c6d9fb5a98ece24&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanchikDev%2FNanoMind2-25M%2F2633437d78d489334a0bf8c9e33cedbc675eb098%2F"
+  ],
+  "torrents": []
+}

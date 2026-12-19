@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrrhall/Emu3-Gen-Multimodal",
+  "fetched_at": "2026-12-19T08:09:22.837203+00:00",
+  "owner": "yrrhall",
+  "model": "Emu3-Gen-Multimodal",
+  "swarms": [
+    {
+      "id": "f976f985-d44c-4a1a-ab56-fd9d682e2792",
+      "revision": "2d464297e9e51c6793ea53c069d920f11e720f08",
+      "magnet": "magnet:?xt=urn:btih:ec6e02384046e3afa1714d85d421e1cef31acf9b&xt=urn:btmh:122004d2b79d4419137a3eb50bde93c0d2658273c4e4940ddd9ef3b25e40704bd3d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2FEmu3-Gen-Multimodal%2F2d464297e9e51c6793ea53c069d920f11e720f08%2F",
+      "infohash": "ec6e02384046e3afa1714d85d421e1cef31acf9b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:33:45.718Z",
+      "infohashV2": "04d2b79d4419137a3eb50bde93c0d2658273c4e4940ddd9ef3b25e40704bd3d7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2d464297e9e51c6793ea53c069d920f11e720f08",
+      "infohash": "ec6e02384046e3afa1714d85d421e1cef31acf9b",
+      "infohash_v2": "04d2b79d4419137a3eb50bde93c0d2658273c4e4940ddd9ef3b25e40704bd3d7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:33:45.718Z",
+      "magnet": "magnet:?xt=urn:btih:ec6e02384046e3afa1714d85d421e1cef31acf9b&xt=urn:btmh:122004d2b79d4419137a3eb50bde93c0d2658273c4e4940ddd9ef3b25e40704bd3d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2FEmu3-Gen-Multimodal%2F2d464297e9e51c6793ea53c069d920f11e720f08%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ec6e02384046e3afa1714d85d421e1cef31acf9b&xt=urn:btmh:122004d2b79d4419137a3eb50bde93c0d2658273c4e4940ddd9ef3b25e40704bd3d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2FEmu3-Gen-Multimodal%2F2d464297e9e51c6793ea53c069d920f11e720f08%2F"
+  ],
+  "torrents": []
+}

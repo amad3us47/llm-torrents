@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zen-E/deepspeed-chat-step2-model-opt350m",
+  "fetched_at": "2026-12-19T09:12:54.415139+00:00",
+  "owner": "zen-E",
+  "model": "deepspeed-chat-step2-model-opt350m",
+  "swarms": [
+    {
+      "id": "b490d5c5-522d-48db-bb41-418081b982e5",
+      "revision": "04bffb9d1be0fa4d9114a3c8d46fb89c03b1335b",
+      "magnet": "magnet:?xt=urn:btih:aaf7c5ca6b63880dc3435bdb56fdb203f3c403f4&xt=urn:btmh:122067126eb682fb56eb7c80b15acb3d8eafb97316554f535f817543bff86d1f7109&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2Fdeepspeed-chat-step2-model-opt350m%2F04bffb9d1be0fa4d9114a3c8d46fb89c03b1335b%2F",
+      "infohash": "aaf7c5ca6b63880dc3435bdb56fdb203f3c403f4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T05:58:56.817Z",
+      "infohashV2": "67126eb682fb56eb7c80b15acb3d8eafb97316554f535f817543bff86d1f7109",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "04bffb9d1be0fa4d9114a3c8d46fb89c03b1335b",
+      "infohash": "aaf7c5ca6b63880dc3435bdb56fdb203f3c403f4",
+      "infohash_v2": "67126eb682fb56eb7c80b15acb3d8eafb97316554f535f817543bff86d1f7109",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T05:58:56.817Z",
+      "magnet": "magnet:?xt=urn:btih:aaf7c5ca6b63880dc3435bdb56fdb203f3c403f4&xt=urn:btmh:122067126eb682fb56eb7c80b15acb3d8eafb97316554f535f817543bff86d1f7109&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2Fdeepspeed-chat-step2-model-opt350m%2F04bffb9d1be0fa4d9114a3c8d46fb89c03b1335b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aaf7c5ca6b63880dc3435bdb56fdb203f3c403f4&xt=urn:btmh:122067126eb682fb56eb7c80b15acb3d8eafb97316554f535f817543bff86d1f7109&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2Fdeepspeed-chat-step2-model-opt350m%2F04bffb9d1be0fa4d9114a3c8d46fb89c03b1335b%2F"
+  ],
+  "torrents": []
+}

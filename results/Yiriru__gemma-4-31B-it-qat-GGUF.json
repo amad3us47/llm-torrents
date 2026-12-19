@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yiriru/gemma-4-31B-it-qat-GGUF",
+  "fetched_at": "2026-12-19T07:21:59.373440+00:00",
+  "owner": "Yiriru",
+  "model": "gemma-4-31B-it-qat-GGUF",
+  "swarms": [
+    {
+      "id": "3278d110-cdc1-4ab8-9225-e87c71befbf5",
+      "revision": "422ca208d7eb92f3e6b4ebd14c1c77afef9bfa54",
+      "magnet": "magnet:?xt=urn:btih:b0a5858895fdcf0b7c1a9b2745fb8bc9e08ebd5d&xt=urn:btmh:122071a44914af39e6b00877105a13d87ebc45a336e271811fa0650fd504f4d98e87&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiriru%2Fgemma-4-31B-it-qat-GGUF%2F422ca208d7eb92f3e6b4ebd14c1c77afef9bfa54%2F",
+      "infohash": "b0a5858895fdcf0b7c1a9b2745fb8bc9e08ebd5d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T22:20:02.134Z",
+      "infohashV2": "71a44914af39e6b00877105a13d87ebc45a336e271811fa0650fd504f4d98e87",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "422ca208d7eb92f3e6b4ebd14c1c77afef9bfa54",
+      "infohash": "b0a5858895fdcf0b7c1a9b2745fb8bc9e08ebd5d",
+      "infohash_v2": "71a44914af39e6b00877105a13d87ebc45a336e271811fa0650fd504f4d98e87",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T22:20:02.134Z",
+      "magnet": "magnet:?xt=urn:btih:b0a5858895fdcf0b7c1a9b2745fb8bc9e08ebd5d&xt=urn:btmh:122071a44914af39e6b00877105a13d87ebc45a336e271811fa0650fd504f4d98e87&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiriru%2Fgemma-4-31B-it-qat-GGUF%2F422ca208d7eb92f3e6b4ebd14c1c77afef9bfa54%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b0a5858895fdcf0b7c1a9b2745fb8bc9e08ebd5d&xt=urn:btmh:122071a44914af39e6b00877105a13d87ebc45a336e271811fa0650fd504f4d98e87&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiriru%2Fgemma-4-31B-it-qat-GGUF%2F422ca208d7eb92f3e6b4ebd14c1c77afef9bfa54%2F"
+  ],
+  "torrents": []
+}

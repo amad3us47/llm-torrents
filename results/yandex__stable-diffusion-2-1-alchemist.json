@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yandex/stable-diffusion-2-1-alchemist",
+  "fetched_at": "2026-12-19T06:42:27.132600+00:00",
+  "owner": "yandex",
+  "model": "stable-diffusion-2-1-alchemist",
+  "swarms": [
+    {
+      "id": "78c3d475-f70e-499e-b919-0dd12e09ef2a",
+      "revision": "6bd5aa8094116d1db2c821c893f6cf2da3134e2c",
+      "magnet": "magnet:?xt=urn:btih:26bd1a089cef5a8fe752f2832a08414fda1bea65&xt=urn:btmh:1220588c47eaa05f569059d2e07a4450c4f07a518a907769c163922c064c729a76d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyandex%2Fstable-diffusion-2-1-alchemist%2F6bd5aa8094116d1db2c821c893f6cf2da3134e2c%2F",
+      "infohash": "26bd1a089cef5a8fe752f2832a08414fda1bea65",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:50:41.013Z",
+      "infohashV2": "588c47eaa05f569059d2e07a4450c4f07a518a907769c163922c064c729a76d7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6bd5aa8094116d1db2c821c893f6cf2da3134e2c",
+      "infohash": "26bd1a089cef5a8fe752f2832a08414fda1bea65",
+      "infohash_v2": "588c47eaa05f569059d2e07a4450c4f07a518a907769c163922c064c729a76d7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:50:41.013Z",
+      "magnet": "magnet:?xt=urn:btih:26bd1a089cef5a8fe752f2832a08414fda1bea65&xt=urn:btmh:1220588c47eaa05f569059d2e07a4450c4f07a518a907769c163922c064c729a76d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyandex%2Fstable-diffusion-2-1-alchemist%2F6bd5aa8094116d1db2c821c893f6cf2da3134e2c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:26bd1a089cef5a8fe752f2832a08414fda1bea65&xt=urn:btmh:1220588c47eaa05f569059d2e07a4450c4f07a518a907769c163922c064c729a76d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyandex%2Fstable-diffusion-2-1-alchemist%2F6bd5aa8094116d1db2c821c893f6cf2da3134e2c%2F"
+  ],
+  "torrents": []
+}

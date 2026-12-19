@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerofata/G4-MeroMero-v2-31B",
+  "fetched_at": "2026-12-19T09:22:29.550871+00:00",
+  "owner": "zerofata",
+  "model": "G4-MeroMero-v2-31B",
+  "swarms": [
+    {
+      "id": "f1fca637-a633-4096-964a-275fc673ebb0",
+      "revision": "a72eca198afc5dc4d2ecbcef9848324c9732788c",
+      "magnet": "magnet:?xt=urn:btih:b03b57ab7d523511a565a6ad24c106d509f1bd84&xt=urn:btmh:12205ccec47610fd3297c7243c6a1d54ca46565d16ae0b2f2783e65a6beb1eed3e2d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-v2-31B%2Fa72eca198afc5dc4d2ecbcef9848324c9732788c%2F",
+      "infohash": "b03b57ab7d523511a565a6ad24c106d509f1bd84",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-17T22:38:56.261Z",
+      "infohashV2": "5ccec47610fd3297c7243c6a1d54ca46565d16ae0b2f2783e65a6beb1eed3e2d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a72eca198afc5dc4d2ecbcef9848324c9732788c",
+      "infohash": "b03b57ab7d523511a565a6ad24c106d509f1bd84",
+      "infohash_v2": "5ccec47610fd3297c7243c6a1d54ca46565d16ae0b2f2783e65a6beb1eed3e2d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-17T22:38:56.261Z",
+      "magnet": "magnet:?xt=urn:btih:b03b57ab7d523511a565a6ad24c106d509f1bd84&xt=urn:btmh:12205ccec47610fd3297c7243c6a1d54ca46565d16ae0b2f2783e65a6beb1eed3e2d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-v2-31B%2Fa72eca198afc5dc4d2ecbcef9848324c9732788c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b03b57ab7d523511a565a6ad24c106d509f1bd84&xt=urn:btmh:12205ccec47610fd3297c7243c6a1d54ca46565d16ae0b2f2783e65a6beb1eed3e2d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-v2-31B%2Fa72eca198afc5dc4d2ecbcef9848324c9732788c%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuki20/llama3_8b_instruct_aci_3e",
+  "fetched_at": "2026-12-19T08:31:14.472163+00:00",
+  "owner": "Yuki20",
+  "model": "llama3_8b_instruct_aci_3e",
+  "swarms": [
+    {
+      "id": "d4c42c21-1f66-4c81-a543-ae8e16bfcbcc",
+      "revision": "257f9f5474300e86777bb08d687d6dbd1bdb68c2",
+      "magnet": "magnet:?xt=urn:btih:59c5cb40a008a76cdc8172526a73875a68534363&xt=urn:btmh:122060e4493f2a36314d8cc4d5bf7d474dfe213c79e65003c2e261d590b5e87e60cd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_instruct_aci_3e%2F257f9f5474300e86777bb08d687d6dbd1bdb68c2%2F",
+      "infohash": "59c5cb40a008a76cdc8172526a73875a68534363",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:48:24.879Z",
+      "infohashV2": "60e4493f2a36314d8cc4d5bf7d474dfe213c79e65003c2e261d590b5e87e60cd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "257f9f5474300e86777bb08d687d6dbd1bdb68c2",
+      "infohash": "59c5cb40a008a76cdc8172526a73875a68534363",
+      "infohash_v2": "60e4493f2a36314d8cc4d5bf7d474dfe213c79e65003c2e261d590b5e87e60cd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:48:24.879Z",
+      "magnet": "magnet:?xt=urn:btih:59c5cb40a008a76cdc8172526a73875a68534363&xt=urn:btmh:122060e4493f2a36314d8cc4d5bf7d474dfe213c79e65003c2e261d590b5e87e60cd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_instruct_aci_3e%2F257f9f5474300e86777bb08d687d6dbd1bdb68c2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:59c5cb40a008a76cdc8172526a73875a68534363&xt=urn:btmh:122060e4493f2a36314d8cc4d5bf7d474dfe213c79e65003c2e261d590b5e87e60cd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_instruct_aci_3e%2F257f9f5474300e86777bb08d687d6dbd1bdb68c2%2F"
+  ],
+  "torrents": []
+}

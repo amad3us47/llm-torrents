@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/Qwen2.5-7B-Instruct-1M-gguf",
+  "fetched_at": "2026-12-19T06:54:13.132260+00:00",
+  "owner": "yasserrmd",
+  "model": "Qwen2.5-7B-Instruct-1M-gguf",
+  "swarms": [
+    {
+      "id": "7bcd627c-1527-429a-b7e4-fca87b4292ef",
+      "revision": "dae099a54e158de9cfe477f2c1ac9b92502904e2",
+      "magnet": "magnet:?xt=urn:btih:6fb1bdcecfe132e03908dcd373d9cb4bb6ee5aad&xt=urn:btmh:1220272b318ffece0b2201a76044f9a674ad3ba5b211b1798c2d5275198465b56586&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FQwen2.5-7B-Instruct-1M-gguf%2Fdae099a54e158de9cfe477f2c1ac9b92502904e2%2F",
+      "infohash": "6fb1bdcecfe132e03908dcd373d9cb4bb6ee5aad",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:19:08.954Z",
+      "infohashV2": "272b318ffece0b2201a76044f9a674ad3ba5b211b1798c2d5275198465b56586",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dae099a54e158de9cfe477f2c1ac9b92502904e2",
+      "infohash": "6fb1bdcecfe132e03908dcd373d9cb4bb6ee5aad",
+      "infohash_v2": "272b318ffece0b2201a76044f9a674ad3ba5b211b1798c2d5275198465b56586",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:19:08.954Z",
+      "magnet": "magnet:?xt=urn:btih:6fb1bdcecfe132e03908dcd373d9cb4bb6ee5aad&xt=urn:btmh:1220272b318ffece0b2201a76044f9a674ad3ba5b211b1798c2d5275198465b56586&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FQwen2.5-7B-Instruct-1M-gguf%2Fdae099a54e158de9cfe477f2c1ac9b92502904e2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6fb1bdcecfe132e03908dcd373d9cb4bb6ee5aad&xt=urn:btmh:1220272b318ffece0b2201a76044f9a674ad3ba5b211b1798c2d5275198465b56586&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FQwen2.5-7B-Instruct-1M-gguf%2Fdae099a54e158de9cfe477f2c1ac9b92502904e2%2F"
+  ],
+  "torrents": []
+}

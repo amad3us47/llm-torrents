@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysdede/omnilingual-asr-ctc-300m-onnx",
+  "fetched_at": "2026-12-19T08:10:47.169809+00:00",
+  "owner": "ysdede",
+  "model": "omnilingual-asr-ctc-300m-onnx",
+  "swarms": [
+    {
+      "id": "ce60073b-10e2-49af-a349-543cee645209",
+      "revision": "ce2fafb218ca0074880def186a25abbf095af19e",
+      "magnet": "magnet:?xt=urn:btih:09d13a2670a8d72faebb2e34b08b639e33b2b2ac&xt=urn:btmh:122049a3569445a064cfe2bd3ffb4feae8bd9ad5c9d0cae101a768497dfa00458a0b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fomnilingual-asr-ctc-300m-onnx%2Fce2fafb218ca0074880def186a25abbf095af19e%2F",
+      "infohash": "09d13a2670a8d72faebb2e34b08b639e33b2b2ac",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:14:56.706Z",
+      "infohashV2": "49a3569445a064cfe2bd3ffb4feae8bd9ad5c9d0cae101a768497dfa00458a0b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ce2fafb218ca0074880def186a25abbf095af19e",
+      "infohash": "09d13a2670a8d72faebb2e34b08b639e33b2b2ac",
+      "infohash_v2": "49a3569445a064cfe2bd3ffb4feae8bd9ad5c9d0cae101a768497dfa00458a0b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:14:56.706Z",
+      "magnet": "magnet:?xt=urn:btih:09d13a2670a8d72faebb2e34b08b639e33b2b2ac&xt=urn:btmh:122049a3569445a064cfe2bd3ffb4feae8bd9ad5c9d0cae101a768497dfa00458a0b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fomnilingual-asr-ctc-300m-onnx%2Fce2fafb218ca0074880def186a25abbf095af19e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:09d13a2670a8d72faebb2e34b08b639e33b2b2ac&xt=urn:btmh:122049a3569445a064cfe2bd3ffb4feae8bd9ad5c9d0cae101a768497dfa00458a0b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fomnilingual-asr-ctc-300m-onnx%2Fce2fafb218ca0074880def186a25abbf095af19e%2F"
+  ],
+  "torrents": []
+}

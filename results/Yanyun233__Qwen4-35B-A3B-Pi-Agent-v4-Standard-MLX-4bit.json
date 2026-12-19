@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Standard-MLX-4bit",
+  "fetched_at": "2026-12-19T06:48:16.086567+00:00",
+  "owner": "Yanyun233",
+  "model": "Qwen4-35B-A3B-Pi-Agent-v4-Standard-MLX-4bit",
+  "swarms": [
+    {
+      "id": "2f2763da-b705-42e9-8917-52612ae6ea80",
+      "revision": "bc061ba862bcd132b42189c6f628f23f628f8bbb",
+      "magnet": "magnet:?xt=urn:btih:ab18b6df3f138c4f2abcc723ead90a497b2a937b&xt=urn:btmh:1220808a562f7565127d015ca7c9a33adb5ac09ce8e0e92d16088e84906c3b2c8ce9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanyun233%2FQwen4-35B-A3B-Pi-Agent-v4-Standard-MLX-4bit%2Fbc061ba862bcd132b42189c6f628f23f628f8bbb%2F",
+      "infohash": "ab18b6df3f138c4f2abcc723ead90a497b2a937b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T19:10:26.845Z",
+      "infohashV2": "808a562f7565127d015ca7c9a33adb5ac09ce8e0e92d16088e84906c3b2c8ce9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bc061ba862bcd132b42189c6f628f23f628f8bbb",
+      "infohash": "ab18b6df3f138c4f2abcc723ead90a497b2a937b",
+      "infohash_v2": "808a562f7565127d015ca7c9a33adb5ac09ce8e0e92d16088e84906c3b2c8ce9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T19:10:26.845Z",
+      "magnet": "magnet:?xt=urn:btih:ab18b6df3f138c4f2abcc723ead90a497b2a937b&xt=urn:btmh:1220808a562f7565127d015ca7c9a33adb5ac09ce8e0e92d16088e84906c3b2c8ce9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanyun233%2FQwen4-35B-A3B-Pi-Agent-v4-Standard-MLX-4bit%2Fbc061ba862bcd132b42189c6f628f23f628f8bbb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ab18b6df3f138c4f2abcc723ead90a497b2a937b&xt=urn:btmh:1220808a562f7565127d015ca7c9a33adb5ac09ce8e0e92d16088e84906c3b2c8ce9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanyun233%2FQwen4-35B-A3B-Pi-Agent-v4-Standard-MLX-4bit%2Fbc061ba862bcd132b42189c6f628f23f628f8bbb%2F"
+  ],
+  "torrents": []
+}

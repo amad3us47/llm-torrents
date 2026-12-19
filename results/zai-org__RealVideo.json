@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/RealVideo",
+  "fetched_at": "2026-12-19T08:56:02.182825+00:00",
+  "owner": "zai-org",
+  "model": "RealVideo",
+  "swarms": [
+    {
+      "id": "9a17e331-0396-44b1-b341-ccb463a28cb1",
+      "revision": "1447f2d6b97f0150913f483ab23b1545f660f01b",
+      "magnet": "magnet:?xt=urn:btih:fa04e3c19c7a8f3b73db524e82d49d93f8bf9e48&xt=urn:btmh:1220247c232e758bb9c52ba693db9603e8b54bdfce88acd8e4e199f36288dd16530e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FRealVideo%2F1447f2d6b97f0150913f483ab23b1545f660f01b%2F",
+      "infohash": "fa04e3c19c7a8f3b73db524e82d49d93f8bf9e48",
+      "license": "mit",
+      "reviewedAt": "2026-11-22T10:16:04.069Z",
+      "infohashV2": "247c232e758bb9c52ba693db9603e8b54bdfce88acd8e4e199f36288dd16530e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1447f2d6b97f0150913f483ab23b1545f660f01b",
+      "infohash": "fa04e3c19c7a8f3b73db524e82d49d93f8bf9e48",
+      "infohash_v2": "247c232e758bb9c52ba693db9603e8b54bdfce88acd8e4e199f36288dd16530e",
+      "license": "mit",
+      "reviewed_at": "2026-11-22T10:16:04.069Z",
+      "magnet": "magnet:?xt=urn:btih:fa04e3c19c7a8f3b73db524e82d49d93f8bf9e48&xt=urn:btmh:1220247c232e758bb9c52ba693db9603e8b54bdfce88acd8e4e199f36288dd16530e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FRealVideo%2F1447f2d6b97f0150913f483ab23b1545f660f01b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fa04e3c19c7a8f3b73db524e82d49d93f8bf9e48&xt=urn:btmh:1220247c232e758bb9c52ba693db9603e8b54bdfce88acd8e4e199f36288dd16530e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FRealVideo%2F1447f2d6b97f0150913f483ab23b1545f660f01b%2F"
+  ],
+  "torrents": []
+}

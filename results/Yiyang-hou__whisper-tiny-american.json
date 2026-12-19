@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yiyang-hou/whisper-tiny-american",
+  "fetched_at": "2026-12-19T07:24:01.194964+00:00",
+  "owner": "Yiyang-hou",
+  "model": "whisper-tiny-american",
+  "swarms": [
+    {
+      "id": "49bae45a-8150-4844-9c33-038c81e0724c",
+      "revision": "620f174acb75e7f7c35eb09f6f45cedb0078f6bb",
+      "magnet": "magnet:?xt=urn:btih:8ddd14fb03206c6cc26c840705693d79ff434963&xt=urn:btmh:1220b9806c0e148c2bbcbe093eb3106748fef262e973abb17c6470071a2428ed53ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-american%2F620f174acb75e7f7c35eb09f6f45cedb0078f6bb%2F",
+      "infohash": "8ddd14fb03206c6cc26c840705693d79ff434963",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-03T17:13:47.277Z",
+      "infohashV2": "b9806c0e148c2bbcbe093eb3106748fef262e973abb17c6470071a2428ed53ae",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "620f174acb75e7f7c35eb09f6f45cedb0078f6bb",
+      "infohash": "8ddd14fb03206c6cc26c840705693d79ff434963",
+      "infohash_v2": "b9806c0e148c2bbcbe093eb3106748fef262e973abb17c6470071a2428ed53ae",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-03T17:13:47.277Z",
+      "magnet": "magnet:?xt=urn:btih:8ddd14fb03206c6cc26c840705693d79ff434963&xt=urn:btmh:1220b9806c0e148c2bbcbe093eb3106748fef262e973abb17c6470071a2428ed53ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-american%2F620f174acb75e7f7c35eb09f6f45cedb0078f6bb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8ddd14fb03206c6cc26c840705693d79ff434963&xt=urn:btmh:1220b9806c0e148c2bbcbe093eb3106748fef262e973abb17c6470071a2428ed53ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-american%2F620f174acb75e7f7c35eb09f6f45cedb0078f6bb%2F"
+  ],
+  "torrents": []
+}

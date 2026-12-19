@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/pi05-SigLIP-Block0-Tenstorrent-Tensix-Components",
+  "fetched_at": "2026-12-19T06:06:05.310815+00:00",
+  "owner": "Xylolabs",
+  "model": "pi05-SigLIP-Block0-Tenstorrent-Tensix-Components",
+  "swarms": [
+    {
+      "id": "a8f92bae-a6e5-4c20-adf6-57be5f0e37c4",
+      "revision": "3c70de47cc8a4b1351ef38ae62e3a7cf0695c0e3",
+      "magnet": "",
+      "infohash": "31016eef68850cf8838cd08dc7faec2f0dbf75f6",
+      "license": "gemma",
+      "reviewedAt": "2026-11-18T00:59:12.429Z",
+      "infohashV2": "b912b970936f5b014d86e14dd8d0c1e4ed461be14044cd91668531f658ef147c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3c70de47cc8a4b1351ef38ae62e3a7cf0695c0e3",
+      "infohash": "31016eef68850cf8838cd08dc7faec2f0dbf75f6",
+      "infohash_v2": "b912b970936f5b014d86e14dd8d0c1e4ed461be14044cd91668531f658ef147c",
+      "license": "gemma",
+      "reviewed_at": "2026-11-18T00:59:12.429Z",
+      "magnet": "magnet:?xt=urn:btih:31016eef68850cf8838cd08dc7faec2f0dbf75f6&dn=pi05-SigLIP-Block0-Tenstorrent-Tensix-Components"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:31016eef68850cf8838cd08dc7faec2f0dbf75f6&dn=pi05-SigLIP-Block0-Tenstorrent-Tensix-Components"
+  ],
+  "torrents": []
+}

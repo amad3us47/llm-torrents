@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ynanxiu/olmo3-190M-zh-sft",
+  "fetched_at": "2026-12-19T07:33:25.449482+00:00",
+  "owner": "ynanxiu",
+  "model": "olmo3-190M-zh-sft",
+  "swarms": [
+    {
+      "id": "6aae3b63-c7e3-4956-b5a9-1f8a5509b31e",
+      "revision": "17d093ace3eb09b8fd282dac67a2f59baf37ec97",
+      "magnet": "magnet:?xt=urn:btih:697dba2f7f8cd2797daf9865b59251e3c81c2d51&xt=urn:btmh:1220d48f60d8d72302b444bc5c6a520d759aca1ce15335a230a95aa6c53a83c191c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynanxiu%2Folmo3-190M-zh-sft%2F17d093ace3eb09b8fd282dac67a2f59baf37ec97%2F",
+      "infohash": "697dba2f7f8cd2797daf9865b59251e3c81c2d51",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T07:35:02.860Z",
+      "infohashV2": "d48f60d8d72302b444bc5c6a520d759aca1ce15335a230a95aa6c53a83c191c1",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "17d093ace3eb09b8fd282dac67a2f59baf37ec97",
+      "infohash": "697dba2f7f8cd2797daf9865b59251e3c81c2d51",
+      "infohash_v2": "d48f60d8d72302b444bc5c6a520d759aca1ce15335a230a95aa6c53a83c191c1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T07:35:02.860Z",
+      "magnet": "magnet:?xt=urn:btih:697dba2f7f8cd2797daf9865b59251e3c81c2d51&xt=urn:btmh:1220d48f60d8d72302b444bc5c6a520d759aca1ce15335a230a95aa6c53a83c191c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynanxiu%2Folmo3-190M-zh-sft%2F17d093ace3eb09b8fd282dac67a2f59baf37ec97%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:697dba2f7f8cd2797daf9865b59251e3c81c2d51&xt=urn:btmh:1220d48f60d8d72302b444bc5c6a520d759aca1ce15335a230a95aa6c53a83c191c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynanxiu%2Folmo3-190M-zh-sft%2F17d093ace3eb09b8fd282dac67a2f59baf37ec97%2F"
+  ],
+  "torrents": []
+}

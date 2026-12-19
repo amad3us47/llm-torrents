@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuCollection/FLUX.1-schnell-Diffusers",
+  "fetched_at": "2026-12-19T08:24:51.677095+00:00",
+  "owner": "YuCollection",
+  "model": "FLUX.1-schnell-Diffusers",
+  "swarms": [
+    {
+      "id": "13403c28-40db-4e9f-8b4e-e1e6a6eee826",
+      "revision": "c601baa9adc29e23a296a72ca7fd48f279db19be",
+      "magnet": "magnet:?xt=urn:btih:7ddfbc86ecf64bf7a7bcf9c996476df50ed5a108&xt=urn:btmh:1220083a1c8fb7a3bffad4a24e95b3698e1c47c047d41207ea64938a967a6f3e7cfa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2FFLUX.1-schnell-Diffusers%2Fc601baa9adc29e23a296a72ca7fd48f279db19be%2F",
+      "infohash": "7ddfbc86ecf64bf7a7bcf9c996476df50ed5a108",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T06:17:52.120Z",
+      "infohashV2": "083a1c8fb7a3bffad4a24e95b3698e1c47c047d41207ea64938a967a6f3e7cfa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c601baa9adc29e23a296a72ca7fd48f279db19be",
+      "infohash": "7ddfbc86ecf64bf7a7bcf9c996476df50ed5a108",
+      "infohash_v2": "083a1c8fb7a3bffad4a24e95b3698e1c47c047d41207ea64938a967a6f3e7cfa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T06:17:52.120Z",
+      "magnet": "magnet:?xt=urn:btih:7ddfbc86ecf64bf7a7bcf9c996476df50ed5a108&xt=urn:btmh:1220083a1c8fb7a3bffad4a24e95b3698e1c47c047d41207ea64938a967a6f3e7cfa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2FFLUX.1-schnell-Diffusers%2Fc601baa9adc29e23a296a72ca7fd48f279db19be%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7ddfbc86ecf64bf7a7bcf9c996476df50ed5a108&xt=urn:btmh:1220083a1c8fb7a3bffad4a24e95b3698e1c47c047d41207ea64938a967a6f3e7cfa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2FFLUX.1-schnell-Diffusers%2Fc601baa9adc29e23a296a72ca7fd48f279db19be%2F"
+  ],
+  "torrents": []
+}

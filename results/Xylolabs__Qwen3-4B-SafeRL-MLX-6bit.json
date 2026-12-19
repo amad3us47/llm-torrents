@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-4B-SafeRL-MLX-6bit",
+  "fetched_at": "2026-12-19T06:08:47.191793+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-4B-SafeRL-MLX-6bit",
+  "swarms": [
+    {
+      "id": "fb423d7e-2dbf-4f6c-a801-4fe5c1992500",
+      "revision": "4442a4c73dda788d47cd389ab24e1a696d6d636d",
+      "magnet": "magnet:?xt=urn:btih:f4a7c3adae3f1db66968084ed4b85b14d9a36fc4&xt=urn:btmh:1220b945cbd3fe0c610fa70acf0975d4ccab1e66aa85bd7e6713c56359fa9bffb6a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-SafeRL-MLX-6bit%2F4442a4c73dda788d47cd389ab24e1a696d6d636d%2F",
+      "infohash": "f4a7c3adae3f1db66968084ed4b85b14d9a36fc4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T05:16:21.795Z",
+      "infohashV2": "b945cbd3fe0c610fa70acf0975d4ccab1e66aa85bd7e6713c56359fa9bffb6a5",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4442a4c73dda788d47cd389ab24e1a696d6d636d",
+      "infohash": "f4a7c3adae3f1db66968084ed4b85b14d9a36fc4",
+      "infohash_v2": "b945cbd3fe0c610fa70acf0975d4ccab1e66aa85bd7e6713c56359fa9bffb6a5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T05:16:21.795Z",
+      "magnet": "magnet:?xt=urn:btih:f4a7c3adae3f1db66968084ed4b85b14d9a36fc4&xt=urn:btmh:1220b945cbd3fe0c610fa70acf0975d4ccab1e66aa85bd7e6713c56359fa9bffb6a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-SafeRL-MLX-6bit%2F4442a4c73dda788d47cd389ab24e1a696d6d636d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f4a7c3adae3f1db66968084ed4b85b14d9a36fc4&xt=urn:btmh:1220b945cbd3fe0c610fa70acf0975d4ccab1e66aa85bd7e6713c56359fa9bffb6a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-SafeRL-MLX-6bit%2F4442a4c73dda788d47cd389ab24e1a696d6d636d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yhyu13/vicuna-33b-v1.3-gptq-4bit",
+  "fetched_at": "2026-12-19T07:14:36.451303+00:00",
+  "owner": "Yhyu13",
+  "model": "vicuna-33b-v1.3-gptq-4bit",
+  "swarms": [
+    {
+      "id": "cd039910-8086-4a5f-96c4-e5c0687041cd",
+      "revision": "9428ac766ebef32e5317312e9c590b1e79974201",
+      "magnet": "magnet:?xt=urn:btih:2232ba8a069d7639f4b54e38c142df18a43f5d17&xt=urn:btmh:122059b5ac37b00201c2166bdd98cb691bfba38a6f2c0adc48ca1f95b4df91fa4998&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fvicuna-33b-v1.3-gptq-4bit%2F9428ac766ebef32e5317312e9c590b1e79974201%2F",
+      "infohash": "2232ba8a069d7639f4b54e38c142df18a43f5d17",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T16:10:56.169Z",
+      "infohashV2": "59b5ac37b00201c2166bdd98cb691bfba38a6f2c0adc48ca1f95b4df91fa4998",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9428ac766ebef32e5317312e9c590b1e79974201",
+      "infohash": "2232ba8a069d7639f4b54e38c142df18a43f5d17",
+      "infohash_v2": "59b5ac37b00201c2166bdd98cb691bfba38a6f2c0adc48ca1f95b4df91fa4998",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T16:10:56.169Z",
+      "magnet": "magnet:?xt=urn:btih:2232ba8a069d7639f4b54e38c142df18a43f5d17&xt=urn:btmh:122059b5ac37b00201c2166bdd98cb691bfba38a6f2c0adc48ca1f95b4df91fa4998&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fvicuna-33b-v1.3-gptq-4bit%2F9428ac766ebef32e5317312e9c590b1e79974201%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2232ba8a069d7639f4b54e38c142df18a43f5d17&xt=urn:btmh:122059b5ac37b00201c2166bdd98cb691bfba38a6f2c0adc48ca1f95b4df91fa4998&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fvicuna-33b-v1.3-gptq-4bit%2F9428ac766ebef32e5317312e9c590b1e79974201%2F"
+  ],
+  "torrents": []
+}

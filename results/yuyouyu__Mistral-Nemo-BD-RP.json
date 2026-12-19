@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuyouyu/Mistral-Nemo-BD-RP",
+  "fetched_at": "2026-12-19T08:45:03.458003+00:00",
+  "owner": "yuyouyu",
+  "model": "Mistral-Nemo-BD-RP",
+  "swarms": [
+    {
+      "id": "f78e4ac8-b4cf-48fb-ace5-c7a7fb2d34c2",
+      "revision": "b66f78d46deaff8a2995e15077d027796c003f88",
+      "magnet": "magnet:?xt=urn:btih:e668aefa866e04af59453cfdefb59cd15b93c8ed&xt=urn:btmh:1220093b9ed556d2059b805192a122aeae23b89f390a7421d7978dee5d66d11f5095&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyouyu%2FMistral-Nemo-BD-RP%2Fb66f78d46deaff8a2995e15077d027796c003f88%2F",
+      "infohash": "e668aefa866e04af59453cfdefb59cd15b93c8ed",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T13:37:28.228Z",
+      "infohashV2": "093b9ed556d2059b805192a122aeae23b89f390a7421d7978dee5d66d11f5095",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b66f78d46deaff8a2995e15077d027796c003f88",
+      "infohash": "e668aefa866e04af59453cfdefb59cd15b93c8ed",
+      "infohash_v2": "093b9ed556d2059b805192a122aeae23b89f390a7421d7978dee5d66d11f5095",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T13:37:28.228Z",
+      "magnet": "magnet:?xt=urn:btih:e668aefa866e04af59453cfdefb59cd15b93c8ed&xt=urn:btmh:1220093b9ed556d2059b805192a122aeae23b89f390a7421d7978dee5d66d11f5095&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyouyu%2FMistral-Nemo-BD-RP%2Fb66f78d46deaff8a2995e15077d027796c003f88%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e668aefa866e04af59453cfdefb59cd15b93c8ed&xt=urn:btmh:1220093b9ed556d2059b805192a122aeae23b89f390a7421d7978dee5d66d11f5095&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyouyu%2FMistral-Nemo-BD-RP%2Fb66f78d46deaff8a2995e15077d027796c003f88%2F"
+  ],
+  "torrents": []
+}

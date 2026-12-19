@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenocode-org/t5-fra-cor-small",
+  "fetched_at": "2026-12-19T09:16:18.307495+00:00",
+  "owner": "zenocode-org",
+  "model": "t5-fra-cor-small",
+  "swarms": [
+    {
+      "id": "eda9bf85-4772-4fe0-b7df-59e2534c0dff",
+      "revision": "5bdb38f83d298adc19b3514995a728a2f2cd99eb",
+      "magnet": "magnet:?xt=urn:btih:42dfa86ea78f86ae4cb68de795cc2fc1e95fbe23&xt=urn:btmh:1220fff31b9a3255dc3906929817886875f1599e7e799c915e934d4489ff94f34b80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenocode-org%2Ft5-fra-cor-small%2F5bdb38f83d298adc19b3514995a728a2f2cd99eb%2F",
+      "infohash": "42dfa86ea78f86ae4cb68de795cc2fc1e95fbe23",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T07:35:33.492Z",
+      "infohashV2": "fff31b9a3255dc3906929817886875f1599e7e799c915e934d4489ff94f34b80",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5bdb38f83d298adc19b3514995a728a2f2cd99eb",
+      "infohash": "42dfa86ea78f86ae4cb68de795cc2fc1e95fbe23",
+      "infohash_v2": "fff31b9a3255dc3906929817886875f1599e7e799c915e934d4489ff94f34b80",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T07:35:33.492Z",
+      "magnet": "magnet:?xt=urn:btih:42dfa86ea78f86ae4cb68de795cc2fc1e95fbe23&xt=urn:btmh:1220fff31b9a3255dc3906929817886875f1599e7e799c915e934d4489ff94f34b80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenocode-org%2Ft5-fra-cor-small%2F5bdb38f83d298adc19b3514995a728a2f2cd99eb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:42dfa86ea78f86ae4cb68de795cc2fc1e95fbe23&xt=urn:btmh:1220fff31b9a3255dc3906929817886875f1599e7e799c915e934d4489ff94f34b80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenocode-org%2Ft5-fra-cor-small%2F5bdb38f83d298adc19b3514995a728a2f2cd99eb%2F"
+  ],
+  "torrents": []
+}

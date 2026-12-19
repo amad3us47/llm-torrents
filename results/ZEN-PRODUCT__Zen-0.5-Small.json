@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZEN-PRODUCT/Zen-0.5-Small",
+  "fetched_at": "2026-12-19T09:16:58.665874+00:00",
+  "owner": "ZEN-PRODUCT",
+  "model": "Zen-0.5-Small",
+  "swarms": [
+    {
+      "id": "d2a58af5-89ca-4e22-9733-a8100e653dc9",
+      "revision": "43f342a014f0d5e984c93c13785102526410af1f",
+      "magnet": "magnet:?xt=urn:btih:16538723fa9e15c49da5456c93edeef375269313&xt=urn:btmh:12205816b565531d203bb8060485845bf6b4d7b7247c16390c1c07ce46dc2e7e7abc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZEN-PRODUCT%2FZen-0.5-Small%2F43f342a014f0d5e984c93c13785102526410af1f%2F",
+      "infohash": "16538723fa9e15c49da5456c93edeef375269313",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:30:42.534Z",
+      "infohashV2": "5816b565531d203bb8060485845bf6b4d7b7247c16390c1c07ce46dc2e7e7abc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "43f342a014f0d5e984c93c13785102526410af1f",
+      "infohash": "16538723fa9e15c49da5456c93edeef375269313",
+      "infohash_v2": "5816b565531d203bb8060485845bf6b4d7b7247c16390c1c07ce46dc2e7e7abc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:30:42.534Z",
+      "magnet": "magnet:?xt=urn:btih:16538723fa9e15c49da5456c93edeef375269313&xt=urn:btmh:12205816b565531d203bb8060485845bf6b4d7b7247c16390c1c07ce46dc2e7e7abc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZEN-PRODUCT%2FZen-0.5-Small%2F43f342a014f0d5e984c93c13785102526410af1f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:16538723fa9e15c49da5456c93edeef375269313&xt=urn:btmh:12205816b565531d203bb8060485845bf6b4d7b7247c16390c1c07ce46dc2e7e7abc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZEN-PRODUCT%2FZen-0.5-Small%2F43f342a014f0d5e984c93c13785102526410af1f%2F"
+  ],
+  "torrents": []
+}

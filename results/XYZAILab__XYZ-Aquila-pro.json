@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/XYZAILab/XYZ-Aquila-pro",
+  "fetched_at": "2026-12-19T06:20:31.724953+00:00",
+  "owner": "XYZAILab",
+  "model": "XYZ-Aquila-pro",
+  "swarms": [
+    {
+      "id": "57e850af-2652-4bb7-a426-8156195a21d7",
+      "revision": "f878444f483e18bee543a0cd55dbb9b9c4386553",
+      "magnet": "magnet:?xt=urn:btih:a376fa69679d8dd97ad0dd730a9e9893babe6352&xt=urn:btmh:122085becf01e8c5c107df396d84e67e798c813afe39a3bb21d31401a0dbffc1b7ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXYZAILab%2FXYZ-Aquila-pro%2Ff878444f483e18bee543a0cd55dbb9b9c4386553%2F",
+      "infohash": "a376fa69679d8dd97ad0dd730a9e9893babe6352",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T09:36:02.912Z",
+      "infohashV2": "85becf01e8c5c107df396d84e67e798c813afe39a3bb21d31401a0dbffc1b7ef",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f878444f483e18bee543a0cd55dbb9b9c4386553",
+      "infohash": "a376fa69679d8dd97ad0dd730a9e9893babe6352",
+      "infohash_v2": "85becf01e8c5c107df396d84e67e798c813afe39a3bb21d31401a0dbffc1b7ef",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T09:36:02.912Z",
+      "magnet": "magnet:?xt=urn:btih:a376fa69679d8dd97ad0dd730a9e9893babe6352&xt=urn:btmh:122085becf01e8c5c107df396d84e67e798c813afe39a3bb21d31401a0dbffc1b7ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXYZAILab%2FXYZ-Aquila-pro%2Ff878444f483e18bee543a0cd55dbb9b9c4386553%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a376fa69679d8dd97ad0dd730a9e9893babe6352&xt=urn:btmh:122085becf01e8c5c107df396d84e67e798c813afe39a3bb21d31401a0dbffc1b7ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXYZAILab%2FXYZ-Aquila-pro%2Ff878444f483e18bee543a0cd55dbb9b9c4386553%2F"
+  ],
+  "torrents": []
+}

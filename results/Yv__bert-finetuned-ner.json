@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yv/bert-finetuned-ner",
+  "fetched_at": "2026-12-19T08:45:48.663112+00:00",
+  "owner": "Yv",
+  "model": "bert-finetuned-ner",
+  "swarms": [
+    {
+      "id": "5d041a83-ae89-4328-be5b-77fb95f0cf87",
+      "revision": "7317243761a7afb2022d2258a0da636638d3f993",
+      "magnet": "magnet:?xt=urn:btih:3ed177378170568c11d3ebcf768a73a9c50b31a2&xt=urn:btmh:1220f913c9c733ae0fb7ff11a938e8d94c1b230881bfb84651be7414f4ccc0d33afa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYv%2Fbert-finetuned-ner%2F7317243761a7afb2022d2258a0da636638d3f993%2F",
+      "infohash": "3ed177378170568c11d3ebcf768a73a9c50b31a2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T10:14:46.603Z",
+      "infohashV2": "f913c9c733ae0fb7ff11a938e8d94c1b230881bfb84651be7414f4ccc0d33afa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7317243761a7afb2022d2258a0da636638d3f993",
+      "infohash": "3ed177378170568c11d3ebcf768a73a9c50b31a2",
+      "infohash_v2": "f913c9c733ae0fb7ff11a938e8d94c1b230881bfb84651be7414f4ccc0d33afa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T10:14:46.603Z",
+      "magnet": "magnet:?xt=urn:btih:3ed177378170568c11d3ebcf768a73a9c50b31a2&xt=urn:btmh:1220f913c9c733ae0fb7ff11a938e8d94c1b230881bfb84651be7414f4ccc0d33afa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYv%2Fbert-finetuned-ner%2F7317243761a7afb2022d2258a0da636638d3f993%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3ed177378170568c11d3ebcf768a73a9c50b31a2&xt=urn:btmh:1220f913c9c733ae0fb7ff11a938e8d94c1b230881bfb84651be7414f4ccc0d33afa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYv%2Fbert-finetuned-ner%2F7317243761a7afb2022d2258a0da636638d3f993%2F"
+  ],
+  "torrents": []
+}

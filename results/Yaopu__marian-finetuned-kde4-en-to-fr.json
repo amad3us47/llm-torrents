@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yaopu/marian-finetuned-kde4-en-to-fr",
+  "fetched_at": "2026-12-19T06:49:06.785660+00:00",
+  "owner": "Yaopu",
+  "model": "marian-finetuned-kde4-en-to-fr",
+  "swarms": [
+    {
+      "id": "0a6d3bfd-fba1-4afb-933a-5f6c27079641",
+      "revision": "aba06b486283fb79c7437fb419bc67d6b945bf24",
+      "magnet": "magnet:?xt=urn:btih:97c0a3805a62c52db49020e1ce829c26f720d796&xt=urn:btmh:122035de7f41d95c5e27221c4ed941f288878a37981e7a7638d0e70db7571c8009ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaopu%2Fmarian-finetuned-kde4-en-to-fr%2Faba06b486283fb79c7437fb419bc67d6b945bf24%2F",
+      "infohash": "97c0a3805a62c52db49020e1ce829c26f720d796",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-14T23:23:31.447Z",
+      "infohashV2": "35de7f41d95c5e27221c4ed941f288878a37981e7a7638d0e70db7571c8009ce",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "aba06b486283fb79c7437fb419bc67d6b945bf24",
+      "infohash": "97c0a3805a62c52db49020e1ce829c26f720d796",
+      "infohash_v2": "35de7f41d95c5e27221c4ed941f288878a37981e7a7638d0e70db7571c8009ce",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-14T23:23:31.447Z",
+      "magnet": "magnet:?xt=urn:btih:97c0a3805a62c52db49020e1ce829c26f720d796&xt=urn:btmh:122035de7f41d95c5e27221c4ed941f288878a37981e7a7638d0e70db7571c8009ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaopu%2Fmarian-finetuned-kde4-en-to-fr%2Faba06b486283fb79c7437fb419bc67d6b945bf24%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:97c0a3805a62c52db49020e1ce829c26f720d796&xt=urn:btmh:122035de7f41d95c5e27221c4ed941f288878a37981e7a7638d0e70db7571c8009ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaopu%2Fmarian-finetuned-kde4-en-to-fr%2Faba06b486283fb79c7437fb419bc67d6b945bf24%2F"
+  ],
+  "torrents": []
+}

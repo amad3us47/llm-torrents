@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yaxin/xlm-roberta-base-amazon-en-es-fr-mlm",
+  "fetched_at": "2026-12-19T06:56:51.445720+00:00",
+  "owner": "Yaxin",
+  "model": "xlm-roberta-base-amazon-en-es-fr-mlm",
+  "swarms": [
+    {
+      "id": "e47c8014-96bc-42a8-8a14-b7b8d3dee934",
+      "revision": "16830bced524c801c7cb6c5642511c3824fd7961",
+      "magnet": "magnet:?xt=urn:btih:a0877e1b3fe3c332864126557dc93f58508785b9&xt=urn:btmh:12201099eab789a9bad9cf896063ca0c61e1ad87ea2b3f2e97b0a63cb713fa2e24ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaxin%2Fxlm-roberta-base-amazon-en-es-fr-mlm%2F16830bced524c801c7cb6c5642511c3824fd7961%2F",
+      "infohash": "a0877e1b3fe3c332864126557dc93f58508785b9",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T11:55:21.579Z",
+      "infohashV2": "1099eab789a9bad9cf896063ca0c61e1ad87ea2b3f2e97b0a63cb713fa2e24ef",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "16830bced524c801c7cb6c5642511c3824fd7961",
+      "infohash": "a0877e1b3fe3c332864126557dc93f58508785b9",
+      "infohash_v2": "1099eab789a9bad9cf896063ca0c61e1ad87ea2b3f2e97b0a63cb713fa2e24ef",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T11:55:21.579Z",
+      "magnet": "magnet:?xt=urn:btih:a0877e1b3fe3c332864126557dc93f58508785b9&xt=urn:btmh:12201099eab789a9bad9cf896063ca0c61e1ad87ea2b3f2e97b0a63cb713fa2e24ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaxin%2Fxlm-roberta-base-amazon-en-es-fr-mlm%2F16830bced524c801c7cb6c5642511c3824fd7961%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a0877e1b3fe3c332864126557dc93f58508785b9&xt=urn:btmh:12201099eab789a9bad9cf896063ca0c61e1ad87ea2b3f2e97b0a63cb713fa2e24ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaxin%2Fxlm-roberta-base-amazon-en-es-fr-mlm%2F16830bced524c801c7cb6c5642511c3824fd7961%2F"
+  ],
+  "torrents": []
+}

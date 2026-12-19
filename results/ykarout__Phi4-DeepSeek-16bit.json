@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/Phi4-DeepSeek-16bit",
+  "fetched_at": "2026-12-19T07:26:52.044591+00:00",
+  "owner": "ykarout",
+  "model": "Phi4-DeepSeek-16bit",
+  "swarms": [
+    {
+      "id": "048695cd-9e98-4c69-bdd0-a8e41c9791dc",
+      "revision": "217c11805527883c2473dd44f7f031de2ef753dc",
+      "magnet": "magnet:?xt=urn:btih:5a208a8cdd3362801e1447dc413810609b4d6e0f&xt=urn:btmh:12205876cfeb4f714b0dabe179c814c8602256fc7b4d5b8f22fdbde6ee5783a1b46a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FPhi4-DeepSeek-16bit%2F217c11805527883c2473dd44f7f031de2ef753dc%2F",
+      "infohash": "5a208a8cdd3362801e1447dc413810609b4d6e0f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:25:59.940Z",
+      "infohashV2": "5876cfeb4f714b0dabe179c814c8602256fc7b4d5b8f22fdbde6ee5783a1b46a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "217c11805527883c2473dd44f7f031de2ef753dc",
+      "infohash": "5a208a8cdd3362801e1447dc413810609b4d6e0f",
+      "infohash_v2": "5876cfeb4f714b0dabe179c814c8602256fc7b4d5b8f22fdbde6ee5783a1b46a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:25:59.940Z",
+      "magnet": "magnet:?xt=urn:btih:5a208a8cdd3362801e1447dc413810609b4d6e0f&xt=urn:btmh:12205876cfeb4f714b0dabe179c814c8602256fc7b4d5b8f22fdbde6ee5783a1b46a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FPhi4-DeepSeek-16bit%2F217c11805527883c2473dd44f7f031de2ef753dc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5a208a8cdd3362801e1447dc413810609b4d6e0f&xt=urn:btmh:12205876cfeb4f714b0dabe179c814c8602256fc7b4d5b8f22fdbde6ee5783a1b46a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FPhi4-DeepSeek-16bit%2F217c11805527883c2473dd44f7f031de2ef753dc%2F"
+  ],
+  "torrents": []
+}

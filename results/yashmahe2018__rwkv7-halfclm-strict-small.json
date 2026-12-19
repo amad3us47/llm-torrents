@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashmahe2018/rwkv7-halfclm-strict-small",
+  "fetched_at": "2026-12-19T06:51:03.421925+00:00",
+  "owner": "yashmahe2018",
+  "model": "rwkv7-halfclm-strict-small",
+  "swarms": [
+    {
+      "id": "379efd3e-bd36-4226-b5eb-e26b2e4c94f3",
+      "revision": "6db7487551ab97060763991bfd85641afb30c12b",
+      "magnet": "magnet:?xt=urn:btih:0057138213cacedfa78f2a9b2c10c90ac812a834&xt=urn:btmh:1220a7b73d184ec964b927062f14c776db64b31000ee4f16475432015e1335aac558&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashmahe2018%2Frwkv7-halfclm-strict-small%2F6db7487551ab97060763991bfd85641afb30c12b%2F",
+      "infohash": "0057138213cacedfa78f2a9b2c10c90ac812a834",
+      "license": "mit",
+      "reviewedAt": "2026-11-27T20:22:20.621Z",
+      "infohashV2": "a7b73d184ec964b927062f14c776db64b31000ee4f16475432015e1335aac558",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6db7487551ab97060763991bfd85641afb30c12b",
+      "infohash": "0057138213cacedfa78f2a9b2c10c90ac812a834",
+      "infohash_v2": "a7b73d184ec964b927062f14c776db64b31000ee4f16475432015e1335aac558",
+      "license": "mit",
+      "reviewed_at": "2026-11-27T20:22:20.621Z",
+      "magnet": "magnet:?xt=urn:btih:0057138213cacedfa78f2a9b2c10c90ac812a834&xt=urn:btmh:1220a7b73d184ec964b927062f14c776db64b31000ee4f16475432015e1335aac558&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashmahe2018%2Frwkv7-halfclm-strict-small%2F6db7487551ab97060763991bfd85641afb30c12b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0057138213cacedfa78f2a9b2c10c90ac812a834&xt=urn:btmh:1220a7b73d184ec964b927062f14c776db64b31000ee4f16475432015e1335aac558&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashmahe2018%2Frwkv7-halfclm-strict-small%2F6db7487551ab97060763991bfd85641afb30c12b%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yaia/distilbert-base-uncased-finetuned-emotion",
+  "fetched_at": "2026-12-19T06:25:18.695311+00:00",
+  "owner": "Yaia",
+  "model": "distilbert-base-uncased-finetuned-emotion",
+  "swarms": [
+    {
+      "id": "c617103e-3a42-4b2b-be66-aa4d74b76e5b",
+      "revision": "60417fd4d53e945b9df6934124efed8569acaa12",
+      "magnet": "magnet:?xt=urn:btih:f175ab54c0d53857c7ef34d712aa404a5b8e5e37&xt=urn:btmh:12200e24a65759189e6ea6035d9c07a71b9d357d9202018ca60264aac7b4920dea85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaia%2Fdistilbert-base-uncased-finetuned-emotion%2F60417fd4d53e945b9df6934124efed8569acaa12%2F",
+      "infohash": "f175ab54c0d53857c7ef34d712aa404a5b8e5e37",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T10:13:40.265Z",
+      "infohashV2": "0e24a65759189e6ea6035d9c07a71b9d357d9202018ca60264aac7b4920dea85",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "60417fd4d53e945b9df6934124efed8569acaa12",
+      "infohash": "f175ab54c0d53857c7ef34d712aa404a5b8e5e37",
+      "infohash_v2": "0e24a65759189e6ea6035d9c07a71b9d357d9202018ca60264aac7b4920dea85",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T10:13:40.265Z",
+      "magnet": "magnet:?xt=urn:btih:f175ab54c0d53857c7ef34d712aa404a5b8e5e37&xt=urn:btmh:12200e24a65759189e6ea6035d9c07a71b9d357d9202018ca60264aac7b4920dea85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaia%2Fdistilbert-base-uncased-finetuned-emotion%2F60417fd4d53e945b9df6934124efed8569acaa12%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f175ab54c0d53857c7ef34d712aa404a5b8e5e37&xt=urn:btmh:12200e24a65759189e6ea6035d9c07a71b9d357d9202018ca60264aac7b4920dea85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaia%2Fdistilbert-base-uncased-finetuned-emotion%2F60417fd4d53e945b9df6934124efed8569acaa12%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen2.5-14B-Instruct-1M-GGUF",
+  "fetched_at": "2026-12-19T06:06:21.676172+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen2.5-14B-Instruct-1M-GGUF",
+  "swarms": [
+    {
+      "id": "2cf51aa8-fcb5-4d1e-8dab-4264a2fcdaa8",
+      "revision": "40b2042636b17f630d2c1ade8a57aafa3abaa6cd",
+      "magnet": "magnet:?xt=urn:btih:affea77e802b2a0bfe6b8f3719f01224d8f7099f&xt=urn:btmh:12209f682f615b2b6ca5a5a79e6ba51893d80559beefde56b76f963fa4d7fceb5460&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-14B-Instruct-1M-GGUF%2F40b2042636b17f630d2c1ade8a57aafa3abaa6cd%2F",
+      "infohash": "affea77e802b2a0bfe6b8f3719f01224d8f7099f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:28:48.775Z",
+      "infohashV2": "9f682f615b2b6ca5a5a79e6ba51893d80559beefde56b76f963fa4d7fceb5460",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "40b2042636b17f630d2c1ade8a57aafa3abaa6cd",
+      "infohash": "affea77e802b2a0bfe6b8f3719f01224d8f7099f",
+      "infohash_v2": "9f682f615b2b6ca5a5a79e6ba51893d80559beefde56b76f963fa4d7fceb5460",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:28:48.775Z",
+      "magnet": "magnet:?xt=urn:btih:affea77e802b2a0bfe6b8f3719f01224d8f7099f&xt=urn:btmh:12209f682f615b2b6ca5a5a79e6ba51893d80559beefde56b76f963fa4d7fceb5460&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-14B-Instruct-1M-GGUF%2F40b2042636b17f630d2c1ade8a57aafa3abaa6cd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:affea77e802b2a0bfe6b8f3719f01224d8f7099f&xt=urn:btmh:12209f682f615b2b6ca5a5a79e6ba51893d80559beefde56b76f963fa4d7fceb5460&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-14B-Instruct-1M-GGUF%2F40b2042636b17f630d2c1ade8a57aafa3abaa6cd%2F"
+  ],
+  "torrents": []
+}

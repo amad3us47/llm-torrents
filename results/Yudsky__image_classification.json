@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yudsky/image_classification",
+  "fetched_at": "2026-12-19T08:25:32.042787+00:00",
+  "owner": "Yudsky",
+  "model": "image_classification",
+  "swarms": [
+    {
+      "id": "0cb992d8-0f2d-4cfa-aada-39bac84386ab",
+      "revision": "f1eabe1a0316bb4059775821cdb0ee0ed16359ae",
+      "magnet": "magnet:?xt=urn:btih:7d6fc9f39cb758922f5a13e5193bcb6b925a8952&xt=urn:btmh:12201b2cfbba0177d0e4e0fe36669cef3f3cf3bc7d2051dc2361ec79757c19f88e29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYudsky%2Fimage_classification%2Ff1eabe1a0316bb4059775821cdb0ee0ed16359ae%2F",
+      "infohash": "7d6fc9f39cb758922f5a13e5193bcb6b925a8952",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:48:35.264Z",
+      "infohashV2": "1b2cfbba0177d0e4e0fe36669cef3f3cf3bc7d2051dc2361ec79757c19f88e29",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f1eabe1a0316bb4059775821cdb0ee0ed16359ae",
+      "infohash": "7d6fc9f39cb758922f5a13e5193bcb6b925a8952",
+      "infohash_v2": "1b2cfbba0177d0e4e0fe36669cef3f3cf3bc7d2051dc2361ec79757c19f88e29",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:48:35.264Z",
+      "magnet": "magnet:?xt=urn:btih:7d6fc9f39cb758922f5a13e5193bcb6b925a8952&xt=urn:btmh:12201b2cfbba0177d0e4e0fe36669cef3f3cf3bc7d2051dc2361ec79757c19f88e29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYudsky%2Fimage_classification%2Ff1eabe1a0316bb4059775821cdb0ee0ed16359ae%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7d6fc9f39cb758922f5a13e5193bcb6b925a8952&xt=urn:btmh:12201b2cfbba0177d0e4e0fe36669cef3f3cf3bc7d2051dc2361ec79757c19f88e29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYudsky%2Fimage_classification%2Ff1eabe1a0316bb4059775821cdb0ee0ed16359ae%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/gemma-3-12b-deepseek-r1-v2-bf16",
+  "fetched_at": "2026-12-19T07:26:29.551635+00:00",
+  "owner": "ykarout",
+  "model": "gemma-3-12b-deepseek-r1-v2-bf16",
+  "swarms": [
+    {
+      "id": "a96c945a-f98b-4710-b70d-62c3206a58f0",
+      "revision": "96a0c7e72240a29f3e2af1bbdf88de78db3527fe",
+      "magnet": "magnet:?xt=urn:btih:1dcb3d486f6002b41396522cf92b9d7644139d13&xt=urn:btmh:12206e9da78b8f21d5e66021411588913be7a931eb6d10895f84e9a83dd26ca9b949&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fgemma-3-12b-deepseek-r1-v2-bf16%2F96a0c7e72240a29f3e2af1bbdf88de78db3527fe%2F",
+      "infohash": "1dcb3d486f6002b41396522cf92b9d7644139d13",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:24:20.074Z",
+      "infohashV2": "6e9da78b8f21d5e66021411588913be7a931eb6d10895f84e9a83dd26ca9b949",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "96a0c7e72240a29f3e2af1bbdf88de78db3527fe",
+      "infohash": "1dcb3d486f6002b41396522cf92b9d7644139d13",
+      "infohash_v2": "6e9da78b8f21d5e66021411588913be7a931eb6d10895f84e9a83dd26ca9b949",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:24:20.074Z",
+      "magnet": "magnet:?xt=urn:btih:1dcb3d486f6002b41396522cf92b9d7644139d13&xt=urn:btmh:12206e9da78b8f21d5e66021411588913be7a931eb6d10895f84e9a83dd26ca9b949&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fgemma-3-12b-deepseek-r1-v2-bf16%2F96a0c7e72240a29f3e2af1bbdf88de78db3527fe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1dcb3d486f6002b41396522cf92b9d7644139d13&xt=urn:btmh:12206e9da78b8f21d5e66021411588913be7a931eb6d10895f84e9a83dd26ca9b949&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fgemma-3-12b-deepseek-r1-v2-bf16%2F96a0c7e72240a29f3e2af1bbdf88de78db3527fe%2F"
+  ],
+  "torrents": []
+}

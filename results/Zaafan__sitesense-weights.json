@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zaafan/sitesense-weights",
+  "fetched_at": "2026-12-19T08:49:12.851096+00:00",
+  "owner": "Zaafan",
+  "model": "sitesense-weights",
+  "swarms": [
+    {
+      "id": "3901035b-c09c-4ec7-98c0-7c0c654e8297",
+      "revision": "fbd10046b21165dde1579346c0d2c5ab00b61caa",
+      "magnet": "magnet:?xt=urn:btih:96cce951fc0a15c66445c48eda53c1b53f76174a&xt=urn:btmh:122001289aaca2d32ebfe7a6e9821bf0462c9b8dad4e41c2af31e4f6800be2a0c769&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaafan%2Fsitesense-weights%2Ffbd10046b21165dde1579346c0d2c5ab00b61caa%2F",
+      "infohash": "96cce951fc0a15c66445c48eda53c1b53f76174a",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T09:50:49.263Z",
+      "infohashV2": "01289aaca2d32ebfe7a6e9821bf0462c9b8dad4e41c2af31e4f6800be2a0c769",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fbd10046b21165dde1579346c0d2c5ab00b61caa",
+      "infohash": "96cce951fc0a15c66445c48eda53c1b53f76174a",
+      "infohash_v2": "01289aaca2d32ebfe7a6e9821bf0462c9b8dad4e41c2af31e4f6800be2a0c769",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T09:50:49.263Z",
+      "magnet": "magnet:?xt=urn:btih:96cce951fc0a15c66445c48eda53c1b53f76174a&xt=urn:btmh:122001289aaca2d32ebfe7a6e9821bf0462c9b8dad4e41c2af31e4f6800be2a0c769&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaafan%2Fsitesense-weights%2Ffbd10046b21165dde1579346c0d2c5ab00b61caa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:96cce951fc0a15c66445c48eda53c1b53f76174a&xt=urn:btmh:122001289aaca2d32ebfe7a6e9821bf0462c9b8dad4e41c2af31e4f6800be2a0c769&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaafan%2Fsitesense-weights%2Ffbd10046b21165dde1579346c0d2c5ab00b61caa%2F"
+  ],
+  "torrents": []
+}

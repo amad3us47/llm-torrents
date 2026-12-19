@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yaongi/HybriKo-117M-Exp6-FunctionCall",
+  "fetched_at": "2026-12-19T06:48:58.910055+00:00",
+  "owner": "Yaongi",
+  "model": "HybriKo-117M-Exp6-FunctionCall",
+  "swarms": [
+    {
+      "id": "79f871bd-a06e-4f2b-b2b1-bde2bd0c2869",
+      "revision": "b73205a9ce05fe2ff2f2d3285cb5b14af56213dc",
+      "magnet": "magnet:?xt=urn:btih:97344e2c3d9c770d1ffe8164bf0293d204a6f1f7&xt=urn:btmh:1220d4390259e94b08233b1ec51a28acea3b0029411613723c4c5f2391543bff5ed0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaongi%2FHybriKo-117M-Exp6-FunctionCall%2Fb73205a9ce05fe2ff2f2d3285cb5b14af56213dc%2F",
+      "infohash": "97344e2c3d9c770d1ffe8164bf0293d204a6f1f7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T18:49:14.957Z",
+      "infohashV2": "d4390259e94b08233b1ec51a28acea3b0029411613723c4c5f2391543bff5ed0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b73205a9ce05fe2ff2f2d3285cb5b14af56213dc",
+      "infohash": "97344e2c3d9c770d1ffe8164bf0293d204a6f1f7",
+      "infohash_v2": "d4390259e94b08233b1ec51a28acea3b0029411613723c4c5f2391543bff5ed0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T18:49:14.957Z",
+      "magnet": "magnet:?xt=urn:btih:97344e2c3d9c770d1ffe8164bf0293d204a6f1f7&xt=urn:btmh:1220d4390259e94b08233b1ec51a28acea3b0029411613723c4c5f2391543bff5ed0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaongi%2FHybriKo-117M-Exp6-FunctionCall%2Fb73205a9ce05fe2ff2f2d3285cb5b14af56213dc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:97344e2c3d9c770d1ffe8164bf0293d204a6f1f7&xt=urn:btmh:1220d4390259e94b08233b1ec51a28acea3b0029411613723c4c5f2391543bff5ed0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaongi%2FHybriKo-117M-Exp6-FunctionCall%2Fb73205a9ce05fe2ff2f2d3285cb5b14af56213dc%2F"
+  ],
+  "torrents": []
+}

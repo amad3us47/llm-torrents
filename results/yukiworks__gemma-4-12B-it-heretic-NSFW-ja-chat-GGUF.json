@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yukiworks/gemma-4-12B-it-heretic-NSFW-ja-chat-GGUF",
+  "fetched_at": "2026-12-19T08:32:06.545239+00:00",
+  "owner": "yukiworks",
+  "model": "gemma-4-12B-it-heretic-NSFW-ja-chat-GGUF",
+  "swarms": [
+    {
+      "id": "599238ae-f602-4a95-a343-825cee8311cc",
+      "revision": "a897dc42ea31838dde86424306878a5d7c5e8bb3",
+      "magnet": "magnet:?xt=urn:btih:a98e3e6b37deaf8ff5b26a6dc93475085d05515b&xt=urn:btmh:122073c6873d524b52f5fcba1139bda6b4b291f5da3c95b9c78b8f9ee55949fbbc70&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2Fgemma-4-12B-it-heretic-NSFW-ja-chat-GGUF%2Fa897dc42ea31838dde86424306878a5d7c5e8bb3%2F",
+      "infohash": "a98e3e6b37deaf8ff5b26a6dc93475085d05515b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-04T01:47:27.944Z",
+      "infohashV2": "73c6873d524b52f5fcba1139bda6b4b291f5da3c95b9c78b8f9ee55949fbbc70",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a897dc42ea31838dde86424306878a5d7c5e8bb3",
+      "infohash": "a98e3e6b37deaf8ff5b26a6dc93475085d05515b",
+      "infohash_v2": "73c6873d524b52f5fcba1139bda6b4b291f5da3c95b9c78b8f9ee55949fbbc70",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-04T01:47:27.944Z",
+      "magnet": "magnet:?xt=urn:btih:a98e3e6b37deaf8ff5b26a6dc93475085d05515b&xt=urn:btmh:122073c6873d524b52f5fcba1139bda6b4b291f5da3c95b9c78b8f9ee55949fbbc70&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2Fgemma-4-12B-it-heretic-NSFW-ja-chat-GGUF%2Fa897dc42ea31838dde86424306878a5d7c5e8bb3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a98e3e6b37deaf8ff5b26a6dc93475085d05515b&xt=urn:btmh:122073c6873d524b52f5fcba1139bda6b4b291f5da3c95b9c78b8f9ee55949fbbc70&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2Fgemma-4-12B-it-heretic-NSFW-ja-chat-GGUF%2Fa897dc42ea31838dde86424306878a5d7c5e8bb3%2F"
+  ],
+  "torrents": []
+}

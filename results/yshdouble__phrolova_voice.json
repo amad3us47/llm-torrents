@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yshdouble/phrolova_voice",
+  "fetched_at": "2026-12-19T08:11:39.872499+00:00",
+  "owner": "yshdouble",
+  "model": "phrolova_voice",
+  "swarms": [
+    {
+      "id": "748e0e5d-db5e-4649-86fa-af190ae9858c",
+      "revision": "42fd73ab847f7bd8f70cd11ed4d24d1b804d12d5",
+      "magnet": "magnet:?xt=urn:btih:80aba0ce9db1fe17d7fbb627fe27ba4d965deb85&xt=urn:btmh:122014af08fdf47b55cad902ccd570d60fc389e928257b161bdbab8fb081ee9ae6e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyshdouble%2Fphrolova_voice%2F42fd73ab847f7bd8f70cd11ed4d24d1b804d12d5%2F",
+      "infohash": "80aba0ce9db1fe17d7fbb627fe27ba4d965deb85",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T15:40:32.071Z",
+      "infohashV2": "14af08fdf47b55cad902ccd570d60fc389e928257b161bdbab8fb081ee9ae6e8",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "42fd73ab847f7bd8f70cd11ed4d24d1b804d12d5",
+      "infohash": "80aba0ce9db1fe17d7fbb627fe27ba4d965deb85",
+      "infohash_v2": "14af08fdf47b55cad902ccd570d60fc389e928257b161bdbab8fb081ee9ae6e8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T15:40:32.071Z",
+      "magnet": "magnet:?xt=urn:btih:80aba0ce9db1fe17d7fbb627fe27ba4d965deb85&xt=urn:btmh:122014af08fdf47b55cad902ccd570d60fc389e928257b161bdbab8fb081ee9ae6e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyshdouble%2Fphrolova_voice%2F42fd73ab847f7bd8f70cd11ed4d24d1b804d12d5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:80aba0ce9db1fe17d7fbb627fe27ba4d965deb85&xt=urn:btmh:122014af08fdf47b55cad902ccd570d60fc389e928257b161bdbab8fb081ee9ae6e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyshdouble%2Fphrolova_voice%2F42fd73ab847f7bd8f70cd11ed4d24d1b804d12d5%2F"
+  ],
+  "torrents": []
+}

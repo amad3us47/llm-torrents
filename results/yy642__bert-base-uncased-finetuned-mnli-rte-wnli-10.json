@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yy642/bert-base-uncased-finetuned-mnli-rte-wnli-10",
+  "fetched_at": "2026-12-19T08:46:57.492488+00:00",
+  "owner": "yy642",
+  "model": "bert-base-uncased-finetuned-mnli-rte-wnli-10",
+  "swarms": [
+    {
+      "id": "5c470541-9ef2-4927-a41b-067d19e93469",
+      "revision": "3216942fb3c2e495aea19b7bf9d56eb2fbed6d58",
+      "magnet": "magnet:?xt=urn:btih:b16a4bc1729c3446a2bcd59434852b640fb3fd6b&xt=urn:btmh:12207f866e030131778af7e0385dc874b563c75858351697bebdf542009385abaacd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyy642%2Fbert-base-uncased-finetuned-mnli-rte-wnli-10%2F3216942fb3c2e495aea19b7bf9d56eb2fbed6d58%2F",
+      "infohash": "b16a4bc1729c3446a2bcd59434852b640fb3fd6b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T12:02:16.330Z",
+      "infohashV2": "7f866e030131778af7e0385dc874b563c75858351697bebdf542009385abaacd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3216942fb3c2e495aea19b7bf9d56eb2fbed6d58",
+      "infohash": "b16a4bc1729c3446a2bcd59434852b640fb3fd6b",
+      "infohash_v2": "7f866e030131778af7e0385dc874b563c75858351697bebdf542009385abaacd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T12:02:16.330Z",
+      "magnet": "magnet:?xt=urn:btih:b16a4bc1729c3446a2bcd59434852b640fb3fd6b&xt=urn:btmh:12207f866e030131778af7e0385dc874b563c75858351697bebdf542009385abaacd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyy642%2Fbert-base-uncased-finetuned-mnli-rte-wnli-10%2F3216942fb3c2e495aea19b7bf9d56eb2fbed6d58%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b16a4bc1729c3446a2bcd59434852b640fb3fd6b&xt=urn:btmh:12207f866e030131778af7e0385dc874b563c75858351697bebdf542009385abaacd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyy642%2Fbert-base-uncased-finetuned-mnli-rte-wnli-10%2F3216942fb3c2e495aea19b7bf9d56eb2fbed6d58%2F"
+  ],
+  "torrents": []
+}

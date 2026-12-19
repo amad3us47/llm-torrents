@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoshitomo-matsubara/bert-large-uncased-sst2",
+  "fetched_at": "2026-12-19T07:47:12.479557+00:00",
+  "owner": "yoshitomo-matsubara",
+  "model": "bert-large-uncased-sst2",
+  "swarms": [
+    {
+      "id": "bcd0dba4-5a54-48ee-9f39-a829740c80cd",
+      "revision": "d8cc7f1e41875190147b5aa69cacab56101467fd",
+      "magnet": "magnet:?xt=urn:btih:e4897754ce84d44296d2585e6244f6cc1ed31f1a&xt=urn:btmh:12203374c5b2ab04a8eef3adadc51f6dd905c267579ca64b12647a1df587ad228adc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-large-uncased-sst2%2Fd8cc7f1e41875190147b5aa69cacab56101467fd%2F",
+      "infohash": "e4897754ce84d44296d2585e6244f6cc1ed31f1a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:53:48.306Z",
+      "infohashV2": "3374c5b2ab04a8eef3adadc51f6dd905c267579ca64b12647a1df587ad228adc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d8cc7f1e41875190147b5aa69cacab56101467fd",
+      "infohash": "e4897754ce84d44296d2585e6244f6cc1ed31f1a",
+      "infohash_v2": "3374c5b2ab04a8eef3adadc51f6dd905c267579ca64b12647a1df587ad228adc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:53:48.306Z",
+      "magnet": "magnet:?xt=urn:btih:e4897754ce84d44296d2585e6244f6cc1ed31f1a&xt=urn:btmh:12203374c5b2ab04a8eef3adadc51f6dd905c267579ca64b12647a1df587ad228adc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-large-uncased-sst2%2Fd8cc7f1e41875190147b5aa69cacab56101467fd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e4897754ce84d44296d2585e6244f6cc1ed31f1a&xt=urn:btmh:12203374c5b2ab04a8eef3adadc51f6dd905c267579ca64b12647a1df587ad228adc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-large-uncased-sst2%2Fd8cc7f1e41875190147b5aa69cacab56101467fd%2F"
+  ],
+  "torrents": []
+}

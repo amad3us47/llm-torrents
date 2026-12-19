@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Wide-ResNet-101-2-QC",
+  "fetched_at": "2026-12-19T06:19:09.086525+00:00",
+  "owner": "Xylolabs",
+  "model": "Wide-ResNet-101-2-QC",
+  "swarms": [
+    {
+      "id": "cb0f380f-7ff7-4af8-b6c9-703dcb616c47",
+      "revision": "b128ad12b11d8114b1084f3c8afa203a1dc002a7",
+      "magnet": "magnet:?xt=urn:btih:399da9424bf57b407471ab56274ec40c19b2ac0c&xt=urn:btmh:1220211dbf783af64651c255c9be2cc8a9c32255f130905ab1871a637fa5820c1fef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FWide-ResNet-101-2-QC%2Fb128ad12b11d8114b1084f3c8afa203a1dc002a7%2F",
+      "infohash": "399da9424bf57b407471ab56274ec40c19b2ac0c",
+      "license": "bsd-3-clause",
+      "reviewedAt": "2026-12-17T03:50:11.890Z",
+      "infohashV2": "211dbf783af64651c255c9be2cc8a9c32255f130905ab1871a637fa5820c1fef",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b128ad12b11d8114b1084f3c8afa203a1dc002a7",
+      "infohash": "399da9424bf57b407471ab56274ec40c19b2ac0c",
+      "infohash_v2": "211dbf783af64651c255c9be2cc8a9c32255f130905ab1871a637fa5820c1fef",
+      "license": "bsd-3-clause",
+      "reviewed_at": "2026-12-17T03:50:11.890Z",
+      "magnet": "magnet:?xt=urn:btih:399da9424bf57b407471ab56274ec40c19b2ac0c&xt=urn:btmh:1220211dbf783af64651c255c9be2cc8a9c32255f130905ab1871a637fa5820c1fef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FWide-ResNet-101-2-QC%2Fb128ad12b11d8114b1084f3c8afa203a1dc002a7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:399da9424bf57b407471ab56274ec40c19b2ac0c&xt=urn:btmh:1220211dbf783af64651c255c9be2cc8a9c32255f130905ab1871a637fa5820c1fef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FWide-ResNet-101-2-QC%2Fb128ad12b11d8114b1084f3c8afa203a1dc002a7%2F"
+  ],
+  "torrents": []
+}

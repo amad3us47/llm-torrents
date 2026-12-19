@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeahbeen/Yuan-embedding-2.0-zh-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T07:01:19.223849+00:00",
+  "owner": "yeahbeen",
+  "model": "Yuan-embedding-2.0-zh-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "17726a61-c3d1-4f7b-9d8a-23b3c5b4d781",
+      "revision": "5625730884bdfee4f92e4918d13be89e4149ec2b",
+      "magnet": "magnet:?xt=urn:btih:3ba3012844a2a31a8fd60bb67c441750493ff594&xt=urn:btmh:1220ff64511e03ae281945f44d75655e8aa0a740b02508180a408320b6bd1520a7d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahbeen%2FYuan-embedding-2.0-zh-Q4_K_M-GGUF%2F5625730884bdfee4f92e4918d13be89e4149ec2b%2F",
+      "infohash": "3ba3012844a2a31a8fd60bb67c441750493ff594",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T14:36:53.422Z",
+      "infohashV2": "ff64511e03ae281945f44d75655e8aa0a740b02508180a408320b6bd1520a7d6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5625730884bdfee4f92e4918d13be89e4149ec2b",
+      "infohash": "3ba3012844a2a31a8fd60bb67c441750493ff594",
+      "infohash_v2": "ff64511e03ae281945f44d75655e8aa0a740b02508180a408320b6bd1520a7d6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T14:36:53.422Z",
+      "magnet": "magnet:?xt=urn:btih:3ba3012844a2a31a8fd60bb67c441750493ff594&xt=urn:btmh:1220ff64511e03ae281945f44d75655e8aa0a740b02508180a408320b6bd1520a7d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahbeen%2FYuan-embedding-2.0-zh-Q4_K_M-GGUF%2F5625730884bdfee4f92e4918d13be89e4149ec2b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3ba3012844a2a31a8fd60bb67c441750493ff594&xt=urn:btmh:1220ff64511e03ae281945f44d75655e8aa0a740b02508180a408320b6bd1520a7d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahbeen%2FYuan-embedding-2.0-zh-Q4_K_M-GGUF%2F5625730884bdfee4f92e4918d13be89e4149ec2b%2F"
+  ],
+  "torrents": []
+}

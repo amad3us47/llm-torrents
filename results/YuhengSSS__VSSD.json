@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuhengSSS/VSSD",
+  "fetched_at": "2026-12-19T08:28:03.566678+00:00",
+  "owner": "YuhengSSS",
+  "model": "VSSD",
+  "swarms": [
+    {
+      "id": "fb920521-dbf1-4682-b9d9-260894037e94",
+      "revision": "6cca7bc45fc23510e760f77586da2d38882b46c3",
+      "magnet": "magnet:?xt=urn:btih:b4a8c830221dd9d286743ae7876c62f6429185fe&xt=urn:btmh:12206bc748890f71c74d68481917ed9b7e430f841908a82872624d7294cc545da287&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuhengSSS%2FVSSD%2F6cca7bc45fc23510e760f77586da2d38882b46c3%2F",
+      "infohash": "b4a8c830221dd9d286743ae7876c62f6429185fe",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T00:57:55.513Z",
+      "infohashV2": "6bc748890f71c74d68481917ed9b7e430f841908a82872624d7294cc545da287",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6cca7bc45fc23510e760f77586da2d38882b46c3",
+      "infohash": "b4a8c830221dd9d286743ae7876c62f6429185fe",
+      "infohash_v2": "6bc748890f71c74d68481917ed9b7e430f841908a82872624d7294cc545da287",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T00:57:55.513Z",
+      "magnet": "magnet:?xt=urn:btih:b4a8c830221dd9d286743ae7876c62f6429185fe&xt=urn:btmh:12206bc748890f71c74d68481917ed9b7e430f841908a82872624d7294cc545da287&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuhengSSS%2FVSSD%2F6cca7bc45fc23510e760f77586da2d38882b46c3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b4a8c830221dd9d286743ae7876c62f6429185fe&xt=urn:btmh:12206bc748890f71c74d68481917ed9b7e430f841908a82872624d7294cc545da287&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuhengSSS%2FVSSD%2F6cca7bc45fc23510e760f77586da2d38882b46c3%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youknownothing/Flux-Checkpoint",
+  "fetched_at": "2026-12-19T07:48:52.412203+00:00",
+  "owner": "youknownothing",
+  "model": "Flux-Checkpoint",
+  "swarms": [
+    {
+      "id": "02554331-c81b-47bf-8e25-71114b3aa9c2",
+      "revision": "f606ff28243510ca5ae1bbb7119d8e6ec8f6289c",
+      "magnet": "magnet:?xt=urn:btih:5cfa9bb1235a36be9fa106064598e3948ff7e23c&xt=urn:btmh:122094fb3d0c69584d1183eea2af58d2603e6562e40de3ab9d7d4703a7639a1c481a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouknownothing%2FFlux-Checkpoint%2Ff606ff28243510ca5ae1bbb7119d8e6ec8f6289c%2F",
+      "infohash": "5cfa9bb1235a36be9fa106064598e3948ff7e23c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T01:46:35.598Z",
+      "infohashV2": "94fb3d0c69584d1183eea2af58d2603e6562e40de3ab9d7d4703a7639a1c481a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f606ff28243510ca5ae1bbb7119d8e6ec8f6289c",
+      "infohash": "5cfa9bb1235a36be9fa106064598e3948ff7e23c",
+      "infohash_v2": "94fb3d0c69584d1183eea2af58d2603e6562e40de3ab9d7d4703a7639a1c481a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T01:46:35.598Z",
+      "magnet": "magnet:?xt=urn:btih:5cfa9bb1235a36be9fa106064598e3948ff7e23c&xt=urn:btmh:122094fb3d0c69584d1183eea2af58d2603e6562e40de3ab9d7d4703a7639a1c481a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouknownothing%2FFlux-Checkpoint%2Ff606ff28243510ca5ae1bbb7119d8e6ec8f6289c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5cfa9bb1235a36be9fa106064598e3948ff7e23c&xt=urn:btmh:122094fb3d0c69584d1183eea2af58d2603e6562e40de3ab9d7d4703a7639a1c481a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouknownothing%2FFlux-Checkpoint%2Ff606ff28243510ca5ae1bbb7119d8e6ec8f6289c%2F"
+  ],
+  "torrents": []
+}

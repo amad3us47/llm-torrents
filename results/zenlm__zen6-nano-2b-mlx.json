@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen6-nano-2b-mlx",
+  "fetched_at": "2026-12-19T09:14:46.540695+00:00",
+  "owner": "zenlm",
+  "model": "zen6-nano-2b-mlx",
+  "swarms": [
+    {
+      "id": "7c8c5a97-78a7-4277-8c51-765973d5bebf",
+      "revision": "0955771c0857ecfc255fb80bae44d5e4c1889312",
+      "magnet": "magnet:?xt=urn:btih:8a441f90a2ac536476e5f8cbda8b824cf49e316e&xt=urn:btmh:122038d6967fbc95a85ad523a66e6dd9e4eb3d85ff18b5f4c9c160ae13bbccf9771f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen6-nano-2b-mlx%2F0955771c0857ecfc255fb80bae44d5e4c1889312%2F",
+      "infohash": "8a441f90a2ac536476e5f8cbda8b824cf49e316e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-17T16:14:52.501Z",
+      "infohashV2": "38d6967fbc95a85ad523a66e6dd9e4eb3d85ff18b5f4c9c160ae13bbccf9771f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0955771c0857ecfc255fb80bae44d5e4c1889312",
+      "infohash": "8a441f90a2ac536476e5f8cbda8b824cf49e316e",
+      "infohash_v2": "38d6967fbc95a85ad523a66e6dd9e4eb3d85ff18b5f4c9c160ae13bbccf9771f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-17T16:14:52.501Z",
+      "magnet": "magnet:?xt=urn:btih:8a441f90a2ac536476e5f8cbda8b824cf49e316e&xt=urn:btmh:122038d6967fbc95a85ad523a66e6dd9e4eb3d85ff18b5f4c9c160ae13bbccf9771f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen6-nano-2b-mlx%2F0955771c0857ecfc255fb80bae44d5e4c1889312%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8a441f90a2ac536476e5f8cbda8b824cf49e316e&xt=urn:btmh:122038d6967fbc95a85ad523a66e6dd9e4eb3d85ff18b5f4c9c160ae13bbccf9771f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen6-nano-2b-mlx%2F0955771c0857ecfc255fb80bae44d5e4c1889312%2F"
+  ],
+  "torrents": []
+}

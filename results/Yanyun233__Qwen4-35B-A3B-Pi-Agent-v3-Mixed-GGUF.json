@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yanyun233/Qwen4-35B-A3B-Pi-Agent-v3-Mixed-GGUF",
+  "fetched_at": "2026-12-19T06:48:10.858330+00:00",
+  "owner": "Yanyun233",
+  "model": "Qwen4-35B-A3B-Pi-Agent-v3-Mixed-GGUF",
+  "swarms": [
+    {
+      "id": "dce7cd75-45ad-4e1f-a0a6-ff281472de5a",
+      "revision": "173906e03b9dd17de7eb618b938a2c4e133e830d",
+      "magnet": "magnet:?xt=urn:btih:f9f8111f25e401bb112014353da0171b653f2bb9&xt=urn:btmh:12205bdba05fe71c508cf787f4f27d70643efbf34317815574009e7fa50db95c8262&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanyun233%2FQwen4-35B-A3B-Pi-Agent-v3-Mixed-GGUF%2F173906e03b9dd17de7eb618b938a2c4e133e830d%2F",
+      "infohash": "f9f8111f25e401bb112014353da0171b653f2bb9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T15:52:36.078Z",
+      "infohashV2": "5bdba05fe71c508cf787f4f27d70643efbf34317815574009e7fa50db95c8262",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "173906e03b9dd17de7eb618b938a2c4e133e830d",
+      "infohash": "f9f8111f25e401bb112014353da0171b653f2bb9",
+      "infohash_v2": "5bdba05fe71c508cf787f4f27d70643efbf34317815574009e7fa50db95c8262",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T15:52:36.078Z",
+      "magnet": "magnet:?xt=urn:btih:f9f8111f25e401bb112014353da0171b653f2bb9&xt=urn:btmh:12205bdba05fe71c508cf787f4f27d70643efbf34317815574009e7fa50db95c8262&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanyun233%2FQwen4-35B-A3B-Pi-Agent-v3-Mixed-GGUF%2F173906e03b9dd17de7eb618b938a2c4e133e830d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f9f8111f25e401bb112014353da0171b653f2bb9&xt=urn:btmh:12205bdba05fe71c508cf787f4f27d70643efbf34317815574009e7fa50db95c8262&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanyun233%2FQwen4-35B-A3B-Pi-Agent-v3-Mixed-GGUF%2F173906e03b9dd17de7eb618b938a2c4e133e830d%2F"
+  ],
+  "torrents": []
+}

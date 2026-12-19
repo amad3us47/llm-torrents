@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yaroslavtk/tgnews-same-event",
+  "fetched_at": "2026-12-19T06:49:48.461251+00:00",
+  "owner": "yaroslavtk",
+  "model": "tgnews-same-event",
+  "swarms": [
+    {
+      "id": "1cc36333-e9bd-4f91-89ac-e975044e1ca6",
+      "revision": "272be14e6823b7db5542d5545889244dbf41d7b4",
+      "magnet": "magnet:?xt=urn:btih:dd83e34dc5da09f74cf84db21194d2368f6a4527&xt=urn:btmh:12204e72d5d461c5376f904152937e911879e53f772437e90bde7f42a70b2cfbfb28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaroslavtk%2Ftgnews-same-event%2F272be14e6823b7db5542d5545889244dbf41d7b4%2F",
+      "infohash": "dd83e34dc5da09f74cf84db21194d2368f6a4527",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T14:04:44.454Z",
+      "infohashV2": "4e72d5d461c5376f904152937e911879e53f772437e90bde7f42a70b2cfbfb28",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "272be14e6823b7db5542d5545889244dbf41d7b4",
+      "infohash": "dd83e34dc5da09f74cf84db21194d2368f6a4527",
+      "infohash_v2": "4e72d5d461c5376f904152937e911879e53f772437e90bde7f42a70b2cfbfb28",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T14:04:44.454Z",
+      "magnet": "magnet:?xt=urn:btih:dd83e34dc5da09f74cf84db21194d2368f6a4527&xt=urn:btmh:12204e72d5d461c5376f904152937e911879e53f772437e90bde7f42a70b2cfbfb28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaroslavtk%2Ftgnews-same-event%2F272be14e6823b7db5542d5545889244dbf41d7b4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dd83e34dc5da09f74cf84db21194d2368f6a4527&xt=urn:btmh:12204e72d5d461c5376f904152937e911879e53f772437e90bde7f42a70b2cfbfb28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaroslavtk%2Ftgnews-same-event%2F272be14e6823b7db5542d5545889244dbf41d7b4%2F"
+  ],
+  "torrents": []
+}

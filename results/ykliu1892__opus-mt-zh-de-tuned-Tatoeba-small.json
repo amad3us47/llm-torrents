@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykliu1892/opus-mt-zh-de-tuned-Tatoeba-small",
+  "fetched_at": "2026-12-19T07:28:32.658159+00:00",
+  "owner": "ykliu1892",
+  "model": "opus-mt-zh-de-tuned-Tatoeba-small",
+  "swarms": [
+    {
+      "id": "6ee81f3e-45b1-408f-9ea2-4725337c6512",
+      "revision": "a9a3017a8ba23bda34f6f62279377bee17542ef5",
+      "magnet": "magnet:?xt=urn:btih:98db2e786ce78d66b32e48ee61873bc0a6297c50&xt=urn:btmh:1220dcec5e31f80c8e409d007230cd6f599b806b5158fb2e8d8f13f617def90388e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykliu1892%2Fopus-mt-zh-de-tuned-Tatoeba-small%2Fa9a3017a8ba23bda34f6f62279377bee17542ef5%2F",
+      "infohash": "98db2e786ce78d66b32e48ee61873bc0a6297c50",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:39:43.562Z",
+      "infohashV2": "dcec5e31f80c8e409d007230cd6f599b806b5158fb2e8d8f13f617def90388e5",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a9a3017a8ba23bda34f6f62279377bee17542ef5",
+      "infohash": "98db2e786ce78d66b32e48ee61873bc0a6297c50",
+      "infohash_v2": "dcec5e31f80c8e409d007230cd6f599b806b5158fb2e8d8f13f617def90388e5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:39:43.562Z",
+      "magnet": "magnet:?xt=urn:btih:98db2e786ce78d66b32e48ee61873bc0a6297c50&xt=urn:btmh:1220dcec5e31f80c8e409d007230cd6f599b806b5158fb2e8d8f13f617def90388e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykliu1892%2Fopus-mt-zh-de-tuned-Tatoeba-small%2Fa9a3017a8ba23bda34f6f62279377bee17542ef5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:98db2e786ce78d66b32e48ee61873bc0a6297c50&xt=urn:btmh:1220dcec5e31f80c8e409d007230cd6f599b806b5158fb2e8d8f13f617def90388e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykliu1892%2Fopus-mt-zh-de-tuned-Tatoeba-small%2Fa9a3017a8ba23bda34f6f62279377bee17542ef5%2F"
+  ],
+  "torrents": []
+}

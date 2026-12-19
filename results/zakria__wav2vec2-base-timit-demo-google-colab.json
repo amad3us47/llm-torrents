@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zakria/wav2vec2-base-timit-demo-google-colab",
+  "fetched_at": "2026-12-19T08:57:19.639394+00:00",
+  "owner": "zakria",
+  "model": "wav2vec2-base-timit-demo-google-colab",
+  "swarms": [
+    {
+      "id": "c359d1d8-da3b-4283-b4fc-98bd43d0aac2",
+      "revision": "515b2d64fd17cf6ac42bc7ca296666daff95ca32",
+      "magnet": "magnet:?xt=urn:btih:8229006d74dbdf68fa4808270b18b7544b27fdfe&xt=urn:btmh:1220dee964063499102f95956fc6963297fb744fa6625867b5e4f3ebcad125e7f4a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakria%2Fwav2vec2-base-timit-demo-google-colab%2F515b2d64fd17cf6ac42bc7ca296666daff95ca32%2F",
+      "infohash": "8229006d74dbdf68fa4808270b18b7544b27fdfe",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T05:23:34.939Z",
+      "infohashV2": "dee964063499102f95956fc6963297fb744fa6625867b5e4f3ebcad125e7f4a5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "515b2d64fd17cf6ac42bc7ca296666daff95ca32",
+      "infohash": "8229006d74dbdf68fa4808270b18b7544b27fdfe",
+      "infohash_v2": "dee964063499102f95956fc6963297fb744fa6625867b5e4f3ebcad125e7f4a5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T05:23:34.939Z",
+      "magnet": "magnet:?xt=urn:btih:8229006d74dbdf68fa4808270b18b7544b27fdfe&xt=urn:btmh:1220dee964063499102f95956fc6963297fb744fa6625867b5e4f3ebcad125e7f4a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakria%2Fwav2vec2-base-timit-demo-google-colab%2F515b2d64fd17cf6ac42bc7ca296666daff95ca32%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8229006d74dbdf68fa4808270b18b7544b27fdfe&xt=urn:btmh:1220dee964063499102f95956fc6963297fb744fa6625867b5e4f3ebcad125e7f4a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakria%2Fwav2vec2-base-timit-demo-google-colab%2F515b2d64fd17cf6ac42bc7ca296666daff95ca32%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YakovElm/Apache20SetFitModel",
+  "fetched_at": "2026-12-19T06:27:14.164149+00:00",
+  "owner": "YakovElm",
+  "model": "Apache20SetFitModel",
+  "swarms": [
+    {
+      "id": "f1342b98-ea3d-4478-a824-eba876e5b282",
+      "revision": "561c7c31d017760d3cda29e6be8924ab980aed24",
+      "magnet": "magnet:?xt=urn:btih:fba615d7f37ee65726e98120e4f8ef47be72396a&xt=urn:btmh:12202e367c2cb12fcef022ccdd63800b27c915d548b9419ded893e0901fa0ac43299&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYakovElm%2FApache20SetFitModel%2F561c7c31d017760d3cda29e6be8924ab980aed24%2F",
+      "infohash": "fba615d7f37ee65726e98120e4f8ef47be72396a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T09:09:41.291Z",
+      "infohashV2": "2e367c2cb12fcef022ccdd63800b27c915d548b9419ded893e0901fa0ac43299",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "561c7c31d017760d3cda29e6be8924ab980aed24",
+      "infohash": "fba615d7f37ee65726e98120e4f8ef47be72396a",
+      "infohash_v2": "2e367c2cb12fcef022ccdd63800b27c915d548b9419ded893e0901fa0ac43299",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T09:09:41.291Z",
+      "magnet": "magnet:?xt=urn:btih:fba615d7f37ee65726e98120e4f8ef47be72396a&xt=urn:btmh:12202e367c2cb12fcef022ccdd63800b27c915d548b9419ded893e0901fa0ac43299&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYakovElm%2FApache20SetFitModel%2F561c7c31d017760d3cda29e6be8924ab980aed24%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fba615d7f37ee65726e98120e4f8ef47be72396a&xt=urn:btmh:12202e367c2cb12fcef022ccdd63800b27c915d548b9419ded893e0901fa0ac43299&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYakovElm%2FApache20SetFitModel%2F561c7c31d017760d3cda29e6be8924ab980aed24%2F"
+  ],
+  "torrents": []
+}

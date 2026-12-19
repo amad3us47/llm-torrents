@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOUSSEF88/opus-mt-fr-ar-finetuned-1",
+  "fetched_at": "2026-12-19T07:59:42.075245+00:00",
+  "owner": "YOUSSEF88",
+  "model": "opus-mt-fr-ar-finetuned-1",
+  "swarms": [
+    {
+      "id": "79c221fc-9e5f-42ad-a614-9923551c7e05",
+      "revision": "0ae46c82437af5089471837d01609da3b12aa2b0",
+      "magnet": "magnet:?xt=urn:btih:83497a344143245f35254cc9a16d4b1efb5e9ec5&xt=urn:btmh:1220cc1ec890c42e6bab830b5c8daf914742ab45e4add813ad15bd700178f3d5518a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOUSSEF88%2Fopus-mt-fr-ar-finetuned-1%2F0ae46c82437af5089471837d01609da3b12aa2b0%2F",
+      "infohash": "83497a344143245f35254cc9a16d4b1efb5e9ec5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T06:34:12.001Z",
+      "infohashV2": "cc1ec890c42e6bab830b5c8daf914742ab45e4add813ad15bd700178f3d5518a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0ae46c82437af5089471837d01609da3b12aa2b0",
+      "infohash": "83497a344143245f35254cc9a16d4b1efb5e9ec5",
+      "infohash_v2": "cc1ec890c42e6bab830b5c8daf914742ab45e4add813ad15bd700178f3d5518a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T06:34:12.001Z",
+      "magnet": "magnet:?xt=urn:btih:83497a344143245f35254cc9a16d4b1efb5e9ec5&xt=urn:btmh:1220cc1ec890c42e6bab830b5c8daf914742ab45e4add813ad15bd700178f3d5518a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOUSSEF88%2Fopus-mt-fr-ar-finetuned-1%2F0ae46c82437af5089471837d01609da3b12aa2b0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:83497a344143245f35254cc9a16d4b1efb5e9ec5&xt=urn:btmh:1220cc1ec890c42e6bab830b5c8daf914742ab45e4add813ad15bd700178f3d5518a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOUSSEF88%2Fopus-mt-fr-ar-finetuned-1%2F0ae46c82437af5089471837d01609da3b12aa2b0%2F"
+  ],
+  "torrents": []
+}

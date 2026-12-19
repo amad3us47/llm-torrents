@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodigest/Qwen3.8-27B-Uncensored-YMQ-MTP-GGUF",
+  "fetched_at": "2026-12-19T09:21:54.522557+00:00",
+  "owner": "zerodigest",
+  "model": "Qwen3.8-27B-Uncensored-YMQ-MTP-GGUF",
+  "swarms": [
+    {
+      "id": "2faa8017-9faa-4b96-8b9a-b6f9af6faec7",
+      "revision": "d0da06789c72ce94d75c17e539f2d6cc3f62f7aa",
+      "magnet": "magnet:?xt=urn:btih:c813f43789c3bb76073a486638b5f4f9578e9923&xt=urn:btmh:12207ce6602896585d678208ba929a450d7fae44a70531fd34c0af28d0b4ddd9f6f7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.8-27B-Uncensored-YMQ-MTP-GGUF%2Fd0da06789c72ce94d75c17e539f2d6cc3f62f7aa%2F",
+      "infohash": "c813f43789c3bb76073a486638b5f4f9578e9923",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T04:23:22.168Z",
+      "infohashV2": "7ce6602896585d678208ba929a450d7fae44a70531fd34c0af28d0b4ddd9f6f7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d0da06789c72ce94d75c17e539f2d6cc3f62f7aa",
+      "infohash": "c813f43789c3bb76073a486638b5f4f9578e9923",
+      "infohash_v2": "7ce6602896585d678208ba929a450d7fae44a70531fd34c0af28d0b4ddd9f6f7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T04:23:22.168Z",
+      "magnet": "magnet:?xt=urn:btih:c813f43789c3bb76073a486638b5f4f9578e9923&xt=urn:btmh:12207ce6602896585d678208ba929a450d7fae44a70531fd34c0af28d0b4ddd9f6f7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.8-27B-Uncensored-YMQ-MTP-GGUF%2Fd0da06789c72ce94d75c17e539f2d6cc3f62f7aa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c813f43789c3bb76073a486638b5f4f9578e9923&xt=urn:btmh:12207ce6602896585d678208ba929a450d7fae44a70531fd34c0af28d0b4ddd9f6f7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.8-27B-Uncensored-YMQ-MTP-GGUF%2Fd0da06789c72ce94d75c17e539f2d6cc3f62f7aa%2F"
+  ],
+  "torrents": []
+}

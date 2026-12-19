@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yava-code/Tessera-135M-Gate",
+  "fetched_at": "2026-12-19T06:56:18.544330+00:00",
+  "owner": "yava-code",
+  "model": "Tessera-135M-Gate",
+  "swarms": [
+    {
+      "id": "99caa84a-ae36-49a9-ba76-7ab4894a601d",
+      "revision": "4c542e3d8ac2e88eb332e3bc2b7b539e17564e50",
+      "magnet": "magnet:?xt=urn:btih:9feb77c28727d400888314b4338876e5923a43bb&xt=urn:btmh:1220922e54f9bb1b7e93856ea622d3f3cdc2fedaa21dd3b6a4dcda7a5bd3d5202a4f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyava-code%2FTessera-135M-Gate%2F4c542e3d8ac2e88eb332e3bc2b7b539e17564e50%2F",
+      "infohash": "9feb77c28727d400888314b4338876e5923a43bb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T21:57:36.422Z",
+      "infohashV2": "922e54f9bb1b7e93856ea622d3f3cdc2fedaa21dd3b6a4dcda7a5bd3d5202a4f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4c542e3d8ac2e88eb332e3bc2b7b539e17564e50",
+      "infohash": "9feb77c28727d400888314b4338876e5923a43bb",
+      "infohash_v2": "922e54f9bb1b7e93856ea622d3f3cdc2fedaa21dd3b6a4dcda7a5bd3d5202a4f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T21:57:36.422Z",
+      "magnet": "magnet:?xt=urn:btih:9feb77c28727d400888314b4338876e5923a43bb&xt=urn:btmh:1220922e54f9bb1b7e93856ea622d3f3cdc2fedaa21dd3b6a4dcda7a5bd3d5202a4f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyava-code%2FTessera-135M-Gate%2F4c542e3d8ac2e88eb332e3bc2b7b539e17564e50%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9feb77c28727d400888314b4338876e5923a43bb&xt=urn:btmh:1220922e54f9bb1b7e93856ea622d3f3cdc2fedaa21dd3b6a4dcda7a5bd3d5202a4f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyava-code%2FTessera-135M-Gate%2F4c542e3d8ac2e88eb332e3bc2b7b539e17564e50%2F"
+  ],
+  "torrents": []
+}

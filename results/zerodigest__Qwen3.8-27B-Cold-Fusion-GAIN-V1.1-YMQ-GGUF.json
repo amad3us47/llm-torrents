@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodigest/Qwen3.8-27B-Cold-Fusion-GAIN-V1.1-YMQ-GGUF",
+  "fetched_at": "2026-12-19T09:21:52.482085+00:00",
+  "owner": "zerodigest",
+  "model": "Qwen3.8-27B-Cold-Fusion-GAIN-V1.1-YMQ-GGUF",
+  "swarms": [
+    {
+      "id": "8bfa964c-cac4-4f10-9d42-52bc1b081bfe",
+      "revision": "b141a5d216afb7830a36748ceb04eab44a526786",
+      "magnet": "magnet:?xt=urn:btih:63525519dd132028e96f8db1607d160fc9c54858&xt=urn:btmh:1220318ebc50b9336323b79edb0afb1ec9ae39a4aa5d13f6d95462037ad9809aa087&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.8-27B-Cold-Fusion-GAIN-V1.1-YMQ-GGUF%2Fb141a5d216afb7830a36748ceb04eab44a526786%2F",
+      "infohash": "63525519dd132028e96f8db1607d160fc9c54858",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T04:10:15.494Z",
+      "infohashV2": "318ebc50b9336323b79edb0afb1ec9ae39a4aa5d13f6d95462037ad9809aa087",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b141a5d216afb7830a36748ceb04eab44a526786",
+      "infohash": "63525519dd132028e96f8db1607d160fc9c54858",
+      "infohash_v2": "318ebc50b9336323b79edb0afb1ec9ae39a4aa5d13f6d95462037ad9809aa087",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T04:10:15.494Z",
+      "magnet": "magnet:?xt=urn:btih:63525519dd132028e96f8db1607d160fc9c54858&xt=urn:btmh:1220318ebc50b9336323b79edb0afb1ec9ae39a4aa5d13f6d95462037ad9809aa087&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.8-27B-Cold-Fusion-GAIN-V1.1-YMQ-GGUF%2Fb141a5d216afb7830a36748ceb04eab44a526786%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:63525519dd132028e96f8db1607d160fc9c54858&xt=urn:btmh:1220318ebc50b9336323b79edb0afb1ec9ae39a4aa5d13f6d95462037ad9809aa087&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.8-27B-Cold-Fusion-GAIN-V1.1-YMQ-GGUF%2Fb141a5d216afb7830a36748ceb04eab44a526786%2F"
+  ],
+  "torrents": []
+}

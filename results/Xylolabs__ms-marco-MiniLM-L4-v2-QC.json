@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/ms-marco-MiniLM-L4-v2-QC",
+  "fetched_at": "2026-12-19T06:03:17.563526+00:00",
+  "owner": "Xylolabs",
+  "model": "ms-marco-MiniLM-L4-v2-QC",
+  "swarms": [
+    {
+      "id": "e33f65ff-2025-4b7b-a2fa-4cebeff856a4",
+      "revision": "00b71da6a54afd254a476267ca91a3772478332e",
+      "magnet": "magnet:?xt=urn:btih:d0d52fdf09ba4285bca12d6e396e89361243672f&xt=urn:btmh:12203f10d16d9ebf6d701d16f24c9954e5c53206fd5e69456575614b4ab44f73a6cb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fms-marco-MiniLM-L4-v2-QC%2F00b71da6a54afd254a476267ca91a3772478332e%2F",
+      "infohash": "d0d52fdf09ba4285bca12d6e396e89361243672f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T22:34:17.976Z",
+      "infohashV2": "3f10d16d9ebf6d701d16f24c9954e5c53206fd5e69456575614b4ab44f73a6cb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "00b71da6a54afd254a476267ca91a3772478332e",
+      "infohash": "d0d52fdf09ba4285bca12d6e396e89361243672f",
+      "infohash_v2": "3f10d16d9ebf6d701d16f24c9954e5c53206fd5e69456575614b4ab44f73a6cb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T22:34:17.976Z",
+      "magnet": "magnet:?xt=urn:btih:d0d52fdf09ba4285bca12d6e396e89361243672f&xt=urn:btmh:12203f10d16d9ebf6d701d16f24c9954e5c53206fd5e69456575614b4ab44f73a6cb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fms-marco-MiniLM-L4-v2-QC%2F00b71da6a54afd254a476267ca91a3772478332e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d0d52fdf09ba4285bca12d6e396e89361243672f&xt=urn:btmh:12203f10d16d9ebf6d701d16f24c9954e5c53206fd5e69456575614b4ab44f73a6cb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fms-marco-MiniLM-L4-v2-QC%2F00b71da6a54afd254a476267ca91a3772478332e%2F"
+  ],
+  "torrents": []
+}

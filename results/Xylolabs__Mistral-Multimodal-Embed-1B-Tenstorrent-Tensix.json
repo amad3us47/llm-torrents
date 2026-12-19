@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Mistral-Multimodal-Embed-1B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:03:05.274532+00:00",
+  "owner": "Xylolabs",
+  "model": "Mistral-Multimodal-Embed-1B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "69328c8c-93fa-4f3d-a013-4a5a01d7dd54",
+      "revision": "064099e8eac73bf26552ed318e552a65bb11ad3e",
+      "magnet": "magnet:?xt=urn:btih:124aad8960c8484cfe424e6bf2b3127280cd814c&xt=urn:btmh:1220129bbb810b04b2ad63a353a7fc5f581c850456e5fd0e548eeb509cf53e2a235d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-Multimodal-Embed-1B-Tenstorrent-Tensix%2F064099e8eac73bf26552ed318e552a65bb11ad3e%2F",
+      "infohash": "124aad8960c8484cfe424e6bf2b3127280cd814c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:14:13.838Z",
+      "infohashV2": "129bbb810b04b2ad63a353a7fc5f581c850456e5fd0e548eeb509cf53e2a235d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "064099e8eac73bf26552ed318e552a65bb11ad3e",
+      "infohash": "124aad8960c8484cfe424e6bf2b3127280cd814c",
+      "infohash_v2": "129bbb810b04b2ad63a353a7fc5f581c850456e5fd0e548eeb509cf53e2a235d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:14:13.838Z",
+      "magnet": "magnet:?xt=urn:btih:124aad8960c8484cfe424e6bf2b3127280cd814c&xt=urn:btmh:1220129bbb810b04b2ad63a353a7fc5f581c850456e5fd0e548eeb509cf53e2a235d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-Multimodal-Embed-1B-Tenstorrent-Tensix%2F064099e8eac73bf26552ed318e552a65bb11ad3e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:124aad8960c8484cfe424e6bf2b3127280cd814c&xt=urn:btmh:1220129bbb810b04b2ad63a353a7fc5f581c850456e5fd0e548eeb509cf53e2a235d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-Multimodal-Embed-1B-Tenstorrent-Tensix%2F064099e8eac73bf26552ed318e552a65bb11ad3e%2F"
+  ],
+  "torrents": []
+}

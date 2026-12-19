@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yspkm/Mistral-7B-Instruct-v0.3-lora-math",
+  "fetched_at": "2026-12-19T08:15:22.848534+00:00",
+  "owner": "yspkm",
+  "model": "Mistral-7B-Instruct-v0.3-lora-math",
+  "swarms": [
+    {
+      "id": "72cc9fc0-a470-49be-97c9-a8d3f6250dd6",
+      "revision": "642171b5ab4b62c3e2cb20a791ded32ffb1fedf0",
+      "magnet": "magnet:?xt=urn:btih:92a552117fd7a190f661e373208f764f8c29cbcc&xt=urn:btmh:1220bcba0afcaf240b390a9f7a2eee69adf088c9a4e0f6a6db51a69ed44f5b836653&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyspkm%2FMistral-7B-Instruct-v0.3-lora-math%2F642171b5ab4b62c3e2cb20a791ded32ffb1fedf0%2F",
+      "infohash": "92a552117fd7a190f661e373208f764f8c29cbcc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T00:15:24.149Z",
+      "infohashV2": "bcba0afcaf240b390a9f7a2eee69adf088c9a4e0f6a6db51a69ed44f5b836653",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "642171b5ab4b62c3e2cb20a791ded32ffb1fedf0",
+      "infohash": "92a552117fd7a190f661e373208f764f8c29cbcc",
+      "infohash_v2": "bcba0afcaf240b390a9f7a2eee69adf088c9a4e0f6a6db51a69ed44f5b836653",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T00:15:24.149Z",
+      "magnet": "magnet:?xt=urn:btih:92a552117fd7a190f661e373208f764f8c29cbcc&xt=urn:btmh:1220bcba0afcaf240b390a9f7a2eee69adf088c9a4e0f6a6db51a69ed44f5b836653&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyspkm%2FMistral-7B-Instruct-v0.3-lora-math%2F642171b5ab4b62c3e2cb20a791ded32ffb1fedf0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:92a552117fd7a190f661e373208f764f8c29cbcc&xt=urn:btmh:1220bcba0afcaf240b390a9f7a2eee69adf088c9a4e0f6a6db51a69ed44f5b836653&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyspkm%2FMistral-7B-Instruct-v0.3-lora-math%2F642171b5ab4b62c3e2cb20a791ded32ffb1fedf0%2F"
+  ],
+  "torrents": []
+}

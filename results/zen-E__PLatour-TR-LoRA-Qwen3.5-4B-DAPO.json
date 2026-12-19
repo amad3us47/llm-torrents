@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zen-E/PLatour-TR-LoRA-Qwen3.5-4B-DAPO",
+  "fetched_at": "2026-12-19T09:13:41.430942+00:00",
+  "owner": "zen-E",
+  "model": "PLatour-TR-LoRA-Qwen3.5-4B-DAPO",
+  "swarms": [
+    {
+      "id": "4a2ef444-b44c-4252-985a-8dd9f6061ded",
+      "revision": "58a180b8e9393302f761df9991af4ab4c70dc474",
+      "magnet": "magnet:?xt=urn:btih:2f21e6dc27e28837ddc708e4dd6cafd1ff94b032&xt=urn:btmh:12206bd8a44772612e4a62faa8384b5f3efbc723fd5a52729329ac86eeeb99689ce0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-TR-LoRA-Qwen3.5-4B-DAPO%2F58a180b8e9393302f761df9991af4ab4c70dc474%2F",
+      "infohash": "2f21e6dc27e28837ddc708e4dd6cafd1ff94b032",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T17:47:37.070Z",
+      "infohashV2": "6bd8a44772612e4a62faa8384b5f3efbc723fd5a52729329ac86eeeb99689ce0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "58a180b8e9393302f761df9991af4ab4c70dc474",
+      "infohash": "2f21e6dc27e28837ddc708e4dd6cafd1ff94b032",
+      "infohash_v2": "6bd8a44772612e4a62faa8384b5f3efbc723fd5a52729329ac86eeeb99689ce0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T17:47:37.070Z",
+      "magnet": "magnet:?xt=urn:btih:2f21e6dc27e28837ddc708e4dd6cafd1ff94b032&xt=urn:btmh:12206bd8a44772612e4a62faa8384b5f3efbc723fd5a52729329ac86eeeb99689ce0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-TR-LoRA-Qwen3.5-4B-DAPO%2F58a180b8e9393302f761df9991af4ab4c70dc474%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2f21e6dc27e28837ddc708e4dd6cafd1ff94b032&xt=urn:btmh:12206bd8a44772612e4a62faa8384b5f3efbc723fd5a52729329ac86eeeb99689ce0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-TR-LoRA-Qwen3.5-4B-DAPO%2F58a180b8e9393302f761df9991af4ab4c70dc474%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanolja/YanoljaNEXT-Rosetta-20B",
+  "fetched_at": "2026-12-19T06:46:57.850714+00:00",
+  "owner": "yanolja",
+  "model": "YanoljaNEXT-Rosetta-20B",
+  "swarms": [
+    {
+      "id": "850f0b96-fdd2-409c-9ca4-f68d37994ce1",
+      "revision": "3ce90d1ba393830f5dc96cd845abcf6bbc7f2624",
+      "magnet": "magnet:?xt=urn:btih:9762014fb439f2486d28ddf3e0bf999b380d5e30&xt=urn:btmh:1220aab4df5468cd4127a3607e47d3963de441a4ff5a2dd8a470132aea2b9d8124c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FYanoljaNEXT-Rosetta-20B%2F3ce90d1ba393830f5dc96cd845abcf6bbc7f2624%2F",
+      "infohash": "9762014fb439f2486d28ddf3e0bf999b380d5e30",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T14:05:10.616Z",
+      "infohashV2": "aab4df5468cd4127a3607e47d3963de441a4ff5a2dd8a470132aea2b9d8124c4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3ce90d1ba393830f5dc96cd845abcf6bbc7f2624",
+      "infohash": "9762014fb439f2486d28ddf3e0bf999b380d5e30",
+      "infohash_v2": "aab4df5468cd4127a3607e47d3963de441a4ff5a2dd8a470132aea2b9d8124c4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T14:05:10.616Z",
+      "magnet": "magnet:?xt=urn:btih:9762014fb439f2486d28ddf3e0bf999b380d5e30&xt=urn:btmh:1220aab4df5468cd4127a3607e47d3963de441a4ff5a2dd8a470132aea2b9d8124c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FYanoljaNEXT-Rosetta-20B%2F3ce90d1ba393830f5dc96cd845abcf6bbc7f2624%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9762014fb439f2486d28ddf3e0bf999b380d5e30&xt=urn:btmh:1220aab4df5468cd4127a3607e47d3963de441a4ff5a2dd8a470132aea2b9d8124c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FYanoljaNEXT-Rosetta-20B%2F3ce90d1ba393830f5dc96cd845abcf6bbc7f2624%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuezhengrong/UniFlow",
+  "fetched_at": "2026-12-19T08:27:05.627950+00:00",
+  "owner": "yuezhengrong",
+  "model": "UniFlow",
+  "swarms": [
+    {
+      "id": "8d62ff2a-c248-4763-bd5b-65a33fd3dee0",
+      "revision": "e8288b984f2c0a60d5006e0d912b6150ba52865d",
+      "magnet": "magnet:?xt=urn:btih:20952980ec4a49d0f3f8f2f208ce7061e6abd51e&xt=urn:btmh:1220a77cc0ce456f5de66c07f18ebe81966c5e2896b83b25faa3e4712aa60e60f1f3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuezhengrong%2FUniFlow%2Fe8288b984f2c0a60d5006e0d912b6150ba52865d%2F",
+      "infohash": "20952980ec4a49d0f3f8f2f208ce7061e6abd51e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T08:44:51.648Z",
+      "infohashV2": "a77cc0ce456f5de66c07f18ebe81966c5e2896b83b25faa3e4712aa60e60f1f3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e8288b984f2c0a60d5006e0d912b6150ba52865d",
+      "infohash": "20952980ec4a49d0f3f8f2f208ce7061e6abd51e",
+      "infohash_v2": "a77cc0ce456f5de66c07f18ebe81966c5e2896b83b25faa3e4712aa60e60f1f3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T08:44:51.648Z",
+      "magnet": "magnet:?xt=urn:btih:20952980ec4a49d0f3f8f2f208ce7061e6abd51e&xt=urn:btmh:1220a77cc0ce456f5de66c07f18ebe81966c5e2896b83b25faa3e4712aa60e60f1f3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuezhengrong%2FUniFlow%2Fe8288b984f2c0a60d5006e0d912b6150ba52865d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:20952980ec4a49d0f3f8f2f208ce7061e6abd51e&xt=urn:btmh:1220a77cc0ce456f5de66c07f18ebe81966c5e2896b83b25faa3e4712aa60e60f1f3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuezhengrong%2FUniFlow%2Fe8288b984f2c0a60d5006e0d912b6150ba52865d%2F"
+  ],
+  "torrents": []
+}

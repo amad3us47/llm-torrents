@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youhorng/my_awesome_model",
+  "fetched_at": "2026-12-19T07:48:36.913601+00:00",
+  "owner": "Youhorng",
+  "model": "my_awesome_model",
+  "swarms": [
+    {
+      "id": "a94778f2-64f9-4e87-a902-04bb386163e6",
+      "revision": "266876e8e0ac7c5851524385121f43b32c1471f1",
+      "magnet": "magnet:?xt=urn:btih:f41807104f03db2b56fa45fece5ba54f40d3d7b2&xt=urn:btmh:1220e3c7197ab94d6db77dede4c41f7b537c6acdc2ee621605575a13f77fccd223fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouhorng%2Fmy_awesome_model%2F266876e8e0ac7c5851524385121f43b32c1471f1%2F",
+      "infohash": "f41807104f03db2b56fa45fece5ba54f40d3d7b2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T00:54:48.585Z",
+      "infohashV2": "e3c7197ab94d6db77dede4c41f7b537c6acdc2ee621605575a13f77fccd223fd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "266876e8e0ac7c5851524385121f43b32c1471f1",
+      "infohash": "f41807104f03db2b56fa45fece5ba54f40d3d7b2",
+      "infohash_v2": "e3c7197ab94d6db77dede4c41f7b537c6acdc2ee621605575a13f77fccd223fd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T00:54:48.585Z",
+      "magnet": "magnet:?xt=urn:btih:f41807104f03db2b56fa45fece5ba54f40d3d7b2&xt=urn:btmh:1220e3c7197ab94d6db77dede4c41f7b537c6acdc2ee621605575a13f77fccd223fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouhorng%2Fmy_awesome_model%2F266876e8e0ac7c5851524385121f43b32c1471f1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f41807104f03db2b56fa45fece5ba54f40d3d7b2&xt=urn:btmh:1220e3c7197ab94d6db77dede4c41f7b537c6acdc2ee621605575a13f77fccd223fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouhorng%2Fmy_awesome_model%2F266876e8e0ac7c5851524385121f43b32c1471f1%2F"
+  ],
+  "torrents": []
+}

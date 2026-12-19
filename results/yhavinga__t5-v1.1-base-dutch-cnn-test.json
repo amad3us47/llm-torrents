@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhavinga/t5-v1.1-base-dutch-cnn-test",
+  "fetched_at": "2026-12-19T07:13:26.416130+00:00",
+  "owner": "yhavinga",
+  "model": "t5-v1.1-base-dutch-cnn-test",
+  "swarms": [
+    {
+      "id": "7afc0229-9906-417c-b804-8dcd406d28cb",
+      "revision": "d2e8830364326f58fa1cadafb9910a23ac098f56",
+      "magnet": "magnet:?xt=urn:btih:abf02be056669179308b79f9a0ceb45936b48a77&xt=urn:btmh:12207915556897ebb4f6484c84ed62874c4955f06cd907d2b915b1e90d52c774ec78&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-v1.1-base-dutch-cnn-test%2Fd2e8830364326f58fa1cadafb9910a23ac098f56%2F",
+      "infohash": "abf02be056669179308b79f9a0ceb45936b48a77",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:34:17.464Z",
+      "infohashV2": "7915556897ebb4f6484c84ed62874c4955f06cd907d2b915b1e90d52c774ec78",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d2e8830364326f58fa1cadafb9910a23ac098f56",
+      "infohash": "abf02be056669179308b79f9a0ceb45936b48a77",
+      "infohash_v2": "7915556897ebb4f6484c84ed62874c4955f06cd907d2b915b1e90d52c774ec78",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:34:17.464Z",
+      "magnet": "magnet:?xt=urn:btih:abf02be056669179308b79f9a0ceb45936b48a77&xt=urn:btmh:12207915556897ebb4f6484c84ed62874c4955f06cd907d2b915b1e90d52c774ec78&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-v1.1-base-dutch-cnn-test%2Fd2e8830364326f58fa1cadafb9910a23ac098f56%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:abf02be056669179308b79f9a0ceb45936b48a77&xt=urn:btmh:12207915556897ebb4f6484c84ed62874c4955f06cd907d2b915b1e90d52c774ec78&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-v1.1-base-dutch-cnn-test%2Fd2e8830364326f58fa1cadafb9910a23ac098f56%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YokaiOfDusk/Qwen3.8-9b-distil-ru",
+  "fetched_at": "2026-12-19T07:37:20.886665+00:00",
+  "owner": "YokaiOfDusk",
+  "model": "Qwen3.8-9b-distil-ru",
+  "swarms": [
+    {
+      "id": "c1dcf820-8c52-47b9-9728-a69097daf962",
+      "revision": "48aaf6dcf18691d53a6056c086d25d08e8d0057f",
+      "magnet": "magnet:?xt=urn:btih:ebbf26bf46c3040bb52ce87942e92e395491024b&xt=urn:btmh:12201113b3e8d9b446c72e644841bd4b159f9d89a895ab69635cc29206c52456debb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYokaiOfDusk%2FQwen3.8-9b-distil-ru%2F48aaf6dcf18691d53a6056c086d25d08e8d0057f%2F",
+      "infohash": "ebbf26bf46c3040bb52ce87942e92e395491024b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T04:14:19.557Z",
+      "infohashV2": "1113b3e8d9b446c72e644841bd4b159f9d89a895ab69635cc29206c52456debb",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "48aaf6dcf18691d53a6056c086d25d08e8d0057f",
+      "infohash": "ebbf26bf46c3040bb52ce87942e92e395491024b",
+      "infohash_v2": "1113b3e8d9b446c72e644841bd4b159f9d89a895ab69635cc29206c52456debb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T04:14:19.557Z",
+      "magnet": "magnet:?xt=urn:btih:ebbf26bf46c3040bb52ce87942e92e395491024b&xt=urn:btmh:12201113b3e8d9b446c72e644841bd4b159f9d89a895ab69635cc29206c52456debb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYokaiOfDusk%2FQwen3.8-9b-distil-ru%2F48aaf6dcf18691d53a6056c086d25d08e8d0057f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ebbf26bf46c3040bb52ce87942e92e395491024b&xt=urn:btmh:12201113b3e8d9b446c72e644841bd4b159f9d89a895ab69635cc29206c52456debb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYokaiOfDusk%2FQwen3.8-9b-distil-ru%2F48aaf6dcf18691d53a6056c086d25d08e8d0057f%2F"
+  ],
+  "torrents": []
+}

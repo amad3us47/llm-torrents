@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeonwooSung/nli-deberta-v3-large",
+  "fetched_at": "2026-12-19T07:07:32.026418+00:00",
+  "owner": "YeonwooSung",
+  "model": "nli-deberta-v3-large",
+  "swarms": [
+    {
+      "id": "783fdd20-935f-4fe0-87e4-beabcd8531db",
+      "revision": "f1d246291a33d4fa4206d579aeb966fd848eb195",
+      "magnet": "magnet:?xt=urn:btih:573cb6ab5ca18bde3d4e41f5c6f1827cf1749856&xt=urn:btmh:122087ba3a182dba8f1e37e7bc38016c44b47f491ccae4b18e0d38a2c979c3b55a6f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeonwooSung%2Fnli-deberta-v3-large%2Ff1d246291a33d4fa4206d579aeb966fd848eb195%2F",
+      "infohash": "573cb6ab5ca18bde3d4e41f5c6f1827cf1749856",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T02:46:59.385Z",
+      "infohashV2": "87ba3a182dba8f1e37e7bc38016c44b47f491ccae4b18e0d38a2c979c3b55a6f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f1d246291a33d4fa4206d579aeb966fd848eb195",
+      "infohash": "573cb6ab5ca18bde3d4e41f5c6f1827cf1749856",
+      "infohash_v2": "87ba3a182dba8f1e37e7bc38016c44b47f491ccae4b18e0d38a2c979c3b55a6f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T02:46:59.385Z",
+      "magnet": "magnet:?xt=urn:btih:573cb6ab5ca18bde3d4e41f5c6f1827cf1749856&xt=urn:btmh:122087ba3a182dba8f1e37e7bc38016c44b47f491ccae4b18e0d38a2c979c3b55a6f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeonwooSung%2Fnli-deberta-v3-large%2Ff1d246291a33d4fa4206d579aeb966fd848eb195%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:573cb6ab5ca18bde3d4e41f5c6f1827cf1749856&xt=urn:btmh:122087ba3a182dba8f1e37e7bc38016c44b47f491ccae4b18e0d38a2c979c3b55a6f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeonwooSung%2Fnli-deberta-v3-large%2Ff1d246291a33d4fa4206d579aeb966fd848eb195%2F"
+  ],
+  "torrents": []
+}

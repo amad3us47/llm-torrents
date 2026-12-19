@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yifanouyang/Lumen-Vision-460M",
+  "fetched_at": "2026-12-19T07:15:30.091203+00:00",
+  "owner": "yifanouyang",
+  "model": "Lumen-Vision-460M",
+  "swarms": [
+    {
+      "id": "7efe9d8c-e751-4dc3-bdb1-b0231f65fa7f",
+      "revision": "103a4c3c656116e6d3548f096e8f75ca6634bc8e",
+      "magnet": "magnet:?xt=urn:btih:e0d0977b28f346b6874daa6105eb7efdfe5fb046&xt=urn:btmh:1220a4de1a780324b2dbfd3fa20fe730c838b872ef355ca05d8b99bacdafa09d2618&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanouyang%2FLumen-Vision-460M%2F103a4c3c656116e6d3548f096e8f75ca6634bc8e%2F",
+      "infohash": "e0d0977b28f346b6874daa6105eb7efdfe5fb046",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T03:24:53.491Z",
+      "infohashV2": "a4de1a780324b2dbfd3fa20fe730c838b872ef355ca05d8b99bacdafa09d2618",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "103a4c3c656116e6d3548f096e8f75ca6634bc8e",
+      "infohash": "e0d0977b28f346b6874daa6105eb7efdfe5fb046",
+      "infohash_v2": "a4de1a780324b2dbfd3fa20fe730c838b872ef355ca05d8b99bacdafa09d2618",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T03:24:53.491Z",
+      "magnet": "magnet:?xt=urn:btih:e0d0977b28f346b6874daa6105eb7efdfe5fb046&xt=urn:btmh:1220a4de1a780324b2dbfd3fa20fe730c838b872ef355ca05d8b99bacdafa09d2618&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanouyang%2FLumen-Vision-460M%2F103a4c3c656116e6d3548f096e8f75ca6634bc8e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e0d0977b28f346b6874daa6105eb7efdfe5fb046&xt=urn:btmh:1220a4de1a780324b2dbfd3fa20fe730c838b872ef355ca05d8b99bacdafa09d2618&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanouyang%2FLumen-Vision-460M%2F103a4c3c656116e6d3548f096e8f75ca6634bc8e%2F"
+  ],
+  "torrents": []
+}

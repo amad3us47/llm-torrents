@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenglhardt/gemma3-270m-IT-ConvFill_gguf_q8",
+  "fetched_at": "2026-12-19T09:13:56.669393+00:00",
+  "owner": "zenglhardt",
+  "model": "gemma3-270m-IT-ConvFill_gguf_q8",
+  "swarms": [
+    {
+      "id": "93dae9d5-a2b6-4413-8a89-8f7b7c3f91d9",
+      "revision": "b876af1bca95413938d1e2cb8d4231a9b487653c",
+      "magnet": "",
+      "infohash": "8ed415042b9189f8f72ecf4c0ddc6eb01d99ab8d",
+      "license": "gemma",
+      "reviewedAt": "2026-12-01T00:11:18.810Z",
+      "infohashV2": "3acf54d84ed599bb0ff80fe6964502055a3fe79d9d9fadb81b71eb70be678046",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b876af1bca95413938d1e2cb8d4231a9b487653c",
+      "infohash": "8ed415042b9189f8f72ecf4c0ddc6eb01d99ab8d",
+      "infohash_v2": "3acf54d84ed599bb0ff80fe6964502055a3fe79d9d9fadb81b71eb70be678046",
+      "license": "gemma",
+      "reviewed_at": "2026-12-01T00:11:18.810Z",
+      "magnet": "magnet:?xt=urn:btih:8ed415042b9189f8f72ecf4c0ddc6eb01d99ab8d&dn=gemma3-270m-IT-ConvFill_gguf_q8"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8ed415042b9189f8f72ecf4c0ddc6eb01d99ab8d&dn=gemma3-270m-IT-ConvFill_gguf_q8"
+  ],
+  "torrents": []
+}

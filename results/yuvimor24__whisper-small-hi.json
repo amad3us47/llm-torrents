@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuvimor24/whisper-small-hi",
+  "fetched_at": "2026-12-19T08:41:32.182797+00:00",
+  "owner": "yuvimor24",
+  "model": "whisper-small-hi",
+  "swarms": [
+    {
+      "id": "ae1f4ca6-fac6-4b2b-94fe-f322bbc2bfbd",
+      "revision": "c75096fd0ec1981618c826270427bf141f8ad9f7",
+      "magnet": "magnet:?xt=urn:btih:896185a1fa6d45f292e7dcb34cfb3014326d80eb&xt=urn:btmh:12206d92eacadf1117e38064330d8324ecdd1fb21394753689bdde1691828f0b2c27&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuvimor24%2Fwhisper-small-hi%2Fc75096fd0ec1981618c826270427bf141f8ad9f7%2F",
+      "infohash": "896185a1fa6d45f292e7dcb34cfb3014326d80eb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-09T17:11:11.412Z",
+      "infohashV2": "6d92eacadf1117e38064330d8324ecdd1fb21394753689bdde1691828f0b2c27",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c75096fd0ec1981618c826270427bf141f8ad9f7",
+      "infohash": "896185a1fa6d45f292e7dcb34cfb3014326d80eb",
+      "infohash_v2": "6d92eacadf1117e38064330d8324ecdd1fb21394753689bdde1691828f0b2c27",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-09T17:11:11.412Z",
+      "magnet": "magnet:?xt=urn:btih:896185a1fa6d45f292e7dcb34cfb3014326d80eb&xt=urn:btmh:12206d92eacadf1117e38064330d8324ecdd1fb21394753689bdde1691828f0b2c27&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuvimor24%2Fwhisper-small-hi%2Fc75096fd0ec1981618c826270427bf141f8ad9f7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:896185a1fa6d45f292e7dcb34cfb3014326d80eb&xt=urn:btmh:12206d92eacadf1117e38064330d8324ecdd1fb21394753689bdde1691828f0b2c27&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuvimor24%2Fwhisper-small-hi%2Fc75096fd0ec1981618c826270427bf141f8ad9f7%2F"
+  ],
+  "torrents": []
+}

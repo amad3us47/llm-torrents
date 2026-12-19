@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YTan2000/Qwen3.8-Flash-Next-tqLLM",
+  "fetched_at": "2026-12-19T08:17:45.064542+00:00",
+  "owner": "YTan2000",
+  "model": "Qwen3.8-Flash-Next-tqLLM",
+  "swarms": [
+    {
+      "id": "ef0bda54-c42f-47c0-bb2a-552a4c54673e",
+      "revision": "bf493f18c39fa12a6a77674cc4bde7b994cb58f9",
+      "magnet": "",
+      "infohash": "754939fbb7f43d0315f894b7ddb7f62a4701bda0",
+      "license": "qwen-community-1.0",
+      "reviewedAt": "2026-12-03T10:51:09.147Z",
+      "infohashV2": "b38e9e0cb00358cdc32c120d494e22290b57459191d2323a70a7da349eeae098",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bf493f18c39fa12a6a77674cc4bde7b994cb58f9",
+      "infohash": "754939fbb7f43d0315f894b7ddb7f62a4701bda0",
+      "infohash_v2": "b38e9e0cb00358cdc32c120d494e22290b57459191d2323a70a7da349eeae098",
+      "license": "qwen-community-1.0",
+      "reviewed_at": "2026-12-03T10:51:09.147Z",
+      "magnet": "magnet:?xt=urn:btih:754939fbb7f43d0315f894b7ddb7f62a4701bda0&dn=Qwen3.8-Flash-Next-tqLLM"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:754939fbb7f43d0315f894b7ddb7f62a4701bda0&dn=Qwen3.8-Flash-Next-tqLLM"
+  ],
+  "torrents": []
+}

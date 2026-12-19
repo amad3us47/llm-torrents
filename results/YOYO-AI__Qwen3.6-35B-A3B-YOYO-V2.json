@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/Qwen3.6-35B-A3B-YOYO-V2",
+  "fetched_at": "2026-12-19T08:06:13.442298+00:00",
+  "owner": "YOYO-AI",
+  "model": "Qwen3.6-35B-A3B-YOYO-V2",
+  "swarms": [
+    {
+      "id": "5423094c-86c9-4a72-b89d-bb00f25cc4ce",
+      "revision": "3a33ae18afbb633e9bdfe31ebb0d7b4e1e2c71c9",
+      "magnet": "magnet:?xt=urn:btih:1736a2164fdfb61c46eddc9fcb540a0aa6673917&xt=urn:btmh:12203c8fc4e2a0be03b6b4d0d4ab0fe8f14c903503575baa93b627445216c97bcb54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3.6-35B-A3B-YOYO-V2%2F3a33ae18afbb633e9bdfe31ebb0d7b4e1e2c71c9%2F",
+      "infohash": "1736a2164fdfb61c46eddc9fcb540a0aa6673917",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T04:08:48.242Z",
+      "infohashV2": "3c8fc4e2a0be03b6b4d0d4ab0fe8f14c903503575baa93b627445216c97bcb54",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3a33ae18afbb633e9bdfe31ebb0d7b4e1e2c71c9",
+      "infohash": "1736a2164fdfb61c46eddc9fcb540a0aa6673917",
+      "infohash_v2": "3c8fc4e2a0be03b6b4d0d4ab0fe8f14c903503575baa93b627445216c97bcb54",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T04:08:48.242Z",
+      "magnet": "magnet:?xt=urn:btih:1736a2164fdfb61c46eddc9fcb540a0aa6673917&xt=urn:btmh:12203c8fc4e2a0be03b6b4d0d4ab0fe8f14c903503575baa93b627445216c97bcb54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3.6-35B-A3B-YOYO-V2%2F3a33ae18afbb633e9bdfe31ebb0d7b4e1e2c71c9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1736a2164fdfb61c46eddc9fcb540a0aa6673917&xt=urn:btmh:12203c8fc4e2a0be03b6b4d0d4ab0fe8f14c903503575baa93b627445216c97bcb54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3.6-35B-A3B-YOYO-V2%2F3a33ae18afbb633e9bdfe31ebb0d7b4e1e2c71c9%2F"
+  ],
+  "torrents": []
+}

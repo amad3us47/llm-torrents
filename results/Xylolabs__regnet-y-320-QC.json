@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/regnet-y-320-QC",
+  "fetched_at": "2026-12-19T06:14:45.051616+00:00",
+  "owner": "Xylolabs",
+  "model": "regnet-y-320-QC",
+  "swarms": [
+    {
+      "id": "c28b93da-4b5b-440c-984c-cb3d204bdfc4",
+      "revision": "6921e9f656171dc4636fc55e4e9ed9acb7dde969",
+      "magnet": "magnet:?xt=urn:btih:243d36dcd95ebea165e023e116acb2fc27ba0734&xt=urn:btmh:12203ef3889fbe6d4a620f8190d62506991cc9e2e384e552443ed10778b43307e461&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fregnet-y-320-QC%2F6921e9f656171dc4636fc55e4e9ed9acb7dde969%2F",
+      "infohash": "243d36dcd95ebea165e023e116acb2fc27ba0734",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T23:40:12.866Z",
+      "infohashV2": "3ef3889fbe6d4a620f8190d62506991cc9e2e384e552443ed10778b43307e461",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6921e9f656171dc4636fc55e4e9ed9acb7dde969",
+      "infohash": "243d36dcd95ebea165e023e116acb2fc27ba0734",
+      "infohash_v2": "3ef3889fbe6d4a620f8190d62506991cc9e2e384e552443ed10778b43307e461",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T23:40:12.866Z",
+      "magnet": "magnet:?xt=urn:btih:243d36dcd95ebea165e023e116acb2fc27ba0734&xt=urn:btmh:12203ef3889fbe6d4a620f8190d62506991cc9e2e384e552443ed10778b43307e461&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fregnet-y-320-QC%2F6921e9f656171dc4636fc55e4e9ed9acb7dde969%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:243d36dcd95ebea165e023e116acb2fc27ba0734&xt=urn:btmh:12203ef3889fbe6d4a620f8190d62506991cc9e2e384e552443ed10778b43307e461&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fregnet-y-320-QC%2F6921e9f656171dc4636fc55e4e9ed9acb7dde969%2F"
+  ],
+  "torrents": []
+}

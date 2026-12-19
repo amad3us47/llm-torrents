@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YannickLetrefle/Apertus_8B-16bit_gguf",
+  "fetched_at": "2026-12-19T06:46:10.822717+00:00",
+  "owner": "YannickLetrefle",
+  "model": "Apertus_8B-16bit_gguf",
+  "swarms": [
+    {
+      "id": "5d927209-1bdc-4e26-b63c-ee11ee11aa56",
+      "revision": "0a10206e63590c99fdf0b6f1300f1392ec21f2cf",
+      "magnet": "magnet:?xt=urn:btih:f0fa10034883423bc6b8459871f5162741133874&xt=urn:btmh:12207b13377cfc2319de3325cc2b5f94448cdcba4b59aedccd67252604752d64cf7f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYannickLetrefle%2FApertus_8B-16bit_gguf%2F0a10206e63590c99fdf0b6f1300f1392ec21f2cf%2F",
+      "infohash": "f0fa10034883423bc6b8459871f5162741133874",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T16:34:35.647Z",
+      "infohashV2": "7b13377cfc2319de3325cc2b5f94448cdcba4b59aedccd67252604752d64cf7f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0a10206e63590c99fdf0b6f1300f1392ec21f2cf",
+      "infohash": "f0fa10034883423bc6b8459871f5162741133874",
+      "infohash_v2": "7b13377cfc2319de3325cc2b5f94448cdcba4b59aedccd67252604752d64cf7f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T16:34:35.647Z",
+      "magnet": "magnet:?xt=urn:btih:f0fa10034883423bc6b8459871f5162741133874&xt=urn:btmh:12207b13377cfc2319de3325cc2b5f94448cdcba4b59aedccd67252604752d64cf7f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYannickLetrefle%2FApertus_8B-16bit_gguf%2F0a10206e63590c99fdf0b6f1300f1392ec21f2cf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f0fa10034883423bc6b8459871f5162741133874&xt=urn:btmh:12207b13377cfc2319de3325cc2b5f94448cdcba4b59aedccd67252604752d64cf7f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYannickLetrefle%2FApertus_8B-16bit_gguf%2F0a10206e63590c99fdf0b6f1300f1392ec21f2cf%2F"
+  ],
+  "torrents": []
+}

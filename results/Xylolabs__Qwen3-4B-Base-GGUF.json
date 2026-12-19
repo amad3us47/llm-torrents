@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-4B-Base-GGUF",
+  "fetched_at": "2026-12-19T06:08:07.416741+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-4B-Base-GGUF",
+  "swarms": [
+    {
+      "id": "430bdc91-c1b5-4e69-9229-d3e0a94e9bfc",
+      "revision": "27e126dc8d3d000a8a59ceab3a3bb7be9475ad31",
+      "magnet": "magnet:?xt=urn:btih:1e0961dcdb56a57721a48ef80e2234983ef462de&xt=urn:btmh:122064d3f1fd2659aa9f7b598b6da17668cf8dd37a5cdf84009035006459bde2ebbc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Base-GGUF%2F27e126dc8d3d000a8a59ceab3a3bb7be9475ad31%2F",
+      "infohash": "1e0961dcdb56a57721a48ef80e2234983ef462de",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T09:39:57.710Z",
+      "infohashV2": "64d3f1fd2659aa9f7b598b6da17668cf8dd37a5cdf84009035006459bde2ebbc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "27e126dc8d3d000a8a59ceab3a3bb7be9475ad31",
+      "infohash": "1e0961dcdb56a57721a48ef80e2234983ef462de",
+      "infohash_v2": "64d3f1fd2659aa9f7b598b6da17668cf8dd37a5cdf84009035006459bde2ebbc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T09:39:57.710Z",
+      "magnet": "magnet:?xt=urn:btih:1e0961dcdb56a57721a48ef80e2234983ef462de&xt=urn:btmh:122064d3f1fd2659aa9f7b598b6da17668cf8dd37a5cdf84009035006459bde2ebbc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Base-GGUF%2F27e126dc8d3d000a8a59ceab3a3bb7be9475ad31%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1e0961dcdb56a57721a48ef80e2234983ef462de&xt=urn:btmh:122064d3f1fd2659aa9f7b598b6da17668cf8dd37a5cdf84009035006459bde2ebbc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Base-GGUF%2F27e126dc8d3d000a8a59ceab3a3bb7be9475ad31%2F"
+  ],
+  "torrents": []
+}

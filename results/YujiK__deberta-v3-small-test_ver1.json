@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YujiK/deberta-v3-small-test_ver1",
+  "fetched_at": "2026-12-19T08:30:28.200128+00:00",
+  "owner": "YujiK",
+  "model": "deberta-v3-small-test_ver1",
+  "swarms": [
+    {
+      "id": "9988ff45-998d-4909-867c-5fd088595289",
+      "revision": "30e07796e39c11ecbfad571deea2359c052df29f",
+      "magnet": "magnet:?xt=urn:btih:58ae269fb6b16a5542fc6b3bcb4c57ee9d5b9066&xt=urn:btmh:1220f9d69747ce5d35c58372564f4628c5e68cb7da2aaf0abf81dd81124cffb5fbe1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYujiK%2Fdeberta-v3-small-test_ver1%2F30e07796e39c11ecbfad571deea2359c052df29f%2F",
+      "infohash": "58ae269fb6b16a5542fc6b3bcb4c57ee9d5b9066",
+      "license": "mit",
+      "reviewedAt": "2026-11-27T02:56:21.470Z",
+      "infohashV2": "f9d69747ce5d35c58372564f4628c5e68cb7da2aaf0abf81dd81124cffb5fbe1",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "30e07796e39c11ecbfad571deea2359c052df29f",
+      "infohash": "58ae269fb6b16a5542fc6b3bcb4c57ee9d5b9066",
+      "infohash_v2": "f9d69747ce5d35c58372564f4628c5e68cb7da2aaf0abf81dd81124cffb5fbe1",
+      "license": "mit",
+      "reviewed_at": "2026-11-27T02:56:21.470Z",
+      "magnet": "magnet:?xt=urn:btih:58ae269fb6b16a5542fc6b3bcb4c57ee9d5b9066&xt=urn:btmh:1220f9d69747ce5d35c58372564f4628c5e68cb7da2aaf0abf81dd81124cffb5fbe1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYujiK%2Fdeberta-v3-small-test_ver1%2F30e07796e39c11ecbfad571deea2359c052df29f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:58ae269fb6b16a5542fc6b3bcb4c57ee9d5b9066&xt=urn:btmh:1220f9d69747ce5d35c58372564f4628c5e68cb7da2aaf0abf81dd81124cffb5fbe1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYujiK%2Fdeberta-v3-small-test_ver1%2F30e07796e39c11ecbfad571deea2359c052df29f%2F"
+  ],
+  "torrents": []
+}

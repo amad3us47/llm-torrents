@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:04.135474+00:00",
+  "owner": "zelusmeetai",
+  "model": "Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "dbc85cb1-f116-4f84-9692-284df9d49d81",
+      "revision": "1d8e23cfc50a648469efbd5d1cebf075b6f42f60",
+      "magnet": "",
+      "infohash": "a537eff02c9faeb8bf08239dfdad03e07d04ceb0",
+      "license": "gemma",
+      "reviewedAt": "2026-12-18T05:05:09.053Z",
+      "infohashV2": "92de31a9bfec8786075fa6e71e403f405afcebb8d2a2134480631bd0075c7663",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1d8e23cfc50a648469efbd5d1cebf075b6f42f60",
+      "infohash": "a537eff02c9faeb8bf08239dfdad03e07d04ceb0",
+      "infohash_v2": "92de31a9bfec8786075fa6e71e403f405afcebb8d2a2134480631bd0075c7663",
+      "license": "gemma",
+      "reviewed_at": "2026-12-18T05:05:09.053Z",
+      "magnet": "magnet:?xt=urn:btih:a537eff02c9faeb8bf08239dfdad03e07d04ceb0&dn=Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced-Q4_0-GGUF"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a537eff02c9faeb8bf08239dfdad03e07d04ceb0&dn=Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced-Q4_0-GGUF"
+  ],
+  "torrents": []
+}

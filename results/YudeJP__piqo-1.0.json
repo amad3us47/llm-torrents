@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YudeJP/piqo-1.0",
+  "fetched_at": "2026-12-19T08:25:20.489266+00:00",
+  "owner": "YudeJP",
+  "model": "piqo-1.0",
+  "swarms": [
+    {
+      "id": "f2a0f480-9a39-4094-8c1c-2ba75102470a",
+      "revision": "f9ef32376a78d173b14b92c349064f86f0ca0832",
+      "magnet": "magnet:?xt=urn:btih:c36ed402b5e3efaff145255da3febb0ddd2248cc&xt=urn:btmh:12207a6b6aa3d9e694cbbcc0f0458da0dbd7c2691537a2868e486b6a4db48ba7de26&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYudeJP%2Fpiqo-1.0%2Ff9ef32376a78d173b14b92c349064f86f0ca0832%2F",
+      "infohash": "c36ed402b5e3efaff145255da3febb0ddd2248cc",
+      "license": "mit",
+      "reviewedAt": "2026-11-20T10:45:26.644Z",
+      "infohashV2": "7a6b6aa3d9e694cbbcc0f0458da0dbd7c2691537a2868e486b6a4db48ba7de26",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f9ef32376a78d173b14b92c349064f86f0ca0832",
+      "infohash": "c36ed402b5e3efaff145255da3febb0ddd2248cc",
+      "infohash_v2": "7a6b6aa3d9e694cbbcc0f0458da0dbd7c2691537a2868e486b6a4db48ba7de26",
+      "license": "mit",
+      "reviewed_at": "2026-11-20T10:45:26.644Z",
+      "magnet": "magnet:?xt=urn:btih:c36ed402b5e3efaff145255da3febb0ddd2248cc&xt=urn:btmh:12207a6b6aa3d9e694cbbcc0f0458da0dbd7c2691537a2868e486b6a4db48ba7de26&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYudeJP%2Fpiqo-1.0%2Ff9ef32376a78d173b14b92c349064f86f0ca0832%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c36ed402b5e3efaff145255da3febb0ddd2248cc&xt=urn:btmh:12207a6b6aa3d9e694cbbcc0f0458da0dbd7c2691537a2868e486b6a4db48ba7de26&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYudeJP%2Fpiqo-1.0%2Ff9ef32376a78d173b14b92c349064f86f0ca0832%2F"
+  ],
+  "torrents": []
+}

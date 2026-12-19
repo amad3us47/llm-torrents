@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuriyvnv/whisper-large-v3-cv-fully-synthetic-pt",
+  "fetched_at": "2026-12-19T08:37:20.574685+00:00",
+  "owner": "yuriyvnv",
+  "model": "whisper-large-v3-cv-fully-synthetic-pt",
+  "swarms": [
+    {
+      "id": "a4607b83-27ba-4629-8f16-81a87578cf03",
+      "revision": "0f5c59fd7008854038f74d3ab5db80f5fbd60bd4",
+      "magnet": "magnet:?xt=urn:btih:ad18b17e5c032598ac60f279d52fcabbcd28c1ef&xt=urn:btmh:1220ee028ae8fcd77a2b2810daad50d837a9276dd2d0e2ac44845a9be70111bf0325&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-large-v3-cv-fully-synthetic-pt%2F0f5c59fd7008854038f74d3ab5db80f5fbd60bd4%2F",
+      "infohash": "ad18b17e5c032598ac60f279d52fcabbcd28c1ef",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:24:01.386Z",
+      "infohashV2": "ee028ae8fcd77a2b2810daad50d837a9276dd2d0e2ac44845a9be70111bf0325",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0f5c59fd7008854038f74d3ab5db80f5fbd60bd4",
+      "infohash": "ad18b17e5c032598ac60f279d52fcabbcd28c1ef",
+      "infohash_v2": "ee028ae8fcd77a2b2810daad50d837a9276dd2d0e2ac44845a9be70111bf0325",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:24:01.386Z",
+      "magnet": "magnet:?xt=urn:btih:ad18b17e5c032598ac60f279d52fcabbcd28c1ef&xt=urn:btmh:1220ee028ae8fcd77a2b2810daad50d837a9276dd2d0e2ac44845a9be70111bf0325&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-large-v3-cv-fully-synthetic-pt%2F0f5c59fd7008854038f74d3ab5db80f5fbd60bd4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ad18b17e5c032598ac60f279d52fcabbcd28c1ef&xt=urn:btmh:1220ee028ae8fcd77a2b2810daad50d837a9276dd2d0e2ac44845a9be70111bf0325&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-large-v3-cv-fully-synthetic-pt%2F0f5c59fd7008854038f74d3ab5db80f5fbd60bd4%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-4B-Thinking-2507-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:09:05.331452+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-4B-Thinking-2507-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "be015824-bc8b-4c4a-82d4-e69de99590a3",
+      "revision": "b448fa7179efa20ed31ae2f320a2ce1ca53b001c",
+      "magnet": "magnet:?xt=urn:btih:3a99889f7df0e90e955faccc7313075530abf2c4&xt=urn:btmh:1220b7d8a8082d0f77304d0c4d7e8a726415e1b0f1cd9698adf545b6e8fbefcb9d50&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Thinking-2507-Tenstorrent-Tensix%2Fb448fa7179efa20ed31ae2f320a2ce1ca53b001c%2F",
+      "infohash": "3a99889f7df0e90e955faccc7313075530abf2c4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:33:15.383Z",
+      "infohashV2": "b7d8a8082d0f77304d0c4d7e8a726415e1b0f1cd9698adf545b6e8fbefcb9d50",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b448fa7179efa20ed31ae2f320a2ce1ca53b001c",
+      "infohash": "3a99889f7df0e90e955faccc7313075530abf2c4",
+      "infohash_v2": "b7d8a8082d0f77304d0c4d7e8a726415e1b0f1cd9698adf545b6e8fbefcb9d50",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:33:15.383Z",
+      "magnet": "magnet:?xt=urn:btih:3a99889f7df0e90e955faccc7313075530abf2c4&xt=urn:btmh:1220b7d8a8082d0f77304d0c4d7e8a726415e1b0f1cd9698adf545b6e8fbefcb9d50&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Thinking-2507-Tenstorrent-Tensix%2Fb448fa7179efa20ed31ae2f320a2ce1ca53b001c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3a99889f7df0e90e955faccc7313075530abf2c4&xt=urn:btmh:1220b7d8a8082d0f77304d0c4d7e8a726415e1b0f1cd9698adf545b6e8fbefcb9d50&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Thinking-2507-Tenstorrent-Tensix%2Fb448fa7179efa20ed31ae2f320a2ce1ca53b001c%2F"
+  ],
+  "torrents": []
+}

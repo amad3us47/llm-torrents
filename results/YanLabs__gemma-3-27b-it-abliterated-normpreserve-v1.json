@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanLabs/gemma-3-27b-it-abliterated-normpreserve-v1",
+  "fetched_at": "2026-12-19T06:45:31.545792+00:00",
+  "owner": "YanLabs",
+  "model": "gemma-3-27b-it-abliterated-normpreserve-v1",
+  "swarms": [
+    {
+      "id": "9bd78f8a-1a71-43b1-8079-24485450c5a3",
+      "revision": "74cb74b3f2f60da67b6fd556f3ec52a677119f19",
+      "magnet": "",
+      "infohash": "bd25a8c76656ab31d225752fc4bc598a1c61ba27",
+      "license": "gemma",
+      "reviewedAt": "2026-12-05T15:03:14.577Z",
+      "infohashV2": "db5ebb42bfb808507a595b3e41ae5574afc251ff92103bc5f00a4cf789fb30e7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "74cb74b3f2f60da67b6fd556f3ec52a677119f19",
+      "infohash": "bd25a8c76656ab31d225752fc4bc598a1c61ba27",
+      "infohash_v2": "db5ebb42bfb808507a595b3e41ae5574afc251ff92103bc5f00a4cf789fb30e7",
+      "license": "gemma",
+      "reviewed_at": "2026-12-05T15:03:14.577Z",
+      "magnet": "magnet:?xt=urn:btih:bd25a8c76656ab31d225752fc4bc598a1c61ba27&dn=gemma-3-27b-it-abliterated-normpreserve-v1"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bd25a8c76656ab31d225752fc4bc598a1c61ba27&dn=gemma-3-27b-it-abliterated-normpreserve-v1"
+  ],
+  "torrents": []
+}

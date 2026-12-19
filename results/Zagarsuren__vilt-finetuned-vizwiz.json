@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zagarsuren/vilt-finetuned-vizwiz",
+  "fetched_at": "2026-12-19T08:51:35.146801+00:00",
+  "owner": "Zagarsuren",
+  "model": "vilt-finetuned-vizwiz",
+  "swarms": [
+    {
+      "id": "217fabe7-29cb-4607-98bf-b1961574a0db",
+      "revision": "8910de47db6b0674a46f2e745d08813e01965fdd",
+      "magnet": "magnet:?xt=urn:btih:f83af38e3d2360ed9f079f8518da45336f2e4831&xt=urn:btmh:12208838f0b63d238b3714370857b7cfe53e604a47063812bd3c1db36de729b86ded&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZagarsuren%2Fvilt-finetuned-vizwiz%2F8910de47db6b0674a46f2e745d08813e01965fdd%2F",
+      "infohash": "f83af38e3d2360ed9f079f8518da45336f2e4831",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T18:49:30.687Z",
+      "infohashV2": "8838f0b63d238b3714370857b7cfe53e604a47063812bd3c1db36de729b86ded",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8910de47db6b0674a46f2e745d08813e01965fdd",
+      "infohash": "f83af38e3d2360ed9f079f8518da45336f2e4831",
+      "infohash_v2": "8838f0b63d238b3714370857b7cfe53e604a47063812bd3c1db36de729b86ded",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T18:49:30.687Z",
+      "magnet": "magnet:?xt=urn:btih:f83af38e3d2360ed9f079f8518da45336f2e4831&xt=urn:btmh:12208838f0b63d238b3714370857b7cfe53e604a47063812bd3c1db36de729b86ded&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZagarsuren%2Fvilt-finetuned-vizwiz%2F8910de47db6b0674a46f2e745d08813e01965fdd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f83af38e3d2360ed9f079f8518da45336f2e4831&xt=urn:btmh:12208838f0b63d238b3714370857b7cfe53e604a47063812bd3c1db36de729b86ded&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZagarsuren%2Fvilt-finetuned-vizwiz%2F8910de47db6b0674a46f2e745d08813e01965fdd%2F"
+  ],
+  "torrents": []
+}

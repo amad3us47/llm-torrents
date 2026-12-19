@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yarinds/bert-base-mnli-yarin",
+  "fetched_at": "2026-12-19T06:49:41.512169+00:00",
+  "owner": "yarinds",
+  "model": "bert-base-mnli-yarin",
+  "swarms": [
+    {
+      "id": "6e76ce09-b6e2-4b83-8acf-e466369f3ed2",
+      "revision": "28265602b5bae67493b23f197b5ab53a9000e495",
+      "magnet": "magnet:?xt=urn:btih:aa1edecb126d2995df16a2286e76f9d94f367962&xt=urn:btmh:122013a669f90b4cdbdb43fe7109ce03b1b9a790b24d2ccbcfa3c2fffb1a1b8762e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyarinds%2Fbert-base-mnli-yarin%2F28265602b5bae67493b23f197b5ab53a9000e495%2F",
+      "infohash": "aa1edecb126d2995df16a2286e76f9d94f367962",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T17:15:51.315Z",
+      "infohashV2": "13a669f90b4cdbdb43fe7109ce03b1b9a790b24d2ccbcfa3c2fffb1a1b8762e1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "28265602b5bae67493b23f197b5ab53a9000e495",
+      "infohash": "aa1edecb126d2995df16a2286e76f9d94f367962",
+      "infohash_v2": "13a669f90b4cdbdb43fe7109ce03b1b9a790b24d2ccbcfa3c2fffb1a1b8762e1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T17:15:51.315Z",
+      "magnet": "magnet:?xt=urn:btih:aa1edecb126d2995df16a2286e76f9d94f367962&xt=urn:btmh:122013a669f90b4cdbdb43fe7109ce03b1b9a790b24d2ccbcfa3c2fffb1a1b8762e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyarinds%2Fbert-base-mnli-yarin%2F28265602b5bae67493b23f197b5ab53a9000e495%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aa1edecb126d2995df16a2286e76f9d94f367962&xt=urn:btmh:122013a669f90b4cdbdb43fe7109ce03b1b9a790b24d2ccbcfa3c2fffb1a1b8762e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyarinds%2Fbert-base-mnli-yarin%2F28265602b5bae67493b23f197b5ab53a9000e495%2F"
+  ],
+  "torrents": []
+}

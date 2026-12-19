@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yancong/distilbert-base-uncased-finetuned-mi",
+  "fetched_at": "2026-12-19T06:42:21.612047+00:00",
+  "owner": "yancong",
+  "model": "distilbert-base-uncased-finetuned-mi",
+  "swarms": [
+    {
+      "id": "adbccda3-16a6-4b10-bb64-88a9fd371fc5",
+      "revision": "103738545f65b6b1e145a89ae52a76798bcee9db",
+      "magnet": "magnet:?xt=urn:btih:e9bd9ba1b908056071264956c9fae82011196099&xt=urn:btmh:1220014b9c0e17a463343bfa594986e755377447b37e3e1abe4ed8e441a345dfd53b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyancong%2Fdistilbert-base-uncased-finetuned-mi%2F103738545f65b6b1e145a89ae52a76798bcee9db%2F",
+      "infohash": "e9bd9ba1b908056071264956c9fae82011196099",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:24:22.456Z",
+      "infohashV2": "014b9c0e17a463343bfa594986e755377447b37e3e1abe4ed8e441a345dfd53b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "103738545f65b6b1e145a89ae52a76798bcee9db",
+      "infohash": "e9bd9ba1b908056071264956c9fae82011196099",
+      "infohash_v2": "014b9c0e17a463343bfa594986e755377447b37e3e1abe4ed8e441a345dfd53b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:24:22.456Z",
+      "magnet": "magnet:?xt=urn:btih:e9bd9ba1b908056071264956c9fae82011196099&xt=urn:btmh:1220014b9c0e17a463343bfa594986e755377447b37e3e1abe4ed8e441a345dfd53b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyancong%2Fdistilbert-base-uncased-finetuned-mi%2F103738545f65b6b1e145a89ae52a76798bcee9db%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e9bd9ba1b908056071264956c9fae82011196099&xt=urn:btmh:1220014b9c0e17a463343bfa594986e755377447b37e3e1abe4ed8e441a345dfd53b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyancong%2Fdistilbert-base-uncased-finetuned-mi%2F103738545f65b6b1e145a89ae52a76798bcee9db%2F"
+  ],
+  "torrents": []
+}

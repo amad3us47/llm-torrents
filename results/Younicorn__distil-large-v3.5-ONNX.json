@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/distil-large-v3.5-ONNX",
+  "fetched_at": "2026-12-19T07:52:58.317034+00:00",
+  "owner": "Younicorn",
+  "model": "distil-large-v3.5-ONNX",
+  "swarms": [
+    {
+      "id": "6496bacb-bb11-4ff8-933e-6c78dc5e7eba",
+      "revision": "6ccac78c55fd1a6a7367038005867b2310fb307b",
+      "magnet": "magnet:?xt=urn:btih:300cab56baf14336fd69c2a2e35a656772941d9a&xt=urn:btmh:1220da2150ad6d57fa3b617679b4145dca6ca2a64bc6ef168aa3a5055cf74fd11e08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistil-large-v3.5-ONNX%2F6ccac78c55fd1a6a7367038005867b2310fb307b%2F",
+      "infohash": "300cab56baf14336fd69c2a2e35a656772941d9a",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T04:09:08.784Z",
+      "infohashV2": "da2150ad6d57fa3b617679b4145dca6ca2a64bc6ef168aa3a5055cf74fd11e08",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6ccac78c55fd1a6a7367038005867b2310fb307b",
+      "infohash": "300cab56baf14336fd69c2a2e35a656772941d9a",
+      "infohash_v2": "da2150ad6d57fa3b617679b4145dca6ca2a64bc6ef168aa3a5055cf74fd11e08",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T04:09:08.784Z",
+      "magnet": "magnet:?xt=urn:btih:300cab56baf14336fd69c2a2e35a656772941d9a&xt=urn:btmh:1220da2150ad6d57fa3b617679b4145dca6ca2a64bc6ef168aa3a5055cf74fd11e08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistil-large-v3.5-ONNX%2F6ccac78c55fd1a6a7367038005867b2310fb307b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:300cab56baf14336fd69c2a2e35a656772941d9a&xt=urn:btmh:1220da2150ad6d57fa3b617679b4145dca6ca2a64bc6ef168aa3a5055cf74fd11e08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistil-large-v3.5-ONNX%2F6ccac78c55fd1a6a7367038005867b2310fb307b%2F"
+  ],
+  "torrents": []
+}

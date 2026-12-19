@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/LongAlign-6B-64k",
+  "fetched_at": "2026-12-19T08:55:51.179297+00:00",
+  "owner": "zai-org",
+  "model": "LongAlign-6B-64k",
+  "swarms": [
+    {
+      "id": "6564fe6a-081e-479b-b4fd-a15665a67f14",
+      "revision": "1d071d263822e997cf8c8a6b35f2bd3db4122158",
+      "magnet": "magnet:?xt=urn:btih:46c1fad8cbc7f9d16d921d290a467198f80c0973&xt=urn:btmh:122025fac4a05ee406126a5f437d77ee0c4ac3cad94dc9d5b51255cd00b82cbfc515&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FLongAlign-6B-64k%2F1d071d263822e997cf8c8a6b35f2bd3db4122158%2F",
+      "infohash": "46c1fad8cbc7f9d16d921d290a467198f80c0973",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T02:21:58.846Z",
+      "infohashV2": "25fac4a05ee406126a5f437d77ee0c4ac3cad94dc9d5b51255cd00b82cbfc515",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1d071d263822e997cf8c8a6b35f2bd3db4122158",
+      "infohash": "46c1fad8cbc7f9d16d921d290a467198f80c0973",
+      "infohash_v2": "25fac4a05ee406126a5f437d77ee0c4ac3cad94dc9d5b51255cd00b82cbfc515",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T02:21:58.846Z",
+      "magnet": "magnet:?xt=urn:btih:46c1fad8cbc7f9d16d921d290a467198f80c0973&xt=urn:btmh:122025fac4a05ee406126a5f437d77ee0c4ac3cad94dc9d5b51255cd00b82cbfc515&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FLongAlign-6B-64k%2F1d071d263822e997cf8c8a6b35f2bd3db4122158%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:46c1fad8cbc7f9d16d921d290a467198f80c0973&xt=urn:btmh:122025fac4a05ee406126a5f437d77ee0c4ac3cad94dc9d5b51255cd00b82cbfc515&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FLongAlign-6B-64k%2F1d071d263822e997cf8c8a6b35f2bd3db4122158%2F"
+  ],
+  "torrents": []
+}

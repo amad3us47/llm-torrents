@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yapwithai/allenai-longformer-base-4096",
+  "fetched_at": "2026-12-19T06:49:19.065093+00:00",
+  "owner": "yapwithai",
+  "model": "allenai-longformer-base-4096",
+  "swarms": [
+    {
+      "id": "9991283f-619a-4b41-a537-0ad55c986a95",
+      "revision": "301e6a42cb0d9976a6d6a26a079fef81c18aa895",
+      "magnet": "magnet:?xt=urn:btih:85fb9c89e17ac6e1ab763b40f0b075bbdb0ecd01&xt=urn:btmh:1220b98593c19b291e08b4984cd868bee3ed3c392eaa8af6fa69b9dcd7b4d0976012&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyapwithai%2Fallenai-longformer-base-4096%2F301e6a42cb0d9976a6d6a26a079fef81c18aa895%2F",
+      "infohash": "85fb9c89e17ac6e1ab763b40f0b075bbdb0ecd01",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T21:31:30.506Z",
+      "infohashV2": "b98593c19b291e08b4984cd868bee3ed3c392eaa8af6fa69b9dcd7b4d0976012",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "301e6a42cb0d9976a6d6a26a079fef81c18aa895",
+      "infohash": "85fb9c89e17ac6e1ab763b40f0b075bbdb0ecd01",
+      "infohash_v2": "b98593c19b291e08b4984cd868bee3ed3c392eaa8af6fa69b9dcd7b4d0976012",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T21:31:30.506Z",
+      "magnet": "magnet:?xt=urn:btih:85fb9c89e17ac6e1ab763b40f0b075bbdb0ecd01&xt=urn:btmh:1220b98593c19b291e08b4984cd868bee3ed3c392eaa8af6fa69b9dcd7b4d0976012&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyapwithai%2Fallenai-longformer-base-4096%2F301e6a42cb0d9976a6d6a26a079fef81c18aa895%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:85fb9c89e17ac6e1ab763b40f0b075bbdb0ecd01&xt=urn:btmh:1220b98593c19b291e08b4984cd868bee3ed3c392eaa8af6fa69b9dcd7b4d0976012&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyapwithai%2Fallenai-longformer-base-4096%2F301e6a42cb0d9976a6d6a26a079fef81c18aa895%2F"
+  ],
+  "torrents": []
+}

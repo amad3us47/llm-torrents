@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeroday117/phobert-vsfc-sentiment",
+  "fetched_at": "2026-12-19T09:21:27.130607+00:00",
+  "owner": "zeroday117",
+  "model": "phobert-vsfc-sentiment",
+  "swarms": [
+    {
+      "id": "ed57d3a0-44f3-446d-96cb-f64c22532b88",
+      "revision": "777e28feb612e846a87c31abe98a7f904292ecbc",
+      "magnet": "magnet:?xt=urn:btih:a24928a25db0429479d1d9a8802d75cbb3801faa&xt=urn:btmh:12206ccb0eb8143ca37f8eb58c9da00372a02bfd6e106ed290a7236bdf5324ace0f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeroday117%2Fphobert-vsfc-sentiment%2F777e28feb612e846a87c31abe98a7f904292ecbc%2F",
+      "infohash": "a24928a25db0429479d1d9a8802d75cbb3801faa",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T01:15:28.270Z",
+      "infohashV2": "6ccb0eb8143ca37f8eb58c9da00372a02bfd6e106ed290a7236bdf5324ace0f4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "777e28feb612e846a87c31abe98a7f904292ecbc",
+      "infohash": "a24928a25db0429479d1d9a8802d75cbb3801faa",
+      "infohash_v2": "6ccb0eb8143ca37f8eb58c9da00372a02bfd6e106ed290a7236bdf5324ace0f4",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T01:15:28.270Z",
+      "magnet": "magnet:?xt=urn:btih:a24928a25db0429479d1d9a8802d75cbb3801faa&xt=urn:btmh:12206ccb0eb8143ca37f8eb58c9da00372a02bfd6e106ed290a7236bdf5324ace0f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeroday117%2Fphobert-vsfc-sentiment%2F777e28feb612e846a87c31abe98a7f904292ecbc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a24928a25db0429479d1d9a8802d75cbb3801faa&xt=urn:btmh:12206ccb0eb8143ca37f8eb58c9da00372a02bfd6e106ed290a7236bdf5324ace0f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeroday117%2Fphobert-vsfc-sentiment%2F777e28feb612e846a87c31abe98a7f904292ecbc%2F"
+  ],
+  "torrents": []
+}

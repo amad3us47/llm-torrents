@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zereraz/gemmasql-26b",
+  "fetched_at": "2026-12-19T09:20:11.393964+00:00",
+  "owner": "zereraz",
+  "model": "gemmasql-26b",
+  "swarms": [
+    {
+      "id": "56c449dc-0263-4f6a-8996-30e9243f4ae5",
+      "revision": "3170a4a95a82569ab01a773431c430a4b4eaa1d2",
+      "magnet": "",
+      "infohash": "5158503866673e5e225cead0b6e7da3743469111",
+      "license": "gemma",
+      "reviewedAt": "2026-12-10T17:24:18.309Z",
+      "infohashV2": "1fd673c16614da1c70742a9fa479c52e8fa6fd37b99a54684bc84cf155065e35",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3170a4a95a82569ab01a773431c430a4b4eaa1d2",
+      "infohash": "5158503866673e5e225cead0b6e7da3743469111",
+      "infohash_v2": "1fd673c16614da1c70742a9fa479c52e8fa6fd37b99a54684bc84cf155065e35",
+      "license": "gemma",
+      "reviewed_at": "2026-12-10T17:24:18.309Z",
+      "magnet": "magnet:?xt=urn:btih:5158503866673e5e225cead0b6e7da3743469111&dn=gemmasql-26b"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5158503866673e5e225cead0b6e7da3743469111&dn=gemmasql-26b"
+  ],
+  "torrents": []
+}

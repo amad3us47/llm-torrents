@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenml/finetuned-snowflake-arctic-embed-m-v1.5",
+  "fetched_at": "2026-12-19T09:16:06.259875+00:00",
+  "owner": "zenml",
+  "model": "finetuned-snowflake-arctic-embed-m-v1.5",
+  "swarms": [
+    {
+      "id": "eb936396-2aa3-493f-843c-6a9eee540eed",
+      "revision": "ec7b9247ade0db184332172389255aab0baf8d88",
+      "magnet": "magnet:?xt=urn:btih:e39dcd09768a323f06de94298c7ae1463497c234&xt=urn:btmh:1220d1f6412f220c7f14af612bd10e8a42d4fb9df31940e87cee446d85b97084a794&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenml%2Ffinetuned-snowflake-arctic-embed-m-v1.5%2Fec7b9247ade0db184332172389255aab0baf8d88%2F",
+      "infohash": "e39dcd09768a323f06de94298c7ae1463497c234",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-01T18:23:14.741Z",
+      "infohashV2": "d1f6412f220c7f14af612bd10e8a42d4fb9df31940e87cee446d85b97084a794",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ec7b9247ade0db184332172389255aab0baf8d88",
+      "infohash": "e39dcd09768a323f06de94298c7ae1463497c234",
+      "infohash_v2": "d1f6412f220c7f14af612bd10e8a42d4fb9df31940e87cee446d85b97084a794",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-01T18:23:14.741Z",
+      "magnet": "magnet:?xt=urn:btih:e39dcd09768a323f06de94298c7ae1463497c234&xt=urn:btmh:1220d1f6412f220c7f14af612bd10e8a42d4fb9df31940e87cee446d85b97084a794&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenml%2Ffinetuned-snowflake-arctic-embed-m-v1.5%2Fec7b9247ade0db184332172389255aab0baf8d88%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e39dcd09768a323f06de94298c7ae1463497c234&xt=urn:btmh:1220d1f6412f220c7f14af612bd10e8a42d4fb9df31940e87cee446d85b97084a794&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenml%2Ffinetuned-snowflake-arctic-embed-m-v1.5%2Fec7b9247ade0db184332172389255aab0baf8d88%2F"
+  ],
+  "torrents": []
+}

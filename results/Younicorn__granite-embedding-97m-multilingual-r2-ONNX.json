@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/granite-embedding-97m-multilingual-r2-ONNX",
+  "fetched_at": "2026-12-19T07:53:38.118201+00:00",
+  "owner": "Younicorn",
+  "model": "granite-embedding-97m-multilingual-r2-ONNX",
+  "swarms": [
+    {
+      "id": "95cc4fc1-a025-4931-b11f-f4d69b78a20b",
+      "revision": "4ee2925dbdcdc6be32dea32cf79dfabdf2d4bfc1",
+      "magnet": "magnet:?xt=urn:btih:a74d6bb5bc25bf3211ac7b699727794672cdba80&xt=urn:btmh:1220d3fe614aa48070532655d0240f0ddda210eef1314f608fe9ec2302b5cc85682a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fgranite-embedding-97m-multilingual-r2-ONNX%2F4ee2925dbdcdc6be32dea32cf79dfabdf2d4bfc1%2F",
+      "infohash": "a74d6bb5bc25bf3211ac7b699727794672cdba80",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T03:44:26.095Z",
+      "infohashV2": "d3fe614aa48070532655d0240f0ddda210eef1314f608fe9ec2302b5cc85682a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4ee2925dbdcdc6be32dea32cf79dfabdf2d4bfc1",
+      "infohash": "a74d6bb5bc25bf3211ac7b699727794672cdba80",
+      "infohash_v2": "d3fe614aa48070532655d0240f0ddda210eef1314f608fe9ec2302b5cc85682a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T03:44:26.095Z",
+      "magnet": "magnet:?xt=urn:btih:a74d6bb5bc25bf3211ac7b699727794672cdba80&xt=urn:btmh:1220d3fe614aa48070532655d0240f0ddda210eef1314f608fe9ec2302b5cc85682a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fgranite-embedding-97m-multilingual-r2-ONNX%2F4ee2925dbdcdc6be32dea32cf79dfabdf2d4bfc1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a74d6bb5bc25bf3211ac7b699727794672cdba80&xt=urn:btmh:1220d3fe614aa48070532655d0240f0ddda210eef1314f608fe9ec2302b5cc85682a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fgranite-embedding-97m-multilingual-r2-ONNX%2F4ee2925dbdcdc6be32dea32cf79dfabdf2d4bfc1%2F"
+  ],
+  "torrents": []
+}

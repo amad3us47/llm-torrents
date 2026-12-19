@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhhugging/DualMLC-amazoncat-13k",
+  "fetched_at": "2026-12-19T07:13:47.570912+00:00",
+  "owner": "yhhugging",
+  "model": "DualMLC-amazoncat-13k",
+  "swarms": [
+    {
+      "id": "26d3689d-59fe-4f38-985d-15604e350116",
+      "revision": "0a7a6f7e3d7a2edd7504277f260dee05865ac72a",
+      "magnet": "magnet:?xt=urn:btih:b3aaf2307faac4bd1ac2d14a09c411ae947b09ca&xt=urn:btmh:1220538fc19f3b7c362678512d5f60bde56c0ddd1331dad53ac4aedd4493c4424e23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhhugging%2FDualMLC-amazoncat-13k%2F0a7a6f7e3d7a2edd7504277f260dee05865ac72a%2F",
+      "infohash": "b3aaf2307faac4bd1ac2d14a09c411ae947b09ca",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T07:27:27.006Z",
+      "infohashV2": "538fc19f3b7c362678512d5f60bde56c0ddd1331dad53ac4aedd4493c4424e23",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0a7a6f7e3d7a2edd7504277f260dee05865ac72a",
+      "infohash": "b3aaf2307faac4bd1ac2d14a09c411ae947b09ca",
+      "infohash_v2": "538fc19f3b7c362678512d5f60bde56c0ddd1331dad53ac4aedd4493c4424e23",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T07:27:27.006Z",
+      "magnet": "magnet:?xt=urn:btih:b3aaf2307faac4bd1ac2d14a09c411ae947b09ca&xt=urn:btmh:1220538fc19f3b7c362678512d5f60bde56c0ddd1331dad53ac4aedd4493c4424e23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhhugging%2FDualMLC-amazoncat-13k%2F0a7a6f7e3d7a2edd7504277f260dee05865ac72a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b3aaf2307faac4bd1ac2d14a09c411ae947b09ca&xt=urn:btmh:1220538fc19f3b7c362678512d5f60bde56c0ddd1331dad53ac4aedd4493c4424e23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhhugging%2FDualMLC-amazoncat-13k%2F0a7a6f7e3d7a2edd7504277f260dee05865ac72a%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zero927/kobert_naver",
+  "fetched_at": "2026-12-19T09:20:41.439363+00:00",
+  "owner": "zero927",
+  "model": "kobert_naver",
+  "swarms": [
+    {
+      "id": "6d30bcb4-db75-42ae-8ea1-97e0a1dd2d45",
+      "revision": "1ccecafba259b1a8279032a890c8fb9074b9d345",
+      "magnet": "magnet:?xt=urn:btih:c8209cb465b8dd16768d9e82506f21675606af47&xt=urn:btmh:122023156b48280feac3396da1b99752b4dca77c40a4326eaece33d9a45448e18e55&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzero927%2Fkobert_naver%2F1ccecafba259b1a8279032a890c8fb9074b9d345%2F",
+      "infohash": "c8209cb465b8dd16768d9e82506f21675606af47",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T16:21:26.546Z",
+      "infohashV2": "23156b48280feac3396da1b99752b4dca77c40a4326eaece33d9a45448e18e55",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1ccecafba259b1a8279032a890c8fb9074b9d345",
+      "infohash": "c8209cb465b8dd16768d9e82506f21675606af47",
+      "infohash_v2": "23156b48280feac3396da1b99752b4dca77c40a4326eaece33d9a45448e18e55",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T16:21:26.546Z",
+      "magnet": "magnet:?xt=urn:btih:c8209cb465b8dd16768d9e82506f21675606af47&xt=urn:btmh:122023156b48280feac3396da1b99752b4dca77c40a4326eaece33d9a45448e18e55&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzero927%2Fkobert_naver%2F1ccecafba259b1a8279032a890c8fb9074b9d345%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c8209cb465b8dd16768d9e82506f21675606af47&xt=urn:btmh:122023156b48280feac3396da1b99752b4dca77c40a4326eaece33d9a45448e18e55&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzero927%2Fkobert_naver%2F1ccecafba259b1a8279032a890c8fb9074b9d345%2F"
+  ],
+  "torrents": []
+}

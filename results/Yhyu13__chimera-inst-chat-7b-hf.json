@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yhyu13/chimera-inst-chat-7b-hf",
+  "fetched_at": "2026-12-19T07:14:08.906631+00:00",
+  "owner": "Yhyu13",
+  "model": "chimera-inst-chat-7b-hf",
+  "swarms": [
+    {
+      "id": "f9791423-169b-4ec7-ada5-981278bfcaf1",
+      "revision": "a1cadd3af80922ed86bb175b10dbfad12c4b4465",
+      "magnet": "magnet:?xt=urn:btih:bb988d713f3cb2bfd4622c66f5a974268afdcc5f&xt=urn:btmh:1220141e7d4db149ce23c9b5c0360bce4d7aced6d502326ecda5387016391c5b5602&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fchimera-inst-chat-7b-hf%2Fa1cadd3af80922ed86bb175b10dbfad12c4b4465%2F",
+      "infohash": "bb988d713f3cb2bfd4622c66f5a974268afdcc5f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T09:28:55.782Z",
+      "infohashV2": "141e7d4db149ce23c9b5c0360bce4d7aced6d502326ecda5387016391c5b5602",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a1cadd3af80922ed86bb175b10dbfad12c4b4465",
+      "infohash": "bb988d713f3cb2bfd4622c66f5a974268afdcc5f",
+      "infohash_v2": "141e7d4db149ce23c9b5c0360bce4d7aced6d502326ecda5387016391c5b5602",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T09:28:55.782Z",
+      "magnet": "magnet:?xt=urn:btih:bb988d713f3cb2bfd4622c66f5a974268afdcc5f&xt=urn:btmh:1220141e7d4db149ce23c9b5c0360bce4d7aced6d502326ecda5387016391c5b5602&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fchimera-inst-chat-7b-hf%2Fa1cadd3af80922ed86bb175b10dbfad12c4b4465%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bb988d713f3cb2bfd4622c66f5a974268afdcc5f&xt=urn:btmh:1220141e7d4db149ce23c9b5c0360bce4d7aced6d502326ecda5387016391c5b5602&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fchimera-inst-chat-7b-hf%2Fa1cadd3af80922ed86bb175b10dbfad12c4b4465%2F"
+  ],
+  "torrents": []
+}

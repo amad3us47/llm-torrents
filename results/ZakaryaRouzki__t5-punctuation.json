@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZakaryaRouzki/t5-punctuation",
+  "fetched_at": "2026-12-19T08:56:53.782193+00:00",
+  "owner": "ZakaryaRouzki",
+  "model": "t5-punctuation",
+  "swarms": [
+    {
+      "id": "372bac86-0b33-4990-84a2-ff8f1be5fc9d",
+      "revision": "20efe8343037e45c47b4656e2d4f26ef0a771cda",
+      "magnet": "magnet:?xt=urn:btih:54c57ac7c426b9811ff81b4744d9c586b7f63297&xt=urn:btmh:1220d3bd3d00c5e83397ade7f2371a8fed124d06516a1123c86a66389971a3cbc279&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZakaryaRouzki%2Ft5-punctuation%2F20efe8343037e45c47b4656e2d4f26ef0a771cda%2F",
+      "infohash": "54c57ac7c426b9811ff81b4744d9c586b7f63297",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T02:04:27.322Z",
+      "infohashV2": "d3bd3d00c5e83397ade7f2371a8fed124d06516a1123c86a66389971a3cbc279",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "20efe8343037e45c47b4656e2d4f26ef0a771cda",
+      "infohash": "54c57ac7c426b9811ff81b4744d9c586b7f63297",
+      "infohash_v2": "d3bd3d00c5e83397ade7f2371a8fed124d06516a1123c86a66389971a3cbc279",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T02:04:27.322Z",
+      "magnet": "magnet:?xt=urn:btih:54c57ac7c426b9811ff81b4744d9c586b7f63297&xt=urn:btmh:1220d3bd3d00c5e83397ade7f2371a8fed124d06516a1123c86a66389971a3cbc279&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZakaryaRouzki%2Ft5-punctuation%2F20efe8343037e45c47b4656e2d4f26ef0a771cda%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:54c57ac7c426b9811ff81b4744d9c586b7f63297&xt=urn:btmh:1220d3bd3d00c5e83397ade7f2371a8fed124d06516a1123c86a66389971a3cbc279&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZakaryaRouzki%2Ft5-punctuation%2F20efe8343037e45c47b4656e2d4f26ef0a771cda%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZACKZZZ/GritLM-7B-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T08:51:07.809838+00:00",
+  "owner": "ZACKZZZ",
+  "model": "GritLM-7B-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "3d2b9e82-d701-4a6a-bf07-0ac71a956f65",
+      "revision": "69833cdbfcb779442986bd9b2d34ce56f44cd4f4",
+      "magnet": "magnet:?xt=urn:btih:766a089f2a5318229ac5e66691fc25019e1116c4&xt=urn:btmh:1220cad54efb3ea6de572bd174ce75a69e6cfcf9ab29465845bad025fc93ff2e36c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZACKZZZ%2FGritLM-7B-Q8_0-GGUF%2F69833cdbfcb779442986bd9b2d34ce56f44cd4f4%2F",
+      "infohash": "766a089f2a5318229ac5e66691fc25019e1116c4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T15:04:48.415Z",
+      "infohashV2": "cad54efb3ea6de572bd174ce75a69e6cfcf9ab29465845bad025fc93ff2e36c6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "69833cdbfcb779442986bd9b2d34ce56f44cd4f4",
+      "infohash": "766a089f2a5318229ac5e66691fc25019e1116c4",
+      "infohash_v2": "cad54efb3ea6de572bd174ce75a69e6cfcf9ab29465845bad025fc93ff2e36c6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T15:04:48.415Z",
+      "magnet": "magnet:?xt=urn:btih:766a089f2a5318229ac5e66691fc25019e1116c4&xt=urn:btmh:1220cad54efb3ea6de572bd174ce75a69e6cfcf9ab29465845bad025fc93ff2e36c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZACKZZZ%2FGritLM-7B-Q8_0-GGUF%2F69833cdbfcb779442986bd9b2d34ce56f44cd4f4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:766a089f2a5318229ac5e66691fc25019e1116c4&xt=urn:btmh:1220cad54efb3ea6de572bd174ce75a69e6cfcf9ab29465845bad025fc93ff2e36c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZACKZZZ%2FGritLM-7B-Q8_0-GGUF%2F69833cdbfcb779442986bd9b2d34ce56f44cd4f4%2F"
+  ],
+  "torrents": []
+}

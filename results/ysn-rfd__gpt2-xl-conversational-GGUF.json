@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/gpt2-xl-conversational-GGUF",
+  "fetched_at": "2026-12-19T08:14:12.219128+00:00",
+  "owner": "ysn-rfd",
+  "model": "gpt2-xl-conversational-GGUF",
+  "swarms": [
+    {
+      "id": "1a14bd52-7b0c-4b26-8b72-c17228449225",
+      "revision": "2a932ca41210a564e56a47dac701c892cf02e6c0",
+      "magnet": "magnet:?xt=urn:btih:7d6fb5503f7c1ca5aac1e95d8d33b7162e23741f&xt=urn:btmh:12205cb9b7cefe658ac78da16cdbe16fb4e3b4572ba88eb3aad6dc9d4dc83dcbb254&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt2-xl-conversational-GGUF%2F2a932ca41210a564e56a47dac701c892cf02e6c0%2F",
+      "infohash": "7d6fb5503f7c1ca5aac1e95d8d33b7162e23741f",
+      "license": "mit",
+      "reviewedAt": "2026-11-18T07:25:55.517Z",
+      "infohashV2": "5cb9b7cefe658ac78da16cdbe16fb4e3b4572ba88eb3aad6dc9d4dc83dcbb254",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2a932ca41210a564e56a47dac701c892cf02e6c0",
+      "infohash": "7d6fb5503f7c1ca5aac1e95d8d33b7162e23741f",
+      "infohash_v2": "5cb9b7cefe658ac78da16cdbe16fb4e3b4572ba88eb3aad6dc9d4dc83dcbb254",
+      "license": "mit",
+      "reviewed_at": "2026-11-18T07:25:55.517Z",
+      "magnet": "magnet:?xt=urn:btih:7d6fb5503f7c1ca5aac1e95d8d33b7162e23741f&xt=urn:btmh:12205cb9b7cefe658ac78da16cdbe16fb4e3b4572ba88eb3aad6dc9d4dc83dcbb254&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt2-xl-conversational-GGUF%2F2a932ca41210a564e56a47dac701c892cf02e6c0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7d6fb5503f7c1ca5aac1e95d8d33b7162e23741f&xt=urn:btmh:12205cb9b7cefe658ac78da16cdbe16fb4e3b4572ba88eb3aad6dc9d4dc83dcbb254&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt2-xl-conversational-GGUF%2F2a932ca41210a564e56a47dac701c892cf02e6c0%2F"
+  ],
+  "torrents": []
+}

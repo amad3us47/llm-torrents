@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ycjcl868/Gemma-1.1-7B-Chinese-Chat",
+  "fetched_at": "2026-12-19T07:00:13.252785+00:00",
+  "owner": "ycjcl868",
+  "model": "Gemma-1.1-7B-Chinese-Chat",
+  "swarms": [
+    {
+      "id": "1105556e-4c95-4eee-a220-56ac36794b5f",
+      "revision": "819a01b544c82280fb0ae4c62492cd8ef356f296",
+      "magnet": "",
+      "infohash": "381dfb29734db42deb3f528f58f7f1d7d75ea1f0",
+      "license": "gemma",
+      "reviewedAt": "2026-12-14T23:29:56.990Z",
+      "infohashV2": "152cf86730c390f39d97e4c3a04790f19584585f1f36d8c88d14f7f20ef7fe77",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "819a01b544c82280fb0ae4c62492cd8ef356f296",
+      "infohash": "381dfb29734db42deb3f528f58f7f1d7d75ea1f0",
+      "infohash_v2": "152cf86730c390f39d97e4c3a04790f19584585f1f36d8c88d14f7f20ef7fe77",
+      "license": "gemma",
+      "reviewed_at": "2026-12-14T23:29:56.990Z",
+      "magnet": "magnet:?xt=urn:btih:381dfb29734db42deb3f528f58f7f1d7d75ea1f0&dn=Gemma-1.1-7B-Chinese-Chat"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:381dfb29734db42deb3f528f58f7f1d7d75ea1f0&dn=Gemma-1.1-7B-Chinese-Chat"
+  ],
+  "torrents": []
+}

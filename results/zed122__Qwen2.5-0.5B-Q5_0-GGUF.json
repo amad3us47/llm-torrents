@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zed122/Qwen2.5-0.5B-Q5_0-GGUF",
+  "fetched_at": "2026-12-19T09:07:03.390980+00:00",
+  "owner": "zed122",
+  "model": "Qwen2.5-0.5B-Q5_0-GGUF",
+  "swarms": [
+    {
+      "id": "c6747910-98c6-4549-9f24-f2c436c68df5",
+      "revision": "2b8d7af37e4735520c95cf7551b654beed372548",
+      "magnet": "magnet:?xt=urn:btih:09b914f32372e75a89470d376cbd157492d6c44f&xt=urn:btmh:122052068528aa268d3fd1d755862400cadf871379ec66bb49a09911bfdbd6f2aa4a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2FQwen2.5-0.5B-Q5_0-GGUF%2F2b8d7af37e4735520c95cf7551b654beed372548%2F",
+      "infohash": "09b914f32372e75a89470d376cbd157492d6c44f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T08:01:34.649Z",
+      "infohashV2": "52068528aa268d3fd1d755862400cadf871379ec66bb49a09911bfdbd6f2aa4a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2b8d7af37e4735520c95cf7551b654beed372548",
+      "infohash": "09b914f32372e75a89470d376cbd157492d6c44f",
+      "infohash_v2": "52068528aa268d3fd1d755862400cadf871379ec66bb49a09911bfdbd6f2aa4a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T08:01:34.649Z",
+      "magnet": "magnet:?xt=urn:btih:09b914f32372e75a89470d376cbd157492d6c44f&xt=urn:btmh:122052068528aa268d3fd1d755862400cadf871379ec66bb49a09911bfdbd6f2aa4a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2FQwen2.5-0.5B-Q5_0-GGUF%2F2b8d7af37e4735520c95cf7551b654beed372548%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:09b914f32372e75a89470d376cbd157492d6c44f&xt=urn:btmh:122052068528aa268d3fd1d755862400cadf871379ec66bb49a09911bfdbd6f2aa4a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2FQwen2.5-0.5B-Q5_0-GGUF%2F2b8d7af37e4735520c95cf7551b654beed372548%2F"
+  ],
+  "torrents": []
+}

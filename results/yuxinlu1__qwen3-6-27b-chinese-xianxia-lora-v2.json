@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuxinlu1/qwen3-6-27b-chinese-xianxia-lora-v2",
+  "fetched_at": "2026-12-19T08:44:17.830680+00:00",
+  "owner": "yuxinlu1",
+  "model": "qwen3-6-27b-chinese-xianxia-lora-v2",
+  "swarms": [
+    {
+      "id": "40b5ba0c-795b-41e8-913b-adceeff944c2",
+      "revision": "f5fe1a975eb405689fcaf5a6652caa811081d5fb",
+      "magnet": "magnet:?xt=urn:btih:ca7acc7fb34fb96292b1c8c6b1ed9dea837b0226&xt=urn:btmh:122062a9844d879d11560fc3adfde8ce648be6640695002085c948f6d5ab367d04ab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fqwen3-6-27b-chinese-xianxia-lora-v2%2Ff5fe1a975eb405689fcaf5a6652caa811081d5fb%2F",
+      "infohash": "ca7acc7fb34fb96292b1c8c6b1ed9dea837b0226",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:29:13.246Z",
+      "infohashV2": "62a9844d879d11560fc3adfde8ce648be6640695002085c948f6d5ab367d04ab",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f5fe1a975eb405689fcaf5a6652caa811081d5fb",
+      "infohash": "ca7acc7fb34fb96292b1c8c6b1ed9dea837b0226",
+      "infohash_v2": "62a9844d879d11560fc3adfde8ce648be6640695002085c948f6d5ab367d04ab",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:29:13.246Z",
+      "magnet": "magnet:?xt=urn:btih:ca7acc7fb34fb96292b1c8c6b1ed9dea837b0226&xt=urn:btmh:122062a9844d879d11560fc3adfde8ce648be6640695002085c948f6d5ab367d04ab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fqwen3-6-27b-chinese-xianxia-lora-v2%2Ff5fe1a975eb405689fcaf5a6652caa811081d5fb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ca7acc7fb34fb96292b1c8c6b1ed9dea837b0226&xt=urn:btmh:122062a9844d879d11560fc3adfde8ce648be6640695002085c948f6d5ab367d04ab&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fqwen3-6-27b-chinese-xianxia-lora-v2%2Ff5fe1a975eb405689fcaf5a6652caa811081d5fb%2F"
+  ],
+  "torrents": []
+}

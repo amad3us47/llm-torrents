@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytfsic/LFM3-1.7B-Hindsight-Unified-v2-ONNX-BF16",
+  "fetched_at": "2026-12-19T08:18:17.095972+00:00",
+  "owner": "ytfsic",
+  "model": "LFM3-1.7B-Hindsight-Unified-v2-ONNX-BF16",
+  "swarms": [
+    {
+      "id": "4a8447a2-e323-4bb5-9b0b-c6d6bbb021d1",
+      "revision": "3eee960b9b5c931fdd182b52ce9646ce9abc6d6c",
+      "magnet": "",
+      "infohash": "cc9613296e94b5f7ac85156e0ef06afd494b53f4",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-12T22:31:10.043Z",
+      "infohashV2": "15bd998907bc9040d27ca12d986fc8e199fec616fad7b22b38fb232bb5daa584",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3eee960b9b5c931fdd182b52ce9646ce9abc6d6c",
+      "infohash": "cc9613296e94b5f7ac85156e0ef06afd494b53f4",
+      "infohash_v2": "15bd998907bc9040d27ca12d986fc8e199fec616fad7b22b38fb232bb5daa584",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-12T22:31:10.043Z",
+      "magnet": "magnet:?xt=urn:btih:cc9613296e94b5f7ac85156e0ef06afd494b53f4&dn=LFM3-1.7B-Hindsight-Unified-v2-ONNX-BF16"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cc9613296e94b5f7ac85156e0ef06afd494b53f4&dn=LFM3-1.7B-Hindsight-Unified-v2-ONNX-BF16"
+  ],
+  "torrents": []
+}

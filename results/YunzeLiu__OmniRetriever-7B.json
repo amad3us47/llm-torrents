@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YunzeLiu/OmniRetriever-7B",
+  "fetched_at": "2026-12-19T08:35:52.252865+00:00",
+  "owner": "YunzeLiu",
+  "model": "OmniRetriever-7B",
+  "swarms": [
+    {
+      "id": "098b6f6e-e4c3-4ca4-9237-c25913cc082e",
+      "revision": "99328f1c5ce88695fa7070aac5b4a817aab60698",
+      "magnet": "magnet:?xt=urn:btih:a9e53aafcbd8899b28fc14ae2cb0f86cc01a4ff1&xt=urn:btmh:1220040efba7a5bb3fb0c189047b8af8c5da75410de0447f3d1c3b119a3a3693bfe9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunzeLiu%2FOmniRetriever-7B%2F99328f1c5ce88695fa7070aac5b4a817aab60698%2F",
+      "infohash": "a9e53aafcbd8899b28fc14ae2cb0f86cc01a4ff1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T10:58:57.338Z",
+      "infohashV2": "040efba7a5bb3fb0c189047b8af8c5da75410de0447f3d1c3b119a3a3693bfe9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "99328f1c5ce88695fa7070aac5b4a817aab60698",
+      "infohash": "a9e53aafcbd8899b28fc14ae2cb0f86cc01a4ff1",
+      "infohash_v2": "040efba7a5bb3fb0c189047b8af8c5da75410de0447f3d1c3b119a3a3693bfe9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T10:58:57.338Z",
+      "magnet": "magnet:?xt=urn:btih:a9e53aafcbd8899b28fc14ae2cb0f86cc01a4ff1&xt=urn:btmh:1220040efba7a5bb3fb0c189047b8af8c5da75410de0447f3d1c3b119a3a3693bfe9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunzeLiu%2FOmniRetriever-7B%2F99328f1c5ce88695fa7070aac5b4a817aab60698%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a9e53aafcbd8899b28fc14ae2cb0f86cc01a4ff1&xt=urn:btmh:1220040efba7a5bb3fb0c189047b8af8c5da75410de0447f3d1c3b119a3a3693bfe9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunzeLiu%2FOmniRetriever-7B%2F99328f1c5ce88695fa7070aac5b4a817aab60698%2F"
+  ],
+  "torrents": []
+}

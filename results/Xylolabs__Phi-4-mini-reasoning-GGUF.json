@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Phi-4-mini-reasoning-GGUF",
+  "fetched_at": "2026-12-19T06:05:24.343113+00:00",
+  "owner": "Xylolabs",
+  "model": "Phi-4-mini-reasoning-GGUF",
+  "swarms": [
+    {
+      "id": "f7049972-4fad-4aae-a1cb-6c38eaec2483",
+      "revision": "91ff20abbef04cdb58fd78a2c9178bd29814b403",
+      "magnet": "magnet:?xt=urn:btih:e6b762a5d8ae3925a60218c4bbf479a8f8d75aab&xt=urn:btmh:122022c03f3454a92adbca15dec0d3c8b98129fa67c8fcd816db62ddff4e6550ebe9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-reasoning-GGUF%2F91ff20abbef04cdb58fd78a2c9178bd29814b403%2F",
+      "infohash": "e6b762a5d8ae3925a60218c4bbf479a8f8d75aab",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T10:27:29.776Z",
+      "infohashV2": "22c03f3454a92adbca15dec0d3c8b98129fa67c8fcd816db62ddff4e6550ebe9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "91ff20abbef04cdb58fd78a2c9178bd29814b403",
+      "infohash": "e6b762a5d8ae3925a60218c4bbf479a8f8d75aab",
+      "infohash_v2": "22c03f3454a92adbca15dec0d3c8b98129fa67c8fcd816db62ddff4e6550ebe9",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T10:27:29.776Z",
+      "magnet": "magnet:?xt=urn:btih:e6b762a5d8ae3925a60218c4bbf479a8f8d75aab&xt=urn:btmh:122022c03f3454a92adbca15dec0d3c8b98129fa67c8fcd816db62ddff4e6550ebe9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-reasoning-GGUF%2F91ff20abbef04cdb58fd78a2c9178bd29814b403%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e6b762a5d8ae3925a60218c4bbf479a8f8d75aab&xt=urn:btmh:122022c03f3454a92adbca15dec0d3c8b98129fa67c8fcd816db62ddff4e6550ebe9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-reasoning-GGUF%2F91ff20abbef04cdb58fd78a2c9178bd29814b403%2F"
+  ],
+  "torrents": []
+}

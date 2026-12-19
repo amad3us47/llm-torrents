@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasmineee/flanT5_small_EN2AR",
+  "fetched_at": "2026-12-19T06:52:46.004154+00:00",
+  "owner": "yasmineee",
+  "model": "flanT5_small_EN2AR",
+  "swarms": [
+    {
+      "id": "51d56bd6-7eaf-40f9-ac54-320b63f822b1",
+      "revision": "19fbf7bae465c840983a6de1694c91078fd76858",
+      "magnet": "magnet:?xt=urn:btih:46c6b97a7b6fbc07706099cf0622ad3c2dd05c4d&xt=urn:btmh:1220c58a089aeeec2f83c52e87a16b43c02a70505e8d15cfe972e842dc042e094d8c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasmineee%2FflanT5_small_EN2AR%2F19fbf7bae465c840983a6de1694c91078fd76858%2F",
+      "infohash": "46c6b97a7b6fbc07706099cf0622ad3c2dd05c4d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T13:07:12.249Z",
+      "infohashV2": "c58a089aeeec2f83c52e87a16b43c02a70505e8d15cfe972e842dc042e094d8c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "19fbf7bae465c840983a6de1694c91078fd76858",
+      "infohash": "46c6b97a7b6fbc07706099cf0622ad3c2dd05c4d",
+      "infohash_v2": "c58a089aeeec2f83c52e87a16b43c02a70505e8d15cfe972e842dc042e094d8c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T13:07:12.249Z",
+      "magnet": "magnet:?xt=urn:btih:46c6b97a7b6fbc07706099cf0622ad3c2dd05c4d&xt=urn:btmh:1220c58a089aeeec2f83c52e87a16b43c02a70505e8d15cfe972e842dc042e094d8c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasmineee%2FflanT5_small_EN2AR%2F19fbf7bae465c840983a6de1694c91078fd76858%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:46c6b97a7b6fbc07706099cf0622ad3c2dd05c4d&xt=urn:btmh:1220c58a089aeeec2f83c52e87a16b43c02a70505e8d15cfe972e842dc042e094d8c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasmineee%2FflanT5_small_EN2AR%2F19fbf7bae465c840983a6de1694c91078fd76858%2F"
+  ],
+  "torrents": []
+}

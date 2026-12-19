@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yar3d12/distilbert-sst2-int8-asymmetric-per-channel",
+  "fetched_at": "2026-12-19T06:49:30.291902+00:00",
+  "owner": "yar3d12",
+  "model": "distilbert-sst2-int8-asymmetric-per-channel",
+  "swarms": [
+    {
+      "id": "c4e32d61-10c5-470d-91b8-406a02ee043c",
+      "revision": "ccee786cc830fe79e41d28e12828f19d9b10ca11",
+      "magnet": "magnet:?xt=urn:btih:50eea123248c32b925d83d1a8029b9c4b4140f1c&xt=urn:btmh:1220d25657f3bb9ac7cffb466c3cf0ccf06193dc9aea55f2918630dce610900fa363&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyar3d12%2Fdistilbert-sst2-int8-asymmetric-per-channel%2Fccee786cc830fe79e41d28e12828f19d9b10ca11%2F",
+      "infohash": "50eea123248c32b925d83d1a8029b9c4b4140f1c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T21:34:30.872Z",
+      "infohashV2": "d25657f3bb9ac7cffb466c3cf0ccf06193dc9aea55f2918630dce610900fa363",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ccee786cc830fe79e41d28e12828f19d9b10ca11",
+      "infohash": "50eea123248c32b925d83d1a8029b9c4b4140f1c",
+      "infohash_v2": "d25657f3bb9ac7cffb466c3cf0ccf06193dc9aea55f2918630dce610900fa363",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T21:34:30.872Z",
+      "magnet": "magnet:?xt=urn:btih:50eea123248c32b925d83d1a8029b9c4b4140f1c&xt=urn:btmh:1220d25657f3bb9ac7cffb466c3cf0ccf06193dc9aea55f2918630dce610900fa363&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyar3d12%2Fdistilbert-sst2-int8-asymmetric-per-channel%2Fccee786cc830fe79e41d28e12828f19d9b10ca11%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:50eea123248c32b925d83d1a8029b9c4b4140f1c&xt=urn:btmh:1220d25657f3bb9ac7cffb466c3cf0ccf06193dc9aea55f2918630dce610900fa363&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyar3d12%2Fdistilbert-sst2-int8-asymmetric-per-channel%2Fccee786cc830fe79e41d28e12828f19d9b10ca11%2F"
+  ],
+  "torrents": []
+}

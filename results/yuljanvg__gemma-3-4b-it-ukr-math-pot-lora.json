@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuljanvg/gemma-3-4b-it-ukr-math-pot-lora",
+  "fetched_at": "2026-12-19T08:33:03.425847+00:00",
+  "owner": "yuljanvg",
+  "model": "gemma-3-4b-it-ukr-math-pot-lora",
+  "swarms": [
+    {
+      "id": "2fa8fc91-3780-4715-b607-dc73885c7eed",
+      "revision": "f2e355d71f957ced9496cc3c262cdd8484507c0d",
+      "magnet": "",
+      "infohash": "5693d54ba29baee8b22a9d3a1a875ee42417fe1b",
+      "license": "gemma",
+      "reviewedAt": "2026-12-12T06:43:17.510Z",
+      "infohashV2": "9f3116b9929e2d171d638d01099669a6267b285dc9bbcf6c10a13774ad0c80e8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f2e355d71f957ced9496cc3c262cdd8484507c0d",
+      "infohash": "5693d54ba29baee8b22a9d3a1a875ee42417fe1b",
+      "infohash_v2": "9f3116b9929e2d171d638d01099669a6267b285dc9bbcf6c10a13774ad0c80e8",
+      "license": "gemma",
+      "reviewed_at": "2026-12-12T06:43:17.510Z",
+      "magnet": "magnet:?xt=urn:btih:5693d54ba29baee8b22a9d3a1a875ee42417fe1b&dn=gemma-3-4b-it-ukr-math-pot-lora"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5693d54ba29baee8b22a9d3a1a875ee42417fe1b&dn=gemma-3-4b-it-ukr-math-pot-lora"
+  ],
+  "torrents": []
+}

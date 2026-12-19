@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yueyue1987/mt5-small-finetuned-amazon-en-es",
+  "fetched_at": "2026-12-19T08:27:02.640300+00:00",
+  "owner": "yueyue1987",
+  "model": "mt5-small-finetuned-amazon-en-es",
+  "swarms": [
+    {
+      "id": "7561f1ad-6d3b-4e8b-b859-478f14ceecfe",
+      "revision": "0b581054671def0a7e4835fa5de43546b3b4f822",
+      "magnet": "magnet:?xt=urn:btih:fac56b4b23346ae7698cfbbf0cae76465b3301dd&xt=urn:btmh:122048286f860689f24fedc2b130706e6abeb8e5ba5b931289841aefdef56a18f82e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyueyue1987%2Fmt5-small-finetuned-amazon-en-es%2F0b581054671def0a7e4835fa5de43546b3b4f822%2F",
+      "infohash": "fac56b4b23346ae7698cfbbf0cae76465b3301dd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T00:04:29.933Z",
+      "infohashV2": "48286f860689f24fedc2b130706e6abeb8e5ba5b931289841aefdef56a18f82e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0b581054671def0a7e4835fa5de43546b3b4f822",
+      "infohash": "fac56b4b23346ae7698cfbbf0cae76465b3301dd",
+      "infohash_v2": "48286f860689f24fedc2b130706e6abeb8e5ba5b931289841aefdef56a18f82e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T00:04:29.933Z",
+      "magnet": "magnet:?xt=urn:btih:fac56b4b23346ae7698cfbbf0cae76465b3301dd&xt=urn:btmh:122048286f860689f24fedc2b130706e6abeb8e5ba5b931289841aefdef56a18f82e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyueyue1987%2Fmt5-small-finetuned-amazon-en-es%2F0b581054671def0a7e4835fa5de43546b3b4f822%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fac56b4b23346ae7698cfbbf0cae76465b3301dd&xt=urn:btmh:122048286f860689f24fedc2b130706e6abeb8e5ba5b931289841aefdef56a18f82e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyueyue1987%2Fmt5-small-finetuned-amazon-en-es%2F0b581054671def0a7e4835fa5de43546b3b4f822%2F"
+  ],
+  "torrents": []
+}

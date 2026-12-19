@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen2.5-14B-Instruct-GGUF",
+  "fetched_at": "2026-12-19T06:06:29.966775+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen2.5-14B-Instruct-GGUF",
+  "swarms": [
+    {
+      "id": "d2ce9977-483f-4a0b-a279-82374af3ffb8",
+      "revision": "cf12a8e424dfa1ebfef112649d29aef570eedb26",
+      "magnet": "magnet:?xt=urn:btih:74306520a9155021d235f97eed9a69c32a9d0f8e&xt=urn:btmh:12204790b43a3a93e9de997a011a072f5418205d07d5d902ad6e8bd7a8bd1a8eb183&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-14B-Instruct-GGUF%2Fcf12a8e424dfa1ebfef112649d29aef570eedb26%2F",
+      "infohash": "74306520a9155021d235f97eed9a69c32a9d0f8e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T06:47:45.078Z",
+      "infohashV2": "4790b43a3a93e9de997a011a072f5418205d07d5d902ad6e8bd7a8bd1a8eb183",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cf12a8e424dfa1ebfef112649d29aef570eedb26",
+      "infohash": "74306520a9155021d235f97eed9a69c32a9d0f8e",
+      "infohash_v2": "4790b43a3a93e9de997a011a072f5418205d07d5d902ad6e8bd7a8bd1a8eb183",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T06:47:45.078Z",
+      "magnet": "magnet:?xt=urn:btih:74306520a9155021d235f97eed9a69c32a9d0f8e&xt=urn:btmh:12204790b43a3a93e9de997a011a072f5418205d07d5d902ad6e8bd7a8bd1a8eb183&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-14B-Instruct-GGUF%2Fcf12a8e424dfa1ebfef112649d29aef570eedb26%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:74306520a9155021d235f97eed9a69c32a9d0f8e&xt=urn:btmh:12204790b43a3a93e9de997a011a072f5418205d07d5d902ad6e8bd7a8bd1a8eb183&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-14B-Instruct-GGUF%2Fcf12a8e424dfa1ebfef112649d29aef570eedb26%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xyma/PROP-wiki",
+  "fetched_at": "2026-12-19T06:19:38.602803+00:00",
+  "owner": "xyma",
+  "model": "PROP-wiki",
+  "swarms": [
+    {
+      "id": "31a2bc7b-8259-4ba2-9b77-28bb57e9f930",
+      "revision": "2d4115c721049eb33358d7df3b1b07fdce52e308",
+      "magnet": "magnet:?xt=urn:btih:987183360e4abd12a2a97863b52cf587d937ccf6&xt=urn:btmh:12204cef98b089b7539d1c84c9128b030565ddd356f6dd60824bfd141ccec896c09c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyma%2FPROP-wiki%2F2d4115c721049eb33358d7df3b1b07fdce52e308%2F",
+      "infohash": "987183360e4abd12a2a97863b52cf587d937ccf6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T19:21:54.682Z",
+      "infohashV2": "4cef98b089b7539d1c84c9128b030565ddd356f6dd60824bfd141ccec896c09c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2d4115c721049eb33358d7df3b1b07fdce52e308",
+      "infohash": "987183360e4abd12a2a97863b52cf587d937ccf6",
+      "infohash_v2": "4cef98b089b7539d1c84c9128b030565ddd356f6dd60824bfd141ccec896c09c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T19:21:54.682Z",
+      "magnet": "magnet:?xt=urn:btih:987183360e4abd12a2a97863b52cf587d937ccf6&xt=urn:btmh:12204cef98b089b7539d1c84c9128b030565ddd356f6dd60824bfd141ccec896c09c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyma%2FPROP-wiki%2F2d4115c721049eb33358d7df3b1b07fdce52e308%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:987183360e4abd12a2a97863b52cf587d937ccf6&xt=urn:btmh:12204cef98b089b7539d1c84c9128b030565ddd356f6dd60824bfd141ccec896c09c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyma%2FPROP-wiki%2F2d4115c721049eb33358d7df3b1b07fdce52e308%2F"
+  ],
+  "torrents": []
+}

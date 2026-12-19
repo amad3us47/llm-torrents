@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zankich/Qwen3-Embedding-0.6B-W8A16",
+  "fetched_at": "2026-12-19T08:58:24.634091+00:00",
+  "owner": "zankich",
+  "model": "Qwen3-Embedding-0.6B-W8A16",
+  "swarms": [
+    {
+      "id": "1431fc33-0b84-460a-9141-f179365843de",
+      "revision": "d6a9f9be76e39d19e9e65e33457bf6bf6df4c963",
+      "magnet": "magnet:?xt=urn:btih:3cb91b639f949f827a0982745cce3ed45980952f&xt=urn:btmh:1220276bb8ceb555aa2e3787895bcf87340290cb9eb241cf34c2d6225c926bd0fe42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzankich%2FQwen3-Embedding-0.6B-W8A16%2Fd6a9f9be76e39d19e9e65e33457bf6bf6df4c963%2F",
+      "infohash": "3cb91b639f949f827a0982745cce3ed45980952f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T14:07:23.579Z",
+      "infohashV2": "276bb8ceb555aa2e3787895bcf87340290cb9eb241cf34c2d6225c926bd0fe42",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d6a9f9be76e39d19e9e65e33457bf6bf6df4c963",
+      "infohash": "3cb91b639f949f827a0982745cce3ed45980952f",
+      "infohash_v2": "276bb8ceb555aa2e3787895bcf87340290cb9eb241cf34c2d6225c926bd0fe42",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T14:07:23.579Z",
+      "magnet": "magnet:?xt=urn:btih:3cb91b639f949f827a0982745cce3ed45980952f&xt=urn:btmh:1220276bb8ceb555aa2e3787895bcf87340290cb9eb241cf34c2d6225c926bd0fe42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzankich%2FQwen3-Embedding-0.6B-W8A16%2Fd6a9f9be76e39d19e9e65e33457bf6bf6df4c963%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3cb91b639f949f827a0982745cce3ed45980952f&xt=urn:btmh:1220276bb8ceb555aa2e3787895bcf87340290cb9eb241cf34c2d6225c926bd0fe42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzankich%2FQwen3-Embedding-0.6B-W8A16%2Fd6a9f9be76e39d19e9e65e33457bf6bf6df4c963%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Mistral-Nemo-Instruct-2407-QC",
+  "fetched_at": "2026-12-19T06:03:07.392358+00:00",
+  "owner": "Xylolabs",
+  "model": "Mistral-Nemo-Instruct-2407-QC",
+  "swarms": [
+    {
+      "id": "c150961e-258e-4ef0-b3ba-1cfbe2bc1d23",
+      "revision": "d89c68d069e00e9aaf451b8a23c7db2f4efcceac",
+      "magnet": "magnet:?xt=urn:btih:bc48f98c2415cad6acfeeb5afef7b5380810093d&xt=urn:btmh:1220f862f121bb55cd4770e9b1319284fcb52525ea26740abf1ff2c8fc0e9cd9ab99&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-Nemo-Instruct-2407-QC%2Fd89c68d069e00e9aaf451b8a23c7db2f4efcceac%2F",
+      "infohash": "bc48f98c2415cad6acfeeb5afef7b5380810093d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T16:25:06.346Z",
+      "infohashV2": "f862f121bb55cd4770e9b1319284fcb52525ea26740abf1ff2c8fc0e9cd9ab99",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d89c68d069e00e9aaf451b8a23c7db2f4efcceac",
+      "infohash": "bc48f98c2415cad6acfeeb5afef7b5380810093d",
+      "infohash_v2": "f862f121bb55cd4770e9b1319284fcb52525ea26740abf1ff2c8fc0e9cd9ab99",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T16:25:06.346Z",
+      "magnet": "magnet:?xt=urn:btih:bc48f98c2415cad6acfeeb5afef7b5380810093d&xt=urn:btmh:1220f862f121bb55cd4770e9b1319284fcb52525ea26740abf1ff2c8fc0e9cd9ab99&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-Nemo-Instruct-2407-QC%2Fd89c68d069e00e9aaf451b8a23c7db2f4efcceac%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bc48f98c2415cad6acfeeb5afef7b5380810093d&xt=urn:btmh:1220f862f121bb55cd4770e9b1319284fcb52525ea26740abf1ff2c8fc0e9cd9ab99&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-Nemo-Instruct-2407-QC%2Fd89c68d069e00e9aaf451b8a23c7db2f4efcceac%2F"
+  ],
+  "torrents": []
+}

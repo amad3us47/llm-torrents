@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeonmorae/cppe5_use_data_finetuning",
+  "fetched_at": "2026-12-19T07:07:24.728328+00:00",
+  "owner": "yeonmorae",
+  "model": "cppe5_use_data_finetuning",
+  "swarms": [
+    {
+      "id": "fbd68073-0d76-4a8e-b211-7b3950199189",
+      "revision": "13225bfb575d2628bbf0ee3153bf0f88d135de44",
+      "magnet": "magnet:?xt=urn:btih:77a21cb97e0b4f7596d2b93303e8b421b93831d8&xt=urn:btmh:12201352259e6577e84eef8b9cf931f6765270734b1186e768bf561dabb60f2a070c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeonmorae%2Fcppe5_use_data_finetuning%2F13225bfb575d2628bbf0ee3153bf0f88d135de44%2F",
+      "infohash": "77a21cb97e0b4f7596d2b93303e8b421b93831d8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T12:34:38.123Z",
+      "infohashV2": "1352259e6577e84eef8b9cf931f6765270734b1186e768bf561dabb60f2a070c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "13225bfb575d2628bbf0ee3153bf0f88d135de44",
+      "infohash": "77a21cb97e0b4f7596d2b93303e8b421b93831d8",
+      "infohash_v2": "1352259e6577e84eef8b9cf931f6765270734b1186e768bf561dabb60f2a070c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T12:34:38.123Z",
+      "magnet": "magnet:?xt=urn:btih:77a21cb97e0b4f7596d2b93303e8b421b93831d8&xt=urn:btmh:12201352259e6577e84eef8b9cf931f6765270734b1186e768bf561dabb60f2a070c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeonmorae%2Fcppe5_use_data_finetuning%2F13225bfb575d2628bbf0ee3153bf0f88d135de44%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:77a21cb97e0b4f7596d2b93303e8b421b93831d8&xt=urn:btmh:12201352259e6577e84eef8b9cf931f6765270734b1186e768bf561dabb60f2a070c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeonmorae%2Fcppe5_use_data_finetuning%2F13225bfb575d2628bbf0ee3153bf0f88d135de44%2F"
+  ],
+  "torrents": []
+}

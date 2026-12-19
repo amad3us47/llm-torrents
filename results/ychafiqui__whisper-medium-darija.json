@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ychafiqui/whisper-medium-darija",
+  "fetched_at": "2026-12-19T06:59:49.983013+00:00",
+  "owner": "ychafiqui",
+  "model": "whisper-medium-darija",
+  "swarms": [
+    {
+      "id": "cf21778d-909b-48eb-9d88-23d053b059e7",
+      "revision": "29f82825c47f06ba99e534198160364dd863568d",
+      "magnet": "magnet:?xt=urn:btih:3a6f7bc31d2f519a7d26bf762261608c8f746ddd&xt=urn:btmh:12202a83a9962f5e7cc3366fb707b9d0a1aeb043d34804b395e47faa8c2821c6aa93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fychafiqui%2Fwhisper-medium-darija%2F29f82825c47f06ba99e534198160364dd863568d%2F",
+      "infohash": "3a6f7bc31d2f519a7d26bf762261608c8f746ddd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T19:46:12.633Z",
+      "infohashV2": "2a83a9962f5e7cc3366fb707b9d0a1aeb043d34804b395e47faa8c2821c6aa93",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "29f82825c47f06ba99e534198160364dd863568d",
+      "infohash": "3a6f7bc31d2f519a7d26bf762261608c8f746ddd",
+      "infohash_v2": "2a83a9962f5e7cc3366fb707b9d0a1aeb043d34804b395e47faa8c2821c6aa93",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T19:46:12.633Z",
+      "magnet": "magnet:?xt=urn:btih:3a6f7bc31d2f519a7d26bf762261608c8f746ddd&xt=urn:btmh:12202a83a9962f5e7cc3366fb707b9d0a1aeb043d34804b395e47faa8c2821c6aa93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fychafiqui%2Fwhisper-medium-darija%2F29f82825c47f06ba99e534198160364dd863568d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3a6f7bc31d2f519a7d26bf762261608c8f746ddd&xt=urn:btmh:12202a83a9962f5e7cc3366fb707b9d0a1aeb043d34804b395e47faa8c2821c6aa93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fychafiqui%2Fwhisper-medium-darija%2F29f82825c47f06ba99e534198160364dd863568d%2F"
+  ],
+  "torrents": []
+}

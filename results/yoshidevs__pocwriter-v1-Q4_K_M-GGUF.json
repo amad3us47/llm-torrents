@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoshidevs/pocwriter-v1-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T07:45:55.137315+00:00",
+  "owner": "yoshidevs",
+  "model": "pocwriter-v1-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "9b031826-8749-4b31-8407-a5c804ba5b34",
+      "revision": "d0f2b1ecfef8d938ed61eb6ecdba5c8bcc0acbfc",
+      "magnet": "magnet:?xt=urn:btih:1c77ceb4fe92d16474eea62150a1f6f3524ab561&xt=urn:btmh:1220cc6e8b92b15fd402510573f31fdbe6f409a0806e432eb045a7f2f3bb744e5d38&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshidevs%2Fpocwriter-v1-Q4_K_M-GGUF%2Fd0f2b1ecfef8d938ed61eb6ecdba5c8bcc0acbfc%2F",
+      "infohash": "1c77ceb4fe92d16474eea62150a1f6f3524ab561",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:13:56.569Z",
+      "infohashV2": "cc6e8b92b15fd402510573f31fdbe6f409a0806e432eb045a7f2f3bb744e5d38",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d0f2b1ecfef8d938ed61eb6ecdba5c8bcc0acbfc",
+      "infohash": "1c77ceb4fe92d16474eea62150a1f6f3524ab561",
+      "infohash_v2": "cc6e8b92b15fd402510573f31fdbe6f409a0806e432eb045a7f2f3bb744e5d38",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:13:56.569Z",
+      "magnet": "magnet:?xt=urn:btih:1c77ceb4fe92d16474eea62150a1f6f3524ab561&xt=urn:btmh:1220cc6e8b92b15fd402510573f31fdbe6f409a0806e432eb045a7f2f3bb744e5d38&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshidevs%2Fpocwriter-v1-Q4_K_M-GGUF%2Fd0f2b1ecfef8d938ed61eb6ecdba5c8bcc0acbfc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1c77ceb4fe92d16474eea62150a1f6f3524ab561&xt=urn:btmh:1220cc6e8b92b15fd402510573f31fdbe6f409a0806e432eb045a7f2f3bb744e5d38&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshidevs%2Fpocwriter-v1-Q4_K_M-GGUF%2Fd0f2b1ecfef8d938ed61eb6ecdba5c8bcc0acbfc%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yanun/Sage-A1.5-oQ4e-mtp",
+  "fetched_at": "2026-12-19T06:48:07.358822+00:00",
+  "owner": "Yanun",
+  "model": "Sage-A1.5-oQ4e-mtp",
+  "swarms": [
+    {
+      "id": "86a1c3f5-eeee-4a96-9661-6a081ea52bb0",
+      "revision": "2341d64f969fc7640f713b6e9e175e1f5ec90857",
+      "magnet": "magnet:?xt=urn:btih:c20ca3ae3ab5b2faf4a4b0aa4a316fc581538a2e&xt=urn:btmh:1220d33c843da0968b3b51ccd3bad0a614cebdf4f59ef1a551e6ac509c2ee7dbd541&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanun%2FSage-A1.5-oQ4e-mtp%2F2341d64f969fc7640f713b6e9e175e1f5ec90857%2F",
+      "infohash": "c20ca3ae3ab5b2faf4a4b0aa4a316fc581538a2e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:47:10.267Z",
+      "infohashV2": "d33c843da0968b3b51ccd3bad0a614cebdf4f59ef1a551e6ac509c2ee7dbd541",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2341d64f969fc7640f713b6e9e175e1f5ec90857",
+      "infohash": "c20ca3ae3ab5b2faf4a4b0aa4a316fc581538a2e",
+      "infohash_v2": "d33c843da0968b3b51ccd3bad0a614cebdf4f59ef1a551e6ac509c2ee7dbd541",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:47:10.267Z",
+      "magnet": "magnet:?xt=urn:btih:c20ca3ae3ab5b2faf4a4b0aa4a316fc581538a2e&xt=urn:btmh:1220d33c843da0968b3b51ccd3bad0a614cebdf4f59ef1a551e6ac509c2ee7dbd541&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanun%2FSage-A1.5-oQ4e-mtp%2F2341d64f969fc7640f713b6e9e175e1f5ec90857%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c20ca3ae3ab5b2faf4a4b0aa4a316fc581538a2e&xt=urn:btmh:1220d33c843da0968b3b51ccd3bad0a614cebdf4f59ef1a551e6ac509c2ee7dbd541&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanun%2FSage-A1.5-oQ4e-mtp%2F2341d64f969fc7640f713b6e9e175e1f5ec90857%2F"
+  ],
+  "torrents": []
+}

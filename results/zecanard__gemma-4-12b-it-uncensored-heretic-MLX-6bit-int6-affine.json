@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zecanard/gemma-4-12b-it-uncensored-heretic-MLX-6bit-int6-affine",
+  "fetched_at": "2026-12-19T09:03:02.697622+00:00",
+  "owner": "zecanard",
+  "model": "gemma-4-12b-it-uncensored-heretic-MLX-6bit-int6-affine",
+  "swarms": [
+    {
+      "id": "00cdc790-1705-42b2-adb6-fc3c566a4a9e",
+      "revision": "a4e5a3efb76825a4afcf759bb795fa3b1c6ce062",
+      "magnet": "magnet:?xt=urn:btih:ca875a8c9e795a1529291ec1b312f98dff590713&xt=urn:btmh:1220449f6dd38affede4695cd625c04afa4e024cedbb2ee86b4237020e8cc75bba25&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-12b-it-uncensored-heretic-MLX-6bit-int6-affine%2Fa4e5a3efb76825a4afcf759bb795fa3b1c6ce062%2F",
+      "infohash": "ca875a8c9e795a1529291ec1b312f98dff590713",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:41:50.256Z",
+      "infohashV2": "449f6dd38affede4695cd625c04afa4e024cedbb2ee86b4237020e8cc75bba25",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a4e5a3efb76825a4afcf759bb795fa3b1c6ce062",
+      "infohash": "ca875a8c9e795a1529291ec1b312f98dff590713",
+      "infohash_v2": "449f6dd38affede4695cd625c04afa4e024cedbb2ee86b4237020e8cc75bba25",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:41:50.256Z",
+      "magnet": "magnet:?xt=urn:btih:ca875a8c9e795a1529291ec1b312f98dff590713&xt=urn:btmh:1220449f6dd38affede4695cd625c04afa4e024cedbb2ee86b4237020e8cc75bba25&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-12b-it-uncensored-heretic-MLX-6bit-int6-affine%2Fa4e5a3efb76825a4afcf759bb795fa3b1c6ce062%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ca875a8c9e795a1529291ec1b312f98dff590713&xt=urn:btmh:1220449f6dd38affede4695cd625c04afa4e024cedbb2ee86b4237020e8cc75bba25&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-12b-it-uncensored-heretic-MLX-6bit-int6-affine%2Fa4e5a3efb76825a4afcf759bb795fa3b1c6ce062%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zainyhur/distilbert-qa-finetuned",
+  "fetched_at": "2026-12-19T08:53:21.985296+00:00",
+  "owner": "zainyhur",
+  "model": "distilbert-qa-finetuned",
+  "swarms": [
+    {
+      "id": "b11df891-cd09-4923-af56-55578e0b8f11",
+      "revision": "cb725f1573a4cf45a0360a2fbe1ff0c5f43059da",
+      "magnet": "magnet:?xt=urn:btih:40ed0a7a92d8c1782da8193af7f3e36d474a015c&xt=urn:btmh:122084f619bfb3ff0c52d1bddd95fadb7ed2728f14aeb8ded033b482079957ba7b1c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzainyhur%2Fdistilbert-qa-finetuned%2Fcb725f1573a4cf45a0360a2fbe1ff0c5f43059da%2F",
+      "infohash": "40ed0a7a92d8c1782da8193af7f3e36d474a015c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T02:15:26.317Z",
+      "infohashV2": "84f619bfb3ff0c52d1bddd95fadb7ed2728f14aeb8ded033b482079957ba7b1c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cb725f1573a4cf45a0360a2fbe1ff0c5f43059da",
+      "infohash": "40ed0a7a92d8c1782da8193af7f3e36d474a015c",
+      "infohash_v2": "84f619bfb3ff0c52d1bddd95fadb7ed2728f14aeb8ded033b482079957ba7b1c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T02:15:26.317Z",
+      "magnet": "magnet:?xt=urn:btih:40ed0a7a92d8c1782da8193af7f3e36d474a015c&xt=urn:btmh:122084f619bfb3ff0c52d1bddd95fadb7ed2728f14aeb8ded033b482079957ba7b1c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzainyhur%2Fdistilbert-qa-finetuned%2Fcb725f1573a4cf45a0360a2fbe1ff0c5f43059da%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:40ed0a7a92d8c1782da8193af7f3e36d474a015c&xt=urn:btmh:122084f619bfb3ff0c52d1bddd95fadb7ed2728f14aeb8ded033b482079957ba7b1c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzainyhur%2Fdistilbert-qa-finetuned%2Fcb725f1573a4cf45a0360a2fbe1ff0c5f43059da%2F"
+  ],
+  "torrents": []
+}

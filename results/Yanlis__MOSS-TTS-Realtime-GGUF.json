@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yanlis/MOSS-TTS-Realtime-GGUF",
+  "fetched_at": "2026-12-19T06:45:49.665688+00:00",
+  "owner": "Yanlis",
+  "model": "MOSS-TTS-Realtime-GGUF",
+  "swarms": [
+    {
+      "id": "324537d8-589a-4d98-b435-458a70a9dc36",
+      "revision": "bba4a85fe0cbed1578589b252a484cafb3f6b483",
+      "magnet": "magnet:?xt=urn:btih:18ac6b454516db9a018cbdb96418d0a0bab0e029&xt=urn:btmh:1220cdbd026d1174a84ff43c3a82e9686903140d5aead1e53f33b92286a21dda8b7d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanlis%2FMOSS-TTS-Realtime-GGUF%2Fbba4a85fe0cbed1578589b252a484cafb3f6b483%2F",
+      "infohash": "18ac6b454516db9a018cbdb96418d0a0bab0e029",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T03:07:42.169Z",
+      "infohashV2": "cdbd026d1174a84ff43c3a82e9686903140d5aead1e53f33b92286a21dda8b7d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bba4a85fe0cbed1578589b252a484cafb3f6b483",
+      "infohash": "18ac6b454516db9a018cbdb96418d0a0bab0e029",
+      "infohash_v2": "cdbd026d1174a84ff43c3a82e9686903140d5aead1e53f33b92286a21dda8b7d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T03:07:42.169Z",
+      "magnet": "magnet:?xt=urn:btih:18ac6b454516db9a018cbdb96418d0a0bab0e029&xt=urn:btmh:1220cdbd026d1174a84ff43c3a82e9686903140d5aead1e53f33b92286a21dda8b7d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanlis%2FMOSS-TTS-Realtime-GGUF%2Fbba4a85fe0cbed1578589b252a484cafb3f6b483%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:18ac6b454516db9a018cbdb96418d0a0bab0e029&xt=urn:btmh:1220cdbd026d1174a84ff43c3a82e9686903140d5aead1e53f33b92286a21dda8b7d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanlis%2FMOSS-TTS-Realtime-GGUF%2Fbba4a85fe0cbed1578589b252a484cafb3f6b483%2F"
+  ],
+  "torrents": []
+}

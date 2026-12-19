@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/younesskl/opus100-en-fr-fine-tuned",
+  "fetched_at": "2026-12-19T07:50:00.409609+00:00",
+  "owner": "younesskl",
+  "model": "opus100-en-fr-fine-tuned",
+  "swarms": [
+    {
+      "id": "e8cf74fb-f581-4029-a8e1-0525afe52776",
+      "revision": "3ec524e10c74988006db20333dd6bdefaaa06bf5",
+      "magnet": "magnet:?xt=urn:btih:f918379008ef293f9ddbea37c2370110133c58e7&xt=urn:btmh:1220725fbbe4ba29b74237114c7ca1fb8c28c21c60a71f22f4464d0962b843f75428&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounesskl%2Fopus100-en-fr-fine-tuned%2F3ec524e10c74988006db20333dd6bdefaaa06bf5%2F",
+      "infohash": "f918379008ef293f9ddbea37c2370110133c58e7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T06:25:50.769Z",
+      "infohashV2": "725fbbe4ba29b74237114c7ca1fb8c28c21c60a71f22f4464d0962b843f75428",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3ec524e10c74988006db20333dd6bdefaaa06bf5",
+      "infohash": "f918379008ef293f9ddbea37c2370110133c58e7",
+      "infohash_v2": "725fbbe4ba29b74237114c7ca1fb8c28c21c60a71f22f4464d0962b843f75428",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T06:25:50.769Z",
+      "magnet": "magnet:?xt=urn:btih:f918379008ef293f9ddbea37c2370110133c58e7&xt=urn:btmh:1220725fbbe4ba29b74237114c7ca1fb8c28c21c60a71f22f4464d0962b843f75428&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounesskl%2Fopus100-en-fr-fine-tuned%2F3ec524e10c74988006db20333dd6bdefaaa06bf5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f918379008ef293f9ddbea37c2370110133c58e7&xt=urn:btmh:1220725fbbe4ba29b74237114c7ca1fb8c28c21c60a71f22f4464d0962b843f75428&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounesskl%2Fopus100-en-fr-fine-tuned%2F3ec524e10c74988006db20333dd6bdefaaa06bf5%2F"
+  ],
+  "torrents": []
+}

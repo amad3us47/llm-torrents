@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youknownothing/v1-realism-v1-adapter-ZIT-lora",
+  "fetched_at": "2026-12-19T07:48:56.060204+00:00",
+  "owner": "youknownothing",
+  "model": "v1-realism-v1-adapter-ZIT-lora",
+  "swarms": [
+    {
+      "id": "67610aa8-1802-4cd0-bb65-e68d4ad1447e",
+      "revision": "fd6d52d1199ad47f73c18db58339ad01ef766fa7",
+      "magnet": "magnet:?xt=urn:btih:811b08f77888769a1f72ab57b268d9b0973daa56&xt=urn:btmh:12200ff40ed1fdf1066f61b6a20efbd52a16d0b8446b07a1c97bfa37b84adb2f5d73&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouknownothing%2Fv1-realism-v1-adapter-ZIT-lora%2Ffd6d52d1199ad47f73c18db58339ad01ef766fa7%2F",
+      "infohash": "811b08f77888769a1f72ab57b268d9b0973daa56",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T19:40:07.486Z",
+      "infohashV2": "0ff40ed1fdf1066f61b6a20efbd52a16d0b8446b07a1c97bfa37b84adb2f5d73",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fd6d52d1199ad47f73c18db58339ad01ef766fa7",
+      "infohash": "811b08f77888769a1f72ab57b268d9b0973daa56",
+      "infohash_v2": "0ff40ed1fdf1066f61b6a20efbd52a16d0b8446b07a1c97bfa37b84adb2f5d73",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T19:40:07.486Z",
+      "magnet": "magnet:?xt=urn:btih:811b08f77888769a1f72ab57b268d9b0973daa56&xt=urn:btmh:12200ff40ed1fdf1066f61b6a20efbd52a16d0b8446b07a1c97bfa37b84adb2f5d73&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouknownothing%2Fv1-realism-v1-adapter-ZIT-lora%2Ffd6d52d1199ad47f73c18db58339ad01ef766fa7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:811b08f77888769a1f72ab57b268d9b0973daa56&xt=urn:btmh:12200ff40ed1fdf1066f61b6a20efbd52a16d0b8446b07a1c97bfa37b84adb2f5d73&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouknownothing%2Fv1-realism-v1-adapter-ZIT-lora%2Ffd6d52d1199ad47f73c18db58339ad01ef766fa7%2F"
+  ],
+  "torrents": []
+}

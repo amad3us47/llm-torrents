@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanolja/KoSOLAR-10.7B-v0.2",
+  "fetched_at": "2026-12-19T06:46:39.969869+00:00",
+  "owner": "yanolja",
+  "model": "KoSOLAR-10.7B-v0.2",
+  "swarms": [
+    {
+      "id": "559880b5-81a9-4035-8c4b-e13167a0874a",
+      "revision": "ca6148593cca082392faa5d1b0b72995b672eddb",
+      "magnet": "magnet:?xt=urn:btih:f7d9d7dc4b283a9a6668f4903b35e6348bdd9823&xt=urn:btmh:1220019b53633283924374998eb2bf41740cde12b9c54f9b4ff3fba6ea1d8a183550&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FKoSOLAR-10.7B-v0.2%2Fca6148593cca082392faa5d1b0b72995b672eddb%2F",
+      "infohash": "f7d9d7dc4b283a9a6668f4903b35e6348bdd9823",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T08:21:21.209Z",
+      "infohashV2": "019b53633283924374998eb2bf41740cde12b9c54f9b4ff3fba6ea1d8a183550",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ca6148593cca082392faa5d1b0b72995b672eddb",
+      "infohash": "f7d9d7dc4b283a9a6668f4903b35e6348bdd9823",
+      "infohash_v2": "019b53633283924374998eb2bf41740cde12b9c54f9b4ff3fba6ea1d8a183550",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T08:21:21.209Z",
+      "magnet": "magnet:?xt=urn:btih:f7d9d7dc4b283a9a6668f4903b35e6348bdd9823&xt=urn:btmh:1220019b53633283924374998eb2bf41740cde12b9c54f9b4ff3fba6ea1d8a183550&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FKoSOLAR-10.7B-v0.2%2Fca6148593cca082392faa5d1b0b72995b672eddb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f7d9d7dc4b283a9a6668f4903b35e6348bdd9823&xt=urn:btmh:1220019b53633283924374998eb2bf41740cde12b9c54f9b4ff3fba6ea1d8a183550&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanolja%2FKoSOLAR-10.7B-v0.2%2Fca6148593cca082392faa5d1b0b72995b672eddb%2F"
+  ],
+  "torrents": []
+}

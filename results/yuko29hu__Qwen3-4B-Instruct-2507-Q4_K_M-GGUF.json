@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuko29hu/Qwen3-4B-Instruct-2507-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T08:32:13.917136+00:00",
+  "owner": "yuko29hu",
+  "model": "Qwen3-4B-Instruct-2507-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "7de4172e-1d20-4464-8c84-f3a35bc92c92",
+      "revision": "ec3821c4a649ff0e21ea755fa0e78ec9d93e7f0a",
+      "magnet": "magnet:?xt=urn:btih:265bc45d60e7a014a5c6efb9bbe85f6867f68cd0&xt=urn:btmh:1220b116df8ae4dd9f63b7500356ddfcd939b08d882f9de3c32f7fe4e796543e3c53&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuko29hu%2FQwen3-4B-Instruct-2507-Q4_K_M-GGUF%2Fec3821c4a649ff0e21ea755fa0e78ec9d93e7f0a%2F",
+      "infohash": "265bc45d60e7a014a5c6efb9bbe85f6867f68cd0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T07:11:31.980Z",
+      "infohashV2": "b116df8ae4dd9f63b7500356ddfcd939b08d882f9de3c32f7fe4e796543e3c53",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ec3821c4a649ff0e21ea755fa0e78ec9d93e7f0a",
+      "infohash": "265bc45d60e7a014a5c6efb9bbe85f6867f68cd0",
+      "infohash_v2": "b116df8ae4dd9f63b7500356ddfcd939b08d882f9de3c32f7fe4e796543e3c53",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T07:11:31.980Z",
+      "magnet": "magnet:?xt=urn:btih:265bc45d60e7a014a5c6efb9bbe85f6867f68cd0&xt=urn:btmh:1220b116df8ae4dd9f63b7500356ddfcd939b08d882f9de3c32f7fe4e796543e3c53&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuko29hu%2FQwen3-4B-Instruct-2507-Q4_K_M-GGUF%2Fec3821c4a649ff0e21ea755fa0e78ec9d93e7f0a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:265bc45d60e7a014a5c6efb9bbe85f6867f68cd0&xt=urn:btmh:1220b116df8ae4dd9f63b7500356ddfcd939b08d882f9de3c32f7fe4e796543e3c53&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuko29hu%2FQwen3-4B-Instruct-2507-Q4_K_M-GGUF%2Fec3821c4a649ff0e21ea755fa0e78ec9d93e7f0a%2F"
+  ],
+  "torrents": []
+}

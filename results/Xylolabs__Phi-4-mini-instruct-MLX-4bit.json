@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Phi-4-mini-instruct-MLX-4bit",
+  "fetched_at": "2026-12-19T06:05:17.320783+00:00",
+  "owner": "Xylolabs",
+  "model": "Phi-4-mini-instruct-MLX-4bit",
+  "swarms": [
+    {
+      "id": "c206187e-9093-4974-b513-20cdac85a24b",
+      "revision": "7c21b5e363204c28b8a6362c1b21fb1202c3c68f",
+      "magnet": "magnet:?xt=urn:btih:bc6849051a7697f4ad02974aca8b1b4b0444db94&xt=urn:btmh:1220fac1523c9dd2d26023af4a36b308587d8bcc2c9bbf5d77c5cb6332581c3ac138&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-instruct-MLX-4bit%2F7c21b5e363204c28b8a6362c1b21fb1202c3c68f%2F",
+      "infohash": "bc6849051a7697f4ad02974aca8b1b4b0444db94",
+      "license": "mit",
+      "reviewedAt": "2026-12-03T06:21:45.249Z",
+      "infohashV2": "fac1523c9dd2d26023af4a36b308587d8bcc2c9bbf5d77c5cb6332581c3ac138",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7c21b5e363204c28b8a6362c1b21fb1202c3c68f",
+      "infohash": "bc6849051a7697f4ad02974aca8b1b4b0444db94",
+      "infohash_v2": "fac1523c9dd2d26023af4a36b308587d8bcc2c9bbf5d77c5cb6332581c3ac138",
+      "license": "mit",
+      "reviewed_at": "2026-12-03T06:21:45.249Z",
+      "magnet": "magnet:?xt=urn:btih:bc6849051a7697f4ad02974aca8b1b4b0444db94&xt=urn:btmh:1220fac1523c9dd2d26023af4a36b308587d8bcc2c9bbf5d77c5cb6332581c3ac138&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-instruct-MLX-4bit%2F7c21b5e363204c28b8a6362c1b21fb1202c3c68f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bc6849051a7697f4ad02974aca8b1b4b0444db94&xt=urn:btmh:1220fac1523c9dd2d26023af4a36b308587d8bcc2c9bbf5d77c5cb6332581c3ac138&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-instruct-MLX-4bit%2F7c21b5e363204c28b8a6362c1b21fb1202c3c68f%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymoslem/whisper-base-ga2en-v1.2",
+  "fetched_at": "2026-12-19T07:31:47.124599+00:00",
+  "owner": "ymoslem",
+  "model": "whisper-base-ga2en-v1.2",
+  "swarms": [
+    {
+      "id": "4abca715-0fec-4b6b-860f-49a58957111b",
+      "revision": "52e1d1dba9410e27aa7eb2abc650d29bf1df07fd",
+      "magnet": "magnet:?xt=urn:btih:112e1e43c6c165ac8819697a4fc57de988376d8c&xt=urn:btmh:1220dbc12367af596edd7fd1e052a8ecf470fed6199c7aba7235b33ca6a84ee78fd7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-base-ga2en-v1.2%2F52e1d1dba9410e27aa7eb2abc650d29bf1df07fd%2F",
+      "infohash": "112e1e43c6c165ac8819697a4fc57de988376d8c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T23:26:45.972Z",
+      "infohashV2": "dbc12367af596edd7fd1e052a8ecf470fed6199c7aba7235b33ca6a84ee78fd7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "52e1d1dba9410e27aa7eb2abc650d29bf1df07fd",
+      "infohash": "112e1e43c6c165ac8819697a4fc57de988376d8c",
+      "infohash_v2": "dbc12367af596edd7fd1e052a8ecf470fed6199c7aba7235b33ca6a84ee78fd7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T23:26:45.972Z",
+      "magnet": "magnet:?xt=urn:btih:112e1e43c6c165ac8819697a4fc57de988376d8c&xt=urn:btmh:1220dbc12367af596edd7fd1e052a8ecf470fed6199c7aba7235b33ca6a84ee78fd7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-base-ga2en-v1.2%2F52e1d1dba9410e27aa7eb2abc650d29bf1df07fd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:112e1e43c6c165ac8819697a4fc57de988376d8c&xt=urn:btmh:1220dbc12367af596edd7fd1e052a8ecf470fed6199c7aba7235b33ca6a84ee78fd7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymoslem%2Fwhisper-base-ga2en-v1.2%2F52e1d1dba9410e27aa7eb2abc650d29bf1df07fd%2F"
+  ],
+  "torrents": []
+}

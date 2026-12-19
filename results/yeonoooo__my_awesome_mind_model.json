@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeonoooo/my_awesome_mind_model",
+  "fetched_at": "2026-12-19T07:07:27.415590+00:00",
+  "owner": "yeonoooo",
+  "model": "my_awesome_mind_model",
+  "swarms": [
+    {
+      "id": "a8870198-6d79-4d13-8900-db855af9febc",
+      "revision": "3ee06b6d140577422728f3ae8ed8010537b3cfb7",
+      "magnet": "magnet:?xt=urn:btih:4223b41e72ccddf89de4dff806237f50ee4e131d&xt=urn:btmh:1220e32225716c46fd53e8feb4ecd4e9c5bc2f9dd5855b5aa271887812608567c6fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeonoooo%2Fmy_awesome_mind_model%2F3ee06b6d140577422728f3ae8ed8010537b3cfb7%2F",
+      "infohash": "4223b41e72ccddf89de4dff806237f50ee4e131d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T04:13:46.371Z",
+      "infohashV2": "e32225716c46fd53e8feb4ecd4e9c5bc2f9dd5855b5aa271887812608567c6fd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3ee06b6d140577422728f3ae8ed8010537b3cfb7",
+      "infohash": "4223b41e72ccddf89de4dff806237f50ee4e131d",
+      "infohash_v2": "e32225716c46fd53e8feb4ecd4e9c5bc2f9dd5855b5aa271887812608567c6fd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T04:13:46.371Z",
+      "magnet": "magnet:?xt=urn:btih:4223b41e72ccddf89de4dff806237f50ee4e131d&xt=urn:btmh:1220e32225716c46fd53e8feb4ecd4e9c5bc2f9dd5855b5aa271887812608567c6fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeonoooo%2Fmy_awesome_mind_model%2F3ee06b6d140577422728f3ae8ed8010537b3cfb7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4223b41e72ccddf89de4dff806237f50ee4e131d&xt=urn:btmh:1220e32225716c46fd53e8feb4ecd4e9c5bc2f9dd5855b5aa271887812608567c6fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeonoooo%2Fmy_awesome_mind_model%2F3ee06b6d140577422728f3ae8ed8010537b3cfb7%2F"
+  ],
+  "torrents": []
+}

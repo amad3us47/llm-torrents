@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/MiMo-VL-7B-RL-2508-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T07:26:40.207458+00:00",
+  "owner": "ykarout",
+  "model": "MiMo-VL-7B-RL-2508-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "0d53d30e-c972-42c4-963b-829134473c6e",
+      "revision": "5ddea0b34dce6b9b5b7a1c30529ed36711ed0832",
+      "magnet": "magnet:?xt=urn:btih:059060f59e777c5c7a280f6b4e4546ae6b02cf72&xt=urn:btmh:122017513d328c6a98d3e774607bb802f51ae1d46f46713f45515810261908903d4f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FMiMo-VL-7B-RL-2508-Q8_0-GGUF%2F5ddea0b34dce6b9b5b7a1c30529ed36711ed0832%2F",
+      "infohash": "059060f59e777c5c7a280f6b4e4546ae6b02cf72",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:05:27.158Z",
+      "infohashV2": "17513d328c6a98d3e774607bb802f51ae1d46f46713f45515810261908903d4f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5ddea0b34dce6b9b5b7a1c30529ed36711ed0832",
+      "infohash": "059060f59e777c5c7a280f6b4e4546ae6b02cf72",
+      "infohash_v2": "17513d328c6a98d3e774607bb802f51ae1d46f46713f45515810261908903d4f",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:05:27.158Z",
+      "magnet": "magnet:?xt=urn:btih:059060f59e777c5c7a280f6b4e4546ae6b02cf72&xt=urn:btmh:122017513d328c6a98d3e774607bb802f51ae1d46f46713f45515810261908903d4f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FMiMo-VL-7B-RL-2508-Q8_0-GGUF%2F5ddea0b34dce6b9b5b7a1c30529ed36711ed0832%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:059060f59e777c5c7a280f6b4e4546ae6b02cf72&xt=urn:btmh:122017513d328c6a98d3e774607bb802f51ae1d46f46713f45515810261908903d4f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FMiMo-VL-7B-RL-2508-Q8_0-GGUF%2F5ddea0b34dce6b9b5b7a1c30529ed36711ed0832%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-vl-8b-agent",
+  "fetched_at": "2026-12-19T09:15:50.764297+00:00",
+  "owner": "zenlm",
+  "model": "zen-vl-8b-agent",
+  "swarms": [
+    {
+      "id": "b4846f02-2a6c-4ac5-8a67-18e528e2e0a8",
+      "revision": "ad2ab920b55fe73c8ae24bbf9769aa8b0c3ab9e1",
+      "magnet": "magnet:?xt=urn:btih:9489ef95f5d8dc58e21e5688b15c41d5a38dace1&xt=urn:btmh:1220d3df264e9aea1babf358dec816811bdb7dbd4c0b9c7ea4c18e8f4ee6e92768f3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-vl-8b-agent%2Fad2ab920b55fe73c8ae24bbf9769aa8b0c3ab9e1%2F",
+      "infohash": "9489ef95f5d8dc58e21e5688b15c41d5a38dace1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T17:49:06.335Z",
+      "infohashV2": "d3df264e9aea1babf358dec816811bdb7dbd4c0b9c7ea4c18e8f4ee6e92768f3",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ad2ab920b55fe73c8ae24bbf9769aa8b0c3ab9e1",
+      "infohash": "9489ef95f5d8dc58e21e5688b15c41d5a38dace1",
+      "infohash_v2": "d3df264e9aea1babf358dec816811bdb7dbd4c0b9c7ea4c18e8f4ee6e92768f3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T17:49:06.335Z",
+      "magnet": "magnet:?xt=urn:btih:9489ef95f5d8dc58e21e5688b15c41d5a38dace1&xt=urn:btmh:1220d3df264e9aea1babf358dec816811bdb7dbd4c0b9c7ea4c18e8f4ee6e92768f3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-vl-8b-agent%2Fad2ab920b55fe73c8ae24bbf9769aa8b0c3ab9e1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9489ef95f5d8dc58e21e5688b15c41d5a38dace1&xt=urn:btmh:1220d3df264e9aea1babf358dec816811bdb7dbd4c0b9c7ea4c18e8f4ee6e92768f3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-vl-8b-agent%2Fad2ab920b55fe73c8ae24bbf9769aa8b0c3ab9e1%2F"
+  ],
+  "torrents": []
+}

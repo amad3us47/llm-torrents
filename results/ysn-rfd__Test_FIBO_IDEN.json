@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/Test_FIBO_IDEN",
+  "fetched_at": "2026-12-19T08:14:50.628867+00:00",
+  "owner": "ysn-rfd",
+  "model": "Test_FIBO_IDEN",
+  "swarms": [
+    {
+      "id": "aeaacb68-9e1d-434e-a07d-1d5e7fbb8578",
+      "revision": "d94b54a0fefd41693202b9cc0e4182d1a823d549",
+      "magnet": "magnet:?xt=urn:btih:4b4638dc670468acfaf988fa43672d152ed409d8&xt=urn:btmh:122057c4c967472d8a5e7d5e4c8a01d2f33bfb419d8a942d9ca20ce9d7a88bd94628&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTest_FIBO_IDEN%2Fd94b54a0fefd41693202b9cc0e4182d1a823d549%2F",
+      "infohash": "4b4638dc670468acfaf988fa43672d152ed409d8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T17:20:11.135Z",
+      "infohashV2": "57c4c967472d8a5e7d5e4c8a01d2f33bfb419d8a942d9ca20ce9d7a88bd94628",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d94b54a0fefd41693202b9cc0e4182d1a823d549",
+      "infohash": "4b4638dc670468acfaf988fa43672d152ed409d8",
+      "infohash_v2": "57c4c967472d8a5e7d5e4c8a01d2f33bfb419d8a942d9ca20ce9d7a88bd94628",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T17:20:11.135Z",
+      "magnet": "magnet:?xt=urn:btih:4b4638dc670468acfaf988fa43672d152ed409d8&xt=urn:btmh:122057c4c967472d8a5e7d5e4c8a01d2f33bfb419d8a942d9ca20ce9d7a88bd94628&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTest_FIBO_IDEN%2Fd94b54a0fefd41693202b9cc0e4182d1a823d549%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4b4638dc670468acfaf988fa43672d152ed409d8&xt=urn:btmh:122057c4c967472d8a5e7d5e4c8a01d2f33bfb419d8a942d9ca20ce9d7a88bd94628&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FTest_FIBO_IDEN%2Fd94b54a0fefd41693202b9cc0e4182d1a823d549%2F"
+  ],
+  "torrents": []
+}

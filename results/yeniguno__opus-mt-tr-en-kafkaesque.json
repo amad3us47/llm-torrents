@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeniguno/opus-mt-tr-en-kafkaesque",
+  "fetched_at": "2026-12-19T07:05:20.158866+00:00",
+  "owner": "yeniguno",
+  "model": "opus-mt-tr-en-kafkaesque",
+  "swarms": [
+    {
+      "id": "c5047e64-e5d6-42bd-8fc4-723606b09882",
+      "revision": "03295b41f31b2061ca348773fef1cdc3bb95dc51",
+      "magnet": "magnet:?xt=urn:btih:f0a52b15a7f7e936b3a2ddb92104f4f3f4976aee&xt=urn:btmh:12206357480927a2771cfa076d5d727eb5db0be08f90f84e041d6a7a560b22ede4fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeniguno%2Fopus-mt-tr-en-kafkaesque%2F03295b41f31b2061ca348773fef1cdc3bb95dc51%2F",
+      "infohash": "f0a52b15a7f7e936b3a2ddb92104f4f3f4976aee",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:00:55.806Z",
+      "infohashV2": "6357480927a2771cfa076d5d727eb5db0be08f90f84e041d6a7a560b22ede4fa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "03295b41f31b2061ca348773fef1cdc3bb95dc51",
+      "infohash": "f0a52b15a7f7e936b3a2ddb92104f4f3f4976aee",
+      "infohash_v2": "6357480927a2771cfa076d5d727eb5db0be08f90f84e041d6a7a560b22ede4fa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:00:55.806Z",
+      "magnet": "magnet:?xt=urn:btih:f0a52b15a7f7e936b3a2ddb92104f4f3f4976aee&xt=urn:btmh:12206357480927a2771cfa076d5d727eb5db0be08f90f84e041d6a7a560b22ede4fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeniguno%2Fopus-mt-tr-en-kafkaesque%2F03295b41f31b2061ca348773fef1cdc3bb95dc51%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f0a52b15a7f7e936b3a2ddb92104f4f3f4976aee&xt=urn:btmh:12206357480927a2771cfa076d5d727eb5db0be08f90f84e041d6a7a560b22ede4fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeniguno%2Fopus-mt-tr-en-kafkaesque%2F03295b41f31b2061ca348773fef1cdc3bb95dc51%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youngbreadho/distilbert-base-uncased-distilled-clinc",
+  "fetched_at": "2026-12-19T07:50:19.142221+00:00",
+  "owner": "youngbreadho",
+  "model": "distilbert-base-uncased-distilled-clinc",
+  "swarms": [
+    {
+      "id": "ac28305a-853a-409e-8cc5-ac92b76ef97a",
+      "revision": "e024ac89b7ef601ed28b18c4e1787c878f9ac0a2",
+      "magnet": "magnet:?xt=urn:btih:0ab2f5033a6922e6dfabaaa2ee8b55812c4cbb8e&xt=urn:btmh:12203244018072bb940a06efbcf03d0779d9b13aba43fec2251d489ac85a0105954f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungbreadho%2Fdistilbert-base-uncased-distilled-clinc%2Fe024ac89b7ef601ed28b18c4e1787c878f9ac0a2%2F",
+      "infohash": "0ab2f5033a6922e6dfabaaa2ee8b55812c4cbb8e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T10:35:14.891Z",
+      "infohashV2": "3244018072bb940a06efbcf03d0779d9b13aba43fec2251d489ac85a0105954f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e024ac89b7ef601ed28b18c4e1787c878f9ac0a2",
+      "infohash": "0ab2f5033a6922e6dfabaaa2ee8b55812c4cbb8e",
+      "infohash_v2": "3244018072bb940a06efbcf03d0779d9b13aba43fec2251d489ac85a0105954f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T10:35:14.891Z",
+      "magnet": "magnet:?xt=urn:btih:0ab2f5033a6922e6dfabaaa2ee8b55812c4cbb8e&xt=urn:btmh:12203244018072bb940a06efbcf03d0779d9b13aba43fec2251d489ac85a0105954f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungbreadho%2Fdistilbert-base-uncased-distilled-clinc%2Fe024ac89b7ef601ed28b18c4e1787c878f9ac0a2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0ab2f5033a6922e6dfabaaa2ee8b55812c4cbb8e&xt=urn:btmh:12203244018072bb940a06efbcf03d0779d9b13aba43fec2251d489ac85a0105954f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungbreadho%2Fdistilbert-base-uncased-distilled-clinc%2Fe024ac89b7ef601ed28b18c4e1787c878f9ac0a2%2F"
+  ],
+  "torrents": []
+}

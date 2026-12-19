@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yjb6/UniSpace",
+  "fetched_at": "2026-12-19T07:24:40.493188+00:00",
+  "owner": "yjb6",
+  "model": "UniSpace",
+  "swarms": [
+    {
+      "id": "89c5679c-0f9b-46a0-b7f6-3217c8f5ec99",
+      "revision": "0f0fdf941329f570be65e6c6549b8452e1f967b1",
+      "magnet": "magnet:?xt=urn:btih:4df3c7142a5edd9651f10248db846c50b85cb269&xt=urn:btmh:1220bb7bedc161d8fc2c4f387fd11970a227b9c2ec1a6466a6cee82aa4f1b8322bd3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjb6%2FUniSpace%2F0f0fdf941329f570be65e6c6549b8452e1f967b1%2F",
+      "infohash": "4df3c7142a5edd9651f10248db846c50b85cb269",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T13:09:16.638Z",
+      "infohashV2": "bb7bedc161d8fc2c4f387fd11970a227b9c2ec1a6466a6cee82aa4f1b8322bd3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0f0fdf941329f570be65e6c6549b8452e1f967b1",
+      "infohash": "4df3c7142a5edd9651f10248db846c50b85cb269",
+      "infohash_v2": "bb7bedc161d8fc2c4f387fd11970a227b9c2ec1a6466a6cee82aa4f1b8322bd3",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T13:09:16.638Z",
+      "magnet": "magnet:?xt=urn:btih:4df3c7142a5edd9651f10248db846c50b85cb269&xt=urn:btmh:1220bb7bedc161d8fc2c4f387fd11970a227b9c2ec1a6466a6cee82aa4f1b8322bd3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjb6%2FUniSpace%2F0f0fdf941329f570be65e6c6549b8452e1f967b1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4df3c7142a5edd9651f10248db846c50b85cb269&xt=urn:btmh:1220bb7bedc161d8fc2c4f387fd11970a227b9c2ec1a6466a6cee82aa4f1b8322bd3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjb6%2FUniSpace%2F0f0fdf941329f570be65e6c6549b8452e1f967b1%2F"
+  ],
+  "torrents": []
+}

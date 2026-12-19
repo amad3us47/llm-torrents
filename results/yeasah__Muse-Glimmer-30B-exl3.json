@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeasah/Muse-Glimmer-30B-exl3",
+  "fetched_at": "2026-12-19T07:01:43.586182+00:00",
+  "owner": "yeasah",
+  "model": "Muse-Glimmer-30B-exl3",
+  "swarms": [
+    {
+      "id": "288e67f4-8033-46f5-933c-01c7e592e451",
+      "revision": "70e6bc1018af5dfaac7c823a436b2e6338b6d49d",
+      "magnet": "magnet:?xt=urn:btih:9cd0aa5438270533b3311374a6d0da8bdd7cf624&xt=urn:btmh:12209cb90678a68ad699fd6c2e6bfbe9554031fa15db654d0b87264642ce9cfe39bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FMuse-Glimmer-30B-exl3%2F70e6bc1018af5dfaac7c823a436b2e6338b6d49d%2F",
+      "infohash": "9cd0aa5438270533b3311374a6d0da8bdd7cf624",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:56:21.928Z",
+      "infohashV2": "9cb90678a68ad699fd6c2e6bfbe9554031fa15db654d0b87264642ce9cfe39bb",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "70e6bc1018af5dfaac7c823a436b2e6338b6d49d",
+      "infohash": "9cd0aa5438270533b3311374a6d0da8bdd7cf624",
+      "infohash_v2": "9cb90678a68ad699fd6c2e6bfbe9554031fa15db654d0b87264642ce9cfe39bb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:56:21.928Z",
+      "magnet": "magnet:?xt=urn:btih:9cd0aa5438270533b3311374a6d0da8bdd7cf624&xt=urn:btmh:12209cb90678a68ad699fd6c2e6bfbe9554031fa15db654d0b87264642ce9cfe39bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FMuse-Glimmer-30B-exl3%2F70e6bc1018af5dfaac7c823a436b2e6338b6d49d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9cd0aa5438270533b3311374a6d0da8bdd7cf624&xt=urn:btmh:12209cb90678a68ad699fd6c2e6bfbe9554031fa15db654d0b87264642ce9cfe39bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FMuse-Glimmer-30B-exl3%2F70e6bc1018af5dfaac7c823a436b2e6338b6d49d%2F"
+  ],
+  "torrents": []
+}

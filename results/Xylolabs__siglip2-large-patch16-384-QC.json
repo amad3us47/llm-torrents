@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/siglip2-large-patch16-384-QC",
+  "fetched_at": "2026-12-19T06:16:02.751027+00:00",
+  "owner": "Xylolabs",
+  "model": "siglip2-large-patch16-384-QC",
+  "swarms": [
+    {
+      "id": "94dde0d1-51ba-4361-9597-96e6e42db2c8",
+      "revision": "9a2b00c4c0657c88d855e97b3300855c33974fac",
+      "magnet": "magnet:?xt=urn:btih:7c4dd2a85595a5c1ef1f7956f43ae49b1b94ac56&xt=urn:btmh:1220733019384555c89c9448aec453b3b32b148926baa64317cc5c7cb64568ff4fed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fsiglip2-large-patch16-384-QC%2F9a2b00c4c0657c88d855e97b3300855c33974fac%2F",
+      "infohash": "7c4dd2a85595a5c1ef1f7956f43ae49b1b94ac56",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T15:58:52.676Z",
+      "infohashV2": "733019384555c89c9448aec453b3b32b148926baa64317cc5c7cb64568ff4fed",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9a2b00c4c0657c88d855e97b3300855c33974fac",
+      "infohash": "7c4dd2a85595a5c1ef1f7956f43ae49b1b94ac56",
+      "infohash_v2": "733019384555c89c9448aec453b3b32b148926baa64317cc5c7cb64568ff4fed",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T15:58:52.676Z",
+      "magnet": "magnet:?xt=urn:btih:7c4dd2a85595a5c1ef1f7956f43ae49b1b94ac56&xt=urn:btmh:1220733019384555c89c9448aec453b3b32b148926baa64317cc5c7cb64568ff4fed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fsiglip2-large-patch16-384-QC%2F9a2b00c4c0657c88d855e97b3300855c33974fac%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7c4dd2a85595a5c1ef1f7956f43ae49b1b94ac56&xt=urn:btmh:1220733019384555c89c9448aec453b3b32b148926baa64317cc5c7cb64568ff4fed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fsiglip2-large-patch16-384-QC%2F9a2b00c4c0657c88d855e97b3300855c33974fac%2F"
+  ],
+  "torrents": []
+}

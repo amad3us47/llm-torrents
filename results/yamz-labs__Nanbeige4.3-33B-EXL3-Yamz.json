@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yamz-labs/Nanbeige4.3-33B-EXL3-Yamz",
+  "fetched_at": "2026-12-19T06:38:45.987882+00:00",
+  "owner": "yamz-labs",
+  "model": "Nanbeige4.3-33B-EXL3-Yamz",
+  "swarms": [
+    {
+      "id": "35ffaa63-cc1f-4203-9ad4-6e658cfe6268",
+      "revision": "ee9101256efcc37caa56e549ab2ad50bce525f16",
+      "magnet": "magnet:?xt=urn:btih:9e3535ee94dc027af6eeb742c0e05b6c75dd904b&xt=urn:btmh:1220e914b39a523a2f9ae10b598e05f4b059d2bfa7d379c45fb663d23f3e9327a437&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamz-labs%2FNanbeige4.3-33B-EXL3-Yamz%2Fee9101256efcc37caa56e549ab2ad50bce525f16%2F",
+      "infohash": "9e3535ee94dc027af6eeb742c0e05b6c75dd904b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:04:13.373Z",
+      "infohashV2": "e914b39a523a2f9ae10b598e05f4b059d2bfa7d379c45fb663d23f3e9327a437",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ee9101256efcc37caa56e549ab2ad50bce525f16",
+      "infohash": "9e3535ee94dc027af6eeb742c0e05b6c75dd904b",
+      "infohash_v2": "e914b39a523a2f9ae10b598e05f4b059d2bfa7d379c45fb663d23f3e9327a437",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:04:13.373Z",
+      "magnet": "magnet:?xt=urn:btih:9e3535ee94dc027af6eeb742c0e05b6c75dd904b&xt=urn:btmh:1220e914b39a523a2f9ae10b598e05f4b059d2bfa7d379c45fb663d23f3e9327a437&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamz-labs%2FNanbeige4.3-33B-EXL3-Yamz%2Fee9101256efcc37caa56e549ab2ad50bce525f16%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9e3535ee94dc027af6eeb742c0e05b6c75dd904b&xt=urn:btmh:1220e914b39a523a2f9ae10b598e05f4b059d2bfa7d379c45fb663d23f3e9327a437&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamz-labs%2FNanbeige4.3-33B-EXL3-Yamz%2Fee9101256efcc37caa56e549ab2ad50bce525f16%2F"
+  ],
+  "torrents": []
+}

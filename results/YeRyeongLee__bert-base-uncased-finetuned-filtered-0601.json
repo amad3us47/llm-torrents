@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeRyeongLee/bert-base-uncased-finetuned-filtered-0601",
+  "fetched_at": "2026-12-19T07:09:01.168688+00:00",
+  "owner": "YeRyeongLee",
+  "model": "bert-base-uncased-finetuned-filtered-0601",
+  "swarms": [
+    {
+      "id": "3f0941a7-e117-4ef6-aac1-f77c8032dd89",
+      "revision": "9dbf9d817e3db925b381721a7b43f86285579920",
+      "magnet": "magnet:?xt=urn:btih:d474c0d858a47420462367070a2415be64a11f27&xt=urn:btmh:1220d3e9aee7d0eedb27f4660e76acc0a37a76a1ef07aee493535ebb801c1c5165de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Fbert-base-uncased-finetuned-filtered-0601%2F9dbf9d817e3db925b381721a7b43f86285579920%2F",
+      "infohash": "d474c0d858a47420462367070a2415be64a11f27",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T11:04:59.351Z",
+      "infohashV2": "d3e9aee7d0eedb27f4660e76acc0a37a76a1ef07aee493535ebb801c1c5165de",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9dbf9d817e3db925b381721a7b43f86285579920",
+      "infohash": "d474c0d858a47420462367070a2415be64a11f27",
+      "infohash_v2": "d3e9aee7d0eedb27f4660e76acc0a37a76a1ef07aee493535ebb801c1c5165de",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T11:04:59.351Z",
+      "magnet": "magnet:?xt=urn:btih:d474c0d858a47420462367070a2415be64a11f27&xt=urn:btmh:1220d3e9aee7d0eedb27f4660e76acc0a37a76a1ef07aee493535ebb801c1c5165de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Fbert-base-uncased-finetuned-filtered-0601%2F9dbf9d817e3db925b381721a7b43f86285579920%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d474c0d858a47420462367070a2415be64a11f27&xt=urn:btmh:1220d3e9aee7d0eedb27f4660e76acc0a37a76a1ef07aee493535ebb801c1c5165de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Fbert-base-uncased-finetuned-filtered-0601%2F9dbf9d817e3db925b381721a7b43f86285579920%2F"
+  ],
+  "torrents": []
+}

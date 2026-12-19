@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrshi/AutoRefine-Qwen2.5-3B-Base",
+  "fetched_at": "2026-12-19T08:09:57.160440+00:00",
+  "owner": "yrshi",
+  "model": "AutoRefine-Qwen2.5-3B-Base",
+  "swarms": [
+    {
+      "id": "3faf5ecf-e221-43a3-b030-b177cce6fab8",
+      "revision": "94c69b8cb45366b803daaecb9bb413b293b94378",
+      "magnet": "magnet:?xt=urn:btih:cb575e6e64ab0f8726e5f03416e673a23323f375&xt=urn:btmh:1220761f8e44fdf8b1d59b362e8e862eed2670a6f40477bdd73928b28dc80feda7a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrshi%2FAutoRefine-Qwen2.5-3B-Base%2F94c69b8cb45366b803daaecb9bb413b293b94378%2F",
+      "infohash": "cb575e6e64ab0f8726e5f03416e673a23323f375",
+      "license": "cc-by-sa-4.0",
+      "reviewedAt": "2026-12-15T12:17:49.247Z",
+      "infohashV2": "761f8e44fdf8b1d59b362e8e862eed2670a6f40477bdd73928b28dc80feda7a5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "94c69b8cb45366b803daaecb9bb413b293b94378",
+      "infohash": "cb575e6e64ab0f8726e5f03416e673a23323f375",
+      "infohash_v2": "761f8e44fdf8b1d59b362e8e862eed2670a6f40477bdd73928b28dc80feda7a5",
+      "license": "cc-by-sa-4.0",
+      "reviewed_at": "2026-12-15T12:17:49.247Z",
+      "magnet": "magnet:?xt=urn:btih:cb575e6e64ab0f8726e5f03416e673a23323f375&xt=urn:btmh:1220761f8e44fdf8b1d59b362e8e862eed2670a6f40477bdd73928b28dc80feda7a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrshi%2FAutoRefine-Qwen2.5-3B-Base%2F94c69b8cb45366b803daaecb9bb413b293b94378%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cb575e6e64ab0f8726e5f03416e673a23323f375&xt=urn:btmh:1220761f8e44fdf8b1d59b362e8e862eed2670a6f40477bdd73928b28dc80feda7a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrshi%2FAutoRefine-Qwen2.5-3B-Base%2F94c69b8cb45366b803daaecb9bb413b293b94378%2F"
+  ],
+  "torrents": []
+}

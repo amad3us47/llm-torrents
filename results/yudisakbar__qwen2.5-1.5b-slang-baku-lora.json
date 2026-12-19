@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yudisakbar/qwen2.5-1.5b-slang-baku-lora",
+  "fetched_at": "2026-12-19T08:25:28.774727+00:00",
+  "owner": "yudisakbar",
+  "model": "qwen2.5-1.5b-slang-baku-lora",
+  "swarms": [
+    {
+      "id": "5cd5a996-07c2-49ad-b8e8-eb4481f8711a",
+      "revision": "4e27c54f4ef381485052312f28f99f11a369f163",
+      "magnet": "magnet:?xt=urn:btih:b68e37719b4839bc324aad4859337339596006b6&xt=urn:btmh:1220bb7e5ecd67b86f127056fcbb9ae941e9defaad0465a6dae583aa3f1506432604&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyudisakbar%2Fqwen2.5-1.5b-slang-baku-lora%2F4e27c54f4ef381485052312f28f99f11a369f163%2F",
+      "infohash": "b68e37719b4839bc324aad4859337339596006b6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T20:46:15.094Z",
+      "infohashV2": "bb7e5ecd67b86f127056fcbb9ae941e9defaad0465a6dae583aa3f1506432604",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4e27c54f4ef381485052312f28f99f11a369f163",
+      "infohash": "b68e37719b4839bc324aad4859337339596006b6",
+      "infohash_v2": "bb7e5ecd67b86f127056fcbb9ae941e9defaad0465a6dae583aa3f1506432604",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T20:46:15.094Z",
+      "magnet": "magnet:?xt=urn:btih:b68e37719b4839bc324aad4859337339596006b6&xt=urn:btmh:1220bb7e5ecd67b86f127056fcbb9ae941e9defaad0465a6dae583aa3f1506432604&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyudisakbar%2Fqwen2.5-1.5b-slang-baku-lora%2F4e27c54f4ef381485052312f28f99f11a369f163%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b68e37719b4839bc324aad4859337339596006b6&xt=urn:btmh:1220bb7e5ecd67b86f127056fcbb9ae941e9defaad0465a6dae583aa3f1506432604&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyudisakbar%2Fqwen2.5-1.5b-slang-baku-lora%2F4e27c54f4ef381485052312f28f99f11a369f163%2F"
+  ],
+  "torrents": []
+}

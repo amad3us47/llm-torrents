@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymelka/camembert-med-reranker-distil",
+  "fetched_at": "2026-12-19T07:30:45.184831+00:00",
+  "owner": "ymelka",
+  "model": "camembert-med-reranker-distil",
+  "swarms": [
+    {
+      "id": "b6e46111-08ff-4336-9a36-5581f6f0b996",
+      "revision": "9fb8fdc766b7ae95c18f8b272ab75f908f1854bf",
+      "magnet": "magnet:?xt=urn:btih:37257b12feb8f9b3dd6aed9ed1ffa65509ab3900&xt=urn:btmh:1220ca4e1502085923d55ccda0a056df2a123d7b2eb7795f430c0ff27a3504d86dd1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymelka%2Fcamembert-med-reranker-distil%2F9fb8fdc766b7ae95c18f8b272ab75f908f1854bf%2F",
+      "infohash": "37257b12feb8f9b3dd6aed9ed1ffa65509ab3900",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T23:20:55.399Z",
+      "infohashV2": "ca4e1502085923d55ccda0a056df2a123d7b2eb7795f430c0ff27a3504d86dd1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9fb8fdc766b7ae95c18f8b272ab75f908f1854bf",
+      "infohash": "37257b12feb8f9b3dd6aed9ed1ffa65509ab3900",
+      "infohash_v2": "ca4e1502085923d55ccda0a056df2a123d7b2eb7795f430c0ff27a3504d86dd1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T23:20:55.399Z",
+      "magnet": "magnet:?xt=urn:btih:37257b12feb8f9b3dd6aed9ed1ffa65509ab3900&xt=urn:btmh:1220ca4e1502085923d55ccda0a056df2a123d7b2eb7795f430c0ff27a3504d86dd1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymelka%2Fcamembert-med-reranker-distil%2F9fb8fdc766b7ae95c18f8b272ab75f908f1854bf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:37257b12feb8f9b3dd6aed9ed1ffa65509ab3900&xt=urn:btmh:1220ca4e1502085923d55ccda0a056df2a123d7b2eb7795f430c0ff27a3504d86dd1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymelka%2Fcamembert-med-reranker-distil%2F9fb8fdc766b7ae95c18f8b272ab75f908f1854bf%2F"
+  ],
+  "torrents": []
+}

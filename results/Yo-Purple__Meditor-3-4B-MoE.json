@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yo-Purple/Meditor-3-4B-MoE",
+  "fetched_at": "2026-12-19T07:43:02.994603+00:00",
+  "owner": "Yo-Purple",
+  "model": "Meditor-3-4B-MoE",
+  "swarms": [
+    {
+      "id": "aca63c1a-616e-4539-b682-4a8ee75d98c9",
+      "revision": "59666153e6c1a7234eb4a08c96c9465cf57f98f4",
+      "magnet": "magnet:?xt=urn:btih:b60284095b146775cf77cc828ffc8e450bacaefa&xt=urn:btmh:1220c6c0e9f6f130888e27452d45741072f71f1a13caeb13989e196f6e41bbb0a4a7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYo-Purple%2FMeditor-3-4B-MoE%2F59666153e6c1a7234eb4a08c96c9465cf57f98f4%2F",
+      "infohash": "b60284095b146775cf77cc828ffc8e450bacaefa",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T09:34:12.448Z",
+      "infohashV2": "c6c0e9f6f130888e27452d45741072f71f1a13caeb13989e196f6e41bbb0a4a7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "59666153e6c1a7234eb4a08c96c9465cf57f98f4",
+      "infohash": "b60284095b146775cf77cc828ffc8e450bacaefa",
+      "infohash_v2": "c6c0e9f6f130888e27452d45741072f71f1a13caeb13989e196f6e41bbb0a4a7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T09:34:12.448Z",
+      "magnet": "magnet:?xt=urn:btih:b60284095b146775cf77cc828ffc8e450bacaefa&xt=urn:btmh:1220c6c0e9f6f130888e27452d45741072f71f1a13caeb13989e196f6e41bbb0a4a7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYo-Purple%2FMeditor-3-4B-MoE%2F59666153e6c1a7234eb4a08c96c9465cf57f98f4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b60284095b146775cf77cc828ffc8e450bacaefa&xt=urn:btmh:1220c6c0e9f6f130888e27452d45741072f71f1a13caeb13989e196f6e41bbb0a4a7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYo-Purple%2FMeditor-3-4B-MoE%2F59666153e6c1a7234eb4a08c96c9465cf57f98f4%2F"
+  ],
+  "torrents": []
+}

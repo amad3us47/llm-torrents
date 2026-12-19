@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanLabs/Llama-3.3-8B-Instruct-MPOA",
+  "fetched_at": "2026-12-19T06:45:37.231334+00:00",
+  "owner": "YanLabs",
+  "model": "Llama-3.3-8B-Instruct-MPOA",
+  "swarms": [
+    {
+      "id": "c644a7f0-8dbd-40a8-a608-4d52f997c9f1",
+      "revision": "4247031bcf3e8a757c1ccb849ab224c97a9f876a",
+      "magnet": "magnet:?xt=urn:btih:6950617b080fddcb5fdc79910d57fb73bff08558&xt=urn:btmh:12201ded8e0678649415df6217063ad14ee3492b482665bab881d48b5a82c5701c7b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FLlama-3.3-8B-Instruct-MPOA%2F4247031bcf3e8a757c1ccb849ab224c97a9f876a%2F",
+      "infohash": "6950617b080fddcb5fdc79910d57fb73bff08558",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T21:23:02.519Z",
+      "infohashV2": "1ded8e0678649415df6217063ad14ee3492b482665bab881d48b5a82c5701c7b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4247031bcf3e8a757c1ccb849ab224c97a9f876a",
+      "infohash": "6950617b080fddcb5fdc79910d57fb73bff08558",
+      "infohash_v2": "1ded8e0678649415df6217063ad14ee3492b482665bab881d48b5a82c5701c7b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T21:23:02.519Z",
+      "magnet": "magnet:?xt=urn:btih:6950617b080fddcb5fdc79910d57fb73bff08558&xt=urn:btmh:12201ded8e0678649415df6217063ad14ee3492b482665bab881d48b5a82c5701c7b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FLlama-3.3-8B-Instruct-MPOA%2F4247031bcf3e8a757c1ccb849ab224c97a9f876a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6950617b080fddcb5fdc79910d57fb73bff08558&xt=urn:btmh:12201ded8e0678649415df6217063ad14ee3492b482665bab881d48b5a82c5701c7b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FLlama-3.3-8B-Instruct-MPOA%2F4247031bcf3e8a757c1ccb849ab224c97a9f876a%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/voice-isolator-ONNX",
+  "fetched_at": "2026-12-19T07:56:20.251932+00:00",
+  "owner": "Younicorn",
+  "model": "voice-isolator-ONNX",
+  "swarms": [
+    {
+      "id": "f3767934-08a1-409e-a6f6-5d69ac169a41",
+      "revision": "07bea2858eb14b2cc5912510a1a17dd69067ea23",
+      "magnet": "magnet:?xt=urn:btih:d8157a013b57c72bf0a464b4918927bc91a39141&xt=urn:btmh:122062237aa8fff4d4b9a887e4151d885b631ffbbbec11dcbe3ade6fc5cd2293627e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fvoice-isolator-ONNX%2F07bea2858eb14b2cc5912510a1a17dd69067ea23%2F",
+      "infohash": "d8157a013b57c72bf0a464b4918927bc91a39141",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T01:39:37.736Z",
+      "infohashV2": "62237aa8fff4d4b9a887e4151d885b631ffbbbec11dcbe3ade6fc5cd2293627e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "07bea2858eb14b2cc5912510a1a17dd69067ea23",
+      "infohash": "d8157a013b57c72bf0a464b4918927bc91a39141",
+      "infohash_v2": "62237aa8fff4d4b9a887e4151d885b631ffbbbec11dcbe3ade6fc5cd2293627e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T01:39:37.736Z",
+      "magnet": "magnet:?xt=urn:btih:d8157a013b57c72bf0a464b4918927bc91a39141&xt=urn:btmh:122062237aa8fff4d4b9a887e4151d885b631ffbbbec11dcbe3ade6fc5cd2293627e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fvoice-isolator-ONNX%2F07bea2858eb14b2cc5912510a1a17dd69067ea23%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d8157a013b57c72bf0a464b4918927bc91a39141&xt=urn:btmh:122062237aa8fff4d4b9a887e4151d885b631ffbbbec11dcbe3ade6fc5cd2293627e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fvoice-isolator-ONNX%2F07bea2858eb14b2cc5912510a1a17dd69067ea23%2F"
+  ],
+  "torrents": []
+}

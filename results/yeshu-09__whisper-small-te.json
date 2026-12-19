@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeshu-09/whisper-small-te",
+  "fetched_at": "2026-12-19T07:10:02.157293+00:00",
+  "owner": "yeshu-09",
+  "model": "whisper-small-te",
+  "swarms": [
+    {
+      "id": "aa2fee4a-e576-4324-835f-53499c6ffa51",
+      "revision": "2af485498f855fc040a3f0fa1fcf07626ba21fe8",
+      "magnet": "magnet:?xt=urn:btih:771e7d2055e94207770e1c4324c3fb02c91d06ad&xt=urn:btmh:1220cff10932032ea1a897112e84ac7f991b342de7e42bb29a43bff6af974295b1c7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeshu-09%2Fwhisper-small-te%2F2af485498f855fc040a3f0fa1fcf07626ba21fe8%2F",
+      "infohash": "771e7d2055e94207770e1c4324c3fb02c91d06ad",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T08:02:03.727Z",
+      "infohashV2": "cff10932032ea1a897112e84ac7f991b342de7e42bb29a43bff6af974295b1c7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2af485498f855fc040a3f0fa1fcf07626ba21fe8",
+      "infohash": "771e7d2055e94207770e1c4324c3fb02c91d06ad",
+      "infohash_v2": "cff10932032ea1a897112e84ac7f991b342de7e42bb29a43bff6af974295b1c7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T08:02:03.727Z",
+      "magnet": "magnet:?xt=urn:btih:771e7d2055e94207770e1c4324c3fb02c91d06ad&xt=urn:btmh:1220cff10932032ea1a897112e84ac7f991b342de7e42bb29a43bff6af974295b1c7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeshu-09%2Fwhisper-small-te%2F2af485498f855fc040a3f0fa1fcf07626ba21fe8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:771e7d2055e94207770e1c4324c3fb02c91d06ad&xt=urn:btmh:1220cff10932032ea1a897112e84ac7f991b342de7e42bb29a43bff6af974295b1c7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeshu-09%2Fwhisper-small-te%2F2af485498f855fc040a3f0fa1fcf07626ba21fe8%2F"
+  ],
+  "torrents": []
+}

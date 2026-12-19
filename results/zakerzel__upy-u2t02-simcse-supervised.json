@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zakerzel/upy-u2t02-simcse-supervised",
+  "fetched_at": "2026-12-19T08:57:01.230206+00:00",
+  "owner": "zakerzel",
+  "model": "upy-u2t02-simcse-supervised",
+  "swarms": [
+    {
+      "id": "2e7b992b-9066-48c6-8be9-b50f77ab5c02",
+      "revision": "a32472729df52436abcf11b38cc361318b991278",
+      "magnet": "magnet:?xt=urn:btih:c9a7ff61888dc3d45f5b3a0056f52bda2b48d623&xt=urn:btmh:12205d88297054f958087411aa8d4e5c42b4b216a94a799762ad177933475c9397cd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakerzel%2Fupy-u2t02-simcse-supervised%2Fa32472729df52436abcf11b38cc361318b991278%2F",
+      "infohash": "c9a7ff61888dc3d45f5b3a0056f52bda2b48d623",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T23:49:11.228Z",
+      "infohashV2": "5d88297054f958087411aa8d4e5c42b4b216a94a799762ad177933475c9397cd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a32472729df52436abcf11b38cc361318b991278",
+      "infohash": "c9a7ff61888dc3d45f5b3a0056f52bda2b48d623",
+      "infohash_v2": "5d88297054f958087411aa8d4e5c42b4b216a94a799762ad177933475c9397cd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T23:49:11.228Z",
+      "magnet": "magnet:?xt=urn:btih:c9a7ff61888dc3d45f5b3a0056f52bda2b48d623&xt=urn:btmh:12205d88297054f958087411aa8d4e5c42b4b216a94a799762ad177933475c9397cd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakerzel%2Fupy-u2t02-simcse-supervised%2Fa32472729df52436abcf11b38cc361318b991278%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c9a7ff61888dc3d45f5b3a0056f52bda2b48d623&xt=urn:btmh:12205d88297054f958087411aa8d4e5c42b4b216a94a799762ad177933475c9397cd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakerzel%2Fupy-u2t02-simcse-supervised%2Fa32472729df52436abcf11b38cc361318b991278%2F"
+  ],
+  "torrents": []
+}

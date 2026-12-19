@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Ornith-1.5-35B-A3B-MLX-6bit",
+  "fetched_at": "2026-12-19T06:04:40.868639+00:00",
+  "owner": "Xylolabs",
+  "model": "Ornith-1.5-35B-A3B-MLX-6bit",
+  "swarms": [
+    {
+      "id": "06cbf394-a969-4e3b-b3eb-44f44f65ae7b",
+      "revision": "5cad0266935b62401ea8fc04ba814e89f1fa326d",
+      "magnet": "magnet:?xt=urn:btih:b4cf37b19c7eea806e21c690af3b569e155dab77&xt=urn:btmh:1220250123dd8328742d7a145d38e3db83166ce0d837a4e70d851dcfebf28d2a5763&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-35B-A3B-MLX-6bit%2F5cad0266935b62401ea8fc04ba814e89f1fa326d%2F",
+      "infohash": "b4cf37b19c7eea806e21c690af3b569e155dab77",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T09:48:24.699Z",
+      "infohashV2": "250123dd8328742d7a145d38e3db83166ce0d837a4e70d851dcfebf28d2a5763",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5cad0266935b62401ea8fc04ba814e89f1fa326d",
+      "infohash": "b4cf37b19c7eea806e21c690af3b569e155dab77",
+      "infohash_v2": "250123dd8328742d7a145d38e3db83166ce0d837a4e70d851dcfebf28d2a5763",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T09:48:24.699Z",
+      "magnet": "magnet:?xt=urn:btih:b4cf37b19c7eea806e21c690af3b569e155dab77&xt=urn:btmh:1220250123dd8328742d7a145d38e3db83166ce0d837a4e70d851dcfebf28d2a5763&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-35B-A3B-MLX-6bit%2F5cad0266935b62401ea8fc04ba814e89f1fa326d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b4cf37b19c7eea806e21c690af3b569e155dab77&xt=urn:btmh:1220250123dd8328742d7a145d38e3db83166ce0d837a4e70d851dcfebf28d2a5763&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-35B-A3B-MLX-6bit%2F5cad0266935b62401ea8fc04ba814e89f1fa326d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/nitrofusion2-ONNX",
+  "fetched_at": "2026-12-19T07:54:40.083280+00:00",
+  "owner": "Younicorn",
+  "model": "nitrofusion2-ONNX",
+  "swarms": [
+    {
+      "id": "c1cdff76-c441-4879-b4e6-646350ae8cff",
+      "revision": "dbc6094493d522829ea9b0bbf1c7175f8f18621d",
+      "magnet": "magnet:?xt=urn:btih:55f9557e9f5faf377f3dce19c70db082b6d94db7&xt=urn:btmh:12201786b4400e771a7365d5bb3d3f1ad85562f6f54607ab5c8d6b48593a40c93eeb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fnitrofusion2-ONNX%2Fdbc6094493d522829ea9b0bbf1c7175f8f18621d%2F",
+      "infohash": "55f9557e9f5faf377f3dce19c70db082b6d94db7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T05:34:09.999Z",
+      "infohashV2": "1786b4400e771a7365d5bb3d3f1ad85562f6f54607ab5c8d6b48593a40c93eeb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dbc6094493d522829ea9b0bbf1c7175f8f18621d",
+      "infohash": "55f9557e9f5faf377f3dce19c70db082b6d94db7",
+      "infohash_v2": "1786b4400e771a7365d5bb3d3f1ad85562f6f54607ab5c8d6b48593a40c93eeb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T05:34:09.999Z",
+      "magnet": "magnet:?xt=urn:btih:55f9557e9f5faf377f3dce19c70db082b6d94db7&xt=urn:btmh:12201786b4400e771a7365d5bb3d3f1ad85562f6f54607ab5c8d6b48593a40c93eeb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fnitrofusion2-ONNX%2Fdbc6094493d522829ea9b0bbf1c7175f8f18621d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:55f9557e9f5faf377f3dce19c70db082b6d94db7&xt=urn:btmh:12201786b4400e771a7365d5bb3d3f1ad85562f6f54607ab5c8d6b48593a40c93eeb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fnitrofusion2-ONNX%2Fdbc6094493d522829ea9b0bbf1c7175f8f18621d%2F"
+  ],
+  "torrents": []
+}

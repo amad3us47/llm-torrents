@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zekun-shi/FreeSolo-L-743M",
+  "fetched_at": "2026-12-19T09:09:13.437395+00:00",
+  "owner": "zekun-shi",
+  "model": "FreeSolo-L-743M",
+  "swarms": [
+    {
+      "id": "1e1d6493-7d5f-49b1-9e6e-24951c057093",
+      "revision": "86cc19f5108b8417a6bd54f9574defc19f684b39",
+      "magnet": "magnet:?xt=urn:btih:601428a51e9b7baf076fbd6fa0b7fefeccb549bc&xt=urn:btmh:12201d68cb73a9bc21a84cb7f41c20396c77fed41fd7ed0c505e34f295975b88f2ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzekun-shi%2FFreeSolo-L-743M%2F86cc19f5108b8417a6bd54f9574defc19f684b39%2F",
+      "infohash": "601428a51e9b7baf076fbd6fa0b7fefeccb549bc",
+      "license": "mit",
+      "reviewedAt": "2026-11-12T03:05:12.449Z",
+      "infohashV2": "1d68cb73a9bc21a84cb7f41c20396c77fed41fd7ed0c505e34f295975b88f2ad",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "86cc19f5108b8417a6bd54f9574defc19f684b39",
+      "infohash": "601428a51e9b7baf076fbd6fa0b7fefeccb549bc",
+      "infohash_v2": "1d68cb73a9bc21a84cb7f41c20396c77fed41fd7ed0c505e34f295975b88f2ad",
+      "license": "mit",
+      "reviewed_at": "2026-11-12T03:05:12.449Z",
+      "magnet": "magnet:?xt=urn:btih:601428a51e9b7baf076fbd6fa0b7fefeccb549bc&xt=urn:btmh:12201d68cb73a9bc21a84cb7f41c20396c77fed41fd7ed0c505e34f295975b88f2ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzekun-shi%2FFreeSolo-L-743M%2F86cc19f5108b8417a6bd54f9574defc19f684b39%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:601428a51e9b7baf076fbd6fa0b7fefeccb549bc&xt=urn:btmh:12201d68cb73a9bc21a84cb7f41c20396c77fed41fd7ed0c505e34f295975b88f2ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzekun-shi%2FFreeSolo-L-743M%2F86cc19f5108b8417a6bd54f9574defc19f684b39%2F"
+  ],
+  "torrents": []
+}

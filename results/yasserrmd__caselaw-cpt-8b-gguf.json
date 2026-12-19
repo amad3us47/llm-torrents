@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/caselaw-cpt-8b-gguf",
+  "fetched_at": "2026-12-19T06:53:22.254860+00:00",
+  "owner": "yasserrmd",
+  "model": "caselaw-cpt-8b-gguf",
+  "swarms": [
+    {
+      "id": "4515701c-71ff-4c4e-aced-193a64ec6c24",
+      "revision": "e5ea6b19eb9ba3e5f0916038f3f11796cbc84106",
+      "magnet": "magnet:?xt=urn:btih:22bd4e3a5c1aa24a90f9411f0dec2e9eb060f3d7&xt=urn:btmh:122083ea79a8b221449dbc6f8e917e7859b489c8b0dd1daa19577fe8bf3821435f54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fcaselaw-cpt-8b-gguf%2Fe5ea6b19eb9ba3e5f0916038f3f11796cbc84106%2F",
+      "infohash": "22bd4e3a5c1aa24a90f9411f0dec2e9eb060f3d7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:14:21.235Z",
+      "infohashV2": "83ea79a8b221449dbc6f8e917e7859b489c8b0dd1daa19577fe8bf3821435f54",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e5ea6b19eb9ba3e5f0916038f3f11796cbc84106",
+      "infohash": "22bd4e3a5c1aa24a90f9411f0dec2e9eb060f3d7",
+      "infohash_v2": "83ea79a8b221449dbc6f8e917e7859b489c8b0dd1daa19577fe8bf3821435f54",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:14:21.235Z",
+      "magnet": "magnet:?xt=urn:btih:22bd4e3a5c1aa24a90f9411f0dec2e9eb060f3d7&xt=urn:btmh:122083ea79a8b221449dbc6f8e917e7859b489c8b0dd1daa19577fe8bf3821435f54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fcaselaw-cpt-8b-gguf%2Fe5ea6b19eb9ba3e5f0916038f3f11796cbc84106%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:22bd4e3a5c1aa24a90f9411f0dec2e9eb060f3d7&xt=urn:btmh:122083ea79a8b221449dbc6f8e917e7859b489c8b0dd1daa19577fe8bf3821435f54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fcaselaw-cpt-8b-gguf%2Fe5ea6b19eb9ba3e5f0916038f3f11796cbc84106%2F"
+  ],
+  "torrents": []
+}

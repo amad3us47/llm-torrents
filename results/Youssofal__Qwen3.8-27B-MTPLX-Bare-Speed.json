@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youssofal/Qwen3.8-27B-MTPLX-Bare-Speed",
+  "fetched_at": "2026-12-19T08:03:56.001931+00:00",
+  "owner": "Youssofal",
+  "model": "Qwen3.8-27B-MTPLX-Bare-Speed",
+  "swarms": [
+    {
+      "id": "e5454246-55f8-48f8-b9e7-4c8417a18bce",
+      "revision": "b59d7002368575f08a58ba0d26686b53a9c162d6",
+      "magnet": "magnet:?xt=urn:btih:8acd3de623f1ae7f54a3ef46049cd171aea2dc87&xt=urn:btmh:1220ee6370dd3ad6bd75f06c8ac67f6e3f478f418b7bffc154b4360831d634bef32e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussofal%2FQwen3.8-27B-MTPLX-Bare-Speed%2Fb59d7002368575f08a58ba0d26686b53a9c162d6%2F",
+      "infohash": "8acd3de623f1ae7f54a3ef46049cd171aea2dc87",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:56:41.198Z",
+      "infohashV2": "ee6370dd3ad6bd75f06c8ac67f6e3f478f418b7bffc154b4360831d634bef32e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b59d7002368575f08a58ba0d26686b53a9c162d6",
+      "infohash": "8acd3de623f1ae7f54a3ef46049cd171aea2dc87",
+      "infohash_v2": "ee6370dd3ad6bd75f06c8ac67f6e3f478f418b7bffc154b4360831d634bef32e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:56:41.198Z",
+      "magnet": "magnet:?xt=urn:btih:8acd3de623f1ae7f54a3ef46049cd171aea2dc87&xt=urn:btmh:1220ee6370dd3ad6bd75f06c8ac67f6e3f478f418b7bffc154b4360831d634bef32e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussofal%2FQwen3.8-27B-MTPLX-Bare-Speed%2Fb59d7002368575f08a58ba0d26686b53a9c162d6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8acd3de623f1ae7f54a3ef46049cd171aea2dc87&xt=urn:btmh:1220ee6370dd3ad6bd75f06c8ac67f6e3f478f418b7bffc154b4360831d634bef32e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussofal%2FQwen3.8-27B-MTPLX-Bare-Speed%2Fb59d7002368575f08a58ba0d26686b53a9c162d6%2F"
+  ],
+  "torrents": []
+}

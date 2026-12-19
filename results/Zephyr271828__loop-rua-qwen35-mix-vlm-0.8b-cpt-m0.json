@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zephyr271828/loop-rua-qwen35-mix-vlm-0.8b-cpt-m0",
+  "fetched_at": "2026-12-19T09:19:02.300571+00:00",
+  "owner": "Zephyr271828",
+  "model": "loop-rua-qwen35-mix-vlm-0.8b-cpt-m0",
+  "swarms": [
+    {
+      "id": "56fb86a5-17a8-4976-b3d8-ed6a3d4a9e4c",
+      "revision": "177d784e1d273604435bd043678b4ce6d626e675",
+      "magnet": "magnet:?xt=urn:btih:f5e43ecc323b0a58851487ba76b55b3cc5a26055&xt=urn:btmh:1220c15e1a468a1e80fdc5ba01ef3d15878e7b46c5c63b637cfcd81daeafd83d1a8b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZephyr271828%2Floop-rua-qwen35-mix-vlm-0.8b-cpt-m0%2F177d784e1d273604435bd043678b4ce6d626e675%2F",
+      "infohash": "f5e43ecc323b0a58851487ba76b55b3cc5a26055",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T18:33:39.292Z",
+      "infohashV2": "c15e1a468a1e80fdc5ba01ef3d15878e7b46c5c63b637cfcd81daeafd83d1a8b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "177d784e1d273604435bd043678b4ce6d626e675",
+      "infohash": "f5e43ecc323b0a58851487ba76b55b3cc5a26055",
+      "infohash_v2": "c15e1a468a1e80fdc5ba01ef3d15878e7b46c5c63b637cfcd81daeafd83d1a8b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T18:33:39.292Z",
+      "magnet": "magnet:?xt=urn:btih:f5e43ecc323b0a58851487ba76b55b3cc5a26055&xt=urn:btmh:1220c15e1a468a1e80fdc5ba01ef3d15878e7b46c5c63b637cfcd81daeafd83d1a8b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZephyr271828%2Floop-rua-qwen35-mix-vlm-0.8b-cpt-m0%2F177d784e1d273604435bd043678b4ce6d626e675%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f5e43ecc323b0a58851487ba76b55b3cc5a26055&xt=urn:btmh:1220c15e1a468a1e80fdc5ba01ef3d15878e7b46c5c63b637cfcd81daeafd83d1a8b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZephyr271828%2Floop-rua-qwen35-mix-vlm-0.8b-cpt-m0%2F177d784e1d273604435bd043678b4ce6d626e675%2F"
+  ],
+  "torrents": []
+}

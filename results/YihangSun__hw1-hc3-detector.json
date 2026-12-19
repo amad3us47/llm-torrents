@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YihangSun/hw1-hc3-detector",
+  "fetched_at": "2026-12-19T07:16:40.492347+00:00",
+  "owner": "YihangSun",
+  "model": "hw1-hc3-detector",
+  "swarms": [
+    {
+      "id": "0e90a533-6250-4663-9e9c-b8ae59028f1f",
+      "revision": "10151adfc39811ca90204cbac6d8be87b11e6fe3",
+      "magnet": "magnet:?xt=urn:btih:dba994c8d787fe061970ac8d794b5cc2d6d5af7a&xt=urn:btmh:12209b3ea07e7eb859ed8cf9a612ad80bdf646385db118cc4fb1c98474da2ef2ae17&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYihangSun%2Fhw1-hc3-detector%2F10151adfc39811ca90204cbac6d8be87b11e6fe3%2F",
+      "infohash": "dba994c8d787fe061970ac8d794b5cc2d6d5af7a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T00:12:20.537Z",
+      "infohashV2": "9b3ea07e7eb859ed8cf9a612ad80bdf646385db118cc4fb1c98474da2ef2ae17",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "10151adfc39811ca90204cbac6d8be87b11e6fe3",
+      "infohash": "dba994c8d787fe061970ac8d794b5cc2d6d5af7a",
+      "infohash_v2": "9b3ea07e7eb859ed8cf9a612ad80bdf646385db118cc4fb1c98474da2ef2ae17",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T00:12:20.537Z",
+      "magnet": "magnet:?xt=urn:btih:dba994c8d787fe061970ac8d794b5cc2d6d5af7a&xt=urn:btmh:12209b3ea07e7eb859ed8cf9a612ad80bdf646385db118cc4fb1c98474da2ef2ae17&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYihangSun%2Fhw1-hc3-detector%2F10151adfc39811ca90204cbac6d8be87b11e6fe3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dba994c8d787fe061970ac8d794b5cc2d6d5af7a&xt=urn:btmh:12209b3ea07e7eb859ed8cf9a612ad80bdf646385db118cc4fb1c98474da2ef2ae17&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYihangSun%2Fhw1-hc3-detector%2F10151adfc39811ca90204cbac6d8be87b11e6fe3%2F"
+  ],
+  "torrents": []
+}

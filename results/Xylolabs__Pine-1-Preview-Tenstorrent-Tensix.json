@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Pine-1-Preview-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:06:14.444339+00:00",
+  "owner": "Xylolabs",
+  "model": "Pine-1-Preview-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "6de2ff3b-d1cf-4b46-bc33-b93f6549bed6",
+      "revision": "1677349c12d92f161303812feb51e6ce3fd90e48",
+      "magnet": "magnet:?xt=urn:btih:e05622aa47317c4c77a4135a86cf3d43a3d40950&xt=urn:btmh:1220a6d72f68f8eef9fc2d91dd12d481a5569bdf5084fa976a94a6b6d731671ed1e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPine-1-Preview-Tenstorrent-Tensix%2F1677349c12d92f161303812feb51e6ce3fd90e48%2F",
+      "infohash": "e05622aa47317c4c77a4135a86cf3d43a3d40950",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T11:29:00.609Z",
+      "infohashV2": "a6d72f68f8eef9fc2d91dd12d481a5569bdf5084fa976a94a6b6d731671ed1e3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1677349c12d92f161303812feb51e6ce3fd90e48",
+      "infohash": "e05622aa47317c4c77a4135a86cf3d43a3d40950",
+      "infohash_v2": "a6d72f68f8eef9fc2d91dd12d481a5569bdf5084fa976a94a6b6d731671ed1e3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T11:29:00.609Z",
+      "magnet": "magnet:?xt=urn:btih:e05622aa47317c4c77a4135a86cf3d43a3d40950&xt=urn:btmh:1220a6d72f68f8eef9fc2d91dd12d481a5569bdf5084fa976a94a6b6d731671ed1e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPine-1-Preview-Tenstorrent-Tensix%2F1677349c12d92f161303812feb51e6ce3fd90e48%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e05622aa47317c4c77a4135a86cf3d43a3d40950&xt=urn:btmh:1220a6d72f68f8eef9fc2d91dd12d481a5569bdf5084fa976a94a6b6d731671ed1e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPine-1-Preview-Tenstorrent-Tensix%2F1677349c12d92f161303812feb51e6ce3fd90e48%2F"
+  ],
+  "torrents": []
+}

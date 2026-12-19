@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Raon-1-mini-MLX-4bit",
+  "fetched_at": "2026-12-19T06:14:14.413982+00:00",
+  "owner": "Xylolabs",
+  "model": "Raon-1-mini-MLX-4bit",
+  "swarms": [
+    {
+      "id": "fd274caa-503c-44da-bd4b-ad509795101d",
+      "revision": "0eba8f94a2f0c4c11ffd29233a38f677579a497c",
+      "magnet": "magnet:?xt=urn:btih:0ef03daf9b4b1c6298d25debe58d3311d67e4618&xt=urn:btmh:12204543d9fa5c89fe7efdd270046637c0e90d45a6a48b99eda315dc81c49910b381&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-mini-MLX-4bit%2F0eba8f94a2f0c4c11ffd29233a38f677579a497c%2F",
+      "infohash": "0ef03daf9b4b1c6298d25debe58d3311d67e4618",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T15:24:58.680Z",
+      "infohashV2": "4543d9fa5c89fe7efdd270046637c0e90d45a6a48b99eda315dc81c49910b381",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0eba8f94a2f0c4c11ffd29233a38f677579a497c",
+      "infohash": "0ef03daf9b4b1c6298d25debe58d3311d67e4618",
+      "infohash_v2": "4543d9fa5c89fe7efdd270046637c0e90d45a6a48b99eda315dc81c49910b381",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T15:24:58.680Z",
+      "magnet": "magnet:?xt=urn:btih:0ef03daf9b4b1c6298d25debe58d3311d67e4618&xt=urn:btmh:12204543d9fa5c89fe7efdd270046637c0e90d45a6a48b99eda315dc81c49910b381&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-mini-MLX-4bit%2F0eba8f94a2f0c4c11ffd29233a38f677579a497c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0ef03daf9b4b1c6298d25debe58d3311d67e4618&xt=urn:btmh:12204543d9fa5c89fe7efdd270046637c0e90d45a6a48b99eda315dc81c49910b381&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-mini-MLX-4bit%2F0eba8f94a2f0c4c11ffd29233a38f677579a497c%2F"
+  ],
+  "torrents": []
+}

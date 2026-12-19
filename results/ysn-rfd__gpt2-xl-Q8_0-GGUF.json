@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/gpt2-xl-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T08:14:14.058749+00:00",
+  "owner": "ysn-rfd",
+  "model": "gpt2-xl-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "e3a1f02f-0a34-4339-aad0-6f73f8fead08",
+      "revision": "d4c4b68a23f1850966e39fdde048ec86cf9932e0",
+      "magnet": "magnet:?xt=urn:btih:660d3b27fa59cfa5d349f805b3f4d1100b1cde63&xt=urn:btmh:12202e8b0d362ce4ab4125649b1f9c1628307cf3a3ffb061df312bdff15236f82073&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt2-xl-Q8_0-GGUF%2Fd4c4b68a23f1850966e39fdde048ec86cf9932e0%2F",
+      "infohash": "660d3b27fa59cfa5d349f805b3f4d1100b1cde63",
+      "license": "mit",
+      "reviewedAt": "2026-12-19T01:10:44.103Z",
+      "infohashV2": "2e8b0d362ce4ab4125649b1f9c1628307cf3a3ffb061df312bdff15236f82073",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d4c4b68a23f1850966e39fdde048ec86cf9932e0",
+      "infohash": "660d3b27fa59cfa5d349f805b3f4d1100b1cde63",
+      "infohash_v2": "2e8b0d362ce4ab4125649b1f9c1628307cf3a3ffb061df312bdff15236f82073",
+      "license": "mit",
+      "reviewed_at": "2026-12-19T01:10:44.103Z",
+      "magnet": "magnet:?xt=urn:btih:660d3b27fa59cfa5d349f805b3f4d1100b1cde63&xt=urn:btmh:12202e8b0d362ce4ab4125649b1f9c1628307cf3a3ffb061df312bdff15236f82073&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt2-xl-Q8_0-GGUF%2Fd4c4b68a23f1850966e39fdde048ec86cf9932e0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:660d3b27fa59cfa5d349f805b3f4d1100b1cde63&xt=urn:btmh:12202e8b0d362ce4ab4125649b1f9c1628307cf3a3ffb061df312bdff15236f82073&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fgpt2-xl-Q8_0-GGUF%2Fd4c4b68a23f1850966e39fdde048ec86cf9932e0%2F"
+  ],
+  "torrents": []
+}

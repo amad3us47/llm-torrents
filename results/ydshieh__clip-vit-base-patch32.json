@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ydshieh/clip-vit-base-patch32",
+  "fetched_at": "2026-12-19T07:01:00.548015+00:00",
+  "owner": "ydshieh",
+  "model": "clip-vit-base-patch32",
+  "swarms": [
+    {
+      "id": "ed345e25-49be-470a-93d7-8aeaf5e7067d",
+      "revision": "57659f7d4b2a66a9d049a08af2bca282d5a91bf7",
+      "magnet": "magnet:?xt=urn:btih:a09d3e2c938f8d1c3b8bfa37f4bc926b63e1924c&xt=urn:btmh:122065debbdc1d7da1fd198bbf475aa36f1d13c536ce48ff07df569260d7d89affde&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydshieh%2Fclip-vit-base-patch32%2F57659f7d4b2a66a9d049a08af2bca282d5a91bf7%2F",
+      "infohash": "a09d3e2c938f8d1c3b8bfa37f4bc926b63e1924c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:30:34.344Z",
+      "infohashV2": "65debbdc1d7da1fd198bbf475aa36f1d13c536ce48ff07df569260d7d89affde",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "57659f7d4b2a66a9d049a08af2bca282d5a91bf7",
+      "infohash": "a09d3e2c938f8d1c3b8bfa37f4bc926b63e1924c",
+      "infohash_v2": "65debbdc1d7da1fd198bbf475aa36f1d13c536ce48ff07df569260d7d89affde",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:30:34.344Z",
+      "magnet": "magnet:?xt=urn:btih:a09d3e2c938f8d1c3b8bfa37f4bc926b63e1924c&xt=urn:btmh:122065debbdc1d7da1fd198bbf475aa36f1d13c536ce48ff07df569260d7d89affde&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydshieh%2Fclip-vit-base-patch32%2F57659f7d4b2a66a9d049a08af2bca282d5a91bf7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a09d3e2c938f8d1c3b8bfa37f4bc926b63e1924c&xt=urn:btmh:122065debbdc1d7da1fd198bbf475aa36f1d13c536ce48ff07df569260d7d89affde&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydshieh%2Fclip-vit-base-patch32%2F57659f7d4b2a66a9d049a08af2bca282d5a91bf7%2F"
+  ],
+  "torrents": []
+}

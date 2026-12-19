@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zdh2026/TALA-NonLoop-450M-20B",
+  "fetched_at": "2026-12-19T09:02:18.221088+00:00",
+  "owner": "zdh2026",
+  "model": "TALA-NonLoop-450M-20B",
+  "swarms": [
+    {
+      "id": "e1dd0644-45bf-4616-902e-7eccf6add572",
+      "revision": "166f7c9ce1a41106c32edbf11c0501079d219161",
+      "magnet": "magnet:?xt=urn:btih:e67d0597b21f047af09d2ade17b1c50a2c225e76&xt=urn:btmh:1220c19ecfe493bc4053f519576f5196d10d66fe9e10eee9be520988c216d5f67639&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdh2026%2FTALA-NonLoop-450M-20B%2F166f7c9ce1a41106c32edbf11c0501079d219161%2F",
+      "infohash": "e67d0597b21f047af09d2ade17b1c50a2c225e76",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T13:19:51.568Z",
+      "infohashV2": "c19ecfe493bc4053f519576f5196d10d66fe9e10eee9be520988c216d5f67639",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "166f7c9ce1a41106c32edbf11c0501079d219161",
+      "infohash": "e67d0597b21f047af09d2ade17b1c50a2c225e76",
+      "infohash_v2": "c19ecfe493bc4053f519576f5196d10d66fe9e10eee9be520988c216d5f67639",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T13:19:51.568Z",
+      "magnet": "magnet:?xt=urn:btih:e67d0597b21f047af09d2ade17b1c50a2c225e76&xt=urn:btmh:1220c19ecfe493bc4053f519576f5196d10d66fe9e10eee9be520988c216d5f67639&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdh2026%2FTALA-NonLoop-450M-20B%2F166f7c9ce1a41106c32edbf11c0501079d219161%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e67d0597b21f047af09d2ade17b1c50a2c225e76&xt=urn:btmh:1220c19ecfe493bc4053f519576f5196d10d66fe9e10eee9be520988c216d5f67639&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdh2026%2FTALA-NonLoop-450M-20B%2F166f7c9ce1a41106c32edbf11c0501079d219161%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zameloth/my_awesome_model",
+  "fetched_at": "2026-12-19T08:57:35.629061+00:00",
+  "owner": "Zameloth",
+  "model": "my_awesome_model",
+  "swarms": [
+    {
+      "id": "ad4f1f75-a35b-4124-8bef-d44dc27596e2",
+      "revision": "be4af7a9a920f5b524908daf352a007cded34041",
+      "magnet": "magnet:?xt=urn:btih:644783ba3b7e5bad307c106aa265e4c1bfa105ba&xt=urn:btmh:122004448d4e7386522213106b042c86f9d81106dabebdc29a3d7e556bcbcada03e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZameloth%2Fmy_awesome_model%2Fbe4af7a9a920f5b524908daf352a007cded34041%2F",
+      "infohash": "644783ba3b7e5bad307c106aa265e4c1bfa105ba",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T01:12:34.753Z",
+      "infohashV2": "04448d4e7386522213106b042c86f9d81106dabebdc29a3d7e556bcbcada03e8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "be4af7a9a920f5b524908daf352a007cded34041",
+      "infohash": "644783ba3b7e5bad307c106aa265e4c1bfa105ba",
+      "infohash_v2": "04448d4e7386522213106b042c86f9d81106dabebdc29a3d7e556bcbcada03e8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T01:12:34.753Z",
+      "magnet": "magnet:?xt=urn:btih:644783ba3b7e5bad307c106aa265e4c1bfa105ba&xt=urn:btmh:122004448d4e7386522213106b042c86f9d81106dabebdc29a3d7e556bcbcada03e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZameloth%2Fmy_awesome_model%2Fbe4af7a9a920f5b524908daf352a007cded34041%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:644783ba3b7e5bad307c106aa265e4c1bfa105ba&xt=urn:btmh:122004448d4e7386522213106b042c86f9d81106dabebdc29a3d7e556bcbcada03e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZameloth%2Fmy_awesome_model%2Fbe4af7a9a920f5b524908daf352a007cded34041%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/rf-detr-base-ONNX",
+  "fetched_at": "2026-12-19T07:55:45.884780+00:00",
+  "owner": "Younicorn",
+  "model": "rf-detr-base-ONNX",
+  "swarms": [
+    {
+      "id": "8fa07815-14f0-4f75-895e-1e6b7a602fe7",
+      "revision": "d5c59b2590b4efa0ea428e1b4638086269c29bc1",
+      "magnet": "magnet:?xt=urn:btih:6aec0e7881ebdb755c90bbfaab16946d78e36991&xt=urn:btmh:122051858df83ec79813e0096e107d635f3182b1f299999a958e80a9581c374743ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frf-detr-base-ONNX%2Fd5c59b2590b4efa0ea428e1b4638086269c29bc1%2F",
+      "infohash": "6aec0e7881ebdb755c90bbfaab16946d78e36991",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T01:40:04.062Z",
+      "infohashV2": "51858df83ec79813e0096e107d635f3182b1f299999a958e80a9581c374743ae",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d5c59b2590b4efa0ea428e1b4638086269c29bc1",
+      "infohash": "6aec0e7881ebdb755c90bbfaab16946d78e36991",
+      "infohash_v2": "51858df83ec79813e0096e107d635f3182b1f299999a958e80a9581c374743ae",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T01:40:04.062Z",
+      "magnet": "magnet:?xt=urn:btih:6aec0e7881ebdb755c90bbfaab16946d78e36991&xt=urn:btmh:122051858df83ec79813e0096e107d635f3182b1f299999a958e80a9581c374743ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frf-detr-base-ONNX%2Fd5c59b2590b4efa0ea428e1b4638086269c29bc1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6aec0e7881ebdb755c90bbfaab16946d78e36991&xt=urn:btmh:122051858df83ec79813e0096e107d635f3182b1f299999a958e80a9581c374743ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frf-detr-base-ONNX%2Fd5c59b2590b4efa0ea428e1b4638086269c29bc1%2F"
+  ],
+  "torrents": []
+}

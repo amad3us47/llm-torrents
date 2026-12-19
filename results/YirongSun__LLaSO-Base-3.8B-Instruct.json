@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YirongSun/LLaSO-Base-3.8B-Instruct",
+  "fetched_at": "2026-12-19T07:22:21.468613+00:00",
+  "owner": "YirongSun",
+  "model": "LLaSO-Base-3.8B-Instruct",
+  "swarms": [
+    {
+      "id": "1e13072e-de8d-489c-982d-581098eef497",
+      "revision": "c193b2eec383ace8bd089904a55ab8822009449c",
+      "magnet": "magnet:?xt=urn:btih:9286e2167ae4706f605a3112e2c396028e0952d5&xt=urn:btmh:122091d277a6a244776523044e53131c22e4b43a110c845bdf98e91dd8c48a98563e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYirongSun%2FLLaSO-Base-3.8B-Instruct%2Fc193b2eec383ace8bd089904a55ab8822009449c%2F",
+      "infohash": "9286e2167ae4706f605a3112e2c396028e0952d5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T14:49:23.861Z",
+      "infohashV2": "91d277a6a244776523044e53131c22e4b43a110c845bdf98e91dd8c48a98563e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c193b2eec383ace8bd089904a55ab8822009449c",
+      "infohash": "9286e2167ae4706f605a3112e2c396028e0952d5",
+      "infohash_v2": "91d277a6a244776523044e53131c22e4b43a110c845bdf98e91dd8c48a98563e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T14:49:23.861Z",
+      "magnet": "magnet:?xt=urn:btih:9286e2167ae4706f605a3112e2c396028e0952d5&xt=urn:btmh:122091d277a6a244776523044e53131c22e4b43a110c845bdf98e91dd8c48a98563e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYirongSun%2FLLaSO-Base-3.8B-Instruct%2Fc193b2eec383ace8bd089904a55ab8822009449c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9286e2167ae4706f605a3112e2c396028e0952d5&xt=urn:btmh:122091d277a6a244776523044e53131c22e4b43a110c845bdf98e91dd8c48a98563e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYirongSun%2FLLaSO-Base-3.8B-Instruct%2Fc193b2eec383ace8bd089904a55ab8822009449c%2F"
+  ],
+  "torrents": []
+}

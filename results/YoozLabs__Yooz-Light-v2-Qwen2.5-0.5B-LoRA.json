@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoozLabs/Yooz-Light-v2-Qwen2.5-0.5B-LoRA",
+  "fetched_at": "2026-12-19T07:42:38.216499+00:00",
+  "owner": "YoozLabs",
+  "model": "Yooz-Light-v2-Qwen2.5-0.5B-LoRA",
+  "swarms": [
+    {
+      "id": "ef570106-02dc-478c-97f6-fc51f6e1d58d",
+      "revision": "ac89fa1c25367f280af97813ea197664ab3f6d5c",
+      "magnet": "magnet:?xt=urn:btih:c59e4badf93fa34bb887d4d4f891e363ed2564e9&xt=urn:btmh:1220e23efc7ad9691127a8a626dbc0ff7f56ae6bbfc7f4e001d533bed1ae039d0608&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FYooz-Light-v2-Qwen2.5-0.5B-LoRA%2Fac89fa1c25367f280af97813ea197664ab3f6d5c%2F",
+      "infohash": "c59e4badf93fa34bb887d4d4f891e363ed2564e9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T00:59:12.579Z",
+      "infohashV2": "e23efc7ad9691127a8a626dbc0ff7f56ae6bbfc7f4e001d533bed1ae039d0608",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ac89fa1c25367f280af97813ea197664ab3f6d5c",
+      "infohash": "c59e4badf93fa34bb887d4d4f891e363ed2564e9",
+      "infohash_v2": "e23efc7ad9691127a8a626dbc0ff7f56ae6bbfc7f4e001d533bed1ae039d0608",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T00:59:12.579Z",
+      "magnet": "magnet:?xt=urn:btih:c59e4badf93fa34bb887d4d4f891e363ed2564e9&xt=urn:btmh:1220e23efc7ad9691127a8a626dbc0ff7f56ae6bbfc7f4e001d533bed1ae039d0608&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FYooz-Light-v2-Qwen2.5-0.5B-LoRA%2Fac89fa1c25367f280af97813ea197664ab3f6d5c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c59e4badf93fa34bb887d4d4f891e363ed2564e9&xt=urn:btmh:1220e23efc7ad9691127a8a626dbc0ff7f56ae6bbfc7f4e001d533bed1ae039d0608&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoozLabs%2FYooz-Light-v2-Qwen2.5-0.5B-LoRA%2Fac89fa1c25367f280af97813ea197664ab3f6d5c%2F"
+  ],
+  "torrents": []
+}

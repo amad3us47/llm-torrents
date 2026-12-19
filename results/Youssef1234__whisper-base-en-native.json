@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youssef1234/whisper-base-en-native",
+  "fetched_at": "2026-12-19T07:59:35.755652+00:00",
+  "owner": "Youssef1234",
+  "model": "whisper-base-en-native",
+  "swarms": [
+    {
+      "id": "0345a575-62cd-4d94-b947-5852222d20a1",
+      "revision": "85cda320f44cedb7dc55bf7b94541e748c8704fa",
+      "magnet": "magnet:?xt=urn:btih:88a00ddbbde0635c2e8cda73aca7078b460f32c8&xt=urn:btmh:122009839b81a68021aeaf8cc71acd71841c2cc7d8becab633980c7f4c2fba8676ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussef1234%2Fwhisper-base-en-native%2F85cda320f44cedb7dc55bf7b94541e748c8704fa%2F",
+      "infohash": "88a00ddbbde0635c2e8cda73aca7078b460f32c8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T19:59:33.051Z",
+      "infohashV2": "09839b81a68021aeaf8cc71acd71841c2cc7d8becab633980c7f4c2fba8676ff",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "85cda320f44cedb7dc55bf7b94541e748c8704fa",
+      "infohash": "88a00ddbbde0635c2e8cda73aca7078b460f32c8",
+      "infohash_v2": "09839b81a68021aeaf8cc71acd71841c2cc7d8becab633980c7f4c2fba8676ff",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T19:59:33.051Z",
+      "magnet": "magnet:?xt=urn:btih:88a00ddbbde0635c2e8cda73aca7078b460f32c8&xt=urn:btmh:122009839b81a68021aeaf8cc71acd71841c2cc7d8becab633980c7f4c2fba8676ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussef1234%2Fwhisper-base-en-native%2F85cda320f44cedb7dc55bf7b94541e748c8704fa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:88a00ddbbde0635c2e8cda73aca7078b460f32c8&xt=urn:btmh:122009839b81a68021aeaf8cc71acd71841c2cc7d8becab633980c7f4c2fba8676ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussef1234%2Fwhisper-base-en-native%2F85cda320f44cedb7dc55bf7b94541e748c8704fa%2F"
+  ],
+  "torrents": []
+}

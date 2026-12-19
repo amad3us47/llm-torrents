@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yq0522/lab1_finetuning",
+  "fetched_at": "2026-12-19T08:08:14.128329+00:00",
+  "owner": "yq0522",
+  "model": "lab1_finetuning",
+  "swarms": [
+    {
+      "id": "9c2f23a0-78d7-402b-aeb7-0c1b5743f537",
+      "revision": "0d39d8874c98ff1ed3d5984db1bc4cb7a05a5e2d",
+      "magnet": "magnet:?xt=urn:btih:25eb0c108a5dc50d2928a22714ff3b247f91b0af&xt=urn:btmh:122083f80f43343720756638ec3cf7460096afca8c2385ff48f6c9d4b2fb7ca9b6b8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyq0522%2Flab1_finetuning%2F0d39d8874c98ff1ed3d5984db1bc4cb7a05a5e2d%2F",
+      "infohash": "25eb0c108a5dc50d2928a22714ff3b247f91b0af",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T01:24:28.616Z",
+      "infohashV2": "83f80f43343720756638ec3cf7460096afca8c2385ff48f6c9d4b2fb7ca9b6b8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0d39d8874c98ff1ed3d5984db1bc4cb7a05a5e2d",
+      "infohash": "25eb0c108a5dc50d2928a22714ff3b247f91b0af",
+      "infohash_v2": "83f80f43343720756638ec3cf7460096afca8c2385ff48f6c9d4b2fb7ca9b6b8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T01:24:28.616Z",
+      "magnet": "magnet:?xt=urn:btih:25eb0c108a5dc50d2928a22714ff3b247f91b0af&xt=urn:btmh:122083f80f43343720756638ec3cf7460096afca8c2385ff48f6c9d4b2fb7ca9b6b8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyq0522%2Flab1_finetuning%2F0d39d8874c98ff1ed3d5984db1bc4cb7a05a5e2d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:25eb0c108a5dc50d2928a22714ff3b247f91b0af&xt=urn:btmh:122083f80f43343720756638ec3cf7460096afca8c2385ff48f6c9d4b2fb7ca9b6b8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyq0522%2Flab1_finetuning%2F0d39d8874c98ff1ed3d5984db1bc4cb7a05a5e2d%2F"
+  ],
+  "torrents": []
+}

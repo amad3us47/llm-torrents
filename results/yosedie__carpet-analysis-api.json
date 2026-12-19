@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosedie/carpet-analysis-api",
+  "fetched_at": "2026-12-19T07:44:39.624544+00:00",
+  "owner": "yosedie",
+  "model": "carpet-analysis-api",
+  "swarms": [
+    {
+      "id": "5eb95677-4d45-4a72-b973-84ef93e77075",
+      "revision": "225a283445be5daf30f7a081939d68e64fdda6de",
+      "magnet": "magnet:?xt=urn:btih:9c7502f9e676e79551d84d3b5aa6f8ead734359d&xt=urn:btmh:12204c20a3a0ef9e7bd20e796fe87ff36c6548fa8a1be24fcb55c93c7fd79e5c4745&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosedie%2Fcarpet-analysis-api%2F225a283445be5daf30f7a081939d68e64fdda6de%2F",
+      "infohash": "9c7502f9e676e79551d84d3b5aa6f8ead734359d",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T18:06:58.644Z",
+      "infohashV2": "4c20a3a0ef9e7bd20e796fe87ff36c6548fa8a1be24fcb55c93c7fd79e5c4745",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "225a283445be5daf30f7a081939d68e64fdda6de",
+      "infohash": "9c7502f9e676e79551d84d3b5aa6f8ead734359d",
+      "infohash_v2": "4c20a3a0ef9e7bd20e796fe87ff36c6548fa8a1be24fcb55c93c7fd79e5c4745",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T18:06:58.644Z",
+      "magnet": "magnet:?xt=urn:btih:9c7502f9e676e79551d84d3b5aa6f8ead734359d&xt=urn:btmh:12204c20a3a0ef9e7bd20e796fe87ff36c6548fa8a1be24fcb55c93c7fd79e5c4745&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosedie%2Fcarpet-analysis-api%2F225a283445be5daf30f7a081939d68e64fdda6de%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9c7502f9e676e79551d84d3b5aa6f8ead734359d&xt=urn:btmh:12204c20a3a0ef9e7bd20e796fe87ff36c6548fa8a1be24fcb55c93c7fd79e5c4745&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosedie%2Fcarpet-analysis-api%2F225a283445be5daf30f7a081939d68e64fdda6de%2F"
+  ],
+  "torrents": []
+}

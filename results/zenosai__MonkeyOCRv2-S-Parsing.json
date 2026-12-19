@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenosai/MonkeyOCRv2-S-Parsing",
+  "fetched_at": "2026-12-19T09:16:49.654803+00:00",
+  "owner": "zenosai",
+  "model": "MonkeyOCRv2-S-Parsing",
+  "swarms": [
+    {
+      "id": "ff029e49-554e-42ac-b1b5-0cdfe47e46f8",
+      "revision": "ad223fabaa9efdccd15f1c9cf682b3c1b489c069",
+      "magnet": "magnet:?xt=urn:btih:760491500a6b948beccb5221a53b53d56890d233&xt=urn:btmh:1220adf45bdc81ac3dc10886636877fa68f418667a8e2bca6b3575e4ffbffff5205b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-S-Parsing%2Fad223fabaa9efdccd15f1c9cf682b3c1b489c069%2F",
+      "infohash": "760491500a6b948beccb5221a53b53d56890d233",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-11T01:57:36.343Z",
+      "infohashV2": "adf45bdc81ac3dc10886636877fa68f418667a8e2bca6b3575e4ffbffff5205b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ad223fabaa9efdccd15f1c9cf682b3c1b489c069",
+      "infohash": "760491500a6b948beccb5221a53b53d56890d233",
+      "infohash_v2": "adf45bdc81ac3dc10886636877fa68f418667a8e2bca6b3575e4ffbffff5205b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-11T01:57:36.343Z",
+      "magnet": "magnet:?xt=urn:btih:760491500a6b948beccb5221a53b53d56890d233&xt=urn:btmh:1220adf45bdc81ac3dc10886636877fa68f418667a8e2bca6b3575e4ffbffff5205b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-S-Parsing%2Fad223fabaa9efdccd15f1c9cf682b3c1b489c069%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:760491500a6b948beccb5221a53b53d56890d233&xt=urn:btmh:1220adf45bdc81ac3dc10886636877fa68f418667a8e2bca6b3575e4ffbffff5205b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenosai%2FMonkeyOCRv2-S-Parsing%2Fad223fabaa9efdccd15f1c9cf682b3c1b489c069%2F"
+  ],
+  "torrents": []
+}

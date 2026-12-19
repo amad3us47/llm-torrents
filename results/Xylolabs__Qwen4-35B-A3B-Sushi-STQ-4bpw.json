@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen4-35B-A3B-Sushi-STQ-4bpw",
+  "fetched_at": "2026-12-19T06:14:05.653232+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen4-35B-A3B-Sushi-STQ-4bpw",
+  "swarms": [
+    {
+      "id": "2e77c903-f942-4273-9248-e9075173c1fb",
+      "revision": "80361d6045641a4146b07aad49b45d3fe64fce43",
+      "magnet": "magnet:?xt=urn:btih:b0ef098d1a87535c1a55c19c365aa062e5ba8fe6&xt=urn:btmh:1220eea25ae10c5eb5770cb5813a2effdfe562ce6e60b817b766d0b6e0fc037f169f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen4-35B-A3B-Sushi-STQ-4bpw%2F80361d6045641a4146b07aad49b45d3fe64fce43%2F",
+      "infohash": "b0ef098d1a87535c1a55c19c365aa062e5ba8fe6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T23:09:39.479Z",
+      "infohashV2": "eea25ae10c5eb5770cb5813a2effdfe562ce6e60b817b766d0b6e0fc037f169f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "80361d6045641a4146b07aad49b45d3fe64fce43",
+      "infohash": "b0ef098d1a87535c1a55c19c365aa062e5ba8fe6",
+      "infohash_v2": "eea25ae10c5eb5770cb5813a2effdfe562ce6e60b817b766d0b6e0fc037f169f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T23:09:39.479Z",
+      "magnet": "magnet:?xt=urn:btih:b0ef098d1a87535c1a55c19c365aa062e5ba8fe6&xt=urn:btmh:1220eea25ae10c5eb5770cb5813a2effdfe562ce6e60b817b766d0b6e0fc037f169f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen4-35B-A3B-Sushi-STQ-4bpw%2F80361d6045641a4146b07aad49b45d3fe64fce43%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b0ef098d1a87535c1a55c19c365aa062e5ba8fe6&xt=urn:btmh:1220eea25ae10c5eb5770cb5813a2effdfe562ce6e60b817b766d0b6e0fc037f169f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen4-35B-A3B-Sushi-STQ-4bpw%2F80361d6045641a4146b07aad49b45d3fe64fce43%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YorkieOH10/AMD-Llama-135m-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T07:43:33.409305+00:00",
+  "owner": "YorkieOH10",
+  "model": "AMD-Llama-135m-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "643f7203-9894-4fc8-8e80-267ac75a01f3",
+      "revision": "75826e5ee340ebc1f0f59da4a729b5ccab5ff79a",
+      "magnet": "magnet:?xt=urn:btih:78df9f2d72505313e5d94a4b88e167a6890f7aad&xt=urn:btmh:1220b39b3107a60be2d07b76481603c7ad59417102e972bd540e5e449ef67f6639ea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FAMD-Llama-135m-Q8_0-GGUF%2F75826e5ee340ebc1f0f59da4a729b5ccab5ff79a%2F",
+      "infohash": "78df9f2d72505313e5d94a4b88e167a6890f7aad",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T04:52:02.365Z",
+      "infohashV2": "b39b3107a60be2d07b76481603c7ad59417102e972bd540e5e449ef67f6639ea",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "75826e5ee340ebc1f0f59da4a729b5ccab5ff79a",
+      "infohash": "78df9f2d72505313e5d94a4b88e167a6890f7aad",
+      "infohash_v2": "b39b3107a60be2d07b76481603c7ad59417102e972bd540e5e449ef67f6639ea",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T04:52:02.365Z",
+      "magnet": "magnet:?xt=urn:btih:78df9f2d72505313e5d94a4b88e167a6890f7aad&xt=urn:btmh:1220b39b3107a60be2d07b76481603c7ad59417102e972bd540e5e449ef67f6639ea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FAMD-Llama-135m-Q8_0-GGUF%2F75826e5ee340ebc1f0f59da4a729b5ccab5ff79a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:78df9f2d72505313e5d94a4b88e167a6890f7aad&xt=urn:btmh:1220b39b3107a60be2d07b76481603c7ad59417102e972bd540e5e449ef67f6639ea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FAMD-Llama-135m-Q8_0-GGUF%2F75826e5ee340ebc1f0f59da4a729b5ccab5ff79a%2F"
+  ],
+  "torrents": []
+}

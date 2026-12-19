@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yethdev/gliner2-pii-onnx",
+  "fetched_at": "2026-12-19T07:10:36.976859+00:00",
+  "owner": "yethdev",
+  "model": "gliner2-pii-onnx",
+  "swarms": [
+    {
+      "id": "ec2588fc-3958-40ac-be8f-fdf376758ccd",
+      "revision": "7d82c70220c2b0891d4bda612402602b63be1c61",
+      "magnet": "magnet:?xt=urn:btih:50930de00df9a3dc5565b647cc2b07c4eee7f767&xt=urn:btmh:1220c9fa1f193b9df77ce489a771929fd9c1349f29523da2b48e0db3a88a4a7b2c4e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyethdev%2Fgliner2-pii-onnx%2F7d82c70220c2b0891d4bda612402602b63be1c61%2F",
+      "infohash": "50930de00df9a3dc5565b647cc2b07c4eee7f767",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T20:18:19.827Z",
+      "infohashV2": "c9fa1f193b9df77ce489a771929fd9c1349f29523da2b48e0db3a88a4a7b2c4e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7d82c70220c2b0891d4bda612402602b63be1c61",
+      "infohash": "50930de00df9a3dc5565b647cc2b07c4eee7f767",
+      "infohash_v2": "c9fa1f193b9df77ce489a771929fd9c1349f29523da2b48e0db3a88a4a7b2c4e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T20:18:19.827Z",
+      "magnet": "magnet:?xt=urn:btih:50930de00df9a3dc5565b647cc2b07c4eee7f767&xt=urn:btmh:1220c9fa1f193b9df77ce489a771929fd9c1349f29523da2b48e0db3a88a4a7b2c4e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyethdev%2Fgliner2-pii-onnx%2F7d82c70220c2b0891d4bda612402602b63be1c61%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:50930de00df9a3dc5565b647cc2b07c4eee7f767&xt=urn:btmh:1220c9fa1f193b9df77ce489a771929fd9c1349f29523da2b48e0db3a88a4a7b2c4e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyethdev%2Fgliner2-pii-onnx%2F7d82c70220c2b0891d4bda612402602b63be1c61%2F"
+  ],
+  "torrents": []
+}

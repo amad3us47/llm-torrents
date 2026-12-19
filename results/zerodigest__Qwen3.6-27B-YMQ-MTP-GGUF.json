@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodigest/Qwen3.6-27B-YMQ-MTP-GGUF",
+  "fetched_at": "2026-12-19T09:21:50.646133+00:00",
+  "owner": "zerodigest",
+  "model": "Qwen3.6-27B-YMQ-MTP-GGUF",
+  "swarms": [
+    {
+      "id": "fc0e2bbb-84db-43e0-bbe3-c3f867478d52",
+      "revision": "d3e0cc49ed1eccd8f50f3ce7ab6122dc3fc4edc6",
+      "magnet": "magnet:?xt=urn:btih:b108022c285c95b2f8acdbe28700d3ed566b36e3&xt=urn:btmh:12201a5ffcaee528f297b0768f16f48f7c66249e41098ed5437ef0ec009b6437d386&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.6-27B-YMQ-MTP-GGUF%2Fd3e0cc49ed1eccd8f50f3ce7ab6122dc3fc4edc6%2F",
+      "infohash": "b108022c285c95b2f8acdbe28700d3ed566b36e3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:44:11.264Z",
+      "infohashV2": "1a5ffcaee528f297b0768f16f48f7c66249e41098ed5437ef0ec009b6437d386",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d3e0cc49ed1eccd8f50f3ce7ab6122dc3fc4edc6",
+      "infohash": "b108022c285c95b2f8acdbe28700d3ed566b36e3",
+      "infohash_v2": "1a5ffcaee528f297b0768f16f48f7c66249e41098ed5437ef0ec009b6437d386",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:44:11.264Z",
+      "magnet": "magnet:?xt=urn:btih:b108022c285c95b2f8acdbe28700d3ed566b36e3&xt=urn:btmh:12201a5ffcaee528f297b0768f16f48f7c66249e41098ed5437ef0ec009b6437d386&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.6-27B-YMQ-MTP-GGUF%2Fd3e0cc49ed1eccd8f50f3ce7ab6122dc3fc4edc6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b108022c285c95b2f8acdbe28700d3ed566b36e3&xt=urn:btmh:12201a5ffcaee528f297b0768f16f48f7c66249e41098ed5437ef0ec009b6437d386&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.6-27B-YMQ-MTP-GGUF%2Fd3e0cc49ed1eccd8f50f3ce7ab6122dc3fc4edc6%2F"
+  ],
+  "torrents": []
+}

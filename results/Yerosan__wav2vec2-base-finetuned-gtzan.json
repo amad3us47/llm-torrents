@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yerosan/wav2vec2-base-finetuned-gtzan",
+  "fetched_at": "2026-12-19T07:08:50.310670+00:00",
+  "owner": "Yerosan",
+  "model": "wav2vec2-base-finetuned-gtzan",
+  "swarms": [
+    {
+      "id": "89783325-8837-4e8a-8183-82174dca183c",
+      "revision": "88a7f44dc6cdab03e68aefac2dab748061ad1495",
+      "magnet": "magnet:?xt=urn:btih:ff30570ede727f1a4d4c31b1ffbb51c5b40fe6fc&xt=urn:btmh:122077f2dc04ddd9d95a88e5465b28a2862ae632e5ef1ea9fcd43579edda395cb9ba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYerosan%2Fwav2vec2-base-finetuned-gtzan%2F88a7f44dc6cdab03e68aefac2dab748061ad1495%2F",
+      "infohash": "ff30570ede727f1a4d4c31b1ffbb51c5b40fe6fc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T15:28:18.486Z",
+      "infohashV2": "77f2dc04ddd9d95a88e5465b28a2862ae632e5ef1ea9fcd43579edda395cb9ba",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "88a7f44dc6cdab03e68aefac2dab748061ad1495",
+      "infohash": "ff30570ede727f1a4d4c31b1ffbb51c5b40fe6fc",
+      "infohash_v2": "77f2dc04ddd9d95a88e5465b28a2862ae632e5ef1ea9fcd43579edda395cb9ba",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T15:28:18.486Z",
+      "magnet": "magnet:?xt=urn:btih:ff30570ede727f1a4d4c31b1ffbb51c5b40fe6fc&xt=urn:btmh:122077f2dc04ddd9d95a88e5465b28a2862ae632e5ef1ea9fcd43579edda395cb9ba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYerosan%2Fwav2vec2-base-finetuned-gtzan%2F88a7f44dc6cdab03e68aefac2dab748061ad1495%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ff30570ede727f1a4d4c31b1ffbb51c5b40fe6fc&xt=urn:btmh:122077f2dc04ddd9d95a88e5465b28a2862ae632e5ef1ea9fcd43579edda395cb9ba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYerosan%2Fwav2vec2-base-finetuned-gtzan%2F88a7f44dc6cdab03e68aefac2dab748061ad1495%2F"
+  ],
+  "torrents": []
+}

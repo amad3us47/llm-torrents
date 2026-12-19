@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yongchao1203/t5-small-finetuned-epoch5",
+  "fetched_at": "2026-12-19T07:39:27.303694+00:00",
+  "owner": "Yongchao1203",
+  "model": "t5-small-finetuned-epoch5",
+  "swarms": [
+    {
+      "id": "af409309-0914-4740-b7d0-e38f5e5cbba5",
+      "revision": "08df41a6c4c93194df844ed188cf91692c5e9a35",
+      "magnet": "magnet:?xt=urn:btih:6bfabbb9d9aaa0dfcb5f1390cae3bb43655e0641&xt=urn:btmh:122025ab3e2c0ccaa3db437e0dc918ead7d651b19ac4d9f6382b600ac374a6c6481f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongchao1203%2Ft5-small-finetuned-epoch5%2F08df41a6c4c93194df844ed188cf91692c5e9a35%2F",
+      "infohash": "6bfabbb9d9aaa0dfcb5f1390cae3bb43655e0641",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T01:15:55.634Z",
+      "infohashV2": "25ab3e2c0ccaa3db437e0dc918ead7d651b19ac4d9f6382b600ac374a6c6481f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "08df41a6c4c93194df844ed188cf91692c5e9a35",
+      "infohash": "6bfabbb9d9aaa0dfcb5f1390cae3bb43655e0641",
+      "infohash_v2": "25ab3e2c0ccaa3db437e0dc918ead7d651b19ac4d9f6382b600ac374a6c6481f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T01:15:55.634Z",
+      "magnet": "magnet:?xt=urn:btih:6bfabbb9d9aaa0dfcb5f1390cae3bb43655e0641&xt=urn:btmh:122025ab3e2c0ccaa3db437e0dc918ead7d651b19ac4d9f6382b600ac374a6c6481f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongchao1203%2Ft5-small-finetuned-epoch5%2F08df41a6c4c93194df844ed188cf91692c5e9a35%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6bfabbb9d9aaa0dfcb5f1390cae3bb43655e0641&xt=urn:btmh:122025ab3e2c0ccaa3db437e0dc918ead7d651b19ac4d9f6382b600ac374a6c6481f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongchao1203%2Ft5-small-finetuned-epoch5%2F08df41a6c4c93194df844ed188cf91692c5e9a35%2F"
+  ],
+  "torrents": []
+}

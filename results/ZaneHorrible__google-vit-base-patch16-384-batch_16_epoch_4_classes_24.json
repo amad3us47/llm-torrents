@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZaneHorrible/google-vit-base-patch16-384-batch_16_epoch_4_classes_24",
+  "fetched_at": "2026-12-19T08:57:59.104152+00:00",
+  "owner": "ZaneHorrible",
+  "model": "google-vit-base-patch16-384-batch_16_epoch_4_classes_24",
+  "swarms": [
+    {
+      "id": "18b8faf4-0ef3-4a66-8109-4c17e89a2a30",
+      "revision": "beeb1fee23088ba92aca63a41335ea70400b1eaa",
+      "magnet": "magnet:?xt=urn:btih:b0ea2c3c8c4eeab998c11cbc530407401e3cf0c2&xt=urn:btmh:1220f70b37d83db0ee5030d8910c0de6e9ae1242193c814de96578ad8e1c6653a16e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaneHorrible%2Fgoogle-vit-base-patch16-384-batch_16_epoch_4_classes_24%2Fbeeb1fee23088ba92aca63a41335ea70400b1eaa%2F",
+      "infohash": "b0ea2c3c8c4eeab998c11cbc530407401e3cf0c2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T14:56:06.046Z",
+      "infohashV2": "f70b37d83db0ee5030d8910c0de6e9ae1242193c814de96578ad8e1c6653a16e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "beeb1fee23088ba92aca63a41335ea70400b1eaa",
+      "infohash": "b0ea2c3c8c4eeab998c11cbc530407401e3cf0c2",
+      "infohash_v2": "f70b37d83db0ee5030d8910c0de6e9ae1242193c814de96578ad8e1c6653a16e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T14:56:06.046Z",
+      "magnet": "magnet:?xt=urn:btih:b0ea2c3c8c4eeab998c11cbc530407401e3cf0c2&xt=urn:btmh:1220f70b37d83db0ee5030d8910c0de6e9ae1242193c814de96578ad8e1c6653a16e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaneHorrible%2Fgoogle-vit-base-patch16-384-batch_16_epoch_4_classes_24%2Fbeeb1fee23088ba92aca63a41335ea70400b1eaa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b0ea2c3c8c4eeab998c11cbc530407401e3cf0c2&xt=urn:btmh:1220f70b37d83db0ee5030d8910c0de6e9ae1242193c814de96578ad8e1c6653a16e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaneHorrible%2Fgoogle-vit-base-patch16-384-batch_16_epoch_4_classes_24%2Fbeeb1fee23088ba92aca63a41335ea70400b1eaa%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Mistral-7B-v0.3-GGUF",
+  "fetched_at": "2026-12-19T06:02:49.869595+00:00",
+  "owner": "Xylolabs",
+  "model": "Mistral-7B-v0.3-GGUF",
+  "swarms": [
+    {
+      "id": "6122c066-7442-4f38-8bca-97fffe937836",
+      "revision": "5a04094cfd4084c111cafa102e14342550456570",
+      "magnet": "magnet:?xt=urn:btih:ba59a4271e57628e5def7446812adb87411d6078&xt=urn:btmh:122011d63eb500b4019f3a031af2b818ab30abbfded459a6723a915d5ffbfcf986b8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-v0.3-GGUF%2F5a04094cfd4084c111cafa102e14342550456570%2F",
+      "infohash": "ba59a4271e57628e5def7446812adb87411d6078",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T07:24:33.537Z",
+      "infohashV2": "11d63eb500b4019f3a031af2b818ab30abbfded459a6723a915d5ffbfcf986b8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5a04094cfd4084c111cafa102e14342550456570",
+      "infohash": "ba59a4271e57628e5def7446812adb87411d6078",
+      "infohash_v2": "11d63eb500b4019f3a031af2b818ab30abbfded459a6723a915d5ffbfcf986b8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T07:24:33.537Z",
+      "magnet": "magnet:?xt=urn:btih:ba59a4271e57628e5def7446812adb87411d6078&xt=urn:btmh:122011d63eb500b4019f3a031af2b818ab30abbfded459a6723a915d5ffbfcf986b8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-v0.3-GGUF%2F5a04094cfd4084c111cafa102e14342550456570%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ba59a4271e57628e5def7446812adb87411d6078&xt=urn:btmh:122011d63eb500b4019f3a031af2b818ab30abbfded459a6723a915d5ffbfcf986b8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-v0.3-GGUF%2F5a04094cfd4084c111cafa102e14342550456570%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuchengShi/llava-med-v1.5-mistral-7b-chest-xray",
+  "fetched_at": "2026-12-19T08:23:57.943170+00:00",
+  "owner": "YuchengShi",
+  "model": "llava-med-v1.5-mistral-7b-chest-xray",
+  "swarms": [
+    {
+      "id": "f9f78501-efdb-4739-bdc3-6705aff76c3a",
+      "revision": "8c56ef368535d9de8044332b8c4015bdc0f3b541",
+      "magnet": "magnet:?xt=urn:btih:d8f9fb0f96bb4cd5d707ed3e8b4e1be68f53a889&xt=urn:btmh:12205f1cf26d6724c13fdc626a64a6902adc84cf90124020098f9d32fa1c351f0e28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuchengShi%2Fllava-med-v1.5-mistral-7b-chest-xray%2F8c56ef368535d9de8044332b8c4015bdc0f3b541%2F",
+      "infohash": "d8f9fb0f96bb4cd5d707ed3e8b4e1be68f53a889",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T05:24:37.294Z",
+      "infohashV2": "5f1cf26d6724c13fdc626a64a6902adc84cf90124020098f9d32fa1c351f0e28",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8c56ef368535d9de8044332b8c4015bdc0f3b541",
+      "infohash": "d8f9fb0f96bb4cd5d707ed3e8b4e1be68f53a889",
+      "infohash_v2": "5f1cf26d6724c13fdc626a64a6902adc84cf90124020098f9d32fa1c351f0e28",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T05:24:37.294Z",
+      "magnet": "magnet:?xt=urn:btih:d8f9fb0f96bb4cd5d707ed3e8b4e1be68f53a889&xt=urn:btmh:12205f1cf26d6724c13fdc626a64a6902adc84cf90124020098f9d32fa1c351f0e28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuchengShi%2Fllava-med-v1.5-mistral-7b-chest-xray%2F8c56ef368535d9de8044332b8c4015bdc0f3b541%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d8f9fb0f96bb4cd5d707ed3e8b4e1be68f53a889&xt=urn:btmh:12205f1cf26d6724c13fdc626a64a6902adc84cf90124020098f9d32fa1c351f0e28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuchengShi%2Fllava-med-v1.5-mistral-7b-chest-xray%2F8c56ef368535d9de8044332b8c4015bdc0f3b541%2F"
+  ],
+  "torrents": []
+}

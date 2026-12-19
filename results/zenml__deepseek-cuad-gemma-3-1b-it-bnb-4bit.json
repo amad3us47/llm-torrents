@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenml/deepseek-cuad-gemma-3-1b-it-bnb-4bit",
+  "fetched_at": "2026-12-19T09:15:56.785243+00:00",
+  "owner": "zenml",
+  "model": "deepseek-cuad-gemma-3-1b-it-bnb-4bit",
+  "swarms": [
+    {
+      "id": "2e9e79d7-959d-47de-b8b2-d44a90c7a15b",
+      "revision": "b23d7857ec19f581e916bf1a85584392fd9198eb",
+      "magnet": "magnet:?xt=urn:btih:724e82727c5ea1e9a70f58a62aab9b53762e3479&xt=urn:btmh:1220101a695ed2020f2c8bd31cfb108aaa64ae01648a9056961d9659d2cd07199aef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenml%2Fdeepseek-cuad-gemma-3-1b-it-bnb-4bit%2Fb23d7857ec19f581e916bf1a85584392fd9198eb%2F",
+      "infohash": "724e82727c5ea1e9a70f58a62aab9b53762e3479",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:44:45.673Z",
+      "infohashV2": "101a695ed2020f2c8bd31cfb108aaa64ae01648a9056961d9659d2cd07199aef",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b23d7857ec19f581e916bf1a85584392fd9198eb",
+      "infohash": "724e82727c5ea1e9a70f58a62aab9b53762e3479",
+      "infohash_v2": "101a695ed2020f2c8bd31cfb108aaa64ae01648a9056961d9659d2cd07199aef",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:44:45.673Z",
+      "magnet": "magnet:?xt=urn:btih:724e82727c5ea1e9a70f58a62aab9b53762e3479&xt=urn:btmh:1220101a695ed2020f2c8bd31cfb108aaa64ae01648a9056961d9659d2cd07199aef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenml%2Fdeepseek-cuad-gemma-3-1b-it-bnb-4bit%2Fb23d7857ec19f581e916bf1a85584392fd9198eb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:724e82727c5ea1e9a70f58a62aab9b53762e3479&xt=urn:btmh:1220101a695ed2020f2c8bd31cfb108aaa64ae01648a9056961d9659d2cd07199aef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenml%2Fdeepseek-cuad-gemma-3-1b-it-bnb-4bit%2Fb23d7857ec19f581e916bf1a85584392fd9198eb%2F"
+  ],
+  "torrents": []
+}

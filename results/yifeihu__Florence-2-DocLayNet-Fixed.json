@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yifeihu/Florence-2-DocLayNet-Fixed",
+  "fetched_at": "2026-12-19T07:15:51.321866+00:00",
+  "owner": "yifeihu",
+  "model": "Florence-2-DocLayNet-Fixed",
+  "swarms": [
+    {
+      "id": "c5b68c65-2c29-4a53-9c75-933c2157d292",
+      "revision": "a5fca40783a33a4e51577f7543851dc31272bb5c",
+      "magnet": "magnet:?xt=urn:btih:9c0bc85211bacb48b10e1bf51f0c247e9fe5bc88&xt=urn:btmh:122062cb97f353a758caea724cf6171fed61286fa1fcd0391c28d1111a17b278d3db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifeihu%2FFlorence-2-DocLayNet-Fixed%2Fa5fca40783a33a4e51577f7543851dc31272bb5c%2F",
+      "infohash": "9c0bc85211bacb48b10e1bf51f0c247e9fe5bc88",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T08:38:45.579Z",
+      "infohashV2": "62cb97f353a758caea724cf6171fed61286fa1fcd0391c28d1111a17b278d3db",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a5fca40783a33a4e51577f7543851dc31272bb5c",
+      "infohash": "9c0bc85211bacb48b10e1bf51f0c247e9fe5bc88",
+      "infohash_v2": "62cb97f353a758caea724cf6171fed61286fa1fcd0391c28d1111a17b278d3db",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T08:38:45.579Z",
+      "magnet": "magnet:?xt=urn:btih:9c0bc85211bacb48b10e1bf51f0c247e9fe5bc88&xt=urn:btmh:122062cb97f353a758caea724cf6171fed61286fa1fcd0391c28d1111a17b278d3db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifeihu%2FFlorence-2-DocLayNet-Fixed%2Fa5fca40783a33a4e51577f7543851dc31272bb5c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9c0bc85211bacb48b10e1bf51f0c247e9fe5bc88&xt=urn:btmh:122062cb97f353a758caea724cf6171fed61286fa1fcd0391c28d1111a17b278d3db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifeihu%2FFlorence-2-DocLayNet-Fixed%2Fa5fca40783a33a4e51577f7543851dc31272bb5c%2F"
+  ],
+  "torrents": []
+}

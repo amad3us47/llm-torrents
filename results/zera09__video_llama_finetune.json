@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zera09/video_llama_finetune",
+  "fetched_at": "2026-12-19T09:19:58.832796+00:00",
+  "owner": "zera09",
+  "model": "video_llama_finetune",
+  "swarms": [
+    {
+      "id": "aa8db1d4-e1af-4a6c-9a9e-8fcc725271d6",
+      "revision": "69fa684ea7b8799f3934f85725a5d841e5dc7266",
+      "magnet": "magnet:?xt=urn:btih:a00209b69ca18ac49f29e601b901c81e5213bf6e&xt=urn:btmh:1220560567ab4972a4511833cb61e75e804571c414e7ff06735a8e1ccf5e0144e75b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzera09%2Fvideo_llama_finetune%2F69fa684ea7b8799f3934f85725a5d841e5dc7266%2F",
+      "infohash": "a00209b69ca18ac49f29e601b901c81e5213bf6e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:45:28.490Z",
+      "infohashV2": "560567ab4972a4511833cb61e75e804571c414e7ff06735a8e1ccf5e0144e75b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "69fa684ea7b8799f3934f85725a5d841e5dc7266",
+      "infohash": "a00209b69ca18ac49f29e601b901c81e5213bf6e",
+      "infohash_v2": "560567ab4972a4511833cb61e75e804571c414e7ff06735a8e1ccf5e0144e75b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:45:28.490Z",
+      "magnet": "magnet:?xt=urn:btih:a00209b69ca18ac49f29e601b901c81e5213bf6e&xt=urn:btmh:1220560567ab4972a4511833cb61e75e804571c414e7ff06735a8e1ccf5e0144e75b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzera09%2Fvideo_llama_finetune%2F69fa684ea7b8799f3934f85725a5d841e5dc7266%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a00209b69ca18ac49f29e601b901c81e5213bf6e&xt=urn:btmh:1220560567ab4972a4511833cb61e75e804571c414e7ff06735a8e1ccf5e0144e75b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzera09%2Fvideo_llama_finetune%2F69fa684ea7b8799f3934f85725a5d841e5dc7266%2F"
+  ],
+  "torrents": []
+}

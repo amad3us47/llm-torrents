@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yunan/ddpm-butterflies-128",
+  "fetched_at": "2026-12-19T08:33:51.875281+00:00",
+  "owner": "yunan",
+  "model": "ddpm-butterflies-128",
+  "swarms": [
+    {
+      "id": "efc32ff6-4ee3-45f2-bebe-851870bcbcc7",
+      "revision": "f3da049801f37937d6dc1fead1e341e23eeec45f",
+      "magnet": "magnet:?xt=urn:btih:7d2b82e1aa2c91e8bd88d8270c3313d2491a466d&xt=urn:btmh:1220a61c89df72a5d5e24f154025b8a67bf86a4a8522a5e57dda51279ced4876989c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunan%2Fddpm-butterflies-128%2Ff3da049801f37937d6dc1fead1e341e23eeec45f%2F",
+      "infohash": "7d2b82e1aa2c91e8bd88d8270c3313d2491a466d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T07:20:09.573Z",
+      "infohashV2": "a61c89df72a5d5e24f154025b8a67bf86a4a8522a5e57dda51279ced4876989c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f3da049801f37937d6dc1fead1e341e23eeec45f",
+      "infohash": "7d2b82e1aa2c91e8bd88d8270c3313d2491a466d",
+      "infohash_v2": "a61c89df72a5d5e24f154025b8a67bf86a4a8522a5e57dda51279ced4876989c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T07:20:09.573Z",
+      "magnet": "magnet:?xt=urn:btih:7d2b82e1aa2c91e8bd88d8270c3313d2491a466d&xt=urn:btmh:1220a61c89df72a5d5e24f154025b8a67bf86a4a8522a5e57dda51279ced4876989c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunan%2Fddpm-butterflies-128%2Ff3da049801f37937d6dc1fead1e341e23eeec45f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7d2b82e1aa2c91e8bd88d8270c3313d2491a466d&xt=urn:btmh:1220a61c89df72a5d5e24f154025b8a67bf86a4a8522a5e57dda51279ced4876989c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunan%2Fddpm-butterflies-128%2Ff3da049801f37937d6dc1fead1e341e23eeec45f%2F"
+  ],
+  "torrents": []
+}

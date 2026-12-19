@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaltahir/qwen3-asr-0.6b-urdu",
+  "fetched_at": "2026-12-19T08:57:27.587075+00:00",
+  "owner": "zaltahir",
+  "model": "qwen3-asr-0.6b-urdu",
+  "swarms": [
+    {
+      "id": "a2422ed3-60b8-4f12-b2c3-726b69e68bd6",
+      "revision": "8077041aa087879b8e8e2a0c699d00fe9477ed8b",
+      "magnet": "magnet:?xt=urn:btih:a592b9e33b5c183f639f8ab8bf7fa6c211017e92&xt=urn:btmh:1220cb5e42ebb7ac1312b214780a61b26ed0a412705807f94ed2832509e596ac13b4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaltahir%2Fqwen3-asr-0.6b-urdu%2F8077041aa087879b8e8e2a0c699d00fe9477ed8b%2F",
+      "infohash": "a592b9e33b5c183f639f8ab8bf7fa6c211017e92",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:35:39.401Z",
+      "infohashV2": "cb5e42ebb7ac1312b214780a61b26ed0a412705807f94ed2832509e596ac13b4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8077041aa087879b8e8e2a0c699d00fe9477ed8b",
+      "infohash": "a592b9e33b5c183f639f8ab8bf7fa6c211017e92",
+      "infohash_v2": "cb5e42ebb7ac1312b214780a61b26ed0a412705807f94ed2832509e596ac13b4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:35:39.401Z",
+      "magnet": "magnet:?xt=urn:btih:a592b9e33b5c183f639f8ab8bf7fa6c211017e92&xt=urn:btmh:1220cb5e42ebb7ac1312b214780a61b26ed0a412705807f94ed2832509e596ac13b4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaltahir%2Fqwen3-asr-0.6b-urdu%2F8077041aa087879b8e8e2a0c699d00fe9477ed8b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a592b9e33b5c183f639f8ab8bf7fa6c211017e92&xt=urn:btmh:1220cb5e42ebb7ac1312b214780a61b26ed0a412705807f94ed2832509e596ac13b4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaltahir%2Fqwen3-asr-0.6b-urdu%2F8077041aa087879b8e8e2a0c699d00fe9477ed8b%2F"
+  ],
+  "torrents": []
+}

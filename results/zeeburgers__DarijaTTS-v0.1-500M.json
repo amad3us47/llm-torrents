@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeeburgers/DarijaTTS-v0.1-500M",
+  "fetched_at": "2026-12-19T09:07:26.893181+00:00",
+  "owner": "zeeburgers",
+  "model": "DarijaTTS-v0.1-500M",
+  "swarms": [
+    {
+      "id": "f4772bd8-a0a7-4c4e-bf73-2cf405ca3451",
+      "revision": "739b248ccf9d4a900505c59806c044e3e7535c62",
+      "magnet": "magnet:?xt=urn:btih:ad5e450cf7cf34f3c6baaef5ccea8fbfce002113&xt=urn:btmh:1220056035c3f3e4a16be2f65064dc25645b2e6533ecabea66d00b4bf00bdad5069b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeeburgers%2FDarijaTTS-v0.1-500M%2F739b248ccf9d4a900505c59806c044e3e7535c62%2F",
+      "infohash": "ad5e450cf7cf34f3c6baaef5ccea8fbfce002113",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T13:28:19.690Z",
+      "infohashV2": "056035c3f3e4a16be2f65064dc25645b2e6533ecabea66d00b4bf00bdad5069b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "739b248ccf9d4a900505c59806c044e3e7535c62",
+      "infohash": "ad5e450cf7cf34f3c6baaef5ccea8fbfce002113",
+      "infohash_v2": "056035c3f3e4a16be2f65064dc25645b2e6533ecabea66d00b4bf00bdad5069b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T13:28:19.690Z",
+      "magnet": "magnet:?xt=urn:btih:ad5e450cf7cf34f3c6baaef5ccea8fbfce002113&xt=urn:btmh:1220056035c3f3e4a16be2f65064dc25645b2e6533ecabea66d00b4bf00bdad5069b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeeburgers%2FDarijaTTS-v0.1-500M%2F739b248ccf9d4a900505c59806c044e3e7535c62%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ad5e450cf7cf34f3c6baaef5ccea8fbfce002113&xt=urn:btmh:1220056035c3f3e4a16be2f65064dc25645b2e6533ecabea66d00b4bf00bdad5069b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeeburgers%2FDarijaTTS-v0.1-500M%2F739b248ccf9d4a900505c59806c044e3e7535c62%2F"
+  ],
+  "torrents": []
+}

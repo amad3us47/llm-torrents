@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zereraz/glimmerdiff-30b",
+  "fetched_at": "2026-12-19T09:20:13.538713+00:00",
+  "owner": "zereraz",
+  "model": "glimmerdiff-30b",
+  "swarms": [
+    {
+      "id": "48b89e30-48bf-4ee4-b7ee-d20ce9646ce9",
+      "revision": "4024518c82af109bc9c6d9aa2b40a84c83e4ade1",
+      "magnet": "magnet:?xt=urn:btih:55f65832b6e88f4827597765f6c398c5d953127f&xt=urn:btmh:122001bc4d25ec35379f1982b29c6a7653961572a0d2de383c02b1e676ab94bc25e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Fglimmerdiff-30b%2F4024518c82af109bc9c6d9aa2b40a84c83e4ade1%2F",
+      "infohash": "55f65832b6e88f4827597765f6c398c5d953127f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T17:35:59.656Z",
+      "infohashV2": "01bc4d25ec35379f1982b29c6a7653961572a0d2de383c02b1e676ab94bc25e9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4024518c82af109bc9c6d9aa2b40a84c83e4ade1",
+      "infohash": "55f65832b6e88f4827597765f6c398c5d953127f",
+      "infohash_v2": "01bc4d25ec35379f1982b29c6a7653961572a0d2de383c02b1e676ab94bc25e9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T17:35:59.656Z",
+      "magnet": "magnet:?xt=urn:btih:55f65832b6e88f4827597765f6c398c5d953127f&xt=urn:btmh:122001bc4d25ec35379f1982b29c6a7653961572a0d2de383c02b1e676ab94bc25e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Fglimmerdiff-30b%2F4024518c82af109bc9c6d9aa2b40a84c83e4ade1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:55f65832b6e88f4827597765f6c398c5d953127f&xt=urn:btmh:122001bc4d25ec35379f1982b29c6a7653961572a0d2de383c02b1e676ab94bc25e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Fglimmerdiff-30b%2F4024518c82af109bc9c6d9aa2b40a84c83e4ade1%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-4B-SafeRL-GGUF",
+  "fetched_at": "2026-12-19T06:08:41.925570+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-4B-SafeRL-GGUF",
+  "swarms": [
+    {
+      "id": "7b3968d2-1459-419b-b037-90503a5a1571",
+      "revision": "b1eb4f2053666805115dcf4ef3d406e03026e3a5",
+      "magnet": "magnet:?xt=urn:btih:a5b212a2af141f4313b57cf2c7336f0300304291&xt=urn:btmh:1220791168f07a16e246580e303e72120d747c41572f2c7a416fe78ccb8840029362&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-SafeRL-GGUF%2Fb1eb4f2053666805115dcf4ef3d406e03026e3a5%2F",
+      "infohash": "a5b212a2af141f4313b57cf2c7336f0300304291",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T22:21:07.999Z",
+      "infohashV2": "791168f07a16e246580e303e72120d747c41572f2c7a416fe78ccb8840029362",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b1eb4f2053666805115dcf4ef3d406e03026e3a5",
+      "infohash": "a5b212a2af141f4313b57cf2c7336f0300304291",
+      "infohash_v2": "791168f07a16e246580e303e72120d747c41572f2c7a416fe78ccb8840029362",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T22:21:07.999Z",
+      "magnet": "magnet:?xt=urn:btih:a5b212a2af141f4313b57cf2c7336f0300304291&xt=urn:btmh:1220791168f07a16e246580e303e72120d747c41572f2c7a416fe78ccb8840029362&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-SafeRL-GGUF%2Fb1eb4f2053666805115dcf4ef3d406e03026e3a5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a5b212a2af141f4313b57cf2c7336f0300304291&xt=urn:btmh:1220791168f07a16e246580e303e72120d747c41572f2c7a416fe78ccb8840029362&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-SafeRL-GGUF%2Fb1eb4f2053666805115dcf4ef3d406e03026e3a5%2F"
+  ],
+  "torrents": []
+}

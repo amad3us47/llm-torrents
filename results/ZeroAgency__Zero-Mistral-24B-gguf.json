@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeroAgency/Zero-Mistral-24B-gguf",
+  "fetched_at": "2026-12-19T09:20:54.181390+00:00",
+  "owner": "ZeroAgency",
+  "model": "Zero-Mistral-24B-gguf",
+  "swarms": [
+    {
+      "id": "022bc02a-985f-40f9-914f-9369e54d6e42",
+      "revision": "9109e2314135f321e33abe1fc56160fb0b0fa39d",
+      "magnet": "magnet:?xt=urn:btih:cc2ea0b45d211f552d5121ec4f6e1d367e879644&xt=urn:btmh:122005ec63caf057fcbd5c0197d9b71fe249efac3152ef691fb4f928a968559478e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2FZero-Mistral-24B-gguf%2F9109e2314135f321e33abe1fc56160fb0b0fa39d%2F",
+      "infohash": "cc2ea0b45d211f552d5121ec4f6e1d367e879644",
+      "license": "mit",
+      "reviewedAt": "2026-12-05T19:32:49.749Z",
+      "infohashV2": "05ec63caf057fcbd5c0197d9b71fe249efac3152ef691fb4f928a968559478e1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9109e2314135f321e33abe1fc56160fb0b0fa39d",
+      "infohash": "cc2ea0b45d211f552d5121ec4f6e1d367e879644",
+      "infohash_v2": "05ec63caf057fcbd5c0197d9b71fe249efac3152ef691fb4f928a968559478e1",
+      "license": "mit",
+      "reviewed_at": "2026-12-05T19:32:49.749Z",
+      "magnet": "magnet:?xt=urn:btih:cc2ea0b45d211f552d5121ec4f6e1d367e879644&xt=urn:btmh:122005ec63caf057fcbd5c0197d9b71fe249efac3152ef691fb4f928a968559478e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2FZero-Mistral-24B-gguf%2F9109e2314135f321e33abe1fc56160fb0b0fa39d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cc2ea0b45d211f552d5121ec4f6e1d367e879644&xt=urn:btmh:122005ec63caf057fcbd5c0197d9b71fe249efac3152ef691fb4f928a968559478e1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2FZero-Mistral-24B-gguf%2F9109e2314135f321e33abe1fc56160fb0b0fa39d%2F"
+  ],
+  "torrents": []
+}

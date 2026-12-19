@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangliz5/deepchopper",
+  "fetched_at": "2026-12-19T06:44:08.457122+00:00",
+  "owner": "yangliz5",
+  "model": "deepchopper",
+  "swarms": [
+    {
+      "id": "6b1b5254-2dcc-4d9a-b2af-c180247efef3",
+      "revision": "5938b597c1bc544e43408909d8ddf20b162b2823",
+      "magnet": "magnet:?xt=urn:btih:37b02d271ceebd9148774bb4c46630da73a8b623&xt=urn:btmh:122001e721ba7ccb9730f7a8d57c7609a270f8dd08325d862b225a17f315150d3d89&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangliz5%2Fdeepchopper%2F5938b597c1bc544e43408909d8ddf20b162b2823%2F",
+      "infohash": "37b02d271ceebd9148774bb4c46630da73a8b623",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T04:26:55.951Z",
+      "infohashV2": "01e721ba7ccb9730f7a8d57c7609a270f8dd08325d862b225a17f315150d3d89",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5938b597c1bc544e43408909d8ddf20b162b2823",
+      "infohash": "37b02d271ceebd9148774bb4c46630da73a8b623",
+      "infohash_v2": "01e721ba7ccb9730f7a8d57c7609a270f8dd08325d862b225a17f315150d3d89",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T04:26:55.951Z",
+      "magnet": "magnet:?xt=urn:btih:37b02d271ceebd9148774bb4c46630da73a8b623&xt=urn:btmh:122001e721ba7ccb9730f7a8d57c7609a270f8dd08325d862b225a17f315150d3d89&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangliz5%2Fdeepchopper%2F5938b597c1bc544e43408909d8ddf20b162b2823%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:37b02d271ceebd9148774bb4c46630da73a8b623&xt=urn:btmh:122001e721ba7ccb9730f7a8d57c7609a270f8dd08325d862b225a17f315150d3d89&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangliz5%2Fdeepchopper%2F5938b597c1bc544e43408909d8ddf20b162b2823%2F"
+  ],
+  "torrents": []
+}

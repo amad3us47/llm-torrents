@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-14B-NVFP4",
+  "fetched_at": "2026-12-19T06:07:35.454408+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-14B-NVFP4",
+  "swarms": [
+    {
+      "id": "45f92398-0f7e-4c4f-b3eb-7250fd1af123",
+      "revision": "0cdb157f3b96353fd43df715f750e1cccd185907",
+      "magnet": "magnet:?xt=urn:btih:a3b3850a43f0f15a46def823f1d6b03340f8e189&xt=urn:btmh:1220bc36ada793f7c1d8727c352ab521196e2398c07bbe107e915dd205e00a32c3f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-14B-NVFP4%2F0cdb157f3b96353fd43df715f750e1cccd185907%2F",
+      "infohash": "a3b3850a43f0f15a46def823f1d6b03340f8e189",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T08:56:23.142Z",
+      "infohashV2": "bc36ada793f7c1d8727c352ab521196e2398c07bbe107e915dd205e00a32c3f8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0cdb157f3b96353fd43df715f750e1cccd185907",
+      "infohash": "a3b3850a43f0f15a46def823f1d6b03340f8e189",
+      "infohash_v2": "bc36ada793f7c1d8727c352ab521196e2398c07bbe107e915dd205e00a32c3f8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T08:56:23.142Z",
+      "magnet": "magnet:?xt=urn:btih:a3b3850a43f0f15a46def823f1d6b03340f8e189&xt=urn:btmh:1220bc36ada793f7c1d8727c352ab521196e2398c07bbe107e915dd205e00a32c3f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-14B-NVFP4%2F0cdb157f3b96353fd43df715f750e1cccd185907%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a3b3850a43f0f15a46def823f1d6b03340f8e189&xt=urn:btmh:1220bc36ada793f7c1d8727c352ab521196e2398c07bbe107e915dd205e00a32c3f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-14B-NVFP4%2F0cdb157f3b96353fd43df715f750e1cccd185907%2F"
+  ],
+  "torrents": []
+}

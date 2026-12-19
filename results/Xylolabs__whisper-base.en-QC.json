@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/whisper-base.en-QC",
+  "fetched_at": "2026-12-19T06:18:42.256898+00:00",
+  "owner": "Xylolabs",
+  "model": "whisper-base.en-QC",
+  "swarms": [
+    {
+      "id": "430f0506-9b63-4cfe-86f0-df7ce62279ac",
+      "revision": "291242765cdae827e55cefb4d4b4335a247ea6d8",
+      "magnet": "magnet:?xt=urn:btih:ca4d796a1f88a46980eaaf29d7275706fb527142&xt=urn:btmh:1220177b2b7959c1191f52292fc04b93c9498212cf3b7435d2b8a0434cb1b273a667&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-base.en-QC%2F291242765cdae827e55cefb4d4b4335a247ea6d8%2F",
+      "infohash": "ca4d796a1f88a46980eaaf29d7275706fb527142",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T15:09:47.410Z",
+      "infohashV2": "177b2b7959c1191f52292fc04b93c9498212cf3b7435d2b8a0434cb1b273a667",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "291242765cdae827e55cefb4d4b4335a247ea6d8",
+      "infohash": "ca4d796a1f88a46980eaaf29d7275706fb527142",
+      "infohash_v2": "177b2b7959c1191f52292fc04b93c9498212cf3b7435d2b8a0434cb1b273a667",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T15:09:47.410Z",
+      "magnet": "magnet:?xt=urn:btih:ca4d796a1f88a46980eaaf29d7275706fb527142&xt=urn:btmh:1220177b2b7959c1191f52292fc04b93c9498212cf3b7435d2b8a0434cb1b273a667&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-base.en-QC%2F291242765cdae827e55cefb4d4b4335a247ea6d8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ca4d796a1f88a46980eaaf29d7275706fb527142&xt=urn:btmh:1220177b2b7959c1191f52292fc04b93c9498212cf3b7435d2b8a0434cb1b273a667&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-base.en-QC%2F291242765cdae827e55cefb4d4b4335a247ea6d8%2F"
+  ],
+  "torrents": []
+}

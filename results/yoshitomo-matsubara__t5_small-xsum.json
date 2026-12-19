@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoshitomo-matsubara/t5_small-xsum",
+  "fetched_at": "2026-12-19T07:47:19.964615+00:00",
+  "owner": "yoshitomo-matsubara",
+  "model": "t5_small-xsum",
+  "swarms": [
+    {
+      "id": "143b44c3-9df3-463a-bbd2-f32871ebcf8c",
+      "revision": "9d38a9844f1fce1309bfb150c03525413d7ac5bf",
+      "magnet": "magnet:?xt=urn:btih:793936cb0ca43a63eda8ff54377bae6b0f1fef2e&xt=urn:btmh:1220b79e77564c0262e8636696812a2d0e980163a460fb20c7084a4173eaffe64f9d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Ft5_small-xsum%2F9d38a9844f1fce1309bfb150c03525413d7ac5bf%2F",
+      "infohash": "793936cb0ca43a63eda8ff54377bae6b0f1fef2e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T21:20:00.336Z",
+      "infohashV2": "b79e77564c0262e8636696812a2d0e980163a460fb20c7084a4173eaffe64f9d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9d38a9844f1fce1309bfb150c03525413d7ac5bf",
+      "infohash": "793936cb0ca43a63eda8ff54377bae6b0f1fef2e",
+      "infohash_v2": "b79e77564c0262e8636696812a2d0e980163a460fb20c7084a4173eaffe64f9d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T21:20:00.336Z",
+      "magnet": "magnet:?xt=urn:btih:793936cb0ca43a63eda8ff54377bae6b0f1fef2e&xt=urn:btmh:1220b79e77564c0262e8636696812a2d0e980163a460fb20c7084a4173eaffe64f9d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Ft5_small-xsum%2F9d38a9844f1fce1309bfb150c03525413d7ac5bf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:793936cb0ca43a63eda8ff54377bae6b0f1fef2e&xt=urn:btmh:1220b79e77564c0262e8636696812a2d0e980163a460fb20c7084a4173eaffe64f9d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Ft5_small-xsum%2F9d38a9844f1fce1309bfb150c03525413d7ac5bf%2F"
+  ],
+  "torrents": []
+}

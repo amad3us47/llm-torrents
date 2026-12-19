@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zehongma/DeCo",
+  "fetched_at": "2026-12-19T09:08:17.064297+00:00",
+  "owner": "zehongma",
+  "model": "DeCo",
+  "swarms": [
+    {
+      "id": "7c6ce8d9-8625-4a83-89a4-2a967ae55421",
+      "revision": "e8eec86604cee226c28fbf365d38f3e36bd77ee6",
+      "magnet": "magnet:?xt=urn:btih:6bfe0502856acaedd1fe8d0686c20fbb91637570&xt=urn:btmh:1220f633a5f7fc4b0b32c217cb003c2b3aba83a60b58908779aeab7ea1773deab863&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehongma%2FDeCo%2Fe8eec86604cee226c28fbf365d38f3e36bd77ee6%2F",
+      "infohash": "6bfe0502856acaedd1fe8d0686c20fbb91637570",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T20:57:29.778Z",
+      "infohashV2": "f633a5f7fc4b0b32c217cb003c2b3aba83a60b58908779aeab7ea1773deab863",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e8eec86604cee226c28fbf365d38f3e36bd77ee6",
+      "infohash": "6bfe0502856acaedd1fe8d0686c20fbb91637570",
+      "infohash_v2": "f633a5f7fc4b0b32c217cb003c2b3aba83a60b58908779aeab7ea1773deab863",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T20:57:29.778Z",
+      "magnet": "magnet:?xt=urn:btih:6bfe0502856acaedd1fe8d0686c20fbb91637570&xt=urn:btmh:1220f633a5f7fc4b0b32c217cb003c2b3aba83a60b58908779aeab7ea1773deab863&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehongma%2FDeCo%2Fe8eec86604cee226c28fbf365d38f3e36bd77ee6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6bfe0502856acaedd1fe8d0686c20fbb91637570&xt=urn:btmh:1220f633a5f7fc4b0b32c217cb003c2b3aba83a60b58908779aeab7ea1773deab863&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehongma%2FDeCo%2Fe8eec86604cee226c28fbf365d38f3e36bd77ee6%2F"
+  ],
+  "torrents": []
+}

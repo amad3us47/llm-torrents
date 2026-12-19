@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yailabs/Qwen3.5-0.8B-Text-GGUF",
+  "fetched_at": "2026-12-19T06:25:23.087808+00:00",
+  "owner": "yailabs",
+  "model": "Qwen3.5-0.8B-Text-GGUF",
+  "swarms": [
+    {
+      "id": "3b14ed99-e6fc-4273-90a4-a62d5263696d",
+      "revision": "7eab0fd727ccd5148f127466934790f344d44d38",
+      "magnet": "magnet:?xt=urn:btih:e1baa8aa5e2954be58950b2e434adb9c20b793e8&xt=urn:btmh:1220066471ddecfe94d34578990c0495f4eff977f3552fe9550f586730f5ee7b79d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyailabs%2FQwen3.5-0.8B-Text-GGUF%2F7eab0fd727ccd5148f127466934790f344d44d38%2F",
+      "infohash": "e1baa8aa5e2954be58950b2e434adb9c20b793e8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T05:23:39.787Z",
+      "infohashV2": "066471ddecfe94d34578990c0495f4eff977f3552fe9550f586730f5ee7b79d3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7eab0fd727ccd5148f127466934790f344d44d38",
+      "infohash": "e1baa8aa5e2954be58950b2e434adb9c20b793e8",
+      "infohash_v2": "066471ddecfe94d34578990c0495f4eff977f3552fe9550f586730f5ee7b79d3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T05:23:39.787Z",
+      "magnet": "magnet:?xt=urn:btih:e1baa8aa5e2954be58950b2e434adb9c20b793e8&xt=urn:btmh:1220066471ddecfe94d34578990c0495f4eff977f3552fe9550f586730f5ee7b79d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyailabs%2FQwen3.5-0.8B-Text-GGUF%2F7eab0fd727ccd5148f127466934790f344d44d38%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e1baa8aa5e2954be58950b2e434adb9c20b793e8&xt=urn:btmh:1220066471ddecfe94d34578990c0495f4eff977f3552fe9550f586730f5ee7b79d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyailabs%2FQwen3.5-0.8B-Text-GGUF%2F7eab0fd727ccd5148f127466934790f344d44d38%2F"
+  ],
+  "torrents": []
+}

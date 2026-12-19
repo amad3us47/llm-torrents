@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen7-mini-35b-a3b-GGUF",
+  "fetched_at": "2026-12-19T09:15:16.054242+00:00",
+  "owner": "zenlm",
+  "model": "zen7-mini-35b-a3b-GGUF",
+  "swarms": [
+    {
+      "id": "5e6cd1b0-7869-4b83-aacf-7c8433484084",
+      "revision": "3bdaa1ba9baba53114caaa20b59c75883035457c",
+      "magnet": "magnet:?xt=urn:btih:462ae73a6979e2c0e269cf793a3b8f2259c1df95&xt=urn:btmh:1220a41984864b33349c9d9899bc236f3a8de94e25fe357cb202b787dadc212fd024&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-mini-35b-a3b-GGUF%2F3bdaa1ba9baba53114caaa20b59c75883035457c%2F",
+      "infohash": "462ae73a6979e2c0e269cf793a3b8f2259c1df95",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T04:28:49.419Z",
+      "infohashV2": "a41984864b33349c9d9899bc236f3a8de94e25fe357cb202b787dadc212fd024",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3bdaa1ba9baba53114caaa20b59c75883035457c",
+      "infohash": "462ae73a6979e2c0e269cf793a3b8f2259c1df95",
+      "infohash_v2": "a41984864b33349c9d9899bc236f3a8de94e25fe357cb202b787dadc212fd024",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T04:28:49.419Z",
+      "magnet": "magnet:?xt=urn:btih:462ae73a6979e2c0e269cf793a3b8f2259c1df95&xt=urn:btmh:1220a41984864b33349c9d9899bc236f3a8de94e25fe357cb202b787dadc212fd024&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-mini-35b-a3b-GGUF%2F3bdaa1ba9baba53114caaa20b59c75883035457c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:462ae73a6979e2c0e269cf793a3b8f2259c1df95&xt=urn:btmh:1220a41984864b33349c9d9899bc236f3a8de94e25fe357cb202b787dadc212fd024&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-mini-35b-a3b-GGUF%2F3bdaa1ba9baba53114caaa20b59c75883035457c%2F"
+  ],
+  "torrents": []
+}

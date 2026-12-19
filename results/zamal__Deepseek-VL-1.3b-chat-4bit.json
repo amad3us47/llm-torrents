@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zamal/Deepseek-VL-1.3b-chat-4bit",
+  "fetched_at": "2026-12-19T08:57:31.712268+00:00",
+  "owner": "zamal",
+  "model": "Deepseek-VL-1.3b-chat-4bit",
+  "swarms": [
+    {
+      "id": "51db7533-4189-4a82-84c4-b07fc826533f",
+      "revision": "e1bbe780f130b7f0f2a35e584b837d53995a870a",
+      "magnet": "magnet:?xt=urn:btih:e4ec26065f910b1cb773e2d084f19976397a05b5&xt=urn:btmh:1220835950ab9197c6f236af766f1c87aab2aff684a043d37fc1266b518f6779556e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzamal%2FDeepseek-VL-1.3b-chat-4bit%2Fe1bbe780f130b7f0f2a35e584b837d53995a870a%2F",
+      "infohash": "e4ec26065f910b1cb773e2d084f19976397a05b5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T17:57:13.210Z",
+      "infohashV2": "835950ab9197c6f236af766f1c87aab2aff684a043d37fc1266b518f6779556e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e1bbe780f130b7f0f2a35e584b837d53995a870a",
+      "infohash": "e4ec26065f910b1cb773e2d084f19976397a05b5",
+      "infohash_v2": "835950ab9197c6f236af766f1c87aab2aff684a043d37fc1266b518f6779556e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T17:57:13.210Z",
+      "magnet": "magnet:?xt=urn:btih:e4ec26065f910b1cb773e2d084f19976397a05b5&xt=urn:btmh:1220835950ab9197c6f236af766f1c87aab2aff684a043d37fc1266b518f6779556e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzamal%2FDeepseek-VL-1.3b-chat-4bit%2Fe1bbe780f130b7f0f2a35e584b837d53995a870a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e4ec26065f910b1cb773e2d084f19976397a05b5&xt=urn:btmh:1220835950ab9197c6f236af766f1c87aab2aff684a043d37fc1266b518f6779556e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzamal%2FDeepseek-VL-1.3b-chat-4bit%2Fe1bbe780f130b7f0f2a35e584b837d53995a870a%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuanpan/SocratTeachLLM",
+  "fetched_at": "2026-12-19T08:22:39.702143+00:00",
+  "owner": "yuanpan",
+  "model": "SocratTeachLLM",
+  "swarms": [
+    {
+      "id": "08813908-ca5c-4266-84e1-dd44b42c878c",
+      "revision": "286e00fd51af22042544c6300bbc374121fafb58",
+      "magnet": "magnet:?xt=urn:btih:a6a701b88cde2e2e4f120b32aae5cc4809a91047&xt=urn:btmh:1220020df954fff018a5ff82fb6c1f13175be0a10bfa8c10e06092199aef7cd38f48&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanpan%2FSocratTeachLLM%2F286e00fd51af22042544c6300bbc374121fafb58%2F",
+      "infohash": "a6a701b88cde2e2e4f120b32aae5cc4809a91047",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T17:40:25.348Z",
+      "infohashV2": "020df954fff018a5ff82fb6c1f13175be0a10bfa8c10e06092199aef7cd38f48",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "286e00fd51af22042544c6300bbc374121fafb58",
+      "infohash": "a6a701b88cde2e2e4f120b32aae5cc4809a91047",
+      "infohash_v2": "020df954fff018a5ff82fb6c1f13175be0a10bfa8c10e06092199aef7cd38f48",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T17:40:25.348Z",
+      "magnet": "magnet:?xt=urn:btih:a6a701b88cde2e2e4f120b32aae5cc4809a91047&xt=urn:btmh:1220020df954fff018a5ff82fb6c1f13175be0a10bfa8c10e06092199aef7cd38f48&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanpan%2FSocratTeachLLM%2F286e00fd51af22042544c6300bbc374121fafb58%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a6a701b88cde2e2e4f120b32aae5cc4809a91047&xt=urn:btmh:1220020df954fff018a5ff82fb6c1f13175be0a10bfa8c10e06092199aef7cd38f48&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanpan%2FSocratTeachLLM%2F286e00fd51af22042544c6300bbc374121fafb58%2F"
+  ],
+  "torrents": []
+}

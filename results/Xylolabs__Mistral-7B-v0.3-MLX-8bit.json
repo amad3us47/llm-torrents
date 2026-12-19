@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Mistral-7B-v0.3-MLX-8bit",
+  "fetched_at": "2026-12-19T06:02:57.138171+00:00",
+  "owner": "Xylolabs",
+  "model": "Mistral-7B-v0.3-MLX-8bit",
+  "swarms": [
+    {
+      "id": "f5bbbceb-4352-4415-a9c8-288ef130b373",
+      "revision": "ad820dd9537d85a45eff1a136a2c4c99fa020c28",
+      "magnet": "magnet:?xt=urn:btih:438ffc2d6b842041f56609e5ea199371c9133661&xt=urn:btmh:1220b60c67d2e8766abe34165488738805ac5bf8d8d967674bc7b129a909d4081200&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-v0.3-MLX-8bit%2Fad820dd9537d85a45eff1a136a2c4c99fa020c28%2F",
+      "infohash": "438ffc2d6b842041f56609e5ea199371c9133661",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T09:49:18.217Z",
+      "infohashV2": "b60c67d2e8766abe34165488738805ac5bf8d8d967674bc7b129a909d4081200",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ad820dd9537d85a45eff1a136a2c4c99fa020c28",
+      "infohash": "438ffc2d6b842041f56609e5ea199371c9133661",
+      "infohash_v2": "b60c67d2e8766abe34165488738805ac5bf8d8d967674bc7b129a909d4081200",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T09:49:18.217Z",
+      "magnet": "magnet:?xt=urn:btih:438ffc2d6b842041f56609e5ea199371c9133661&xt=urn:btmh:1220b60c67d2e8766abe34165488738805ac5bf8d8d967674bc7b129a909d4081200&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-v0.3-MLX-8bit%2Fad820dd9537d85a45eff1a136a2c4c99fa020c28%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:438ffc2d6b842041f56609e5ea199371c9133661&xt=urn:btmh:1220b60c67d2e8766abe34165488738805ac5bf8d8d967674bc7b129a909d4081200&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-v0.3-MLX-8bit%2Fad820dd9537d85a45eff1a136a2c4c99fa020c28%2F"
+  ],
+  "torrents": []
+}

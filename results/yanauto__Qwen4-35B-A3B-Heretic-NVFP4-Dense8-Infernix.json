@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanauto/Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix",
+  "fetched_at": "2026-12-19T06:42:06.215830+00:00",
+  "owner": "yanauto",
+  "model": "Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix",
+  "swarms": [
+    {
+      "id": "ce46818b-3d3d-4ecf-8193-3bbac0717ca8",
+      "revision": "7535c5ae665e1e0f0a2981c3c07316ed86c36701",
+      "magnet": "magnet:?xt=urn:btih:53fa88aabb2eeeb3a2a84b229e0308744655f3a2&xt=urn:btmh:122045cd3c3e028772688f759fed3c6f7a2524d849ccd18c10cc6a2f89bd45084faa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FQwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix%2F7535c5ae665e1e0f0a2981c3c07316ed86c36701%2F",
+      "infohash": "53fa88aabb2eeeb3a2a84b229e0308744655f3a2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T05:10:29.708Z",
+      "infohashV2": "45cd3c3e028772688f759fed3c6f7a2524d849ccd18c10cc6a2f89bd45084faa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7535c5ae665e1e0f0a2981c3c07316ed86c36701",
+      "infohash": "53fa88aabb2eeeb3a2a84b229e0308744655f3a2",
+      "infohash_v2": "45cd3c3e028772688f759fed3c6f7a2524d849ccd18c10cc6a2f89bd45084faa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T05:10:29.708Z",
+      "magnet": "magnet:?xt=urn:btih:53fa88aabb2eeeb3a2a84b229e0308744655f3a2&xt=urn:btmh:122045cd3c3e028772688f759fed3c6f7a2524d849ccd18c10cc6a2f89bd45084faa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FQwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix%2F7535c5ae665e1e0f0a2981c3c07316ed86c36701%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:53fa88aabb2eeeb3a2a84b229e0308744655f3a2&xt=urn:btmh:122045cd3c3e028772688f759fed3c6f7a2524d849ccd18c10cc6a2f89bd45084faa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FQwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix%2F7535c5ae665e1e0f0a2981c3c07316ed86c36701%2F"
+  ],
+  "torrents": []
+}

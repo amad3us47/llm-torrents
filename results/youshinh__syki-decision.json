@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youshinh/syki-decision",
+  "fetched_at": "2026-12-19T07:59:19.265272+00:00",
+  "owner": "youshinh",
+  "model": "syki-decision",
+  "swarms": [
+    {
+      "id": "05fb0c56-00fb-4539-a7e0-57b9f8dee4de",
+      "revision": "fff68ec9ea1fe1b351af1ea9f55045f29ea2867f",
+      "magnet": "magnet:?xt=urn:btih:f88ed0dcc9d199d5406856c89cd2e450ed8ce634&xt=urn:btmh:12206bb25a22b2a2b931db0781adbe1fe152f97ef87bbc0a4bac213c9e1009607ab9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoushinh%2Fsyki-decision%2Ffff68ec9ea1fe1b351af1ea9f55045f29ea2867f%2F",
+      "infohash": "f88ed0dcc9d199d5406856c89cd2e450ed8ce634",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T22:56:23.579Z",
+      "infohashV2": "6bb25a22b2a2b931db0781adbe1fe152f97ef87bbc0a4bac213c9e1009607ab9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fff68ec9ea1fe1b351af1ea9f55045f29ea2867f",
+      "infohash": "f88ed0dcc9d199d5406856c89cd2e450ed8ce634",
+      "infohash_v2": "6bb25a22b2a2b931db0781adbe1fe152f97ef87bbc0a4bac213c9e1009607ab9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T22:56:23.579Z",
+      "magnet": "magnet:?xt=urn:btih:f88ed0dcc9d199d5406856c89cd2e450ed8ce634&xt=urn:btmh:12206bb25a22b2a2b931db0781adbe1fe152f97ef87bbc0a4bac213c9e1009607ab9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoushinh%2Fsyki-decision%2Ffff68ec9ea1fe1b351af1ea9f55045f29ea2867f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f88ed0dcc9d199d5406856c89cd2e450ed8ce634&xt=urn:btmh:12206bb25a22b2a2b931db0781adbe1fe152f97ef87bbc0a4bac213c9e1009607ab9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoushinh%2Fsyki-decision%2Ffff68ec9ea1fe1b351af1ea9f55045f29ea2867f%2F"
+  ],
+  "torrents": []
+}

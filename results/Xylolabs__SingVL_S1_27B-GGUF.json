@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/SingVL_S1_27B-GGUF",
+  "fetched_at": "2026-12-19T06:16:23.166757+00:00",
+  "owner": "Xylolabs",
+  "model": "SingVL_S1_27B-GGUF",
+  "swarms": [
+    {
+      "id": "98bada1a-ea14-4c6f-b37c-feb0c9914842",
+      "revision": "031a3dea59db64a6f4ef75170d660b6b726fac2e",
+      "magnet": "magnet:?xt=urn:btih:cedc49f9fe218ad8c66c74a9ad7284e445a33526&xt=urn:btmh:1220a8f06bf36e1260850c70e4aecbf960a84c000cba1736baa140c998462daa082b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSingVL_S1_27B-GGUF%2F031a3dea59db64a6f4ef75170d660b6b726fac2e%2F",
+      "infohash": "cedc49f9fe218ad8c66c74a9ad7284e445a33526",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:53:36.206Z",
+      "infohashV2": "a8f06bf36e1260850c70e4aecbf960a84c000cba1736baa140c998462daa082b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "031a3dea59db64a6f4ef75170d660b6b726fac2e",
+      "infohash": "cedc49f9fe218ad8c66c74a9ad7284e445a33526",
+      "infohash_v2": "a8f06bf36e1260850c70e4aecbf960a84c000cba1736baa140c998462daa082b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:53:36.206Z",
+      "magnet": "magnet:?xt=urn:btih:cedc49f9fe218ad8c66c74a9ad7284e445a33526&xt=urn:btmh:1220a8f06bf36e1260850c70e4aecbf960a84c000cba1736baa140c998462daa082b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSingVL_S1_27B-GGUF%2F031a3dea59db64a6f4ef75170d660b6b726fac2e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cedc49f9fe218ad8c66c74a9ad7284e445a33526&xt=urn:btmh:1220a8f06bf36e1260850c70e4aecbf960a84c000cba1736baa140c998462daa082b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSingVL_S1_27B-GGUF%2F031a3dea59db64a6f4ef75170d660b6b726fac2e%2F"
+  ],
+  "torrents": []
+}

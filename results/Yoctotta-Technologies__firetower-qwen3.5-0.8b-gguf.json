@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yoctotta-Technologies/firetower-qwen3.5-0.8b-gguf",
+  "fetched_at": "2026-12-19T07:34:49.223154+00:00",
+  "owner": "Yoctotta-Technologies",
+  "model": "firetower-qwen3.5-0.8b-gguf",
+  "swarms": [
+    {
+      "id": "4c31ba2b-4e25-4523-bf6c-444a74280b7d",
+      "revision": "cbd94b84e1d5dac440f674a270bb0a059ca83b34",
+      "magnet": "magnet:?xt=urn:btih:0ad541169f37f868680f0548437306fb061652cb&xt=urn:btmh:12209a2d803beef9943289c9bd6e8b758607f7e6c3bc7167b63aad71355d3c26539d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoctotta-Technologies%2Ffiretower-qwen3.5-0.8b-gguf%2Fcbd94b84e1d5dac440f674a270bb0a059ca83b34%2F",
+      "infohash": "0ad541169f37f868680f0548437306fb061652cb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T08:48:06.017Z",
+      "infohashV2": "9a2d803beef9943289c9bd6e8b758607f7e6c3bc7167b63aad71355d3c26539d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cbd94b84e1d5dac440f674a270bb0a059ca83b34",
+      "infohash": "0ad541169f37f868680f0548437306fb061652cb",
+      "infohash_v2": "9a2d803beef9943289c9bd6e8b758607f7e6c3bc7167b63aad71355d3c26539d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T08:48:06.017Z",
+      "magnet": "magnet:?xt=urn:btih:0ad541169f37f868680f0548437306fb061652cb&xt=urn:btmh:12209a2d803beef9943289c9bd6e8b758607f7e6c3bc7167b63aad71355d3c26539d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoctotta-Technologies%2Ffiretower-qwen3.5-0.8b-gguf%2Fcbd94b84e1d5dac440f674a270bb0a059ca83b34%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0ad541169f37f868680f0548437306fb061652cb&xt=urn:btmh:12209a2d803beef9943289c9bd6e8b758607f7e6c3bc7167b63aad71355d3c26539d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoctotta-Technologies%2Ffiretower-qwen3.5-0.8b-gguf%2Fcbd94b84e1d5dac440f674a270bb0a059ca83b34%2F"
+  ],
+  "torrents": []
+}

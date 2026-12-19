@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youdotcom/reflex-search",
+  "fetched_at": "2026-12-19T07:48:28.331844+00:00",
+  "owner": "youdotcom",
+  "model": "reflex-search",
+  "swarms": [
+    {
+      "id": "e1dc0544-4209-4c83-bae1-aa0937492b65",
+      "revision": "72c58bb0db0eab4d6e897f3c44ed26a30fe349f4",
+      "magnet": "magnet:?xt=urn:btih:113f384494f3a3854be7ee9466b0a7ff33579478&xt=urn:btmh:1220b4ae674beec39b91838b4dca107bdb388060f2ad0feb0bfd47b97b38578df395&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoudotcom%2Freflex-search%2F72c58bb0db0eab4d6e897f3c44ed26a30fe349f4%2F",
+      "infohash": "113f384494f3a3854be7ee9466b0a7ff33579478",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T05:41:25.776Z",
+      "infohashV2": "b4ae674beec39b91838b4dca107bdb388060f2ad0feb0bfd47b97b38578df395",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "72c58bb0db0eab4d6e897f3c44ed26a30fe349f4",
+      "infohash": "113f384494f3a3854be7ee9466b0a7ff33579478",
+      "infohash_v2": "b4ae674beec39b91838b4dca107bdb388060f2ad0feb0bfd47b97b38578df395",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T05:41:25.776Z",
+      "magnet": "magnet:?xt=urn:btih:113f384494f3a3854be7ee9466b0a7ff33579478&xt=urn:btmh:1220b4ae674beec39b91838b4dca107bdb388060f2ad0feb0bfd47b97b38578df395&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoudotcom%2Freflex-search%2F72c58bb0db0eab4d6e897f3c44ed26a30fe349f4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:113f384494f3a3854be7ee9466b0a7ff33579478&xt=urn:btmh:1220b4ae674beec39b91838b4dca107bdb388060f2ad0feb0bfd47b97b38578df395&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoudotcom%2Freflex-search%2F72c58bb0db0eab4d6e897f3c44ed26a30fe349f4%2F"
+  ],
+  "torrents": []
+}

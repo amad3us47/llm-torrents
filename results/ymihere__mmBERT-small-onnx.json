@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymihere/mmBERT-small-onnx",
+  "fetched_at": "2026-12-19T07:31:17.291470+00:00",
+  "owner": "ymihere",
+  "model": "mmBERT-small-onnx",
+  "swarms": [
+    {
+      "id": "c9f4690f-8e3a-457d-a5f5-835dc7e9ed4b",
+      "revision": "4e24b534b6b2b7f572bff4a0a3b5ab51276eef94",
+      "magnet": "magnet:?xt=urn:btih:8ca7ac8da2216e5cc1acb0ac6b8b52ad9af469ff&xt=urn:btmh:12209b7c059bedd753c18858624b7b18fc5ec5b31694a94602de501bcc22336f0bba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymihere%2FmmBERT-small-onnx%2F4e24b534b6b2b7f572bff4a0a3b5ab51276eef94%2F",
+      "infohash": "8ca7ac8da2216e5cc1acb0ac6b8b52ad9af469ff",
+      "license": "mit",
+      "reviewedAt": "2026-11-24T19:28:12.301Z",
+      "infohashV2": "9b7c059bedd753c18858624b7b18fc5ec5b31694a94602de501bcc22336f0bba",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4e24b534b6b2b7f572bff4a0a3b5ab51276eef94",
+      "infohash": "8ca7ac8da2216e5cc1acb0ac6b8b52ad9af469ff",
+      "infohash_v2": "9b7c059bedd753c18858624b7b18fc5ec5b31694a94602de501bcc22336f0bba",
+      "license": "mit",
+      "reviewed_at": "2026-11-24T19:28:12.301Z",
+      "magnet": "magnet:?xt=urn:btih:8ca7ac8da2216e5cc1acb0ac6b8b52ad9af469ff&xt=urn:btmh:12209b7c059bedd753c18858624b7b18fc5ec5b31694a94602de501bcc22336f0bba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymihere%2FmmBERT-small-onnx%2F4e24b534b6b2b7f572bff4a0a3b5ab51276eef94%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8ca7ac8da2216e5cc1acb0ac6b8b52ad9af469ff&xt=urn:btmh:12209b7c059bedd753c18858624b7b18fc5ec5b31694a94602de501bcc22336f0bba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymihere%2FmmBERT-small-onnx%2F4e24b534b6b2b7f572bff4a0a3b5ab51276eef94%2F"
+  ],
+  "torrents": []
+}

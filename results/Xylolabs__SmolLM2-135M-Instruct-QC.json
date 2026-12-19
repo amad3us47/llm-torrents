@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/SmolLM2-135M-Instruct-QC",
+  "fetched_at": "2026-12-19T06:16:26.900707+00:00",
+  "owner": "Xylolabs",
+  "model": "SmolLM2-135M-Instruct-QC",
+  "swarms": [
+    {
+      "id": "31db7b25-a07e-42e7-b57d-c84f54cef3de",
+      "revision": "5e56a57ca2e1ffa2c690d04b2632d4512451f449",
+      "magnet": "magnet:?xt=urn:btih:2b9bae9b130c53efc9b07e71161f99d7339cf341&xt=urn:btmh:12207baf3b7e62f69aab36b2998b8b7f2609cd9863c7db5630525862101e6963dd76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolLM2-135M-Instruct-QC%2F5e56a57ca2e1ffa2c690d04b2632d4512451f449%2F",
+      "infohash": "2b9bae9b130c53efc9b07e71161f99d7339cf341",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T18:57:26.200Z",
+      "infohashV2": "7baf3b7e62f69aab36b2998b8b7f2609cd9863c7db5630525862101e6963dd76",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5e56a57ca2e1ffa2c690d04b2632d4512451f449",
+      "infohash": "2b9bae9b130c53efc9b07e71161f99d7339cf341",
+      "infohash_v2": "7baf3b7e62f69aab36b2998b8b7f2609cd9863c7db5630525862101e6963dd76",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T18:57:26.200Z",
+      "magnet": "magnet:?xt=urn:btih:2b9bae9b130c53efc9b07e71161f99d7339cf341&xt=urn:btmh:12207baf3b7e62f69aab36b2998b8b7f2609cd9863c7db5630525862101e6963dd76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolLM2-135M-Instruct-QC%2F5e56a57ca2e1ffa2c690d04b2632d4512451f449%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2b9bae9b130c53efc9b07e71161f99d7339cf341&xt=urn:btmh:12207baf3b7e62f69aab36b2998b8b7f2609cd9863c7db5630525862101e6963dd76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSmolLM2-135M-Instruct-QC%2F5e56a57ca2e1ffa2c690d04b2632d4512451f449%2F"
+  ],
+  "torrents": []
+}

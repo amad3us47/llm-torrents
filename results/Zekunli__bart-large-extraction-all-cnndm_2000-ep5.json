@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zekunli/bart-large-extraction-all-cnndm_2000-ep5",
+  "fetched_at": "2026-12-19T09:08:38.907886+00:00",
+  "owner": "Zekunli",
+  "model": "bart-large-extraction-all-cnndm_2000-ep5",
+  "swarms": [
+    {
+      "id": "bc8f776c-0107-4d22-9339-f4ac4dc8f929",
+      "revision": "7c16e4dbd523163780a94b295ba18195bc4460fe",
+      "magnet": "magnet:?xt=urn:btih:d11c75f8c77f3f6b61a43b1c5b27552a6ccc8b56&xt=urn:btmh:1220c37970ac99937e5386f690b7b0a07009e2d18425d3ec8006b0e9a492a4e01236&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fbart-large-extraction-all-cnndm_2000-ep5%2F7c16e4dbd523163780a94b295ba18195bc4460fe%2F",
+      "infohash": "d11c75f8c77f3f6b61a43b1c5b27552a6ccc8b56",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T03:21:24.196Z",
+      "infohashV2": "c37970ac99937e5386f690b7b0a07009e2d18425d3ec8006b0e9a492a4e01236",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7c16e4dbd523163780a94b295ba18195bc4460fe",
+      "infohash": "d11c75f8c77f3f6b61a43b1c5b27552a6ccc8b56",
+      "infohash_v2": "c37970ac99937e5386f690b7b0a07009e2d18425d3ec8006b0e9a492a4e01236",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T03:21:24.196Z",
+      "magnet": "magnet:?xt=urn:btih:d11c75f8c77f3f6b61a43b1c5b27552a6ccc8b56&xt=urn:btmh:1220c37970ac99937e5386f690b7b0a07009e2d18425d3ec8006b0e9a492a4e01236&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fbart-large-extraction-all-cnndm_2000-ep5%2F7c16e4dbd523163780a94b295ba18195bc4460fe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d11c75f8c77f3f6b61a43b1c5b27552a6ccc8b56&xt=urn:btmh:1220c37970ac99937e5386f690b7b0a07009e2d18425d3ec8006b0e9a492a4e01236&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fbart-large-extraction-all-cnndm_2000-ep5%2F7c16e4dbd523163780a94b295ba18195bc4460fe%2F"
+  ],
+  "torrents": []
+}

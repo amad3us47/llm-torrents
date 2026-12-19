@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuCollection/Muse-Glimmer-1.5-30B-assistant-BF16",
+  "fetched_at": "2026-12-19T08:25:03.369452+00:00",
+  "owner": "YuCollection",
+  "model": "Muse-Glimmer-1.5-30B-assistant-BF16",
+  "swarms": [
+    {
+      "id": "10756329-b04f-42cf-9384-3ea503f25b7b",
+      "revision": "ff89d56138c2851bafb6cd21fe05724856826fcb",
+      "magnet": "magnet:?xt=urn:btih:d65c551e51698c8df918a8973ee314e4710f80b0&xt=urn:btmh:12203b2cf03761fa822f5d672efb1df169c15f46c2a67a92c68b8c5cda668200e26a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2FMuse-Glimmer-1.5-30B-assistant-BF16%2Fff89d56138c2851bafb6cd21fe05724856826fcb%2F",
+      "infohash": "d65c551e51698c8df918a8973ee314e4710f80b0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T04:59:32.380Z",
+      "infohashV2": "3b2cf03761fa822f5d672efb1df169c15f46c2a67a92c68b8c5cda668200e26a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ff89d56138c2851bafb6cd21fe05724856826fcb",
+      "infohash": "d65c551e51698c8df918a8973ee314e4710f80b0",
+      "infohash_v2": "3b2cf03761fa822f5d672efb1df169c15f46c2a67a92c68b8c5cda668200e26a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T04:59:32.380Z",
+      "magnet": "magnet:?xt=urn:btih:d65c551e51698c8df918a8973ee314e4710f80b0&xt=urn:btmh:12203b2cf03761fa822f5d672efb1df169c15f46c2a67a92c68b8c5cda668200e26a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2FMuse-Glimmer-1.5-30B-assistant-BF16%2Fff89d56138c2851bafb6cd21fe05724856826fcb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d65c551e51698c8df918a8973ee314e4710f80b0&xt=urn:btmh:12203b2cf03761fa822f5d672efb1df169c15f46c2a67a92c68b8c5cda668200e26a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2FMuse-Glimmer-1.5-30B-assistant-BF16%2Fff89d56138c2851bafb6cd21fe05724856826fcb%2F"
+  ],
+  "torrents": []
+}

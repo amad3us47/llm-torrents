@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/wav2vec2-emotion-recognition-ONNX",
+  "fetched_at": "2026-12-19T07:56:22.159961+00:00",
+  "owner": "Younicorn",
+  "model": "wav2vec2-emotion-recognition-ONNX",
+  "swarms": [
+    {
+      "id": "e70584ae-030b-41cd-91f8-281872e06b01",
+      "revision": "32cb8bc714635b84db50aaf0ad8a266754d7624b",
+      "magnet": "magnet:?xt=urn:btih:eae5a20011b1baa8edbd4b4d5c60fbb0070644e8&xt=urn:btmh:1220f77519b14533493528a1e7b9e31d8e1b0ff97ef477ea71383c65645a1114b575&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwav2vec2-emotion-recognition-ONNX%2F32cb8bc714635b84db50aaf0ad8a266754d7624b%2F",
+      "infohash": "eae5a20011b1baa8edbd4b4d5c60fbb0070644e8",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T02:41:49.210Z",
+      "infohashV2": "f77519b14533493528a1e7b9e31d8e1b0ff97ef477ea71383c65645a1114b575",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "32cb8bc714635b84db50aaf0ad8a266754d7624b",
+      "infohash": "eae5a20011b1baa8edbd4b4d5c60fbb0070644e8",
+      "infohash_v2": "f77519b14533493528a1e7b9e31d8e1b0ff97ef477ea71383c65645a1114b575",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T02:41:49.210Z",
+      "magnet": "magnet:?xt=urn:btih:eae5a20011b1baa8edbd4b4d5c60fbb0070644e8&xt=urn:btmh:1220f77519b14533493528a1e7b9e31d8e1b0ff97ef477ea71383c65645a1114b575&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwav2vec2-emotion-recognition-ONNX%2F32cb8bc714635b84db50aaf0ad8a266754d7624b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eae5a20011b1baa8edbd4b4d5c60fbb0070644e8&xt=urn:btmh:1220f77519b14533493528a1e7b9e31d8e1b0ff97ef477ea71383c65645a1114b575&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwav2vec2-emotion-recognition-ONNX%2F32cb8bc714635b84db50aaf0ad8a266754d7624b%2F"
+  ],
+  "torrents": []
+}

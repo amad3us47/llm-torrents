@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuriyvnv/whisper-large-v3-mixed-pt",
+  "fetched_at": "2026-12-19T08:37:32.864063+00:00",
+  "owner": "yuriyvnv",
+  "model": "whisper-large-v3-mixed-pt",
+  "swarms": [
+    {
+      "id": "93dd8fa1-63b5-419f-bd57-1060d873e11d",
+      "revision": "c226ad0cb966f645325a13bc026f8bfbf2e3d1fa",
+      "magnet": "magnet:?xt=urn:btih:2de9d58b82e4fb132b4ad212fe84b46a2307abbd&xt=urn:btmh:122091020dfa4a0129529427ed38ceebd985ebc83b0881a65c4e935a17a0647ee79a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-large-v3-mixed-pt%2Fc226ad0cb966f645325a13bc026f8bfbf2e3d1fa%2F",
+      "infohash": "2de9d58b82e4fb132b4ad212fe84b46a2307abbd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:24:52.989Z",
+      "infohashV2": "91020dfa4a0129529427ed38ceebd985ebc83b0881a65c4e935a17a0647ee79a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c226ad0cb966f645325a13bc026f8bfbf2e3d1fa",
+      "infohash": "2de9d58b82e4fb132b4ad212fe84b46a2307abbd",
+      "infohash_v2": "91020dfa4a0129529427ed38ceebd985ebc83b0881a65c4e935a17a0647ee79a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:24:52.989Z",
+      "magnet": "magnet:?xt=urn:btih:2de9d58b82e4fb132b4ad212fe84b46a2307abbd&xt=urn:btmh:122091020dfa4a0129529427ed38ceebd985ebc83b0881a65c4e935a17a0647ee79a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-large-v3-mixed-pt%2Fc226ad0cb966f645325a13bc026f8bfbf2e3d1fa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2de9d58b82e4fb132b4ad212fe84b46a2307abbd&xt=urn:btmh:122091020dfa4a0129529427ed38ceebd985ebc83b0881a65c4e935a17a0647ee79a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-large-v3-mixed-pt%2Fc226ad0cb966f645325a13bc026f8bfbf2e3d1fa%2F"
+  ],
+  "torrents": []
+}

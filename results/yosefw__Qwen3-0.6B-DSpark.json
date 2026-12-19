@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosefw/Qwen3-0.6B-DSpark",
+  "fetched_at": "2026-12-19T07:45:21.502955+00:00",
+  "owner": "yosefw",
+  "model": "Qwen3-0.6B-DSpark",
+  "swarms": [
+    {
+      "id": "7ad542db-29a2-4248-bd9f-97c7b87a1131",
+      "revision": "594a4bbccd55802656e73fcef33f3b13c7735abe",
+      "magnet": "magnet:?xt=urn:btih:42708ede76054c050c0654469b5d7276eb72e0eb&xt=urn:btmh:12205c1a86a0bb4a397cc4ec8193f01e2d609fdbe2153517830c2988f2277115698e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FQwen3-0.6B-DSpark%2F594a4bbccd55802656e73fcef33f3b13c7735abe%2F",
+      "infohash": "42708ede76054c050c0654469b5d7276eb72e0eb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:10:31.399Z",
+      "infohashV2": "5c1a86a0bb4a397cc4ec8193f01e2d609fdbe2153517830c2988f2277115698e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "594a4bbccd55802656e73fcef33f3b13c7735abe",
+      "infohash": "42708ede76054c050c0654469b5d7276eb72e0eb",
+      "infohash_v2": "5c1a86a0bb4a397cc4ec8193f01e2d609fdbe2153517830c2988f2277115698e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:10:31.399Z",
+      "magnet": "magnet:?xt=urn:btih:42708ede76054c050c0654469b5d7276eb72e0eb&xt=urn:btmh:12205c1a86a0bb4a397cc4ec8193f01e2d609fdbe2153517830c2988f2277115698e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FQwen3-0.6B-DSpark%2F594a4bbccd55802656e73fcef33f3b13c7735abe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:42708ede76054c050c0654469b5d7276eb72e0eb&xt=urn:btmh:12205c1a86a0bb4a397cc4ec8193f01e2d609fdbe2153517830c2988f2277115698e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FQwen3-0.6B-DSpark%2F594a4bbccd55802656e73fcef33f3b13c7735abe%2F"
+  ],
+  "torrents": []
+}

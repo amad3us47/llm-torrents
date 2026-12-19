@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yaxin/bert-base-multilingual-cased-42-QAData",
+  "fetched_at": "2026-12-19T06:56:42.964268+00:00",
+  "owner": "Yaxin",
+  "model": "bert-base-multilingual-cased-42-QAData",
+  "swarms": [
+    {
+      "id": "d2184d93-8e69-4ff8-8946-3d0a1624807a",
+      "revision": "75f33578964880a1c5de8bef5b7f52b1912e2a3a",
+      "magnet": "magnet:?xt=urn:btih:4c6b8587af49e3c2cab7aec2f381403b2fdb1d88&xt=urn:btmh:1220e2c8d83ee0fc2ad1c5a98dd7148a2547552d14c335e7b29cec95d2579f0c79e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaxin%2Fbert-base-multilingual-cased-42-QAData%2F75f33578964880a1c5de8bef5b7f52b1912e2a3a%2F",
+      "infohash": "4c6b8587af49e3c2cab7aec2f381403b2fdb1d88",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T07:15:09.701Z",
+      "infohashV2": "e2c8d83ee0fc2ad1c5a98dd7148a2547552d14c335e7b29cec95d2579f0c79e3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "75f33578964880a1c5de8bef5b7f52b1912e2a3a",
+      "infohash": "4c6b8587af49e3c2cab7aec2f381403b2fdb1d88",
+      "infohash_v2": "e2c8d83ee0fc2ad1c5a98dd7148a2547552d14c335e7b29cec95d2579f0c79e3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T07:15:09.701Z",
+      "magnet": "magnet:?xt=urn:btih:4c6b8587af49e3c2cab7aec2f381403b2fdb1d88&xt=urn:btmh:1220e2c8d83ee0fc2ad1c5a98dd7148a2547552d14c335e7b29cec95d2579f0c79e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaxin%2Fbert-base-multilingual-cased-42-QAData%2F75f33578964880a1c5de8bef5b7f52b1912e2a3a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4c6b8587af49e3c2cab7aec2f381403b2fdb1d88&xt=urn:btmh:1220e2c8d83ee0fc2ad1c5a98dd7148a2547552d14c335e7b29cec95d2579f0c79e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaxin%2Fbert-base-multilingual-cased-42-QAData%2F75f33578964880a1c5de8bef5b7f52b1912e2a3a%2F"
+  ],
+  "torrents": []
+}

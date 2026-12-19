@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y22ma/gemma-3-270m-router",
+  "fetched_at": "2026-12-19T06:21:35.704922+00:00",
+  "owner": "y22ma",
+  "model": "gemma-3-270m-router",
+  "swarms": [
+    {
+      "id": "7d9d3105-157f-4dc7-89c9-1cef39ddc1ee",
+      "revision": "029364edf3fd9b061b296b32f66ece0ae00e39da",
+      "magnet": "magnet:?xt=urn:btih:edf113e1b44c8e16f7084e9389fbbd2f7406afee&xt=urn:btmh:12209c8cf7b929e38d8712f8ad24f8d432d7477867e0eb14b424c705184e82b32efe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fgemma-3-270m-router%2F029364edf3fd9b061b296b32f66ece0ae00e39da%2F",
+      "infohash": "edf113e1b44c8e16f7084e9389fbbd2f7406afee",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:45:23.114Z",
+      "infohashV2": "9c8cf7b929e38d8712f8ad24f8d432d7477867e0eb14b424c705184e82b32efe",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "029364edf3fd9b061b296b32f66ece0ae00e39da",
+      "infohash": "edf113e1b44c8e16f7084e9389fbbd2f7406afee",
+      "infohash_v2": "9c8cf7b929e38d8712f8ad24f8d432d7477867e0eb14b424c705184e82b32efe",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:45:23.114Z",
+      "magnet": "magnet:?xt=urn:btih:edf113e1b44c8e16f7084e9389fbbd2f7406afee&xt=urn:btmh:12209c8cf7b929e38d8712f8ad24f8d432d7477867e0eb14b424c705184e82b32efe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fgemma-3-270m-router%2F029364edf3fd9b061b296b32f66ece0ae00e39da%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:edf113e1b44c8e16f7084e9389fbbd2f7406afee&xt=urn:btmh:12209c8cf7b929e38d8712f8ad24f8d432d7477867e0eb14b424c705184e82b32efe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Fgemma-3-270m-router%2F029364edf3fd9b061b296b32f66ece0ae00e39da%2F"
+  ],
+  "torrents": []
+}

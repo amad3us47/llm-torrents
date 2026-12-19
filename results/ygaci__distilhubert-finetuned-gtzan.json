@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ygaci/distilhubert-finetuned-gtzan",
+  "fetched_at": "2026-12-19T07:12:40.144317+00:00",
+  "owner": "ygaci",
+  "model": "distilhubert-finetuned-gtzan",
+  "swarms": [
+    {
+      "id": "ec106f2e-8266-4fe5-a94f-b03ab90dae5a",
+      "revision": "ef2bf12e27ff86f3a5b830edb0be8a3aa45c1c19",
+      "magnet": "magnet:?xt=urn:btih:4f0e4a67ea72747b923d72ae36edc98c7160f05b&xt=urn:btmh:122005944d5162c7d4bb495d5daa1a95c571990a904302435c5535414d33d8efd2fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fygaci%2Fdistilhubert-finetuned-gtzan%2Fef2bf12e27ff86f3a5b830edb0be8a3aa45c1c19%2F",
+      "infohash": "4f0e4a67ea72747b923d72ae36edc98c7160f05b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T04:36:39.631Z",
+      "infohashV2": "05944d5162c7d4bb495d5daa1a95c571990a904302435c5535414d33d8efd2fe",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ef2bf12e27ff86f3a5b830edb0be8a3aa45c1c19",
+      "infohash": "4f0e4a67ea72747b923d72ae36edc98c7160f05b",
+      "infohash_v2": "05944d5162c7d4bb495d5daa1a95c571990a904302435c5535414d33d8efd2fe",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T04:36:39.631Z",
+      "magnet": "magnet:?xt=urn:btih:4f0e4a67ea72747b923d72ae36edc98c7160f05b&xt=urn:btmh:122005944d5162c7d4bb495d5daa1a95c571990a904302435c5535414d33d8efd2fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fygaci%2Fdistilhubert-finetuned-gtzan%2Fef2bf12e27ff86f3a5b830edb0be8a3aa45c1c19%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4f0e4a67ea72747b923d72ae36edc98c7160f05b&xt=urn:btmh:122005944d5162c7d4bb495d5daa1a95c571990a904302435c5535414d33d8efd2fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fygaci%2Fdistilhubert-finetuned-gtzan%2Fef2bf12e27ff86f3a5b830edb0be8a3aa45c1c19%2F"
+  ],
+  "torrents": []
+}

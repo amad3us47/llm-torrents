@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YunzheLv/x-llama-vi-7b",
+  "fetched_at": "2026-12-19T08:36:03.429527+00:00",
+  "owner": "YunzheLv",
+  "model": "x-llama-vi-7b",
+  "swarms": [
+    {
+      "id": "fc1a95b1-8395-4279-b619-cead03de42b0",
+      "revision": "beb7731d0efb7e8e32279d39c25ded202f4c2e99",
+      "magnet": "magnet:?xt=urn:btih:862b6e1023848ae56f18e81b382497d4e9051678&xt=urn:btmh:12201cdf573a2db17378127f0193b2b6521733a1b68254e4d40ec2ff80d6af8352f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunzheLv%2Fx-llama-vi-7b%2Fbeb7731d0efb7e8e32279d39c25ded202f4c2e99%2F",
+      "infohash": "862b6e1023848ae56f18e81b382497d4e9051678",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T14:14:15.999Z",
+      "infohashV2": "1cdf573a2db17378127f0193b2b6521733a1b68254e4d40ec2ff80d6af8352f9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "beb7731d0efb7e8e32279d39c25ded202f4c2e99",
+      "infohash": "862b6e1023848ae56f18e81b382497d4e9051678",
+      "infohash_v2": "1cdf573a2db17378127f0193b2b6521733a1b68254e4d40ec2ff80d6af8352f9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T14:14:15.999Z",
+      "magnet": "magnet:?xt=urn:btih:862b6e1023848ae56f18e81b382497d4e9051678&xt=urn:btmh:12201cdf573a2db17378127f0193b2b6521733a1b68254e4d40ec2ff80d6af8352f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunzheLv%2Fx-llama-vi-7b%2Fbeb7731d0efb7e8e32279d39c25ded202f4c2e99%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:862b6e1023848ae56f18e81b382497d4e9051678&xt=urn:btmh:12201cdf573a2db17378127f0193b2b6521733a1b68254e4d40ec2ff80d6af8352f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunzheLv%2Fx-llama-vi-7b%2Fbeb7731d0efb7e8e32279d39c25ded202f4c2e99%2F"
+  ],
+  "torrents": []
+}

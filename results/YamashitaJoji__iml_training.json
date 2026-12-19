@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YamashitaJoji/iml_training",
+  "fetched_at": "2026-12-19T06:37:52.422748+00:00",
+  "owner": "YamashitaJoji",
+  "model": "iml_training",
+  "swarms": [
+    {
+      "id": "2984fc2b-f731-41c8-b2af-fa6e745bcf51",
+      "revision": "015749d0ed47e71a1430a288c68fb3ead4b773db",
+      "magnet": "magnet:?xt=urn:btih:0699868d14fb6fa07fe44632e0c90fe082e01a41&xt=urn:btmh:12205babef51e90d700f4b24c040579acd984504db2462b90346cdb696edabec3755&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamashitaJoji%2Fiml_training%2F015749d0ed47e71a1430a288c68fb3ead4b773db%2F",
+      "infohash": "0699868d14fb6fa07fe44632e0c90fe082e01a41",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T01:32:17.488Z",
+      "infohashV2": "5babef51e90d700f4b24c040579acd984504db2462b90346cdb696edabec3755",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "015749d0ed47e71a1430a288c68fb3ead4b773db",
+      "infohash": "0699868d14fb6fa07fe44632e0c90fe082e01a41",
+      "infohash_v2": "5babef51e90d700f4b24c040579acd984504db2462b90346cdb696edabec3755",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T01:32:17.488Z",
+      "magnet": "magnet:?xt=urn:btih:0699868d14fb6fa07fe44632e0c90fe082e01a41&xt=urn:btmh:12205babef51e90d700f4b24c040579acd984504db2462b90346cdb696edabec3755&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamashitaJoji%2Fiml_training%2F015749d0ed47e71a1430a288c68fb3ead4b773db%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0699868d14fb6fa07fe44632e0c90fe082e01a41&xt=urn:btmh:12205babef51e90d700f4b24c040579acd984504db2462b90346cdb696edabec3755&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamashitaJoji%2Fiml_training%2F015749d0ed47e71a1430a288c68fb3ead4b773db%2F"
+  ],
+  "torrents": []
+}

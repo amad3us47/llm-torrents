@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yongxin-Guo/trace-stage1",
+  "fetched_at": "2026-12-19T07:40:33.026149+00:00",
+  "owner": "Yongxin-Guo",
+  "model": "trace-stage1",
+  "swarms": [
+    {
+      "id": "c5e16284-712f-430f-9c38-0406a653829e",
+      "revision": "cd6944580152ecc33ec755b47eeee7f2d3d67931",
+      "magnet": "magnet:?xt=urn:btih:575808ac4ca65f85d67b9475c50c9ba2d05a29d5&xt=urn:btmh:12209d32b9bb22f8217026874ff61884d42d64b4e8662bb85f23617be72a601c5e3b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongxin-Guo%2Ftrace-stage1%2Fcd6944580152ecc33ec755b47eeee7f2d3d67931%2F",
+      "infohash": "575808ac4ca65f85d67b9475c50c9ba2d05a29d5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T03:24:41.873Z",
+      "infohashV2": "9d32b9bb22f8217026874ff61884d42d64b4e8662bb85f23617be72a601c5e3b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cd6944580152ecc33ec755b47eeee7f2d3d67931",
+      "infohash": "575808ac4ca65f85d67b9475c50c9ba2d05a29d5",
+      "infohash_v2": "9d32b9bb22f8217026874ff61884d42d64b4e8662bb85f23617be72a601c5e3b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T03:24:41.873Z",
+      "magnet": "magnet:?xt=urn:btih:575808ac4ca65f85d67b9475c50c9ba2d05a29d5&xt=urn:btmh:12209d32b9bb22f8217026874ff61884d42d64b4e8662bb85f23617be72a601c5e3b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongxin-Guo%2Ftrace-stage1%2Fcd6944580152ecc33ec755b47eeee7f2d3d67931%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:575808ac4ca65f85d67b9475c50c9ba2d05a29d5&xt=urn:btmh:12209d32b9bb22f8217026874ff61884d42d64b4e8662bb85f23617be72a601c5e3b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongxin-Guo%2Ftrace-stage1%2Fcd6944580152ecc33ec755b47eeee7f2d3d67931%2F"
+  ],
+  "torrents": []
+}

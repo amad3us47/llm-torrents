@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Mistral-Multimodal-Embed-1B-MLX-bf16",
+  "fetched_at": "2026-12-19T06:03:03.550634+00:00",
+  "owner": "Xylolabs",
+  "model": "Mistral-Multimodal-Embed-1B-MLX-bf16",
+  "swarms": [
+    {
+      "id": "c50fa603-7a0f-4523-b7af-0b9ae29343ca",
+      "revision": "d28b760688fe71528e81dfeaf721644b40eaa4e1",
+      "magnet": "magnet:?xt=urn:btih:32f23d2d39498567f65a8ed7b700220892d546b0&xt=urn:btmh:12200228330f316f5c01642b8387c213cd11d11e079b7d31aa025d40d23c33b8d7cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-Multimodal-Embed-1B-MLX-bf16%2Fd28b760688fe71528e81dfeaf721644b40eaa4e1%2F",
+      "infohash": "32f23d2d39498567f65a8ed7b700220892d546b0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:14:15.251Z",
+      "infohashV2": "0228330f316f5c01642b8387c213cd11d11e079b7d31aa025d40d23c33b8d7cc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d28b760688fe71528e81dfeaf721644b40eaa4e1",
+      "infohash": "32f23d2d39498567f65a8ed7b700220892d546b0",
+      "infohash_v2": "0228330f316f5c01642b8387c213cd11d11e079b7d31aa025d40d23c33b8d7cc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:14:15.251Z",
+      "magnet": "magnet:?xt=urn:btih:32f23d2d39498567f65a8ed7b700220892d546b0&xt=urn:btmh:12200228330f316f5c01642b8387c213cd11d11e079b7d31aa025d40d23c33b8d7cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-Multimodal-Embed-1B-MLX-bf16%2Fd28b760688fe71528e81dfeaf721644b40eaa4e1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:32f23d2d39498567f65a8ed7b700220892d546b0&xt=urn:btmh:12200228330f316f5c01642b8387c213cd11d11e079b7d31aa025d40d23c33b8d7cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-Multimodal-Embed-1B-MLX-bf16%2Fd28b760688fe71528e81dfeaf721644b40eaa4e1%2F"
+  ],
+  "torrents": []
+}

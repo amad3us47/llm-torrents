@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yahya-ai10/tiny-arabic-olmo2",
+  "fetched_at": "2026-12-19T06:25:06.014475+00:00",
+  "owner": "yahya-ai10",
+  "model": "tiny-arabic-olmo2",
+  "swarms": [
+    {
+      "id": "4a7eb47f-46bb-44fc-a5e2-7a40dbd1b493",
+      "revision": "a5bc99483126526ca2bddd4d74dc430429856ae5",
+      "magnet": "magnet:?xt=urn:btih:f5d22d3c46f33fed18fa35c3d4910f10fc4aad17&xt=urn:btmh:122094645281ce2c88d323c12914b6a58ad631d243cb5a44597c2760802537e48b46&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyahya-ai10%2Ftiny-arabic-olmo2%2Fa5bc99483126526ca2bddd4d74dc430429856ae5%2F",
+      "infohash": "f5d22d3c46f33fed18fa35c3d4910f10fc4aad17",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-02T22:54:34.891Z",
+      "infohashV2": "94645281ce2c88d323c12914b6a58ad631d243cb5a44597c2760802537e48b46",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a5bc99483126526ca2bddd4d74dc430429856ae5",
+      "infohash": "f5d22d3c46f33fed18fa35c3d4910f10fc4aad17",
+      "infohash_v2": "94645281ce2c88d323c12914b6a58ad631d243cb5a44597c2760802537e48b46",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-02T22:54:34.891Z",
+      "magnet": "magnet:?xt=urn:btih:f5d22d3c46f33fed18fa35c3d4910f10fc4aad17&xt=urn:btmh:122094645281ce2c88d323c12914b6a58ad631d243cb5a44597c2760802537e48b46&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyahya-ai10%2Ftiny-arabic-olmo2%2Fa5bc99483126526ca2bddd4d74dc430429856ae5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f5d22d3c46f33fed18fa35c3d4910f10fc4aad17&xt=urn:btmh:122094645281ce2c88d323c12914b6a58ad631d243cb5a44597c2760802537e48b46&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyahya-ai10%2Ftiny-arabic-olmo2%2Fa5bc99483126526ca2bddd4d74dc430429856ae5%2F"
+  ],
+  "torrents": []
+}

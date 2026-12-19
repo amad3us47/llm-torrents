@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YKXBCi/resnet-50-euroSat",
+  "fetched_at": "2026-12-19T07:28:39.135093+00:00",
+  "owner": "YKXBCi",
+  "model": "resnet-50-euroSat",
+  "swarms": [
+    {
+      "id": "c7389ec5-d015-44e1-b8f6-83d6e2808a4d",
+      "revision": "756440cada57e660290bd196d1ff0e72b477fa64",
+      "magnet": "magnet:?xt=urn:btih:28f30833b0165d0895609c55d761a98edd52cb29&xt=urn:btmh:12202444888b8a54b28be8cbad5c3f07df354cc7ee3c7c781a774acc566ee1f651e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYKXBCi%2Fresnet-50-euroSat%2F756440cada57e660290bd196d1ff0e72b477fa64%2F",
+      "infohash": "28f30833b0165d0895609c55d761a98edd52cb29",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T02:19:40.643Z",
+      "infohashV2": "2444888b8a54b28be8cbad5c3f07df354cc7ee3c7c781a774acc566ee1f651e5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "756440cada57e660290bd196d1ff0e72b477fa64",
+      "infohash": "28f30833b0165d0895609c55d761a98edd52cb29",
+      "infohash_v2": "2444888b8a54b28be8cbad5c3f07df354cc7ee3c7c781a774acc566ee1f651e5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T02:19:40.643Z",
+      "magnet": "magnet:?xt=urn:btih:28f30833b0165d0895609c55d761a98edd52cb29&xt=urn:btmh:12202444888b8a54b28be8cbad5c3f07df354cc7ee3c7c781a774acc566ee1f651e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYKXBCi%2Fresnet-50-euroSat%2F756440cada57e660290bd196d1ff0e72b477fa64%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:28f30833b0165d0895609c55d761a98edd52cb29&xt=urn:btmh:12202444888b8a54b28be8cbad5c3f07df354cc7ee3c7c781a774acc566ee1f651e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYKXBCi%2Fresnet-50-euroSat%2F756440cada57e660290bd196d1ff0e72b477fa64%2F"
+  ],
+  "torrents": []
+}

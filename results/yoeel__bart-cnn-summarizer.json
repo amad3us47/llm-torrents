@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoeel/bart-cnn-summarizer",
+  "fetched_at": "2026-12-19T07:34:56.026134+00:00",
+  "owner": "yoeel",
+  "model": "bart-cnn-summarizer",
+  "swarms": [
+    {
+      "id": "5331edb1-034c-4aff-a35f-c85829b19994",
+      "revision": "46ff319bbbf5137bee0fbed6ce231660a140d5a9",
+      "magnet": "magnet:?xt=urn:btih:9b671c62df330a708149eb5f37c6cdf22f1f76c2&xt=urn:btmh:12202ad9656e8b8eac639419e0fa6ea4655fa6e404b70c566163130f839c0766604e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoeel%2Fbart-cnn-summarizer%2F46ff319bbbf5137bee0fbed6ce231660a140d5a9%2F",
+      "infohash": "9b671c62df330a708149eb5f37c6cdf22f1f76c2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T20:45:37.989Z",
+      "infohashV2": "2ad9656e8b8eac639419e0fa6ea4655fa6e404b70c566163130f839c0766604e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "46ff319bbbf5137bee0fbed6ce231660a140d5a9",
+      "infohash": "9b671c62df330a708149eb5f37c6cdf22f1f76c2",
+      "infohash_v2": "2ad9656e8b8eac639419e0fa6ea4655fa6e404b70c566163130f839c0766604e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T20:45:37.989Z",
+      "magnet": "magnet:?xt=urn:btih:9b671c62df330a708149eb5f37c6cdf22f1f76c2&xt=urn:btmh:12202ad9656e8b8eac639419e0fa6ea4655fa6e404b70c566163130f839c0766604e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoeel%2Fbart-cnn-summarizer%2F46ff319bbbf5137bee0fbed6ce231660a140d5a9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9b671c62df330a708149eb5f37c6cdf22f1f76c2&xt=urn:btmh:12202ad9656e8b8eac639419e0fa6ea4655fa6e404b70c566163130f839c0766604e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoeel%2Fbart-cnn-summarizer%2F46ff319bbbf5137bee0fbed6ce231660a140d5a9%2F"
+  ],
+  "torrents": []
+}

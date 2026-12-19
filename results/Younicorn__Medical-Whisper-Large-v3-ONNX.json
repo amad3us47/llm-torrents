@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/Medical-Whisper-Large-v3-ONNX",
+  "fetched_at": "2026-12-19T07:53:57.541544+00:00",
+  "owner": "Younicorn",
+  "model": "Medical-Whisper-Large-v3-ONNX",
+  "swarms": [
+    {
+      "id": "9a22e381-e1eb-49b3-8458-a296e81f2f52",
+      "revision": "d1d6707bae5151ed367dbab72fbe4d870348bf8c",
+      "magnet": "magnet:?xt=urn:btih:9a653054449396329b26de1aa2b75487507a9cfb&xt=urn:btmh:122019d3ae902d12f954332cae442805bc717a7a3428a7908a65910037b333b636cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FMedical-Whisper-Large-v3-ONNX%2Fd1d6707bae5151ed367dbab72fbe4d870348bf8c%2F",
+      "infohash": "9a653054449396329b26de1aa2b75487507a9cfb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T07:22:59.626Z",
+      "infohashV2": "19d3ae902d12f954332cae442805bc717a7a3428a7908a65910037b333b636cc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d1d6707bae5151ed367dbab72fbe4d870348bf8c",
+      "infohash": "9a653054449396329b26de1aa2b75487507a9cfb",
+      "infohash_v2": "19d3ae902d12f954332cae442805bc717a7a3428a7908a65910037b333b636cc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T07:22:59.626Z",
+      "magnet": "magnet:?xt=urn:btih:9a653054449396329b26de1aa2b75487507a9cfb&xt=urn:btmh:122019d3ae902d12f954332cae442805bc717a7a3428a7908a65910037b333b636cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FMedical-Whisper-Large-v3-ONNX%2Fd1d6707bae5151ed367dbab72fbe4d870348bf8c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9a653054449396329b26de1aa2b75487507a9cfb&xt=urn:btmh:122019d3ae902d12f954332cae442805bc717a7a3428a7908a65910037b333b636cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FMedical-Whisper-Large-v3-ONNX%2Fd1d6707bae5151ed367dbab72fbe4d870348bf8c%2F"
+  ],
+  "torrents": []
+}

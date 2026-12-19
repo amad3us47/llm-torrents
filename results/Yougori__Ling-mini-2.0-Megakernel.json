@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yougori/Ling-mini-2.0-Megakernel",
+  "fetched_at": "2026-12-19T07:48:33.749731+00:00",
+  "owner": "Yougori",
+  "model": "Ling-mini-2.0-Megakernel",
+  "swarms": [
+    {
+      "id": "df032f1a-6810-4611-90bd-b62d6924bfcc",
+      "revision": "64b03daeb24b7ff02177010137f4c214bce4c29f",
+      "magnet": "magnet:?xt=urn:btih:57a2694f9963a8327c5dfdf8715fafb27fb348a4&xt=urn:btmh:122032976c99b94e691c6e3e99dc009eccf490cc355c0123465bae99cd43e44c9717&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYougori%2FLing-mini-2.0-Megakernel%2F64b03daeb24b7ff02177010137f4c214bce4c29f%2F",
+      "infohash": "57a2694f9963a8327c5dfdf8715fafb27fb348a4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T21:29:21.056Z",
+      "infohashV2": "32976c99b94e691c6e3e99dc009eccf490cc355c0123465bae99cd43e44c9717",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "64b03daeb24b7ff02177010137f4c214bce4c29f",
+      "infohash": "57a2694f9963a8327c5dfdf8715fafb27fb348a4",
+      "infohash_v2": "32976c99b94e691c6e3e99dc009eccf490cc355c0123465bae99cd43e44c9717",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T21:29:21.056Z",
+      "magnet": "magnet:?xt=urn:btih:57a2694f9963a8327c5dfdf8715fafb27fb348a4&xt=urn:btmh:122032976c99b94e691c6e3e99dc009eccf490cc355c0123465bae99cd43e44c9717&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYougori%2FLing-mini-2.0-Megakernel%2F64b03daeb24b7ff02177010137f4c214bce4c29f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:57a2694f9963a8327c5dfdf8715fafb27fb348a4&xt=urn:btmh:122032976c99b94e691c6e3e99dc009eccf490cc355c0123465bae99cd43e44c9717&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYougori%2FLing-mini-2.0-Megakernel%2F64b03daeb24b7ff02177010137f4c214bce4c29f%2F"
+  ],
+  "torrents": []
+}

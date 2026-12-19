@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuanding/bert-finetuned-ner",
+  "fetched_at": "2026-12-19T08:22:13.913434+00:00",
+  "owner": "yuanding",
+  "model": "bert-finetuned-ner",
+  "swarms": [
+    {
+      "id": "75bcead0-bc55-40e3-a026-9d1f7a74daff",
+      "revision": "a8fc9fc191cd40a2e887393b7c04c839578e1d5d",
+      "magnet": "magnet:?xt=urn:btih:8df7a5577a610b50643c5112a6fedcb6f08a6e3b&xt=urn:btmh:12208c1b0127300995533c485e193c4de4b637d4fda717e7ce1ae5686b5219c42940&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanding%2Fbert-finetuned-ner%2Fa8fc9fc191cd40a2e887393b7c04c839578e1d5d%2F",
+      "infohash": "8df7a5577a610b50643c5112a6fedcb6f08a6e3b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T00:00:22.740Z",
+      "infohashV2": "8c1b0127300995533c485e193c4de4b637d4fda717e7ce1ae5686b5219c42940",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a8fc9fc191cd40a2e887393b7c04c839578e1d5d",
+      "infohash": "8df7a5577a610b50643c5112a6fedcb6f08a6e3b",
+      "infohash_v2": "8c1b0127300995533c485e193c4de4b637d4fda717e7ce1ae5686b5219c42940",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T00:00:22.740Z",
+      "magnet": "magnet:?xt=urn:btih:8df7a5577a610b50643c5112a6fedcb6f08a6e3b&xt=urn:btmh:12208c1b0127300995533c485e193c4de4b637d4fda717e7ce1ae5686b5219c42940&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanding%2Fbert-finetuned-ner%2Fa8fc9fc191cd40a2e887393b7c04c839578e1d5d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8df7a5577a610b50643c5112a6fedcb6f08a6e3b&xt=urn:btmh:12208c1b0127300995533c485e193c4de4b637d4fda717e7ce1ae5686b5219c42940&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanding%2Fbert-finetuned-ner%2Fa8fc9fc191cd40a2e887393b7c04c839578e1d5d%2F"
+  ],
+  "torrents": []
+}

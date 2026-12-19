@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yanael/bert-finetuned-mrpc",
+  "fetched_at": "2026-12-19T06:38:55.490942+00:00",
+  "owner": "Yanael",
+  "model": "bert-finetuned-mrpc",
+  "swarms": [
+    {
+      "id": "419be37f-07fd-4803-a3a8-eaa1ad97261d",
+      "revision": "4218fbeddaa87af9656a41d10229c59537f89027",
+      "magnet": "magnet:?xt=urn:btih:d04c3243a18acf8d06dc142959c82c966380c6e4&xt=urn:btmh:122001e449cde64fc575d1f4ba66dc530ae6ef80274da765a9a9b04ed1b915fbc187&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanael%2Fbert-finetuned-mrpc%2F4218fbeddaa87af9656a41d10229c59537f89027%2F",
+      "infohash": "d04c3243a18acf8d06dc142959c82c966380c6e4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T22:06:34.034Z",
+      "infohashV2": "01e449cde64fc575d1f4ba66dc530ae6ef80274da765a9a9b04ed1b915fbc187",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4218fbeddaa87af9656a41d10229c59537f89027",
+      "infohash": "d04c3243a18acf8d06dc142959c82c966380c6e4",
+      "infohash_v2": "01e449cde64fc575d1f4ba66dc530ae6ef80274da765a9a9b04ed1b915fbc187",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T22:06:34.034Z",
+      "magnet": "magnet:?xt=urn:btih:d04c3243a18acf8d06dc142959c82c966380c6e4&xt=urn:btmh:122001e449cde64fc575d1f4ba66dc530ae6ef80274da765a9a9b04ed1b915fbc187&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanael%2Fbert-finetuned-mrpc%2F4218fbeddaa87af9656a41d10229c59537f89027%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d04c3243a18acf8d06dc142959c82c966380c6e4&xt=urn:btmh:122001e449cde64fc575d1f4ba66dc530ae6ef80274da765a9a9b04ed1b915fbc187&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanael%2Fbert-finetuned-mrpc%2F4218fbeddaa87af9656a41d10229c59537f89027%2F"
+  ],
+  "torrents": []
+}

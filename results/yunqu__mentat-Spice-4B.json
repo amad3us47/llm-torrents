@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yunqu/mentat-Spice-4B",
+  "fetched_at": "2026-12-19T08:34:34.319253+00:00",
+  "owner": "yunqu",
+  "model": "mentat-Spice-4B",
+  "swarms": [
+    {
+      "id": "fbf38043-194a-454a-a9dc-fd706b3d47b4",
+      "revision": "31a8f22fd47e895340be70eaf20da49d75e74795",
+      "magnet": "magnet:?xt=urn:btih:4538dcb60477c1fab1794c35ee8a5802c8cf7755&xt=urn:btmh:122059889f2a360f6fc8bf734064c5e82173e5173d09c843b66df13e557f3c9fcc8c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunqu%2Fmentat-Spice-4B%2F31a8f22fd47e895340be70eaf20da49d75e74795%2F",
+      "infohash": "4538dcb60477c1fab1794c35ee8a5802c8cf7755",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T14:56:02.730Z",
+      "infohashV2": "59889f2a360f6fc8bf734064c5e82173e5173d09c843b66df13e557f3c9fcc8c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "31a8f22fd47e895340be70eaf20da49d75e74795",
+      "infohash": "4538dcb60477c1fab1794c35ee8a5802c8cf7755",
+      "infohash_v2": "59889f2a360f6fc8bf734064c5e82173e5173d09c843b66df13e557f3c9fcc8c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T14:56:02.730Z",
+      "magnet": "magnet:?xt=urn:btih:4538dcb60477c1fab1794c35ee8a5802c8cf7755&xt=urn:btmh:122059889f2a360f6fc8bf734064c5e82173e5173d09c843b66df13e557f3c9fcc8c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunqu%2Fmentat-Spice-4B%2F31a8f22fd47e895340be70eaf20da49d75e74795%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4538dcb60477c1fab1794c35ee8a5802c8cf7755&xt=urn:btmh:122059889f2a360f6fc8bf734064c5e82173e5173d09c843b66df13e557f3c9fcc8c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunqu%2Fmentat-Spice-4B%2F31a8f22fd47e895340be70eaf20da49d75e74795%2F"
+  ],
+  "torrents": []
+}

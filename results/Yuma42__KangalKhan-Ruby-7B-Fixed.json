@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuma42/KangalKhan-Ruby-7B-Fixed",
+  "fetched_at": "2026-12-19T08:33:11.093046+00:00",
+  "owner": "Yuma42",
+  "model": "KangalKhan-Ruby-7B-Fixed",
+  "swarms": [
+    {
+      "id": "692b2630-e6fc-4751-ad47-10157d1d064b",
+      "revision": "cb6a9a052ab0c9973dd150ff83fafe0a34ed3ada",
+      "magnet": "magnet:?xt=urn:btih:ac1e70f91113ac3379ea5d648d4bf326936acef1&xt=urn:btmh:122039da6efccd6a946952d3a6f0cd8b68c0073dde69025fb42611c789473d450584&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuma42%2FKangalKhan-Ruby-7B-Fixed%2Fcb6a9a052ab0c9973dd150ff83fafe0a34ed3ada%2F",
+      "infohash": "ac1e70f91113ac3379ea5d648d4bf326936acef1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T15:03:05.772Z",
+      "infohashV2": "39da6efccd6a946952d3a6f0cd8b68c0073dde69025fb42611c789473d450584",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cb6a9a052ab0c9973dd150ff83fafe0a34ed3ada",
+      "infohash": "ac1e70f91113ac3379ea5d648d4bf326936acef1",
+      "infohash_v2": "39da6efccd6a946952d3a6f0cd8b68c0073dde69025fb42611c789473d450584",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T15:03:05.772Z",
+      "magnet": "magnet:?xt=urn:btih:ac1e70f91113ac3379ea5d648d4bf326936acef1&xt=urn:btmh:122039da6efccd6a946952d3a6f0cd8b68c0073dde69025fb42611c789473d450584&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuma42%2FKangalKhan-Ruby-7B-Fixed%2Fcb6a9a052ab0c9973dd150ff83fafe0a34ed3ada%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ac1e70f91113ac3379ea5d648d4bf326936acef1&xt=urn:btmh:122039da6efccd6a946952d3a6f0cd8b68c0073dde69025fb42611c789473d450584&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuma42%2FKangalKhan-Ruby-7B-Fixed%2Fcb6a9a052ab0c9973dd150ff83fafe0a34ed3ada%2F"
+  ],
+  "torrents": []
+}

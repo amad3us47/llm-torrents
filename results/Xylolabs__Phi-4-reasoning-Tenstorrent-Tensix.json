@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Phi-4-reasoning-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:06:00.087184+00:00",
+  "owner": "Xylolabs",
+  "model": "Phi-4-reasoning-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "b5985d43-cc51-48a8-ad1b-34f15191b72a",
+      "revision": "cbf3c19415f84aaac9073298f7224d33a2be2d6c",
+      "magnet": "magnet:?xt=urn:btih:b302a9e841d9a8c6919b829298afc5a3ea416c31&xt=urn:btmh:12205e162490ebb6f5e75fbc92042cc634e4e4822dc1de3f12a0fbf1e3d1cd8d2016&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-Tenstorrent-Tensix%2Fcbf3c19415f84aaac9073298f7224d33a2be2d6c%2F",
+      "infohash": "b302a9e841d9a8c6919b829298afc5a3ea416c31",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T04:21:41.655Z",
+      "infohashV2": "5e162490ebb6f5e75fbc92042cc634e4e4822dc1de3f12a0fbf1e3d1cd8d2016",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cbf3c19415f84aaac9073298f7224d33a2be2d6c",
+      "infohash": "b302a9e841d9a8c6919b829298afc5a3ea416c31",
+      "infohash_v2": "5e162490ebb6f5e75fbc92042cc634e4e4822dc1de3f12a0fbf1e3d1cd8d2016",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T04:21:41.655Z",
+      "magnet": "magnet:?xt=urn:btih:b302a9e841d9a8c6919b829298afc5a3ea416c31&xt=urn:btmh:12205e162490ebb6f5e75fbc92042cc634e4e4822dc1de3f12a0fbf1e3d1cd8d2016&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-Tenstorrent-Tensix%2Fcbf3c19415f84aaac9073298f7224d33a2be2d6c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b302a9e841d9a8c6919b829298afc5a3ea416c31&xt=urn:btmh:12205e162490ebb6f5e75fbc92042cc634e4e4822dc1de3f12a0fbf1e3d1cd8d2016&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-Tenstorrent-Tensix%2Fcbf3c19415f84aaac9073298f7224d33a2be2d6c%2F"
+  ],
+  "torrents": []
+}

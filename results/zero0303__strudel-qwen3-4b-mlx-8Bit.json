@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zero0303/strudel-qwen3-4b-mlx-8Bit",
+  "fetched_at": "2026-12-19T09:20:34.683329+00:00",
+  "owner": "zero0303",
+  "model": "strudel-qwen3-4b-mlx-8Bit",
+  "swarms": [
+    {
+      "id": "7c46e21c-7671-45d3-92d6-3969b84503da",
+      "revision": "4b3ac89909374e3f10e8551d3c3f590d32cd9ed7",
+      "magnet": "magnet:?xt=urn:btih:5e7dd2ee1e8c4e8996b1d64320ca664e0f2a1c26&xt=urn:btmh:12204e320cd86a14d0ebeaa9cbaaa35bc7ccbd5c2615b3b60306e12686df970ce9f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzero0303%2Fstrudel-qwen3-4b-mlx-8Bit%2F4b3ac89909374e3f10e8551d3c3f590d32cd9ed7%2F",
+      "infohash": "5e7dd2ee1e8c4e8996b1d64320ca664e0f2a1c26",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T00:19:46.864Z",
+      "infohashV2": "4e320cd86a14d0ebeaa9cbaaa35bc7ccbd5c2615b3b60306e12686df970ce9f8",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4b3ac89909374e3f10e8551d3c3f590d32cd9ed7",
+      "infohash": "5e7dd2ee1e8c4e8996b1d64320ca664e0f2a1c26",
+      "infohash_v2": "4e320cd86a14d0ebeaa9cbaaa35bc7ccbd5c2615b3b60306e12686df970ce9f8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T00:19:46.864Z",
+      "magnet": "magnet:?xt=urn:btih:5e7dd2ee1e8c4e8996b1d64320ca664e0f2a1c26&xt=urn:btmh:12204e320cd86a14d0ebeaa9cbaaa35bc7ccbd5c2615b3b60306e12686df970ce9f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzero0303%2Fstrudel-qwen3-4b-mlx-8Bit%2F4b3ac89909374e3f10e8551d3c3f590d32cd9ed7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5e7dd2ee1e8c4e8996b1d64320ca664e0f2a1c26&xt=urn:btmh:12204e320cd86a14d0ebeaa9cbaaa35bc7ccbd5c2615b3b60306e12686df970ce9f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzero0303%2Fstrudel-qwen3-4b-mlx-8Bit%2F4b3ac89909374e3f10e8551d3c3f590d32cd9ed7%2F"
+  ],
+  "torrents": []
+}

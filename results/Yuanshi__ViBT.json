@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuanshi/ViBT",
+  "fetched_at": "2026-12-19T08:22:53.603985+00:00",
+  "owner": "Yuanshi",
+  "model": "ViBT",
+  "swarms": [
+    {
+      "id": "bc8fa76b-ce52-4e7e-b925-de3be14636e9",
+      "revision": "46170e1de740f8f068eaa2fd15d9e81747ff4623",
+      "magnet": "magnet:?xt=urn:btih:8ca56a2801fb3683848044f68fcfee18d76f5324&xt=urn:btmh:12208d3388344309664b4f5bb606cb2332807ca2ba8860f0c8673c0b19f34fb91a83&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanshi%2FViBT%2F46170e1de740f8f068eaa2fd15d9e81747ff4623%2F",
+      "infohash": "8ca56a2801fb3683848044f68fcfee18d76f5324",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T20:43:30.579Z",
+      "infohashV2": "8d3388344309664b4f5bb606cb2332807ca2ba8860f0c8673c0b19f34fb91a83",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "46170e1de740f8f068eaa2fd15d9e81747ff4623",
+      "infohash": "8ca56a2801fb3683848044f68fcfee18d76f5324",
+      "infohash_v2": "8d3388344309664b4f5bb606cb2332807ca2ba8860f0c8673c0b19f34fb91a83",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T20:43:30.579Z",
+      "magnet": "magnet:?xt=urn:btih:8ca56a2801fb3683848044f68fcfee18d76f5324&xt=urn:btmh:12208d3388344309664b4f5bb606cb2332807ca2ba8860f0c8673c0b19f34fb91a83&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanshi%2FViBT%2F46170e1de740f8f068eaa2fd15d9e81747ff4623%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8ca56a2801fb3683848044f68fcfee18d76f5324&xt=urn:btmh:12208d3388344309664b4f5bb606cb2332807ca2ba8860f0c8673c0b19f34fb91a83&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanshi%2FViBT%2F46170e1de740f8f068eaa2fd15d9e81747ff4623%2F"
+  ],
+  "torrents": []
+}

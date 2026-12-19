@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-VL-30B-A3B-Instruct-NVFP4",
+  "fetched_at": "2026-12-19T06:12:54.906448+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-VL-30B-A3B-Instruct-NVFP4",
+  "swarms": [
+    {
+      "id": "c735a81d-946c-4392-aac2-4f3a048b7220",
+      "revision": "d935a22b0305e5cd51c5adbb3ed0f7e1dd110943",
+      "magnet": "magnet:?xt=urn:btih:9f61ebd5ba868fb9dfd759fa80ac777af45d9be2&xt=urn:btmh:1220cf7b65a8906a3e1ab57395d70aead8067e2bf8f0a7faa8bfe381732ff7472b5f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-30B-A3B-Instruct-NVFP4%2Fd935a22b0305e5cd51c5adbb3ed0f7e1dd110943%2F",
+      "infohash": "9f61ebd5ba868fb9dfd759fa80ac777af45d9be2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T15:29:24.327Z",
+      "infohashV2": "cf7b65a8906a3e1ab57395d70aead8067e2bf8f0a7faa8bfe381732ff7472b5f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d935a22b0305e5cd51c5adbb3ed0f7e1dd110943",
+      "infohash": "9f61ebd5ba868fb9dfd759fa80ac777af45d9be2",
+      "infohash_v2": "cf7b65a8906a3e1ab57395d70aead8067e2bf8f0a7faa8bfe381732ff7472b5f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T15:29:24.327Z",
+      "magnet": "magnet:?xt=urn:btih:9f61ebd5ba868fb9dfd759fa80ac777af45d9be2&xt=urn:btmh:1220cf7b65a8906a3e1ab57395d70aead8067e2bf8f0a7faa8bfe381732ff7472b5f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-30B-A3B-Instruct-NVFP4%2Fd935a22b0305e5cd51c5adbb3ed0f7e1dd110943%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9f61ebd5ba868fb9dfd759fa80ac777af45d9be2&xt=urn:btmh:1220cf7b65a8906a3e1ab57395d70aead8067e2bf8f0a7faa8bfe381732ff7472b5f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-30B-A3B-Instruct-NVFP4%2Fd935a22b0305e5cd51c5adbb3ed0f7e1dd110943%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zatsepin/von-onnx-fp16",
+  "fetched_at": "2026-12-19T09:00:08.595002+00:00",
+  "owner": "Zatsepin",
+  "model": "von-onnx-fp16",
+  "swarms": [
+    {
+      "id": "abccb0a2-d4b3-48a1-b603-3a6877447672",
+      "revision": "21391e16f3cf9b4f78194f0507a7d180e789ae1b",
+      "magnet": "magnet:?xt=urn:btih:63803cbe312ab8dc9bf8d3e9688232ede441f5b5&xt=urn:btmh:12203b1819c91ec5abf29f8e39ee9c748e80217b536f24cee56f0fcf6557ce03363a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZatsepin%2Fvon-onnx-fp16%2F21391e16f3cf9b4f78194f0507a7d180e789ae1b%2F",
+      "infohash": "63803cbe312ab8dc9bf8d3e9688232ede441f5b5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T12:02:00.822Z",
+      "infohashV2": "3b1819c91ec5abf29f8e39ee9c748e80217b536f24cee56f0fcf6557ce03363a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "21391e16f3cf9b4f78194f0507a7d180e789ae1b",
+      "infohash": "63803cbe312ab8dc9bf8d3e9688232ede441f5b5",
+      "infohash_v2": "3b1819c91ec5abf29f8e39ee9c748e80217b536f24cee56f0fcf6557ce03363a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T12:02:00.822Z",
+      "magnet": "magnet:?xt=urn:btih:63803cbe312ab8dc9bf8d3e9688232ede441f5b5&xt=urn:btmh:12203b1819c91ec5abf29f8e39ee9c748e80217b536f24cee56f0fcf6557ce03363a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZatsepin%2Fvon-onnx-fp16%2F21391e16f3cf9b4f78194f0507a7d180e789ae1b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:63803cbe312ab8dc9bf8d3e9688232ede441f5b5&xt=urn:btmh:12203b1819c91ec5abf29f8e39ee9c748e80217b536f24cee56f0fcf6557ce03363a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZatsepin%2Fvon-onnx-fp16%2F21391e16f3cf9b4f78194f0507a7d180e789ae1b%2F"
+  ],
+  "torrents": []
+}

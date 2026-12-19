@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yutaozhu94/INTERS-Mistral-7b",
+  "fetched_at": "2026-12-19T08:40:11.941030+00:00",
+  "owner": "yutaozhu94",
+  "model": "INTERS-Mistral-7b",
+  "swarms": [
+    {
+      "id": "5272a0a4-4635-4524-896a-5b011ed22025",
+      "revision": "3bd9994b3aab89c4181d74ab590ef6829e2f6628",
+      "magnet": "magnet:?xt=urn:btih:a0d9615a87132a390b2ad7bd1740763ccce01946&xt=urn:btmh:122028c7d48dbae47d0e834eb0bfe955cf460f9f1760bc43fd845ac12107f1d1347f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyutaozhu94%2FINTERS-Mistral-7b%2F3bd9994b3aab89c4181d74ab590ef6829e2f6628%2F",
+      "infohash": "a0d9615a87132a390b2ad7bd1740763ccce01946",
+      "license": "cc-by-sa-4.0",
+      "reviewedAt": "2026-12-18T18:52:43.348Z",
+      "infohashV2": "28c7d48dbae47d0e834eb0bfe955cf460f9f1760bc43fd845ac12107f1d1347f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3bd9994b3aab89c4181d74ab590ef6829e2f6628",
+      "infohash": "a0d9615a87132a390b2ad7bd1740763ccce01946",
+      "infohash_v2": "28c7d48dbae47d0e834eb0bfe955cf460f9f1760bc43fd845ac12107f1d1347f",
+      "license": "cc-by-sa-4.0",
+      "reviewed_at": "2026-12-18T18:52:43.348Z",
+      "magnet": "magnet:?xt=urn:btih:a0d9615a87132a390b2ad7bd1740763ccce01946&xt=urn:btmh:122028c7d48dbae47d0e834eb0bfe955cf460f9f1760bc43fd845ac12107f1d1347f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyutaozhu94%2FINTERS-Mistral-7b%2F3bd9994b3aab89c4181d74ab590ef6829e2f6628%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a0d9615a87132a390b2ad7bd1740763ccce01946&xt=urn:btmh:122028c7d48dbae47d0e834eb0bfe955cf460f9f1760bc43fd845ac12107f1d1347f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyutaozhu94%2FINTERS-Mistral-7b%2F3bd9994b3aab89c4181d74ab590ef6829e2f6628%2F"
+  ],
+  "torrents": []
+}

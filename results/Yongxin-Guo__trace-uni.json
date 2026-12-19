@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yongxin-Guo/trace-uni",
+  "fetched_at": "2026-12-19T07:40:35.746645+00:00",
+  "owner": "Yongxin-Guo",
+  "model": "trace-uni",
+  "swarms": [
+    {
+      "id": "876bac54-9d22-4185-9d4a-01c71c1901d8",
+      "revision": "a6bd96d606d19160ff8be74bf1ba952789f0c751",
+      "magnet": "magnet:?xt=urn:btih:ed1efdc79a37f33ef37e561bfeeb5caea87e25d5&xt=urn:btmh:122058729182efa0e743da1a37b3231f2c2499bb6e2d610d83ed2f5f0709f6438c2c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongxin-Guo%2Ftrace-uni%2Fa6bd96d606d19160ff8be74bf1ba952789f0c751%2F",
+      "infohash": "ed1efdc79a37f33ef37e561bfeeb5caea87e25d5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T06:49:39.811Z",
+      "infohashV2": "58729182efa0e743da1a37b3231f2c2499bb6e2d610d83ed2f5f0709f6438c2c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a6bd96d606d19160ff8be74bf1ba952789f0c751",
+      "infohash": "ed1efdc79a37f33ef37e561bfeeb5caea87e25d5",
+      "infohash_v2": "58729182efa0e743da1a37b3231f2c2499bb6e2d610d83ed2f5f0709f6438c2c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T06:49:39.811Z",
+      "magnet": "magnet:?xt=urn:btih:ed1efdc79a37f33ef37e561bfeeb5caea87e25d5&xt=urn:btmh:122058729182efa0e743da1a37b3231f2c2499bb6e2d610d83ed2f5f0709f6438c2c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongxin-Guo%2Ftrace-uni%2Fa6bd96d606d19160ff8be74bf1ba952789f0c751%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ed1efdc79a37f33ef37e561bfeeb5caea87e25d5&xt=urn:btmh:122058729182efa0e743da1a37b3231f2c2499bb6e2d610d83ed2f5f0709f6438c2c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYongxin-Guo%2Ftrace-uni%2Fa6bd96d606d19160ff8be74bf1ba952789f0c751%2F"
+  ],
+  "torrents": []
+}

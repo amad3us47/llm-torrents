@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/za17/helsinki-biomedical-finetuned",
+  "fetched_at": "2026-12-19T08:49:04.607633+00:00",
+  "owner": "za17",
+  "model": "helsinki-biomedical-finetuned",
+  "swarms": [
+    {
+      "id": "2b6ffd13-7791-423c-8558-198c9a595670",
+      "revision": "49711c8ca32adbe7ab650a3d140245594e0a65d7",
+      "magnet": "magnet:?xt=urn:btih:ae57e6bd0bdf585577fd77b4e4918fcc2dca4059&xt=urn:btmh:12203a91303658fc25d4bc2f1a7736e0185cf1eff0dde9a9212b2b443d64d88bf2f1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fza17%2Fhelsinki-biomedical-finetuned%2F49711c8ca32adbe7ab650a3d140245594e0a65d7%2F",
+      "infohash": "ae57e6bd0bdf585577fd77b4e4918fcc2dca4059",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T14:30:32.882Z",
+      "infohashV2": "3a91303658fc25d4bc2f1a7736e0185cf1eff0dde9a9212b2b443d64d88bf2f1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "49711c8ca32adbe7ab650a3d140245594e0a65d7",
+      "infohash": "ae57e6bd0bdf585577fd77b4e4918fcc2dca4059",
+      "infohash_v2": "3a91303658fc25d4bc2f1a7736e0185cf1eff0dde9a9212b2b443d64d88bf2f1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T14:30:32.882Z",
+      "magnet": "magnet:?xt=urn:btih:ae57e6bd0bdf585577fd77b4e4918fcc2dca4059&xt=urn:btmh:12203a91303658fc25d4bc2f1a7736e0185cf1eff0dde9a9212b2b443d64d88bf2f1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fza17%2Fhelsinki-biomedical-finetuned%2F49711c8ca32adbe7ab650a3d140245594e0a65d7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ae57e6bd0bdf585577fd77b4e4918fcc2dca4059&xt=urn:btmh:12203a91303658fc25d4bc2f1a7736e0185cf1eff0dde9a9212b2b443d64d88bf2f1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fza17%2Fhelsinki-biomedical-finetuned%2F49711c8ca32adbe7ab650a3d140245594e0a65d7%2F"
+  ],
+  "torrents": []
+}

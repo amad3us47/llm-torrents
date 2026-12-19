@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yunyangx/efficient-track-anything",
+  "fetched_at": "2026-12-19T08:35:44.538929+00:00",
+  "owner": "yunyangx",
+  "model": "efficient-track-anything",
+  "swarms": [
+    {
+      "id": "d1697c10-2e66-47b6-82d2-74314a59bc4b",
+      "revision": "9bdd8ab585b19ef95f9c9ed847ac9478301890b4",
+      "magnet": "magnet:?xt=urn:btih:86786a9dbc157ff92a5a6248744ea13d6a3b9b70&xt=urn:btmh:12209e1579a8fe6f1f4b53f59803adb63d1ce6650820cdaef7043e7297d23dcaa105&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunyangx%2Fefficient-track-anything%2F9bdd8ab585b19ef95f9c9ed847ac9478301890b4%2F",
+      "infohash": "86786a9dbc157ff92a5a6248744ea13d6a3b9b70",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T06:14:31.438Z",
+      "infohashV2": "9e1579a8fe6f1f4b53f59803adb63d1ce6650820cdaef7043e7297d23dcaa105",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9bdd8ab585b19ef95f9c9ed847ac9478301890b4",
+      "infohash": "86786a9dbc157ff92a5a6248744ea13d6a3b9b70",
+      "infohash_v2": "9e1579a8fe6f1f4b53f59803adb63d1ce6650820cdaef7043e7297d23dcaa105",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T06:14:31.438Z",
+      "magnet": "magnet:?xt=urn:btih:86786a9dbc157ff92a5a6248744ea13d6a3b9b70&xt=urn:btmh:12209e1579a8fe6f1f4b53f59803adb63d1ce6650820cdaef7043e7297d23dcaa105&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunyangx%2Fefficient-track-anything%2F9bdd8ab585b19ef95f9c9ed847ac9478301890b4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:86786a9dbc157ff92a5a6248744ea13d6a3b9b70&xt=urn:btmh:12209e1579a8fe6f1f4b53f59803adb63d1ce6650820cdaef7043e7297d23dcaa105&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunyangx%2Fefficient-track-anything%2F9bdd8ab585b19ef95f9c9ed847ac9478301890b4%2F"
+  ],
+  "torrents": []
+}

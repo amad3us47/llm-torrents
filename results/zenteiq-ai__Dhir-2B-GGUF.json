@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenteiq-ai/Dhir-2B-GGUF",
+  "fetched_at": "2026-12-19T09:17:11.748436+00:00",
+  "owner": "zenteiq-ai",
+  "model": "Dhir-2B-GGUF",
+  "swarms": [
+    {
+      "id": "c41afb1d-2bc3-4b9e-bac7-71c631e3d546",
+      "revision": "28f94946ec47461d6c19fde9f168b15a38cfd407",
+      "magnet": "magnet:?xt=urn:btih:4847dc708bd0a15f42c80c4296914590ff99668c&xt=urn:btmh:122021f7cefb7e5aeff5e99ad9ebb500c3f8220bfe0cad6a637e18bb9bdeaabab6ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-2B-GGUF%2F28f94946ec47461d6c19fde9f168b15a38cfd407%2F",
+      "infohash": "4847dc708bd0a15f42c80c4296914590ff99668c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T06:27:35.281Z",
+      "infohashV2": "21f7cefb7e5aeff5e99ad9ebb500c3f8220bfe0cad6a637e18bb9bdeaabab6ef",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "28f94946ec47461d6c19fde9f168b15a38cfd407",
+      "infohash": "4847dc708bd0a15f42c80c4296914590ff99668c",
+      "infohash_v2": "21f7cefb7e5aeff5e99ad9ebb500c3f8220bfe0cad6a637e18bb9bdeaabab6ef",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T06:27:35.281Z",
+      "magnet": "magnet:?xt=urn:btih:4847dc708bd0a15f42c80c4296914590ff99668c&xt=urn:btmh:122021f7cefb7e5aeff5e99ad9ebb500c3f8220bfe0cad6a637e18bb9bdeaabab6ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-2B-GGUF%2F28f94946ec47461d6c19fde9f168b15a38cfd407%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4847dc708bd0a15f42c80c4296914590ff99668c&xt=urn:btmh:122021f7cefb7e5aeff5e99ad9ebb500c3f8220bfe0cad6a637e18bb9bdeaabab6ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-2B-GGUF%2F28f94946ec47461d6c19fde9f168b15a38cfd407%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeahbeen/bge-reranker-v2-m3-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T07:01:15.902881+00:00",
+  "owner": "yeahbeen",
+  "model": "bge-reranker-v2-m3-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "764ef4fe-a5a7-4c80-95fa-15638de600e7",
+      "revision": "d36b6d2331d450eb1b77a9c26c87987ed313543d",
+      "magnet": "magnet:?xt=urn:btih:402247dfb890cb58657bb575d536ec6641db24c2&xt=urn:btmh:1220f9cb8097f9fa68771b4cd8ffd8c1f02ef7288bf67fe5b6967d1c14f445be8654&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahbeen%2Fbge-reranker-v2-m3-Q4_K_M-GGUF%2Fd36b6d2331d450eb1b77a9c26c87987ed313543d%2F",
+      "infohash": "402247dfb890cb58657bb575d536ec6641db24c2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T08:48:51.508Z",
+      "infohashV2": "f9cb8097f9fa68771b4cd8ffd8c1f02ef7288bf67fe5b6967d1c14f445be8654",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d36b6d2331d450eb1b77a9c26c87987ed313543d",
+      "infohash": "402247dfb890cb58657bb575d536ec6641db24c2",
+      "infohash_v2": "f9cb8097f9fa68771b4cd8ffd8c1f02ef7288bf67fe5b6967d1c14f445be8654",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T08:48:51.508Z",
+      "magnet": "magnet:?xt=urn:btih:402247dfb890cb58657bb575d536ec6641db24c2&xt=urn:btmh:1220f9cb8097f9fa68771b4cd8ffd8c1f02ef7288bf67fe5b6967d1c14f445be8654&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahbeen%2Fbge-reranker-v2-m3-Q4_K_M-GGUF%2Fd36b6d2331d450eb1b77a9c26c87987ed313543d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:402247dfb890cb58657bb575d536ec6641db24c2&xt=urn:btmh:1220f9cb8097f9fa68771b4cd8ffd8c1f02ef7288bf67fe5b6967d1c14f445be8654&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahbeen%2Fbge-reranker-v2-m3-Q4_K_M-GGUF%2Fd36b6d2331d450eb1b77a9c26c87987ed313543d%2F"
+  ],
+  "torrents": []
+}

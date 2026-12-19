@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/d1-3B-ONNX",
+  "fetched_at": "2026-12-19T07:52:43.017490+00:00",
+  "owner": "Younicorn",
+  "model": "d1-3B-ONNX",
+  "swarms": [
+    {
+      "id": "93136fed-733c-4548-b95d-7e24ad176c61",
+      "revision": "9a98120f4ad5884eebf5c65c0ed01c5ade4abc2f",
+      "magnet": "",
+      "infohash": "4728692828d62738575819daa1a05e7204cde2c5",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-12T07:26:12.000Z",
+      "infohashV2": "6fe30233c147eac87fb0f0f3a6dbbb374df916b1be2283c611fed706057dde17",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9a98120f4ad5884eebf5c65c0ed01c5ade4abc2f",
+      "infohash": "4728692828d62738575819daa1a05e7204cde2c5",
+      "infohash_v2": "6fe30233c147eac87fb0f0f3a6dbbb374df916b1be2283c611fed706057dde17",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-12T07:26:12.000Z",
+      "magnet": "magnet:?xt=urn:btih:4728692828d62738575819daa1a05e7204cde2c5&dn=d1-3B-ONNX"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4728692828d62738575819daa1a05e7204cde2c5&dn=d1-3B-ONNX"
+  ],
+  "torrents": []
+}

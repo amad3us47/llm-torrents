@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zabir735/swin-tiny-patch4-window7-224-finetuned-batch8-nocrop",
+  "fetched_at": "2026-12-19T08:50:04.853191+00:00",
+  "owner": "zabir735",
+  "model": "swin-tiny-patch4-window7-224-finetuned-batch8-nocrop",
+  "swarms": [
+    {
+      "id": "1d3c4133-f920-4ca6-b2f7-c4c52fc35894",
+      "revision": "c657bea3bd3fec5f4110c350fc6fb63f8106d037",
+      "magnet": "magnet:?xt=urn:btih:650a1e7bccc0c8c2ee9cf35b832769f0224a7a84&xt=urn:btmh:12208d88406453c2188c50d924ed3ba287fb5749618d358027066cc8b9d7fd307766&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzabir735%2Fswin-tiny-patch4-window7-224-finetuned-batch8-nocrop%2Fc657bea3bd3fec5f4110c350fc6fb63f8106d037%2F",
+      "infohash": "650a1e7bccc0c8c2ee9cf35b832769f0224a7a84",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-03T00:21:31.067Z",
+      "infohashV2": "8d88406453c2188c50d924ed3ba287fb5749618d358027066cc8b9d7fd307766",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c657bea3bd3fec5f4110c350fc6fb63f8106d037",
+      "infohash": "650a1e7bccc0c8c2ee9cf35b832769f0224a7a84",
+      "infohash_v2": "8d88406453c2188c50d924ed3ba287fb5749618d358027066cc8b9d7fd307766",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-03T00:21:31.067Z",
+      "magnet": "magnet:?xt=urn:btih:650a1e7bccc0c8c2ee9cf35b832769f0224a7a84&xt=urn:btmh:12208d88406453c2188c50d924ed3ba287fb5749618d358027066cc8b9d7fd307766&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzabir735%2Fswin-tiny-patch4-window7-224-finetuned-batch8-nocrop%2Fc657bea3bd3fec5f4110c350fc6fb63f8106d037%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:650a1e7bccc0c8c2ee9cf35b832769f0224a7a84&xt=urn:btmh:12208d88406453c2188c50d924ed3ba287fb5749618d358027066cc8b9d7fd307766&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzabir735%2Fswin-tiny-patch4-window7-224-finetuned-batch8-nocrop%2Fc657bea3bd3fec5f4110c350fc6fb63f8106d037%2F"
+  ],
+  "torrents": []
+}

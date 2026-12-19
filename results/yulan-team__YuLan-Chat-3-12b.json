@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yulan-team/YuLan-Chat-3-12b",
+  "fetched_at": "2026-12-19T08:32:41.496394+00:00",
+  "owner": "yulan-team",
+  "model": "YuLan-Chat-3-12b",
+  "swarms": [
+    {
+      "id": "68d9e807-22a5-404b-8af1-f0afdad8efb0",
+      "revision": "db886f46b5883ac4d3b6bb4dd62257feb08f3232",
+      "magnet": "magnet:?xt=urn:btih:af45c69368df25dd2e0455bf5a478385b15459d3&xt=urn:btmh:1220c6a0afd66299d05b57db6f098f1f18fabf903570aab9e35e20c97079dfa38ed9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Chat-3-12b%2Fdb886f46b5883ac4d3b6bb4dd62257feb08f3232%2F",
+      "infohash": "af45c69368df25dd2e0455bf5a478385b15459d3",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T17:45:09.689Z",
+      "infohashV2": "c6a0afd66299d05b57db6f098f1f18fabf903570aab9e35e20c97079dfa38ed9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "db886f46b5883ac4d3b6bb4dd62257feb08f3232",
+      "infohash": "af45c69368df25dd2e0455bf5a478385b15459d3",
+      "infohash_v2": "c6a0afd66299d05b57db6f098f1f18fabf903570aab9e35e20c97079dfa38ed9",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T17:45:09.689Z",
+      "magnet": "magnet:?xt=urn:btih:af45c69368df25dd2e0455bf5a478385b15459d3&xt=urn:btmh:1220c6a0afd66299d05b57db6f098f1f18fabf903570aab9e35e20c97079dfa38ed9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Chat-3-12b%2Fdb886f46b5883ac4d3b6bb4dd62257feb08f3232%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:af45c69368df25dd2e0455bf5a478385b15459d3&xt=urn:btmh:1220c6a0afd66299d05b57db6f098f1f18fabf903570aab9e35e20c97079dfa38ed9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Chat-3-12b%2Fdb886f46b5883ac4d3b6bb4dd62257feb08f3232%2F"
+  ],
+  "torrents": []
+}

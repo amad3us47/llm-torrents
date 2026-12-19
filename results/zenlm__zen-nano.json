@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-nano",
+  "fetched_at": "2026-12-19T09:15:45.021803+00:00",
+  "owner": "zenlm",
+  "model": "zen-nano",
+  "swarms": [
+    {
+      "id": "72be4d39-1eb7-439c-8ea1-293fe75d3b51",
+      "revision": "8118c33062d60189dbbaf0911af8447097742005",
+      "magnet": "magnet:?xt=urn:btih:cb625d3d2a2e0af86d7eaf52c9f140885a1f0da4&xt=urn:btmh:1220f829a016abf0b17ae90fc47f8d0a376a64d334dc484be5516e46a34df6a468a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-nano%2F8118c33062d60189dbbaf0911af8447097742005%2F",
+      "infohash": "cb625d3d2a2e0af86d7eaf52c9f140885a1f0da4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T10:03:46.318Z",
+      "infohashV2": "f829a016abf0b17ae90fc47f8d0a376a64d334dc484be5516e46a34df6a468a6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8118c33062d60189dbbaf0911af8447097742005",
+      "infohash": "cb625d3d2a2e0af86d7eaf52c9f140885a1f0da4",
+      "infohash_v2": "f829a016abf0b17ae90fc47f8d0a376a64d334dc484be5516e46a34df6a468a6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T10:03:46.318Z",
+      "magnet": "magnet:?xt=urn:btih:cb625d3d2a2e0af86d7eaf52c9f140885a1f0da4&xt=urn:btmh:1220f829a016abf0b17ae90fc47f8d0a376a64d334dc484be5516e46a34df6a468a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-nano%2F8118c33062d60189dbbaf0911af8447097742005%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cb625d3d2a2e0af86d7eaf52c9f140885a1f0da4&xt=urn:btmh:1220f829a016abf0b17ae90fc47f8d0a376a64d334dc484be5516e46a34df6a468a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-nano%2F8118c33062d60189dbbaf0911af8447097742005%2F"
+  ],
+  "torrents": []
+}

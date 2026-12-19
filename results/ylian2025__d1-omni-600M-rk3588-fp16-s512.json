@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ylian2025/d1-omni-600M-rk3588-fp16-s512",
+  "fetched_at": "2026-12-19T07:29:42.011576+00:00",
+  "owner": "ylian2025",
+  "model": "d1-omni-600M-rk3588-fp16-s512",
+  "swarms": [
+    {
+      "id": "315a76b6-2892-439f-bf53-c5c67ceb037d",
+      "revision": "81c8ed4086ecb087b0a5816bb0a5e198b840e3ca",
+      "magnet": "",
+      "infohash": "8cf75c0c2d710214f4fff353ffbff3382cd533cf",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-08T14:00:07.275Z",
+      "infohashV2": "67a5370a45ed8145a4b1f67b5ee5fae2e0cde69e8d47b043d47ee744a5736b39",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "81c8ed4086ecb087b0a5816bb0a5e198b840e3ca",
+      "infohash": "8cf75c0c2d710214f4fff353ffbff3382cd533cf",
+      "infohash_v2": "67a5370a45ed8145a4b1f67b5ee5fae2e0cde69e8d47b043d47ee744a5736b39",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-08T14:00:07.275Z",
+      "magnet": "magnet:?xt=urn:btih:8cf75c0c2d710214f4fff353ffbff3382cd533cf&dn=d1-omni-600M-rk3588-fp16-s512"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8cf75c0c2d710214f4fff353ffbff3382cd533cf&dn=d1-omni-600M-rk3588-fp16-s512"
+  ],
+  "torrents": []
+}

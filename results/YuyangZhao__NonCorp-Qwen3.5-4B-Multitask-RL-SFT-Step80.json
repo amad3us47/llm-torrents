@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuyangZhao/NonCorp-Qwen3.5-4B-Multitask-RL-SFT-Step80",
+  "fetched_at": "2026-12-19T08:44:45.714273+00:00",
+  "owner": "YuyangZhao",
+  "model": "NonCorp-Qwen3.5-4B-Multitask-RL-SFT-Step80",
+  "swarms": [
+    {
+      "id": "a4b92643-f722-4766-8514-d2189c63faaf",
+      "revision": "f13ec36a48f235421104fea1a876a1ec6691c954",
+      "magnet": "magnet:?xt=urn:btih:2e79a0c4a8661a877f7b4580077c9913b4b76952&xt=urn:btmh:122091d5d4052b4432b4165c5f78cc31fb6de590669a8582edfe076ec9afc5b5b5ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyangZhao%2FNonCorp-Qwen3.5-4B-Multitask-RL-SFT-Step80%2Ff13ec36a48f235421104fea1a876a1ec6691c954%2F",
+      "infohash": "2e79a0c4a8661a877f7b4580077c9913b4b76952",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T20:49:49.893Z",
+      "infohashV2": "91d5d4052b4432b4165c5f78cc31fb6de590669a8582edfe076ec9afc5b5b5ae",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f13ec36a48f235421104fea1a876a1ec6691c954",
+      "infohash": "2e79a0c4a8661a877f7b4580077c9913b4b76952",
+      "infohash_v2": "91d5d4052b4432b4165c5f78cc31fb6de590669a8582edfe076ec9afc5b5b5ae",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T20:49:49.893Z",
+      "magnet": "magnet:?xt=urn:btih:2e79a0c4a8661a877f7b4580077c9913b4b76952&xt=urn:btmh:122091d5d4052b4432b4165c5f78cc31fb6de590669a8582edfe076ec9afc5b5b5ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyangZhao%2FNonCorp-Qwen3.5-4B-Multitask-RL-SFT-Step80%2Ff13ec36a48f235421104fea1a876a1ec6691c954%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2e79a0c4a8661a877f7b4580077c9913b4b76952&xt=urn:btmh:122091d5d4052b4432b4165c5f78cc31fb6de590669a8582edfe076ec9afc5b5b5ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyangZhao%2FNonCorp-Qwen3.5-4B-Multitask-RL-SFT-Step80%2Ff13ec36a48f235421104fea1a876a1ec6691c954%2F"
+  ],
+  "torrents": []
+}

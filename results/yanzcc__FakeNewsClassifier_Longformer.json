@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanzcc/FakeNewsClassifier_Longformer",
+  "fetched_at": "2026-12-19T06:48:19.793599+00:00",
+  "owner": "yanzcc",
+  "model": "FakeNewsClassifier_Longformer",
+  "swarms": [
+    {
+      "id": "87be4525-375b-45ea-9b7c-f3626db2bfcb",
+      "revision": "6bfcb6a920ff387895fc876d15dbc16630602a3a",
+      "magnet": "magnet:?xt=urn:btih:69e96b809ceb44fad8170056b5b591f264d43c1d&xt=urn:btmh:12208364eb8cc4ff57d70ebca97b829552632d6436d6babfee39608abaf433e048d5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanzcc%2FFakeNewsClassifier_Longformer%2F6bfcb6a920ff387895fc876d15dbc16630602a3a%2F",
+      "infohash": "69e96b809ceb44fad8170056b5b591f264d43c1d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T21:55:00.157Z",
+      "infohashV2": "8364eb8cc4ff57d70ebca97b829552632d6436d6babfee39608abaf433e048d5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6bfcb6a920ff387895fc876d15dbc16630602a3a",
+      "infohash": "69e96b809ceb44fad8170056b5b591f264d43c1d",
+      "infohash_v2": "8364eb8cc4ff57d70ebca97b829552632d6436d6babfee39608abaf433e048d5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T21:55:00.157Z",
+      "magnet": "magnet:?xt=urn:btih:69e96b809ceb44fad8170056b5b591f264d43c1d&xt=urn:btmh:12208364eb8cc4ff57d70ebca97b829552632d6436d6babfee39608abaf433e048d5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanzcc%2FFakeNewsClassifier_Longformer%2F6bfcb6a920ff387895fc876d15dbc16630602a3a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:69e96b809ceb44fad8170056b5b591f264d43c1d&xt=urn:btmh:12208364eb8cc4ff57d70ebca97b829552632d6436d6babfee39608abaf433e048d5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanzcc%2FFakeNewsClassifier_Longformer%2F6bfcb6a920ff387895fc876d15dbc16630602a3a%2F"
+  ],
+  "torrents": []
+}

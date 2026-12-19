@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zekunli/flan-t5-base-extraction-cnndm_40000-all-hint_precision-ep50-nonstop",
+  "fetched_at": "2026-12-19T09:08:40.741351+00:00",
+  "owner": "Zekunli",
+  "model": "flan-t5-base-extraction-cnndm_40000-all-hint_precision-ep50-nonstop",
+  "swarms": [
+    {
+      "id": "85b1b90e-5ca5-40bd-bcc1-e7f7996e5864",
+      "revision": "df9349fa89a10b485c60cbd5e72baddd9a605750",
+      "magnet": "magnet:?xt=urn:btih:aefaed2d4b2d43a035a2598b0d98927d3b1ab27c&xt=urn:btmh:122070507b18d4ac1b9a1631692cc2b5e6d172ef22d298380353830542fde2d6e056&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-base-extraction-cnndm_40000-all-hint_precision-ep50-nonstop%2Fdf9349fa89a10b485c60cbd5e72baddd9a605750%2F",
+      "infohash": "aefaed2d4b2d43a035a2598b0d98927d3b1ab27c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T03:20:55.328Z",
+      "infohashV2": "70507b18d4ac1b9a1631692cc2b5e6d172ef22d298380353830542fde2d6e056",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "df9349fa89a10b485c60cbd5e72baddd9a605750",
+      "infohash": "aefaed2d4b2d43a035a2598b0d98927d3b1ab27c",
+      "infohash_v2": "70507b18d4ac1b9a1631692cc2b5e6d172ef22d298380353830542fde2d6e056",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T03:20:55.328Z",
+      "magnet": "magnet:?xt=urn:btih:aefaed2d4b2d43a035a2598b0d98927d3b1ab27c&xt=urn:btmh:122070507b18d4ac1b9a1631692cc2b5e6d172ef22d298380353830542fde2d6e056&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-base-extraction-cnndm_40000-all-hint_precision-ep50-nonstop%2Fdf9349fa89a10b485c60cbd5e72baddd9a605750%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aefaed2d4b2d43a035a2598b0d98927d3b1ab27c&xt=urn:btmh:122070507b18d4ac1b9a1631692cc2b5e6d172ef22d298380353830542fde2d6e056&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-base-extraction-cnndm_40000-all-hint_precision-ep50-nonstop%2Fdf9349fa89a10b485c60cbd5e72baddd9a605750%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/resnet-152-QC",
+  "fetched_at": "2026-12-19T06:14:49.857366+00:00",
+  "owner": "Xylolabs",
+  "model": "resnet-152-QC",
+  "swarms": [
+    {
+      "id": "66271858-7739-474a-acdd-7122f2461dd7",
+      "revision": "4b5d6677f92043e392fea113e345a9c3b522b89e",
+      "magnet": "magnet:?xt=urn:btih:49dfc2e7e37444170e5e2140143412e78b1e5cd8&xt=urn:btmh:1220d7c1afbeeca30ac273857cddc9406028a774d22f90201a657f6bf65ebd8e5e57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fresnet-152-QC%2F4b5d6677f92043e392fea113e345a9c3b522b89e%2F",
+      "infohash": "49dfc2e7e37444170e5e2140143412e78b1e5cd8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T14:59:09.394Z",
+      "infohashV2": "d7c1afbeeca30ac273857cddc9406028a774d22f90201a657f6bf65ebd8e5e57",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4b5d6677f92043e392fea113e345a9c3b522b89e",
+      "infohash": "49dfc2e7e37444170e5e2140143412e78b1e5cd8",
+      "infohash_v2": "d7c1afbeeca30ac273857cddc9406028a774d22f90201a657f6bf65ebd8e5e57",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T14:59:09.394Z",
+      "magnet": "magnet:?xt=urn:btih:49dfc2e7e37444170e5e2140143412e78b1e5cd8&xt=urn:btmh:1220d7c1afbeeca30ac273857cddc9406028a774d22f90201a657f6bf65ebd8e5e57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fresnet-152-QC%2F4b5d6677f92043e392fea113e345a9c3b522b89e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:49dfc2e7e37444170e5e2140143412e78b1e5cd8&xt=urn:btmh:1220d7c1afbeeca30ac273857cddc9406028a774d22f90201a657f6bf65ebd8e5e57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fresnet-152-QC%2F4b5d6677f92043e392fea113e345a9c3b522b89e%2F"
+  ],
+  "torrents": []
+}

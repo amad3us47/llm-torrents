@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ypwhere/attnres4babylm2026-10m-l16-baseline-s1337",
+  "fetched_at": "2026-12-19T08:07:34.411246+00:00",
+  "owner": "ypwhere",
+  "model": "attnres4babylm2026-10m-l16-baseline-s1337",
+  "swarms": [
+    {
+      "id": "f25f6cea-233d-436e-991d-81266a200510",
+      "revision": "5712067cd3d3e6002744b49c435fae1d28618972",
+      "magnet": "magnet:?xt=urn:btih:7516a06d689ec0a435e2f757398ccc4e37cd1e05&xt=urn:btmh:12205ff96038285d570093887a8667c56e3bc26853b17c068baeb34e467aeb378560&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fypwhere%2Fattnres4babylm2026-10m-l16-baseline-s1337%2F5712067cd3d3e6002744b49c435fae1d28618972%2F",
+      "infohash": "7516a06d689ec0a435e2f757398ccc4e37cd1e05",
+      "license": "mit",
+      "reviewedAt": "2026-11-27T20:49:44.712Z",
+      "infohashV2": "5ff96038285d570093887a8667c56e3bc26853b17c068baeb34e467aeb378560",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5712067cd3d3e6002744b49c435fae1d28618972",
+      "infohash": "7516a06d689ec0a435e2f757398ccc4e37cd1e05",
+      "infohash_v2": "5ff96038285d570093887a8667c56e3bc26853b17c068baeb34e467aeb378560",
+      "license": "mit",
+      "reviewed_at": "2026-11-27T20:49:44.712Z",
+      "magnet": "magnet:?xt=urn:btih:7516a06d689ec0a435e2f757398ccc4e37cd1e05&xt=urn:btmh:12205ff96038285d570093887a8667c56e3bc26853b17c068baeb34e467aeb378560&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fypwhere%2Fattnres4babylm2026-10m-l16-baseline-s1337%2F5712067cd3d3e6002744b49c435fae1d28618972%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7516a06d689ec0a435e2f757398ccc4e37cd1e05&xt=urn:btmh:12205ff96038285d570093887a8667c56e3bc26853b17c068baeb34e467aeb378560&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fypwhere%2Fattnres4babylm2026-10m-l16-baseline-s1337%2F5712067cd3d3e6002744b49c435fae1d28618972%2F"
+  ],
+  "torrents": []
+}

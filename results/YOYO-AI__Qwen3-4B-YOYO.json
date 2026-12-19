@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/Qwen3-4B-YOYO",
+  "fetched_at": "2026-12-19T08:06:07.036072+00:00",
+  "owner": "YOYO-AI",
+  "model": "Qwen3-4B-YOYO",
+  "swarms": [
+    {
+      "id": "4d6bb33b-95ba-4fb8-af27-fb1f67dd1184",
+      "revision": "bcb84e088e25a827b86faec57366e24e855390aa",
+      "magnet": "magnet:?xt=urn:btih:26018923007b8e56193d1b33a05422514a0de554&xt=urn:btmh:1220e2b9e1c1dd812f266d4c6971f9fbd1f6f5b4b5ad84c4b13a49591711e55a8e2f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-4B-YOYO%2Fbcb84e088e25a827b86faec57366e24e855390aa%2F",
+      "infohash": "26018923007b8e56193d1b33a05422514a0de554",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T06:21:12.952Z",
+      "infohashV2": "e2b9e1c1dd812f266d4c6971f9fbd1f6f5b4b5ad84c4b13a49591711e55a8e2f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bcb84e088e25a827b86faec57366e24e855390aa",
+      "infohash": "26018923007b8e56193d1b33a05422514a0de554",
+      "infohash_v2": "e2b9e1c1dd812f266d4c6971f9fbd1f6f5b4b5ad84c4b13a49591711e55a8e2f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T06:21:12.952Z",
+      "magnet": "magnet:?xt=urn:btih:26018923007b8e56193d1b33a05422514a0de554&xt=urn:btmh:1220e2b9e1c1dd812f266d4c6971f9fbd1f6f5b4b5ad84c4b13a49591711e55a8e2f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-4B-YOYO%2Fbcb84e088e25a827b86faec57366e24e855390aa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:26018923007b8e56193d1b33a05422514a0de554&xt=urn:btmh:1220e2b9e1c1dd812f266d4c6971f9fbd1f6f5b4b5ad84c4b13a49591711e55a8e2f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-4B-YOYO%2Fbcb84e088e25a827b86faec57366e24e855390aa%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Surogate3.7-35B-A3B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:17:45.461693+00:00",
+  "owner": "Xylolabs",
+  "model": "Surogate3.7-35B-A3B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "2c746f04-5861-46fb-bf80-fb8df06a8fd5",
+      "revision": "ce69e99f79f896bbaf37e3fae75c6cc8e69f04f3",
+      "magnet": "magnet:?xt=urn:btih:7010071ccb803b0e59d6d5fef9744c63637846ab&xt=urn:btmh:1220592ffae1e31871d3144cf4bad623585123428ddb784e8adcb2d6eeec46146996&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSurogate3.7-35B-A3B-Tenstorrent-Tensix%2Fce69e99f79f896bbaf37e3fae75c6cc8e69f04f3%2F",
+      "infohash": "7010071ccb803b0e59d6d5fef9744c63637846ab",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:16:32.668Z",
+      "infohashV2": "592ffae1e31871d3144cf4bad623585123428ddb784e8adcb2d6eeec46146996",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ce69e99f79f896bbaf37e3fae75c6cc8e69f04f3",
+      "infohash": "7010071ccb803b0e59d6d5fef9744c63637846ab",
+      "infohash_v2": "592ffae1e31871d3144cf4bad623585123428ddb784e8adcb2d6eeec46146996",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:16:32.668Z",
+      "magnet": "magnet:?xt=urn:btih:7010071ccb803b0e59d6d5fef9744c63637846ab&xt=urn:btmh:1220592ffae1e31871d3144cf4bad623585123428ddb784e8adcb2d6eeec46146996&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSurogate3.7-35B-A3B-Tenstorrent-Tensix%2Fce69e99f79f896bbaf37e3fae75c6cc8e69f04f3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7010071ccb803b0e59d6d5fef9744c63637846ab&xt=urn:btmh:1220592ffae1e31871d3144cf4bad623585123428ddb784e8adcb2d6eeec46146996&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSurogate3.7-35B-A3B-Tenstorrent-Tensix%2Fce69e99f79f896bbaf37e3fae75c6cc8e69f04f3%2F"
+  ],
+  "torrents": []
+}

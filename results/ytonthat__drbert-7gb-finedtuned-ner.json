@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytonthat/drbert-7gb-finedtuned-ner",
+  "fetched_at": "2026-12-19T08:18:39.449883+00:00",
+  "owner": "ytonthat",
+  "model": "drbert-7gb-finedtuned-ner",
+  "swarms": [
+    {
+      "id": "94be1558-d256-4c8e-800a-3d88d7921bce",
+      "revision": "42cdb4b0ba0153b1891f0bfc8cc54ca02330b7f4",
+      "magnet": "magnet:?xt=urn:btih:309c77fbe3fa03b2ed03c134132ea5ea39163bbb&xt=urn:btmh:1220390aa2fdc11979044fc6e489f18d61f5c4b1d3b3ffff297d56ec6f6b5a98c239&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytonthat%2Fdrbert-7gb-finedtuned-ner%2F42cdb4b0ba0153b1891f0bfc8cc54ca02330b7f4%2F",
+      "infohash": "309c77fbe3fa03b2ed03c134132ea5ea39163bbb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T09:43:02.927Z",
+      "infohashV2": "390aa2fdc11979044fc6e489f18d61f5c4b1d3b3ffff297d56ec6f6b5a98c239",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "42cdb4b0ba0153b1891f0bfc8cc54ca02330b7f4",
+      "infohash": "309c77fbe3fa03b2ed03c134132ea5ea39163bbb",
+      "infohash_v2": "390aa2fdc11979044fc6e489f18d61f5c4b1d3b3ffff297d56ec6f6b5a98c239",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T09:43:02.927Z",
+      "magnet": "magnet:?xt=urn:btih:309c77fbe3fa03b2ed03c134132ea5ea39163bbb&xt=urn:btmh:1220390aa2fdc11979044fc6e489f18d61f5c4b1d3b3ffff297d56ec6f6b5a98c239&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytonthat%2Fdrbert-7gb-finedtuned-ner%2F42cdb4b0ba0153b1891f0bfc8cc54ca02330b7f4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:309c77fbe3fa03b2ed03c134132ea5ea39163bbb&xt=urn:btmh:1220390aa2fdc11979044fc6e489f18d61f5c4b1d3b3ffff297d56ec6f6b5a98c239&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytonthat%2Fdrbert-7gb-finedtuned-ner%2F42cdb4b0ba0153b1891f0bfc8cc54ca02330b7f4%2F"
+  ],
+  "torrents": []
+}

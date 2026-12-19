@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeralyKaimolda/speecht5_finetuned_russian_speech",
+  "fetched_at": "2026-12-19T07:08:10.977581+00:00",
+  "owner": "YeralyKaimolda",
+  "model": "speecht5_finetuned_russian_speech",
+  "swarms": [
+    {
+      "id": "65ee2696-990a-4134-a04b-2c3f1251f982",
+      "revision": "7008a37ee303836ff6a6f3bafab07e013c56148f",
+      "magnet": "magnet:?xt=urn:btih:6feab15f761b39e93dfbf7bd833b3bb7ecf8c28a&xt=urn:btmh:1220504915afa5a62ef1246572a3ce970d60754bc992947bea761d33ad3d3820ef00&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeralyKaimolda%2Fspeecht5_finetuned_russian_speech%2F7008a37ee303836ff6a6f3bafab07e013c56148f%2F",
+      "infohash": "6feab15f761b39e93dfbf7bd833b3bb7ecf8c28a",
+      "license": "mit",
+      "reviewedAt": "2026-11-14T22:58:36.386Z",
+      "infohashV2": "504915afa5a62ef1246572a3ce970d60754bc992947bea761d33ad3d3820ef00",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7008a37ee303836ff6a6f3bafab07e013c56148f",
+      "infohash": "6feab15f761b39e93dfbf7bd833b3bb7ecf8c28a",
+      "infohash_v2": "504915afa5a62ef1246572a3ce970d60754bc992947bea761d33ad3d3820ef00",
+      "license": "mit",
+      "reviewed_at": "2026-11-14T22:58:36.386Z",
+      "magnet": "magnet:?xt=urn:btih:6feab15f761b39e93dfbf7bd833b3bb7ecf8c28a&xt=urn:btmh:1220504915afa5a62ef1246572a3ce970d60754bc992947bea761d33ad3d3820ef00&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeralyKaimolda%2Fspeecht5_finetuned_russian_speech%2F7008a37ee303836ff6a6f3bafab07e013c56148f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6feab15f761b39e93dfbf7bd833b3bb7ecf8c28a&xt=urn:btmh:1220504915afa5a62ef1246572a3ce970d60754bc992947bea761d33ad3d3820ef00&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeralyKaimolda%2Fspeecht5_finetuned_russian_speech%2F7008a37ee303836ff6a6f3bafab07e013c56148f%2F"
+  ],
+  "torrents": []
+}

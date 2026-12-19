@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytiemani/ch4-plume-benchmark-weights",
+  "fetched_at": "2026-12-19T08:18:37.364490+00:00",
+  "owner": "ytiemani",
+  "model": "ch4-plume-benchmark-weights",
+  "swarms": [
+    {
+      "id": "e8c89d36-0160-4a9e-9ff1-a1e729fbd8ad",
+      "revision": "31ac34137224edbf7e2f622cfc3418d38b8947a3",
+      "magnet": "magnet:?xt=urn:btih:ed3d5fd35351dd7a03c1df79226832223bcb99bf&xt=urn:btmh:1220bc0c337d314f8c9b1d13219b0c5e03617570ca4945a1d9722c2b3db8e26213b4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytiemani%2Fch4-plume-benchmark-weights%2F31ac34137224edbf7e2f622cfc3418d38b8947a3%2F",
+      "infohash": "ed3d5fd35351dd7a03c1df79226832223bcb99bf",
+      "license": "mit",
+      "reviewedAt": "2026-11-23T08:42:55.127Z",
+      "infohashV2": "bc0c337d314f8c9b1d13219b0c5e03617570ca4945a1d9722c2b3db8e26213b4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "31ac34137224edbf7e2f622cfc3418d38b8947a3",
+      "infohash": "ed3d5fd35351dd7a03c1df79226832223bcb99bf",
+      "infohash_v2": "bc0c337d314f8c9b1d13219b0c5e03617570ca4945a1d9722c2b3db8e26213b4",
+      "license": "mit",
+      "reviewed_at": "2026-11-23T08:42:55.127Z",
+      "magnet": "magnet:?xt=urn:btih:ed3d5fd35351dd7a03c1df79226832223bcb99bf&xt=urn:btmh:1220bc0c337d314f8c9b1d13219b0c5e03617570ca4945a1d9722c2b3db8e26213b4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytiemani%2Fch4-plume-benchmark-weights%2F31ac34137224edbf7e2f622cfc3418d38b8947a3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ed3d5fd35351dd7a03c1df79226832223bcb99bf&xt=urn:btmh:1220bc0c337d314f8c9b1d13219b0c5e03617570ca4945a1d9722c2b3db8e26213b4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytiemani%2Fch4-plume-benchmark-weights%2F31ac34137224edbf7e2f622cfc3418d38b8947a3%2F"
+  ],
+  "torrents": []
+}

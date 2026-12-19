@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zaib/distilbert-base-uncased-finetuned-cola",
+  "fetched_at": "2026-12-19T08:52:04.232066+00:00",
+  "owner": "Zaib",
+  "model": "distilbert-base-uncased-finetuned-cola",
+  "swarms": [
+    {
+      "id": "27bde059-f2ab-4632-a0c4-1dedce60ce33",
+      "revision": "5486dd8594c6fc9a8d8c29f864db3eba37221d9c",
+      "magnet": "magnet:?xt=urn:btih:d7f9e64913c4583eb83d2912171415e85922cd71&xt=urn:btmh:122033746fd3f7b4e57af2892b6582ec9422f78831872d509ef510049e8d1018b661&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaib%2Fdistilbert-base-uncased-finetuned-cola%2F5486dd8594c6fc9a8d8c29f864db3eba37221d9c%2F",
+      "infohash": "d7f9e64913c4583eb83d2912171415e85922cd71",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T20:23:47.248Z",
+      "infohashV2": "33746fd3f7b4e57af2892b6582ec9422f78831872d509ef510049e8d1018b661",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5486dd8594c6fc9a8d8c29f864db3eba37221d9c",
+      "infohash": "d7f9e64913c4583eb83d2912171415e85922cd71",
+      "infohash_v2": "33746fd3f7b4e57af2892b6582ec9422f78831872d509ef510049e8d1018b661",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T20:23:47.248Z",
+      "magnet": "magnet:?xt=urn:btih:d7f9e64913c4583eb83d2912171415e85922cd71&xt=urn:btmh:122033746fd3f7b4e57af2892b6582ec9422f78831872d509ef510049e8d1018b661&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaib%2Fdistilbert-base-uncased-finetuned-cola%2F5486dd8594c6fc9a8d8c29f864db3eba37221d9c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d7f9e64913c4583eb83d2912171415e85922cd71&xt=urn:btmh:122033746fd3f7b4e57af2892b6582ec9422f78831872d509ef510049e8d1018b661&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaib%2Fdistilbert-base-uncased-finetuned-cola%2F5486dd8594c6fc9a8d8c29f864db3eba37221d9c%2F"
+  ],
+  "torrents": []
+}

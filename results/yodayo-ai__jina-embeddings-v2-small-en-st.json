@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yodayo-ai/jina-embeddings-v2-small-en-st",
+  "fetched_at": "2026-12-19T07:34:50.947887+00:00",
+  "owner": "yodayo-ai",
+  "model": "jina-embeddings-v2-small-en-st",
+  "swarms": [
+    {
+      "id": "31f7c2ae-c582-4a32-ad5d-b0dc28dced71",
+      "revision": "87cfbf8f30850ab9b2a77ee9d54c1b10769a5d6c",
+      "magnet": "magnet:?xt=urn:btih:7425b6972a19f8653c8c99639154d2eee8a0e214&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyodayo-ai%2Fjina-embeddings-v2-small-en-st%2F87cfbf8f30850ab9b2a77ee9d54c1b10769a5d6c%2F",
+      "infohash": "7425b6972a19f8653c8c99639154d2eee8a0e214",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-01T04:57:06.748Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "87cfbf8f30850ab9b2a77ee9d54c1b10769a5d6c",
+      "infohash": "7425b6972a19f8653c8c99639154d2eee8a0e214",
+      "infohash_v2": null,
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-01T04:57:06.748Z",
+      "magnet": "magnet:?xt=urn:btih:7425b6972a19f8653c8c99639154d2eee8a0e214&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyodayo-ai%2Fjina-embeddings-v2-small-en-st%2F87cfbf8f30850ab9b2a77ee9d54c1b10769a5d6c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7425b6972a19f8653c8c99639154d2eee8a0e214&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyodayo-ai%2Fjina-embeddings-v2-small-en-st%2F87cfbf8f30850ab9b2a77ee9d54c1b10769a5d6c%2F"
+  ],
+  "torrents": []
+}

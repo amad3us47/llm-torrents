@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yentinglin/Taiwan-LLM-13B-v2.0-base",
+  "fetched_at": "2026-12-19T07:06:23.181168+00:00",
+  "owner": "yentinglin",
+  "model": "Taiwan-LLM-13B-v2.0-base",
+  "swarms": [
+    {
+      "id": "a31e19fc-990b-4884-98d7-2530a81938de",
+      "revision": "18195a9f7a7ebaf1ec5225137db3ecad9367c36d",
+      "magnet": "magnet:?xt=urn:btih:788f316b1ac1bbdfeca81286b9a9a87a3b6c4b16&xt=urn:btmh:1220e99994fe854f3d79f9bc3b25f9af96cb7e3039f83b1a0c786f681a146340cb82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyentinglin%2FTaiwan-LLM-13B-v2.0-base%2F18195a9f7a7ebaf1ec5225137db3ecad9367c36d%2F",
+      "infohash": "788f316b1ac1bbdfeca81286b9a9a87a3b6c4b16",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T18:04:31.745Z",
+      "infohashV2": "e99994fe854f3d79f9bc3b25f9af96cb7e3039f83b1a0c786f681a146340cb82",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "18195a9f7a7ebaf1ec5225137db3ecad9367c36d",
+      "infohash": "788f316b1ac1bbdfeca81286b9a9a87a3b6c4b16",
+      "infohash_v2": "e99994fe854f3d79f9bc3b25f9af96cb7e3039f83b1a0c786f681a146340cb82",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T18:04:31.745Z",
+      "magnet": "magnet:?xt=urn:btih:788f316b1ac1bbdfeca81286b9a9a87a3b6c4b16&xt=urn:btmh:1220e99994fe854f3d79f9bc3b25f9af96cb7e3039f83b1a0c786f681a146340cb82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyentinglin%2FTaiwan-LLM-13B-v2.0-base%2F18195a9f7a7ebaf1ec5225137db3ecad9367c36d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:788f316b1ac1bbdfeca81286b9a9a87a3b6c4b16&xt=urn:btmh:1220e99994fe854f3d79f9bc3b25f9af96cb7e3039f83b1a0c786f681a146340cb82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyentinglin%2FTaiwan-LLM-13B-v2.0-base%2F18195a9f7a7ebaf1ec5225137db3ecad9367c36d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youssefhl/vit-beans-classifier",
+  "fetched_at": "2026-12-19T08:00:25.946793+00:00",
+  "owner": "youssefhl",
+  "model": "vit-beans-classifier",
+  "swarms": [
+    {
+      "id": "b4ee7882-651b-4c9d-93c4-09502b8f02ff",
+      "revision": "3ff80fc1a8b87dbfe8c4cd01627747c80bf7392d",
+      "magnet": "magnet:?xt=urn:btih:6073b58b5844c314d86c0b22075fd2e09a4e269a&xt=urn:btmh:1220de326dcb5a18ac3dc9ceb5648a4702dbde389598c190636762d2178151849096&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefhl%2Fvit-beans-classifier%2F3ff80fc1a8b87dbfe8c4cd01627747c80bf7392d%2F",
+      "infohash": "6073b58b5844c314d86c0b22075fd2e09a4e269a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T10:09:34.310Z",
+      "infohashV2": "de326dcb5a18ac3dc9ceb5648a4702dbde389598c190636762d2178151849096",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3ff80fc1a8b87dbfe8c4cd01627747c80bf7392d",
+      "infohash": "6073b58b5844c314d86c0b22075fd2e09a4e269a",
+      "infohash_v2": "de326dcb5a18ac3dc9ceb5648a4702dbde389598c190636762d2178151849096",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T10:09:34.310Z",
+      "magnet": "magnet:?xt=urn:btih:6073b58b5844c314d86c0b22075fd2e09a4e269a&xt=urn:btmh:1220de326dcb5a18ac3dc9ceb5648a4702dbde389598c190636762d2178151849096&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefhl%2Fvit-beans-classifier%2F3ff80fc1a8b87dbfe8c4cd01627747c80bf7392d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6073b58b5844c314d86c0b22075fd2e09a4e269a&xt=urn:btmh:1220de326dcb5a18ac3dc9ceb5648a4702dbde389598c190636762d2178151849096&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefhl%2Fvit-beans-classifier%2F3ff80fc1a8b87dbfe8c4cd01627747c80bf7392d%2F"
+  ],
+  "torrents": []
+}

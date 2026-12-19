@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yustafk/t5small_cnndailymail",
+  "fetched_at": "2026-12-19T08:39:18.617997+00:00",
+  "owner": "yustafk",
+  "model": "t5small_cnndailymail",
+  "swarms": [
+    {
+      "id": "b2ef5a1a-8608-4115-b187-ea98cf42693d",
+      "revision": "186e92aa6803aa825dabc07219b70c61f6588d43",
+      "magnet": "magnet:?xt=urn:btih:c2c00d01e5c2d4b720b90d0ce783d3a17c0ca090&xt=urn:btmh:122007c81e6618d1d84f4f4ef4a4297861bb98f123d8dfe1f8053024bbe314d02636&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyustafk%2Ft5small_cnndailymail%2F186e92aa6803aa825dabc07219b70c61f6588d43%2F",
+      "infohash": "c2c00d01e5c2d4b720b90d0ce783d3a17c0ca090",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-03T18:19:07.803Z",
+      "infohashV2": "07c81e6618d1d84f4f4ef4a4297861bb98f123d8dfe1f8053024bbe314d02636",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "186e92aa6803aa825dabc07219b70c61f6588d43",
+      "infohash": "c2c00d01e5c2d4b720b90d0ce783d3a17c0ca090",
+      "infohash_v2": "07c81e6618d1d84f4f4ef4a4297861bb98f123d8dfe1f8053024bbe314d02636",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-03T18:19:07.803Z",
+      "magnet": "magnet:?xt=urn:btih:c2c00d01e5c2d4b720b90d0ce783d3a17c0ca090&xt=urn:btmh:122007c81e6618d1d84f4f4ef4a4297861bb98f123d8dfe1f8053024bbe314d02636&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyustafk%2Ft5small_cnndailymail%2F186e92aa6803aa825dabc07219b70c61f6588d43%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c2c00d01e5c2d4b720b90d0ce783d3a17c0ca090&xt=urn:btmh:122007c81e6618d1d84f4f4ef4a4297861bb98f123d8dfe1f8053024bbe314d02636&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyustafk%2Ft5small_cnndailymail%2F186e92aa6803aa825dabc07219b70c61f6588d43%2F"
+  ],
+  "torrents": []
+}

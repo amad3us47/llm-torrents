@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen2.5-Coder-32B-Instruct-NVFP4",
+  "fetched_at": "2026-12-19T06:07:19.756275+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen2.5-Coder-32B-Instruct-NVFP4",
+  "swarms": [
+    {
+      "id": "1781c14d-52a8-44df-a72a-c4e0791df273",
+      "revision": "3906a56fe46ddf299923c9d5af32fc8a15292e02",
+      "magnet": "magnet:?xt=urn:btih:ae13fd6f691b28d073ba4cf4cc2550e66497ef69&xt=urn:btmh:1220ae6a35ac9477554f3e8b3813fa54bcd2bc59d2f677268b26f28cf4e0b09443de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Coder-32B-Instruct-NVFP4%2F3906a56fe46ddf299923c9d5af32fc8a15292e02%2F",
+      "infohash": "ae13fd6f691b28d073ba4cf4cc2550e66497ef69",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T23:54:18.380Z",
+      "infohashV2": "ae6a35ac9477554f3e8b3813fa54bcd2bc59d2f677268b26f28cf4e0b09443de",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3906a56fe46ddf299923c9d5af32fc8a15292e02",
+      "infohash": "ae13fd6f691b28d073ba4cf4cc2550e66497ef69",
+      "infohash_v2": "ae6a35ac9477554f3e8b3813fa54bcd2bc59d2f677268b26f28cf4e0b09443de",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T23:54:18.380Z",
+      "magnet": "magnet:?xt=urn:btih:ae13fd6f691b28d073ba4cf4cc2550e66497ef69&xt=urn:btmh:1220ae6a35ac9477554f3e8b3813fa54bcd2bc59d2f677268b26f28cf4e0b09443de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Coder-32B-Instruct-NVFP4%2F3906a56fe46ddf299923c9d5af32fc8a15292e02%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ae13fd6f691b28d073ba4cf4cc2550e66497ef69&xt=urn:btmh:1220ae6a35ac9477554f3e8b3813fa54bcd2bc59d2f677268b26f28cf4e0b09443de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Coder-32B-Instruct-NVFP4%2F3906a56fe46ddf299923c9d5af32fc8a15292e02%2F"
+  ],
+  "torrents": []
+}

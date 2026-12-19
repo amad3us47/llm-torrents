@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yilong-ai/bert-base-uncased-text-classification",
+  "fetched_at": "2026-12-19T07:17:50.804011+00:00",
+  "owner": "yilong-ai",
+  "model": "bert-base-uncased-text-classification",
+  "swarms": [
+    {
+      "id": "889b824a-6504-4f0c-b9cd-e58cf5854207",
+      "revision": "abf588fd7febb45443a56a73e21524fc2b44df3f",
+      "magnet": "magnet:?xt=urn:btih:4aa60e14ca1443405e639c4b1e46f0a646e19a92&xt=urn:btmh:12203df46ec2f6a517a6ebb58dfc664da03aed8162b84135836b1b5b8b209e3b9b28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyilong-ai%2Fbert-base-uncased-text-classification%2Fabf588fd7febb45443a56a73e21524fc2b44df3f%2F",
+      "infohash": "4aa60e14ca1443405e639c4b1e46f0a646e19a92",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T04:26:07.375Z",
+      "infohashV2": "3df46ec2f6a517a6ebb58dfc664da03aed8162b84135836b1b5b8b209e3b9b28",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "abf588fd7febb45443a56a73e21524fc2b44df3f",
+      "infohash": "4aa60e14ca1443405e639c4b1e46f0a646e19a92",
+      "infohash_v2": "3df46ec2f6a517a6ebb58dfc664da03aed8162b84135836b1b5b8b209e3b9b28",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T04:26:07.375Z",
+      "magnet": "magnet:?xt=urn:btih:4aa60e14ca1443405e639c4b1e46f0a646e19a92&xt=urn:btmh:12203df46ec2f6a517a6ebb58dfc664da03aed8162b84135836b1b5b8b209e3b9b28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyilong-ai%2Fbert-base-uncased-text-classification%2Fabf588fd7febb45443a56a73e21524fc2b44df3f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4aa60e14ca1443405e639c4b1e46f0a646e19a92&xt=urn:btmh:12203df46ec2f6a517a6ebb58dfc664da03aed8162b84135836b1b5b8b209e3b9b28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyilong-ai%2Fbert-base-uncased-text-classification%2Fabf588fd7febb45443a56a73e21524fc2b44df3f%2F"
+  ],
+  "torrents": []
+}

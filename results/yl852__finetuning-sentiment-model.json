@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yl852/finetuning-sentiment-model",
+  "fetched_at": "2026-12-19T07:29:06.494010+00:00",
+  "owner": "yl852",
+  "model": "finetuning-sentiment-model",
+  "swarms": [
+    {
+      "id": "597c65f4-4eae-4f7b-905d-712f72d330ba",
+      "revision": "370e4c5c744d5359a942209ed0ff54f3db27bcdc",
+      "magnet": "magnet:?xt=urn:btih:0ef1a597959d6b5bc12bd012b9761832c984893d&xt=urn:btmh:12208301dc414494abedd59a2b352228de8323bf38cc3bf1faed90d77ea0f5bde130&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyl852%2Ffinetuning-sentiment-model%2F370e4c5c744d5359a942209ed0ff54f3db27bcdc%2F",
+      "infohash": "0ef1a597959d6b5bc12bd012b9761832c984893d",
+      "license": "mit",
+      "reviewedAt": "2026-11-26T21:40:43.638Z",
+      "infohashV2": "8301dc414494abedd59a2b352228de8323bf38cc3bf1faed90d77ea0f5bde130",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "370e4c5c744d5359a942209ed0ff54f3db27bcdc",
+      "infohash": "0ef1a597959d6b5bc12bd012b9761832c984893d",
+      "infohash_v2": "8301dc414494abedd59a2b352228de8323bf38cc3bf1faed90d77ea0f5bde130",
+      "license": "mit",
+      "reviewed_at": "2026-11-26T21:40:43.638Z",
+      "magnet": "magnet:?xt=urn:btih:0ef1a597959d6b5bc12bd012b9761832c984893d&xt=urn:btmh:12208301dc414494abedd59a2b352228de8323bf38cc3bf1faed90d77ea0f5bde130&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyl852%2Ffinetuning-sentiment-model%2F370e4c5c744d5359a942209ed0ff54f3db27bcdc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0ef1a597959d6b5bc12bd012b9761832c984893d&xt=urn:btmh:12208301dc414494abedd59a2b352228de8323bf38cc3bf1faed90d77ea0f5bde130&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyl852%2Ffinetuning-sentiment-model%2F370e4c5c744d5359a942209ed0ff54f3db27bcdc%2F"
+  ],
+  "torrents": []
+}

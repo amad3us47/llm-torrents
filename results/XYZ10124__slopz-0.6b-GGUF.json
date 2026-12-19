@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/XYZ10124/slopz-0.6b-GGUF",
+  "fetched_at": "2026-12-19T06:20:24.227779+00:00",
+  "owner": "XYZ10124",
+  "model": "slopz-0.6b-GGUF",
+  "swarms": [
+    {
+      "id": "27fa0774-b72a-46f1-8506-1b580dc39e11",
+      "revision": "a3f11eac77d96804ced3f014781c39563017f3e4",
+      "magnet": "magnet:?xt=urn:btih:042395755bc47cf78b97d53271c7d34ef9431719&xt=urn:btmh:1220d642252a8cc104e7221078fcfad5207f819fc54c2d7d8fe0250a6cdc805f2c04&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXYZ10124%2Fslopz-0.6b-GGUF%2Fa3f11eac77d96804ced3f014781c39563017f3e4%2F",
+      "infohash": "042395755bc47cf78b97d53271c7d34ef9431719",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-02T23:51:52.396Z",
+      "infohashV2": "d642252a8cc104e7221078fcfad5207f819fc54c2d7d8fe0250a6cdc805f2c04",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a3f11eac77d96804ced3f014781c39563017f3e4",
+      "infohash": "042395755bc47cf78b97d53271c7d34ef9431719",
+      "infohash_v2": "d642252a8cc104e7221078fcfad5207f819fc54c2d7d8fe0250a6cdc805f2c04",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-02T23:51:52.396Z",
+      "magnet": "magnet:?xt=urn:btih:042395755bc47cf78b97d53271c7d34ef9431719&xt=urn:btmh:1220d642252a8cc104e7221078fcfad5207f819fc54c2d7d8fe0250a6cdc805f2c04&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXYZ10124%2Fslopz-0.6b-GGUF%2Fa3f11eac77d96804ced3f014781c39563017f3e4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:042395755bc47cf78b97d53271c7d34ef9431719&xt=urn:btmh:1220d642252a8cc104e7221078fcfad5207f819fc54c2d7d8fe0250a6cdc805f2c04&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXYZ10124%2Fslopz-0.6b-GGUF%2Fa3f11eac77d96804ced3f014781c39563017f3e4%2F"
+  ],
+  "torrents": []
+}

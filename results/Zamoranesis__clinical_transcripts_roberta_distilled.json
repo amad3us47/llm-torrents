@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zamoranesis/clinical_transcripts_roberta_distilled",
+  "fetched_at": "2026-12-19T08:57:39.761063+00:00",
+  "owner": "Zamoranesis",
+  "model": "clinical_transcripts_roberta_distilled",
+  "swarms": [
+    {
+      "id": "067441be-7f59-42d6-b7f5-98c314b616b6",
+      "revision": "241673a7c6901c81b2ae018496010240a4869b4f",
+      "magnet": "magnet:?xt=urn:btih:c47df93e354c1ca7ffee20b93633f599c626dcf4&xt=urn:btmh:122038896ce36daf32f04c162044619788f72d517f0315e9c39c686d3b5d83eb0a0f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZamoranesis%2Fclinical_transcripts_roberta_distilled%2F241673a7c6901c81b2ae018496010240a4869b4f%2F",
+      "infohash": "c47df93e354c1ca7ffee20b93633f599c626dcf4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-07T15:30:46.273Z",
+      "infohashV2": "38896ce36daf32f04c162044619788f72d517f0315e9c39c686d3b5d83eb0a0f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "241673a7c6901c81b2ae018496010240a4869b4f",
+      "infohash": "c47df93e354c1ca7ffee20b93633f599c626dcf4",
+      "infohash_v2": "38896ce36daf32f04c162044619788f72d517f0315e9c39c686d3b5d83eb0a0f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-07T15:30:46.273Z",
+      "magnet": "magnet:?xt=urn:btih:c47df93e354c1ca7ffee20b93633f599c626dcf4&xt=urn:btmh:122038896ce36daf32f04c162044619788f72d517f0315e9c39c686d3b5d83eb0a0f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZamoranesis%2Fclinical_transcripts_roberta_distilled%2F241673a7c6901c81b2ae018496010240a4869b4f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c47df93e354c1ca7ffee20b93633f599c626dcf4&xt=urn:btmh:122038896ce36daf32f04c162044619788f72d517f0315e9c39c686d3b5d83eb0a0f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZamoranesis%2Fclinical_transcripts_roberta_distilled%2F241673a7c6901c81b2ae018496010240a4869b4f%2F"
+  ],
+  "torrents": []
+}

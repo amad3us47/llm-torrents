@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasamari/pixai-tagger-v1.0-onnx",
+  "fetched_at": "2026-12-19T06:50:04.139608+00:00",
+  "owner": "yasamari",
+  "model": "pixai-tagger-v1.0-onnx",
+  "swarms": [
+    {
+      "id": "f48ebec8-ab4b-4b06-a9f6-94c8887c9da7",
+      "revision": "10a93b1b8bf45aa181f7142c9504989163ef19b7",
+      "magnet": "magnet:?xt=urn:btih:3a98687abd99e5fda61a5ef41f588ae9a7c46459&xt=urn:btmh:122041d7ed59d5b018605ed72691bfadeaaba6367241b0fd1aeec83710f78a337e14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasamari%2Fpixai-tagger-v1.0-onnx%2F10a93b1b8bf45aa181f7142c9504989163ef19b7%2F",
+      "infohash": "3a98687abd99e5fda61a5ef41f588ae9a7c46459",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T05:20:06.428Z",
+      "infohashV2": "41d7ed59d5b018605ed72691bfadeaaba6367241b0fd1aeec83710f78a337e14",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "10a93b1b8bf45aa181f7142c9504989163ef19b7",
+      "infohash": "3a98687abd99e5fda61a5ef41f588ae9a7c46459",
+      "infohash_v2": "41d7ed59d5b018605ed72691bfadeaaba6367241b0fd1aeec83710f78a337e14",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T05:20:06.428Z",
+      "magnet": "magnet:?xt=urn:btih:3a98687abd99e5fda61a5ef41f588ae9a7c46459&xt=urn:btmh:122041d7ed59d5b018605ed72691bfadeaaba6367241b0fd1aeec83710f78a337e14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasamari%2Fpixai-tagger-v1.0-onnx%2F10a93b1b8bf45aa181f7142c9504989163ef19b7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3a98687abd99e5fda61a5ef41f588ae9a7c46459&xt=urn:btmh:122041d7ed59d5b018605ed72691bfadeaaba6367241b0fd1aeec83710f78a337e14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasamari%2Fpixai-tagger-v1.0-onnx%2F10a93b1b8bf45aa181f7142c9504989163ef19b7%2F"
+  ],
+  "torrents": []
+}

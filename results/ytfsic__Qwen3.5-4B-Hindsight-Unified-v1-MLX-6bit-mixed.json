@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytfsic/Qwen3.5-4B-Hindsight-Unified-v1-MLX-6bit-mixed",
+  "fetched_at": "2026-12-19T08:18:29.715685+00:00",
+  "owner": "ytfsic",
+  "model": "Qwen3.5-4B-Hindsight-Unified-v1-MLX-6bit-mixed",
+  "swarms": [
+    {
+      "id": "610ee1f3-edd4-40f3-b45c-ad056b31e90b",
+      "revision": "a3cf7fc9478754b1d1c9c9a937c58f3b369c5362",
+      "magnet": "magnet:?xt=urn:btih:c13ed5004a4473b6dc4848b318123001353bb38f&xt=urn:btmh:1220a8268eba86676bca394181ef42028880654dc16eba8df56c0afc6d0d36aab43c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytfsic%2FQwen3.5-4B-Hindsight-Unified-v1-MLX-6bit-mixed%2Fa3cf7fc9478754b1d1c9c9a937c58f3b369c5362%2F",
+      "infohash": "c13ed5004a4473b6dc4848b318123001353bb38f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T12:39:05.567Z",
+      "infohashV2": "a8268eba86676bca394181ef42028880654dc16eba8df56c0afc6d0d36aab43c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a3cf7fc9478754b1d1c9c9a937c58f3b369c5362",
+      "infohash": "c13ed5004a4473b6dc4848b318123001353bb38f",
+      "infohash_v2": "a8268eba86676bca394181ef42028880654dc16eba8df56c0afc6d0d36aab43c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T12:39:05.567Z",
+      "magnet": "magnet:?xt=urn:btih:c13ed5004a4473b6dc4848b318123001353bb38f&xt=urn:btmh:1220a8268eba86676bca394181ef42028880654dc16eba8df56c0afc6d0d36aab43c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytfsic%2FQwen3.5-4B-Hindsight-Unified-v1-MLX-6bit-mixed%2Fa3cf7fc9478754b1d1c9c9a937c58f3b369c5362%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c13ed5004a4473b6dc4848b318123001353bb38f&xt=urn:btmh:1220a8268eba86676bca394181ef42028880654dc16eba8df56c0afc6d0d36aab43c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytfsic%2FQwen3.5-4B-Hindsight-Unified-v1-MLX-6bit-mixed%2Fa3cf7fc9478754b1d1c9c9a937c58f3b369c5362%2F"
+  ],
+  "torrents": []
+}

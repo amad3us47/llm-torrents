@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasutoshi-lab/Qwen4-35B-A3B-GGUF",
+  "fetched_at": "2026-12-19T06:55:24.361900+00:00",
+  "owner": "yasutoshi-lab",
+  "model": "Qwen4-35B-A3B-GGUF",
+  "swarms": [
+    {
+      "id": "142eabe4-6343-411a-ac22-d7407ac55616",
+      "revision": "ac7842c4d9e8c5ff414340a1c466f8fe499dd67d",
+      "magnet": "magnet:?xt=urn:btih:21fd90d0ee79ce814f73040f56235bf0583cba8b&xt=urn:btmh:122053db250ecf51caaf213db55cf99e7041bad0bd750382a7f0a80da1aa2aca5c47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasutoshi-lab%2FQwen4-35B-A3B-GGUF%2Fac7842c4d9e8c5ff414340a1c466f8fe499dd67d%2F",
+      "infohash": "21fd90d0ee79ce814f73040f56235bf0583cba8b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T05:37:03.376Z",
+      "infohashV2": "53db250ecf51caaf213db55cf99e7041bad0bd750382a7f0a80da1aa2aca5c47",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ac7842c4d9e8c5ff414340a1c466f8fe499dd67d",
+      "infohash": "21fd90d0ee79ce814f73040f56235bf0583cba8b",
+      "infohash_v2": "53db250ecf51caaf213db55cf99e7041bad0bd750382a7f0a80da1aa2aca5c47",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T05:37:03.376Z",
+      "magnet": "magnet:?xt=urn:btih:21fd90d0ee79ce814f73040f56235bf0583cba8b&xt=urn:btmh:122053db250ecf51caaf213db55cf99e7041bad0bd750382a7f0a80da1aa2aca5c47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasutoshi-lab%2FQwen4-35B-A3B-GGUF%2Fac7842c4d9e8c5ff414340a1c466f8fe499dd67d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:21fd90d0ee79ce814f73040f56235bf0583cba8b&xt=urn:btmh:122053db250ecf51caaf213db55cf99e7041bad0bd750382a7f0a80da1aa2aca5c47&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasutoshi-lab%2FQwen4-35B-A3B-GGUF%2Fac7842c4d9e8c5ff414340a1c466f8fe499dd67d%2F"
+  ],
+  "torrents": []
+}

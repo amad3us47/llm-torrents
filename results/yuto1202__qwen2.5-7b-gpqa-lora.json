@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuto1202/qwen2.5-7b-gpqa-lora",
+  "fetched_at": "2026-12-19T08:40:18.617087+00:00",
+  "owner": "yuto1202",
+  "model": "qwen2.5-7b-gpqa-lora",
+  "swarms": [
+    {
+      "id": "f96023e7-e69b-4330-88ff-6369df0e69ea",
+      "revision": "23f094264927639ed57decbcd27ea2a046567a87",
+      "magnet": "magnet:?xt=urn:btih:c752d3a4ba6de941a59cd4ab7e2ff889c21175c8&xt=urn:btmh:1220f1b81fadf6d948d2d5e00a03956658531f3226270ce319b13b28a4b7fe1e624a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuto1202%2Fqwen2.5-7b-gpqa-lora%2F23f094264927639ed57decbcd27ea2a046567a87%2F",
+      "infohash": "c752d3a4ba6de941a59cd4ab7e2ff889c21175c8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T09:20:38.509Z",
+      "infohashV2": "f1b81fadf6d948d2d5e00a03956658531f3226270ce319b13b28a4b7fe1e624a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "23f094264927639ed57decbcd27ea2a046567a87",
+      "infohash": "c752d3a4ba6de941a59cd4ab7e2ff889c21175c8",
+      "infohash_v2": "f1b81fadf6d948d2d5e00a03956658531f3226270ce319b13b28a4b7fe1e624a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T09:20:38.509Z",
+      "magnet": "magnet:?xt=urn:btih:c752d3a4ba6de941a59cd4ab7e2ff889c21175c8&xt=urn:btmh:1220f1b81fadf6d948d2d5e00a03956658531f3226270ce319b13b28a4b7fe1e624a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuto1202%2Fqwen2.5-7b-gpqa-lora%2F23f094264927639ed57decbcd27ea2a046567a87%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c752d3a4ba6de941a59cd4ab7e2ff889c21175c8&xt=urn:btmh:1220f1b81fadf6d948d2d5e00a03956658531f3226270ce319b13b28a4b7fe1e624a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuto1202%2Fqwen2.5-7b-gpqa-lora%2F23f094264927639ed57decbcd27ea2a046567a87%2F"
+  ],
+  "torrents": []
+}

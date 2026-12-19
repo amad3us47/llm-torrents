@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yokoe/xlm-roberta-base-finetuned-panx-de-fr",
+  "fetched_at": "2026-12-19T07:37:55.081720+00:00",
+  "owner": "yokoe",
+  "model": "xlm-roberta-base-finetuned-panx-de-fr",
+  "swarms": [
+    {
+      "id": "9b7e074c-8a54-4e85-87f9-9d8ba5d5a81b",
+      "revision": "972fa07bb1b4a02cbcc1246bc85ba2bf3728cef1",
+      "magnet": "magnet:?xt=urn:btih:7fda63c523d06dbd2b340271409323f79c41c65b&xt=urn:btmh:12202acde5e3a2997e31cc6e92c20eb35c0d7c17bfa1c5101e2ac211ceb19608b5a4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Fxlm-roberta-base-finetuned-panx-de-fr%2F972fa07bb1b4a02cbcc1246bc85ba2bf3728cef1%2F",
+      "infohash": "7fda63c523d06dbd2b340271409323f79c41c65b",
+      "license": "mit",
+      "reviewedAt": "2026-11-24T17:01:15.186Z",
+      "infohashV2": "2acde5e3a2997e31cc6e92c20eb35c0d7c17bfa1c5101e2ac211ceb19608b5a4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "972fa07bb1b4a02cbcc1246bc85ba2bf3728cef1",
+      "infohash": "7fda63c523d06dbd2b340271409323f79c41c65b",
+      "infohash_v2": "2acde5e3a2997e31cc6e92c20eb35c0d7c17bfa1c5101e2ac211ceb19608b5a4",
+      "license": "mit",
+      "reviewed_at": "2026-11-24T17:01:15.186Z",
+      "magnet": "magnet:?xt=urn:btih:7fda63c523d06dbd2b340271409323f79c41c65b&xt=urn:btmh:12202acde5e3a2997e31cc6e92c20eb35c0d7c17bfa1c5101e2ac211ceb19608b5a4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Fxlm-roberta-base-finetuned-panx-de-fr%2F972fa07bb1b4a02cbcc1246bc85ba2bf3728cef1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7fda63c523d06dbd2b340271409323f79c41c65b&xt=urn:btmh:12202acde5e3a2997e31cc6e92c20eb35c0d7c17bfa1c5101e2ac211ceb19608b5a4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyokoe%2Fxlm-roberta-base-finetuned-panx-de-fr%2F972fa07bb1b4a02cbcc1246bc85ba2bf3728cef1%2F"
+  ],
+  "torrents": []
+}

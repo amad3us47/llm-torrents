@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeungNLP/firefly-qwen1.5-en-7b-dpo-v0.1-unsloth",
+  "fetched_at": "2026-12-19T07:10:57.293801+00:00",
+  "owner": "YeungNLP",
+  "model": "firefly-qwen1.5-en-7b-dpo-v0.1-unsloth",
+  "swarms": [
+    {
+      "id": "a9f47c26-7032-4545-9849-3bb08e672be3",
+      "revision": "a7191ef76fa613aab4618a0e6e96d2709d7c76d3",
+      "magnet": "magnet:?xt=urn:btih:3968128355a7cb9497eaab17bd928abf9f007625&xt=urn:btmh:1220ca80b254058f8a49ee5c0abe50d33fb7c59667b9e788e401e93232d77bacdd68&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeungNLP%2Ffirefly-qwen1.5-en-7b-dpo-v0.1-unsloth%2Fa7191ef76fa613aab4618a0e6e96d2709d7c76d3%2F",
+      "infohash": "3968128355a7cb9497eaab17bd928abf9f007625",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T22:50:14.318Z",
+      "infohashV2": "ca80b254058f8a49ee5c0abe50d33fb7c59667b9e788e401e93232d77bacdd68",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a7191ef76fa613aab4618a0e6e96d2709d7c76d3",
+      "infohash": "3968128355a7cb9497eaab17bd928abf9f007625",
+      "infohash_v2": "ca80b254058f8a49ee5c0abe50d33fb7c59667b9e788e401e93232d77bacdd68",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T22:50:14.318Z",
+      "magnet": "magnet:?xt=urn:btih:3968128355a7cb9497eaab17bd928abf9f007625&xt=urn:btmh:1220ca80b254058f8a49ee5c0abe50d33fb7c59667b9e788e401e93232d77bacdd68&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeungNLP%2Ffirefly-qwen1.5-en-7b-dpo-v0.1-unsloth%2Fa7191ef76fa613aab4618a0e6e96d2709d7c76d3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3968128355a7cb9497eaab17bd928abf9f007625&xt=urn:btmh:1220ca80b254058f8a49ee5c0abe50d33fb7c59667b9e788e401e93232d77bacdd68&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeungNLP%2Ffirefly-qwen1.5-en-7b-dpo-v0.1-unsloth%2Fa7191ef76fa613aab4618a0e6e96d2709d7c76d3%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/TinyLlama-1.1B-Chat-v1.0-QC",
+  "fetched_at": "2026-12-19T06:17:58.532334+00:00",
+  "owner": "Xylolabs",
+  "model": "TinyLlama-1.1B-Chat-v1.0-QC",
+  "swarms": [
+    {
+      "id": "398d319a-46b6-4012-b3df-bcc143b372e6",
+      "revision": "50d4560079ce81909816053fea01038e5c72954e",
+      "magnet": "magnet:?xt=urn:btih:8824f605ef0a133a8c1a555575dd0f077ac561c2&xt=urn:btmh:12204806c654753a62c0001443ff733f5997e05c08934d26188055390fd5d18585d4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTinyLlama-1.1B-Chat-v1.0-QC%2F50d4560079ce81909816053fea01038e5c72954e%2F",
+      "infohash": "8824f605ef0a133a8c1a555575dd0f077ac561c2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T19:46:11.621Z",
+      "infohashV2": "4806c654753a62c0001443ff733f5997e05c08934d26188055390fd5d18585d4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "50d4560079ce81909816053fea01038e5c72954e",
+      "infohash": "8824f605ef0a133a8c1a555575dd0f077ac561c2",
+      "infohash_v2": "4806c654753a62c0001443ff733f5997e05c08934d26188055390fd5d18585d4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T19:46:11.621Z",
+      "magnet": "magnet:?xt=urn:btih:8824f605ef0a133a8c1a555575dd0f077ac561c2&xt=urn:btmh:12204806c654753a62c0001443ff733f5997e05c08934d26188055390fd5d18585d4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTinyLlama-1.1B-Chat-v1.0-QC%2F50d4560079ce81909816053fea01038e5c72954e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8824f605ef0a133a8c1a555575dd0f077ac561c2&xt=urn:btmh:12204806c654753a62c0001443ff733f5997e05c08934d26188055390fd5d18585d4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTinyLlama-1.1B-Chat-v1.0-QC%2F50d4560079ce81909816053fea01038e5c72954e%2F"
+  ],
+  "torrents": []
+}

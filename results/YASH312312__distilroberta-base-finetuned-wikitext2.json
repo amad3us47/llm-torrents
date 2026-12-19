@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YASH312312/distilroberta-base-finetuned-wikitext2",
+  "fetched_at": "2026-12-19T06:50:28.088530+00:00",
+  "owner": "YASH312312",
+  "model": "distilroberta-base-finetuned-wikitext2",
+  "swarms": [
+    {
+      "id": "ac94660b-bfe7-4244-97f8-6cefadfd014a",
+      "revision": "7ce18d309a12cb877f5a3bdb9025213bba3ef403",
+      "magnet": "magnet:?xt=urn:btih:a6129dfb59e11b53cc94141c841c907b4aab13e6&xt=urn:btmh:122075639daf68a954f01400a66b83bfcbd07d394671ae1a34370d4ae66f61ebf586&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYASH312312%2Fdistilroberta-base-finetuned-wikitext2%2F7ce18d309a12cb877f5a3bdb9025213bba3ef403%2F",
+      "infohash": "a6129dfb59e11b53cc94141c841c907b4aab13e6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T20:18:36.396Z",
+      "infohashV2": "75639daf68a954f01400a66b83bfcbd07d394671ae1a34370d4ae66f61ebf586",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7ce18d309a12cb877f5a3bdb9025213bba3ef403",
+      "infohash": "a6129dfb59e11b53cc94141c841c907b4aab13e6",
+      "infohash_v2": "75639daf68a954f01400a66b83bfcbd07d394671ae1a34370d4ae66f61ebf586",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T20:18:36.396Z",
+      "magnet": "magnet:?xt=urn:btih:a6129dfb59e11b53cc94141c841c907b4aab13e6&xt=urn:btmh:122075639daf68a954f01400a66b83bfcbd07d394671ae1a34370d4ae66f61ebf586&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYASH312312%2Fdistilroberta-base-finetuned-wikitext2%2F7ce18d309a12cb877f5a3bdb9025213bba3ef403%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a6129dfb59e11b53cc94141c841c907b4aab13e6&xt=urn:btmh:122075639daf68a954f01400a66b83bfcbd07d394671ae1a34370d4ae66f61ebf586&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYASH312312%2Fdistilroberta-base-finetuned-wikitext2%2F7ce18d309a12cb877f5a3bdb9025213bba3ef403%2F"
+  ],
+  "torrents": []
+}

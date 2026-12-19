@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen7-coder-35b-a3b-nvfp4",
+  "fetched_at": "2026-12-19T09:15:08.909904+00:00",
+  "owner": "zenlm",
+  "model": "zen7-coder-35b-a3b-nvfp4",
+  "swarms": [
+    {
+      "id": "6fd63cb7-c96c-463d-ab4f-db5d0885632d",
+      "revision": "29ca56a2b457f6807ae02fc2d6983f99706bded1",
+      "magnet": "magnet:?xt=urn:btih:3bc64bf01ee47e23099210b08b29f9fac4c7e891&xt=urn:btmh:12207c97801af95f549dcf33d0188166f5c3558325bd05ef6dcb062f7639f2158aa4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-coder-35b-a3b-nvfp4%2F29ca56a2b457f6807ae02fc2d6983f99706bded1%2F",
+      "infohash": "3bc64bf01ee47e23099210b08b29f9fac4c7e891",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T05:04:13.056Z",
+      "infohashV2": "7c97801af95f549dcf33d0188166f5c3558325bd05ef6dcb062f7639f2158aa4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "29ca56a2b457f6807ae02fc2d6983f99706bded1",
+      "infohash": "3bc64bf01ee47e23099210b08b29f9fac4c7e891",
+      "infohash_v2": "7c97801af95f549dcf33d0188166f5c3558325bd05ef6dcb062f7639f2158aa4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T05:04:13.056Z",
+      "magnet": "magnet:?xt=urn:btih:3bc64bf01ee47e23099210b08b29f9fac4c7e891&xt=urn:btmh:12207c97801af95f549dcf33d0188166f5c3558325bd05ef6dcb062f7639f2158aa4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-coder-35b-a3b-nvfp4%2F29ca56a2b457f6807ae02fc2d6983f99706bded1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3bc64bf01ee47e23099210b08b29f9fac4c7e891&xt=urn:btmh:12207c97801af95f549dcf33d0188166f5c3558325bd05ef6dcb062f7639f2158aa4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-coder-35b-a3b-nvfp4%2F29ca56a2b457f6807ae02fc2d6983f99706bded1%2F"
+  ],
+  "torrents": []
+}

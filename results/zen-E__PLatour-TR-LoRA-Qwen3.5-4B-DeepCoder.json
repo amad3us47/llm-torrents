@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zen-E/PLatour-TR-LoRA-Qwen3.5-4B-DeepCoder",
+  "fetched_at": "2026-12-19T09:13:43.839462+00:00",
+  "owner": "zen-E",
+  "model": "PLatour-TR-LoRA-Qwen3.5-4B-DeepCoder",
+  "swarms": [
+    {
+      "id": "d791aae9-8b51-46ba-ad6d-0517f152597d",
+      "revision": "e351d014344ae330a0dc61d1de87b5003bd0aafc",
+      "magnet": "magnet:?xt=urn:btih:7fa58fe8994f2b0bd1f2aa65aab683a36f029698&xt=urn:btmh:1220d5ccd5f32378b2b7cf114f9197854c39d3ee05388dd871db2d91c9a37bacfafa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-TR-LoRA-Qwen3.5-4B-DeepCoder%2Fe351d014344ae330a0dc61d1de87b5003bd0aafc%2F",
+      "infohash": "7fa58fe8994f2b0bd1f2aa65aab683a36f029698",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T03:51:53.911Z",
+      "infohashV2": "d5ccd5f32378b2b7cf114f9197854c39d3ee05388dd871db2d91c9a37bacfafa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e351d014344ae330a0dc61d1de87b5003bd0aafc",
+      "infohash": "7fa58fe8994f2b0bd1f2aa65aab683a36f029698",
+      "infohash_v2": "d5ccd5f32378b2b7cf114f9197854c39d3ee05388dd871db2d91c9a37bacfafa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T03:51:53.911Z",
+      "magnet": "magnet:?xt=urn:btih:7fa58fe8994f2b0bd1f2aa65aab683a36f029698&xt=urn:btmh:1220d5ccd5f32378b2b7cf114f9197854c39d3ee05388dd871db2d91c9a37bacfafa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-TR-LoRA-Qwen3.5-4B-DeepCoder%2Fe351d014344ae330a0dc61d1de87b5003bd0aafc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7fa58fe8994f2b0bd1f2aa65aab683a36f029698&xt=urn:btmh:1220d5ccd5f32378b2b7cf114f9197854c39d3ee05388dd871db2d91c9a37bacfafa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-TR-LoRA-Qwen3.5-4B-DeepCoder%2Fe351d014344ae330a0dc61d1de87b5003bd0aafc%2F"
+  ],
+  "torrents": []
+}

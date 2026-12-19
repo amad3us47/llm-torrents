@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerofata/G4-LuneLight-31B",
+  "fetched_at": "2026-12-19T09:22:14.348185+00:00",
+  "owner": "zerofata",
+  "model": "G4-LuneLight-31B",
+  "swarms": [
+    {
+      "id": "59f8ef8f-f34d-4f83-8b62-e23f2e347f01",
+      "revision": "eb2b45c5c682cb17d3947b502fd67be61ef99804",
+      "magnet": "magnet:?xt=urn:btih:c499196fac3fd2b9eea7da3dad320ce6de370e07&xt=urn:btmh:12208031fd37a377f4c1266f4f233d62e9d00e9ef6e094ad2c238ee2111688b8f100&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-LuneLight-31B%2Feb2b45c5c682cb17d3947b502fd67be61ef99804%2F",
+      "infohash": "c499196fac3fd2b9eea7da3dad320ce6de370e07",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-26T07:13:09.832Z",
+      "infohashV2": "8031fd37a377f4c1266f4f233d62e9d00e9ef6e094ad2c238ee2111688b8f100",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eb2b45c5c682cb17d3947b502fd67be61ef99804",
+      "infohash": "c499196fac3fd2b9eea7da3dad320ce6de370e07",
+      "infohash_v2": "8031fd37a377f4c1266f4f233d62e9d00e9ef6e094ad2c238ee2111688b8f100",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-26T07:13:09.832Z",
+      "magnet": "magnet:?xt=urn:btih:c499196fac3fd2b9eea7da3dad320ce6de370e07&xt=urn:btmh:12208031fd37a377f4c1266f4f233d62e9d00e9ef6e094ad2c238ee2111688b8f100&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-LuneLight-31B%2Feb2b45c5c682cb17d3947b502fd67be61ef99804%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c499196fac3fd2b9eea7da3dad320ce6de370e07&xt=urn:btmh:12208031fd37a377f4c1266f4f233d62e9d00e9ef6e094ad2c238ee2111688b8f100&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-LuneLight-31B%2Feb2b45c5c682cb17d3947b502fd67be61ef99804%2F"
+  ],
+  "torrents": []
+}

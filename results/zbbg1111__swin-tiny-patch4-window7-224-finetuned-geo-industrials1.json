@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zbbg1111/swin-tiny-patch4-window7-224-finetuned-geo-industrials1",
+  "fetched_at": "2026-12-19T09:01:02.988352+00:00",
+  "owner": "zbbg1111",
+  "model": "swin-tiny-patch4-window7-224-finetuned-geo-industrials1",
+  "swarms": [
+    {
+      "id": "9df55ebd-98c1-4ca7-8c44-fc9f0c3baad1",
+      "revision": "5616cf6c070b1236375715fcf6b319c2dbd5babf",
+      "magnet": "magnet:?xt=urn:btih:5a8e8b07147236f424253566b145a53d43cc0f0b&xt=urn:btmh:1220d125a661e1598cf7280ec990d180d65ab43329c5bdffefbbd5e9e4ba0a6480f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbbg1111%2Fswin-tiny-patch4-window7-224-finetuned-geo-industrials1%2F5616cf6c070b1236375715fcf6b319c2dbd5babf%2F",
+      "infohash": "5a8e8b07147236f424253566b145a53d43cc0f0b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-03T01:49:36.531Z",
+      "infohashV2": "d125a661e1598cf7280ec990d180d65ab43329c5bdffefbbd5e9e4ba0a6480f0",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5616cf6c070b1236375715fcf6b319c2dbd5babf",
+      "infohash": "5a8e8b07147236f424253566b145a53d43cc0f0b",
+      "infohash_v2": "d125a661e1598cf7280ec990d180d65ab43329c5bdffefbbd5e9e4ba0a6480f0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-03T01:49:36.531Z",
+      "magnet": "magnet:?xt=urn:btih:5a8e8b07147236f424253566b145a53d43cc0f0b&xt=urn:btmh:1220d125a661e1598cf7280ec990d180d65ab43329c5bdffefbbd5e9e4ba0a6480f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbbg1111%2Fswin-tiny-patch4-window7-224-finetuned-geo-industrials1%2F5616cf6c070b1236375715fcf6b319c2dbd5babf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5a8e8b07147236f424253566b145a53d43cc0f0b&xt=urn:btmh:1220d125a661e1598cf7280ec990d180d65ab43329c5bdffefbbd5e9e4ba0a6480f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzbbg1111%2Fswin-tiny-patch4-window7-224-finetuned-geo-industrials1%2F5616cf6c070b1236375715fcf6b319c2dbd5babf%2F"
+  ],
+  "torrents": []
+}

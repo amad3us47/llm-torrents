@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/phi-4-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:06:01.985849+00:00",
+  "owner": "Xylolabs",
+  "model": "phi-4-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "6cbe377e-decd-4556-87f2-0c8a9f84c6e4",
+      "revision": "b60e040fe440018ba22c2ab0b578bb36e7a94b82",
+      "magnet": "magnet:?xt=urn:btih:e4fa00c3cf846e7279ec3945aef9878b23d2f7ac&xt=urn:btmh:12202adb2be3a9f11be4c6e4ea3986d38ea497fafc7e706818c4e46700d7de567955&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fphi-4-Tenstorrent-Tensix%2Fb60e040fe440018ba22c2ab0b578bb36e7a94b82%2F",
+      "infohash": "e4fa00c3cf846e7279ec3945aef9878b23d2f7ac",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T11:49:05.060Z",
+      "infohashV2": "2adb2be3a9f11be4c6e4ea3986d38ea497fafc7e706818c4e46700d7de567955",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b60e040fe440018ba22c2ab0b578bb36e7a94b82",
+      "infohash": "e4fa00c3cf846e7279ec3945aef9878b23d2f7ac",
+      "infohash_v2": "2adb2be3a9f11be4c6e4ea3986d38ea497fafc7e706818c4e46700d7de567955",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T11:49:05.060Z",
+      "magnet": "magnet:?xt=urn:btih:e4fa00c3cf846e7279ec3945aef9878b23d2f7ac&xt=urn:btmh:12202adb2be3a9f11be4c6e4ea3986d38ea497fafc7e706818c4e46700d7de567955&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fphi-4-Tenstorrent-Tensix%2Fb60e040fe440018ba22c2ab0b578bb36e7a94b82%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e4fa00c3cf846e7279ec3945aef9878b23d2f7ac&xt=urn:btmh:12202adb2be3a9f11be4c6e4ea3986d38ea497fafc7e706818c4e46700d7de567955&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fphi-4-Tenstorrent-Tensix%2Fb60e040fe440018ba22c2ab0b578bb36e7a94b82%2F"
+  ],
+  "torrents": []
+}

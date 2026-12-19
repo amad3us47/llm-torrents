@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yvliet/perron-gemma4-e2b-lora",
+  "fetched_at": "2026-12-19T08:46:02.218457+00:00",
+  "owner": "yvliet",
+  "model": "perron-gemma4-e2b-lora",
+  "swarms": [
+    {
+      "id": "e2c6e76f-4fec-40a3-8ce2-eafa16966022",
+      "revision": "11d408c09746dc90f5d4f4cf318de00c13b4c571",
+      "magnet": "magnet:?xt=urn:btih:bc0f27af92d286b745e7ff9ab2b60d2a15dd02b2&xt=urn:btmh:12208cb92f7ce7574c4d3ac0cddbd3becc83f21a58f3196e27fc005f5e9a9def7da8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvliet%2Fperron-gemma4-e2b-lora%2F11d408c09746dc90f5d4f4cf318de00c13b4c571%2F",
+      "infohash": "bc0f27af92d286b745e7ff9ab2b60d2a15dd02b2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T11:22:27.605Z",
+      "infohashV2": "8cb92f7ce7574c4d3ac0cddbd3becc83f21a58f3196e27fc005f5e9a9def7da8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "11d408c09746dc90f5d4f4cf318de00c13b4c571",
+      "infohash": "bc0f27af92d286b745e7ff9ab2b60d2a15dd02b2",
+      "infohash_v2": "8cb92f7ce7574c4d3ac0cddbd3becc83f21a58f3196e27fc005f5e9a9def7da8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T11:22:27.605Z",
+      "magnet": "magnet:?xt=urn:btih:bc0f27af92d286b745e7ff9ab2b60d2a15dd02b2&xt=urn:btmh:12208cb92f7ce7574c4d3ac0cddbd3becc83f21a58f3196e27fc005f5e9a9def7da8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvliet%2Fperron-gemma4-e2b-lora%2F11d408c09746dc90f5d4f4cf318de00c13b4c571%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bc0f27af92d286b745e7ff9ab2b60d2a15dd02b2&xt=urn:btmh:12208cb92f7ce7574c4d3ac0cddbd3becc83f21a58f3196e27fc005f5e9a9def7da8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvliet%2Fperron-gemma4-e2b-lora%2F11d408c09746dc90f5d4f4cf318de00c13b4c571%2F"
+  ],
+  "torrents": []
+}

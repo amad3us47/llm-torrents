@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yannelli/d1-3b-code-review-decisions",
+  "fetched_at": "2026-12-19T06:45:58.487325+00:00",
+  "owner": "yannelli",
+  "model": "d1-3b-code-review-decisions",
+  "swarms": [
+    {
+      "id": "828652b5-4ebc-4734-9ff2-8a31cc94a234",
+      "revision": "047a67d224c6d90767dddea3712ee8af434eaff3",
+      "magnet": "",
+      "infohash": "f805cfce3bd528466b941045088e8d05532621cc",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-17T18:39:04.807Z",
+      "infohashV2": "dced01adb7d5e9def2121c5df34b47a3fc2f88c3652f11a098d36ff951c633ec",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "047a67d224c6d90767dddea3712ee8af434eaff3",
+      "infohash": "f805cfce3bd528466b941045088e8d05532621cc",
+      "infohash_v2": "dced01adb7d5e9def2121c5df34b47a3fc2f88c3652f11a098d36ff951c633ec",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-17T18:39:04.807Z",
+      "magnet": "magnet:?xt=urn:btih:f805cfce3bd528466b941045088e8d05532621cc&dn=d1-3b-code-review-decisions"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f805cfce3bd528466b941045088e8d05532621cc&dn=d1-3b-code-review-decisions"
+  ],
+  "torrents": []
+}

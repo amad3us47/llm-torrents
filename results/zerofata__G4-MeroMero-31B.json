@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerofata/G4-MeroMero-31B",
+  "fetched_at": "2026-12-19T09:22:25.925717+00:00",
+  "owner": "zerofata",
+  "model": "G4-MeroMero-31B",
+  "swarms": [
+    {
+      "id": "8e02cec4-62ee-4d3a-ac5d-a316a039d356",
+      "revision": "35611a07fb1a13fe8c9d926b9e7337dd63c5e4ca",
+      "magnet": "magnet:?xt=urn:btih:acfccc1db8081b2cb6d36f653e98abb09074c82b&xt=urn:btmh:12209bcc6951ce225acf63728cc82ee7e7f90faa4364dd21911182cfdf0a280c2f26&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-31B%2F35611a07fb1a13fe8c9d926b9e7337dd63c5e4ca%2F",
+      "infohash": "acfccc1db8081b2cb6d36f653e98abb09074c82b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T15:32:00.223Z",
+      "infohashV2": "9bcc6951ce225acf63728cc82ee7e7f90faa4364dd21911182cfdf0a280c2f26",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "35611a07fb1a13fe8c9d926b9e7337dd63c5e4ca",
+      "infohash": "acfccc1db8081b2cb6d36f653e98abb09074c82b",
+      "infohash_v2": "9bcc6951ce225acf63728cc82ee7e7f90faa4364dd21911182cfdf0a280c2f26",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T15:32:00.223Z",
+      "magnet": "magnet:?xt=urn:btih:acfccc1db8081b2cb6d36f653e98abb09074c82b&xt=urn:btmh:12209bcc6951ce225acf63728cc82ee7e7f90faa4364dd21911182cfdf0a280c2f26&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-31B%2F35611a07fb1a13fe8c9d926b9e7337dd63c5e4ca%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:acfccc1db8081b2cb6d36f653e98abb09074c82b&xt=urn:btmh:12209bcc6951ce225acf63728cc82ee7e7f90faa4364dd21911182cfdf0a280c2f26&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-31B%2F35611a07fb1a13fe8c9d926b9e7337dd63c5e4ca%2F"
+  ],
+  "torrents": []
+}

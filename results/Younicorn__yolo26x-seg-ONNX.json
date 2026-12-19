@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/yolo26x-seg-ONNX",
+  "fetched_at": "2026-12-19T07:57:44.656310+00:00",
+  "owner": "Younicorn",
+  "model": "yolo26x-seg-ONNX",
+  "swarms": [
+    {
+      "id": "f15da3f9-ee7b-4b4f-bfbe-7bc1bba1ac89",
+      "revision": "a806bfba51b18c1065f8ca71999060f92e44c632",
+      "magnet": "magnet:?xt=urn:btih:75e6d31de5e662e387602f0ef0146bab96534d29&xt=urn:btmh:122000945714c8ad3c698a314901dea0c279aaa80eb27879b94159e00f2efb202a9a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo26x-seg-ONNX%2Fa806bfba51b18c1065f8ca71999060f92e44c632%2F",
+      "infohash": "75e6d31de5e662e387602f0ef0146bab96534d29",
+      "license": "agpl-3.0",
+      "reviewedAt": "2026-12-12T01:39:42.570Z",
+      "infohashV2": "00945714c8ad3c698a314901dea0c279aaa80eb27879b94159e00f2efb202a9a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a806bfba51b18c1065f8ca71999060f92e44c632",
+      "infohash": "75e6d31de5e662e387602f0ef0146bab96534d29",
+      "infohash_v2": "00945714c8ad3c698a314901dea0c279aaa80eb27879b94159e00f2efb202a9a",
+      "license": "agpl-3.0",
+      "reviewed_at": "2026-12-12T01:39:42.570Z",
+      "magnet": "magnet:?xt=urn:btih:75e6d31de5e662e387602f0ef0146bab96534d29&xt=urn:btmh:122000945714c8ad3c698a314901dea0c279aaa80eb27879b94159e00f2efb202a9a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo26x-seg-ONNX%2Fa806bfba51b18c1065f8ca71999060f92e44c632%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:75e6d31de5e662e387602f0ef0146bab96534d29&xt=urn:btmh:122000945714c8ad3c698a314901dea0c279aaa80eb27879b94159e00f2efb202a9a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo26x-seg-ONNX%2Fa806bfba51b18c1065f8ca71999060f92e44c632%2F"
+  ],
+  "torrents": []
+}

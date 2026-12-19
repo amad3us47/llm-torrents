@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/d1-omni-600M-ONNX",
+  "fetched_at": "2026-12-19T07:52:47.669203+00:00",
+  "owner": "Younicorn",
+  "model": "d1-omni-600M-ONNX",
+  "swarms": [
+    {
+      "id": "71cf9f76-5254-41b5-b885-1356ed24ba17",
+      "revision": "252e2b6862d37a14d64b7c966a4366bf354db300",
+      "magnet": "",
+      "infohash": "1f6f3da33122ca940b36c1f3f3bc0206ea203663",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-12T03:44:02.689Z",
+      "infohashV2": "7c224eef1eb7cc12e33f31b723272da23c5921e958047d83deaa8535665cde62",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "252e2b6862d37a14d64b7c966a4366bf354db300",
+      "infohash": "1f6f3da33122ca940b36c1f3f3bc0206ea203663",
+      "infohash_v2": "7c224eef1eb7cc12e33f31b723272da23c5921e958047d83deaa8535665cde62",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-12T03:44:02.689Z",
+      "magnet": "magnet:?xt=urn:btih:1f6f3da33122ca940b36c1f3f3bc0206ea203663&dn=d1-omni-600M-ONNX"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1f6f3da33122ca940b36c1f3f3bc0206ea203663&dn=d1-omni-600M-ONNX"
+  ],
+  "torrents": []
+}

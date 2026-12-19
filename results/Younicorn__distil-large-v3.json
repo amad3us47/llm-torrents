@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/distil-large-v3",
+  "fetched_at": "2026-12-19T07:52:56.606940+00:00",
+  "owner": "Younicorn",
+  "model": "distil-large-v3",
+  "swarms": [
+    {
+      "id": "d06d623a-8bc4-4e0a-a68b-d3c2899230f0",
+      "revision": "c87cdd42e5f0fdb8f18b4ca1ef470d501928589a",
+      "magnet": "magnet:?xt=urn:btih:9b82bb8d58202c5cb622d03b72200166acce417a&xt=urn:btmh:1220543d1a0797d1daa03c40bbc552df1499dbf5721415f6abb440e2a5d65c7aa925&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistil-large-v3%2Fc87cdd42e5f0fdb8f18b4ca1ef470d501928589a%2F",
+      "infohash": "9b82bb8d58202c5cb622d03b72200166acce417a",
+      "license": "mit",
+      "reviewedAt": "2026-12-05T14:43:43.583Z",
+      "infohashV2": "543d1a0797d1daa03c40bbc552df1499dbf5721415f6abb440e2a5d65c7aa925",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c87cdd42e5f0fdb8f18b4ca1ef470d501928589a",
+      "infohash": "9b82bb8d58202c5cb622d03b72200166acce417a",
+      "infohash_v2": "543d1a0797d1daa03c40bbc552df1499dbf5721415f6abb440e2a5d65c7aa925",
+      "license": "mit",
+      "reviewed_at": "2026-12-05T14:43:43.583Z",
+      "magnet": "magnet:?xt=urn:btih:9b82bb8d58202c5cb622d03b72200166acce417a&xt=urn:btmh:1220543d1a0797d1daa03c40bbc552df1499dbf5721415f6abb440e2a5d65c7aa925&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistil-large-v3%2Fc87cdd42e5f0fdb8f18b4ca1ef470d501928589a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9b82bb8d58202c5cb622d03b72200166acce417a&xt=urn:btmh:1220543d1a0797d1daa03c40bbc552df1499dbf5721415f6abb440e2a5d65c7aa925&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fdistil-large-v3%2Fc87cdd42e5f0fdb8f18b4ca1ef470d501928589a%2F"
+  ],
+  "torrents": []
+}

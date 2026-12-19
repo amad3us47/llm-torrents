@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yschoi31/Qwen1.5-MoE-A2.7B-Eagle3",
+  "fetched_at": "2026-12-19T08:10:42.393976+00:00",
+  "owner": "yschoi31",
+  "model": "Qwen1.5-MoE-A2.7B-Eagle3",
+  "swarms": [
+    {
+      "id": "6de66d1f-48ba-404f-9a44-72624f295eb8",
+      "revision": "83a55ed8cad286940f8cf91576ae4828860ad907",
+      "magnet": "magnet:?xt=urn:btih:39944720e3bf544439ab1a24732a01a0ed968852&xt=urn:btmh:1220eaf59c19e7959c90e25aec2c940d4fa1a2db7dbe8dd1aa0f03cdcb34b824cfc6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyschoi31%2FQwen1.5-MoE-A2.7B-Eagle3%2F83a55ed8cad286940f8cf91576ae4828860ad907%2F",
+      "infohash": "39944720e3bf544439ab1a24732a01a0ed968852",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T07:06:03.473Z",
+      "infohashV2": "eaf59c19e7959c90e25aec2c940d4fa1a2db7dbe8dd1aa0f03cdcb34b824cfc6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "83a55ed8cad286940f8cf91576ae4828860ad907",
+      "infohash": "39944720e3bf544439ab1a24732a01a0ed968852",
+      "infohash_v2": "eaf59c19e7959c90e25aec2c940d4fa1a2db7dbe8dd1aa0f03cdcb34b824cfc6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T07:06:03.473Z",
+      "magnet": "magnet:?xt=urn:btih:39944720e3bf544439ab1a24732a01a0ed968852&xt=urn:btmh:1220eaf59c19e7959c90e25aec2c940d4fa1a2db7dbe8dd1aa0f03cdcb34b824cfc6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyschoi31%2FQwen1.5-MoE-A2.7B-Eagle3%2F83a55ed8cad286940f8cf91576ae4828860ad907%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:39944720e3bf544439ab1a24732a01a0ed968852&xt=urn:btmh:1220eaf59c19e7959c90e25aec2c940d4fa1a2db7dbe8dd1aa0f03cdcb34b824cfc6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyschoi31%2FQwen1.5-MoE-A2.7B-Eagle3%2F83a55ed8cad286940f8cf91576ae4828860ad907%2F"
+  ],
+  "torrents": []
+}

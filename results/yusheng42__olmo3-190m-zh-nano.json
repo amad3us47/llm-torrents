@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yusheng42/olmo3-190m-zh-nano",
+  "fetched_at": "2026-12-19T08:38:16.071009+00:00",
+  "owner": "yusheng42",
+  "model": "olmo3-190m-zh-nano",
+  "swarms": [
+    {
+      "id": "65db5644-4bfb-4acc-b863-03d43487002c",
+      "revision": "e6cf7c4bac17bc4f12a6492c3f5111a2dc5080c1",
+      "magnet": "magnet:?xt=urn:btih:950ade47a5013c496b60a898cdbf1b7364aff84e&xt=urn:btmh:1220617e30d79a1aa48b4db89460152cb6a5295d0facf3233332186c641d6965ccd2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusheng42%2Folmo3-190m-zh-nano%2Fe6cf7c4bac17bc4f12a6492c3f5111a2dc5080c1%2F",
+      "infohash": "950ade47a5013c496b60a898cdbf1b7364aff84e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T23:13:30.921Z",
+      "infohashV2": "617e30d79a1aa48b4db89460152cb6a5295d0facf3233332186c641d6965ccd2",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e6cf7c4bac17bc4f12a6492c3f5111a2dc5080c1",
+      "infohash": "950ade47a5013c496b60a898cdbf1b7364aff84e",
+      "infohash_v2": "617e30d79a1aa48b4db89460152cb6a5295d0facf3233332186c641d6965ccd2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T23:13:30.921Z",
+      "magnet": "magnet:?xt=urn:btih:950ade47a5013c496b60a898cdbf1b7364aff84e&xt=urn:btmh:1220617e30d79a1aa48b4db89460152cb6a5295d0facf3233332186c641d6965ccd2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusheng42%2Folmo3-190m-zh-nano%2Fe6cf7c4bac17bc4f12a6492c3f5111a2dc5080c1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:950ade47a5013c496b60a898cdbf1b7364aff84e&xt=urn:btmh:1220617e30d79a1aa48b4db89460152cb6a5295d0facf3233332186c641d6965ccd2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusheng42%2Folmo3-190m-zh-nano%2Fe6cf7c4bac17bc4f12a6492c3f5111a2dc5080c1%2F"
+  ],
+  "torrents": []
+}

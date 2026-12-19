@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Ornith-1.5-9B-GGUF",
+  "fetched_at": "2026-12-19T06:04:48.362036+00:00",
+  "owner": "Xylolabs",
+  "model": "Ornith-1.5-9B-GGUF",
+  "swarms": [
+    {
+      "id": "bab7715a-fab5-4b3a-afb5-4db813c523aa",
+      "revision": "1c3ef0eed8081096b087faf4d8da45dcee5e94af",
+      "magnet": "magnet:?xt=urn:btih:00d5ae842410ae186d0be891fcda118b66c017a4&xt=urn:btmh:12202b4599872d426b42baa2df7e15ac026ad45ff8651afa2b49f6556cd309b8b953&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-9B-GGUF%2F1c3ef0eed8081096b087faf4d8da45dcee5e94af%2F",
+      "infohash": "00d5ae842410ae186d0be891fcda118b66c017a4",
+      "license": "mit",
+      "reviewedAt": "2026-12-09T05:07:40.837Z",
+      "infohashV2": "2b4599872d426b42baa2df7e15ac026ad45ff8651afa2b49f6556cd309b8b953",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1c3ef0eed8081096b087faf4d8da45dcee5e94af",
+      "infohash": "00d5ae842410ae186d0be891fcda118b66c017a4",
+      "infohash_v2": "2b4599872d426b42baa2df7e15ac026ad45ff8651afa2b49f6556cd309b8b953",
+      "license": "mit",
+      "reviewed_at": "2026-12-09T05:07:40.837Z",
+      "magnet": "magnet:?xt=urn:btih:00d5ae842410ae186d0be891fcda118b66c017a4&xt=urn:btmh:12202b4599872d426b42baa2df7e15ac026ad45ff8651afa2b49f6556cd309b8b953&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-9B-GGUF%2F1c3ef0eed8081096b087faf4d8da45dcee5e94af%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:00d5ae842410ae186d0be891fcda118b66c017a4&xt=urn:btmh:12202b4599872d426b42baa2df7e15ac026ad45ff8651afa2b49f6556cd309b8b953&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-9B-GGUF%2F1c3ef0eed8081096b087faf4d8da45dcee5e94af%2F"
+  ],
+  "torrents": []
+}

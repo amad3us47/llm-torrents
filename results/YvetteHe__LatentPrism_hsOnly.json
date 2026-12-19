@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YvetteHe/LatentPrism_hsOnly",
+  "fetched_at": "2026-12-19T08:46:00.344631+00:00",
+  "owner": "YvetteHe",
+  "model": "LatentPrism_hsOnly",
+  "swarms": [
+    {
+      "id": "48be3a1f-c978-481d-af0e-4d66fe8b3c31",
+      "revision": "ad1d87b6834af005f4def59bc9fba29c18767fe3",
+      "magnet": "magnet:?xt=urn:btih:ecbc31476d631e33f769e31564ab974a36afadf0&xt=urn:btmh:12202cefc6f990cb14f34658d6974ea27b2ca8c52004e71578f3ea1b6190178fb41c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYvetteHe%2FLatentPrism_hsOnly%2Fad1d87b6834af005f4def59bc9fba29c18767fe3%2F",
+      "infohash": "ecbc31476d631e33f769e31564ab974a36afadf0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T08:49:00.539Z",
+      "infohashV2": "2cefc6f990cb14f34658d6974ea27b2ca8c52004e71578f3ea1b6190178fb41c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ad1d87b6834af005f4def59bc9fba29c18767fe3",
+      "infohash": "ecbc31476d631e33f769e31564ab974a36afadf0",
+      "infohash_v2": "2cefc6f990cb14f34658d6974ea27b2ca8c52004e71578f3ea1b6190178fb41c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T08:49:00.539Z",
+      "magnet": "magnet:?xt=urn:btih:ecbc31476d631e33f769e31564ab974a36afadf0&xt=urn:btmh:12202cefc6f990cb14f34658d6974ea27b2ca8c52004e71578f3ea1b6190178fb41c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYvetteHe%2FLatentPrism_hsOnly%2Fad1d87b6834af005f4def59bc9fba29c18767fe3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ecbc31476d631e33f769e31564ab974a36afadf0&xt=urn:btmh:12202cefc6f990cb14f34658d6974ea27b2ca8c52004e71578f3ea1b6190178fb41c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYvetteHe%2FLatentPrism_hsOnly%2Fad1d87b6834af005f4def59bc9fba29c18767fe3%2F"
+  ],
+  "torrents": []
+}

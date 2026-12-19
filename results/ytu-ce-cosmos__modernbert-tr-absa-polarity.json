@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/modernbert-tr-absa-polarity",
+  "fetched_at": "2026-12-19T08:18:58.243901+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "modernbert-tr-absa-polarity",
+  "swarms": [
+    {
+      "id": "b9467494-dc36-4962-b4d7-f59e586ced5b",
+      "revision": "d7ff005a43b3f2213653c32e1e7c805b231d7b9a",
+      "magnet": "magnet:?xt=urn:btih:ec4004b20a2dc7f50d84c9961c84ea99ec6f4a84&xt=urn:btmh:1220afd94fe9f2acc825743f079ff3ba65ce5964deffdbdb426286807a29bf671490&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-absa-polarity%2Fd7ff005a43b3f2213653c32e1e7c805b231d7b9a%2F",
+      "infohash": "ec4004b20a2dc7f50d84c9961c84ea99ec6f4a84",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T08:07:51.700Z",
+      "infohashV2": "afd94fe9f2acc825743f079ff3ba65ce5964deffdbdb426286807a29bf671490",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d7ff005a43b3f2213653c32e1e7c805b231d7b9a",
+      "infohash": "ec4004b20a2dc7f50d84c9961c84ea99ec6f4a84",
+      "infohash_v2": "afd94fe9f2acc825743f079ff3ba65ce5964deffdbdb426286807a29bf671490",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T08:07:51.700Z",
+      "magnet": "magnet:?xt=urn:btih:ec4004b20a2dc7f50d84c9961c84ea99ec6f4a84&xt=urn:btmh:1220afd94fe9f2acc825743f079ff3ba65ce5964deffdbdb426286807a29bf671490&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-absa-polarity%2Fd7ff005a43b3f2213653c32e1e7c805b231d7b9a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ec4004b20a2dc7f50d84c9961c84ea99ec6f4a84&xt=urn:btmh:1220afd94fe9f2acc825743f079ff3ba65ce5964deffdbdb426286807a29bf671490&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-absa-polarity%2Fd7ff005a43b3f2213653c32e1e7c805b231d7b9a%2F"
+  ],
+  "torrents": []
+}

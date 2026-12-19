@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/gte-modernbert-base-ONNX",
+  "fetched_at": "2026-12-19T07:53:40.653391+00:00",
+  "owner": "Younicorn",
+  "model": "gte-modernbert-base-ONNX",
+  "swarms": [
+    {
+      "id": "cf485f17-cf09-4024-991b-7b143abf426c",
+      "revision": "458273f3690e064b4833e398cab806566fed6bc9",
+      "magnet": "magnet:?xt=urn:btih:dab1fce86d312efc1c87a19b8c2733b517e1236e&xt=urn:btmh:12207d5d520571ce2cf8eb7b40e5d0b31c5cb30fd107e917d1b8b7aa89872a30056d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fgte-modernbert-base-ONNX%2F458273f3690e064b4833e398cab806566fed6bc9%2F",
+      "infohash": "dab1fce86d312efc1c87a19b8c2733b517e1236e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T02:41:20.582Z",
+      "infohashV2": "7d5d520571ce2cf8eb7b40e5d0b31c5cb30fd107e917d1b8b7aa89872a30056d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "458273f3690e064b4833e398cab806566fed6bc9",
+      "infohash": "dab1fce86d312efc1c87a19b8c2733b517e1236e",
+      "infohash_v2": "7d5d520571ce2cf8eb7b40e5d0b31c5cb30fd107e917d1b8b7aa89872a30056d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T02:41:20.582Z",
+      "magnet": "magnet:?xt=urn:btih:dab1fce86d312efc1c87a19b8c2733b517e1236e&xt=urn:btmh:12207d5d520571ce2cf8eb7b40e5d0b31c5cb30fd107e917d1b8b7aa89872a30056d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fgte-modernbert-base-ONNX%2F458273f3690e064b4833e398cab806566fed6bc9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dab1fce86d312efc1c87a19b8c2733b517e1236e&xt=urn:btmh:12207d5d520571ce2cf8eb7b40e5d0b31c5cb30fd107e917d1b8b7aa89872a30056d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fgte-modernbert-base-ONNX%2F458273f3690e064b4833e398cab806566fed6bc9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zapp926/Qwen3.8-27B-Munger-LoRA",
+  "fetched_at": "2026-12-19T08:58:40.267647+00:00",
+  "owner": "zapp926",
+  "model": "Qwen3.8-27B-Munger-LoRA",
+  "swarms": [
+    {
+      "id": "472a59f5-dd6f-4ccb-91e1-b73bb2deac6c",
+      "revision": "4764d28f525596f20c6e9e76615e14f6effa12b3",
+      "magnet": "magnet:?xt=urn:btih:dcaba9f4a9c76307f2108833c73a09efea850d5d&xt=urn:btmh:1220d7f58fcc12040ecbe2506ef225a0e6aa108ebf7e3333f18d562cb6f64166d3d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzapp926%2FQwen3.8-27B-Munger-LoRA%2F4764d28f525596f20c6e9e76615e14f6effa12b3%2F",
+      "infohash": "dcaba9f4a9c76307f2108833c73a09efea850d5d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T23:39:32.491Z",
+      "infohashV2": "d7f58fcc12040ecbe2506ef225a0e6aa108ebf7e3333f18d562cb6f64166d3d7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4764d28f525596f20c6e9e76615e14f6effa12b3",
+      "infohash": "dcaba9f4a9c76307f2108833c73a09efea850d5d",
+      "infohash_v2": "d7f58fcc12040ecbe2506ef225a0e6aa108ebf7e3333f18d562cb6f64166d3d7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T23:39:32.491Z",
+      "magnet": "magnet:?xt=urn:btih:dcaba9f4a9c76307f2108833c73a09efea850d5d&xt=urn:btmh:1220d7f58fcc12040ecbe2506ef225a0e6aa108ebf7e3333f18d562cb6f64166d3d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzapp926%2FQwen3.8-27B-Munger-LoRA%2F4764d28f525596f20c6e9e76615e14f6effa12b3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dcaba9f4a9c76307f2108833c73a09efea850d5d&xt=urn:btmh:1220d7f58fcc12040ecbe2506ef225a0e6aa108ebf7e3333f18d562cb6f64166d3d7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzapp926%2FQwen3.8-27B-Munger-LoRA%2F4764d28f525596f20c6e9e76615e14f6effa12b3%2F"
+  ],
+  "torrents": []
+}

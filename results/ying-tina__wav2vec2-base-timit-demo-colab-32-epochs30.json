@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ying-tina/wav2vec2-base-timit-demo-colab-32-epochs30",
+  "fetched_at": "2026-12-19T07:18:57.721345+00:00",
+  "owner": "ying-tina",
+  "model": "wav2vec2-base-timit-demo-colab-32-epochs30",
+  "swarms": [
+    {
+      "id": "8583f9d2-7f35-4069-8d32-751333f46975",
+      "revision": "9913ce3470d5619481f2b662558f65dbea94ff4b",
+      "magnet": "magnet:?xt=urn:btih:178660e164766bf90121b40c58206f99ebc2cf2d&xt=urn:btmh:1220f0e4cab9c662df4448ad576f58957c1757a1b4554ef394a78b2ef7764709f4bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fying-tina%2Fwav2vec2-base-timit-demo-colab-32-epochs30%2F9913ce3470d5619481f2b662558f65dbea94ff4b%2F",
+      "infohash": "178660e164766bf90121b40c58206f99ebc2cf2d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:36:24.255Z",
+      "infohashV2": "f0e4cab9c662df4448ad576f58957c1757a1b4554ef394a78b2ef7764709f4bd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9913ce3470d5619481f2b662558f65dbea94ff4b",
+      "infohash": "178660e164766bf90121b40c58206f99ebc2cf2d",
+      "infohash_v2": "f0e4cab9c662df4448ad576f58957c1757a1b4554ef394a78b2ef7764709f4bd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:36:24.255Z",
+      "magnet": "magnet:?xt=urn:btih:178660e164766bf90121b40c58206f99ebc2cf2d&xt=urn:btmh:1220f0e4cab9c662df4448ad576f58957c1757a1b4554ef394a78b2ef7764709f4bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fying-tina%2Fwav2vec2-base-timit-demo-colab-32-epochs30%2F9913ce3470d5619481f2b662558f65dbea94ff4b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:178660e164766bf90121b40c58206f99ebc2cf2d&xt=urn:btmh:1220f0e4cab9c662df4448ad576f58957c1757a1b4554ef394a78b2ef7764709f4bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fying-tina%2Fwav2vec2-base-timit-demo-colab-32-epochs30%2F9913ce3470d5619481f2b662558f65dbea94ff4b%2F"
+  ],
+  "torrents": []
+}

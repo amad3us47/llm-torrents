@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoshinolabs/Yoshino-0.8B-GGUF",
+  "fetched_at": "2026-12-19T07:46:00.584260+00:00",
+  "owner": "yoshinolabs",
+  "model": "Yoshino-0.8B-GGUF",
+  "swarms": [
+    {
+      "id": "dc721539-51b7-4b97-88cc-b4a484f3bc29",
+      "revision": "2ce6a40f21d1e52fa4f8ccb8cf162a2f0e5385ed",
+      "magnet": "magnet:?xt=urn:btih:bf05611e4b9481fb66d89cd942df8d471e516f40&xt=urn:btmh:12200a23f4aa0ca5b59ddc7ac9c0d9e354c199ac2d884ecc747719a2358947febb7e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshinolabs%2FYoshino-0.8B-GGUF%2F2ce6a40f21d1e52fa4f8ccb8cf162a2f0e5385ed%2F",
+      "infohash": "bf05611e4b9481fb66d89cd942df8d471e516f40",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T09:17:38.244Z",
+      "infohashV2": "0a23f4aa0ca5b59ddc7ac9c0d9e354c199ac2d884ecc747719a2358947febb7e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2ce6a40f21d1e52fa4f8ccb8cf162a2f0e5385ed",
+      "infohash": "bf05611e4b9481fb66d89cd942df8d471e516f40",
+      "infohash_v2": "0a23f4aa0ca5b59ddc7ac9c0d9e354c199ac2d884ecc747719a2358947febb7e",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T09:17:38.244Z",
+      "magnet": "magnet:?xt=urn:btih:bf05611e4b9481fb66d89cd942df8d471e516f40&xt=urn:btmh:12200a23f4aa0ca5b59ddc7ac9c0d9e354c199ac2d884ecc747719a2358947febb7e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshinolabs%2FYoshino-0.8B-GGUF%2F2ce6a40f21d1e52fa4f8ccb8cf162a2f0e5385ed%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bf05611e4b9481fb66d89cd942df8d471e516f40&xt=urn:btmh:12200a23f4aa0ca5b59ddc7ac9c0d9e354c199ac2d884ecc747719a2358947febb7e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshinolabs%2FYoshino-0.8B-GGUF%2F2ce6a40f21d1e52fa4f8ccb8cf162a2f0e5385ed%2F"
+  ],
+  "torrents": []
+}

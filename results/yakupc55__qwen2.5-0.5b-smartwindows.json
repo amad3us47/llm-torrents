@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yakupc55/qwen2.5-0.5b-smartwindows",
+  "fetched_at": "2026-12-19T06:37:02.976752+00:00",
+  "owner": "yakupc55",
+  "model": "qwen2.5-0.5b-smartwindows",
+  "swarms": [
+    {
+      "id": "58a1739a-78ae-41d0-9be3-74effd769569",
+      "revision": "e0ec67d4b5783775836b3a56033c9c8ac964a1c3",
+      "magnet": "magnet:?xt=urn:btih:f2bc65c0c03cd145b84650b42ce9af199127d91d&xt=urn:btmh:1220d6997e7aa188eb83b09f69add5c6820563dca815a958bcbce20618aaaace613f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyakupc55%2Fqwen2.5-0.5b-smartwindows%2Fe0ec67d4b5783775836b3a56033c9c8ac964a1c3%2F",
+      "infohash": "f2bc65c0c03cd145b84650b42ce9af199127d91d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T15:53:46.822Z",
+      "infohashV2": "d6997e7aa188eb83b09f69add5c6820563dca815a958bcbce20618aaaace613f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e0ec67d4b5783775836b3a56033c9c8ac964a1c3",
+      "infohash": "f2bc65c0c03cd145b84650b42ce9af199127d91d",
+      "infohash_v2": "d6997e7aa188eb83b09f69add5c6820563dca815a958bcbce20618aaaace613f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T15:53:46.822Z",
+      "magnet": "magnet:?xt=urn:btih:f2bc65c0c03cd145b84650b42ce9af199127d91d&xt=urn:btmh:1220d6997e7aa188eb83b09f69add5c6820563dca815a958bcbce20618aaaace613f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyakupc55%2Fqwen2.5-0.5b-smartwindows%2Fe0ec67d4b5783775836b3a56033c9c8ac964a1c3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f2bc65c0c03cd145b84650b42ce9af199127d91d&xt=urn:btmh:1220d6997e7aa188eb83b09f69add5c6820563dca815a958bcbce20618aaaace613f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyakupc55%2Fqwen2.5-0.5b-smartwindows%2Fe0ec67d4b5783775836b3a56033c9c8ac964a1c3%2F"
+  ],
+  "torrents": []
+}

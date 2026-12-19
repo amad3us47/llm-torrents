@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/DS-R1-Distill-32B-SCE-V2",
+  "fetched_at": "2026-12-19T08:05:08.790739+00:00",
+  "owner": "YOYO-AI",
+  "model": "DS-R1-Distill-32B-SCE-V2",
+  "swarms": [
+    {
+      "id": "23500b30-41c1-4d0f-a2b8-348dcc5990a3",
+      "revision": "cda4f1e06a6d2f2c3a7f520ecac4ee5bb69ddb68",
+      "magnet": "magnet:?xt=urn:btih:4b4821667323244867f0cfa8de6a7d0f9b8206b7&xt=urn:btmh:1220b92d9caab8b4feb9b7b3f777d72823de9ed6710ebf88412ba383d6b85739b587&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FDS-R1-Distill-32B-SCE-V2%2Fcda4f1e06a6d2f2c3a7f520ecac4ee5bb69ddb68%2F",
+      "infohash": "4b4821667323244867f0cfa8de6a7d0f9b8206b7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T15:00:25.077Z",
+      "infohashV2": "b92d9caab8b4feb9b7b3f777d72823de9ed6710ebf88412ba383d6b85739b587",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cda4f1e06a6d2f2c3a7f520ecac4ee5bb69ddb68",
+      "infohash": "4b4821667323244867f0cfa8de6a7d0f9b8206b7",
+      "infohash_v2": "b92d9caab8b4feb9b7b3f777d72823de9ed6710ebf88412ba383d6b85739b587",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T15:00:25.077Z",
+      "magnet": "magnet:?xt=urn:btih:4b4821667323244867f0cfa8de6a7d0f9b8206b7&xt=urn:btmh:1220b92d9caab8b4feb9b7b3f777d72823de9ed6710ebf88412ba383d6b85739b587&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FDS-R1-Distill-32B-SCE-V2%2Fcda4f1e06a6d2f2c3a7f520ecac4ee5bb69ddb68%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4b4821667323244867f0cfa8de6a7d0f9b8206b7&xt=urn:btmh:1220b92d9caab8b4feb9b7b3f777d72823de9ed6710ebf88412ba383d6b85739b587&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FDS-R1-Distill-32B-SCE-V2%2Fcda4f1e06a6d2f2c3a7f520ecac4ee5bb69ddb68%2F"
+  ],
+  "torrents": []
+}

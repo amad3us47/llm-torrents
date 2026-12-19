@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yepher/LFM3-Omni-2B-GGUF",
+  "fetched_at": "2026-12-19T07:07:59.063243+00:00",
+  "owner": "yepher",
+  "model": "LFM3-Omni-2B-GGUF",
+  "swarms": [
+    {
+      "id": "cd0cfe9e-68d4-4811-bf68-11eabed62dbe",
+      "revision": "cb47c8346c2a71ffdc9c373f7aeb4a365a3bc755",
+      "magnet": "",
+      "infohash": "468f2c174b691a2994a6adec371c261f24f96e26",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-08T13:55:16.171Z",
+      "infohashV2": "e8bed0f372a463c634bb9640b3ed9fe7e69ea41e7fdaf99c84c49a1566cd1553",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cb47c8346c2a71ffdc9c373f7aeb4a365a3bc755",
+      "infohash": "468f2c174b691a2994a6adec371c261f24f96e26",
+      "infohash_v2": "e8bed0f372a463c634bb9640b3ed9fe7e69ea41e7fdaf99c84c49a1566cd1553",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-08T13:55:16.171Z",
+      "magnet": "magnet:?xt=urn:btih:468f2c174b691a2994a6adec371c261f24f96e26&dn=LFM3-Omni-2B-GGUF"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:468f2c174b691a2994a6adec371c261f24f96e26&dn=LFM3-Omni-2B-GGUF"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zekunli/flan-t5-large-extraction-cnndm_4000-summary",
+  "fetched_at": "2026-12-19T09:08:51.592120+00:00",
+  "owner": "Zekunli",
+  "model": "flan-t5-large-extraction-cnndm_4000-summary",
+  "swarms": [
+    {
+      "id": "13bce8c4-a903-4ff1-9a01-bfe3ee50556a",
+      "revision": "effe43faa8af2e5781ab848e7d34e70fa8c7109c",
+      "magnet": "magnet:?xt=urn:btih:307225d376268439a416ce86d72006fcf6e8aa6d&xt=urn:btmh:1220feab035248e5c6dc5ac236d000d29d9a2ff94434058b59cd3d26186f8ed0d621&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-large-extraction-cnndm_4000-summary%2Feffe43faa8af2e5781ab848e7d34e70fa8c7109c%2F",
+      "infohash": "307225d376268439a416ce86d72006fcf6e8aa6d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T03:22:28.288Z",
+      "infohashV2": "feab035248e5c6dc5ac236d000d29d9a2ff94434058b59cd3d26186f8ed0d621",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "effe43faa8af2e5781ab848e7d34e70fa8c7109c",
+      "infohash": "307225d376268439a416ce86d72006fcf6e8aa6d",
+      "infohash_v2": "feab035248e5c6dc5ac236d000d29d9a2ff94434058b59cd3d26186f8ed0d621",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T03:22:28.288Z",
+      "magnet": "magnet:?xt=urn:btih:307225d376268439a416ce86d72006fcf6e8aa6d&xt=urn:btmh:1220feab035248e5c6dc5ac236d000d29d9a2ff94434058b59cd3d26186f8ed0d621&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-large-extraction-cnndm_4000-summary%2Feffe43faa8af2e5781ab848e7d34e70fa8c7109c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:307225d376268439a416ce86d72006fcf6e8aa6d&xt=urn:btmh:1220feab035248e5c6dc5ac236d000d29d9a2ff94434058b59cd3d26186f8ed0d621&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-large-extraction-cnndm_4000-summary%2Feffe43faa8af2e5781ab848e7d34e70fa8c7109c%2F"
+  ],
+  "torrents": []
+}

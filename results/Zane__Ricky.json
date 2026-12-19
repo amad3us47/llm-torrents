@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zane/Ricky",
+  "fetched_at": "2026-12-19T08:58:07.349441+00:00",
+  "owner": "Zane",
+  "model": "Ricky",
+  "swarms": [
+    {
+      "id": "42b3999e-a342-4e69-abfb-385cdd21f46f",
+      "revision": "06a3764500d9d85866547850884b1f70f2ca5eb8",
+      "magnet": "magnet:?xt=urn:btih:281b470791780ec15bc5c632f9d138f85b09d3e2&xt=urn:btmh:12205b671141390f6061c37d6870e8f18cb73e561d45fbf3b2fcb104fc8df24d3f33&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZane%2FRicky%2F06a3764500d9d85866547850884b1f70f2ca5eb8%2F",
+      "infohash": "281b470791780ec15bc5c632f9d138f85b09d3e2",
+      "license": "mit",
+      "reviewedAt": "2026-11-20T10:16:03.565Z",
+      "infohashV2": "5b671141390f6061c37d6870e8f18cb73e561d45fbf3b2fcb104fc8df24d3f33",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "06a3764500d9d85866547850884b1f70f2ca5eb8",
+      "infohash": "281b470791780ec15bc5c632f9d138f85b09d3e2",
+      "infohash_v2": "5b671141390f6061c37d6870e8f18cb73e561d45fbf3b2fcb104fc8df24d3f33",
+      "license": "mit",
+      "reviewed_at": "2026-11-20T10:16:03.565Z",
+      "magnet": "magnet:?xt=urn:btih:281b470791780ec15bc5c632f9d138f85b09d3e2&xt=urn:btmh:12205b671141390f6061c37d6870e8f18cb73e561d45fbf3b2fcb104fc8df24d3f33&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZane%2FRicky%2F06a3764500d9d85866547850884b1f70f2ca5eb8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:281b470791780ec15bc5c632f9d138f85b09d3e2&xt=urn:btmh:12205b671141390f6061c37d6870e8f18cb73e561d45fbf3b2fcb104fc8df24d3f33&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZane%2FRicky%2F06a3764500d9d85866547850884b1f70f2ca5eb8%2F"
+  ],
+  "torrents": []
+}

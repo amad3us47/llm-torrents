@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yumiao-dev/yumiao-0.25b",
+  "fetched_at": "2026-12-19T08:33:36.251726+00:00",
+  "owner": "yumiao-dev",
+  "model": "yumiao-0.25b",
+  "swarms": [
+    {
+      "id": "7cffda3d-2cbd-471b-9186-b83cb4d5dea0",
+      "revision": "1925f9c5f363208618ec92262f83c5c3c7d01321",
+      "magnet": "magnet:?xt=urn:btih:56e69de0847c5b689306f7beee37cfec98049491&xt=urn:btmh:12206fa486e180f4d85c2a34c6a30c85d7336124809ca3a1bfad74fdd9e2f3c2df9a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumiao-dev%2Fyumiao-0.25b%2F1925f9c5f363208618ec92262f83c5c3c7d01321%2F",
+      "infohash": "56e69de0847c5b689306f7beee37cfec98049491",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T15:05:45.190Z",
+      "infohashV2": "6fa486e180f4d85c2a34c6a30c85d7336124809ca3a1bfad74fdd9e2f3c2df9a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1925f9c5f363208618ec92262f83c5c3c7d01321",
+      "infohash": "56e69de0847c5b689306f7beee37cfec98049491",
+      "infohash_v2": "6fa486e180f4d85c2a34c6a30c85d7336124809ca3a1bfad74fdd9e2f3c2df9a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T15:05:45.190Z",
+      "magnet": "magnet:?xt=urn:btih:56e69de0847c5b689306f7beee37cfec98049491&xt=urn:btmh:12206fa486e180f4d85c2a34c6a30c85d7336124809ca3a1bfad74fdd9e2f3c2df9a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumiao-dev%2Fyumiao-0.25b%2F1925f9c5f363208618ec92262f83c5c3c7d01321%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:56e69de0847c5b689306f7beee37cfec98049491&xt=urn:btmh:12206fa486e180f4d85c2a34c6a30c85d7336124809ca3a1bfad74fdd9e2f3c2df9a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumiao-dev%2Fyumiao-0.25b%2F1925f9c5f363208618ec92262f83c5c3c7d01321%2F"
+  ],
+  "torrents": []
+}

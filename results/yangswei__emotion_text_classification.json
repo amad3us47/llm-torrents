@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangswei/emotion_text_classification",
+  "fetched_at": "2026-12-19T06:44:16.038690+00:00",
+  "owner": "yangswei",
+  "model": "emotion_text_classification",
+  "swarms": [
+    {
+      "id": "adf79b6e-30d8-4e20-a30d-2bd4ead4e787",
+      "revision": "91c7388d3f604911397682b24834cc2331089c3f",
+      "magnet": "magnet:?xt=urn:btih:ba9f2c07fba3d0c1942f3ece8fe2c711f5ee0dcb&xt=urn:btmh:1220b19191191a45f4362b8676da91284e9e5b491b979c057f6be67b4c03d6cfc521&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangswei%2Femotion_text_classification%2F91c7388d3f604911397682b24834cc2331089c3f%2F",
+      "infohash": "ba9f2c07fba3d0c1942f3ece8fe2c711f5ee0dcb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T02:11:44.630Z",
+      "infohashV2": "b19191191a45f4362b8676da91284e9e5b491b979c057f6be67b4c03d6cfc521",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "91c7388d3f604911397682b24834cc2331089c3f",
+      "infohash": "ba9f2c07fba3d0c1942f3ece8fe2c711f5ee0dcb",
+      "infohash_v2": "b19191191a45f4362b8676da91284e9e5b491b979c057f6be67b4c03d6cfc521",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T02:11:44.630Z",
+      "magnet": "magnet:?xt=urn:btih:ba9f2c07fba3d0c1942f3ece8fe2c711f5ee0dcb&xt=urn:btmh:1220b19191191a45f4362b8676da91284e9e5b491b979c057f6be67b4c03d6cfc521&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangswei%2Femotion_text_classification%2F91c7388d3f604911397682b24834cc2331089c3f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ba9f2c07fba3d0c1942f3ece8fe2c711f5ee0dcb&xt=urn:btmh:1220b19191191a45f4362b8676da91284e9e5b491b979c057f6be67b4c03d6cfc521&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangswei%2Femotion_text_classification%2F91c7388d3f604911397682b24834cc2331089c3f%2F"
+  ],
+  "torrents": []
+}

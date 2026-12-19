@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zanelim/singbert-large-sg",
+  "fetched_at": "2026-12-19T08:58:03.714588+00:00",
+  "owner": "zanelim",
+  "model": "singbert-large-sg",
+  "swarms": [
+    {
+      "id": "7040acb4-4c25-4a4a-aa27-3dcd1686d66d",
+      "revision": "03a9bc840176ce94408fa77378f002e8373927a1",
+      "magnet": "magnet:?xt=urn:btih:6e5873e2527edeabbdf3209894d6c7db0d0fe047&xt=urn:btmh:12204ea4dcc2095f35f187cdd6da17f3e3ea06ecc0ffe7058d13dbe246e9c157e126&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanelim%2Fsingbert-large-sg%2F03a9bc840176ce94408fa77378f002e8373927a1%2F",
+      "infohash": "6e5873e2527edeabbdf3209894d6c7db0d0fe047",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T05:59:21.979Z",
+      "infohashV2": "4ea4dcc2095f35f187cdd6da17f3e3ea06ecc0ffe7058d13dbe246e9c157e126",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "03a9bc840176ce94408fa77378f002e8373927a1",
+      "infohash": "6e5873e2527edeabbdf3209894d6c7db0d0fe047",
+      "infohash_v2": "4ea4dcc2095f35f187cdd6da17f3e3ea06ecc0ffe7058d13dbe246e9c157e126",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T05:59:21.979Z",
+      "magnet": "magnet:?xt=urn:btih:6e5873e2527edeabbdf3209894d6c7db0d0fe047&xt=urn:btmh:12204ea4dcc2095f35f187cdd6da17f3e3ea06ecc0ffe7058d13dbe246e9c157e126&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanelim%2Fsingbert-large-sg%2F03a9bc840176ce94408fa77378f002e8373927a1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6e5873e2527edeabbdf3209894d6c7db0d0fe047&xt=urn:btmh:12204ea4dcc2095f35f187cdd6da17f3e3ea06ecc0ffe7058d13dbe246e9c157e126&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanelim%2Fsingbert-large-sg%2F03a9bc840176ce94408fa77378f002e8373927a1%2F"
+  ],
+  "torrents": []
+}

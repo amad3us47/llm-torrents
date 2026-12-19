@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanLabs/gemma-3-4b-it-abliterated-normpreserve-GGUF",
+  "fetched_at": "2026-12-19T06:45:35.325349+00:00",
+  "owner": "YanLabs",
+  "model": "gemma-3-4b-it-abliterated-normpreserve-GGUF",
+  "swarms": [
+    {
+      "id": "1db03ded-4ccc-426d-a081-9219f610bb7b",
+      "revision": "d54cdd00299c87996dd1ec1671a2ad967e99c124",
+      "magnet": "",
+      "infohash": "dbcfc0c6faad4803015a160f4e4ea6d9d192f48a",
+      "license": "gemma",
+      "reviewedAt": "2026-12-15T18:55:17.302Z",
+      "infohashV2": "d5351e1cad7b6725e25ce6341a4efa027677fd4fe662cd916d2118854bf1afae",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d54cdd00299c87996dd1ec1671a2ad967e99c124",
+      "infohash": "dbcfc0c6faad4803015a160f4e4ea6d9d192f48a",
+      "infohash_v2": "d5351e1cad7b6725e25ce6341a4efa027677fd4fe662cd916d2118854bf1afae",
+      "license": "gemma",
+      "reviewed_at": "2026-12-15T18:55:17.302Z",
+      "magnet": "magnet:?xt=urn:btih:dbcfc0c6faad4803015a160f4e4ea6d9d192f48a&dn=gemma-3-4b-it-abliterated-normpreserve-GGUF"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dbcfc0c6faad4803015a160f4e4ea6d9d192f48a&dn=gemma-3-4b-it-abliterated-normpreserve-GGUF"
+  ],
+  "torrents": []
+}

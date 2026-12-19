@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Phi-4-reasoning-plus-MLX-8bit",
+  "fetched_at": "2026-12-19T06:05:53.681514+00:00",
+  "owner": "Xylolabs",
+  "model": "Phi-4-reasoning-plus-MLX-8bit",
+  "swarms": [
+    {
+      "id": "40039240-45fd-4b4e-ba10-95670bbd92ec",
+      "revision": "b173594e8a6ffa3786558e6ed2bd6af4c1cf176a",
+      "magnet": "magnet:?xt=urn:btih:aba68d029778ad396581988b469bce18675b8bb4&xt=urn:btmh:1220b7f2aef9d302ff6bf6db430c4eaa28519d25e38aa3858757fc7d3afaea1187d9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-plus-MLX-8bit%2Fb173594e8a6ffa3786558e6ed2bd6af4c1cf176a%2F",
+      "infohash": "aba68d029778ad396581988b469bce18675b8bb4",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T10:25:18.693Z",
+      "infohashV2": "b7f2aef9d302ff6bf6db430c4eaa28519d25e38aa3858757fc7d3afaea1187d9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b173594e8a6ffa3786558e6ed2bd6af4c1cf176a",
+      "infohash": "aba68d029778ad396581988b469bce18675b8bb4",
+      "infohash_v2": "b7f2aef9d302ff6bf6db430c4eaa28519d25e38aa3858757fc7d3afaea1187d9",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T10:25:18.693Z",
+      "magnet": "magnet:?xt=urn:btih:aba68d029778ad396581988b469bce18675b8bb4&xt=urn:btmh:1220b7f2aef9d302ff6bf6db430c4eaa28519d25e38aa3858757fc7d3afaea1187d9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-plus-MLX-8bit%2Fb173594e8a6ffa3786558e6ed2bd6af4c1cf176a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aba68d029778ad396581988b469bce18675b8bb4&xt=urn:btmh:1220b7f2aef9d302ff6bf6db430c4eaa28519d25e38aa3858757fc7d3afaea1187d9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-plus-MLX-8bit%2Fb173594e8a6ffa3786558e6ed2bd6af4c1cf176a%2F"
+  ],
+  "torrents": []
+}

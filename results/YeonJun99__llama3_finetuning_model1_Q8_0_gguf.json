@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeonJun99/llama3_finetuning_model1_Q8_0_gguf",
+  "fetched_at": "2026-12-19T07:07:22.069173+00:00",
+  "owner": "YeonJun99",
+  "model": "llama3_finetuning_model1_Q8_0_gguf",
+  "swarms": [
+    {
+      "id": "a4952b5a-710e-45e5-9e7a-fb2781d838e9",
+      "revision": "86e8f54ea02c0c8bd04f24dd0c850bec84d9f496",
+      "magnet": "magnet:?xt=urn:btih:c480a11f95c62a5663cf0d01b910229202bb0f7c&xt=urn:btmh:1220874ba1767a9e9205c9efaf1a46bbc3be05d2c6ec1dbf58e62792d58ca982bb14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeonJun99%2Fllama3_finetuning_model1_Q8_0_gguf%2F86e8f54ea02c0c8bd04f24dd0c850bec84d9f496%2F",
+      "infohash": "c480a11f95c62a5663cf0d01b910229202bb0f7c",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T01:17:39.812Z",
+      "infohashV2": "874ba1767a9e9205c9efaf1a46bbc3be05d2c6ec1dbf58e62792d58ca982bb14",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "86e8f54ea02c0c8bd04f24dd0c850bec84d9f496",
+      "infohash": "c480a11f95c62a5663cf0d01b910229202bb0f7c",
+      "infohash_v2": "874ba1767a9e9205c9efaf1a46bbc3be05d2c6ec1dbf58e62792d58ca982bb14",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T01:17:39.812Z",
+      "magnet": "magnet:?xt=urn:btih:c480a11f95c62a5663cf0d01b910229202bb0f7c&xt=urn:btmh:1220874ba1767a9e9205c9efaf1a46bbc3be05d2c6ec1dbf58e62792d58ca982bb14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeonJun99%2Fllama3_finetuning_model1_Q8_0_gguf%2F86e8f54ea02c0c8bd04f24dd0c850bec84d9f496%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c480a11f95c62a5663cf0d01b910229202bb0f7c&xt=urn:btmh:1220874ba1767a9e9205c9efaf1a46bbc3be05d2c6ec1dbf58e62792d58ca982bb14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeonJun99%2Fllama3_finetuning_model1_Q8_0_gguf%2F86e8f54ea02c0c8bd04f24dd0c850bec84d9f496%2F"
+  ],
+  "torrents": []
+}

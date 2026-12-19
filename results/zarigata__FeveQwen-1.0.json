@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zarigata/FeveQwen-1.0",
+  "fetched_at": "2026-12-19T08:59:14.195013+00:00",
+  "owner": "zarigata",
+  "model": "FeveQwen-1.0",
+  "swarms": [
+    {
+      "id": "c63755e3-607e-4ff8-a76b-2fd7ea5d73a2",
+      "revision": "7afc8008865c59c69f831c766b22f95c0d6d1417",
+      "magnet": "magnet:?xt=urn:btih:2fa8410678894381b4b75b401d156777e5937fc5&xt=urn:btmh:1220724c61731ad3c49f834d60531cd1931098009390847394c042f64eca4caa6804&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzarigata%2FFeveQwen-1.0%2F7afc8008865c59c69f831c766b22f95c0d6d1417%2F",
+      "infohash": "2fa8410678894381b4b75b401d156777e5937fc5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T22:26:08.683Z",
+      "infohashV2": "724c61731ad3c49f834d60531cd1931098009390847394c042f64eca4caa6804",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7afc8008865c59c69f831c766b22f95c0d6d1417",
+      "infohash": "2fa8410678894381b4b75b401d156777e5937fc5",
+      "infohash_v2": "724c61731ad3c49f834d60531cd1931098009390847394c042f64eca4caa6804",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T22:26:08.683Z",
+      "magnet": "magnet:?xt=urn:btih:2fa8410678894381b4b75b401d156777e5937fc5&xt=urn:btmh:1220724c61731ad3c49f834d60531cd1931098009390847394c042f64eca4caa6804&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzarigata%2FFeveQwen-1.0%2F7afc8008865c59c69f831c766b22f95c0d6d1417%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2fa8410678894381b4b75b401d156777e5937fc5&xt=urn:btmh:1220724c61731ad3c49f834d60531cd1931098009390847394c042f64eca4caa6804&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzarigata%2FFeveQwen-1.0%2F7afc8008865c59c69f831c766b22f95c0d6d1417%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasminekaced/whisper-small-kab",
+  "fetched_at": "2026-12-19T06:52:52.089640+00:00",
+  "owner": "yasminekaced",
+  "model": "whisper-small-kab",
+  "swarms": [
+    {
+      "id": "9a19adac-eb90-4fd7-8b5b-cb402ae9bff5",
+      "revision": "0a48350048925fab8a3cf64456092c76774cb6c3",
+      "magnet": "magnet:?xt=urn:btih:6cbd7826572ef9a9012009e3d6ac2f09a5012ac8&xt=urn:btmh:1220720c2507bd5c4acc0e8af3c5563a4ebbaf0e0470f54938590bfef6e9174bc39d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasminekaced%2Fwhisper-small-kab%2F0a48350048925fab8a3cf64456092c76774cb6c3%2F",
+      "infohash": "6cbd7826572ef9a9012009e3d6ac2f09a5012ac8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-05T12:27:46.365Z",
+      "infohashV2": "720c2507bd5c4acc0e8af3c5563a4ebbaf0e0470f54938590bfef6e9174bc39d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0a48350048925fab8a3cf64456092c76774cb6c3",
+      "infohash": "6cbd7826572ef9a9012009e3d6ac2f09a5012ac8",
+      "infohash_v2": "720c2507bd5c4acc0e8af3c5563a4ebbaf0e0470f54938590bfef6e9174bc39d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-05T12:27:46.365Z",
+      "magnet": "magnet:?xt=urn:btih:6cbd7826572ef9a9012009e3d6ac2f09a5012ac8&xt=urn:btmh:1220720c2507bd5c4acc0e8af3c5563a4ebbaf0e0470f54938590bfef6e9174bc39d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasminekaced%2Fwhisper-small-kab%2F0a48350048925fab8a3cf64456092c76774cb6c3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6cbd7826572ef9a9012009e3d6ac2f09a5012ac8&xt=urn:btmh:1220720c2507bd5c4acc0e8af3c5563a4ebbaf0e0470f54938590bfef6e9174bc39d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasminekaced%2Fwhisper-small-kab%2F0a48350048925fab8a3cf64456092c76774cb6c3%2F"
+  ],
+  "torrents": []
+}

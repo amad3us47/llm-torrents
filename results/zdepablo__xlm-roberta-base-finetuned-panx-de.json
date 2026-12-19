@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zdepablo/xlm-roberta-base-finetuned-panx-de",
+  "fetched_at": "2026-12-19T09:02:10.457583+00:00",
+  "owner": "zdepablo",
+  "model": "xlm-roberta-base-finetuned-panx-de",
+  "swarms": [
+    {
+      "id": "da3b1c4d-8e97-4aa4-b583-7d423349162d",
+      "revision": "eb5298cbd737fbcf33cf9f7678affd139691e912",
+      "magnet": "magnet:?xt=urn:btih:bf93dee8aecd8998f8e483a3fae09ee78959cf17&xt=urn:btmh:1220223bad874aaac1797c18c7d39524c7ea9fab5ab68ccceecd2ef5f7e883c4f00f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdepablo%2Fxlm-roberta-base-finetuned-panx-de%2Feb5298cbd737fbcf33cf9f7678affd139691e912%2F",
+      "infohash": "bf93dee8aecd8998f8e483a3fae09ee78959cf17",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T07:49:04.886Z",
+      "infohashV2": "223bad874aaac1797c18c7d39524c7ea9fab5ab68ccceecd2ef5f7e883c4f00f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eb5298cbd737fbcf33cf9f7678affd139691e912",
+      "infohash": "bf93dee8aecd8998f8e483a3fae09ee78959cf17",
+      "infohash_v2": "223bad874aaac1797c18c7d39524c7ea9fab5ab68ccceecd2ef5f7e883c4f00f",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T07:49:04.886Z",
+      "magnet": "magnet:?xt=urn:btih:bf93dee8aecd8998f8e483a3fae09ee78959cf17&xt=urn:btmh:1220223bad874aaac1797c18c7d39524c7ea9fab5ab68ccceecd2ef5f7e883c4f00f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdepablo%2Fxlm-roberta-base-finetuned-panx-de%2Feb5298cbd737fbcf33cf9f7678affd139691e912%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bf93dee8aecd8998f8e483a3fae09ee78959cf17&xt=urn:btmh:1220223bad874aaac1797c18c7d39524c7ea9fab5ab68ccceecd2ef5f7e883c4f00f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdepablo%2Fxlm-roberta-base-finetuned-panx-de%2Feb5298cbd737fbcf33cf9f7678affd139691e912%2F"
+  ],
+  "torrents": []
+}

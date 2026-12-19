@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/OphthaScholar-1.2B",
+  "fetched_at": "2026-12-19T06:54:04.949220+00:00",
+  "owner": "yasserrmd",
+  "model": "OphthaScholar-1.2B",
+  "swarms": [
+    {
+      "id": "003b5aca-0a34-4afb-aef2-0b62795f4fe8",
+      "revision": "e14fe98819a1b4d8be0bb68c5805f5ce539514cf",
+      "magnet": "magnet:?xt=urn:btih:fda0b843788f6905fc0946090b89e6005baa8360&xt=urn:btmh:12205b57314798dee384e5d32797a522dd2307b6f9c8707bc09a7c081235ca2bfd96&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FOphthaScholar-1.2B%2Fe14fe98819a1b4d8be0bb68c5805f5ce539514cf%2F",
+      "infohash": "fda0b843788f6905fc0946090b89e6005baa8360",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T07:01:18.035Z",
+      "infohashV2": "5b57314798dee384e5d32797a522dd2307b6f9c8707bc09a7c081235ca2bfd96",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e14fe98819a1b4d8be0bb68c5805f5ce539514cf",
+      "infohash": "fda0b843788f6905fc0946090b89e6005baa8360",
+      "infohash_v2": "5b57314798dee384e5d32797a522dd2307b6f9c8707bc09a7c081235ca2bfd96",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T07:01:18.035Z",
+      "magnet": "magnet:?xt=urn:btih:fda0b843788f6905fc0946090b89e6005baa8360&xt=urn:btmh:12205b57314798dee384e5d32797a522dd2307b6f9c8707bc09a7c081235ca2bfd96&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FOphthaScholar-1.2B%2Fe14fe98819a1b4d8be0bb68c5805f5ce539514cf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fda0b843788f6905fc0946090b89e6005baa8360&xt=urn:btmh:12205b57314798dee384e5d32797a522dd2307b6f9c8707bc09a7c081235ca2bfd96&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FOphthaScholar-1.2B%2Fe14fe98819a1b4d8be0bb68c5805f5ce539514cf%2F"
+  ],
+  "torrents": []
+}

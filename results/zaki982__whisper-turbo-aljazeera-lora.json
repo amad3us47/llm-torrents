@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaki982/whisper-turbo-aljazeera-lora",
+  "fetched_at": "2026-12-19T08:57:02.941130+00:00",
+  "owner": "zaki982",
+  "model": "whisper-turbo-aljazeera-lora",
+  "swarms": [
+    {
+      "id": "a025d022-adc9-48db-b0b8-8df45a2d71e6",
+      "revision": "f7b4ee5243c71f5e507f96202abf513e59fa8167",
+      "magnet": "magnet:?xt=urn:btih:3ab663b0ec787f02577996703251847e1239190d&xt=urn:btmh:1220a68d1a9df7339992a5f2e40ee3a56f4e60af2f48185c8d21d2bf3c0d1972187b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaki982%2Fwhisper-turbo-aljazeera-lora%2Ff7b4ee5243c71f5e507f96202abf513e59fa8167%2F",
+      "infohash": "3ab663b0ec787f02577996703251847e1239190d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T18:44:36.917Z",
+      "infohashV2": "a68d1a9df7339992a5f2e40ee3a56f4e60af2f48185c8d21d2bf3c0d1972187b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f7b4ee5243c71f5e507f96202abf513e59fa8167",
+      "infohash": "3ab663b0ec787f02577996703251847e1239190d",
+      "infohash_v2": "a68d1a9df7339992a5f2e40ee3a56f4e60af2f48185c8d21d2bf3c0d1972187b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T18:44:36.917Z",
+      "magnet": "magnet:?xt=urn:btih:3ab663b0ec787f02577996703251847e1239190d&xt=urn:btmh:1220a68d1a9df7339992a5f2e40ee3a56f4e60af2f48185c8d21d2bf3c0d1972187b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaki982%2Fwhisper-turbo-aljazeera-lora%2Ff7b4ee5243c71f5e507f96202abf513e59fa8167%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3ab663b0ec787f02577996703251847e1239190d&xt=urn:btmh:1220a68d1a9df7339992a5f2e40ee3a56f4e60af2f48185c8d21d2bf3c0d1972187b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaki982%2Fwhisper-turbo-aljazeera-lora%2Ff7b4ee5243c71f5e507f96202abf513e59fa8167%2F"
+  ],
+  "torrents": []
+}

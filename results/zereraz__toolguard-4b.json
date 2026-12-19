@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zereraz/toolguard-4b",
+  "fetched_at": "2026-12-19T09:20:24.812169+00:00",
+  "owner": "zereraz",
+  "model": "toolguard-4b",
+  "swarms": [
+    {
+      "id": "89f1bb10-5d2f-473b-a0e7-ab5da6c716a2",
+      "revision": "255b64fba8dc833388d17a424817786235657466",
+      "magnet": "magnet:?xt=urn:btih:0eaf111ccad99250bc7a503d57d819e9663947be&xt=urn:btmh:1220ffdd41b40292fc9bcfcaa9d54b04658291faee793a7f2475bef58f1e606ff489&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Ftoolguard-4b%2F255b64fba8dc833388d17a424817786235657466%2F",
+      "infohash": "0eaf111ccad99250bc7a503d57d819e9663947be",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T17:29:29.260Z",
+      "infohashV2": "ffdd41b40292fc9bcfcaa9d54b04658291faee793a7f2475bef58f1e606ff489",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "255b64fba8dc833388d17a424817786235657466",
+      "infohash": "0eaf111ccad99250bc7a503d57d819e9663947be",
+      "infohash_v2": "ffdd41b40292fc9bcfcaa9d54b04658291faee793a7f2475bef58f1e606ff489",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T17:29:29.260Z",
+      "magnet": "magnet:?xt=urn:btih:0eaf111ccad99250bc7a503d57d819e9663947be&xt=urn:btmh:1220ffdd41b40292fc9bcfcaa9d54b04658291faee793a7f2475bef58f1e606ff489&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Ftoolguard-4b%2F255b64fba8dc833388d17a424817786235657466%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0eaf111ccad99250bc7a503d57d819e9663947be&xt=urn:btmh:1220ffdd41b40292fc9bcfcaa9d54b04658291faee793a7f2475bef58f1e606ff489&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Ftoolguard-4b%2F255b64fba8dc833388d17a424817786235657466%2F"
+  ],
+  "torrents": []
+}

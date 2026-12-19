@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zari/my-awesome-model",
+  "fetched_at": "2026-12-19T08:59:16.245253+00:00",
+  "owner": "zari",
+  "model": "my-awesome-model",
+  "swarms": [
+    {
+      "id": "6ec656ab-52a7-4318-99b2-8f2128863e0a",
+      "revision": "c019cff5a02bc0a02780d74e0052a2d36ce17226",
+      "magnet": "magnet:?xt=urn:btih:9605fa5c44a5184e9ca8464839be6b36af2245cf&xt=urn:btmh:12204b0ad270a7baa15b3f914630992bcfa4bce5bb1733afb809bf9687f90fcc4136&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzari%2Fmy-awesome-model%2Fc019cff5a02bc0a02780d74e0052a2d36ce17226%2F",
+      "infohash": "9605fa5c44a5184e9ca8464839be6b36af2245cf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:59:33.065Z",
+      "infohashV2": "4b0ad270a7baa15b3f914630992bcfa4bce5bb1733afb809bf9687f90fcc4136",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c019cff5a02bc0a02780d74e0052a2d36ce17226",
+      "infohash": "9605fa5c44a5184e9ca8464839be6b36af2245cf",
+      "infohash_v2": "4b0ad270a7baa15b3f914630992bcfa4bce5bb1733afb809bf9687f90fcc4136",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:59:33.065Z",
+      "magnet": "magnet:?xt=urn:btih:9605fa5c44a5184e9ca8464839be6b36af2245cf&xt=urn:btmh:12204b0ad270a7baa15b3f914630992bcfa4bce5bb1733afb809bf9687f90fcc4136&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzari%2Fmy-awesome-model%2Fc019cff5a02bc0a02780d74e0052a2d36ce17226%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9605fa5c44a5184e9ca8464839be6b36af2245cf&xt=urn:btmh:12204b0ad270a7baa15b3f914630992bcfa4bce5bb1733afb809bf9687f90fcc4136&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzari%2Fmy-awesome-model%2Fc019cff5a02bc0a02780d74e0052a2d36ce17226%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yunusemrejr/kiwimind",
+  "fetched_at": "2026-12-19T08:35:35.101083+00:00",
+  "owner": "yunusemrejr",
+  "model": "kiwimind",
+  "swarms": [
+    {
+      "id": "209b3c2b-b1e2-49bf-aad7-6d007f26d391",
+      "revision": "5a4e0115e6ee5c6cacddd43d07b0120554b5006a",
+      "magnet": "magnet:?xt=urn:btih:88fc47f4f511862bb86a33bef7389f1bf53e9e66&xt=urn:btmh:122091280f5a9afc466d0fd7476c1077815125aa31bbbc4e967afc02b5f581835098&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunusemrejr%2Fkiwimind%2F5a4e0115e6ee5c6cacddd43d07b0120554b5006a%2F",
+      "infohash": "88fc47f4f511862bb86a33bef7389f1bf53e9e66",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T20:40:52.577Z",
+      "infohashV2": "91280f5a9afc466d0fd7476c1077815125aa31bbbc4e967afc02b5f581835098",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5a4e0115e6ee5c6cacddd43d07b0120554b5006a",
+      "infohash": "88fc47f4f511862bb86a33bef7389f1bf53e9e66",
+      "infohash_v2": "91280f5a9afc466d0fd7476c1077815125aa31bbbc4e967afc02b5f581835098",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T20:40:52.577Z",
+      "magnet": "magnet:?xt=urn:btih:88fc47f4f511862bb86a33bef7389f1bf53e9e66&xt=urn:btmh:122091280f5a9afc466d0fd7476c1077815125aa31bbbc4e967afc02b5f581835098&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunusemrejr%2Fkiwimind%2F5a4e0115e6ee5c6cacddd43d07b0120554b5006a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:88fc47f4f511862bb86a33bef7389f1bf53e9e66&xt=urn:btmh:122091280f5a9afc466d0fd7476c1077815125aa31bbbc4e967afc02b5f581835098&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunusemrejr%2Fkiwimind%2F5a4e0115e6ee5c6cacddd43d07b0120554b5006a%2F"
+  ],
+  "torrents": []
+}

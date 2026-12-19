@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YiannisChionas/sd-class-hest-ccrcc-64",
+  "fetched_at": "2026-12-19T07:14:58.853729+00:00",
+  "owner": "YiannisChionas",
+  "model": "sd-class-hest-ccrcc-64",
+  "swarms": [
+    {
+      "id": "fc2dd11c-0445-48b0-9ecf-c63d6ca4c825",
+      "revision": "422bde68ce7dad529b56b25f88cc045b47041000",
+      "magnet": "magnet:?xt=urn:btih:f2cdcf313d2d22529c68f756d26c849b7ed7b089&xt=urn:btmh:1220d71b8b2212fee9d7cdbbbcca64edcea65ac11e7bd63bda212d021d6b859e2be3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiannisChionas%2Fsd-class-hest-ccrcc-64%2F422bde68ce7dad529b56b25f88cc045b47041000%2F",
+      "infohash": "f2cdcf313d2d22529c68f756d26c849b7ed7b089",
+      "license": "mit",
+      "reviewedAt": "2026-11-22T12:59:28.707Z",
+      "infohashV2": "d71b8b2212fee9d7cdbbbcca64edcea65ac11e7bd63bda212d021d6b859e2be3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "422bde68ce7dad529b56b25f88cc045b47041000",
+      "infohash": "f2cdcf313d2d22529c68f756d26c849b7ed7b089",
+      "infohash_v2": "d71b8b2212fee9d7cdbbbcca64edcea65ac11e7bd63bda212d021d6b859e2be3",
+      "license": "mit",
+      "reviewed_at": "2026-11-22T12:59:28.707Z",
+      "magnet": "magnet:?xt=urn:btih:f2cdcf313d2d22529c68f756d26c849b7ed7b089&xt=urn:btmh:1220d71b8b2212fee9d7cdbbbcca64edcea65ac11e7bd63bda212d021d6b859e2be3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiannisChionas%2Fsd-class-hest-ccrcc-64%2F422bde68ce7dad529b56b25f88cc045b47041000%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f2cdcf313d2d22529c68f756d26c849b7ed7b089&xt=urn:btmh:1220d71b8b2212fee9d7cdbbbcca64edcea65ac11e7bd63bda212d021d6b859e2be3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiannisChionas%2Fsd-class-hest-ccrcc-64%2F422bde68ce7dad529b56b25f88cc045b47041000%2F"
+  ],
+  "torrents": []
+}

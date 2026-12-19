@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Phi-4-reasoning-plus-GGUF",
+  "fetched_at": "2026-12-19T06:05:49.487798+00:00",
+  "owner": "Xylolabs",
+  "model": "Phi-4-reasoning-plus-GGUF",
+  "swarms": [
+    {
+      "id": "308c88e5-d0b6-4ac1-a6c8-881c71e013da",
+      "revision": "daf7b901d0bf45501c5f514ce7a0ff9caa695c4a",
+      "magnet": "magnet:?xt=urn:btih:95da9b6012b0103da5aa6bc08f4e91c5a6fe6694&xt=urn:btmh:12202a05aaf640f4603be44ee3ab523f7dd6be3e2927dee0778c0e17356aef7f77ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-plus-GGUF%2Fdaf7b901d0bf45501c5f514ce7a0ff9caa695c4a%2F",
+      "infohash": "95da9b6012b0103da5aa6bc08f4e91c5a6fe6694",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T08:04:07.342Z",
+      "infohashV2": "2a05aaf640f4603be44ee3ab523f7dd6be3e2927dee0778c0e17356aef7f77ed",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "daf7b901d0bf45501c5f514ce7a0ff9caa695c4a",
+      "infohash": "95da9b6012b0103da5aa6bc08f4e91c5a6fe6694",
+      "infohash_v2": "2a05aaf640f4603be44ee3ab523f7dd6be3e2927dee0778c0e17356aef7f77ed",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T08:04:07.342Z",
+      "magnet": "magnet:?xt=urn:btih:95da9b6012b0103da5aa6bc08f4e91c5a6fe6694&xt=urn:btmh:12202a05aaf640f4603be44ee3ab523f7dd6be3e2927dee0778c0e17356aef7f77ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-plus-GGUF%2Fdaf7b901d0bf45501c5f514ce7a0ff9caa695c4a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:95da9b6012b0103da5aa6bc08f4e91c5a6fe6694&xt=urn:btmh:12202a05aaf640f4603be44ee3ab523f7dd6be3e2927dee0778c0e17356aef7f77ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-plus-GGUF%2Fdaf7b901d0bf45501c5f514ce7a0ff9caa695c4a%2F"
+  ],
+  "torrents": []
+}

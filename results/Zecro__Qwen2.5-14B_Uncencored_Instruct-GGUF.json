@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zecro/Qwen2.5-14B_Uncencored_Instruct-GGUF",
+  "fetched_at": "2026-12-19T09:06:52.916787+00:00",
+  "owner": "Zecro",
+  "model": "Qwen2.5-14B_Uncencored_Instruct-GGUF",
+  "swarms": [
+    {
+      "id": "6c59de65-ca77-4c46-b559-5c5bae21c486",
+      "revision": "e34c774e53e292cdce73b99946d553391f7bfded",
+      "magnet": "magnet:?xt=urn:btih:65aca0d0506ffc18e817b0af8f9bdc5440072086&xt=urn:btmh:1220cc88ca70b4b8157199c89f1d62ad3cf78834ca55c7985d5be96259097cec5022&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZecro%2FQwen2.5-14B_Uncencored_Instruct-GGUF%2Fe34c774e53e292cdce73b99946d553391f7bfded%2F",
+      "infohash": "65aca0d0506ffc18e817b0af8f9bdc5440072086",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T19:49:35.265Z",
+      "infohashV2": "cc88ca70b4b8157199c89f1d62ad3cf78834ca55c7985d5be96259097cec5022",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e34c774e53e292cdce73b99946d553391f7bfded",
+      "infohash": "65aca0d0506ffc18e817b0af8f9bdc5440072086",
+      "infohash_v2": "cc88ca70b4b8157199c89f1d62ad3cf78834ca55c7985d5be96259097cec5022",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T19:49:35.265Z",
+      "magnet": "magnet:?xt=urn:btih:65aca0d0506ffc18e817b0af8f9bdc5440072086&xt=urn:btmh:1220cc88ca70b4b8157199c89f1d62ad3cf78834ca55c7985d5be96259097cec5022&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZecro%2FQwen2.5-14B_Uncencored_Instruct-GGUF%2Fe34c774e53e292cdce73b99946d553391f7bfded%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:65aca0d0506ffc18e817b0af8f9bdc5440072086&xt=urn:btmh:1220cc88ca70b4b8157199c89f1d62ad3cf78834ca55c7985d5be96259097cec5022&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZecro%2FQwen2.5-14B_Uncencored_Instruct-GGUF%2Fe34c774e53e292cdce73b99946d553391f7bfded%2F"
+  ],
+  "torrents": []
+}

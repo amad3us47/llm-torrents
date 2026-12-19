@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuto2007/tx-model-standalone",
+  "fetched_at": "2026-12-19T08:40:22.295895+00:00",
+  "owner": "Yuto2007",
+  "model": "tx-model-standalone",
+  "swarms": [
+    {
+      "id": "61e356aa-cb42-48e1-a64c-5841e86bf208",
+      "revision": "27f1bc1053fe14dbd394d0a99ea8a54eb7c3e337",
+      "magnet": "magnet:?xt=urn:btih:48846cd423c6621657c429cbcf46ceae84e3eb43&xt=urn:btmh:1220983d7292d85c13ea31b4622ebdca929a4dc4945a18df6a316fc5f4fb36ab3831&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuto2007%2Ftx-model-standalone%2F27f1bc1053fe14dbd394d0a99ea8a54eb7c3e337%2F",
+      "infohash": "48846cd423c6621657c429cbcf46ceae84e3eb43",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T10:51:30.356Z",
+      "infohashV2": "983d7292d85c13ea31b4622ebdca929a4dc4945a18df6a316fc5f4fb36ab3831",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "27f1bc1053fe14dbd394d0a99ea8a54eb7c3e337",
+      "infohash": "48846cd423c6621657c429cbcf46ceae84e3eb43",
+      "infohash_v2": "983d7292d85c13ea31b4622ebdca929a4dc4945a18df6a316fc5f4fb36ab3831",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T10:51:30.356Z",
+      "magnet": "magnet:?xt=urn:btih:48846cd423c6621657c429cbcf46ceae84e3eb43&xt=urn:btmh:1220983d7292d85c13ea31b4622ebdca929a4dc4945a18df6a316fc5f4fb36ab3831&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuto2007%2Ftx-model-standalone%2F27f1bc1053fe14dbd394d0a99ea8a54eb7c3e337%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:48846cd423c6621657c429cbcf46ceae84e3eb43&xt=urn:btmh:1220983d7292d85c13ea31b4622ebdca929a4dc4945a18df6a316fc5f4fb36ab3831&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuto2007%2Ftx-model-standalone%2F27f1bc1053fe14dbd394d0a99ea8a54eb7c3e337%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YHZDigital/wav2vec2-arabic-align-onnx",
+  "fetched_at": "2026-12-19T07:14:41.182199+00:00",
+  "owner": "YHZDigital",
+  "model": "wav2vec2-arabic-align-onnx",
+  "swarms": [
+    {
+      "id": "ded589c1-3e92-426d-8b58-ad677610303e",
+      "revision": "e6756d9fd99c53d7b8cb30c9ed2b2d0d05b99fe1",
+      "magnet": "magnet:?xt=urn:btih:affe3bab1a534e7b0718c3531110eb9f3ca5eba8&xt=urn:btmh:122003fe51292093bcff758eeb9008c5345ea5f274f1122001cd22f8f8028d8a8d18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYHZDigital%2Fwav2vec2-arabic-align-onnx%2Fe6756d9fd99c53d7b8cb30c9ed2b2d0d05b99fe1%2F",
+      "infohash": "affe3bab1a534e7b0718c3531110eb9f3ca5eba8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T04:18:12.064Z",
+      "infohashV2": "03fe51292093bcff758eeb9008c5345ea5f274f1122001cd22f8f8028d8a8d18",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e6756d9fd99c53d7b8cb30c9ed2b2d0d05b99fe1",
+      "infohash": "affe3bab1a534e7b0718c3531110eb9f3ca5eba8",
+      "infohash_v2": "03fe51292093bcff758eeb9008c5345ea5f274f1122001cd22f8f8028d8a8d18",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T04:18:12.064Z",
+      "magnet": "magnet:?xt=urn:btih:affe3bab1a534e7b0718c3531110eb9f3ca5eba8&xt=urn:btmh:122003fe51292093bcff758eeb9008c5345ea5f274f1122001cd22f8f8028d8a8d18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYHZDigital%2Fwav2vec2-arabic-align-onnx%2Fe6756d9fd99c53d7b8cb30c9ed2b2d0d05b99fe1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:affe3bab1a534e7b0718c3531110eb9f3ca5eba8&xt=urn:btmh:122003fe51292093bcff758eeb9008c5345ea5f274f1122001cd22f8f8028d8a8d18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYHZDigital%2Fwav2vec2-arabic-align-onnx%2Fe6756d9fd99c53d7b8cb30c9ed2b2d0d05b99fe1%2F"
+  ],
+  "torrents": []
+}

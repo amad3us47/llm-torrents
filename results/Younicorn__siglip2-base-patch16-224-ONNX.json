@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/siglip2-base-patch16-224-ONNX",
+  "fetched_at": "2026-12-19T07:56:11.886503+00:00",
+  "owner": "Younicorn",
+  "model": "siglip2-base-patch16-224-ONNX",
+  "swarms": [
+    {
+      "id": "eeea4ee1-eae4-4d1c-a0ce-fb383deb155f",
+      "revision": "b1cd5ce2b1b219a70b1f5d1bb613a532c0ce15d9",
+      "magnet": "magnet:?xt=urn:btih:f5ddb3f887213f137b7bc52f04e0ab62f8925e05&xt=urn:btmh:12208abfbcc1753464d31e420a936ea1af9510a12b3ccbdd889f810e1950996c8900&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fsiglip2-base-patch16-224-ONNX%2Fb1cd5ce2b1b219a70b1f5d1bb613a532c0ce15d9%2F",
+      "infohash": "f5ddb3f887213f137b7bc52f04e0ab62f8925e05",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T04:00:30.478Z",
+      "infohashV2": "8abfbcc1753464d31e420a936ea1af9510a12b3ccbdd889f810e1950996c8900",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b1cd5ce2b1b219a70b1f5d1bb613a532c0ce15d9",
+      "infohash": "f5ddb3f887213f137b7bc52f04e0ab62f8925e05",
+      "infohash_v2": "8abfbcc1753464d31e420a936ea1af9510a12b3ccbdd889f810e1950996c8900",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T04:00:30.478Z",
+      "magnet": "magnet:?xt=urn:btih:f5ddb3f887213f137b7bc52f04e0ab62f8925e05&xt=urn:btmh:12208abfbcc1753464d31e420a936ea1af9510a12b3ccbdd889f810e1950996c8900&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fsiglip2-base-patch16-224-ONNX%2Fb1cd5ce2b1b219a70b1f5d1bb613a532c0ce15d9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f5ddb3f887213f137b7bc52f04e0ab62f8925e05&xt=urn:btmh:12208abfbcc1753464d31e420a936ea1af9510a12b3ccbdd889f810e1950996c8900&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fsiglip2-base-patch16-224-ONNX%2Fb1cd5ce2b1b219a70b1f5d1bb613a532c0ce15d9%2F"
+  ],
+  "torrents": []
+}

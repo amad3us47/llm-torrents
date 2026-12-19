@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuldashev222/whisper-small-uz-v1-ct2",
+  "fetched_at": "2026-12-19T08:32:49.723645+00:00",
+  "owner": "yuldashev222",
+  "model": "whisper-small-uz-v1-ct2",
+  "swarms": [
+    {
+      "id": "af80cc75-5e88-4190-b1b3-b8b55106ecd1",
+      "revision": "2a14636265bdb33c58cbb7c5b16447882c6676f4",
+      "magnet": "magnet:?xt=urn:btih:f5cac33b3287660cd77bb98e0cb9163353209fd8&xt=urn:btmh:1220c7722fdfe5e1cdac2813cf2ccb1bcc63175bc9d6b4f4f0e5afc2c4909cbc7749&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuldashev222%2Fwhisper-small-uz-v1-ct2%2F2a14636265bdb33c58cbb7c5b16447882c6676f4%2F",
+      "infohash": "f5cac33b3287660cd77bb98e0cb9163353209fd8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T10:03:48.210Z",
+      "infohashV2": "c7722fdfe5e1cdac2813cf2ccb1bcc63175bc9d6b4f4f0e5afc2c4909cbc7749",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2a14636265bdb33c58cbb7c5b16447882c6676f4",
+      "infohash": "f5cac33b3287660cd77bb98e0cb9163353209fd8",
+      "infohash_v2": "c7722fdfe5e1cdac2813cf2ccb1bcc63175bc9d6b4f4f0e5afc2c4909cbc7749",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T10:03:48.210Z",
+      "magnet": "magnet:?xt=urn:btih:f5cac33b3287660cd77bb98e0cb9163353209fd8&xt=urn:btmh:1220c7722fdfe5e1cdac2813cf2ccb1bcc63175bc9d6b4f4f0e5afc2c4909cbc7749&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuldashev222%2Fwhisper-small-uz-v1-ct2%2F2a14636265bdb33c58cbb7c5b16447882c6676f4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f5cac33b3287660cd77bb98e0cb9163353209fd8&xt=urn:btmh:1220c7722fdfe5e1cdac2813cf2ccb1bcc63175bc9d6b4f4f0e5afc2c4909cbc7749&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuldashev222%2Fwhisper-small-uz-v1-ct2%2F2a14636265bdb33c58cbb7c5b16447882c6676f4%2F"
+  ],
+  "torrents": []
+}

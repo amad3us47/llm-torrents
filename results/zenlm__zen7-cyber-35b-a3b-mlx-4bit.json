@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen7-cyber-35b-a3b-mlx-4bit",
+  "fetched_at": "2026-12-19T09:15:11.560939+00:00",
+  "owner": "zenlm",
+  "model": "zen7-cyber-35b-a3b-mlx-4bit",
+  "swarms": [
+    {
+      "id": "aa692b85-5b6d-4a29-8d8a-096de111f17c",
+      "revision": "bc7ba1b2e0b57cc5fd79e20dc320d55288cd3e99",
+      "magnet": "magnet:?xt=urn:btih:ba309a843bfa3818dfaa1a6f69a6fff8d8578f46&xt=urn:btmh:1220d43dfbf95a6c90ddb161f127af1ddc123fbe79bcbcdf10f6df22ff8f615cc6b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-cyber-35b-a3b-mlx-4bit%2Fbc7ba1b2e0b57cc5fd79e20dc320d55288cd3e99%2F",
+      "infohash": "ba309a843bfa3818dfaa1a6f69a6fff8d8578f46",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T05:59:31.619Z",
+      "infohashV2": "d43dfbf95a6c90ddb161f127af1ddc123fbe79bcbcdf10f6df22ff8f615cc6b2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bc7ba1b2e0b57cc5fd79e20dc320d55288cd3e99",
+      "infohash": "ba309a843bfa3818dfaa1a6f69a6fff8d8578f46",
+      "infohash_v2": "d43dfbf95a6c90ddb161f127af1ddc123fbe79bcbcdf10f6df22ff8f615cc6b2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T05:59:31.619Z",
+      "magnet": "magnet:?xt=urn:btih:ba309a843bfa3818dfaa1a6f69a6fff8d8578f46&xt=urn:btmh:1220d43dfbf95a6c90ddb161f127af1ddc123fbe79bcbcdf10f6df22ff8f615cc6b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-cyber-35b-a3b-mlx-4bit%2Fbc7ba1b2e0b57cc5fd79e20dc320d55288cd3e99%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ba309a843bfa3818dfaa1a6f69a6fff8d8578f46&xt=urn:btmh:1220d43dfbf95a6c90ddb161f127af1ddc123fbe79bcbcdf10f6df22ff8f615cc6b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-cyber-35b-a3b-mlx-4bit%2Fbc7ba1b2e0b57cc5fd79e20dc320d55288cd3e99%2F"
+  ],
+  "torrents": []
+}

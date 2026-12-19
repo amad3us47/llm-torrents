@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YassineKader/whisper-small-haitian",
+  "fetched_at": "2026-12-19T06:54:47.947113+00:00",
+  "owner": "YassineKader",
+  "model": "whisper-small-haitian",
+  "swarms": [
+    {
+      "id": "8d80aff7-19c5-4c30-9345-c33be0d3db0d",
+      "revision": "bbaca3dfa7bd66e9b9d60bdb1439e81c6b7d3175",
+      "magnet": "magnet:?xt=urn:btih:c01245451d08a048ddc62a1ea5d8d6d41f5a628e&xt=urn:btmh:122019941d6e8d110897eaf959b892abd9cb0a5cff71491cf43937556517f2d8acec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYassineKader%2Fwhisper-small-haitian%2Fbbaca3dfa7bd66e9b9d60bdb1439e81c6b7d3175%2F",
+      "infohash": "c01245451d08a048ddc62a1ea5d8d6d41f5a628e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T16:15:13.112Z",
+      "infohashV2": "19941d6e8d110897eaf959b892abd9cb0a5cff71491cf43937556517f2d8acec",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bbaca3dfa7bd66e9b9d60bdb1439e81c6b7d3175",
+      "infohash": "c01245451d08a048ddc62a1ea5d8d6d41f5a628e",
+      "infohash_v2": "19941d6e8d110897eaf959b892abd9cb0a5cff71491cf43937556517f2d8acec",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T16:15:13.112Z",
+      "magnet": "magnet:?xt=urn:btih:c01245451d08a048ddc62a1ea5d8d6d41f5a628e&xt=urn:btmh:122019941d6e8d110897eaf959b892abd9cb0a5cff71491cf43937556517f2d8acec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYassineKader%2Fwhisper-small-haitian%2Fbbaca3dfa7bd66e9b9d60bdb1439e81c6b7d3175%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c01245451d08a048ddc62a1ea5d8d6d41f5a628e&xt=urn:btmh:122019941d6e8d110897eaf959b892abd9cb0a5cff71491cf43937556517f2d8acec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYassineKader%2Fwhisper-small-haitian%2Fbbaca3dfa7bd66e9b9d60bdb1439e81c6b7d3175%2F"
+  ],
+  "torrents": []
+}

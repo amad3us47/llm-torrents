@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/PharmaQA-270M",
+  "fetched_at": "2026-12-19T06:54:09.016795+00:00",
+  "owner": "yasserrmd",
+  "model": "PharmaQA-270M",
+  "swarms": [
+    {
+      "id": "30b31f34-3a3b-45c4-a251-d001bb164b14",
+      "revision": "c626a33c82f3656fd467db1408583ea6535a40ad",
+      "magnet": "magnet:?xt=urn:btih:1e157231797b31cbe1434f05c47b64b00753c932&xt=urn:btmh:1220089f2a0001c055de4b5e626a6d0ed7334233b3b5fabfe1b153385358725925e4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FPharmaQA-270M%2Fc626a33c82f3656fd467db1408583ea6535a40ad%2F",
+      "infohash": "1e157231797b31cbe1434f05c47b64b00753c932",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T22:12:17.367Z",
+      "infohashV2": "089f2a0001c055de4b5e626a6d0ed7334233b3b5fabfe1b153385358725925e4",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c626a33c82f3656fd467db1408583ea6535a40ad",
+      "infohash": "1e157231797b31cbe1434f05c47b64b00753c932",
+      "infohash_v2": "089f2a0001c055de4b5e626a6d0ed7334233b3b5fabfe1b153385358725925e4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T22:12:17.367Z",
+      "magnet": "magnet:?xt=urn:btih:1e157231797b31cbe1434f05c47b64b00753c932&xt=urn:btmh:1220089f2a0001c055de4b5e626a6d0ed7334233b3b5fabfe1b153385358725925e4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FPharmaQA-270M%2Fc626a33c82f3656fd467db1408583ea6535a40ad%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1e157231797b31cbe1434f05c47b64b00753c932&xt=urn:btmh:1220089f2a0001c055de4b5e626a6d0ed7334233b3b5fabfe1b153385358725925e4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FPharmaQA-270M%2Fc626a33c82f3656fd467db1408583ea6535a40ad%2F"
+  ],
+  "torrents": []
+}

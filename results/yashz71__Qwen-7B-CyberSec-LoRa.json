@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashz71/Qwen-7B-CyberSec-LoRa",
+  "fetched_at": "2026-12-19T06:52:18.240783+00:00",
+  "owner": "yashz71",
+  "model": "Qwen-7B-CyberSec-LoRa",
+  "swarms": [
+    {
+      "id": "14af4583-e249-4791-b17c-7c4b09103bf6",
+      "revision": "7e536d8794aa8a66976f71cfe9454ab29e2f0ec9",
+      "magnet": "magnet:?xt=urn:btih:1fd4d618b2b81de4a2ff87993e6d5b2fabadde96&xt=urn:btmh:122099fe2f2efe4a0a41a2ee7658e74786fa856d5fa178193d742a7038c5f2da07b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashz71%2FQwen-7B-CyberSec-LoRa%2F7e536d8794aa8a66976f71cfe9454ab29e2f0ec9%2F",
+      "infohash": "1fd4d618b2b81de4a2ff87993e6d5b2fabadde96",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T09:40:15.546Z",
+      "infohashV2": "99fe2f2efe4a0a41a2ee7658e74786fa856d5fa178193d742a7038c5f2da07b5",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7e536d8794aa8a66976f71cfe9454ab29e2f0ec9",
+      "infohash": "1fd4d618b2b81de4a2ff87993e6d5b2fabadde96",
+      "infohash_v2": "99fe2f2efe4a0a41a2ee7658e74786fa856d5fa178193d742a7038c5f2da07b5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T09:40:15.546Z",
+      "magnet": "magnet:?xt=urn:btih:1fd4d618b2b81de4a2ff87993e6d5b2fabadde96&xt=urn:btmh:122099fe2f2efe4a0a41a2ee7658e74786fa856d5fa178193d742a7038c5f2da07b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashz71%2FQwen-7B-CyberSec-LoRa%2F7e536d8794aa8a66976f71cfe9454ab29e2f0ec9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1fd4d618b2b81de4a2ff87993e6d5b2fabadde96&xt=urn:btmh:122099fe2f2efe4a0a41a2ee7658e74786fa856d5fa178193d742a7038c5f2da07b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashz71%2FQwen-7B-CyberSec-LoRa%2F7e536d8794aa8a66976f71cfe9454ab29e2f0ec9%2F"
+  ],
+  "torrents": []
+}

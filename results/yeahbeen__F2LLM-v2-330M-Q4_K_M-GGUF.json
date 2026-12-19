@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeahbeen/F2LLM-v2-330M-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T07:01:17.536973+00:00",
+  "owner": "yeahbeen",
+  "model": "F2LLM-v2-330M-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "30cf9935-5055-4b65-ba20-3cb05b94ad57",
+      "revision": "d56023ae2753a751ac2103b1e287fdefcc62e997",
+      "magnet": "magnet:?xt=urn:btih:6356fe4e3bd74155c48e1d9249f5d7d6692c74f9&xt=urn:btmh:122083bbb70242a8c462dac6a0945ade21de6180ccc044a4f92e30a1572eb2892e5e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahbeen%2FF2LLM-v2-330M-Q4_K_M-GGUF%2Fd56023ae2753a751ac2103b1e287fdefcc62e997%2F",
+      "infohash": "6356fe4e3bd74155c48e1d9249f5d7d6692c74f9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T02:19:31.885Z",
+      "infohashV2": "83bbb70242a8c462dac6a0945ade21de6180ccc044a4f92e30a1572eb2892e5e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d56023ae2753a751ac2103b1e287fdefcc62e997",
+      "infohash": "6356fe4e3bd74155c48e1d9249f5d7d6692c74f9",
+      "infohash_v2": "83bbb70242a8c462dac6a0945ade21de6180ccc044a4f92e30a1572eb2892e5e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T02:19:31.885Z",
+      "magnet": "magnet:?xt=urn:btih:6356fe4e3bd74155c48e1d9249f5d7d6692c74f9&xt=urn:btmh:122083bbb70242a8c462dac6a0945ade21de6180ccc044a4f92e30a1572eb2892e5e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahbeen%2FF2LLM-v2-330M-Q4_K_M-GGUF%2Fd56023ae2753a751ac2103b1e287fdefcc62e997%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6356fe4e3bd74155c48e1d9249f5d7d6692c74f9&xt=urn:btmh:122083bbb70242a8c462dac6a0945ade21de6180ccc044a4f92e30a1572eb2892e5e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahbeen%2FF2LLM-v2-330M-Q4_K_M-GGUF%2Fd56023ae2753a751ac2103b1e287fdefcc62e997%2F"
+  ],
+  "torrents": []
+}

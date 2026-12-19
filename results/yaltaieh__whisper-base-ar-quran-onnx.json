@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yaltaieh/whisper-base-ar-quran-onnx",
+  "fetched_at": "2026-12-19T06:37:40.021505+00:00",
+  "owner": "yaltaieh",
+  "model": "whisper-base-ar-quran-onnx",
+  "swarms": [
+    {
+      "id": "5135d6ac-feee-4f19-8672-f7b17974345d",
+      "revision": "05cf8f9453239feecbe4fa1682a33a9626a06794",
+      "magnet": "magnet:?xt=urn:btih:295a6c1572e1bd977d57726bff888b111efd6223&xt=urn:btmh:12201cb06b970ea29ab88c6fca453277e31594eb770a5978e9dc03313638ddb25539&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaltaieh%2Fwhisper-base-ar-quran-onnx%2F05cf8f9453239feecbe4fa1682a33a9626a06794%2F",
+      "infohash": "295a6c1572e1bd977d57726bff888b111efd6223",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T04:39:47.048Z",
+      "infohashV2": "1cb06b970ea29ab88c6fca453277e31594eb770a5978e9dc03313638ddb25539",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "05cf8f9453239feecbe4fa1682a33a9626a06794",
+      "infohash": "295a6c1572e1bd977d57726bff888b111efd6223",
+      "infohash_v2": "1cb06b970ea29ab88c6fca453277e31594eb770a5978e9dc03313638ddb25539",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T04:39:47.048Z",
+      "magnet": "magnet:?xt=urn:btih:295a6c1572e1bd977d57726bff888b111efd6223&xt=urn:btmh:12201cb06b970ea29ab88c6fca453277e31594eb770a5978e9dc03313638ddb25539&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaltaieh%2Fwhisper-base-ar-quran-onnx%2F05cf8f9453239feecbe4fa1682a33a9626a06794%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:295a6c1572e1bd977d57726bff888b111efd6223&xt=urn:btmh:12201cb06b970ea29ab88c6fca453277e31594eb770a5978e9dc03313638ddb25539&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaltaieh%2Fwhisper-base-ar-quran-onnx%2F05cf8f9453239feecbe4fa1682a33a9626a06794%2F"
+  ],
+  "torrents": []
+}

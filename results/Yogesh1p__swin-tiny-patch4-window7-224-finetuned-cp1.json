@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yogesh1p/swin-tiny-patch4-window7-224-finetuned-cp1",
+  "fetched_at": "2026-12-19T07:35:30.697977+00:00",
+  "owner": "Yogesh1p",
+  "model": "swin-tiny-patch4-window7-224-finetuned-cp1",
+  "swarms": [
+    {
+      "id": "7c863298-d4d1-4e79-9389-ae8fd74cfaa6",
+      "revision": "262d2486fa4cd3f146056341087de3f69f7eeb09",
+      "magnet": "magnet:?xt=urn:btih:47e7024a12fb65de6ced3a246f1461f9388cf0c8&xt=urn:btmh:1220067939c2089226724ff19e980e53717d6ad61754de0d600e75975a7c7b756d98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYogesh1p%2Fswin-tiny-patch4-window7-224-finetuned-cp1%2F262d2486fa4cd3f146056341087de3f69f7eeb09%2F",
+      "infohash": "47e7024a12fb65de6ced3a246f1461f9388cf0c8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-03T00:59:03.850Z",
+      "infohashV2": "067939c2089226724ff19e980e53717d6ad61754de0d600e75975a7c7b756d98",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "262d2486fa4cd3f146056341087de3f69f7eeb09",
+      "infohash": "47e7024a12fb65de6ced3a246f1461f9388cf0c8",
+      "infohash_v2": "067939c2089226724ff19e980e53717d6ad61754de0d600e75975a7c7b756d98",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-03T00:59:03.850Z",
+      "magnet": "magnet:?xt=urn:btih:47e7024a12fb65de6ced3a246f1461f9388cf0c8&xt=urn:btmh:1220067939c2089226724ff19e980e53717d6ad61754de0d600e75975a7c7b756d98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYogesh1p%2Fswin-tiny-patch4-window7-224-finetuned-cp1%2F262d2486fa4cd3f146056341087de3f69f7eeb09%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:47e7024a12fb65de6ced3a246f1461f9388cf0c8&xt=urn:btmh:1220067939c2089226724ff19e980e53717d6ad61754de0d600e75975a7c7b756d98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYogesh1p%2Fswin-tiny-patch4-window7-224-finetuned-cp1%2F262d2486fa4cd3f146056341087de3f69f7eeb09%2F"
+  ],
+  "torrents": []
+}

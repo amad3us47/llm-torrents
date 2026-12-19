@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yjoonjang/colbert-ko-v1",
+  "fetched_at": "2026-12-19T07:25:43.184997+00:00",
+  "owner": "yjoonjang",
+  "model": "colbert-ko-v1",
+  "swarms": [
+    {
+      "id": "19c641ee-298b-4328-94f2-d4f286421e9d",
+      "revision": "de14517efa38489a378a9648daf90bbd4a153909",
+      "magnet": "magnet:?xt=urn:btih:c23cadd0756bc699ba78e0314ab2418ae0770ea4&xt=urn:btmh:1220969fac614dd82179d44837b5130a7cc847e37bea0256b365ebd5da359f2f8b0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjoonjang%2Fcolbert-ko-v1%2Fde14517efa38489a378a9648daf90bbd4a153909%2F",
+      "infohash": "c23cadd0756bc699ba78e0314ab2418ae0770ea4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T19:04:39.993Z",
+      "infohashV2": "969fac614dd82179d44837b5130a7cc847e37bea0256b365ebd5da359f2f8b0c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "de14517efa38489a378a9648daf90bbd4a153909",
+      "infohash": "c23cadd0756bc699ba78e0314ab2418ae0770ea4",
+      "infohash_v2": "969fac614dd82179d44837b5130a7cc847e37bea0256b365ebd5da359f2f8b0c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T19:04:39.993Z",
+      "magnet": "magnet:?xt=urn:btih:c23cadd0756bc699ba78e0314ab2418ae0770ea4&xt=urn:btmh:1220969fac614dd82179d44837b5130a7cc847e37bea0256b365ebd5da359f2f8b0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjoonjang%2Fcolbert-ko-v1%2Fde14517efa38489a378a9648daf90bbd4a153909%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c23cadd0756bc699ba78e0314ab2418ae0770ea4&xt=urn:btmh:1220969fac614dd82179d44837b5130a7cc847e37bea0256b365ebd5da359f2f8b0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjoonjang%2Fcolbert-ko-v1%2Fde14517efa38489a378a9648daf90bbd4a153909%2F"
+  ],
+  "torrents": []
+}

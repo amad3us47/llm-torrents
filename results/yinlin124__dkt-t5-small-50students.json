@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yinlin124/dkt-t5-small-50students",
+  "fetched_at": "2026-12-19T07:19:55.053076+00:00",
+  "owner": "yinlin124",
+  "model": "dkt-t5-small-50students",
+  "swarms": [
+    {
+      "id": "7817f1fc-68e9-42a5-86cd-995911f9fa50",
+      "revision": "d79f83298170fb1c0934e28058aa099b64b12c1c",
+      "magnet": "magnet:?xt=urn:btih:0a8f540705878ebf35bfdeb179d2333ce9706a0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyinlin124%2Fdkt-t5-small-50students%2Fd79f83298170fb1c0934e28058aa099b64b12c1c%2F",
+      "infohash": "0a8f540705878ebf35bfdeb179d2333ce9706a0e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T07:38:57.759Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d79f83298170fb1c0934e28058aa099b64b12c1c",
+      "infohash": "0a8f540705878ebf35bfdeb179d2333ce9706a0e",
+      "infohash_v2": null,
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T07:38:57.759Z",
+      "magnet": "magnet:?xt=urn:btih:0a8f540705878ebf35bfdeb179d2333ce9706a0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyinlin124%2Fdkt-t5-small-50students%2Fd79f83298170fb1c0934e28058aa099b64b12c1c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0a8f540705878ebf35bfdeb179d2333ce9706a0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyinlin124%2Fdkt-t5-small-50students%2Fd79f83298170fb1c0934e28058aa099b64b12c1c%2F"
+  ],
+  "torrents": []
+}

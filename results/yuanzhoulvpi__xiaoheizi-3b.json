@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuanzhoulvpi/xiaoheizi-3b",
+  "fetched_at": "2026-12-19T08:23:30.229176+00:00",
+  "owner": "yuanzhoulvpi",
+  "model": "xiaoheizi-3b",
+  "swarms": [
+    {
+      "id": "95ed9e7c-954a-4097-acda-d2d516c45970",
+      "revision": "a8843b3a6da4c7e4420f76f31fa36de44b756179",
+      "magnet": "magnet:?xt=urn:btih:65c29e540f29a41b1776992cc36ae67cefeebac6&xt=urn:btmh:122000a8f9ca3ca253397fcbe1b981e943dd33e73210ef9992402772cc14c15d081e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanzhoulvpi%2Fxiaoheizi-3b%2Fa8843b3a6da4c7e4420f76f31fa36de44b756179%2F",
+      "infohash": "65c29e540f29a41b1776992cc36ae67cefeebac6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T22:22:06.074Z",
+      "infohashV2": "00a8f9ca3ca253397fcbe1b981e943dd33e73210ef9992402772cc14c15d081e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a8843b3a6da4c7e4420f76f31fa36de44b756179",
+      "infohash": "65c29e540f29a41b1776992cc36ae67cefeebac6",
+      "infohash_v2": "00a8f9ca3ca253397fcbe1b981e943dd33e73210ef9992402772cc14c15d081e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T22:22:06.074Z",
+      "magnet": "magnet:?xt=urn:btih:65c29e540f29a41b1776992cc36ae67cefeebac6&xt=urn:btmh:122000a8f9ca3ca253397fcbe1b981e943dd33e73210ef9992402772cc14c15d081e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanzhoulvpi%2Fxiaoheizi-3b%2Fa8843b3a6da4c7e4420f76f31fa36de44b756179%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:65c29e540f29a41b1776992cc36ae67cefeebac6&xt=urn:btmh:122000a8f9ca3ca253397fcbe1b981e943dd33e73210ef9992402772cc14c15d081e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuanzhoulvpi%2Fxiaoheizi-3b%2Fa8843b3a6da4c7e4420f76f31fa36de44b756179%2F"
+  ],
+  "torrents": []
+}

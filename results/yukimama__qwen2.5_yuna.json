@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yukimama/qwen2.5_yuna",
+  "fetched_at": "2026-12-19T08:31:50.880964+00:00",
+  "owner": "yukimama",
+  "model": "qwen2.5_yuna",
+  "swarms": [
+    {
+      "id": "9e3e4822-9950-47b3-84f0-0e119464d388",
+      "revision": "08d0435404d4297b80a88886d895ee4ecc015eb7",
+      "magnet": "magnet:?xt=urn:btih:962a86e2048ece62467dc4680b9c8ee4cae9f65f&xt=urn:btmh:1220b82f8a9e37e98476770146e46ae152015fcf862dd078db612540757f343eb2ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukimama%2Fqwen2.5_yuna%2F08d0435404d4297b80a88886d895ee4ecc015eb7%2F",
+      "infohash": "962a86e2048ece62467dc4680b9c8ee4cae9f65f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T11:48:54.444Z",
+      "infohashV2": "b82f8a9e37e98476770146e46ae152015fcf862dd078db612540757f343eb2ae",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "08d0435404d4297b80a88886d895ee4ecc015eb7",
+      "infohash": "962a86e2048ece62467dc4680b9c8ee4cae9f65f",
+      "infohash_v2": "b82f8a9e37e98476770146e46ae152015fcf862dd078db612540757f343eb2ae",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T11:48:54.444Z",
+      "magnet": "magnet:?xt=urn:btih:962a86e2048ece62467dc4680b9c8ee4cae9f65f&xt=urn:btmh:1220b82f8a9e37e98476770146e46ae152015fcf862dd078db612540757f343eb2ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukimama%2Fqwen2.5_yuna%2F08d0435404d4297b80a88886d895ee4ecc015eb7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:962a86e2048ece62467dc4680b9c8ee4cae9f65f&xt=urn:btmh:1220b82f8a9e37e98476770146e46ae152015fcf862dd078db612540757f343eb2ae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukimama%2Fqwen2.5_yuna%2F08d0435404d4297b80a88886d895ee4ecc015eb7%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yumfood/whisper_distil_medium_en_ct2",
+  "fetched_at": "2026-12-19T08:33:29.949989+00:00",
+  "owner": "yumfood",
+  "model": "whisper_distil_medium_en_ct2",
+  "swarms": [
+    {
+      "id": "c763c05c-95b9-48d3-a682-a6f980519fec",
+      "revision": "3347ad19cbb2390e078a75820d12990547c1ab93",
+      "magnet": "magnet:?xt=urn:btih:c22bdeb5fac3cd09bff9c062c850d9f65df5684c&xt=urn:btmh:1220958641b74212d2e95be83a23e1e7d34f6efb88bd191a0e49644f1f04df44c3d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumfood%2Fwhisper_distil_medium_en_ct2%2F3347ad19cbb2390e078a75820d12990547c1ab93%2F",
+      "infohash": "c22bdeb5fac3cd09bff9c062c850d9f65df5684c",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T18:16:00.573Z",
+      "infohashV2": "958641b74212d2e95be83a23e1e7d34f6efb88bd191a0e49644f1f04df44c3d6",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3347ad19cbb2390e078a75820d12990547c1ab93",
+      "infohash": "c22bdeb5fac3cd09bff9c062c850d9f65df5684c",
+      "infohash_v2": "958641b74212d2e95be83a23e1e7d34f6efb88bd191a0e49644f1f04df44c3d6",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T18:16:00.573Z",
+      "magnet": "magnet:?xt=urn:btih:c22bdeb5fac3cd09bff9c062c850d9f65df5684c&xt=urn:btmh:1220958641b74212d2e95be83a23e1e7d34f6efb88bd191a0e49644f1f04df44c3d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumfood%2Fwhisper_distil_medium_en_ct2%2F3347ad19cbb2390e078a75820d12990547c1ab93%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c22bdeb5fac3cd09bff9c062c850d9f65df5684c&xt=urn:btmh:1220958641b74212d2e95be83a23e1e7d34f6efb88bd191a0e49644f1f04df44c3d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumfood%2Fwhisper_distil_medium_en_ct2%2F3347ad19cbb2390e078a75820d12990547c1ab93%2F"
+  ],
+  "torrents": []
+}

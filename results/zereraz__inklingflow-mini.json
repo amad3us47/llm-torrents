@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zereraz/inklingflow-mini",
+  "fetched_at": "2026-12-19T09:20:15.672295+00:00",
+  "owner": "zereraz",
+  "model": "inklingflow-mini",
+  "swarms": [
+    {
+      "id": "e0362813-ecfe-42c9-a1ae-7b3c137689b3",
+      "revision": "e532c46a6aac5acb010127b32d5e8736f9895a31",
+      "magnet": "magnet:?xt=urn:btih:e28219bc0698c6c2542f69f33338186972ba2e14&xt=urn:btmh:12200292258b8a8104e728e05ae82fc40a9bf8f8ce97ed2c192435b1b67b72245fc3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Finklingflow-mini%2Fe532c46a6aac5acb010127b32d5e8736f9895a31%2F",
+      "infohash": "e28219bc0698c6c2542f69f33338186972ba2e14",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T17:28:34.034Z",
+      "infohashV2": "0292258b8a8104e728e05ae82fc40a9bf8f8ce97ed2c192435b1b67b72245fc3",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e532c46a6aac5acb010127b32d5e8736f9895a31",
+      "infohash": "e28219bc0698c6c2542f69f33338186972ba2e14",
+      "infohash_v2": "0292258b8a8104e728e05ae82fc40a9bf8f8ce97ed2c192435b1b67b72245fc3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T17:28:34.034Z",
+      "magnet": "magnet:?xt=urn:btih:e28219bc0698c6c2542f69f33338186972ba2e14&xt=urn:btmh:12200292258b8a8104e728e05ae82fc40a9bf8f8ce97ed2c192435b1b67b72245fc3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Finklingflow-mini%2Fe532c46a6aac5acb010127b32d5e8736f9895a31%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e28219bc0698c6c2542f69f33338186972ba2e14&xt=urn:btmh:12200292258b8a8104e728e05ae82fc40a9bf8f8ce97ed2c192435b1b67b72245fc3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzereraz%2Finklingflow-mini%2Fe532c46a6aac5acb010127b32d5e8736f9895a31%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yavin/lux-lens-4b-nominal-only-v3.1",
+  "fetched_at": "2026-12-19T06:56:28.322863+00:00",
+  "owner": "yavin",
+  "model": "lux-lens-4b-nominal-only-v3.1",
+  "swarms": [
+    {
+      "id": "f1c74bf9-4ea7-400e-9ae4-9a5d76bba589",
+      "revision": "a47c9dc402d0a9d105926a5b3341ccb61fb3934e",
+      "magnet": "magnet:?xt=urn:btih:7145fabba5617ca3e0b33375b8ac30377202aa76&xt=urn:btmh:122026a5d78bfa366a87b86c3860b0a105a2f0f11d758d39d8192e0db24c82a51e3b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyavin%2Flux-lens-4b-nominal-only-v3.1%2Fa47c9dc402d0a9d105926a5b3341ccb61fb3934e%2F",
+      "infohash": "7145fabba5617ca3e0b33375b8ac30377202aa76",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T16:22:16.111Z",
+      "infohashV2": "26a5d78bfa366a87b86c3860b0a105a2f0f11d758d39d8192e0db24c82a51e3b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a47c9dc402d0a9d105926a5b3341ccb61fb3934e",
+      "infohash": "7145fabba5617ca3e0b33375b8ac30377202aa76",
+      "infohash_v2": "26a5d78bfa366a87b86c3860b0a105a2f0f11d758d39d8192e0db24c82a51e3b",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T16:22:16.111Z",
+      "magnet": "magnet:?xt=urn:btih:7145fabba5617ca3e0b33375b8ac30377202aa76&xt=urn:btmh:122026a5d78bfa366a87b86c3860b0a105a2f0f11d758d39d8192e0db24c82a51e3b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyavin%2Flux-lens-4b-nominal-only-v3.1%2Fa47c9dc402d0a9d105926a5b3341ccb61fb3934e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7145fabba5617ca3e0b33375b8ac30377202aa76&xt=urn:btmh:122026a5d78bfa366a87b86c3860b0a105a2f0f11d758d39d8192e0db24c82a51e3b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyavin%2Flux-lens-4b-nominal-only-v3.1%2Fa47c9dc402d0a9d105926a5b3341ccb61fb3934e%2F"
+  ],
+  "torrents": []
+}

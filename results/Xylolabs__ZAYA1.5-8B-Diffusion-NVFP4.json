@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/ZAYA1.5-8B-Diffusion-NVFP4",
+  "fetched_at": "2026-12-19T06:19:23.678161+00:00",
+  "owner": "Xylolabs",
+  "model": "ZAYA1.5-8B-Diffusion-NVFP4",
+  "swarms": [
+    {
+      "id": "711365dc-c8f3-453a-83c3-176889f61cbd",
+      "revision": "95cdb67885b86463df255328a7beca0fc0766384",
+      "magnet": "magnet:?xt=urn:btih:19f410e8c11f2aaf690555c0460407681765da17&xt=urn:btmh:12209af25c668ca474b282c88a23879f4f1716e42ee3bb60745c847da042cd88fa98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FZAYA1.5-8B-Diffusion-NVFP4%2F95cdb67885b86463df255328a7beca0fc0766384%2F",
+      "infohash": "19f410e8c11f2aaf690555c0460407681765da17",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T17:26:21.177Z",
+      "infohashV2": "9af25c668ca474b282c88a23879f4f1716e42ee3bb60745c847da042cd88fa98",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "95cdb67885b86463df255328a7beca0fc0766384",
+      "infohash": "19f410e8c11f2aaf690555c0460407681765da17",
+      "infohash_v2": "9af25c668ca474b282c88a23879f4f1716e42ee3bb60745c847da042cd88fa98",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T17:26:21.177Z",
+      "magnet": "magnet:?xt=urn:btih:19f410e8c11f2aaf690555c0460407681765da17&xt=urn:btmh:12209af25c668ca474b282c88a23879f4f1716e42ee3bb60745c847da042cd88fa98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FZAYA1.5-8B-Diffusion-NVFP4%2F95cdb67885b86463df255328a7beca0fc0766384%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:19f410e8c11f2aaf690555c0460407681765da17&xt=urn:btmh:12209af25c668ca474b282c88a23879f4f1716e42ee3bb60745c847da042cd88fa98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FZAYA1.5-8B-Diffusion-NVFP4%2F95cdb67885b86463df255328a7beca0fc0766384%2F"
+  ],
+  "torrents": []
+}

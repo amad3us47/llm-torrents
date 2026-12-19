@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosefw/roberta-medium-amharic-32k-256",
+  "fetched_at": "2026-12-19T07:45:35.741768+00:00",
+  "owner": "yosefw",
+  "model": "roberta-medium-amharic-32k-256",
+  "swarms": [
+    {
+      "id": "7a558991-e055-493d-83be-6105c4e7cc09",
+      "revision": "2eb0278308e9bdb34a1bb3f562d6d8e3dcbc0fff",
+      "magnet": "magnet:?xt=urn:btih:29dd561da8c082dfc0b6711e4f375fe7078bb56f&xt=urn:btmh:12203b16896b88181f0e1fc01acca94a4f59ce1887ca9fb169a7c4a72b2e00ad0a66&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Froberta-medium-amharic-32k-256%2F2eb0278308e9bdb34a1bb3f562d6d8e3dcbc0fff%2F",
+      "infohash": "29dd561da8c082dfc0b6711e4f375fe7078bb56f",
+      "license": "mit",
+      "reviewedAt": "2026-11-26T04:05:28.900Z",
+      "infohashV2": "3b16896b88181f0e1fc01acca94a4f59ce1887ca9fb169a7c4a72b2e00ad0a66",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2eb0278308e9bdb34a1bb3f562d6d8e3dcbc0fff",
+      "infohash": "29dd561da8c082dfc0b6711e4f375fe7078bb56f",
+      "infohash_v2": "3b16896b88181f0e1fc01acca94a4f59ce1887ca9fb169a7c4a72b2e00ad0a66",
+      "license": "mit",
+      "reviewed_at": "2026-11-26T04:05:28.900Z",
+      "magnet": "magnet:?xt=urn:btih:29dd561da8c082dfc0b6711e4f375fe7078bb56f&xt=urn:btmh:12203b16896b88181f0e1fc01acca94a4f59ce1887ca9fb169a7c4a72b2e00ad0a66&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Froberta-medium-amharic-32k-256%2F2eb0278308e9bdb34a1bb3f562d6d8e3dcbc0fff%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:29dd561da8c082dfc0b6711e4f375fe7078bb56f&xt=urn:btmh:12203b16896b88181f0e1fc01acca94a4f59ce1887ca9fb169a7c4a72b2e00ad0a66&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Froberta-medium-amharic-32k-256%2F2eb0278308e9bdb34a1bb3f562d6d8e3dcbc0fff%2F"
+  ],
+  "torrents": []
+}

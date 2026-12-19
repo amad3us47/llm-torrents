@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y0mes/Noahs-Ark-9B-GGUF",
+  "fetched_at": "2026-12-19T06:21:11.591420+00:00",
+  "owner": "y0mes",
+  "model": "Noahs-Ark-9B-GGUF",
+  "swarms": [
+    {
+      "id": "652a6f91-33bc-4b87-9f35-7ffa0ce56175",
+      "revision": "256bdb67a2f95a08189ed6a868d31450bbb4e4de",
+      "magnet": "magnet:?xt=urn:btih:09201cf5f3b9b3b52f5927b7797546d80d80c169&xt=urn:btmh:12208d5d63e6466a114f7ea6811502fc9b1dab109869505f800720317a02afe1b7dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy0mes%2FNoahs-Ark-9B-GGUF%2F256bdb67a2f95a08189ed6a868d31450bbb4e4de%2F",
+      "infohash": "09201cf5f3b9b3b52f5927b7797546d80d80c169",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T18:19:36.922Z",
+      "infohashV2": "8d5d63e6466a114f7ea6811502fc9b1dab109869505f800720317a02afe1b7dd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "256bdb67a2f95a08189ed6a868d31450bbb4e4de",
+      "infohash": "09201cf5f3b9b3b52f5927b7797546d80d80c169",
+      "infohash_v2": "8d5d63e6466a114f7ea6811502fc9b1dab109869505f800720317a02afe1b7dd",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T18:19:36.922Z",
+      "magnet": "magnet:?xt=urn:btih:09201cf5f3b9b3b52f5927b7797546d80d80c169&xt=urn:btmh:12208d5d63e6466a114f7ea6811502fc9b1dab109869505f800720317a02afe1b7dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy0mes%2FNoahs-Ark-9B-GGUF%2F256bdb67a2f95a08189ed6a868d31450bbb4e4de%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:09201cf5f3b9b3b52f5927b7797546d80d80c169&xt=urn:btmh:12208d5d63e6466a114f7ea6811502fc9b1dab109869505f800720317a02afe1b7dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy0mes%2FNoahs-Ark-9B-GGUF%2F256bdb67a2f95a08189ed6a868d31450bbb4e4de%2F"
+  ],
+  "torrents": []
+}

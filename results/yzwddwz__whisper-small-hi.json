@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yzwddwz/whisper-small-hi",
+  "fetched_at": "2026-12-19T08:48:31.147262+00:00",
+  "owner": "yzwddwz",
+  "model": "whisper-small-hi",
+  "swarms": [
+    {
+      "id": "d7598be3-8311-4369-935e-f5c4ba22752e",
+      "revision": "54dc45c8b890915245f44c12122168c9b5a41c84",
+      "magnet": "magnet:?xt=urn:btih:ecda21ff64a5d49993f5e1e6c9d95fceb77c6e3d&xt=urn:btmh:122045c46aa13d23849c22bd43a17d7e4f3d19da973372889f44fd853cbc2a2b8461&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzwddwz%2Fwhisper-small-hi%2F54dc45c8b890915245f44c12122168c9b5a41c84%2F",
+      "infohash": "ecda21ff64a5d49993f5e1e6c9d95fceb77c6e3d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-05T08:17:38.168Z",
+      "infohashV2": "45c46aa13d23849c22bd43a17d7e4f3d19da973372889f44fd853cbc2a2b8461",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "54dc45c8b890915245f44c12122168c9b5a41c84",
+      "infohash": "ecda21ff64a5d49993f5e1e6c9d95fceb77c6e3d",
+      "infohash_v2": "45c46aa13d23849c22bd43a17d7e4f3d19da973372889f44fd853cbc2a2b8461",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-05T08:17:38.168Z",
+      "magnet": "magnet:?xt=urn:btih:ecda21ff64a5d49993f5e1e6c9d95fceb77c6e3d&xt=urn:btmh:122045c46aa13d23849c22bd43a17d7e4f3d19da973372889f44fd853cbc2a2b8461&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzwddwz%2Fwhisper-small-hi%2F54dc45c8b890915245f44c12122168c9b5a41c84%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ecda21ff64a5d49993f5e1e6c9d95fceb77c6e3d&xt=urn:btmh:122045c46aa13d23849c22bd43a17d7e4f3d19da973372889f44fd853cbc2a2b8461&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzwddwz%2Fwhisper-small-hi%2F54dc45c8b890915245f44c12122168c9b5a41c84%2F"
+  ],
+  "torrents": []
+}

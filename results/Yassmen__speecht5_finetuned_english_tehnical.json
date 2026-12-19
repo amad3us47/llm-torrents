@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yassmen/speecht5_finetuned_english_tehnical",
+  "fetched_at": "2026-12-19T06:55:05.344894+00:00",
+  "owner": "Yassmen",
+  "model": "speecht5_finetuned_english_tehnical",
+  "swarms": [
+    {
+      "id": "7c76ed13-5451-4884-a0a9-cf488e053b72",
+      "revision": "d9cc818fedae1f5ae2ffbc73092400e7e5a699df",
+      "magnet": "magnet:?xt=urn:btih:c09f99949cef8207aa911f8cc308962f0ffb9d9b&xt=urn:btmh:12208337dfafa36da6751f192d7906a69f7882e112f3fab9e86aa22096d62de530ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYassmen%2Fspeecht5_finetuned_english_tehnical%2Fd9cc818fedae1f5ae2ffbc73092400e7e5a699df%2F",
+      "infohash": "c09f99949cef8207aa911f8cc308962f0ffb9d9b",
+      "license": "mit",
+      "reviewedAt": "2026-11-14T22:21:25.526Z",
+      "infohashV2": "8337dfafa36da6751f192d7906a69f7882e112f3fab9e86aa22096d62de530ed",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d9cc818fedae1f5ae2ffbc73092400e7e5a699df",
+      "infohash": "c09f99949cef8207aa911f8cc308962f0ffb9d9b",
+      "infohash_v2": "8337dfafa36da6751f192d7906a69f7882e112f3fab9e86aa22096d62de530ed",
+      "license": "mit",
+      "reviewed_at": "2026-11-14T22:21:25.526Z",
+      "magnet": "magnet:?xt=urn:btih:c09f99949cef8207aa911f8cc308962f0ffb9d9b&xt=urn:btmh:12208337dfafa36da6751f192d7906a69f7882e112f3fab9e86aa22096d62de530ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYassmen%2Fspeecht5_finetuned_english_tehnical%2Fd9cc818fedae1f5ae2ffbc73092400e7e5a699df%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c09f99949cef8207aa911f8cc308962f0ffb9d9b&xt=urn:btmh:12208337dfafa36da6751f192d7906a69f7882e112f3fab9e86aa22096d62de530ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYassmen%2Fspeecht5_finetuned_english_tehnical%2Fd9cc818fedae1f5ae2ffbc73092400e7e5a699df%2F"
+  ],
+  "torrents": []
+}

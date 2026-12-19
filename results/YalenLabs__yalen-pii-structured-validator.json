@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YalenLabs/yalen-pii-structured-validator",
+  "fetched_at": "2026-12-19T06:37:20.709363+00:00",
+  "owner": "YalenLabs",
+  "model": "yalen-pii-structured-validator",
+  "swarms": [
+    {
+      "id": "44af02af-c40c-4738-b241-9043382e9c16",
+      "revision": "80149dc9fcb9bf947bd53c8d926bfdf9c0d176bd",
+      "magnet": "magnet:?xt=urn:btih:b72b515691c51d849f7ed38db31ab287bfdf2e0f&xt=urn:btmh:1220a28e5000b169fccb2ea66851aed79d48c5025e872aa68d539c95c180af6dbfc2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYalenLabs%2Fyalen-pii-structured-validator%2F80149dc9fcb9bf947bd53c8d926bfdf9c0d176bd%2F",
+      "infohash": "b72b515691c51d849f7ed38db31ab287bfdf2e0f",
+      "license": "mit",
+      "reviewedAt": "2026-11-18T16:10:06.903Z",
+      "infohashV2": "a28e5000b169fccb2ea66851aed79d48c5025e872aa68d539c95c180af6dbfc2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "80149dc9fcb9bf947bd53c8d926bfdf9c0d176bd",
+      "infohash": "b72b515691c51d849f7ed38db31ab287bfdf2e0f",
+      "infohash_v2": "a28e5000b169fccb2ea66851aed79d48c5025e872aa68d539c95c180af6dbfc2",
+      "license": "mit",
+      "reviewed_at": "2026-11-18T16:10:06.903Z",
+      "magnet": "magnet:?xt=urn:btih:b72b515691c51d849f7ed38db31ab287bfdf2e0f&xt=urn:btmh:1220a28e5000b169fccb2ea66851aed79d48c5025e872aa68d539c95c180af6dbfc2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYalenLabs%2Fyalen-pii-structured-validator%2F80149dc9fcb9bf947bd53c8d926bfdf9c0d176bd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b72b515691c51d849f7ed38db31ab287bfdf2e0f&xt=urn:btmh:1220a28e5000b169fccb2ea66851aed79d48c5025e872aa68d539c95c180af6dbfc2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYalenLabs%2Fyalen-pii-structured-validator%2F80149dc9fcb9bf947bd53c8d926bfdf9c0d176bd%2F"
+  ],
+  "torrents": []
+}

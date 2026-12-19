@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zer0like/gemma-4-31B-it-heretic",
+  "fetched_at": "2026-12-19T09:19:36.887295+00:00",
+  "owner": "zer0like",
+  "model": "gemma-4-31B-it-heretic",
+  "swarms": [
+    {
+      "id": "ae2b9ca4-a4ca-4e3d-b325-ecee77d215e2",
+      "revision": "1574ed897950d1c2cbde69e2b58df229d596b3b5",
+      "magnet": "",
+      "infohash": "e848d8f811243c7cf83a19d22988e9cc532ec3db",
+      "license": "gemma",
+      "reviewedAt": "2026-12-08T14:13:37.344Z",
+      "infohashV2": "054d27c7d90221460ee3e587c6d9c63978823be466034b62d43bc3519cece5f6",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1574ed897950d1c2cbde69e2b58df229d596b3b5",
+      "infohash": "e848d8f811243c7cf83a19d22988e9cc532ec3db",
+      "infohash_v2": "054d27c7d90221460ee3e587c6d9c63978823be466034b62d43bc3519cece5f6",
+      "license": "gemma",
+      "reviewed_at": "2026-12-08T14:13:37.344Z",
+      "magnet": "magnet:?xt=urn:btih:e848d8f811243c7cf83a19d22988e9cc532ec3db&dn=gemma-4-31B-it-heretic"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e848d8f811243c7cf83a19d22988e9cc532ec3db&dn=gemma-4-31B-it-heretic"
+  ],
+  "torrents": []
+}

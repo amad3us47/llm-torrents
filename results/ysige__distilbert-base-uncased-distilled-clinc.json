@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysige/distilbert-base-uncased-distilled-clinc",
+  "fetched_at": "2026-12-19T08:11:51.081248+00:00",
+  "owner": "ysige",
+  "model": "distilbert-base-uncased-distilled-clinc",
+  "swarms": [
+    {
+      "id": "144aaf43-3a00-4705-9298-551ff3c2b8bd",
+      "revision": "9ecc52ae33ba0412c8128bde8ed3978576473f0b",
+      "magnet": "magnet:?xt=urn:btih:489ee4c9bf4d175d2a0cf79b7c9e371f9e33818d&xt=urn:btmh:12207c50eadc5f0d78b6549b19b86fcaebd0a719105ef5d0aa77439f7d1b37c11d82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysige%2Fdistilbert-base-uncased-distilled-clinc%2F9ecc52ae33ba0412c8128bde8ed3978576473f0b%2F",
+      "infohash": "489ee4c9bf4d175d2a0cf79b7c9e371f9e33818d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T00:21:52.369Z",
+      "infohashV2": "7c50eadc5f0d78b6549b19b86fcaebd0a719105ef5d0aa77439f7d1b37c11d82",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9ecc52ae33ba0412c8128bde8ed3978576473f0b",
+      "infohash": "489ee4c9bf4d175d2a0cf79b7c9e371f9e33818d",
+      "infohash_v2": "7c50eadc5f0d78b6549b19b86fcaebd0a719105ef5d0aa77439f7d1b37c11d82",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T00:21:52.369Z",
+      "magnet": "magnet:?xt=urn:btih:489ee4c9bf4d175d2a0cf79b7c9e371f9e33818d&xt=urn:btmh:12207c50eadc5f0d78b6549b19b86fcaebd0a719105ef5d0aa77439f7d1b37c11d82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysige%2Fdistilbert-base-uncased-distilled-clinc%2F9ecc52ae33ba0412c8128bde8ed3978576473f0b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:489ee4c9bf4d175d2a0cf79b7c9e371f9e33818d&xt=urn:btmh:12207c50eadc5f0d78b6549b19b86fcaebd0a719105ef5d0aa77439f7d1b37c11d82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysige%2Fdistilbert-base-uncased-distilled-clinc%2F9ecc52ae33ba0412c8128bde8ed3978576473f0b%2F"
+  ],
+  "torrents": []
+}

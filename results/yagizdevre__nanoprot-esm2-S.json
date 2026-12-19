@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yagizdevre/nanoprot-esm2-S",
+  "fetched_at": "2026-12-19T06:24:00.370303+00:00",
+  "owner": "yagizdevre",
+  "model": "nanoprot-esm2-S",
+  "swarms": [
+    {
+      "id": "a75ef9df-d482-453d-866c-04ec837e469f",
+      "revision": "9601febd92bd4636f0ef759088c6544d4ac4c9b8",
+      "magnet": "magnet:?xt=urn:btih:b06df5d1907f0134db4d16a96b437bdeb0317289&xt=urn:btmh:1220f40af836512767f2edcbeaf567edeadd78e4dc81779a5eae52fd911eab7378bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyagizdevre%2Fnanoprot-esm2-S%2F9601febd92bd4636f0ef759088c6544d4ac4c9b8%2F",
+      "infohash": "b06df5d1907f0134db4d16a96b437bdeb0317289",
+      "license": "mit",
+      "reviewedAt": "2026-11-05T09:36:38.856Z",
+      "infohashV2": "f40af836512767f2edcbeaf567edeadd78e4dc81779a5eae52fd911eab7378bd",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9601febd92bd4636f0ef759088c6544d4ac4c9b8",
+      "infohash": "b06df5d1907f0134db4d16a96b437bdeb0317289",
+      "infohash_v2": "f40af836512767f2edcbeaf567edeadd78e4dc81779a5eae52fd911eab7378bd",
+      "license": "mit",
+      "reviewed_at": "2026-11-05T09:36:38.856Z",
+      "magnet": "magnet:?xt=urn:btih:b06df5d1907f0134db4d16a96b437bdeb0317289&xt=urn:btmh:1220f40af836512767f2edcbeaf567edeadd78e4dc81779a5eae52fd911eab7378bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyagizdevre%2Fnanoprot-esm2-S%2F9601febd92bd4636f0ef759088c6544d4ac4c9b8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b06df5d1907f0134db4d16a96b437bdeb0317289&xt=urn:btmh:1220f40af836512767f2edcbeaf567edeadd78e4dc81779a5eae52fd911eab7378bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyagizdevre%2Fnanoprot-esm2-S%2F9601febd92bd4636f0ef759088c6544d4ac4c9b8%2F"
+  ],
+  "torrents": []
+}

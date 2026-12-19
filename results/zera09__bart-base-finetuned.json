@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zera09/bart-base-finetuned",
+  "fetched_at": "2026-12-19T09:19:44.795015+00:00",
+  "owner": "zera09",
+  "model": "bart-base-finetuned",
+  "swarms": [
+    {
+      "id": "99ba13f7-673e-4ef3-b72c-f8b3d26a35eb",
+      "revision": "2cb0f9b01875a59475257ccdd5cc3e01f69a0429",
+      "magnet": "magnet:?xt=urn:btih:6048869d1860d60f8a55245f8762979d25934cb6&xt=urn:btmh:1220ed6c5a0a013a1fab0d98301b01055a79a126f5e723cbcc57e84b0942ca62756e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzera09%2Fbart-base-finetuned%2F2cb0f9b01875a59475257ccdd5cc3e01f69a0429%2F",
+      "infohash": "6048869d1860d60f8a55245f8762979d25934cb6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T21:52:33.112Z",
+      "infohashV2": "ed6c5a0a013a1fab0d98301b01055a79a126f5e723cbcc57e84b0942ca62756e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2cb0f9b01875a59475257ccdd5cc3e01f69a0429",
+      "infohash": "6048869d1860d60f8a55245f8762979d25934cb6",
+      "infohash_v2": "ed6c5a0a013a1fab0d98301b01055a79a126f5e723cbcc57e84b0942ca62756e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T21:52:33.112Z",
+      "magnet": "magnet:?xt=urn:btih:6048869d1860d60f8a55245f8762979d25934cb6&xt=urn:btmh:1220ed6c5a0a013a1fab0d98301b01055a79a126f5e723cbcc57e84b0942ca62756e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzera09%2Fbart-base-finetuned%2F2cb0f9b01875a59475257ccdd5cc3e01f69a0429%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6048869d1860d60f8a55245f8762979d25934cb6&xt=urn:btmh:1220ed6c5a0a013a1fab0d98301b01055a79a126f5e723cbcc57e84b0942ca62756e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzera09%2Fbart-base-finetuned%2F2cb0f9b01875a59475257ccdd5cc3e01f69a0429%2F"
+  ],
+  "torrents": []
+}

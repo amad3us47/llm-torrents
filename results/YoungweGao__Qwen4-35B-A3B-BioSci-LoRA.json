@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoungweGao/Qwen4-35B-A3B-BioSci-LoRA",
+  "fetched_at": "2026-12-19T07:52:06.986263+00:00",
+  "owner": "YoungweGao",
+  "model": "Qwen4-35B-A3B-BioSci-LoRA",
+  "swarms": [
+    {
+      "id": "bbd68d8f-2ea1-45e5-a95f-2f7bc5633898",
+      "revision": "01686cc35299b9cd79f597e9ddc491a427f75f1c",
+      "magnet": "magnet:?xt=urn:btih:881faa0b41e5078a329adafca4d2810e9a809648&xt=urn:btmh:1220ca55415a71ec745e88bd0e0e32d29a1d64c943e6180cfdb7eff210ac5aab2c6e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoungweGao%2FQwen4-35B-A3B-BioSci-LoRA%2F01686cc35299b9cd79f597e9ddc491a427f75f1c%2F",
+      "infohash": "881faa0b41e5078a329adafca4d2810e9a809648",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T20:49:52.473Z",
+      "infohashV2": "ca55415a71ec745e88bd0e0e32d29a1d64c943e6180cfdb7eff210ac5aab2c6e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "01686cc35299b9cd79f597e9ddc491a427f75f1c",
+      "infohash": "881faa0b41e5078a329adafca4d2810e9a809648",
+      "infohash_v2": "ca55415a71ec745e88bd0e0e32d29a1d64c943e6180cfdb7eff210ac5aab2c6e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T20:49:52.473Z",
+      "magnet": "magnet:?xt=urn:btih:881faa0b41e5078a329adafca4d2810e9a809648&xt=urn:btmh:1220ca55415a71ec745e88bd0e0e32d29a1d64c943e6180cfdb7eff210ac5aab2c6e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoungweGao%2FQwen4-35B-A3B-BioSci-LoRA%2F01686cc35299b9cd79f597e9ddc491a427f75f1c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:881faa0b41e5078a329adafca4d2810e9a809648&xt=urn:btmh:1220ca55415a71ec745e88bd0e0e32d29a1d64c943e6180cfdb7eff210ac5aab2c6e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoungweGao%2FQwen4-35B-A3B-BioSci-LoRA%2F01686cc35299b9cd79f597e9ddc491a427f75f1c%2F"
+  ],
+  "torrents": []
+}

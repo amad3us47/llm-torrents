@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YC-Chen/Breeze-7B-Instruct-v1_0-GGUF",
+  "fetched_at": "2026-12-19T06:59:19.827057+00:00",
+  "owner": "YC-Chen",
+  "model": "Breeze-7B-Instruct-v1_0-GGUF",
+  "swarms": [
+    {
+      "id": "67830eb9-e6c9-4496-b52e-8f58976283c3",
+      "revision": "ebf3a7ac828913c6acd96c9f3c2ae9ddd8fd122b",
+      "magnet": "magnet:?xt=urn:btih:6efde393d5b1711222c2f615a37d8b923cfaf21b&xt=urn:btmh:1220d13fc08f120b4949ca5a3742b5a00bcebc3d1dd0801373e7365ea3097ac7d45f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYC-Chen%2FBreeze-7B-Instruct-v1_0-GGUF%2Febf3a7ac828913c6acd96c9f3c2ae9ddd8fd122b%2F",
+      "infohash": "6efde393d5b1711222c2f615a37d8b923cfaf21b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T18:07:24.310Z",
+      "infohashV2": "d13fc08f120b4949ca5a3742b5a00bcebc3d1dd0801373e7365ea3097ac7d45f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ebf3a7ac828913c6acd96c9f3c2ae9ddd8fd122b",
+      "infohash": "6efde393d5b1711222c2f615a37d8b923cfaf21b",
+      "infohash_v2": "d13fc08f120b4949ca5a3742b5a00bcebc3d1dd0801373e7365ea3097ac7d45f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T18:07:24.310Z",
+      "magnet": "magnet:?xt=urn:btih:6efde393d5b1711222c2f615a37d8b923cfaf21b&xt=urn:btmh:1220d13fc08f120b4949ca5a3742b5a00bcebc3d1dd0801373e7365ea3097ac7d45f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYC-Chen%2FBreeze-7B-Instruct-v1_0-GGUF%2Febf3a7ac828913c6acd96c9f3c2ae9ddd8fd122b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6efde393d5b1711222c2f615a37d8b923cfaf21b&xt=urn:btmh:1220d13fc08f120b4949ca5a3742b5a00bcebc3d1dd0801373e7365ea3097ac7d45f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYC-Chen%2FBreeze-7B-Instruct-v1_0-GGUF%2Febf3a7ac828913c6acd96c9f3c2ae9ddd8fd122b%2F"
+  ],
+  "torrents": []
+}

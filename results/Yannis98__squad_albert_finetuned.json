@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yannis98/squad_albert_finetuned",
+  "fetched_at": "2026-12-19T06:46:16.057224+00:00",
+  "owner": "Yannis98",
+  "model": "squad_albert_finetuned",
+  "swarms": [
+    {
+      "id": "e106f92f-7de4-479d-9821-31ea8e8d56ba",
+      "revision": "379579fb6976147776a3714cfcce865a1e079d3b",
+      "magnet": "magnet:?xt=urn:btih:f4949817f389eebf7a09206bc5ff50ac221cd081&xt=urn:btmh:1220703a124279e620efa181e939758b2d15f5961cacf280014873cde25c39310fdf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYannis98%2Fsquad_albert_finetuned%2F379579fb6976147776a3714cfcce865a1e079d3b%2F",
+      "infohash": "f4949817f389eebf7a09206bc5ff50ac221cd081",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T18:15:47.686Z",
+      "infohashV2": "703a124279e620efa181e939758b2d15f5961cacf280014873cde25c39310fdf",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "379579fb6976147776a3714cfcce865a1e079d3b",
+      "infohash": "f4949817f389eebf7a09206bc5ff50ac221cd081",
+      "infohash_v2": "703a124279e620efa181e939758b2d15f5961cacf280014873cde25c39310fdf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T18:15:47.686Z",
+      "magnet": "magnet:?xt=urn:btih:f4949817f389eebf7a09206bc5ff50ac221cd081&xt=urn:btmh:1220703a124279e620efa181e939758b2d15f5961cacf280014873cde25c39310fdf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYannis98%2Fsquad_albert_finetuned%2F379579fb6976147776a3714cfcce865a1e079d3b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f4949817f389eebf7a09206bc5ff50ac221cd081&xt=urn:btmh:1220703a124279e620efa181e939758b2d15f5961cacf280014873cde25c39310fdf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYannis98%2Fsquad_albert_finetuned%2F379579fb6976147776a3714cfcce865a1e079d3b%2F"
+  ],
+  "torrents": []
+}

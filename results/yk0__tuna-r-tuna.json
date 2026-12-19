@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yk0/tuna-r-tuna",
+  "fetched_at": "2026-12-19T07:26:04.827142+00:00",
+  "owner": "yk0",
+  "model": "tuna-r-tuna",
+  "swarms": [
+    {
+      "id": "7d867605-7b92-4cf8-a6c5-36e8673f2138",
+      "revision": "4e9ab56ffe2768daf632949543e5f440a4cd5a58",
+      "magnet": "magnet:?xt=urn:btih:60e3719a83d47c9e43e7598b438a0fc2bf275936&xt=urn:btmh:1220f9ebfbaf0a76b8cc1e720893ffa88d51aa2525c7143d63ccbefecf564ef25941&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyk0%2Ftuna-r-tuna%2F4e9ab56ffe2768daf632949543e5f440a4cd5a58%2F",
+      "infohash": "60e3719a83d47c9e43e7598b438a0fc2bf275936",
+      "license": "mit",
+      "reviewedAt": "2026-11-24T08:25:11.798Z",
+      "infohashV2": "f9ebfbaf0a76b8cc1e720893ffa88d51aa2525c7143d63ccbefecf564ef25941",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4e9ab56ffe2768daf632949543e5f440a4cd5a58",
+      "infohash": "60e3719a83d47c9e43e7598b438a0fc2bf275936",
+      "infohash_v2": "f9ebfbaf0a76b8cc1e720893ffa88d51aa2525c7143d63ccbefecf564ef25941",
+      "license": "mit",
+      "reviewed_at": "2026-11-24T08:25:11.798Z",
+      "magnet": "magnet:?xt=urn:btih:60e3719a83d47c9e43e7598b438a0fc2bf275936&xt=urn:btmh:1220f9ebfbaf0a76b8cc1e720893ffa88d51aa2525c7143d63ccbefecf564ef25941&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyk0%2Ftuna-r-tuna%2F4e9ab56ffe2768daf632949543e5f440a4cd5a58%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:60e3719a83d47c9e43e7598b438a0fc2bf275936&xt=urn:btmh:1220f9ebfbaf0a76b8cc1e720893ffa88d51aa2525c7143d63ccbefecf564ef25941&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyk0%2Ftuna-r-tuna%2F4e9ab56ffe2768daf632949543e5f440a4cd5a58%2F"
+  ],
+  "torrents": []
+}

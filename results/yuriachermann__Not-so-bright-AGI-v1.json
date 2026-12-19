@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuriachermann/Not-so-bright-AGI-v1",
+  "fetched_at": "2026-12-19T08:36:44.632702+00:00",
+  "owner": "yuriachermann",
+  "model": "Not-so-bright-AGI-v1",
+  "swarms": [
+    {
+      "id": "df419267-8699-4c34-a7f3-6c5ccf730f93",
+      "revision": "b038f8e697fb4f244f9c9e44ba09600cfe84bb6f",
+      "magnet": "",
+      "infohash": "df17178c6aeae67ac1da872db6f510fe5c8ac9bd",
+      "license": "gemma",
+      "reviewedAt": "2026-12-14T22:24:17.054Z",
+      "infohashV2": "417226d6abd912e7d9adc90cda9c43530173f59e957acdef238dd99e50e6693b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b038f8e697fb4f244f9c9e44ba09600cfe84bb6f",
+      "infohash": "df17178c6aeae67ac1da872db6f510fe5c8ac9bd",
+      "infohash_v2": "417226d6abd912e7d9adc90cda9c43530173f59e957acdef238dd99e50e6693b",
+      "license": "gemma",
+      "reviewed_at": "2026-12-14T22:24:17.054Z",
+      "magnet": "magnet:?xt=urn:btih:df17178c6aeae67ac1da872db6f510fe5c8ac9bd&dn=Not-so-bright-AGI-v1"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:df17178c6aeae67ac1da872db6f510fe5c8ac9bd&dn=Not-so-bright-AGI-v1"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanami3/agri-plant-disease-resnet50",
+  "fetched_at": "2026-12-19T06:41:42.760864+00:00",
+  "owner": "yanami3",
+  "model": "agri-plant-disease-resnet50",
+  "swarms": [
+    {
+      "id": "00be86f3-325c-4466-8bde-82082206408f",
+      "revision": "0bd0dec60af5687680575014243106bf29cd0854",
+      "magnet": "magnet:?xt=urn:btih:bc970006eca43052d887cd588e0c9da16a1e9933&xt=urn:btmh:1220e49ebefd03aa13254ed2f560fa149ac0bd8127c5fdaa80f47801c629fd738b87&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanami3%2Fagri-plant-disease-resnet50%2F0bd0dec60af5687680575014243106bf29cd0854%2F",
+      "infohash": "bc970006eca43052d887cd588e0c9da16a1e9933",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T22:55:53.277Z",
+      "infohashV2": "e49ebefd03aa13254ed2f560fa149ac0bd8127c5fdaa80f47801c629fd738b87",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0bd0dec60af5687680575014243106bf29cd0854",
+      "infohash": "bc970006eca43052d887cd588e0c9da16a1e9933",
+      "infohash_v2": "e49ebefd03aa13254ed2f560fa149ac0bd8127c5fdaa80f47801c629fd738b87",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T22:55:53.277Z",
+      "magnet": "magnet:?xt=urn:btih:bc970006eca43052d887cd588e0c9da16a1e9933&xt=urn:btmh:1220e49ebefd03aa13254ed2f560fa149ac0bd8127c5fdaa80f47801c629fd738b87&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanami3%2Fagri-plant-disease-resnet50%2F0bd0dec60af5687680575014243106bf29cd0854%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bc970006eca43052d887cd588e0c9da16a1e9933&xt=urn:btmh:1220e49ebefd03aa13254ed2f560fa149ac0bd8127c5fdaa80f47801c629fd738b87&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanami3%2Fagri-plant-disease-resnet50%2F0bd0dec60af5687680575014243106bf29cd0854%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuCollection/gemma-4-E2B-it-bf16",
+  "fetched_at": "2026-12-19T08:24:58.123810+00:00",
+  "owner": "YuCollection",
+  "model": "gemma-4-E2B-it-bf16",
+  "swarms": [
+    {
+      "id": "7c9df3c3-25f2-4798-bb7e-a43d318bf775",
+      "revision": "6436687d18ab579c4647ad6f61565cc7e1e08d48",
+      "magnet": "magnet:?xt=urn:btih:bbef337c977ccb684a86623728fe182545d72b91&xt=urn:btmh:1220db9324f2dd34cf6481d258a281f6d61a4c0a84d862a8fe598811eb5ddad362c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2Fgemma-4-E2B-it-bf16%2F6436687d18ab579c4647ad6f61565cc7e1e08d48%2F",
+      "infohash": "bbef337c977ccb684a86623728fe182545d72b91",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:51:54.911Z",
+      "infohashV2": "db9324f2dd34cf6481d258a281f6d61a4c0a84d862a8fe598811eb5ddad362c6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6436687d18ab579c4647ad6f61565cc7e1e08d48",
+      "infohash": "bbef337c977ccb684a86623728fe182545d72b91",
+      "infohash_v2": "db9324f2dd34cf6481d258a281f6d61a4c0a84d862a8fe598811eb5ddad362c6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:51:54.911Z",
+      "magnet": "magnet:?xt=urn:btih:bbef337c977ccb684a86623728fe182545d72b91&xt=urn:btmh:1220db9324f2dd34cf6481d258a281f6d61a4c0a84d862a8fe598811eb5ddad362c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2Fgemma-4-E2B-it-bf16%2F6436687d18ab579c4647ad6f61565cc7e1e08d48%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bbef337c977ccb684a86623728fe182545d72b91&xt=urn:btmh:1220db9324f2dd34cf6481d258a281f6d61a4c0a84d862a8fe598811eb5ddad362c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuCollection%2Fgemma-4-E2B-it-bf16%2F6436687d18ab579c4647ad6f61565cc7e1e08d48%2F"
+  ],
+  "torrents": []
+}

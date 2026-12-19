@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/modernbert-tr-absa-extraction",
+  "fetched_at": "2026-12-19T08:18:55.641370+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "modernbert-tr-absa-extraction",
+  "swarms": [
+    {
+      "id": "a6aed958-8c04-4610-a7cf-358130e06d75",
+      "revision": "91e25ef961d51991a7c92ed95c794d7afac24523",
+      "magnet": "magnet:?xt=urn:btih:85a597520a1487cd2429b6a5ee127cecb38488f9&xt=urn:btmh:1220ffc116068946cf638cf869bfc23434313e623eea608c3fd709475ae1d76a6218&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-absa-extraction%2F91e25ef961d51991a7c92ed95c794d7afac24523%2F",
+      "infohash": "85a597520a1487cd2429b6a5ee127cecb38488f9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T11:09:46.223Z",
+      "infohashV2": "ffc116068946cf638cf869bfc23434313e623eea608c3fd709475ae1d76a6218",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "91e25ef961d51991a7c92ed95c794d7afac24523",
+      "infohash": "85a597520a1487cd2429b6a5ee127cecb38488f9",
+      "infohash_v2": "ffc116068946cf638cf869bfc23434313e623eea608c3fd709475ae1d76a6218",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T11:09:46.223Z",
+      "magnet": "magnet:?xt=urn:btih:85a597520a1487cd2429b6a5ee127cecb38488f9&xt=urn:btmh:1220ffc116068946cf638cf869bfc23434313e623eea608c3fd709475ae1d76a6218&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-absa-extraction%2F91e25ef961d51991a7c92ed95c794d7afac24523%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:85a597520a1487cd2429b6a5ee127cecb38488f9&xt=urn:btmh:1220ffc116068946cf638cf869bfc23434313e623eea608c3fd709475ae1d76a6218&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-absa-extraction%2F91e25ef961d51991a7c92ed95c794d7afac24523%2F"
+  ],
+  "torrents": []
+}

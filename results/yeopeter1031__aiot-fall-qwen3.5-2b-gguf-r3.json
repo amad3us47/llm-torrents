@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeopeter1031/aiot-fall-qwen3.5-2b-gguf-r3",
+  "fetched_at": "2026-12-19T07:07:48.828772+00:00",
+  "owner": "yeopeter1031",
+  "model": "aiot-fall-qwen3.5-2b-gguf-r3",
+  "swarms": [
+    {
+      "id": "c59138de-6345-4b51-b4a6-a2d56f4e8138",
+      "revision": "e348c3949cd5184f81a7608b9eb03f4df1739431",
+      "magnet": "magnet:?xt=urn:btih:b6fef568451daefadabb0d9cd9119f86e34f85db&xt=urn:btmh:122056ac6a0dbcde33fec51798858fb8fb111b1e99ea77b55c2864ae0bfa2a63fe94&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeopeter1031%2Faiot-fall-qwen3.5-2b-gguf-r3%2Fe348c3949cd5184f81a7608b9eb03f4df1739431%2F",
+      "infohash": "b6fef568451daefadabb0d9cd9119f86e34f85db",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T09:11:50.071Z",
+      "infohashV2": "56ac6a0dbcde33fec51798858fb8fb111b1e99ea77b55c2864ae0bfa2a63fe94",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e348c3949cd5184f81a7608b9eb03f4df1739431",
+      "infohash": "b6fef568451daefadabb0d9cd9119f86e34f85db",
+      "infohash_v2": "56ac6a0dbcde33fec51798858fb8fb111b1e99ea77b55c2864ae0bfa2a63fe94",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T09:11:50.071Z",
+      "magnet": "magnet:?xt=urn:btih:b6fef568451daefadabb0d9cd9119f86e34f85db&xt=urn:btmh:122056ac6a0dbcde33fec51798858fb8fb111b1e99ea77b55c2864ae0bfa2a63fe94&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeopeter1031%2Faiot-fall-qwen3.5-2b-gguf-r3%2Fe348c3949cd5184f81a7608b9eb03f4df1739431%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b6fef568451daefadabb0d9cd9119f86e34f85db&xt=urn:btmh:122056ac6a0dbcde33fec51798858fb8fb111b1e99ea77b55c2864ae0bfa2a63fe94&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeopeter1031%2Faiot-fall-qwen3.5-2b-gguf-r3%2Fe348c3949cd5184f81a7608b9eb03f4df1739431%2F"
+  ],
+  "torrents": []
+}

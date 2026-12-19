@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zahari00/cohere-transcribe-2-2b-mlx-4bit",
+  "fetched_at": "2026-12-19T08:51:44.386450+00:00",
+  "owner": "zahari00",
+  "model": "cohere-transcribe-2-2b-mlx-4bit",
+  "swarms": [
+    {
+      "id": "8f1946c9-6cd6-471a-9d00-af50d283b249",
+      "revision": "fe1a3e7be1db9126eadd2d8c4b6f5091b294ab9d",
+      "magnet": "magnet:?xt=urn:btih:36262424d6a140b655f37c971e2cfbb96db81b2a&xt=urn:btmh:1220897abb625bc00393a61f3685a64517f0be7518b88ac1e574a96457dd9c88f434&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzahari00%2Fcohere-transcribe-2-2b-mlx-4bit%2Ffe1a3e7be1db9126eadd2d8c4b6f5091b294ab9d%2F",
+      "infohash": "36262424d6a140b655f37c971e2cfbb96db81b2a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T10:59:20.890Z",
+      "infohashV2": "897abb625bc00393a61f3685a64517f0be7518b88ac1e574a96457dd9c88f434",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fe1a3e7be1db9126eadd2d8c4b6f5091b294ab9d",
+      "infohash": "36262424d6a140b655f37c971e2cfbb96db81b2a",
+      "infohash_v2": "897abb625bc00393a61f3685a64517f0be7518b88ac1e574a96457dd9c88f434",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T10:59:20.890Z",
+      "magnet": "magnet:?xt=urn:btih:36262424d6a140b655f37c971e2cfbb96db81b2a&xt=urn:btmh:1220897abb625bc00393a61f3685a64517f0be7518b88ac1e574a96457dd9c88f434&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzahari00%2Fcohere-transcribe-2-2b-mlx-4bit%2Ffe1a3e7be1db9126eadd2d8c4b6f5091b294ab9d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:36262424d6a140b655f37c971e2cfbb96db81b2a&xt=urn:btmh:1220897abb625bc00393a61f3685a64517f0be7518b88ac1e574a96457dd9c88f434&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzahari00%2Fcohere-transcribe-2-2b-mlx-4bit%2Ffe1a3e7be1db9126eadd2d8c4b6f5091b294ab9d%2F"
+  ],
+  "torrents": []
+}

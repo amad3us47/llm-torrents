@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yadavkapil7155/InternVL3-14B-Instruct-GGUF",
+  "fetched_at": "2026-12-19T06:23:11.653224+00:00",
+  "owner": "yadavkapil7155",
+  "model": "InternVL3-14B-Instruct-GGUF",
+  "swarms": [
+    {
+      "id": "80491229-016b-4a2f-a960-79baea1a0f3b",
+      "revision": "c784fb169002043015e81e8fa9c343ffe0320dc5",
+      "magnet": "magnet:?xt=urn:btih:e9e5833a0f194376a681f1fc4b925150ebb28069&xt=urn:btmh:1220fcc4451465e344116e95957047a1b1b204da3df1f07385e05f12f992fc62ef6f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyadavkapil7155%2FInternVL3-14B-Instruct-GGUF%2Fc784fb169002043015e81e8fa9c343ffe0320dc5%2F",
+      "infohash": "e9e5833a0f194376a681f1fc4b925150ebb28069",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T14:55:28.834Z",
+      "infohashV2": "fcc4451465e344116e95957047a1b1b204da3df1f07385e05f12f992fc62ef6f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c784fb169002043015e81e8fa9c343ffe0320dc5",
+      "infohash": "e9e5833a0f194376a681f1fc4b925150ebb28069",
+      "infohash_v2": "fcc4451465e344116e95957047a1b1b204da3df1f07385e05f12f992fc62ef6f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T14:55:28.834Z",
+      "magnet": "magnet:?xt=urn:btih:e9e5833a0f194376a681f1fc4b925150ebb28069&xt=urn:btmh:1220fcc4451465e344116e95957047a1b1b204da3df1f07385e05f12f992fc62ef6f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyadavkapil7155%2FInternVL3-14B-Instruct-GGUF%2Fc784fb169002043015e81e8fa9c343ffe0320dc5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e9e5833a0f194376a681f1fc4b925150ebb28069&xt=urn:btmh:1220fcc4451465e344116e95957047a1b1b204da3df1f07385e05f12f992fc62ef6f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyadavkapil7155%2FInternVL3-14B-Instruct-GGUF%2Fc784fb169002043015e81e8fa9c343ffe0320dc5%2F"
+  ],
+  "torrents": []
+}

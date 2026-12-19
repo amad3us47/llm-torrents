@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/XYZAILab/XYZ-Aquila-mini",
+  "fetched_at": "2026-12-19T06:20:27.914402+00:00",
+  "owner": "XYZAILab",
+  "model": "XYZ-Aquila-mini",
+  "swarms": [
+    {
+      "id": "56e1f461-1806-45be-b9e4-a4b2f5382d91",
+      "revision": "c70d151a710715886f013423d2a9ffbcba754858",
+      "magnet": "magnet:?xt=urn:btih:0635785b1709f0c53f8567cd0dcdc59af17a746e&xt=urn:btmh:12202bebbb7d1ebf4590689a55813152005391baba2bd356992beb0a83591bdaad8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXYZAILab%2FXYZ-Aquila-mini%2Fc70d151a710715886f013423d2a9ffbcba754858%2F",
+      "infohash": "0635785b1709f0c53f8567cd0dcdc59af17a746e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T20:20:32.334Z",
+      "infohashV2": "2bebbb7d1ebf4590689a55813152005391baba2bd356992beb0a83591bdaad8f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c70d151a710715886f013423d2a9ffbcba754858",
+      "infohash": "0635785b1709f0c53f8567cd0dcdc59af17a746e",
+      "infohash_v2": "2bebbb7d1ebf4590689a55813152005391baba2bd356992beb0a83591bdaad8f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T20:20:32.334Z",
+      "magnet": "magnet:?xt=urn:btih:0635785b1709f0c53f8567cd0dcdc59af17a746e&xt=urn:btmh:12202bebbb7d1ebf4590689a55813152005391baba2bd356992beb0a83591bdaad8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXYZAILab%2FXYZ-Aquila-mini%2Fc70d151a710715886f013423d2a9ffbcba754858%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0635785b1709f0c53f8567cd0dcdc59af17a746e&xt=urn:btmh:12202bebbb7d1ebf4590689a55813152005391baba2bd356992beb0a83591bdaad8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXYZAILab%2FXYZ-Aquila-mini%2Fc70d151a710715886f013423d2a9ffbcba754858%2F"
+  ],
+  "torrents": []
+}

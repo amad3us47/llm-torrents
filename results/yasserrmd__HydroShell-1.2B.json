@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/HydroShell-1.2B",
+  "fetched_at": "2026-12-19T06:53:53.265560+00:00",
+  "owner": "yasserrmd",
+  "model": "HydroShell-1.2B",
+  "swarms": [
+    {
+      "id": "18b49042-8748-47ed-8940-83e9865cd8a0",
+      "revision": "f5b3c586e91c18d679731b732082f553b4e22b05",
+      "magnet": "magnet:?xt=urn:btih:889d900f7c74a35efc3c2b24b81a6428c3330ac9&xt=urn:btmh:1220f8bb1314dd70582c3afa189191b59e216af0affa8f39e04ba8f6b59deb1e427c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FHydroShell-1.2B%2Ff5b3c586e91c18d679731b732082f553b4e22b05%2F",
+      "infohash": "889d900f7c74a35efc3c2b24b81a6428c3330ac9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T07:32:47.722Z",
+      "infohashV2": "f8bb1314dd70582c3afa189191b59e216af0affa8f39e04ba8f6b59deb1e427c",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f5b3c586e91c18d679731b732082f553b4e22b05",
+      "infohash": "889d900f7c74a35efc3c2b24b81a6428c3330ac9",
+      "infohash_v2": "f8bb1314dd70582c3afa189191b59e216af0affa8f39e04ba8f6b59deb1e427c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T07:32:47.722Z",
+      "magnet": "magnet:?xt=urn:btih:889d900f7c74a35efc3c2b24b81a6428c3330ac9&xt=urn:btmh:1220f8bb1314dd70582c3afa189191b59e216af0affa8f39e04ba8f6b59deb1e427c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FHydroShell-1.2B%2Ff5b3c586e91c18d679731b732082f553b4e22b05%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:889d900f7c74a35efc3c2b24b81a6428c3330ac9&xt=urn:btmh:1220f8bb1314dd70582c3afa189191b59e216af0affa8f39e04ba8f6b59deb1e427c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FHydroShell-1.2B%2Ff5b3c586e91c18d679731b732082f553b4e22b05%2F"
+  ],
+  "torrents": []
+}

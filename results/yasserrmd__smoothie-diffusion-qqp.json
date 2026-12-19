@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/smoothie-diffusion-qqp",
+  "fetched_at": "2026-12-19T06:54:27.301391+00:00",
+  "owner": "yasserrmd",
+  "model": "smoothie-diffusion-qqp",
+  "swarms": [
+    {
+      "id": "6004914a-53e5-4df9-9bf6-7658ede727ab",
+      "revision": "5f4017ef725d531e899481c2ebd2fd6513078703",
+      "magnet": "magnet:?xt=urn:btih:3b40fa7fbb1ea4df0bc0fd310427b2fbdbebf15d&xt=urn:btmh:1220556a4cdf57b6829d78f8d8ec4141aa0e135feb9c14f86075f5dd88209424e7d4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fsmoothie-diffusion-qqp%2F5f4017ef725d531e899481c2ebd2fd6513078703%2F",
+      "infohash": "3b40fa7fbb1ea4df0bc0fd310427b2fbdbebf15d",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T16:15:31.729Z",
+      "infohashV2": "556a4cdf57b6829d78f8d8ec4141aa0e135feb9c14f86075f5dd88209424e7d4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5f4017ef725d531e899481c2ebd2fd6513078703",
+      "infohash": "3b40fa7fbb1ea4df0bc0fd310427b2fbdbebf15d",
+      "infohash_v2": "556a4cdf57b6829d78f8d8ec4141aa0e135feb9c14f86075f5dd88209424e7d4",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T16:15:31.729Z",
+      "magnet": "magnet:?xt=urn:btih:3b40fa7fbb1ea4df0bc0fd310427b2fbdbebf15d&xt=urn:btmh:1220556a4cdf57b6829d78f8d8ec4141aa0e135feb9c14f86075f5dd88209424e7d4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fsmoothie-diffusion-qqp%2F5f4017ef725d531e899481c2ebd2fd6513078703%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3b40fa7fbb1ea4df0bc0fd310427b2fbdbebf15d&xt=urn:btmh:1220556a4cdf57b6829d78f8d8ec4141aa0e135feb9c14f86075f5dd88209424e7d4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fsmoothie-diffusion-qqp%2F5f4017ef725d531e899481c2ebd2fd6513078703%2F"
+  ],
+  "torrents": []
+}

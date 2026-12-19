@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zen-E/PLatour-SFT-Qwen3-235B-to-1.7B-Chemistry-CoT",
+  "fetched_at": "2026-12-19T09:13:20.700388+00:00",
+  "owner": "zen-E",
+  "model": "PLatour-SFT-Qwen3-235B-to-1.7B-Chemistry-CoT",
+  "swarms": [
+    {
+      "id": "e5148b9d-5665-4770-8f83-63b56168d4f9",
+      "revision": "a0ca8290d47b02b20dd22b5ddf510e70a65ebbd9",
+      "magnet": "magnet:?xt=urn:btih:af72b809db70491d07099f6ba5ca09ed6a8cd4c3&xt=urn:btmh:12204f4b0bac1c8efcc64b4825afcd038af8a9ff5980bd9a47aa01ef69d5080f1ff4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-SFT-Qwen3-235B-to-1.7B-Chemistry-CoT%2Fa0ca8290d47b02b20dd22b5ddf510e70a65ebbd9%2F",
+      "infohash": "af72b809db70491d07099f6ba5ca09ed6a8cd4c3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T17:40:21.472Z",
+      "infohashV2": "4f4b0bac1c8efcc64b4825afcd038af8a9ff5980bd9a47aa01ef69d5080f1ff4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a0ca8290d47b02b20dd22b5ddf510e70a65ebbd9",
+      "infohash": "af72b809db70491d07099f6ba5ca09ed6a8cd4c3",
+      "infohash_v2": "4f4b0bac1c8efcc64b4825afcd038af8a9ff5980bd9a47aa01ef69d5080f1ff4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T17:40:21.472Z",
+      "magnet": "magnet:?xt=urn:btih:af72b809db70491d07099f6ba5ca09ed6a8cd4c3&xt=urn:btmh:12204f4b0bac1c8efcc64b4825afcd038af8a9ff5980bd9a47aa01ef69d5080f1ff4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-SFT-Qwen3-235B-to-1.7B-Chemistry-CoT%2Fa0ca8290d47b02b20dd22b5ddf510e70a65ebbd9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:af72b809db70491d07099f6ba5ca09ed6a8cd4c3&xt=urn:btmh:12204f4b0bac1c8efcc64b4825afcd038af8a9ff5980bd9a47aa01ef69d5080f1ff4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-SFT-Qwen3-235B-to-1.7B-Chemistry-CoT%2Fa0ca8290d47b02b20dd22b5ddf510e70a65ebbd9%2F"
+  ],
+  "torrents": []
+}

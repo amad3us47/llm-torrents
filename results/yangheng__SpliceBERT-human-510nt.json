@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangheng/SpliceBERT-human-510nt",
+  "fetched_at": "2026-12-19T06:44:03.018903+00:00",
+  "owner": "yangheng",
+  "model": "SpliceBERT-human-510nt",
+  "swarms": [
+    {
+      "id": "fa5bb908-0167-4217-b465-fc5f2320fade",
+      "revision": "3927ae291848cb18e6497b47515ffd301ffa1ccc",
+      "magnet": "magnet:?xt=urn:btih:2eb7a0274794f50e59c61093088a5122870b92aa&xt=urn:btmh:1220bce630825b38aa6462b4fc42515d78f6f5d5112cf8d3053a5cae2ac40b68fc98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FSpliceBERT-human-510nt%2F3927ae291848cb18e6497b47515ffd301ffa1ccc%2F",
+      "infohash": "2eb7a0274794f50e59c61093088a5122870b92aa",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T11:50:38.114Z",
+      "infohashV2": "bce630825b38aa6462b4fc42515d78f6f5d5112cf8d3053a5cae2ac40b68fc98",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3927ae291848cb18e6497b47515ffd301ffa1ccc",
+      "infohash": "2eb7a0274794f50e59c61093088a5122870b92aa",
+      "infohash_v2": "bce630825b38aa6462b4fc42515d78f6f5d5112cf8d3053a5cae2ac40b68fc98",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T11:50:38.114Z",
+      "magnet": "magnet:?xt=urn:btih:2eb7a0274794f50e59c61093088a5122870b92aa&xt=urn:btmh:1220bce630825b38aa6462b4fc42515d78f6f5d5112cf8d3053a5cae2ac40b68fc98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FSpliceBERT-human-510nt%2F3927ae291848cb18e6497b47515ffd301ffa1ccc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2eb7a0274794f50e59c61093088a5122870b92aa&xt=urn:btmh:1220bce630825b38aa6462b4fc42515d78f6f5d5112cf8d3053a5cae2ac40b68fc98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FSpliceBERT-human-510nt%2F3927ae291848cb18e6497b47515ffd301ffa1ccc%2F"
+  ],
+  "torrents": []
+}

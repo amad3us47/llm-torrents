@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZaneHorrible/adam_VitB-p16-224-1e-4-batch_16_epoch_4_classes_24",
+  "fetched_at": "2026-12-19T08:57:55.220705+00:00",
+  "owner": "ZaneHorrible",
+  "model": "adam_VitB-p16-224-1e-4-batch_16_epoch_4_classes_24",
+  "swarms": [
+    {
+      "id": "b10e3983-3f3b-4da5-b54c-31ec4d6a2f57",
+      "revision": "311ac3d78d4c09b81bb3992000febe8d306ec7f4",
+      "magnet": "magnet:?xt=urn:btih:5f84103c78fc8b53bd976e9457127fb0917c9e7d&xt=urn:btmh:12208cb257073de1a5f17657f64f6f59478b6e85df0985225552e9f5b3d9397d5fb9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaneHorrible%2Fadam_VitB-p16-224-1e-4-batch_16_epoch_4_classes_24%2F311ac3d78d4c09b81bb3992000febe8d306ec7f4%2F",
+      "infohash": "5f84103c78fc8b53bd976e9457127fb0917c9e7d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T18:27:49.662Z",
+      "infohashV2": "8cb257073de1a5f17657f64f6f59478b6e85df0985225552e9f5b3d9397d5fb9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "311ac3d78d4c09b81bb3992000febe8d306ec7f4",
+      "infohash": "5f84103c78fc8b53bd976e9457127fb0917c9e7d",
+      "infohash_v2": "8cb257073de1a5f17657f64f6f59478b6e85df0985225552e9f5b3d9397d5fb9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T18:27:49.662Z",
+      "magnet": "magnet:?xt=urn:btih:5f84103c78fc8b53bd976e9457127fb0917c9e7d&xt=urn:btmh:12208cb257073de1a5f17657f64f6f59478b6e85df0985225552e9f5b3d9397d5fb9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaneHorrible%2Fadam_VitB-p16-224-1e-4-batch_16_epoch_4_classes_24%2F311ac3d78d4c09b81bb3992000febe8d306ec7f4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5f84103c78fc8b53bd976e9457127fb0917c9e7d&xt=urn:btmh:12208cb257073de1a5f17657f64f6f59478b6e85df0985225552e9f5b3d9397d5fb9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaneHorrible%2Fadam_VitB-p16-224-1e-4-batch_16_epoch_4_classes_24%2F311ac3d78d4c09b81bb3992000febe8d306ec7f4%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zastuck/roberta-base-bosnian-parliament-multilabel-v1",
+  "fetched_at": "2026-12-19T08:59:58.195838+00:00",
+  "owner": "zastuck",
+  "model": "roberta-base-bosnian-parliament-multilabel-v1",
+  "swarms": [
+    {
+      "id": "9819442a-20cc-4ec9-acb2-f352d9b77c29",
+      "revision": "aaa17b4432bbe450f32e862fd720ab86520f7cc1",
+      "magnet": "magnet:?xt=urn:btih:78fbbd6fe071c4f953525ee110ad8a38e800bdc4&xt=urn:btmh:1220d1ca94a0aa6ce5488809286edf60a00cc59c8f364eb28a917d21bdf845f44c50&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzastuck%2Froberta-base-bosnian-parliament-multilabel-v1%2Faaa17b4432bbe450f32e862fd720ab86520f7cc1%2F",
+      "infohash": "78fbbd6fe071c4f953525ee110ad8a38e800bdc4",
+      "license": "mit",
+      "reviewedAt": "2026-12-14T00:27:46.586Z",
+      "infohashV2": "d1ca94a0aa6ce5488809286edf60a00cc59c8f364eb28a917d21bdf845f44c50",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "aaa17b4432bbe450f32e862fd720ab86520f7cc1",
+      "infohash": "78fbbd6fe071c4f953525ee110ad8a38e800bdc4",
+      "infohash_v2": "d1ca94a0aa6ce5488809286edf60a00cc59c8f364eb28a917d21bdf845f44c50",
+      "license": "mit",
+      "reviewed_at": "2026-12-14T00:27:46.586Z",
+      "magnet": "magnet:?xt=urn:btih:78fbbd6fe071c4f953525ee110ad8a38e800bdc4&xt=urn:btmh:1220d1ca94a0aa6ce5488809286edf60a00cc59c8f364eb28a917d21bdf845f44c50&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzastuck%2Froberta-base-bosnian-parliament-multilabel-v1%2Faaa17b4432bbe450f32e862fd720ab86520f7cc1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:78fbbd6fe071c4f953525ee110ad8a38e800bdc4&xt=urn:btmh:1220d1ca94a0aa6ce5488809286edf60a00cc59c8f364eb28a917d21bdf845f44c50&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzastuck%2Froberta-base-bosnian-parliament-multilabel-v1%2Faaa17b4432bbe450f32e862fd720ab86520f7cc1%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yzhuang/gemma-1.1-7b-it_fictional_chinese_v1",
+  "fetched_at": "2026-12-19T08:48:06.847151+00:00",
+  "owner": "yzhuang",
+  "model": "gemma-1.1-7b-it_fictional_chinese_v1",
+  "swarms": [
+    {
+      "id": "6e1a148a-904b-4eea-b0a2-33d72ab32931",
+      "revision": "0e5cb4de4334c9adcf36b17a5f75721985f9ef3f",
+      "magnet": "",
+      "infohash": "d333132e1540e2590b71fd5c95e5fdd9bc2e742f",
+      "license": "gemma",
+      "reviewedAt": "2026-12-18T21:04:44.237Z",
+      "infohashV2": "38339978f1d35347a4ae0f211e95148afedb76368816aa5d8134583083e7adf1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0e5cb4de4334c9adcf36b17a5f75721985f9ef3f",
+      "infohash": "d333132e1540e2590b71fd5c95e5fdd9bc2e742f",
+      "infohash_v2": "38339978f1d35347a4ae0f211e95148afedb76368816aa5d8134583083e7adf1",
+      "license": "gemma",
+      "reviewed_at": "2026-12-18T21:04:44.237Z",
+      "magnet": "magnet:?xt=urn:btih:d333132e1540e2590b71fd5c95e5fdd9bc2e742f&dn=gemma-1.1-7b-it_fictional_chinese_v1"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d333132e1540e2590b71fd5c95e5fdd9bc2e742f&dn=gemma-1.1-7b-it_fictional_chinese_v1"
+  ],
+  "torrents": []
+}

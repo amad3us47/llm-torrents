@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangheng/MoEOmniGenome",
+  "fetched_at": "2026-12-19T06:43:44.944096+00:00",
+  "owner": "yangheng",
+  "model": "MoEOmniGenome",
+  "swarms": [
+    {
+      "id": "36e297e6-fcb9-40a7-8f81-bd4342105d42",
+      "revision": "9826048dda8d6af45489c533daeff5b0e5876482",
+      "magnet": "magnet:?xt=urn:btih:f4fca43053ec0c0d36485eeb3a0d0f23e459ae68&xt=urn:btmh:1220f31519e47dcdd0d9102091f0b9080822125c7b1bf6ff601405eb9338b6343034&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FMoEOmniGenome%2F9826048dda8d6af45489c533daeff5b0e5876482%2F",
+      "infohash": "f4fca43053ec0c0d36485eeb3a0d0f23e459ae68",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:53:36.727Z",
+      "infohashV2": "f31519e47dcdd0d9102091f0b9080822125c7b1bf6ff601405eb9338b6343034",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9826048dda8d6af45489c533daeff5b0e5876482",
+      "infohash": "f4fca43053ec0c0d36485eeb3a0d0f23e459ae68",
+      "infohash_v2": "f31519e47dcdd0d9102091f0b9080822125c7b1bf6ff601405eb9338b6343034",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:53:36.727Z",
+      "magnet": "magnet:?xt=urn:btih:f4fca43053ec0c0d36485eeb3a0d0f23e459ae68&xt=urn:btmh:1220f31519e47dcdd0d9102091f0b9080822125c7b1bf6ff601405eb9338b6343034&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FMoEOmniGenome%2F9826048dda8d6af45489c533daeff5b0e5876482%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f4fca43053ec0c0d36485eeb3a0d0f23e459ae68&xt=urn:btmh:1220f31519e47dcdd0d9102091f0b9080822125c7b1bf6ff601405eb9338b6343034&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FMoEOmniGenome%2F9826048dda8d6af45489c533daeff5b0e5876482%2F"
+  ],
+  "torrents": []
+}

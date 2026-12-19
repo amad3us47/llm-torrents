@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/punctuate-all-ONNX",
+  "fetched_at": "2026-12-19T07:55:28.844157+00:00",
+  "owner": "Younicorn",
+  "model": "punctuate-all-ONNX",
+  "swarms": [
+    {
+      "id": "e788141f-c317-4842-a2f2-214bcf820e08",
+      "revision": "a57ad2c9c6b3974d9b60f0e8439f8f8f00859f7e",
+      "magnet": "magnet:?xt=urn:btih:c65975b7998c1653b5b2b3d7ca8fb7422f066a06&xt=urn:btmh:12200cb93674b05a3758345d94ff8055765e73cd483dfe9ad827e58a5857e4464518&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fpunctuate-all-ONNX%2Fa57ad2c9c6b3974d9b60f0e8439f8f8f00859f7e%2F",
+      "infohash": "c65975b7998c1653b5b2b3d7ca8fb7422f066a06",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T03:43:07.822Z",
+      "infohashV2": "0cb93674b05a3758345d94ff8055765e73cd483dfe9ad827e58a5857e4464518",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a57ad2c9c6b3974d9b60f0e8439f8f8f00859f7e",
+      "infohash": "c65975b7998c1653b5b2b3d7ca8fb7422f066a06",
+      "infohash_v2": "0cb93674b05a3758345d94ff8055765e73cd483dfe9ad827e58a5857e4464518",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T03:43:07.822Z",
+      "magnet": "magnet:?xt=urn:btih:c65975b7998c1653b5b2b3d7ca8fb7422f066a06&xt=urn:btmh:12200cb93674b05a3758345d94ff8055765e73cd483dfe9ad827e58a5857e4464518&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fpunctuate-all-ONNX%2Fa57ad2c9c6b3974d9b60f0e8439f8f8f00859f7e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c65975b7998c1653b5b2b3d7ca8fb7422f066a06&xt=urn:btmh:12200cb93674b05a3758345d94ff8055765e73cd483dfe9ad827e58a5857e4464518&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fpunctuate-all-ONNX%2Fa57ad2c9c6b3974d9b60f0e8439f8f8f00859f7e%2F"
+  ],
+  "torrents": []
+}

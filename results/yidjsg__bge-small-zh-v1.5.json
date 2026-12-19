@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yidjsg/bge-small-zh-v1.5",
+  "fetched_at": "2026-12-19T07:15:26.549920+00:00",
+  "owner": "yidjsg",
+  "model": "bge-small-zh-v1.5",
+  "swarms": [
+    {
+      "id": "65252999-935a-43ea-993c-185faa131333",
+      "revision": "e06f1cd70a85ad992c2e2dfc8b086e289693d632",
+      "magnet": "magnet:?xt=urn:btih:77879f624a32fadfd6d3ec373a899bfbf958a87f&xt=urn:btmh:122089e4661f6057be5b8632852305b59d6b625daa6b2816a436263319b8de751714&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyidjsg%2Fbge-small-zh-v1.5%2Fe06f1cd70a85ad992c2e2dfc8b086e289693d632%2F",
+      "infohash": "77879f624a32fadfd6d3ec373a899bfbf958a87f",
+      "license": "mit",
+      "reviewedAt": "2026-11-17T11:58:51.269Z",
+      "infohashV2": "89e4661f6057be5b8632852305b59d6b625daa6b2816a436263319b8de751714",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e06f1cd70a85ad992c2e2dfc8b086e289693d632",
+      "infohash": "77879f624a32fadfd6d3ec373a899bfbf958a87f",
+      "infohash_v2": "89e4661f6057be5b8632852305b59d6b625daa6b2816a436263319b8de751714",
+      "license": "mit",
+      "reviewed_at": "2026-11-17T11:58:51.269Z",
+      "magnet": "magnet:?xt=urn:btih:77879f624a32fadfd6d3ec373a899bfbf958a87f&xt=urn:btmh:122089e4661f6057be5b8632852305b59d6b625daa6b2816a436263319b8de751714&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyidjsg%2Fbge-small-zh-v1.5%2Fe06f1cd70a85ad992c2e2dfc8b086e289693d632%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:77879f624a32fadfd6d3ec373a899bfbf958a87f&xt=urn:btmh:122089e4661f6057be5b8632852305b59d6b625daa6b2816a436263319b8de751714&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyidjsg%2Fbge-small-zh-v1.5%2Fe06f1cd70a85ad992c2e2dfc8b086e289693d632%2F"
+  ],
+  "torrents": []
+}

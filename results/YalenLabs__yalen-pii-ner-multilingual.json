@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YalenLabs/yalen-pii-ner-multilingual",
+  "fetched_at": "2026-12-19T06:37:18.991012+00:00",
+  "owner": "YalenLabs",
+  "model": "yalen-pii-ner-multilingual",
+  "swarms": [
+    {
+      "id": "d2582812-bfdd-42cf-9c36-e4c369df707a",
+      "revision": "cc290600797dac78051ecebd561a769852999d67",
+      "magnet": "magnet:?xt=urn:btih:2183738169fedf59c642f56f2d2beae6fc522479&xt=urn:btmh:12200e59c4359da942b49f42d96de6f62c37126b00a8aecd6e7137a023404e4db772&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYalenLabs%2Fyalen-pii-ner-multilingual%2Fcc290600797dac78051ecebd561a769852999d67%2F",
+      "infohash": "2183738169fedf59c642f56f2d2beae6fc522479",
+      "license": "mit",
+      "reviewedAt": "2026-11-18T16:22:55.911Z",
+      "infohashV2": "0e59c4359da942b49f42d96de6f62c37126b00a8aecd6e7137a023404e4db772",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cc290600797dac78051ecebd561a769852999d67",
+      "infohash": "2183738169fedf59c642f56f2d2beae6fc522479",
+      "infohash_v2": "0e59c4359da942b49f42d96de6f62c37126b00a8aecd6e7137a023404e4db772",
+      "license": "mit",
+      "reviewed_at": "2026-11-18T16:22:55.911Z",
+      "magnet": "magnet:?xt=urn:btih:2183738169fedf59c642f56f2d2beae6fc522479&xt=urn:btmh:12200e59c4359da942b49f42d96de6f62c37126b00a8aecd6e7137a023404e4db772&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYalenLabs%2Fyalen-pii-ner-multilingual%2Fcc290600797dac78051ecebd561a769852999d67%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2183738169fedf59c642f56f2d2beae6fc522479&xt=urn:btmh:12200e59c4359da942b49f42d96de6f62c37126b00a8aecd6e7137a023404e4db772&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYalenLabs%2Fyalen-pii-ner-multilingual%2Fcc290600797dac78051ecebd561a769852999d67%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yehiazak/whisper-largev3-medical",
+  "fetched_at": "2026-12-19T07:03:11.675416+00:00",
+  "owner": "yehiazak",
+  "model": "whisper-largev3-medical",
+  "swarms": [
+    {
+      "id": "b7e56cf1-e51c-4d50-bafa-de3457e71ee5",
+      "revision": "28d0cedf80a88d438153d5d024ef633672b705e7",
+      "magnet": "magnet:?xt=urn:btih:34cdcfe1f13d317a78aca19b06f776eb767d3bb9&xt=urn:btmh:1220c510911f362ace9f136675826c3690190309a7f531393fa737b655eb4ae17ad8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyehiazak%2Fwhisper-largev3-medical%2F28d0cedf80a88d438153d5d024ef633672b705e7%2F",
+      "infohash": "34cdcfe1f13d317a78aca19b06f776eb767d3bb9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T16:35:56.265Z",
+      "infohashV2": "c510911f362ace9f136675826c3690190309a7f531393fa737b655eb4ae17ad8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "28d0cedf80a88d438153d5d024ef633672b705e7",
+      "infohash": "34cdcfe1f13d317a78aca19b06f776eb767d3bb9",
+      "infohash_v2": "c510911f362ace9f136675826c3690190309a7f531393fa737b655eb4ae17ad8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T16:35:56.265Z",
+      "magnet": "magnet:?xt=urn:btih:34cdcfe1f13d317a78aca19b06f776eb767d3bb9&xt=urn:btmh:1220c510911f362ace9f136675826c3690190309a7f531393fa737b655eb4ae17ad8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyehiazak%2Fwhisper-largev3-medical%2F28d0cedf80a88d438153d5d024ef633672b705e7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:34cdcfe1f13d317a78aca19b06f776eb767d3bb9&xt=urn:btmh:1220c510911f362ace9f136675826c3690190309a7f531393fa737b655eb4ae17ad8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyehiazak%2Fwhisper-largev3-medical%2F28d0cedf80a88d438153d5d024ef633672b705e7%2F"
+  ],
+  "torrents": []
+}

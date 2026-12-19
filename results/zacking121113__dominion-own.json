@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zacking121113/dominion-own",
+  "fetched_at": "2026-12-19T08:50:54.973944+00:00",
+  "owner": "zacking121113",
+  "model": "dominion-own",
+  "swarms": [
+    {
+      "id": "990e3b44-7cbf-4c9d-bbe2-233e74e89ed4",
+      "revision": "035c1ca99d7b35639e9a8dceda9cc5de11e47c16",
+      "magnet": "magnet:?xt=urn:btih:b3ff635cbd0b19fcc184278b0d492c787b773fe4&xt=urn:btmh:122068c2a1f02e5f0e94b71372fe9651d514f6cb6365385c389d7682bdd0dcc51169&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzacking121113%2Fdominion-own%2F035c1ca99d7b35639e9a8dceda9cc5de11e47c16%2F",
+      "infohash": "b3ff635cbd0b19fcc184278b0d492c787b773fe4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T02:19:08.988Z",
+      "infohashV2": "68c2a1f02e5f0e94b71372fe9651d514f6cb6365385c389d7682bdd0dcc51169",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "035c1ca99d7b35639e9a8dceda9cc5de11e47c16",
+      "infohash": "b3ff635cbd0b19fcc184278b0d492c787b773fe4",
+      "infohash_v2": "68c2a1f02e5f0e94b71372fe9651d514f6cb6365385c389d7682bdd0dcc51169",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T02:19:08.988Z",
+      "magnet": "magnet:?xt=urn:btih:b3ff635cbd0b19fcc184278b0d492c787b773fe4&xt=urn:btmh:122068c2a1f02e5f0e94b71372fe9651d514f6cb6365385c389d7682bdd0dcc51169&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzacking121113%2Fdominion-own%2F035c1ca99d7b35639e9a8dceda9cc5de11e47c16%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b3ff635cbd0b19fcc184278b0d492c787b773fe4&xt=urn:btmh:122068c2a1f02e5f0e94b71372fe9651d514f6cb6365385c389d7682bdd0dcc51169&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzacking121113%2Fdominion-own%2F035c1ca99d7b35639e9a8dceda9cc5de11e47c16%2F"
+  ],
+  "torrents": []
+}

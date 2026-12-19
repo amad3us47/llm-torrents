@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YouLiXiya/tinyllava-v1.0-1.1b-hf",
+  "fetched_at": "2026-12-19T07:49:17.853296+00:00",
+  "owner": "YouLiXiya",
+  "model": "tinyllava-v1.0-1.1b-hf",
+  "swarms": [
+    {
+      "id": "df1166e0-61d7-4148-acc9-7afea12aa990",
+      "revision": "da5683da67196c90cf7143b7e364236d3c4b0365",
+      "magnet": "magnet:?xt=urn:btih:f7ebe1a7f27d0b215029ac06a258849d7c3766f0&xt=urn:btmh:1220c91915c1f607ebb1af42e45932ce0d395b10759ed21681b9bdd2a6de98d3a029&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouLiXiya%2Ftinyllava-v1.0-1.1b-hf%2Fda5683da67196c90cf7143b7e364236d3c4b0365%2F",
+      "infohash": "f7ebe1a7f27d0b215029ac06a258849d7c3766f0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T16:37:14.095Z",
+      "infohashV2": "c91915c1f607ebb1af42e45932ce0d395b10759ed21681b9bdd2a6de98d3a029",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "da5683da67196c90cf7143b7e364236d3c4b0365",
+      "infohash": "f7ebe1a7f27d0b215029ac06a258849d7c3766f0",
+      "infohash_v2": "c91915c1f607ebb1af42e45932ce0d395b10759ed21681b9bdd2a6de98d3a029",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T16:37:14.095Z",
+      "magnet": "magnet:?xt=urn:btih:f7ebe1a7f27d0b215029ac06a258849d7c3766f0&xt=urn:btmh:1220c91915c1f607ebb1af42e45932ce0d395b10759ed21681b9bdd2a6de98d3a029&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouLiXiya%2Ftinyllava-v1.0-1.1b-hf%2Fda5683da67196c90cf7143b7e364236d3c4b0365%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f7ebe1a7f27d0b215029ac06a258849d7c3766f0&xt=urn:btmh:1220c91915c1f607ebb1af42e45932ce0d395b10759ed21681b9bdd2a6de98d3a029&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouLiXiya%2Ftinyllava-v1.0-1.1b-hf%2Fda5683da67196c90cf7143b7e364236d3c4b0365%2F"
+  ],
+  "torrents": []
+}

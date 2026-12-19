@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Sophon-Realtime-4B-Flash-GGUF",
+  "fetched_at": "2026-12-19T06:17:06.798953+00:00",
+  "owner": "Xylolabs",
+  "model": "Sophon-Realtime-4B-Flash-GGUF",
+  "swarms": [
+    {
+      "id": "f0f80051-83d9-4b0f-8705-59f45ff53c43",
+      "revision": "2cf2fc7a696fcc63a8d2ea30ecd4a31d3be6e3d8",
+      "magnet": "magnet:?xt=urn:btih:cae62c29900083f63a56d21f59430262714c7103&xt=urn:btmh:12209d119ddc226e593a230fc967e1cea437e87810c290d620a21760fd487d8569e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSophon-Realtime-4B-Flash-GGUF%2F2cf2fc7a696fcc63a8d2ea30ecd4a31d3be6e3d8%2F",
+      "infohash": "cae62c29900083f63a56d21f59430262714c7103",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T09:43:51.226Z",
+      "infohashV2": "9d119ddc226e593a230fc967e1cea437e87810c290d620a21760fd487d8569e2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2cf2fc7a696fcc63a8d2ea30ecd4a31d3be6e3d8",
+      "infohash": "cae62c29900083f63a56d21f59430262714c7103",
+      "infohash_v2": "9d119ddc226e593a230fc967e1cea437e87810c290d620a21760fd487d8569e2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T09:43:51.226Z",
+      "magnet": "magnet:?xt=urn:btih:cae62c29900083f63a56d21f59430262714c7103&xt=urn:btmh:12209d119ddc226e593a230fc967e1cea437e87810c290d620a21760fd487d8569e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSophon-Realtime-4B-Flash-GGUF%2F2cf2fc7a696fcc63a8d2ea30ecd4a31d3be6e3d8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cae62c29900083f63a56d21f59430262714c7103&xt=urn:btmh:12209d119ddc226e593a230fc967e1cea437e87810c290d620a21760fd487d8569e2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSophon-Realtime-4B-Flash-GGUF%2F2cf2fc7a696fcc63a8d2ea30ecd4a31d3be6e3d8%2F"
+  ],
+  "torrents": []
+}

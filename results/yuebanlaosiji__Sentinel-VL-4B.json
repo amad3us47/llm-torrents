@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuebanlaosiji/Sentinel-VL-4B",
+  "fetched_at": "2026-12-19T08:25:42.288721+00:00",
+  "owner": "yuebanlaosiji",
+  "model": "Sentinel-VL-4B",
+  "swarms": [
+    {
+      "id": "f634e3ae-af91-4b2b-bfb9-df6048cfb826",
+      "revision": "2a065239ac360a36804a003e83e02521c6d902bb",
+      "magnet": "magnet:?xt=urn:btih:c932e7ba3408fdfb2677a8181867b2105f43ec1b&xt=urn:btmh:1220c72fe84334ef08d458d31722f0c1ac3cc920717c78f339c007df1bdbbc1e79c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuebanlaosiji%2FSentinel-VL-4B%2F2a065239ac360a36804a003e83e02521c6d902bb%2F",
+      "infohash": "c932e7ba3408fdfb2677a8181867b2105f43ec1b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T00:40:40.081Z",
+      "infohashV2": "c72fe84334ef08d458d31722f0c1ac3cc920717c78f339c007df1bdbbc1e79c9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2a065239ac360a36804a003e83e02521c6d902bb",
+      "infohash": "c932e7ba3408fdfb2677a8181867b2105f43ec1b",
+      "infohash_v2": "c72fe84334ef08d458d31722f0c1ac3cc920717c78f339c007df1bdbbc1e79c9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T00:40:40.081Z",
+      "magnet": "magnet:?xt=urn:btih:c932e7ba3408fdfb2677a8181867b2105f43ec1b&xt=urn:btmh:1220c72fe84334ef08d458d31722f0c1ac3cc920717c78f339c007df1bdbbc1e79c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuebanlaosiji%2FSentinel-VL-4B%2F2a065239ac360a36804a003e83e02521c6d902bb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c932e7ba3408fdfb2677a8181867b2105f43ec1b&xt=urn:btmh:1220c72fe84334ef08d458d31722f0c1ac3cc920717c78f339c007df1bdbbc1e79c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuebanlaosiji%2FSentinel-VL-4B%2F2a065239ac360a36804a003e83e02521c6d902bb%2F"
+  ],
+  "torrents": []
+}

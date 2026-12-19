@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YungKeegs/murmur-cleanup-0.5b",
+  "fetched_at": "2026-12-19T08:34:11.348029+00:00",
+  "owner": "YungKeegs",
+  "model": "murmur-cleanup-0.5b",
+  "swarms": [
+    {
+      "id": "81d08755-88fe-4780-a160-a01699d9d7b9",
+      "revision": "fe9a94156d5d47766d21d2c50e29886a77379c30",
+      "magnet": "magnet:?xt=urn:btih:8b0d9e42a1c3d1f3c84e335d680e83af41c8e7b0&xt=urn:btmh:122068ec1429f1cad234486bb2bd92ca45be53e395f94fac2f23af844f7313c3ca38&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYungKeegs%2Fmurmur-cleanup-0.5b%2Ffe9a94156d5d47766d21d2c50e29886a77379c30%2F",
+      "infohash": "8b0d9e42a1c3d1f3c84e335d680e83af41c8e7b0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T06:49:16.455Z",
+      "infohashV2": "68ec1429f1cad234486bb2bd92ca45be53e395f94fac2f23af844f7313c3ca38",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fe9a94156d5d47766d21d2c50e29886a77379c30",
+      "infohash": "8b0d9e42a1c3d1f3c84e335d680e83af41c8e7b0",
+      "infohash_v2": "68ec1429f1cad234486bb2bd92ca45be53e395f94fac2f23af844f7313c3ca38",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T06:49:16.455Z",
+      "magnet": "magnet:?xt=urn:btih:8b0d9e42a1c3d1f3c84e335d680e83af41c8e7b0&xt=urn:btmh:122068ec1429f1cad234486bb2bd92ca45be53e395f94fac2f23af844f7313c3ca38&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYungKeegs%2Fmurmur-cleanup-0.5b%2Ffe9a94156d5d47766d21d2c50e29886a77379c30%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8b0d9e42a1c3d1f3c84e335d680e83af41c8e7b0&xt=urn:btmh:122068ec1429f1cad234486bb2bd92ca45be53e395f94fac2f23af844f7313c3ca38&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYungKeegs%2Fmurmur-cleanup-0.5b%2Ffe9a94156d5d47766d21d2c50e29886a77379c30%2F"
+  ],
+  "torrents": []
+}

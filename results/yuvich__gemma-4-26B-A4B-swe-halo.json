@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuvich/gemma-4-26B-A4B-swe-halo",
+  "fetched_at": "2026-12-19T08:41:25.380958+00:00",
+  "owner": "yuvich",
+  "model": "gemma-4-26B-A4B-swe-halo",
+  "swarms": [
+    {
+      "id": "64fe3727-1859-4360-bd3b-872c5eb4ea16",
+      "revision": "fa44c8f880c31495316227056b43b0a0474f588d",
+      "magnet": "",
+      "infohash": "7e9be4388f199d9ef9c456f8703627cac53c3c99",
+      "license": "gemma",
+      "reviewedAt": "2026-12-11T07:54:56.567Z",
+      "infohashV2": "333cf7423c8e7564d8a783b1207b02e18b0e316bac5c3cee2375c6b57ada1d28",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fa44c8f880c31495316227056b43b0a0474f588d",
+      "infohash": "7e9be4388f199d9ef9c456f8703627cac53c3c99",
+      "infohash_v2": "333cf7423c8e7564d8a783b1207b02e18b0e316bac5c3cee2375c6b57ada1d28",
+      "license": "gemma",
+      "reviewed_at": "2026-12-11T07:54:56.567Z",
+      "magnet": "magnet:?xt=urn:btih:7e9be4388f199d9ef9c456f8703627cac53c3c99&dn=gemma-4-26B-A4B-swe-halo"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7e9be4388f199d9ef9c456f8703627cac53c3c99&dn=gemma-4-26B-A4B-swe-halo"
+  ],
+  "torrents": []
+}

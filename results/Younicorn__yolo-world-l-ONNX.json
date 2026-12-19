@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/yolo-world-l-ONNX",
+  "fetched_at": "2026-12-19T07:58:00.518344+00:00",
+  "owner": "Younicorn",
+  "model": "yolo-world-l-ONNX",
+  "swarms": [
+    {
+      "id": "eb9d2f07-d5c6-42a3-9791-033925a88945",
+      "revision": "b18c685628ca05c86942b9811d60cfee0a32232a",
+      "magnet": "magnet:?xt=urn:btih:0bf9cf4d79d7e97b54bd74b86ab8eecabfec4cbe&xt=urn:btmh:122098f41d0e0b1682edb89b1669aa01560d30963fa71d3fa8bb158407c7716d8ce0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo-world-l-ONNX%2Fb18c685628ca05c86942b9811d60cfee0a32232a%2F",
+      "infohash": "0bf9cf4d79d7e97b54bd74b86ab8eecabfec4cbe",
+      "license": "agpl-3.0",
+      "reviewedAt": "2026-12-12T07:29:27.633Z",
+      "infohashV2": "98f41d0e0b1682edb89b1669aa01560d30963fa71d3fa8bb158407c7716d8ce0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b18c685628ca05c86942b9811d60cfee0a32232a",
+      "infohash": "0bf9cf4d79d7e97b54bd74b86ab8eecabfec4cbe",
+      "infohash_v2": "98f41d0e0b1682edb89b1669aa01560d30963fa71d3fa8bb158407c7716d8ce0",
+      "license": "agpl-3.0",
+      "reviewed_at": "2026-12-12T07:29:27.633Z",
+      "magnet": "magnet:?xt=urn:btih:0bf9cf4d79d7e97b54bd74b86ab8eecabfec4cbe&xt=urn:btmh:122098f41d0e0b1682edb89b1669aa01560d30963fa71d3fa8bb158407c7716d8ce0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo-world-l-ONNX%2Fb18c685628ca05c86942b9811d60cfee0a32232a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0bf9cf4d79d7e97b54bd74b86ab8eecabfec4cbe&xt=urn:btmh:122098f41d0e0b1682edb89b1669aa01560d30963fa71d3fa8bb158407c7716d8ce0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fyolo-world-l-ONNX%2Fb18c685628ca05c86942b9811d60cfee0a32232a%2F"
+  ],
+  "torrents": []
+}

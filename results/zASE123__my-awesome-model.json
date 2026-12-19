@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zASE123/my-awesome-model",
+  "fetched_at": "2026-12-19T08:59:45.597526+00:00",
+  "owner": "zASE123",
+  "model": "my-awesome-model",
+  "swarms": [
+    {
+      "id": "2f8b7cae-6ab9-406f-acd4-c6926c740578",
+      "revision": "23c9687d7f57c2d346859eb8afd67c963f1c183f",
+      "magnet": "magnet:?xt=urn:btih:894adb152770eac04d0e842186c444ff10f2e541&xt=urn:btmh:1220a99081113893d6e51e884b7d83f082aa65c96fa0167ae9ef0616652c744e4fdc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FzASE123%2Fmy-awesome-model%2F23c9687d7f57c2d346859eb8afd67c963f1c183f%2F",
+      "infohash": "894adb152770eac04d0e842186c444ff10f2e541",
+      "license": "mit",
+      "reviewedAt": "2026-12-02T11:01:21.431Z",
+      "infohashV2": "a99081113893d6e51e884b7d83f082aa65c96fa0167ae9ef0616652c744e4fdc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "23c9687d7f57c2d346859eb8afd67c963f1c183f",
+      "infohash": "894adb152770eac04d0e842186c444ff10f2e541",
+      "infohash_v2": "a99081113893d6e51e884b7d83f082aa65c96fa0167ae9ef0616652c744e4fdc",
+      "license": "mit",
+      "reviewed_at": "2026-12-02T11:01:21.431Z",
+      "magnet": "magnet:?xt=urn:btih:894adb152770eac04d0e842186c444ff10f2e541&xt=urn:btmh:1220a99081113893d6e51e884b7d83f082aa65c96fa0167ae9ef0616652c744e4fdc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FzASE123%2Fmy-awesome-model%2F23c9687d7f57c2d346859eb8afd67c963f1c183f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:894adb152770eac04d0e842186c444ff10f2e541&xt=urn:btmh:1220a99081113893d6e51e884b7d83f082aa65c96fa0167ae9ef0616652c744e4fdc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FzASE123%2Fmy-awesome-model%2F23c9687d7f57c2d346859eb8afd67c963f1c183f%2F"
+  ],
+  "torrents": []
+}

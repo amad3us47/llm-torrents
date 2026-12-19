@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/ms-marco-MiniLM-L-6-v2-ONNX",
+  "fetched_at": "2026-12-19T07:54:11.749513+00:00",
+  "owner": "Younicorn",
+  "model": "ms-marco-MiniLM-L-6-v2-ONNX",
+  "swarms": [
+    {
+      "id": "61ea3888-0db7-4d98-bbc2-abf2775055f6",
+      "revision": "84a432a51af926d566c9b49be5ffcd8150ed21c0",
+      "magnet": "magnet:?xt=urn:btih:c4c644be47499dee4bb0a283fb9a19b1cc37806a&xt=urn:btmh:1220f6bc91d49852673fac54233cb1f882cacb8f29786ae9fdeee031aff8134be4fc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fms-marco-MiniLM-L-6-v2-ONNX%2F84a432a51af926d566c9b49be5ffcd8150ed21c0%2F",
+      "infohash": "c4c644be47499dee4bb0a283fb9a19b1cc37806a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T02:41:43.582Z",
+      "infohashV2": "f6bc91d49852673fac54233cb1f882cacb8f29786ae9fdeee031aff8134be4fc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "84a432a51af926d566c9b49be5ffcd8150ed21c0",
+      "infohash": "c4c644be47499dee4bb0a283fb9a19b1cc37806a",
+      "infohash_v2": "f6bc91d49852673fac54233cb1f882cacb8f29786ae9fdeee031aff8134be4fc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T02:41:43.582Z",
+      "magnet": "magnet:?xt=urn:btih:c4c644be47499dee4bb0a283fb9a19b1cc37806a&xt=urn:btmh:1220f6bc91d49852673fac54233cb1f882cacb8f29786ae9fdeee031aff8134be4fc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fms-marco-MiniLM-L-6-v2-ONNX%2F84a432a51af926d566c9b49be5ffcd8150ed21c0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c4c644be47499dee4bb0a283fb9a19b1cc37806a&xt=urn:btmh:1220f6bc91d49852673fac54233cb1f882cacb8f29786ae9fdeee031aff8134be4fc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fms-marco-MiniLM-L-6-v2-ONNX%2F84a432a51af926d566c9b49be5ffcd8150ed21c0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykaneda/whisper-small-en",
+  "fetched_at": "2026-12-19T07:26:27.436702+00:00",
+  "owner": "ykaneda",
+  "model": "whisper-small-en",
+  "swarms": [
+    {
+      "id": "aa50b70a-4085-406c-a866-ab5e7098c586",
+      "revision": "3e619c7e95ac76e1ff581c8d89879079f4f5057b",
+      "magnet": "magnet:?xt=urn:btih:87da7c344947e42add50512e7722a01270ebb071&xt=urn:btmh:1220941fa7d1d94404f18f1047cdc7c26648681440411fcca620faa8569b1e10d878&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykaneda%2Fwhisper-small-en%2F3e619c7e95ac76e1ff581c8d89879079f4f5057b%2F",
+      "infohash": "87da7c344947e42add50512e7722a01270ebb071",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-07T16:13:19.930Z",
+      "infohashV2": "941fa7d1d94404f18f1047cdc7c26648681440411fcca620faa8569b1e10d878",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3e619c7e95ac76e1ff581c8d89879079f4f5057b",
+      "infohash": "87da7c344947e42add50512e7722a01270ebb071",
+      "infohash_v2": "941fa7d1d94404f18f1047cdc7c26648681440411fcca620faa8569b1e10d878",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-07T16:13:19.930Z",
+      "magnet": "magnet:?xt=urn:btih:87da7c344947e42add50512e7722a01270ebb071&xt=urn:btmh:1220941fa7d1d94404f18f1047cdc7c26648681440411fcca620faa8569b1e10d878&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykaneda%2Fwhisper-small-en%2F3e619c7e95ac76e1ff581c8d89879079f4f5057b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:87da7c344947e42add50512e7722a01270ebb071&xt=urn:btmh:1220941fa7d1d94404f18f1047cdc7c26648681440411fcca620faa8569b1e10d878&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykaneda%2Fwhisper-small-en%2F3e619c7e95ac76e1ff581c8d89879079f4f5057b%2F"
+  ],
+  "torrents": []
+}

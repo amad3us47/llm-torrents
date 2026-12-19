@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuITC/bert-base-multilingual-cased-finetuned-VNLegalDocs",
+  "fetched_at": "2026-12-19T08:29:45.542455+00:00",
+  "owner": "YuITC",
+  "model": "bert-base-multilingual-cased-finetuned-VNLegalDocs",
+  "swarms": [
+    {
+      "id": "8d58d1c3-98fd-4f9f-97b4-7c039bb04596",
+      "revision": "561b832610ac9b72bc42139897d9bd91c2ed163c",
+      "magnet": "magnet:?xt=urn:btih:ddcbaac134c0d31a0fe7e20c928cb7b9fda50d90&xt=urn:btmh:1220515384980e3599f157cb40768a7867ae931bea08028be75b5b34068e6e4f0365&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuITC%2Fbert-base-multilingual-cased-finetuned-VNLegalDocs%2F561b832610ac9b72bc42139897d9bd91c2ed163c%2F",
+      "infohash": "ddcbaac134c0d31a0fe7e20c928cb7b9fda50d90",
+      "license": "mit",
+      "reviewedAt": "2026-11-05T10:46:28.544Z",
+      "infohashV2": "515384980e3599f157cb40768a7867ae931bea08028be75b5b34068e6e4f0365",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "561b832610ac9b72bc42139897d9bd91c2ed163c",
+      "infohash": "ddcbaac134c0d31a0fe7e20c928cb7b9fda50d90",
+      "infohash_v2": "515384980e3599f157cb40768a7867ae931bea08028be75b5b34068e6e4f0365",
+      "license": "mit",
+      "reviewed_at": "2026-11-05T10:46:28.544Z",
+      "magnet": "magnet:?xt=urn:btih:ddcbaac134c0d31a0fe7e20c928cb7b9fda50d90&xt=urn:btmh:1220515384980e3599f157cb40768a7867ae931bea08028be75b5b34068e6e4f0365&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuITC%2Fbert-base-multilingual-cased-finetuned-VNLegalDocs%2F561b832610ac9b72bc42139897d9bd91c2ed163c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ddcbaac134c0d31a0fe7e20c928cb7b9fda50d90&xt=urn:btmh:1220515384980e3599f157cb40768a7867ae931bea08028be75b5b34068e6e4f0365&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuITC%2Fbert-base-multilingual-cased-finetuned-VNLegalDocs%2F561b832610ac9b72bc42139897d9bd91c2ed163c%2F"
+  ],
+  "torrents": []
+}

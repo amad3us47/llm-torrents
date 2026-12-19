@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yura32000/my_awesome_food_model",
+  "fetched_at": "2026-12-19T08:36:34.352056+00:00",
+  "owner": "Yura32000",
+  "model": "my_awesome_food_model",
+  "swarms": [
+    {
+      "id": "e21cb070-bd56-4734-89d5-cc107b7b6c80",
+      "revision": "fe567fd1ddc676e43e2cefe17779974bcaf52c2d",
+      "magnet": "magnet:?xt=urn:btih:334f2513e907f1b91ae231b7c3da84a6ccdc4cb4&xt=urn:btmh:1220e4a33b103dc616ea660eebc6b225db5b87b2971190adfd7fc66486ce1a77e59e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYura32000%2Fmy_awesome_food_model%2Ffe567fd1ddc676e43e2cefe17779974bcaf52c2d%2F",
+      "infohash": "334f2513e907f1b91ae231b7c3da84a6ccdc4cb4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T20:27:56.134Z",
+      "infohashV2": "e4a33b103dc616ea660eebc6b225db5b87b2971190adfd7fc66486ce1a77e59e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fe567fd1ddc676e43e2cefe17779974bcaf52c2d",
+      "infohash": "334f2513e907f1b91ae231b7c3da84a6ccdc4cb4",
+      "infohash_v2": "e4a33b103dc616ea660eebc6b225db5b87b2971190adfd7fc66486ce1a77e59e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T20:27:56.134Z",
+      "magnet": "magnet:?xt=urn:btih:334f2513e907f1b91ae231b7c3da84a6ccdc4cb4&xt=urn:btmh:1220e4a33b103dc616ea660eebc6b225db5b87b2971190adfd7fc66486ce1a77e59e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYura32000%2Fmy_awesome_food_model%2Ffe567fd1ddc676e43e2cefe17779974bcaf52c2d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:334f2513e907f1b91ae231b7c3da84a6ccdc4cb4&xt=urn:btmh:1220e4a33b103dc616ea660eebc6b225db5b87b2971190adfd7fc66486ce1a77e59e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYura32000%2Fmy_awesome_food_model%2Ffe567fd1ddc676e43e2cefe17779974bcaf52c2d%2F"
+  ],
+  "torrents": []
+}

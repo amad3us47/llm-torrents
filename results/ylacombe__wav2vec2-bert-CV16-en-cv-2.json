@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ylacombe/wav2vec2-bert-CV16-en-cv-2",
+  "fetched_at": "2026-12-19T07:29:21.063032+00:00",
+  "owner": "ylacombe",
+  "model": "wav2vec2-bert-CV16-en-cv-2",
+  "swarms": [
+    {
+      "id": "fca7930b-4f3d-4abf-9b6a-1a2b6c47b639",
+      "revision": "49960ef5cbcc39d0d839ced309485b02f3a39fbc",
+      "magnet": "magnet:?xt=urn:btih:449d752d491aa6ae4e7d127c2a533a0a929c2c44&xt=urn:btmh:1220c9f0be842b5d01f5b1c8434725cf5ca2300c7d3d7048e36c0e7ec4b8f07b1e57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylacombe%2Fwav2vec2-bert-CV16-en-cv-2%2F49960ef5cbcc39d0d839ced309485b02f3a39fbc%2F",
+      "infohash": "449d752d491aa6ae4e7d127c2a533a0a929c2c44",
+      "license": "mit",
+      "reviewedAt": "2026-12-18T17:45:40.956Z",
+      "infohashV2": "c9f0be842b5d01f5b1c8434725cf5ca2300c7d3d7048e36c0e7ec4b8f07b1e57",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "49960ef5cbcc39d0d839ced309485b02f3a39fbc",
+      "infohash": "449d752d491aa6ae4e7d127c2a533a0a929c2c44",
+      "infohash_v2": "c9f0be842b5d01f5b1c8434725cf5ca2300c7d3d7048e36c0e7ec4b8f07b1e57",
+      "license": "mit",
+      "reviewed_at": "2026-12-18T17:45:40.956Z",
+      "magnet": "magnet:?xt=urn:btih:449d752d491aa6ae4e7d127c2a533a0a929c2c44&xt=urn:btmh:1220c9f0be842b5d01f5b1c8434725cf5ca2300c7d3d7048e36c0e7ec4b8f07b1e57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylacombe%2Fwav2vec2-bert-CV16-en-cv-2%2F49960ef5cbcc39d0d839ced309485b02f3a39fbc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:449d752d491aa6ae4e7d127c2a533a0a929c2c44&xt=urn:btmh:1220c9f0be842b5d01f5b1c8434725cf5ca2300c7d3d7048e36c0e7ec4b8f07b1e57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylacombe%2Fwav2vec2-bert-CV16-en-cv-2%2F49960ef5cbcc39d0d839ced309485b02f3a39fbc%2F"
+  ],
+  "torrents": []
+}

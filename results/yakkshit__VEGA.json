@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yakkshit/VEGA",
+  "fetched_at": "2026-12-19T06:26:12.622051+00:00",
+  "owner": "yakkshit",
+  "model": "VEGA",
+  "swarms": [
+    {
+      "id": "1f43cbae-0743-40bc-a0f8-64aaaff50056",
+      "revision": "66584edaf1de97f8cc5f2340fe67f199cf25125c",
+      "magnet": "magnet:?xt=urn:btih:002b145d27e35f8d5846b26dfc6c873b7d9a05dd&xt=urn:btmh:12209d9125aebb305b1394fa99c91a6089bdfd71dae91b1d1ae7f7608ce63653b8c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyakkshit%2FVEGA%2F66584edaf1de97f8cc5f2340fe67f199cf25125c%2F",
+      "infohash": "002b145d27e35f8d5846b26dfc6c873b7d9a05dd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-07T22:15:12.376Z",
+      "infohashV2": "9d9125aebb305b1394fa99c91a6089bdfd71dae91b1d1ae7f7608ce63653b8c5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "66584edaf1de97f8cc5f2340fe67f199cf25125c",
+      "infohash": "002b145d27e35f8d5846b26dfc6c873b7d9a05dd",
+      "infohash_v2": "9d9125aebb305b1394fa99c91a6089bdfd71dae91b1d1ae7f7608ce63653b8c5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-07T22:15:12.376Z",
+      "magnet": "magnet:?xt=urn:btih:002b145d27e35f8d5846b26dfc6c873b7d9a05dd&xt=urn:btmh:12209d9125aebb305b1394fa99c91a6089bdfd71dae91b1d1ae7f7608ce63653b8c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyakkshit%2FVEGA%2F66584edaf1de97f8cc5f2340fe67f199cf25125c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:002b145d27e35f8d5846b26dfc6c873b7d9a05dd&xt=urn:btmh:12209d9125aebb305b1394fa99c91a6089bdfd71dae91b1d1ae7f7608ce63653b8c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyakkshit%2FVEGA%2F66584edaf1de97f8cc5f2340fe67f199cf25125c%2F"
+  ],
+  "torrents": []
+}

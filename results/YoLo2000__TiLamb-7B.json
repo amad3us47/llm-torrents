@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoLo2000/TiLamb-7B",
+  "fetched_at": "2026-12-19T07:38:26.556022+00:00",
+  "owner": "YoLo2000",
+  "model": "TiLamb-7B",
+  "swarms": [
+    {
+      "id": "ca226243-0d3d-46d1-b730-baa6f37c4a0a",
+      "revision": "9e9426a248492fd02abfbd21d13f000456408bde",
+      "magnet": "magnet:?xt=urn:btih:d9f4a101d11512cf820cd054e091cca11f9ada84&xt=urn:btmh:12205bd19be7d9769192a2222b9f197895c386f3fb1a2420c7e080a9039b8399f9fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoLo2000%2FTiLamb-7B%2F9e9426a248492fd02abfbd21d13f000456408bde%2F",
+      "infohash": "d9f4a101d11512cf820cd054e091cca11f9ada84",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T02:49:40.122Z",
+      "infohashV2": "5bd19be7d9769192a2222b9f197895c386f3fb1a2420c7e080a9039b8399f9fd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9e9426a248492fd02abfbd21d13f000456408bde",
+      "infohash": "d9f4a101d11512cf820cd054e091cca11f9ada84",
+      "infohash_v2": "5bd19be7d9769192a2222b9f197895c386f3fb1a2420c7e080a9039b8399f9fd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T02:49:40.122Z",
+      "magnet": "magnet:?xt=urn:btih:d9f4a101d11512cf820cd054e091cca11f9ada84&xt=urn:btmh:12205bd19be7d9769192a2222b9f197895c386f3fb1a2420c7e080a9039b8399f9fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoLo2000%2FTiLamb-7B%2F9e9426a248492fd02abfbd21d13f000456408bde%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d9f4a101d11512cf820cd054e091cca11f9ada84&xt=urn:btmh:12205bd19be7d9769192a2222b9f197895c386f3fb1a2420c7e080a9039b8399f9fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoLo2000%2FTiLamb-7B%2F9e9426a248492fd02abfbd21d13f000456408bde%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeapAs/pump",
+  "fetched_at": "2026-12-19T07:01:39.068980+00:00",
+  "owner": "YeapAs",
+  "model": "pump",
+  "swarms": [
+    {
+      "id": "11f16758-123e-4d68-bef3-b81acbb0ed80",
+      "revision": "eca4138bf153de60f9fc07b6361e248c8349d909",
+      "magnet": "magnet:?xt=urn:btih:1e66cacd700c1471f7813627fb3aaf2dc8685ddf&xt=urn:btmh:122058a4d5b05af425d719b338efb3ed4fcf0f9c1493b496a696a55c64e630fe5310&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeapAs%2Fpump%2Feca4138bf153de60f9fc07b6361e248c8349d909%2F",
+      "infohash": "1e66cacd700c1471f7813627fb3aaf2dc8685ddf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T03:54:18.515Z",
+      "infohashV2": "58a4d5b05af425d719b338efb3ed4fcf0f9c1493b496a696a55c64e630fe5310",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eca4138bf153de60f9fc07b6361e248c8349d909",
+      "infohash": "1e66cacd700c1471f7813627fb3aaf2dc8685ddf",
+      "infohash_v2": "58a4d5b05af425d719b338efb3ed4fcf0f9c1493b496a696a55c64e630fe5310",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T03:54:18.515Z",
+      "magnet": "magnet:?xt=urn:btih:1e66cacd700c1471f7813627fb3aaf2dc8685ddf&xt=urn:btmh:122058a4d5b05af425d719b338efb3ed4fcf0f9c1493b496a696a55c64e630fe5310&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeapAs%2Fpump%2Feca4138bf153de60f9fc07b6361e248c8349d909%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1e66cacd700c1471f7813627fb3aaf2dc8685ddf&xt=urn:btmh:122058a4d5b05af425d719b338efb3ed4fcf0f9c1493b496a696a55c64e630fe5310&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeapAs%2Fpump%2Feca4138bf153de60f9fc07b6361e248c8349d909%2F"
+  ],
+  "torrents": []
+}

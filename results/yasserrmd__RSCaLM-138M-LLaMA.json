@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/RSCaLM-138M-LLaMA",
+  "fetched_at": "2026-12-19T06:54:22.067547+00:00",
+  "owner": "yasserrmd",
+  "model": "RSCaLM-138M-LLaMA",
+  "swarms": [
+    {
+      "id": "e1746589-c3d0-4662-889e-4c1569859f6a",
+      "revision": "f1c3e6563bfd8acbd6ea03a325ae2ad966f87cb5",
+      "magnet": "magnet:?xt=urn:btih:18fabae7ba9a104317f4f5441baf6e572dcdfd99&xt=urn:btmh:12205592e7f90b68d24de6403e5332678abf25540a21ef274de8c4f0433855abb256&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FRSCaLM-138M-LLaMA%2Ff1c3e6563bfd8acbd6ea03a325ae2ad966f87cb5%2F",
+      "infohash": "18fabae7ba9a104317f4f5441baf6e572dcdfd99",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T22:50:51.572Z",
+      "infohashV2": "5592e7f90b68d24de6403e5332678abf25540a21ef274de8c4f0433855abb256",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f1c3e6563bfd8acbd6ea03a325ae2ad966f87cb5",
+      "infohash": "18fabae7ba9a104317f4f5441baf6e572dcdfd99",
+      "infohash_v2": "5592e7f90b68d24de6403e5332678abf25540a21ef274de8c4f0433855abb256",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T22:50:51.572Z",
+      "magnet": "magnet:?xt=urn:btih:18fabae7ba9a104317f4f5441baf6e572dcdfd99&xt=urn:btmh:12205592e7f90b68d24de6403e5332678abf25540a21ef274de8c4f0433855abb256&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FRSCaLM-138M-LLaMA%2Ff1c3e6563bfd8acbd6ea03a325ae2ad966f87cb5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:18fabae7ba9a104317f4f5441baf6e572dcdfd99&xt=urn:btmh:12205592e7f90b68d24de6403e5332678abf25540a21ef274de8c4f0433855abb256&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FRSCaLM-138M-LLaMA%2Ff1c3e6563bfd8acbd6ea03a325ae2ad966f87cb5%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Y-labs/kanana-1.5-8b-instruct-2505-Persona-LORA",
+  "fetched_at": "2026-12-19T07:29:12.560435+00:00",
+  "owner": "Y-labs",
+  "model": "kanana-1.5-8b-instruct-2505-Persona-LORA",
+  "swarms": [
+    {
+      "id": "571bc7f0-3797-42cf-873b-af40c29cdd69",
+      "revision": "7f4d586188eb129b01c98896653dd1e16a81fdbb",
+      "magnet": "magnet:?xt=urn:btih:b99f0d3f9bc3468762f2c246a9e229aacd165853&xt=urn:btmh:1220ca68984d65eaff58d91009cc23336ab422036891e3af644f2d89b666c844b2fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FY-labs%2Fkanana-1.5-8b-instruct-2505-Persona-LORA%2F7f4d586188eb129b01c98896653dd1e16a81fdbb%2F",
+      "infohash": "b99f0d3f9bc3468762f2c246a9e229aacd165853",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T03:22:31.665Z",
+      "infohashV2": "ca68984d65eaff58d91009cc23336ab422036891e3af644f2d89b666c844b2fe",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7f4d586188eb129b01c98896653dd1e16a81fdbb",
+      "infohash": "b99f0d3f9bc3468762f2c246a9e229aacd165853",
+      "infohash_v2": "ca68984d65eaff58d91009cc23336ab422036891e3af644f2d89b666c844b2fe",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T03:22:31.665Z",
+      "magnet": "magnet:?xt=urn:btih:b99f0d3f9bc3468762f2c246a9e229aacd165853&xt=urn:btmh:1220ca68984d65eaff58d91009cc23336ab422036891e3af644f2d89b666c844b2fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FY-labs%2Fkanana-1.5-8b-instruct-2505-Persona-LORA%2F7f4d586188eb129b01c98896653dd1e16a81fdbb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b99f0d3f9bc3468762f2c246a9e229aacd165853&xt=urn:btmh:1220ca68984d65eaff58d91009cc23336ab422036891e3af644f2d89b666c844b2fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FY-labs%2Fkanana-1.5-8b-instruct-2505-Persona-LORA%2F7f4d586188eb129b01c98896653dd1e16a81fdbb%2F"
+  ],
+  "torrents": []
+}

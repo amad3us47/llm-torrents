@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZechenBai/VideoLISA-3.8B",
+  "fetched_at": "2026-12-19T09:06:46.981853+00:00",
+  "owner": "ZechenBai",
+  "model": "VideoLISA-3.8B",
+  "swarms": [
+    {
+      "id": "ef423585-21f0-49fa-95da-a6c4a32cdd5c",
+      "revision": "b4c58b4a23dc87185fccdf4e859f702e504404a7",
+      "magnet": "magnet:?xt=urn:btih:4108ca9702a6e37e0c696a4f5bead7446d7b42ae&xt=urn:btmh:1220d174edddd4c5f693868d90905964a90a0853cd6273c80207467bf8b48c319105&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZechenBai%2FVideoLISA-3.8B%2Fb4c58b4a23dc87185fccdf4e859f702e504404a7%2F",
+      "infohash": "4108ca9702a6e37e0c696a4f5bead7446d7b42ae",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T23:30:05.662Z",
+      "infohashV2": "d174edddd4c5f693868d90905964a90a0853cd6273c80207467bf8b48c319105",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b4c58b4a23dc87185fccdf4e859f702e504404a7",
+      "infohash": "4108ca9702a6e37e0c696a4f5bead7446d7b42ae",
+      "infohash_v2": "d174edddd4c5f693868d90905964a90a0853cd6273c80207467bf8b48c319105",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T23:30:05.662Z",
+      "magnet": "magnet:?xt=urn:btih:4108ca9702a6e37e0c696a4f5bead7446d7b42ae&xt=urn:btmh:1220d174edddd4c5f693868d90905964a90a0853cd6273c80207467bf8b48c319105&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZechenBai%2FVideoLISA-3.8B%2Fb4c58b4a23dc87185fccdf4e859f702e504404a7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4108ca9702a6e37e0c696a4f5bead7446d7b42ae&xt=urn:btmh:1220d174edddd4c5f693868d90905964a90a0853cd6273c80207467bf8b48c319105&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZechenBai%2FVideoLISA-3.8B%2Fb4c58b4a23dc87185fccdf4e859f702e504404a7%2F"
+  ],
+  "torrents": []
+}

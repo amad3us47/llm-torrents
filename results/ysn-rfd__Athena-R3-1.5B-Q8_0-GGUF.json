@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/Athena-R3-1.5B-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T08:12:28.615106+00:00",
+  "owner": "ysn-rfd",
+  "model": "Athena-R3-1.5B-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "270dc15e-8fec-4ed4-a87d-ab99be9108e5",
+      "revision": "fd7bfc8ad204d9bd432df05592d0bada91af4291",
+      "magnet": "magnet:?xt=urn:btih:70de51b1c6e05e0804c76cc2412c5072463f875b&xt=urn:btmh:1220b35cfe9f07c4d6989202916a63a782d9ccde2840e74a993b6dd145dacb8aed20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FAthena-R3-1.5B-Q8_0-GGUF%2Ffd7bfc8ad204d9bd432df05592d0bada91af4291%2F",
+      "infohash": "70de51b1c6e05e0804c76cc2412c5072463f875b",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T12:14:59.316Z",
+      "infohashV2": "b35cfe9f07c4d6989202916a63a782d9ccde2840e74a993b6dd145dacb8aed20",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fd7bfc8ad204d9bd432df05592d0bada91af4291",
+      "infohash": "70de51b1c6e05e0804c76cc2412c5072463f875b",
+      "infohash_v2": "b35cfe9f07c4d6989202916a63a782d9ccde2840e74a993b6dd145dacb8aed20",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T12:14:59.316Z",
+      "magnet": "magnet:?xt=urn:btih:70de51b1c6e05e0804c76cc2412c5072463f875b&xt=urn:btmh:1220b35cfe9f07c4d6989202916a63a782d9ccde2840e74a993b6dd145dacb8aed20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FAthena-R3-1.5B-Q8_0-GGUF%2Ffd7bfc8ad204d9bd432df05592d0bada91af4291%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:70de51b1c6e05e0804c76cc2412c5072463f875b&xt=urn:btmh:1220b35cfe9f07c4d6989202916a63a782d9ccde2840e74a993b6dd145dacb8aed20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FAthena-R3-1.5B-Q8_0-GGUF%2Ffd7bfc8ad204d9bd432df05592d0bada91af4291%2F"
+  ],
+  "torrents": []
+}

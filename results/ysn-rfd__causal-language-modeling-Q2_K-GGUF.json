@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/causal-language-modeling-Q2_K-GGUF",
+  "fetched_at": "2026-12-19T08:13:40.954319+00:00",
+  "owner": "ysn-rfd",
+  "model": "causal-language-modeling-Q2_K-GGUF",
+  "swarms": [
+    {
+      "id": "0d6743f8-049a-4be8-bd18-e2d6afc48dec",
+      "revision": "58d225f9a0d3acbca3b396b56a372107eea26fa9",
+      "magnet": "magnet:?xt=urn:btih:08e0538e2aa8ea23e16e986e782e59e23163bd81&xt=urn:btmh:122095c0d7f46c148b3e35d5960afacda81cce38840a4687195716d6b9faccbeb0ba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fcausal-language-modeling-Q2_K-GGUF%2F58d225f9a0d3acbca3b396b56a372107eea26fa9%2F",
+      "infohash": "08e0538e2aa8ea23e16e986e782e59e23163bd81",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T18:42:12.207Z",
+      "infohashV2": "95c0d7f46c148b3e35d5960afacda81cce38840a4687195716d6b9faccbeb0ba",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "58d225f9a0d3acbca3b396b56a372107eea26fa9",
+      "infohash": "08e0538e2aa8ea23e16e986e782e59e23163bd81",
+      "infohash_v2": "95c0d7f46c148b3e35d5960afacda81cce38840a4687195716d6b9faccbeb0ba",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T18:42:12.207Z",
+      "magnet": "magnet:?xt=urn:btih:08e0538e2aa8ea23e16e986e782e59e23163bd81&xt=urn:btmh:122095c0d7f46c148b3e35d5960afacda81cce38840a4687195716d6b9faccbeb0ba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fcausal-language-modeling-Q2_K-GGUF%2F58d225f9a0d3acbca3b396b56a372107eea26fa9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:08e0538e2aa8ea23e16e986e782e59e23163bd81&xt=urn:btmh:122095c0d7f46c148b3e35d5960afacda81cce38840a4687195716d6b9faccbeb0ba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fcausal-language-modeling-Q2_K-GGUF%2F58d225f9a0d3acbca3b396b56a372107eea26fa9%2F"
+  ],
+  "torrents": []
+}

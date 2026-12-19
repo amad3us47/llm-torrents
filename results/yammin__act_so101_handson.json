@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yammin/act_so101_handson",
+  "fetched_at": "2026-12-19T06:38:13.319680+00:00",
+  "owner": "yammin",
+  "model": "act_so101_handson",
+  "swarms": [
+    {
+      "id": "26aea95d-8c70-47d2-be0b-0ff629a1548e",
+      "revision": "e2e114238674640157a8e2608422f60788829e98",
+      "magnet": "magnet:?xt=urn:btih:d86cd49ef050d73e478a1ad36035cac821b7c0dc&xt=urn:btmh:122010bbdb33a2ad0ebab1cff1187116a55429081c73ac6c95172eb4b59a809c4829&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyammin%2Fact_so101_handson%2Fe2e114238674640157a8e2608422f60788829e98%2F",
+      "infohash": "d86cd49ef050d73e478a1ad36035cac821b7c0dc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T11:29:16.169Z",
+      "infohashV2": "10bbdb33a2ad0ebab1cff1187116a55429081c73ac6c95172eb4b59a809c4829",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e2e114238674640157a8e2608422f60788829e98",
+      "infohash": "d86cd49ef050d73e478a1ad36035cac821b7c0dc",
+      "infohash_v2": "10bbdb33a2ad0ebab1cff1187116a55429081c73ac6c95172eb4b59a809c4829",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T11:29:16.169Z",
+      "magnet": "magnet:?xt=urn:btih:d86cd49ef050d73e478a1ad36035cac821b7c0dc&xt=urn:btmh:122010bbdb33a2ad0ebab1cff1187116a55429081c73ac6c95172eb4b59a809c4829&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyammin%2Fact_so101_handson%2Fe2e114238674640157a8e2608422f60788829e98%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d86cd49ef050d73e478a1ad36035cac821b7c0dc&xt=urn:btmh:122010bbdb33a2ad0ebab1cff1187116a55429081c73ac6c95172eb4b59a809c4829&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyammin%2Fact_so101_handson%2Fe2e114238674640157a8e2608422f60788829e98%2F"
+  ],
+  "torrents": []
+}

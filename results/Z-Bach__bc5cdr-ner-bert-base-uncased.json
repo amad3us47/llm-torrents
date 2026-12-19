@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Z-Bach/bc5cdr-ner-bert-base-uncased",
+  "fetched_at": "2026-12-19T09:00:56.922824+00:00",
+  "owner": "Z-Bach",
+  "model": "bc5cdr-ner-bert-base-uncased",
+  "swarms": [
+    {
+      "id": "066d3e80-246d-4111-b117-32c4fdb21ab9",
+      "revision": "522de775748947927840183da47ad89ebbad731b",
+      "magnet": "magnet:?xt=urn:btih:07833d8323c143842f60d26056f29db6fc8c5c7d&xt=urn:btmh:12204a90a025179808e24b578f6f55403aeff92fd6288d2a80e47d4f63741627b98f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ-Bach%2Fbc5cdr-ner-bert-base-uncased%2F522de775748947927840183da47ad89ebbad731b%2F",
+      "infohash": "07833d8323c143842f60d26056f29db6fc8c5c7d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T08:04:28.065Z",
+      "infohashV2": "4a90a025179808e24b578f6f55403aeff92fd6288d2a80e47d4f63741627b98f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "522de775748947927840183da47ad89ebbad731b",
+      "infohash": "07833d8323c143842f60d26056f29db6fc8c5c7d",
+      "infohash_v2": "4a90a025179808e24b578f6f55403aeff92fd6288d2a80e47d4f63741627b98f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T08:04:28.065Z",
+      "magnet": "magnet:?xt=urn:btih:07833d8323c143842f60d26056f29db6fc8c5c7d&xt=urn:btmh:12204a90a025179808e24b578f6f55403aeff92fd6288d2a80e47d4f63741627b98f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ-Bach%2Fbc5cdr-ner-bert-base-uncased%2F522de775748947927840183da47ad89ebbad731b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:07833d8323c143842f60d26056f29db6fc8c5c7d&xt=urn:btmh:12204a90a025179808e24b578f6f55403aeff92fd6288d2a80e47d4f63741627b98f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ-Bach%2Fbc5cdr-ner-bert-base-uncased%2F522de775748947927840183da47ad89ebbad731b%2F"
+  ],
+  "torrents": []
+}

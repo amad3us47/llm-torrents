@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ynanxiu/olmo3-190M-zh-full",
+  "fetched_at": "2026-12-19T07:33:23.351044+00:00",
+  "owner": "ynanxiu",
+  "model": "olmo3-190M-zh-full",
+  "swarms": [
+    {
+      "id": "4a4da164-7a4c-42df-9e8b-349e559e90ab",
+      "revision": "004caaa11bcdc634a86a2eaa004c36b02b64a65c",
+      "magnet": "magnet:?xt=urn:btih:344539fc9a580aa17eebcb33a0f7564cc9b28e35&xt=urn:btmh:122084de5dc2c887075de16f6a13315408f3a661e86308d08ef4bb2023f4a6ddbf9b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynanxiu%2Folmo3-190M-zh-full%2F004caaa11bcdc634a86a2eaa004c36b02b64a65c%2F",
+      "infohash": "344539fc9a580aa17eebcb33a0f7564cc9b28e35",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T07:35:17.222Z",
+      "infohashV2": "84de5dc2c887075de16f6a13315408f3a661e86308d08ef4bb2023f4a6ddbf9b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "004caaa11bcdc634a86a2eaa004c36b02b64a65c",
+      "infohash": "344539fc9a580aa17eebcb33a0f7564cc9b28e35",
+      "infohash_v2": "84de5dc2c887075de16f6a13315408f3a661e86308d08ef4bb2023f4a6ddbf9b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T07:35:17.222Z",
+      "magnet": "magnet:?xt=urn:btih:344539fc9a580aa17eebcb33a0f7564cc9b28e35&xt=urn:btmh:122084de5dc2c887075de16f6a13315408f3a661e86308d08ef4bb2023f4a6ddbf9b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynanxiu%2Folmo3-190M-zh-full%2F004caaa11bcdc634a86a2eaa004c36b02b64a65c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:344539fc9a580aa17eebcb33a0f7564cc9b28e35&xt=urn:btmh:122084de5dc2c887075de16f6a13315408f3a661e86308d08ef4bb2023f4a6ddbf9b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynanxiu%2Folmo3-190M-zh-full%2F004caaa11bcdc634a86a2eaa004c36b02b64a65c%2F"
+  ],
+  "torrents": []
+}

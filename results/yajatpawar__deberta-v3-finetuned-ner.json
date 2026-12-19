@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yajatpawar/deberta-v3-finetuned-ner",
+  "fetched_at": "2026-12-19T06:25:43.356744+00:00",
+  "owner": "yajatpawar",
+  "model": "deberta-v3-finetuned-ner",
+  "swarms": [
+    {
+      "id": "22a1503a-3b59-42ad-901b-d3729333178e",
+      "revision": "5567e82c1c5778ec34b9b32999082bbe26ffcdcc",
+      "magnet": "magnet:?xt=urn:btih:ac3c98e4016f47dc63d35aa9dd64385ffdec1e8c&xt=urn:btmh:1220f46f2dadb62a8305a4ba786843981ec17886c0e87ff5d57fae368f025d26fa21&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fdeberta-v3-finetuned-ner%2F5567e82c1c5778ec34b9b32999082bbe26ffcdcc%2F",
+      "infohash": "ac3c98e4016f47dc63d35aa9dd64385ffdec1e8c",
+      "license": "mit",
+      "reviewedAt": "2026-11-16T05:33:51.286Z",
+      "infohashV2": "f46f2dadb62a8305a4ba786843981ec17886c0e87ff5d57fae368f025d26fa21",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5567e82c1c5778ec34b9b32999082bbe26ffcdcc",
+      "infohash": "ac3c98e4016f47dc63d35aa9dd64385ffdec1e8c",
+      "infohash_v2": "f46f2dadb62a8305a4ba786843981ec17886c0e87ff5d57fae368f025d26fa21",
+      "license": "mit",
+      "reviewed_at": "2026-11-16T05:33:51.286Z",
+      "magnet": "magnet:?xt=urn:btih:ac3c98e4016f47dc63d35aa9dd64385ffdec1e8c&xt=urn:btmh:1220f46f2dadb62a8305a4ba786843981ec17886c0e87ff5d57fae368f025d26fa21&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fdeberta-v3-finetuned-ner%2F5567e82c1c5778ec34b9b32999082bbe26ffcdcc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ac3c98e4016f47dc63d35aa9dd64385ffdec1e8c&xt=urn:btmh:1220f46f2dadb62a8305a4ba786843981ec17886c0e87ff5d57fae368f025d26fa21&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fdeberta-v3-finetuned-ner%2F5567e82c1c5778ec34b9b32999082bbe26ffcdcc%2F"
+  ],
+  "torrents": []
+}

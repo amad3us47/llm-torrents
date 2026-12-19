@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenteiq-ai/Dhir-2B-think",
+  "fetched_at": "2026-12-19T09:17:16.946195+00:00",
+  "owner": "zenteiq-ai",
+  "model": "Dhir-2B-think",
+  "swarms": [
+    {
+      "id": "4c94e110-d5c1-4a2f-84be-258bbccf8dfc",
+      "revision": "9186a0f382baf4c6d4e2466de71f3432e6be4e37",
+      "magnet": "magnet:?xt=urn:btih:a633ee0f6f5af7029e3db65a6f5044861d38eb48&xt=urn:btmh:1220804068502a268ede3c1de3ba24929a05cba0f871e1fc108aed71ccf225957f5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-2B-think%2F9186a0f382baf4c6d4e2466de71f3432e6be4e37%2F",
+      "infohash": "a633ee0f6f5af7029e3db65a6f5044861d38eb48",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T07:50:20.518Z",
+      "infohashV2": "804068502a268ede3c1de3ba24929a05cba0f871e1fc108aed71ccf225957f5a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9186a0f382baf4c6d4e2466de71f3432e6be4e37",
+      "infohash": "a633ee0f6f5af7029e3db65a6f5044861d38eb48",
+      "infohash_v2": "804068502a268ede3c1de3ba24929a05cba0f871e1fc108aed71ccf225957f5a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T07:50:20.518Z",
+      "magnet": "magnet:?xt=urn:btih:a633ee0f6f5af7029e3db65a6f5044861d38eb48&xt=urn:btmh:1220804068502a268ede3c1de3ba24929a05cba0f871e1fc108aed71ccf225957f5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-2B-think%2F9186a0f382baf4c6d4e2466de71f3432e6be4e37%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a633ee0f6f5af7029e3db65a6f5044861d38eb48&xt=urn:btmh:1220804068502a268ede3c1de3ba24929a05cba0f871e1fc108aed71ccf225957f5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-2B-think%2F9186a0f382baf4c6d4e2466de71f3432e6be4e37%2F"
+  ],
+  "torrents": []
+}

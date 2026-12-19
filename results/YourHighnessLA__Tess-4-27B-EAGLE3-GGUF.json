@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YourHighnessLA/Tess-4-27B-EAGLE3-GGUF",
+  "fetched_at": "2026-12-19T07:58:37.764761+00:00",
+  "owner": "YourHighnessLA",
+  "model": "Tess-4-27B-EAGLE3-GGUF",
+  "swarms": [
+    {
+      "id": "5b458978-d409-4db4-be81-e7780130402f",
+      "revision": "ba5cb15d3a6e92eba84ec2d198c0f5dbc3806539",
+      "magnet": "magnet:?xt=urn:btih:f659c0ddfa9399f23d031d192b44bacd40f79040&xt=urn:btmh:1220053cc6672f5c5fcf183495212ce1a5c5deb7ac2d30130812e913fcff277a6d61&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYourHighnessLA%2FTess-4-27B-EAGLE3-GGUF%2Fba5cb15d3a6e92eba84ec2d198c0f5dbc3806539%2F",
+      "infohash": "f659c0ddfa9399f23d031d192b44bacd40f79040",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T02:20:34.078Z",
+      "infohashV2": "053cc6672f5c5fcf183495212ce1a5c5deb7ac2d30130812e913fcff277a6d61",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ba5cb15d3a6e92eba84ec2d198c0f5dbc3806539",
+      "infohash": "f659c0ddfa9399f23d031d192b44bacd40f79040",
+      "infohash_v2": "053cc6672f5c5fcf183495212ce1a5c5deb7ac2d30130812e913fcff277a6d61",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T02:20:34.078Z",
+      "magnet": "magnet:?xt=urn:btih:f659c0ddfa9399f23d031d192b44bacd40f79040&xt=urn:btmh:1220053cc6672f5c5fcf183495212ce1a5c5deb7ac2d30130812e913fcff277a6d61&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYourHighnessLA%2FTess-4-27B-EAGLE3-GGUF%2Fba5cb15d3a6e92eba84ec2d198c0f5dbc3806539%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f659c0ddfa9399f23d031d192b44bacd40f79040&xt=urn:btmh:1220053cc6672f5c5fcf183495212ce1a5c5deb7ac2d30130812e913fcff277a6d61&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYourHighnessLA%2FTess-4-27B-EAGLE3-GGUF%2Fba5cb15d3a6e92eba84ec2d198c0f5dbc3806539%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-guard-stream-4b",
+  "fetched_at": "2026-12-19T09:15:41.093834+00:00",
+  "owner": "zenlm",
+  "model": "zen-guard-stream-4b",
+  "swarms": [
+    {
+      "id": "a1eaf94c-a665-4c9e-967c-43b97d548654",
+      "revision": "78044513914d205a179642fc818aea315cc8fcb4",
+      "magnet": "magnet:?xt=urn:btih:33dde5127ae98cd29180d1ad7a67695f8ce5311e&xt=urn:btmh:122021a512ab08cdd25e7d96211e39a1265192de585103f27afd777d8da82a586f9b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-guard-stream-4b%2F78044513914d205a179642fc818aea315cc8fcb4%2F",
+      "infohash": "33dde5127ae98cd29180d1ad7a67695f8ce5311e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:09:43.645Z",
+      "infohashV2": "21a512ab08cdd25e7d96211e39a1265192de585103f27afd777d8da82a586f9b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "78044513914d205a179642fc818aea315cc8fcb4",
+      "infohash": "33dde5127ae98cd29180d1ad7a67695f8ce5311e",
+      "infohash_v2": "21a512ab08cdd25e7d96211e39a1265192de585103f27afd777d8da82a586f9b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:09:43.645Z",
+      "magnet": "magnet:?xt=urn:btih:33dde5127ae98cd29180d1ad7a67695f8ce5311e&xt=urn:btmh:122021a512ab08cdd25e7d96211e39a1265192de585103f27afd777d8da82a586f9b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-guard-stream-4b%2F78044513914d205a179642fc818aea315cc8fcb4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:33dde5127ae98cd29180d1ad7a67695f8ce5311e&xt=urn:btmh:122021a512ab08cdd25e7d96211e39a1265192de585103f27afd777d8da82a586f9b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-guard-stream-4b%2F78044513914d205a179642fc818aea315cc8fcb4%2F"
+  ],
+  "torrents": []
+}

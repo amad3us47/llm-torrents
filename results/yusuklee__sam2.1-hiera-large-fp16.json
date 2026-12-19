@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yusuklee/sam2.1-hiera-large-fp16",
+  "fetched_at": "2026-12-19T08:39:54.068577+00:00",
+  "owner": "yusuklee",
+  "model": "sam2.1-hiera-large-fp16",
+  "swarms": [
+    {
+      "id": "fa7d8fc0-16f1-487d-aeee-f883c3daa72f",
+      "revision": "d3ac2c69e94d6bd0e3d47473d88d2a17544c9555",
+      "magnet": "magnet:?xt=urn:btih:9ddd00d5cf952adc8fbd5319998b0a8c131642c8&xt=urn:btmh:1220b1958ea386f5ebf9d755b690829d37abf7f9a285dbcda0d2b83f35dc45050891&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusuklee%2Fsam2.1-hiera-large-fp16%2Fd3ac2c69e94d6bd0e3d47473d88d2a17544c9555%2F",
+      "infohash": "9ddd00d5cf952adc8fbd5319998b0a8c131642c8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:29:07.552Z",
+      "infohashV2": "b1958ea386f5ebf9d755b690829d37abf7f9a285dbcda0d2b83f35dc45050891",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d3ac2c69e94d6bd0e3d47473d88d2a17544c9555",
+      "infohash": "9ddd00d5cf952adc8fbd5319998b0a8c131642c8",
+      "infohash_v2": "b1958ea386f5ebf9d755b690829d37abf7f9a285dbcda0d2b83f35dc45050891",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:29:07.552Z",
+      "magnet": "magnet:?xt=urn:btih:9ddd00d5cf952adc8fbd5319998b0a8c131642c8&xt=urn:btmh:1220b1958ea386f5ebf9d755b690829d37abf7f9a285dbcda0d2b83f35dc45050891&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusuklee%2Fsam2.1-hiera-large-fp16%2Fd3ac2c69e94d6bd0e3d47473d88d2a17544c9555%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9ddd00d5cf952adc8fbd5319998b0a8c131642c8&xt=urn:btmh:1220b1958ea386f5ebf9d755b690829d37abf7f9a285dbcda0d2b83f35dc45050891&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusuklee%2Fsam2.1-hiera-large-fp16%2Fd3ac2c69e94d6bd0e3d47473d88d2a17544c9555%2F"
+  ],
+  "torrents": []
+}

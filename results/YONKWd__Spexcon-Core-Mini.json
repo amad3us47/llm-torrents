@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YONKWd/Spexcon-Core-Mini",
+  "fetched_at": "2026-12-19T07:41:12.685869+00:00",
+  "owner": "YONKWd",
+  "model": "Spexcon-Core-Mini",
+  "swarms": [
+    {
+      "id": "deb9cb68-514f-4720-92dd-a0f989e3991d",
+      "revision": "0f8a96dd82e3cdf368ecf089500a9d4b0603d43f",
+      "magnet": "magnet:?xt=urn:btih:3e2e8c3efdf61a3107058b1359f7063290729440&xt=urn:btmh:1220ba33d5ed68ebaf61dff0ea8ec945acf08dd3f0dc40800f344ad268843d2c59f2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYONKWd%2FSpexcon-Core-Mini%2F0f8a96dd82e3cdf368ecf089500a9d4b0603d43f%2F",
+      "infohash": "3e2e8c3efdf61a3107058b1359f7063290729440",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T04:10:01.117Z",
+      "infohashV2": "ba33d5ed68ebaf61dff0ea8ec945acf08dd3f0dc40800f344ad268843d2c59f2",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0f8a96dd82e3cdf368ecf089500a9d4b0603d43f",
+      "infohash": "3e2e8c3efdf61a3107058b1359f7063290729440",
+      "infohash_v2": "ba33d5ed68ebaf61dff0ea8ec945acf08dd3f0dc40800f344ad268843d2c59f2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T04:10:01.117Z",
+      "magnet": "magnet:?xt=urn:btih:3e2e8c3efdf61a3107058b1359f7063290729440&xt=urn:btmh:1220ba33d5ed68ebaf61dff0ea8ec945acf08dd3f0dc40800f344ad268843d2c59f2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYONKWd%2FSpexcon-Core-Mini%2F0f8a96dd82e3cdf368ecf089500a9d4b0603d43f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3e2e8c3efdf61a3107058b1359f7063290729440&xt=urn:btmh:1220ba33d5ed68ebaf61dff0ea8ec945acf08dd3f0dc40800f344ad268843d2c59f2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYONKWd%2FSpexcon-Core-Mini%2F0f8a96dd82e3cdf368ecf089500a9d4b0603d43f%2F"
+  ],
+  "torrents": []
+}

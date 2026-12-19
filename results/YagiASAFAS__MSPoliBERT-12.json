@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YagiASAFAS/MSPoliBERT-12",
+  "fetched_at": "2026-12-19T06:23:44.886979+00:00",
+  "owner": "YagiASAFAS",
+  "model": "MSPoliBERT-12",
+  "swarms": [
+    {
+      "id": "ec5a1571-cb1a-4ff5-a012-456c70609c6d",
+      "revision": "5ed0cda3795eaa044fcc530f79c354e91f742fe3",
+      "magnet": "magnet:?xt=urn:btih:239b581da491424af084bb2a77448e7368260f44&xt=urn:btmh:1220257b56867792b899d5347e2222a5ff6bb6bcb066d22f8ad24c2b86d689047520&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYagiASAFAS%2FMSPoliBERT-12%2F5ed0cda3795eaa044fcc530f79c354e91f742fe3%2F",
+      "infohash": "239b581da491424af084bb2a77448e7368260f44",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T03:17:01.080Z",
+      "infohashV2": "257b56867792b899d5347e2222a5ff6bb6bcb066d22f8ad24c2b86d689047520",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5ed0cda3795eaa044fcc530f79c354e91f742fe3",
+      "infohash": "239b581da491424af084bb2a77448e7368260f44",
+      "infohash_v2": "257b56867792b899d5347e2222a5ff6bb6bcb066d22f8ad24c2b86d689047520",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T03:17:01.080Z",
+      "magnet": "magnet:?xt=urn:btih:239b581da491424af084bb2a77448e7368260f44&xt=urn:btmh:1220257b56867792b899d5347e2222a5ff6bb6bcb066d22f8ad24c2b86d689047520&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYagiASAFAS%2FMSPoliBERT-12%2F5ed0cda3795eaa044fcc530f79c354e91f742fe3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:239b581da491424af084bb2a77448e7368260f44&xt=urn:btmh:1220257b56867792b899d5347e2222a5ff6bb6bcb066d22f8ad24c2b86d689047520&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYagiASAFAS%2FMSPoliBERT-12%2F5ed0cda3795eaa044fcc530f79c354e91f742fe3%2F"
+  ],
+  "torrents": []
+}

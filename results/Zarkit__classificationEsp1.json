@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zarkit/classificationEsp1",
+  "fetched_at": "2026-12-19T08:59:32.683915+00:00",
+  "owner": "Zarkit",
+  "model": "classificationEsp1",
+  "swarms": [
+    {
+      "id": "3fa92ca6-bb55-4e6e-9097-ab0ba8711636",
+      "revision": "ac2719fa062f07bfa640db47e059c3b1ca6a03b2",
+      "magnet": "magnet:?xt=urn:btih:d50a81f1a6ade11d6ba5ada7fc230636c6d98b0e&xt=urn:btmh:12208c0e0002c261144784de7945c239b1df30b9704d919aacd2553868ee6057745f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZarkit%2FclassificationEsp1%2Fac2719fa062f07bfa640db47e059c3b1ca6a03b2%2F",
+      "infohash": "d50a81f1a6ade11d6ba5ada7fc230636c6d98b0e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T09:53:40.691Z",
+      "infohashV2": "8c0e0002c261144784de7945c239b1df30b9704d919aacd2553868ee6057745f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ac2719fa062f07bfa640db47e059c3b1ca6a03b2",
+      "infohash": "d50a81f1a6ade11d6ba5ada7fc230636c6d98b0e",
+      "infohash_v2": "8c0e0002c261144784de7945c239b1df30b9704d919aacd2553868ee6057745f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T09:53:40.691Z",
+      "magnet": "magnet:?xt=urn:btih:d50a81f1a6ade11d6ba5ada7fc230636c6d98b0e&xt=urn:btmh:12208c0e0002c261144784de7945c239b1df30b9704d919aacd2553868ee6057745f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZarkit%2FclassificationEsp1%2Fac2719fa062f07bfa640db47e059c3b1ca6a03b2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d50a81f1a6ade11d6ba5ada7fc230636c6d98b0e&xt=urn:btmh:12208c0e0002c261144784de7945c239b1df30b9704d919aacd2553868ee6057745f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZarkit%2FclassificationEsp1%2Fac2719fa062f07bfa640db47e059c3b1ca6a03b2%2F"
+  ],
+  "torrents": []
+}

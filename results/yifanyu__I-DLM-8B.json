@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yifanyu/I-DLM-8B",
+  "fetched_at": "2026-12-19T07:15:39.134416+00:00",
+  "owner": "yifanyu",
+  "model": "I-DLM-8B",
+  "swarms": [
+    {
+      "id": "ec23acf6-8740-4561-8f24-18e53c4638a6",
+      "revision": "3cecd8cd39b9b32486b20aa80f28e81206387720",
+      "magnet": "magnet:?xt=urn:btih:0f5becb5cc1a59ca6768c884162b3dfd83571d93&xt=urn:btmh:1220997caee99244f9bb5aaead69e2e94adf9440278a403c01d5b67c566f5ff201b7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FI-DLM-8B%2F3cecd8cd39b9b32486b20aa80f28e81206387720%2F",
+      "infohash": "0f5becb5cc1a59ca6768c884162b3dfd83571d93",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T03:11:11.448Z",
+      "infohashV2": "997caee99244f9bb5aaead69e2e94adf9440278a403c01d5b67c566f5ff201b7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3cecd8cd39b9b32486b20aa80f28e81206387720",
+      "infohash": "0f5becb5cc1a59ca6768c884162b3dfd83571d93",
+      "infohash_v2": "997caee99244f9bb5aaead69e2e94adf9440278a403c01d5b67c566f5ff201b7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T03:11:11.448Z",
+      "magnet": "magnet:?xt=urn:btih:0f5becb5cc1a59ca6768c884162b3dfd83571d93&xt=urn:btmh:1220997caee99244f9bb5aaead69e2e94adf9440278a403c01d5b67c566f5ff201b7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FI-DLM-8B%2F3cecd8cd39b9b32486b20aa80f28e81206387720%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0f5becb5cc1a59ca6768c884162b3dfd83571d93&xt=urn:btmh:1220997caee99244f9bb5aaead69e2e94adf9440278a403c01d5b67c566f5ff201b7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FI-DLM-8B%2F3cecd8cd39b9b32486b20aa80f28e81206387720%2F"
+  ],
+  "torrents": []
+}

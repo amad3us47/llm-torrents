@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yanishdd/sentiment-versioning-demo",
+  "fetched_at": "2026-12-19T06:45:04.456581+00:00",
+  "owner": "Yanishdd",
+  "model": "sentiment-versioning-demo",
+  "swarms": [
+    {
+      "id": "b71dc81a-f02e-4bf2-bdc0-b7dd43db14ec",
+      "revision": "10cae4bf39dc264dfa5903e15eaff653b9ceff06",
+      "magnet": "magnet:?xt=urn:btih:595de033197325a41a9f71fc3dc2ef78b15a0467&xt=urn:btmh:1220bbe92aeedc7f83038d0134abc06824880e0ba63ef815164dc8df7aa7bdd197ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanishdd%2Fsentiment-versioning-demo%2F10cae4bf39dc264dfa5903e15eaff653b9ceff06%2F",
+      "infohash": "595de033197325a41a9f71fc3dc2ef78b15a0467",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T08:01:52.364Z",
+      "infohashV2": "bbe92aeedc7f83038d0134abc06824880e0ba63ef815164dc8df7aa7bdd197ed",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "10cae4bf39dc264dfa5903e15eaff653b9ceff06",
+      "infohash": "595de033197325a41a9f71fc3dc2ef78b15a0467",
+      "infohash_v2": "bbe92aeedc7f83038d0134abc06824880e0ba63ef815164dc8df7aa7bdd197ed",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T08:01:52.364Z",
+      "magnet": "magnet:?xt=urn:btih:595de033197325a41a9f71fc3dc2ef78b15a0467&xt=urn:btmh:1220bbe92aeedc7f83038d0134abc06824880e0ba63ef815164dc8df7aa7bdd197ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanishdd%2Fsentiment-versioning-demo%2F10cae4bf39dc264dfa5903e15eaff653b9ceff06%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:595de033197325a41a9f71fc3dc2ef78b15a0467&xt=urn:btmh:1220bbe92aeedc7f83038d0134abc06824880e0ba63ef815164dc8df7aa7bdd197ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanishdd%2Fsentiment-versioning-demo%2F10cae4bf39dc264dfa5903e15eaff653b9ceff06%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoAbriel/KodaLite-1.3B",
+  "fetched_at": "2026-12-19T07:34:17.380218+00:00",
+  "owner": "YoAbriel",
+  "model": "KodaLite-1.3B",
+  "swarms": [
+    {
+      "id": "dcfcb150-c41f-4841-b624-59e47130b22f",
+      "revision": "e58e22ad91d3b44b18e5255e2b0c649fa8815da9",
+      "magnet": "magnet:?xt=urn:btih:aee081ad5104587818a1b922bc9e9632044b5654&xt=urn:btmh:12201b262949ac630f3362ceab00fa537a68217e2c0be16d7e7111d9f4c289d248d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoAbriel%2FKodaLite-1.3B%2Fe58e22ad91d3b44b18e5255e2b0c649fa8815da9%2F",
+      "infohash": "aee081ad5104587818a1b922bc9e9632044b5654",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T10:18:53.333Z",
+      "infohashV2": "1b262949ac630f3362ceab00fa537a68217e2c0be16d7e7111d9f4c289d248d3",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e58e22ad91d3b44b18e5255e2b0c649fa8815da9",
+      "infohash": "aee081ad5104587818a1b922bc9e9632044b5654",
+      "infohash_v2": "1b262949ac630f3362ceab00fa537a68217e2c0be16d7e7111d9f4c289d248d3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T10:18:53.333Z",
+      "magnet": "magnet:?xt=urn:btih:aee081ad5104587818a1b922bc9e9632044b5654&xt=urn:btmh:12201b262949ac630f3362ceab00fa537a68217e2c0be16d7e7111d9f4c289d248d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoAbriel%2FKodaLite-1.3B%2Fe58e22ad91d3b44b18e5255e2b0c649fa8815da9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aee081ad5104587818a1b922bc9e9632044b5654&xt=urn:btmh:12201b262949ac630f3362ceab00fa537a68217e2c0be16d7e7111d9f4c289d248d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoAbriel%2FKodaLite-1.3B%2Fe58e22ad91d3b44b18e5255e2b0c649fa8815da9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zed122/custom-mixed-gguf",
+  "fetched_at": "2026-12-19T09:06:55.342667+00:00",
+  "owner": "zed122",
+  "model": "custom-mixed-gguf",
+  "swarms": [
+    {
+      "id": "c8b0bf67-4291-42c6-a578-67d5caf31a75",
+      "revision": "1843dc2fa89673609cad27e1c5b4639fa308834d",
+      "magnet": "magnet:?xt=urn:btih:424613349c6e232eb4cae7677f83d5bc82a9ba73&xt=urn:btmh:1220849a34c8e3f9fda1f2f9d593fa0f29c9819e05ef7e780969ba80cac79b8e4f57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2Fcustom-mixed-gguf%2F1843dc2fa89673609cad27e1c5b4639fa308834d%2F",
+      "infohash": "424613349c6e232eb4cae7677f83d5bc82a9ba73",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T22:16:54.305Z",
+      "infohashV2": "849a34c8e3f9fda1f2f9d593fa0f29c9819e05ef7e780969ba80cac79b8e4f57",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1843dc2fa89673609cad27e1c5b4639fa308834d",
+      "infohash": "424613349c6e232eb4cae7677f83d5bc82a9ba73",
+      "infohash_v2": "849a34c8e3f9fda1f2f9d593fa0f29c9819e05ef7e780969ba80cac79b8e4f57",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T22:16:54.305Z",
+      "magnet": "magnet:?xt=urn:btih:424613349c6e232eb4cae7677f83d5bc82a9ba73&xt=urn:btmh:1220849a34c8e3f9fda1f2f9d593fa0f29c9819e05ef7e780969ba80cac79b8e4f57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2Fcustom-mixed-gguf%2F1843dc2fa89673609cad27e1c5b4639fa308834d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:424613349c6e232eb4cae7677f83d5bc82a9ba73&xt=urn:btmh:1220849a34c8e3f9fda1f2f9d593fa0f29c9819e05ef7e780969ba80cac79b8e4f57&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2Fcustom-mixed-gguf%2F1843dc2fa89673609cad27e1c5b4639fa308834d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuRiVeRTi/Tensora-Curious-135M",
+  "fetched_at": "2026-12-19T08:36:59.261793+00:00",
+  "owner": "YuRiVeRTi",
+  "model": "Tensora-Curious-135M",
+  "swarms": [
+    {
+      "id": "c7d9e41d-cd7d-481f-b54c-fcafe85802c2",
+      "revision": "e64c038f9bd22eb58fb51d5c342e378fac671ae0",
+      "magnet": "magnet:?xt=urn:btih:a00e7c743ce3f1e5bf95127ae5f262f695b75746&xt=urn:btmh:1220684036c5f88b2be5b0d2853723418b1beda6777898146ae52ffdc8e20e31b0ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuRiVeRTi%2FTensora-Curious-135M%2Fe64c038f9bd22eb58fb51d5c342e378fac671ae0%2F",
+      "infohash": "a00e7c743ce3f1e5bf95127ae5f262f695b75746",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T08:41:49.052Z",
+      "infohashV2": "684036c5f88b2be5b0d2853723418b1beda6777898146ae52ffdc8e20e31b0ca",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e64c038f9bd22eb58fb51d5c342e378fac671ae0",
+      "infohash": "a00e7c743ce3f1e5bf95127ae5f262f695b75746",
+      "infohash_v2": "684036c5f88b2be5b0d2853723418b1beda6777898146ae52ffdc8e20e31b0ca",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T08:41:49.052Z",
+      "magnet": "magnet:?xt=urn:btih:a00e7c743ce3f1e5bf95127ae5f262f695b75746&xt=urn:btmh:1220684036c5f88b2be5b0d2853723418b1beda6777898146ae52ffdc8e20e31b0ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuRiVeRTi%2FTensora-Curious-135M%2Fe64c038f9bd22eb58fb51d5c342e378fac671ae0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a00e7c743ce3f1e5bf95127ae5f262f695b75746&xt=urn:btmh:1220684036c5f88b2be5b0d2853723418b1beda6777898146ae52ffdc8e20e31b0ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuRiVeRTi%2FTensora-Curious-135M%2Fe64c038f9bd22eb58fb51d5c342e378fac671ae0%2F"
+  ],
+  "torrents": []
+}

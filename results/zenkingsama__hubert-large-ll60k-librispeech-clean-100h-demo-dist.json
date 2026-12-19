@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenkingsama/hubert-large-ll60k-librispeech-clean-100h-demo-dist",
+  "fetched_at": "2026-12-19T09:14:22.037730+00:00",
+  "owner": "zenkingsama",
+  "model": "hubert-large-ll60k-librispeech-clean-100h-demo-dist",
+  "swarms": [
+    {
+      "id": "725c39d8-690a-4963-bf7b-2cc1390627b2",
+      "revision": "b310220bccdb85d783fd85caf4cb5d4d5da2e00e",
+      "magnet": "magnet:?xt=urn:btih:b973a944128bc3bb816337e3751d76ddb0c9d6ee&xt=urn:btmh:12208db7833da6b2aee34c4b0b0ebc0e2670d5629c62bc0705b8578e65052ccadc72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenkingsama%2Fhubert-large-ll60k-librispeech-clean-100h-demo-dist%2Fb310220bccdb85d783fd85caf4cb5d4d5da2e00e%2F",
+      "infohash": "b973a944128bc3bb816337e3751d76ddb0c9d6ee",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T22:40:46.514Z",
+      "infohashV2": "8db7833da6b2aee34c4b0b0ebc0e2670d5629c62bc0705b8578e65052ccadc72",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b310220bccdb85d783fd85caf4cb5d4d5da2e00e",
+      "infohash": "b973a944128bc3bb816337e3751d76ddb0c9d6ee",
+      "infohash_v2": "8db7833da6b2aee34c4b0b0ebc0e2670d5629c62bc0705b8578e65052ccadc72",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T22:40:46.514Z",
+      "magnet": "magnet:?xt=urn:btih:b973a944128bc3bb816337e3751d76ddb0c9d6ee&xt=urn:btmh:12208db7833da6b2aee34c4b0b0ebc0e2670d5629c62bc0705b8578e65052ccadc72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenkingsama%2Fhubert-large-ll60k-librispeech-clean-100h-demo-dist%2Fb310220bccdb85d783fd85caf4cb5d4d5da2e00e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b973a944128bc3bb816337e3751d76ddb0c9d6ee&xt=urn:btmh:12208db7833da6b2aee34c4b0b0ebc0e2670d5629c62bc0705b8578e65052ccadc72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenkingsama%2Fhubert-large-ll60k-librispeech-clean-100h-demo-dist%2Fb310220bccdb85d783fd85caf4cb5d4d5da2e00e%2F"
+  ],
+  "torrents": []
+}

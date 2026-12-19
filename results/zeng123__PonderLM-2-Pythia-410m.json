@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeng123/PonderLM-2-Pythia-410m",
+  "fetched_at": "2026-12-19T09:13:52.259543+00:00",
+  "owner": "zeng123",
+  "model": "PonderLM-2-Pythia-410m",
+  "swarms": [
+    {
+      "id": "4825f054-ca9e-4771-83bc-018560efb5e1",
+      "revision": "12178f4463ada2b3327c7e44aa94f4c8e34ef648",
+      "magnet": "magnet:?xt=urn:btih:1ccfdeed1488a7133dd75d6d0c841490c8eb9d9b&xt=urn:btmh:12205fedac45586c5cc522eb368ef133758df8059e29e8434caaaf4eb6d123c2068b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeng123%2FPonderLM-2-Pythia-410m%2F12178f4463ada2b3327c7e44aa94f4c8e34ef648%2F",
+      "infohash": "1ccfdeed1488a7133dd75d6d0c841490c8eb9d9b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T07:32:04.005Z",
+      "infohashV2": "5fedac45586c5cc522eb368ef133758df8059e29e8434caaaf4eb6d123c2068b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "12178f4463ada2b3327c7e44aa94f4c8e34ef648",
+      "infohash": "1ccfdeed1488a7133dd75d6d0c841490c8eb9d9b",
+      "infohash_v2": "5fedac45586c5cc522eb368ef133758df8059e29e8434caaaf4eb6d123c2068b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T07:32:04.005Z",
+      "magnet": "magnet:?xt=urn:btih:1ccfdeed1488a7133dd75d6d0c841490c8eb9d9b&xt=urn:btmh:12205fedac45586c5cc522eb368ef133758df8059e29e8434caaaf4eb6d123c2068b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeng123%2FPonderLM-2-Pythia-410m%2F12178f4463ada2b3327c7e44aa94f4c8e34ef648%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1ccfdeed1488a7133dd75d6d0c841490c8eb9d9b&xt=urn:btmh:12205fedac45586c5cc522eb368ef133758df8059e29e8434caaaf4eb6d123c2068b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeng123%2FPonderLM-2-Pythia-410m%2F12178f4463ada2b3327c7e44aa94f4c8e34ef648%2F"
+  ],
+  "torrents": []
+}

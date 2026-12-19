@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zagarsuren/swin-tiny-patch4-window7-224-finetuned-eurosat",
+  "fetched_at": "2026-12-19T08:51:33.297344+00:00",
+  "owner": "Zagarsuren",
+  "model": "swin-tiny-patch4-window7-224-finetuned-eurosat",
+  "swarms": [
+    {
+      "id": "f75e6cc6-6460-4db8-8c91-114f14e631e6",
+      "revision": "8b6d7572b95331d7e9efc78837dda4f2b7ca7cf4",
+      "magnet": "magnet:?xt=urn:btih:0b4e3a90cc3a5be82138b5de4f5de4ba0e25cc3f&xt=urn:btmh:1220608d58c4878cf5a6fee2fce11dc96b5f89792868f824a4a52d74539c6bb40225&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZagarsuren%2Fswin-tiny-patch4-window7-224-finetuned-eurosat%2F8b6d7572b95331d7e9efc78837dda4f2b7ca7cf4%2F",
+      "infohash": "0b4e3a90cc3a5be82138b5de4f5de4ba0e25cc3f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-03T01:21:15.539Z",
+      "infohashV2": "608d58c4878cf5a6fee2fce11dc96b5f89792868f824a4a52d74539c6bb40225",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8b6d7572b95331d7e9efc78837dda4f2b7ca7cf4",
+      "infohash": "0b4e3a90cc3a5be82138b5de4f5de4ba0e25cc3f",
+      "infohash_v2": "608d58c4878cf5a6fee2fce11dc96b5f89792868f824a4a52d74539c6bb40225",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-03T01:21:15.539Z",
+      "magnet": "magnet:?xt=urn:btih:0b4e3a90cc3a5be82138b5de4f5de4ba0e25cc3f&xt=urn:btmh:1220608d58c4878cf5a6fee2fce11dc96b5f89792868f824a4a52d74539c6bb40225&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZagarsuren%2Fswin-tiny-patch4-window7-224-finetuned-eurosat%2F8b6d7572b95331d7e9efc78837dda4f2b7ca7cf4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0b4e3a90cc3a5be82138b5de4f5de4ba0e25cc3f&xt=urn:btmh:1220608d58c4878cf5a6fee2fce11dc96b5f89792868f824a4a52d74539c6bb40225&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZagarsuren%2Fswin-tiny-patch4-window7-224-finetuned-eurosat%2F8b6d7572b95331d7e9efc78837dda4f2b7ca7cf4%2F"
+  ],
+  "torrents": []
+}

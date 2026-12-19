@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Nanbeige4.3-33B-MLX-4bit",
+  "fetched_at": "2026-12-19T06:03:39.239670+00:00",
+  "owner": "Xylolabs",
+  "model": "Nanbeige4.3-33B-MLX-4bit",
+  "swarms": [
+    {
+      "id": "857220a1-7cfb-46b0-a2d7-868f95311a2c",
+      "revision": "e97e236ab0350b205c3d7a88e04ad6ee00974e1f",
+      "magnet": "magnet:?xt=urn:btih:4af7261cf9824677ff7b5b33bbef5666cf4d62c7&xt=urn:btmh:1220712fd4e15da1f39cda46152c54349cedc9babaf2dff247bef8f2c856ad9ca154&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-33B-MLX-4bit%2Fe97e236ab0350b205c3d7a88e04ad6ee00974e1f%2F",
+      "infohash": "4af7261cf9824677ff7b5b33bbef5666cf4d62c7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T09:58:01.592Z",
+      "infohashV2": "712fd4e15da1f39cda46152c54349cedc9babaf2dff247bef8f2c856ad9ca154",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e97e236ab0350b205c3d7a88e04ad6ee00974e1f",
+      "infohash": "4af7261cf9824677ff7b5b33bbef5666cf4d62c7",
+      "infohash_v2": "712fd4e15da1f39cda46152c54349cedc9babaf2dff247bef8f2c856ad9ca154",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T09:58:01.592Z",
+      "magnet": "magnet:?xt=urn:btih:4af7261cf9824677ff7b5b33bbef5666cf4d62c7&xt=urn:btmh:1220712fd4e15da1f39cda46152c54349cedc9babaf2dff247bef8f2c856ad9ca154&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-33B-MLX-4bit%2Fe97e236ab0350b205c3d7a88e04ad6ee00974e1f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4af7261cf9824677ff7b5b33bbef5666cf4d62c7&xt=urn:btmh:1220712fd4e15da1f39cda46152c54349cedc9babaf2dff247bef8f2c856ad9ca154&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-33B-MLX-4bit%2Fe97e236ab0350b205c3d7a88e04ad6ee00974e1f%2F"
+  ],
+  "torrents": []
+}

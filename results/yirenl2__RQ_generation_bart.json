@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yirenl2/RQ_generation_bart",
+  "fetched_at": "2026-12-19T07:21:39.554669+00:00",
+  "owner": "yirenl2",
+  "model": "RQ_generation_bart",
+  "swarms": [
+    {
+      "id": "0d816080-c4d1-4115-b3e7-ac1c182f33ac",
+      "revision": "ff93e169bc3cc10be683b430d06364d48cf50455",
+      "magnet": "magnet:?xt=urn:btih:29a7962eb150e6709276fd64417143347ca3f695&xt=urn:btmh:1220ac102646528555ffd6d55f6cdcc88eafcc76df1c762a572d16cb93fb06ad6c95&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyirenl2%2FRQ_generation_bart%2Fff93e169bc3cc10be683b430d06364d48cf50455%2F",
+      "infohash": "29a7962eb150e6709276fd64417143347ca3f695",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T23:27:35.445Z",
+      "infohashV2": "ac102646528555ffd6d55f6cdcc88eafcc76df1c762a572d16cb93fb06ad6c95",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ff93e169bc3cc10be683b430d06364d48cf50455",
+      "infohash": "29a7962eb150e6709276fd64417143347ca3f695",
+      "infohash_v2": "ac102646528555ffd6d55f6cdcc88eafcc76df1c762a572d16cb93fb06ad6c95",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T23:27:35.445Z",
+      "magnet": "magnet:?xt=urn:btih:29a7962eb150e6709276fd64417143347ca3f695&xt=urn:btmh:1220ac102646528555ffd6d55f6cdcc88eafcc76df1c762a572d16cb93fb06ad6c95&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyirenl2%2FRQ_generation_bart%2Fff93e169bc3cc10be683b430d06364d48cf50455%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:29a7962eb150e6709276fd64417143347ca3f695&xt=urn:btmh:1220ac102646528555ffd6d55f6cdcc88eafcc76df1c762a572d16cb93fb06ad6c95&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyirenl2%2FRQ_generation_bart%2Fff93e169bc3cc10be683b430d06364d48cf50455%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yvally/Qwen3-4B-Instruct-2507-heretic-trial100",
+  "fetched_at": "2026-12-19T08:45:44.340745+00:00",
+  "owner": "Yvally",
+  "model": "Qwen3-4B-Instruct-2507-heretic-trial100",
+  "swarms": [
+    {
+      "id": "fa79d3a7-b376-4370-8fe8-7cd60d870c27",
+      "revision": "89c65e7ff3cceb51cc96ecc6ee091d2dfd210ba8",
+      "magnet": "magnet:?xt=urn:btih:b8b9a198ef7611c1423bbb8e5e22450d56b06828&xt=urn:btmh:122072832a816362b12dbfe193b1e16887ff7151a33c4264acbdbd0d33a66495dd2a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYvally%2FQwen3-4B-Instruct-2507-heretic-trial100%2F89c65e7ff3cceb51cc96ecc6ee091d2dfd210ba8%2F",
+      "infohash": "b8b9a198ef7611c1423bbb8e5e22450d56b06828",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-04T00:58:49.497Z",
+      "infohashV2": "72832a816362b12dbfe193b1e16887ff7151a33c4264acbdbd0d33a66495dd2a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "89c65e7ff3cceb51cc96ecc6ee091d2dfd210ba8",
+      "infohash": "b8b9a198ef7611c1423bbb8e5e22450d56b06828",
+      "infohash_v2": "72832a816362b12dbfe193b1e16887ff7151a33c4264acbdbd0d33a66495dd2a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-04T00:58:49.497Z",
+      "magnet": "magnet:?xt=urn:btih:b8b9a198ef7611c1423bbb8e5e22450d56b06828&xt=urn:btmh:122072832a816362b12dbfe193b1e16887ff7151a33c4264acbdbd0d33a66495dd2a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYvally%2FQwen3-4B-Instruct-2507-heretic-trial100%2F89c65e7ff3cceb51cc96ecc6ee091d2dfd210ba8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b8b9a198ef7611c1423bbb8e5e22450d56b06828&xt=urn:btmh:122072832a816362b12dbfe193b1e16887ff7151a33c4264acbdbd0d33a66495dd2a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYvally%2FQwen3-4B-Instruct-2507-heretic-trial100%2F89c65e7ff3cceb51cc96ecc6ee091d2dfd210ba8%2F"
+  ],
+  "torrents": []
+}

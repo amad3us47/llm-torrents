@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YSKartal/distilbert-base-uncased-finetuned-svident",
+  "fetched_at": "2026-12-19T08:12:00.091790+00:00",
+  "owner": "YSKartal",
+  "model": "distilbert-base-uncased-finetuned-svident",
+  "swarms": [
+    {
+      "id": "bc441865-4bfd-42b5-a21d-6862ab9064c0",
+      "revision": "3eb15b74ba62b3aaca77630d9bd6e4729a80670d",
+      "magnet": "magnet:?xt=urn:btih:f2979a6d194b7de92ae87d16d9b5d3eaf2b1ef50&xt=urn:btmh:122052721e42c964c1b7ec800cca771360d3a81624faba9e4ea232440cf768b1639f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYSKartal%2Fdistilbert-base-uncased-finetuned-svident%2F3eb15b74ba62b3aaca77630d9bd6e4729a80670d%2F",
+      "infohash": "f2979a6d194b7de92ae87d16d9b5d3eaf2b1ef50",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T09:09:22.245Z",
+      "infohashV2": "52721e42c964c1b7ec800cca771360d3a81624faba9e4ea232440cf768b1639f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3eb15b74ba62b3aaca77630d9bd6e4729a80670d",
+      "infohash": "f2979a6d194b7de92ae87d16d9b5d3eaf2b1ef50",
+      "infohash_v2": "52721e42c964c1b7ec800cca771360d3a81624faba9e4ea232440cf768b1639f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T09:09:22.245Z",
+      "magnet": "magnet:?xt=urn:btih:f2979a6d194b7de92ae87d16d9b5d3eaf2b1ef50&xt=urn:btmh:122052721e42c964c1b7ec800cca771360d3a81624faba9e4ea232440cf768b1639f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYSKartal%2Fdistilbert-base-uncased-finetuned-svident%2F3eb15b74ba62b3aaca77630d9bd6e4729a80670d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f2979a6d194b7de92ae87d16d9b5d3eaf2b1ef50&xt=urn:btmh:122052721e42c964c1b7ec800cca771360d3a81624faba9e4ea232440cf768b1639f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYSKartal%2Fdistilbert-base-uncased-finetuned-svident%2F3eb15b74ba62b3aaca77630d9bd6e4729a80670d%2F"
+  ],
+  "torrents": []
+}

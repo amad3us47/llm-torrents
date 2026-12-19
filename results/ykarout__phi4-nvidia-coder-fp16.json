@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/phi4-nvidia-coder-fp16",
+  "fetched_at": "2026-12-19T07:27:25.719756+00:00",
+  "owner": "ykarout",
+  "model": "phi4-nvidia-coder-fp16",
+  "swarms": [
+    {
+      "id": "3a8c906e-7d50-479e-a438-4e69527b3b78",
+      "revision": "e0bb3573e95e0acc6027c9717ae3331aae3e355b",
+      "magnet": "magnet:?xt=urn:btih:794d5a173343e25e806497590cb2a76489bd27e9&xt=urn:btmh:12205247e58d92853e214950c30b641b1bcbe2729fd75aed2fca30b6de63e031904e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi4-nvidia-coder-fp16%2Fe0bb3573e95e0acc6027c9717ae3331aae3e355b%2F",
+      "infohash": "794d5a173343e25e806497590cb2a76489bd27e9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:28:28.574Z",
+      "infohashV2": "5247e58d92853e214950c30b641b1bcbe2729fd75aed2fca30b6de63e031904e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e0bb3573e95e0acc6027c9717ae3331aae3e355b",
+      "infohash": "794d5a173343e25e806497590cb2a76489bd27e9",
+      "infohash_v2": "5247e58d92853e214950c30b641b1bcbe2729fd75aed2fca30b6de63e031904e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:28:28.574Z",
+      "magnet": "magnet:?xt=urn:btih:794d5a173343e25e806497590cb2a76489bd27e9&xt=urn:btmh:12205247e58d92853e214950c30b641b1bcbe2729fd75aed2fca30b6de63e031904e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi4-nvidia-coder-fp16%2Fe0bb3573e95e0acc6027c9717ae3331aae3e355b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:794d5a173343e25e806497590cb2a76489bd27e9&xt=urn:btmh:12205247e58d92853e214950c30b641b1bcbe2729fd75aed2fca30b6de63e031904e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fphi4-nvidia-coder-fp16%2Fe0bb3573e95e0acc6027c9717ae3331aae3e355b%2F"
+  ],
+  "torrents": []
+}

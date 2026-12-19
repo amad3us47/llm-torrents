@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/cogvlm-chat-hf",
+  "fetched_at": "2026-12-19T08:53:46.749357+00:00",
+  "owner": "zai-org",
+  "model": "cogvlm-chat-hf",
+  "swarms": [
+    {
+      "id": "7c1026a7-30fa-4224-98ee-433f0ede97ae",
+      "revision": "e29dc3ba206d524bf8efbfc60d80fc4556ab0e3c",
+      "magnet": "magnet:?xt=urn:btih:ccb90e24a36d65b53748b9e0bdc8f9530c2449ff&xt=urn:btmh:12208818d34ba2baa785b33f352a30afebd3d83401ffac3fef171deb3c26010dda59&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2Fcogvlm-chat-hf%2Fe29dc3ba206d524bf8efbfc60d80fc4556ab0e3c%2F",
+      "infohash": "ccb90e24a36d65b53748b9e0bdc8f9530c2449ff",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T09:48:13.872Z",
+      "infohashV2": "8818d34ba2baa785b33f352a30afebd3d83401ffac3fef171deb3c26010dda59",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e29dc3ba206d524bf8efbfc60d80fc4556ab0e3c",
+      "infohash": "ccb90e24a36d65b53748b9e0bdc8f9530c2449ff",
+      "infohash_v2": "8818d34ba2baa785b33f352a30afebd3d83401ffac3fef171deb3c26010dda59",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T09:48:13.872Z",
+      "magnet": "magnet:?xt=urn:btih:ccb90e24a36d65b53748b9e0bdc8f9530c2449ff&xt=urn:btmh:12208818d34ba2baa785b33f352a30afebd3d83401ffac3fef171deb3c26010dda59&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2Fcogvlm-chat-hf%2Fe29dc3ba206d524bf8efbfc60d80fc4556ab0e3c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ccb90e24a36d65b53748b9e0bdc8f9530c2449ff&xt=urn:btmh:12208818d34ba2baa785b33f352a30afebd3d83401ffac3fef171deb3c26010dda59&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2Fcogvlm-chat-hf%2Fe29dc3ba206d524bf8efbfc60d80fc4556ab0e3c%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Sico-GUI-2B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:15:23.276820+00:00",
+  "owner": "Xylolabs",
+  "model": "Sico-GUI-2B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "5547b7ab-11b9-480a-9a8c-6a783df98e5a",
+      "revision": "378a012e1e9374c7845fedc2c355b22da5b95817",
+      "magnet": "magnet:?xt=urn:btih:ce06b4a6c7fac0a75728f4ccffd52edef0665fff&xt=urn:btmh:12206d1f6e49b30ba32a545d8ea88af64dad1c03872dd8dc3d1eab3ebcd1312e0b56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-2B-Tenstorrent-Tensix%2F378a012e1e9374c7845fedc2c355b22da5b95817%2F",
+      "infohash": "ce06b4a6c7fac0a75728f4ccffd52edef0665fff",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T04:19:57.172Z",
+      "infohashV2": "6d1f6e49b30ba32a545d8ea88af64dad1c03872dd8dc3d1eab3ebcd1312e0b56",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "378a012e1e9374c7845fedc2c355b22da5b95817",
+      "infohash": "ce06b4a6c7fac0a75728f4ccffd52edef0665fff",
+      "infohash_v2": "6d1f6e49b30ba32a545d8ea88af64dad1c03872dd8dc3d1eab3ebcd1312e0b56",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T04:19:57.172Z",
+      "magnet": "magnet:?xt=urn:btih:ce06b4a6c7fac0a75728f4ccffd52edef0665fff&xt=urn:btmh:12206d1f6e49b30ba32a545d8ea88af64dad1c03872dd8dc3d1eab3ebcd1312e0b56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-2B-Tenstorrent-Tensix%2F378a012e1e9374c7845fedc2c355b22da5b95817%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ce06b4a6c7fac0a75728f4ccffd52edef0665fff&xt=urn:btmh:12206d1f6e49b30ba32a545d8ea88af64dad1c03872dd8dc3d1eab3ebcd1312e0b56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-2B-Tenstorrent-Tensix%2F378a012e1e9374c7845fedc2c355b22da5b95817%2F"
+  ],
+  "torrents": []
+}

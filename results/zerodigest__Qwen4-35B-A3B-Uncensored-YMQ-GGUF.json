@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodigest/Qwen4-35B-A3B-Uncensored-YMQ-GGUF",
+  "fetched_at": "2026-12-19T09:22:00.624734+00:00",
+  "owner": "zerodigest",
+  "model": "Qwen4-35B-A3B-Uncensored-YMQ-GGUF",
+  "swarms": [
+    {
+      "id": "a1e202a3-3a8b-4aff-9180-c2aaf8fb18f9",
+      "revision": "fccf25221acd8090cb36d570a5bf7cf4ccb01e7c",
+      "magnet": "magnet:?xt=urn:btih:f54a76fdee468ee943fc218c58f2f0ab5b660df3&xt=urn:btmh:1220b9946852bcaf8325741656dd741b9df1bcc2197098df3cbaf91c209432da5afd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen4-35B-A3B-Uncensored-YMQ-GGUF%2Ffccf25221acd8090cb36d570a5bf7cf4ccb01e7c%2F",
+      "infohash": "f54a76fdee468ee943fc218c58f2f0ab5b660df3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T15:09:20.320Z",
+      "infohashV2": "b9946852bcaf8325741656dd741b9df1bcc2197098df3cbaf91c209432da5afd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fccf25221acd8090cb36d570a5bf7cf4ccb01e7c",
+      "infohash": "f54a76fdee468ee943fc218c58f2f0ab5b660df3",
+      "infohash_v2": "b9946852bcaf8325741656dd741b9df1bcc2197098df3cbaf91c209432da5afd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T15:09:20.320Z",
+      "magnet": "magnet:?xt=urn:btih:f54a76fdee468ee943fc218c58f2f0ab5b660df3&xt=urn:btmh:1220b9946852bcaf8325741656dd741b9df1bcc2197098df3cbaf91c209432da5afd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen4-35B-A3B-Uncensored-YMQ-GGUF%2Ffccf25221acd8090cb36d570a5bf7cf4ccb01e7c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f54a76fdee468ee943fc218c58f2f0ab5b660df3&xt=urn:btmh:1220b9946852bcaf8325741656dd741b9df1bcc2197098df3cbaf91c209432da5afd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen4-35B-A3B-Uncensored-YMQ-GGUF%2Ffccf25221acd8090cb36d570a5bf7cf4ccb01e7c%2F"
+  ],
+  "torrents": []
+}

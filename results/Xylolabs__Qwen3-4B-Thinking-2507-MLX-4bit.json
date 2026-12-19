@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-4B-Thinking-2507-MLX-4bit",
+  "fetched_at": "2026-12-19T06:08:58.212743+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-4B-Thinking-2507-MLX-4bit",
+  "swarms": [
+    {
+      "id": "21fa6e3f-eab7-4977-b645-eda0c438af33",
+      "revision": "76c5e0b02e77b5f0d34fe475441416544c69eb01",
+      "magnet": "magnet:?xt=urn:btih:9fddd4996cf7fb81cada71b425b2d20e618546d7&xt=urn:btmh:1220adb462d6f0a7905a35febd25d31ece2b7b88c1d7aecaf149e61fb34199fadf32&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Thinking-2507-MLX-4bit%2F76c5e0b02e77b5f0d34fe475441416544c69eb01%2F",
+      "infohash": "9fddd4996cf7fb81cada71b425b2d20e618546d7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T04:35:03.691Z",
+      "infohashV2": "adb462d6f0a7905a35febd25d31ece2b7b88c1d7aecaf149e61fb34199fadf32",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "76c5e0b02e77b5f0d34fe475441416544c69eb01",
+      "infohash": "9fddd4996cf7fb81cada71b425b2d20e618546d7",
+      "infohash_v2": "adb462d6f0a7905a35febd25d31ece2b7b88c1d7aecaf149e61fb34199fadf32",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T04:35:03.691Z",
+      "magnet": "magnet:?xt=urn:btih:9fddd4996cf7fb81cada71b425b2d20e618546d7&xt=urn:btmh:1220adb462d6f0a7905a35febd25d31ece2b7b88c1d7aecaf149e61fb34199fadf32&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Thinking-2507-MLX-4bit%2F76c5e0b02e77b5f0d34fe475441416544c69eb01%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9fddd4996cf7fb81cada71b425b2d20e618546d7&xt=urn:btmh:1220adb462d6f0a7905a35febd25d31ece2b7b88c1d7aecaf149e61fb34199fadf32&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Thinking-2507-MLX-4bit%2F76c5e0b02e77b5f0d34fe475441416544c69eb01%2F"
+  ],
+  "torrents": []
+}

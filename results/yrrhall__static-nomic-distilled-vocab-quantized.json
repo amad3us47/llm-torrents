@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrrhall/static-nomic-distilled-vocab-quantized",
+  "fetched_at": "2026-12-19T08:09:54.803075+00:00",
+  "owner": "yrrhall",
+  "model": "static-nomic-distilled-vocab-quantized",
+  "swarms": [
+    {
+      "id": "907183e4-f7d6-41b8-9903-e9dd6cce9126",
+      "revision": "9d30434107c40fb024ae1e1087d9d5c993b9ba38",
+      "magnet": "magnet:?xt=urn:btih:9bceb2e4d05077c20f6c3a803e0e8346ad62ef32&xt=urn:btmh:1220191a6b51e76fdbee4c045e1dd08762969f609b28a92f614348a6fccec3ff8292&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fstatic-nomic-distilled-vocab-quantized%2F9d30434107c40fb024ae1e1087d9d5c993b9ba38%2F",
+      "infohash": "9bceb2e4d05077c20f6c3a803e0e8346ad62ef32",
+      "license": "mit",
+      "reviewedAt": "2026-11-05T07:48:17.232Z",
+      "infohashV2": "191a6b51e76fdbee4c045e1dd08762969f609b28a92f614348a6fccec3ff8292",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9d30434107c40fb024ae1e1087d9d5c993b9ba38",
+      "infohash": "9bceb2e4d05077c20f6c3a803e0e8346ad62ef32",
+      "infohash_v2": "191a6b51e76fdbee4c045e1dd08762969f609b28a92f614348a6fccec3ff8292",
+      "license": "mit",
+      "reviewed_at": "2026-11-05T07:48:17.232Z",
+      "magnet": "magnet:?xt=urn:btih:9bceb2e4d05077c20f6c3a803e0e8346ad62ef32&xt=urn:btmh:1220191a6b51e76fdbee4c045e1dd08762969f609b28a92f614348a6fccec3ff8292&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fstatic-nomic-distilled-vocab-quantized%2F9d30434107c40fb024ae1e1087d9d5c993b9ba38%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9bceb2e4d05077c20f6c3a803e0e8346ad62ef32&xt=urn:btmh:1220191a6b51e76fdbee4c045e1dd08762969f609b28a92f614348a6fccec3ff8292&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fstatic-nomic-distilled-vocab-quantized%2F9d30434107c40fb024ae1e1087d9d5c993b9ba38%2F"
+  ],
+  "torrents": []
+}

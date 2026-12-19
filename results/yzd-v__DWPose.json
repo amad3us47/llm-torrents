@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yzd-v/DWPose",
+  "fetched_at": "2026-12-19T08:47:57.061067+00:00",
+  "owner": "yzd-v",
+  "model": "DWPose",
+  "swarms": [
+    {
+      "id": "91a19c09-56d7-4f94-b1b9-16096701f139",
+      "revision": "1a7144101628d69ee7a3768d1ee3a094070dc388",
+      "magnet": "magnet:?xt=urn:btih:14cb12eada01563bc90f67fa9354d257eee4917e&xt=urn:btmh:1220f7134491d62a952b5a600d74b3646606a788f482b846afd488c8addf81d0c3fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzd-v%2FDWPose%2F1a7144101628d69ee7a3768d1ee3a094070dc388%2F",
+      "infohash": "14cb12eada01563bc90f67fa9354d257eee4917e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T09:37:42.234Z",
+      "infohashV2": "f7134491d62a952b5a600d74b3646606a788f482b846afd488c8addf81d0c3fe",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1a7144101628d69ee7a3768d1ee3a094070dc388",
+      "infohash": "14cb12eada01563bc90f67fa9354d257eee4917e",
+      "infohash_v2": "f7134491d62a952b5a600d74b3646606a788f482b846afd488c8addf81d0c3fe",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T09:37:42.234Z",
+      "magnet": "magnet:?xt=urn:btih:14cb12eada01563bc90f67fa9354d257eee4917e&xt=urn:btmh:1220f7134491d62a952b5a600d74b3646606a788f482b846afd488c8addf81d0c3fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzd-v%2FDWPose%2F1a7144101628d69ee7a3768d1ee3a094070dc388%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:14cb12eada01563bc90f67fa9354d257eee4917e&xt=urn:btmh:1220f7134491d62a952b5a600d74b3646606a788f482b846afd488c8addf81d0c3fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzd-v%2FDWPose%2F1a7144101628d69ee7a3768d1ee3a094070dc388%2F"
+  ],
+  "torrents": []
+}

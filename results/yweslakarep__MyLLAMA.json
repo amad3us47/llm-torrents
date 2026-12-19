@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yweslakarep/MyLLAMA",
+  "fetched_at": "2026-12-19T08:46:26.774754+00:00",
+  "owner": "yweslakarep",
+  "model": "MyLLAMA",
+  "swarms": [
+    {
+      "id": "cdf71a27-6eba-47bf-85ee-43b048adbce1",
+      "revision": "060b4331439d229caffc815a393d8e19d456c394",
+      "magnet": "magnet:?xt=urn:btih:1b8d5952fbb645738b9c95e3e1e32f4e4b84d561&xt=urn:btmh:122028f9d24ef854117e1996f9208862e779b5031d86cbf5919e9a46bc72b12c4eca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyweslakarep%2FMyLLAMA%2F060b4331439d229caffc815a393d8e19d456c394%2F",
+      "infohash": "1b8d5952fbb645738b9c95e3e1e32f4e4b84d561",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T12:49:43.472Z",
+      "infohashV2": "28f9d24ef854117e1996f9208862e779b5031d86cbf5919e9a46bc72b12c4eca",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "060b4331439d229caffc815a393d8e19d456c394",
+      "infohash": "1b8d5952fbb645738b9c95e3e1e32f4e4b84d561",
+      "infohash_v2": "28f9d24ef854117e1996f9208862e779b5031d86cbf5919e9a46bc72b12c4eca",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T12:49:43.472Z",
+      "magnet": "magnet:?xt=urn:btih:1b8d5952fbb645738b9c95e3e1e32f4e4b84d561&xt=urn:btmh:122028f9d24ef854117e1996f9208862e779b5031d86cbf5919e9a46bc72b12c4eca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyweslakarep%2FMyLLAMA%2F060b4331439d229caffc815a393d8e19d456c394%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1b8d5952fbb645738b9c95e3e1e32f4e4b84d561&xt=urn:btmh:122028f9d24ef854117e1996f9208862e779b5031d86cbf5919e9a46bc72b12c4eca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyweslakarep%2FMyLLAMA%2F060b4331439d229caffc815a393d8e19d456c394%2F"
+  ],
+  "torrents": []
+}

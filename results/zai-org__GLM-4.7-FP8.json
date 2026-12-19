@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/GLM-4.7-FP8",
+  "fetched_at": "2026-12-19T08:54:23.308638+00:00",
+  "owner": "zai-org",
+  "model": "GLM-4.7-FP8",
+  "swarms": [
+    {
+      "id": "fe227deb-70be-4617-9b48-f0ec81c79c32",
+      "revision": "7b3b5f81eee81be12a6f8da2710eac4bafb0166a",
+      "magnet": "magnet:?xt=urn:btih:67bee494949c8d007997ef61c6c0efc52a7b1440&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4.7-FP8%2F7b3b5f81eee81be12a6f8da2710eac4bafb0166a%2F",
+      "infohash": "67bee494949c8d007997ef61c6c0efc52a7b1440",
+      "license": "mit",
+      "reviewedAt": "2026-10-15T23:55:35.683Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7b3b5f81eee81be12a6f8da2710eac4bafb0166a",
+      "infohash": "67bee494949c8d007997ef61c6c0efc52a7b1440",
+      "infohash_v2": null,
+      "license": "mit",
+      "reviewed_at": "2026-10-15T23:55:35.683Z",
+      "magnet": "magnet:?xt=urn:btih:67bee494949c8d007997ef61c6c0efc52a7b1440&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4.7-FP8%2F7b3b5f81eee81be12a6f8da2710eac4bafb0166a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:67bee494949c8d007997ef61c6c0efc52a7b1440&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4.7-FP8%2F7b3b5f81eee81be12a6f8da2710eac4bafb0166a%2F"
+  ],
+  "torrents": []
+}

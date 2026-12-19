@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/paraphrase-multilingual-MiniLM-L12-v2-QC",
+  "fetched_at": "2026-12-19T06:05:09.831389+00:00",
+  "owner": "Xylolabs",
+  "model": "paraphrase-multilingual-MiniLM-L12-v2-QC",
+  "swarms": [
+    {
+      "id": "e2eacbaa-a94e-4509-8de6-79d01d6d5c7a",
+      "revision": "242bba7afca2ed1e249bb8a2bfa2136467b47cf8",
+      "magnet": "magnet:?xt=urn:btih:471d68dbcfca4ce5f15b2f73a65e0c937cb93476&xt=urn:btmh:1220b9d690854149eaf0282c73e8b00af10f41f48b3fed8185a3a8536d68e7fef420&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fparaphrase-multilingual-MiniLM-L12-v2-QC%2F242bba7afca2ed1e249bb8a2bfa2136467b47cf8%2F",
+      "infohash": "471d68dbcfca4ce5f15b2f73a65e0c937cb93476",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T15:14:22.167Z",
+      "infohashV2": "b9d690854149eaf0282c73e8b00af10f41f48b3fed8185a3a8536d68e7fef420",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "242bba7afca2ed1e249bb8a2bfa2136467b47cf8",
+      "infohash": "471d68dbcfca4ce5f15b2f73a65e0c937cb93476",
+      "infohash_v2": "b9d690854149eaf0282c73e8b00af10f41f48b3fed8185a3a8536d68e7fef420",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T15:14:22.167Z",
+      "magnet": "magnet:?xt=urn:btih:471d68dbcfca4ce5f15b2f73a65e0c937cb93476&xt=urn:btmh:1220b9d690854149eaf0282c73e8b00af10f41f48b3fed8185a3a8536d68e7fef420&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fparaphrase-multilingual-MiniLM-L12-v2-QC%2F242bba7afca2ed1e249bb8a2bfa2136467b47cf8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:471d68dbcfca4ce5f15b2f73a65e0c937cb93476&xt=urn:btmh:1220b9d690854149eaf0282c73e8b00af10f41f48b3fed8185a3a8536d68e7fef420&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fparaphrase-multilingual-MiniLM-L12-v2-QC%2F242bba7afca2ed1e249bb8a2bfa2136467b47cf8%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/Ornith-1.5-9B-uncensored-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:53.782260+00:00",
+  "owner": "zelusmeetai",
+  "model": "Ornith-1.5-9B-uncensored-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "6e2ec667-edd1-45e9-8f62-8eeb5697e8b7",
+      "revision": "a5ff36c0d079499c6f59880adfe0c84b5ea5d288",
+      "magnet": "magnet:?xt=urn:btih:c24a5795a870e22c51a549f0284e86457eaacb3a&xt=urn:btmh:1220f24f4ecc90e9223ce2658dfd00353f12af6866a52e9ec3d57a78b5dcc4c48d72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FOrnith-1.5-9B-uncensored-Q4_0-GGUF%2Fa5ff36c0d079499c6f59880adfe0c84b5ea5d288%2F",
+      "infohash": "c24a5795a870e22c51a549f0284e86457eaacb3a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T11:48:13.264Z",
+      "infohashV2": "f24f4ecc90e9223ce2658dfd00353f12af6866a52e9ec3d57a78b5dcc4c48d72",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a5ff36c0d079499c6f59880adfe0c84b5ea5d288",
+      "infohash": "c24a5795a870e22c51a549f0284e86457eaacb3a",
+      "infohash_v2": "f24f4ecc90e9223ce2658dfd00353f12af6866a52e9ec3d57a78b5dcc4c48d72",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T11:48:13.264Z",
+      "magnet": "magnet:?xt=urn:btih:c24a5795a870e22c51a549f0284e86457eaacb3a&xt=urn:btmh:1220f24f4ecc90e9223ce2658dfd00353f12af6866a52e9ec3d57a78b5dcc4c48d72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FOrnith-1.5-9B-uncensored-Q4_0-GGUF%2Fa5ff36c0d079499c6f59880adfe0c84b5ea5d288%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c24a5795a870e22c51a549f0284e86457eaacb3a&xt=urn:btmh:1220f24f4ecc90e9223ce2658dfd00353f12af6866a52e9ec3d57a78b5dcc4c48d72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FOrnith-1.5-9B-uncensored-Q4_0-GGUF%2Fa5ff36c0d079499c6f59880adfe0c84b5ea5d288%2F"
+  ],
+  "torrents": []
+}

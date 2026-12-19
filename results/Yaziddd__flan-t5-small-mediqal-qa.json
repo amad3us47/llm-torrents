@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yaziddd/flan-t5-small-mediqal-qa",
+  "fetched_at": "2026-12-19T06:58:36.419412+00:00",
+  "owner": "Yaziddd",
+  "model": "flan-t5-small-mediqal-qa",
+  "swarms": [
+    {
+      "id": "e58d47c6-3e01-4864-abba-fabaac6cb911",
+      "revision": "d0967edaeba986be0784c9fa0107b8cc0b159f41",
+      "magnet": "magnet:?xt=urn:btih:3615d647894729273cc16627f4b1d5c743854207&xt=urn:btmh:12200fd65afa42e1b2ea6e52a99b0f9a57c8fec7f7a705b7c3d4cb888b7718d639b3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaziddd%2Fflan-t5-small-mediqal-qa%2Fd0967edaeba986be0784c9fa0107b8cc0b159f41%2F",
+      "infohash": "3615d647894729273cc16627f4b1d5c743854207",
+      "license": "mit",
+      "reviewedAt": "2026-11-16T13:07:26.981Z",
+      "infohashV2": "0fd65afa42e1b2ea6e52a99b0f9a57c8fec7f7a705b7c3d4cb888b7718d639b3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d0967edaeba986be0784c9fa0107b8cc0b159f41",
+      "infohash": "3615d647894729273cc16627f4b1d5c743854207",
+      "infohash_v2": "0fd65afa42e1b2ea6e52a99b0f9a57c8fec7f7a705b7c3d4cb888b7718d639b3",
+      "license": "mit",
+      "reviewed_at": "2026-11-16T13:07:26.981Z",
+      "magnet": "magnet:?xt=urn:btih:3615d647894729273cc16627f4b1d5c743854207&xt=urn:btmh:12200fd65afa42e1b2ea6e52a99b0f9a57c8fec7f7a705b7c3d4cb888b7718d639b3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaziddd%2Fflan-t5-small-mediqal-qa%2Fd0967edaeba986be0784c9fa0107b8cc0b159f41%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3615d647894729273cc16627f4b1d5c743854207&xt=urn:btmh:12200fd65afa42e1b2ea6e52a99b0f9a57c8fec7f7a705b7c3d4cb888b7718d639b3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaziddd%2Fflan-t5-small-mediqal-qa%2Fd0967edaeba986be0784c9fa0107b8cc0b159f41%2F"
+  ],
+  "torrents": []
+}

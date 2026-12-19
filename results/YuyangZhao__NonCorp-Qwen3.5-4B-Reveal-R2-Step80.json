@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuyangZhao/NonCorp-Qwen3.5-4B-Reveal-R2-Step80",
+  "fetched_at": "2026-12-19T08:44:49.735238+00:00",
+  "owner": "YuyangZhao",
+  "model": "NonCorp-Qwen3.5-4B-Reveal-R2-Step80",
+  "swarms": [
+    {
+      "id": "e543d292-598b-437c-97a6-f7ea264bdb1d",
+      "revision": "82cc979a3b41916fd0ac98ab1641eced0c8865f5",
+      "magnet": "magnet:?xt=urn:btih:4fc4249aa6837f480de212ee283a8f1efd00c9fc&xt=urn:btmh:122000415ad41d76b4404c47ed829c0bbfef7864835cfcb27c388cd1c39c9217a485&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyangZhao%2FNonCorp-Qwen3.5-4B-Reveal-R2-Step80%2F82cc979a3b41916fd0ac98ab1641eced0c8865f5%2F",
+      "infohash": "4fc4249aa6837f480de212ee283a8f1efd00c9fc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T08:14:23.021Z",
+      "infohashV2": "00415ad41d76b4404c47ed829c0bbfef7864835cfcb27c388cd1c39c9217a485",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "82cc979a3b41916fd0ac98ab1641eced0c8865f5",
+      "infohash": "4fc4249aa6837f480de212ee283a8f1efd00c9fc",
+      "infohash_v2": "00415ad41d76b4404c47ed829c0bbfef7864835cfcb27c388cd1c39c9217a485",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T08:14:23.021Z",
+      "magnet": "magnet:?xt=urn:btih:4fc4249aa6837f480de212ee283a8f1efd00c9fc&xt=urn:btmh:122000415ad41d76b4404c47ed829c0bbfef7864835cfcb27c388cd1c39c9217a485&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyangZhao%2FNonCorp-Qwen3.5-4B-Reveal-R2-Step80%2F82cc979a3b41916fd0ac98ab1641eced0c8865f5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4fc4249aa6837f480de212ee283a8f1efd00c9fc&xt=urn:btmh:122000415ad41d76b4404c47ed829c0bbfef7864835cfcb27c388cd1c39c9217a485&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuyangZhao%2FNonCorp-Qwen3.5-4B-Reveal-R2-Step80%2F82cc979a3b41916fd0ac98ab1641eced0c8865f5%2F"
+  ],
+  "torrents": []
+}

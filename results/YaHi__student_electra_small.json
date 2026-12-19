@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YaHi/student_electra_small",
+  "fetched_at": "2026-12-19T06:24:37.844199+00:00",
+  "owner": "YaHi",
+  "model": "student_electra_small",
+  "swarms": [
+    {
+      "id": "19a7e8ea-4268-44a0-9e14-7221487099e1",
+      "revision": "7f1e15c44180279e47d378917f0ba002e6ab9642",
+      "magnet": "magnet:?xt=urn:btih:d3d8d9981302b99f318403dc25b00c018b71051f&xt=urn:btmh:1220180d0e02cedec56f454ff4fc5528bbe6ae08345981e9a29612903ae99d964325&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaHi%2Fstudent_electra_small%2F7f1e15c44180279e47d378917f0ba002e6ab9642%2F",
+      "infohash": "d3d8d9981302b99f318403dc25b00c018b71051f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-31T22:10:47.100Z",
+      "infohashV2": "180d0e02cedec56f454ff4fc5528bbe6ae08345981e9a29612903ae99d964325",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7f1e15c44180279e47d378917f0ba002e6ab9642",
+      "infohash": "d3d8d9981302b99f318403dc25b00c018b71051f",
+      "infohash_v2": "180d0e02cedec56f454ff4fc5528bbe6ae08345981e9a29612903ae99d964325",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-31T22:10:47.100Z",
+      "magnet": "magnet:?xt=urn:btih:d3d8d9981302b99f318403dc25b00c018b71051f&xt=urn:btmh:1220180d0e02cedec56f454ff4fc5528bbe6ae08345981e9a29612903ae99d964325&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaHi%2Fstudent_electra_small%2F7f1e15c44180279e47d378917f0ba002e6ab9642%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d3d8d9981302b99f318403dc25b00c018b71051f&xt=urn:btmh:1220180d0e02cedec56f454ff4fc5528bbe6ae08345981e9a29612903ae99d964325&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYaHi%2Fstudent_electra_small%2F7f1e15c44180279e47d378917f0ba002e6ab9642%2F"
+  ],
+  "torrents": []
+}

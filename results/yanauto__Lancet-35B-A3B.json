@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanauto/Lancet-35B-A3B",
+  "fetched_at": "2026-12-19T06:41:57.916048+00:00",
+  "owner": "yanauto",
+  "model": "Lancet-35B-A3B",
+  "swarms": [
+    {
+      "id": "5dff5202-a3d4-4ef0-bc4a-a6292aa49bd2",
+      "revision": "526f0764053e2e8662121a849ebb49e01fd85be8",
+      "magnet": "magnet:?xt=urn:btih:cb5ffad880b3349fc2bcd1293b0578385b95e8e7&xt=urn:btmh:12209d3de4e91470c06538ad9b1df9557db84596e66105b90b55b16bd1a61644a5b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FLancet-35B-A3B%2F526f0764053e2e8662121a849ebb49e01fd85be8%2F",
+      "infohash": "cb5ffad880b3349fc2bcd1293b0578385b95e8e7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T05:54:09.025Z",
+      "infohashV2": "9d3de4e91470c06538ad9b1df9557db84596e66105b90b55b16bd1a61644a5b5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "526f0764053e2e8662121a849ebb49e01fd85be8",
+      "infohash": "cb5ffad880b3349fc2bcd1293b0578385b95e8e7",
+      "infohash_v2": "9d3de4e91470c06538ad9b1df9557db84596e66105b90b55b16bd1a61644a5b5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T05:54:09.025Z",
+      "magnet": "magnet:?xt=urn:btih:cb5ffad880b3349fc2bcd1293b0578385b95e8e7&xt=urn:btmh:12209d3de4e91470c06538ad9b1df9557db84596e66105b90b55b16bd1a61644a5b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FLancet-35B-A3B%2F526f0764053e2e8662121a849ebb49e01fd85be8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cb5ffad880b3349fc2bcd1293b0578385b95e8e7&xt=urn:btmh:12209d3de4e91470c06538ad9b1df9557db84596e66105b90b55b16bd1a61644a5b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FLancet-35B-A3B%2F526f0764053e2e8662121a849ebb49e01fd85be8%2F"
+  ],
+  "torrents": []
+}

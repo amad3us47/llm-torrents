@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/multilingual-e5-large-instruct-QC",
+  "fetched_at": "2026-12-19T06:03:22.892009+00:00",
+  "owner": "Xylolabs",
+  "model": "multilingual-e5-large-instruct-QC",
+  "swarms": [
+    {
+      "id": "1a3983aa-3ed8-450c-a441-9f67e8e5ecef",
+      "revision": "da9eca61db5715bed04e32203a1cd6d672bbfcea",
+      "magnet": "magnet:?xt=urn:btih:65c7da610e151cb1a638e91fc1edefa5da6465db&xt=urn:btmh:1220b3fe6bbd74d0c4a1f8da0312bbc06b8c05aa689ac052630f9c5fee383972b838&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmultilingual-e5-large-instruct-QC%2Fda9eca61db5715bed04e32203a1cd6d672bbfcea%2F",
+      "infohash": "65c7da610e151cb1a638e91fc1edefa5da6465db",
+      "license": "mit",
+      "reviewedAt": "2026-12-16T16:03:40.135Z",
+      "infohashV2": "b3fe6bbd74d0c4a1f8da0312bbc06b8c05aa689ac052630f9c5fee383972b838",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "da9eca61db5715bed04e32203a1cd6d672bbfcea",
+      "infohash": "65c7da610e151cb1a638e91fc1edefa5da6465db",
+      "infohash_v2": "b3fe6bbd74d0c4a1f8da0312bbc06b8c05aa689ac052630f9c5fee383972b838",
+      "license": "mit",
+      "reviewed_at": "2026-12-16T16:03:40.135Z",
+      "magnet": "magnet:?xt=urn:btih:65c7da610e151cb1a638e91fc1edefa5da6465db&xt=urn:btmh:1220b3fe6bbd74d0c4a1f8da0312bbc06b8c05aa689ac052630f9c5fee383972b838&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmultilingual-e5-large-instruct-QC%2Fda9eca61db5715bed04e32203a1cd6d672bbfcea%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:65c7da610e151cb1a638e91fc1edefa5da6465db&xt=urn:btmh:1220b3fe6bbd74d0c4a1f8da0312bbc06b8c05aa689ac052630f9c5fee383972b838&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmultilingual-e5-large-instruct-QC%2Fda9eca61db5715bed04e32203a1cd6d672bbfcea%2F"
+  ],
+  "torrents": []
+}

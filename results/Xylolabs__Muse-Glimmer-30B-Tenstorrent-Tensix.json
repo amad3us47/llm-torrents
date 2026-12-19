@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Muse-Glimmer-30B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:03:33.646763+00:00",
+  "owner": "Xylolabs",
+  "model": "Muse-Glimmer-30B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "de9c726b-90a2-430e-8dde-28e78fe5a190",
+      "revision": "b3e6c8afe5b50bf0e2e1fb34de3bb731aaba7eb8",
+      "magnet": "magnet:?xt=urn:btih:076ce552ecfc8154602353bf69cc4d0e9be8183c&xt=urn:btmh:1220b524b99e4e02b5d4618a1fa1e338f709764aace0ebb516bf4bfc8ff40b03e260&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMuse-Glimmer-30B-Tenstorrent-Tensix%2Fb3e6c8afe5b50bf0e2e1fb34de3bb731aaba7eb8%2F",
+      "infohash": "076ce552ecfc8154602353bf69cc4d0e9be8183c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:15:14.761Z",
+      "infohashV2": "b524b99e4e02b5d4618a1fa1e338f709764aace0ebb516bf4bfc8ff40b03e260",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b3e6c8afe5b50bf0e2e1fb34de3bb731aaba7eb8",
+      "infohash": "076ce552ecfc8154602353bf69cc4d0e9be8183c",
+      "infohash_v2": "b524b99e4e02b5d4618a1fa1e338f709764aace0ebb516bf4bfc8ff40b03e260",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:15:14.761Z",
+      "magnet": "magnet:?xt=urn:btih:076ce552ecfc8154602353bf69cc4d0e9be8183c&xt=urn:btmh:1220b524b99e4e02b5d4618a1fa1e338f709764aace0ebb516bf4bfc8ff40b03e260&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMuse-Glimmer-30B-Tenstorrent-Tensix%2Fb3e6c8afe5b50bf0e2e1fb34de3bb731aaba7eb8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:076ce552ecfc8154602353bf69cc4d0e9be8183c&xt=urn:btmh:1220b524b99e4e02b5d4618a1fa1e338f709764aace0ebb516bf4bfc8ff40b03e260&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMuse-Glimmer-30B-Tenstorrent-Tensix%2Fb3e6c8afe5b50bf0e2e1fb34de3bb731aaba7eb8%2F"
+  ],
+  "torrents": []
+}

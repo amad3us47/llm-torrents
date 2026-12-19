@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yo-Purple/Meditor-2-3.4B-Universal",
+  "fetched_at": "2026-12-19T07:43:00.499079+00:00",
+  "owner": "Yo-Purple",
+  "model": "Meditor-2-3.4B-Universal",
+  "swarms": [
+    {
+      "id": "59cc4dbb-a4d3-46ea-a781-368c8c15644d",
+      "revision": "16b9e7730eb5df78e058d0c5d0a4cb9109bbd684",
+      "magnet": "magnet:?xt=urn:btih:d76567b34baa023348f1c5d4fb88485bc8bfa5a0&xt=urn:btmh:1220e7f90f1b6f9749318aae1b16ca93dc84b9c82c07855df2afc2f6d12e32754489&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYo-Purple%2FMeditor-2-3.4B-Universal%2F16b9e7730eb5df78e058d0c5d0a4cb9109bbd684%2F",
+      "infohash": "d76567b34baa023348f1c5d4fb88485bc8bfa5a0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T06:36:11.430Z",
+      "infohashV2": "e7f90f1b6f9749318aae1b16ca93dc84b9c82c07855df2afc2f6d12e32754489",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "16b9e7730eb5df78e058d0c5d0a4cb9109bbd684",
+      "infohash": "d76567b34baa023348f1c5d4fb88485bc8bfa5a0",
+      "infohash_v2": "e7f90f1b6f9749318aae1b16ca93dc84b9c82c07855df2afc2f6d12e32754489",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T06:36:11.430Z",
+      "magnet": "magnet:?xt=urn:btih:d76567b34baa023348f1c5d4fb88485bc8bfa5a0&xt=urn:btmh:1220e7f90f1b6f9749318aae1b16ca93dc84b9c82c07855df2afc2f6d12e32754489&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYo-Purple%2FMeditor-2-3.4B-Universal%2F16b9e7730eb5df78e058d0c5d0a4cb9109bbd684%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d76567b34baa023348f1c5d4fb88485bc8bfa5a0&xt=urn:btmh:1220e7f90f1b6f9749318aae1b16ca93dc84b9c82c07855df2afc2f6d12e32754489&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYo-Purple%2FMeditor-2-3.4B-Universal%2F16b9e7730eb5df78e058d0c5d0a4cb9109bbd684%2F"
+  ],
+  "torrents": []
+}

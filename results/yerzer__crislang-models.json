@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yerzer/crislang-models",
+  "fetched_at": "2026-12-19T07:09:40.070434+00:00",
+  "owner": "yerzer",
+  "model": "crislang-models",
+  "swarms": [
+    {
+      "id": "1d843b60-9dab-4895-a2cd-07d6acce829e",
+      "revision": "aacbec8b036a5dd3c31cf5c623940ca36de21fac",
+      "magnet": "magnet:?xt=urn:btih:7d366fcaf49e9072003f72f3e53098a2ceebbfc6&xt=urn:btmh:122092dae257ed6c47045cb401e68e6c8c39f979193d08c0a37c4a3430e3d230b990&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyerzer%2Fcrislang-models%2Faacbec8b036a5dd3c31cf5c623940ca36de21fac%2F",
+      "infohash": "7d366fcaf49e9072003f72f3e53098a2ceebbfc6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:05:00.657Z",
+      "infohashV2": "92dae257ed6c47045cb401e68e6c8c39f979193d08c0a37c4a3430e3d230b990",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "aacbec8b036a5dd3c31cf5c623940ca36de21fac",
+      "infohash": "7d366fcaf49e9072003f72f3e53098a2ceebbfc6",
+      "infohash_v2": "92dae257ed6c47045cb401e68e6c8c39f979193d08c0a37c4a3430e3d230b990",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:05:00.657Z",
+      "magnet": "magnet:?xt=urn:btih:7d366fcaf49e9072003f72f3e53098a2ceebbfc6&xt=urn:btmh:122092dae257ed6c47045cb401e68e6c8c39f979193d08c0a37c4a3430e3d230b990&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyerzer%2Fcrislang-models%2Faacbec8b036a5dd3c31cf5c623940ca36de21fac%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7d366fcaf49e9072003f72f3e53098a2ceebbfc6&xt=urn:btmh:122092dae257ed6c47045cb401e68e6c8c39f979193d08c0a37c4a3430e3d230b990&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyerzer%2Fcrislang-models%2Faacbec8b036a5dd3c31cf5c623940ca36de21fac%2F"
+  ],
+  "torrents": []
+}

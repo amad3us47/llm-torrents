@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zankich/Qwen3-32B-INT8",
+  "fetched_at": "2026-12-19T08:58:22.685570+00:00",
+  "owner": "zankich",
+  "model": "Qwen3-32B-INT8",
+  "swarms": [
+    {
+      "id": "76b43e18-7087-4caa-bf4e-74acfc7b9e10",
+      "revision": "bdaae7cb0dce0e7d131d533da353a3bf76a9a8d1",
+      "magnet": "magnet:?xt=urn:btih:03d06515ae34c8781258b07b62e25f3bc984db8d&xt=urn:btmh:1220c850dd2c8a26cf531876b1c3dc1397e7c1ce90195a7808901f720575e74fd060&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzankich%2FQwen3-32B-INT8%2Fbdaae7cb0dce0e7d131d533da353a3bf76a9a8d1%2F",
+      "infohash": "03d06515ae34c8781258b07b62e25f3bc984db8d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T14:19:51.323Z",
+      "infohashV2": "c850dd2c8a26cf531876b1c3dc1397e7c1ce90195a7808901f720575e74fd060",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bdaae7cb0dce0e7d131d533da353a3bf76a9a8d1",
+      "infohash": "03d06515ae34c8781258b07b62e25f3bc984db8d",
+      "infohash_v2": "c850dd2c8a26cf531876b1c3dc1397e7c1ce90195a7808901f720575e74fd060",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T14:19:51.323Z",
+      "magnet": "magnet:?xt=urn:btih:03d06515ae34c8781258b07b62e25f3bc984db8d&xt=urn:btmh:1220c850dd2c8a26cf531876b1c3dc1397e7c1ce90195a7808901f720575e74fd060&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzankich%2FQwen3-32B-INT8%2Fbdaae7cb0dce0e7d131d533da353a3bf76a9a8d1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:03d06515ae34c8781258b07b62e25f3bc984db8d&xt=urn:btmh:1220c850dd2c8a26cf531876b1c3dc1397e7c1ce90195a7808901f720575e74fd060&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzankich%2FQwen3-32B-INT8%2Fbdaae7cb0dce0e7d131d533da353a3bf76a9a8d1%2F"
+  ],
+  "torrents": []
+}

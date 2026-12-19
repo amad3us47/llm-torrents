@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/LFM3-Audio-2B-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:16.304600+00:00",
+  "owner": "zelusmeetai",
+  "model": "LFM3-Audio-2B-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "82e897be-dd61-4b30-966d-9de06d3ffe25",
+      "revision": "90fbd53cc4fec86a45ca623fde69c6030d62d243",
+      "magnet": "",
+      "infohash": "391caa2ce3f616cba317ae0e64e495c6d3c672b1",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-18T20:13:32.963Z",
+      "infohashV2": "02f08b9e254e7c5ac194f0532987615089b44ec2074c51935f095abcfef0dab9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "90fbd53cc4fec86a45ca623fde69c6030d62d243",
+      "infohash": "391caa2ce3f616cba317ae0e64e495c6d3c672b1",
+      "infohash_v2": "02f08b9e254e7c5ac194f0532987615089b44ec2074c51935f095abcfef0dab9",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-18T20:13:32.963Z",
+      "magnet": "magnet:?xt=urn:btih:391caa2ce3f616cba317ae0e64e495c6d3c672b1&dn=LFM3-Audio-2B-Q4_0-GGUF"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:391caa2ce3f616cba317ae0e64e495c6d3c672b1&dn=LFM3-Audio-2B-Q4_0-GGUF"
+  ],
+  "torrents": []
+}

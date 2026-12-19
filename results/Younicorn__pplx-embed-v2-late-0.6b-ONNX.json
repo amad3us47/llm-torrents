@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/pplx-embed-v2-late-0.6b-ONNX",
+  "fetched_at": "2026-12-19T07:55:23.309275+00:00",
+  "owner": "Younicorn",
+  "model": "pplx-embed-v2-late-0.6b-ONNX",
+  "swarms": [
+    {
+      "id": "9484f27e-9db7-4cb2-adfc-e079871293af",
+      "revision": "5bbaf69466248a63b0049f54b1583c08f08fae0f",
+      "magnet": "magnet:?xt=urn:btih:a8277bc21d21c16e2eadce3d874d41131bbe108d&xt=urn:btmh:1220b574d5fa0951d1f29eb9956ddecd2b5019d1b746752a35bb8a9a1d7d758895c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fpplx-embed-v2-late-0.6b-ONNX%2F5bbaf69466248a63b0049f54b1583c08f08fae0f%2F",
+      "infohash": "a8277bc21d21c16e2eadce3d874d41131bbe108d",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T04:45:38.005Z",
+      "infohashV2": "b574d5fa0951d1f29eb9956ddecd2b5019d1b746752a35bb8a9a1d7d758895c5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5bbaf69466248a63b0049f54b1583c08f08fae0f",
+      "infohash": "a8277bc21d21c16e2eadce3d874d41131bbe108d",
+      "infohash_v2": "b574d5fa0951d1f29eb9956ddecd2b5019d1b746752a35bb8a9a1d7d758895c5",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T04:45:38.005Z",
+      "magnet": "magnet:?xt=urn:btih:a8277bc21d21c16e2eadce3d874d41131bbe108d&xt=urn:btmh:1220b574d5fa0951d1f29eb9956ddecd2b5019d1b746752a35bb8a9a1d7d758895c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fpplx-embed-v2-late-0.6b-ONNX%2F5bbaf69466248a63b0049f54b1583c08f08fae0f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a8277bc21d21c16e2eadce3d874d41131bbe108d&xt=urn:btmh:1220b574d5fa0951d1f29eb9956ddecd2b5019d1b746752a35bb8a9a1d7d758895c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fpplx-embed-v2-late-0.6b-ONNX%2F5bbaf69466248a63b0049f54b1583c08f08fae0f%2F"
+  ],
+  "torrents": []
+}

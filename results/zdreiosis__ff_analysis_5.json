@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zdreiosis/ff_analysis_5",
+  "fetched_at": "2026-12-19T09:02:40.572396+00:00",
+  "owner": "zdreiosis",
+  "model": "ff_analysis_5",
+  "swarms": [
+    {
+      "id": "43dac0a5-8df5-47e2-8177-442e08a6ff77",
+      "revision": "81b30320303e2b42ddaf608071670bc8363d4327",
+      "magnet": "magnet:?xt=urn:btih:d8e79f5b039632e5500243676ed848e10587ae03&xt=urn:btmh:1220b5a6d5142370f6e40c51c6521adb753d4a940a9aff211eede44393ed7417dfe0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdreiosis%2Fff_analysis_5%2F81b30320303e2b42ddaf608071670bc8363d4327%2F",
+      "infohash": "d8e79f5b039632e5500243676ed848e10587ae03",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T20:02:06.499Z",
+      "infohashV2": "b5a6d5142370f6e40c51c6521adb753d4a940a9aff211eede44393ed7417dfe0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "81b30320303e2b42ddaf608071670bc8363d4327",
+      "infohash": "d8e79f5b039632e5500243676ed848e10587ae03",
+      "infohash_v2": "b5a6d5142370f6e40c51c6521adb753d4a940a9aff211eede44393ed7417dfe0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T20:02:06.499Z",
+      "magnet": "magnet:?xt=urn:btih:d8e79f5b039632e5500243676ed848e10587ae03&xt=urn:btmh:1220b5a6d5142370f6e40c51c6521adb753d4a940a9aff211eede44393ed7417dfe0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdreiosis%2Fff_analysis_5%2F81b30320303e2b42ddaf608071670bc8363d4327%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d8e79f5b039632e5500243676ed848e10587ae03&xt=urn:btmh:1220b5a6d5142370f6e40c51c6521adb753d4a940a9aff211eede44393ed7417dfe0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdreiosis%2Fff_analysis_5%2F81b30320303e2b42ddaf608071670bc8363d4327%2F"
+  ],
+  "torrents": []
+}

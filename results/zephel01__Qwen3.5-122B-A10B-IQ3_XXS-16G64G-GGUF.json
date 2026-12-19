@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zephel01/Qwen3.5-122B-A10B-IQ3_XXS-16G64G-GGUF",
+  "fetched_at": "2026-12-19T09:18:53.764134+00:00",
+  "owner": "zephel01",
+  "model": "Qwen3.5-122B-A10B-IQ3_XXS-16G64G-GGUF",
+  "swarms": [
+    {
+      "id": "4466a62c-132b-4c9e-8baa-0b083b600b03",
+      "revision": "7766985a32d62895cc174d30ab98ad5d750d5b73",
+      "magnet": "magnet:?xt=urn:btih:4f4f89e4aaba1a2e7cc31ee057e8088433b2d343&xt=urn:btmh:1220261b147fc7a7ef27a96ead2cd46bc996f15e9fc831d2991ad20bfe2d3b7152e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FQwen3.5-122B-A10B-IQ3_XXS-16G64G-GGUF%2F7766985a32d62895cc174d30ab98ad5d750d5b73%2F",
+      "infohash": "4f4f89e4aaba1a2e7cc31ee057e8088433b2d343",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-06T14:20:43.487Z",
+      "infohashV2": "261b147fc7a7ef27a96ead2cd46bc996f15e9fc831d2991ad20bfe2d3b7152e3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7766985a32d62895cc174d30ab98ad5d750d5b73",
+      "infohash": "4f4f89e4aaba1a2e7cc31ee057e8088433b2d343",
+      "infohash_v2": "261b147fc7a7ef27a96ead2cd46bc996f15e9fc831d2991ad20bfe2d3b7152e3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-06T14:20:43.487Z",
+      "magnet": "magnet:?xt=urn:btih:4f4f89e4aaba1a2e7cc31ee057e8088433b2d343&xt=urn:btmh:1220261b147fc7a7ef27a96ead2cd46bc996f15e9fc831d2991ad20bfe2d3b7152e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FQwen3.5-122B-A10B-IQ3_XXS-16G64G-GGUF%2F7766985a32d62895cc174d30ab98ad5d750d5b73%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4f4f89e4aaba1a2e7cc31ee057e8088433b2d343&xt=urn:btmh:1220261b147fc7a7ef27a96ead2cd46bc996f15e9fc831d2991ad20bfe2d3b7152e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FQwen3.5-122B-A10B-IQ3_XXS-16G64G-GGUF%2F7766985a32d62895cc174d30ab98ad5d750d5b73%2F"
+  ],
+  "torrents": []
+}

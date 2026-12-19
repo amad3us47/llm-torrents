@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanekyuk/bert-uncased-keyword-discriminator",
+  "fetched_at": "2026-12-19T06:42:44.260919+00:00",
+  "owner": "yanekyuk",
+  "model": "bert-uncased-keyword-discriminator",
+  "swarms": [
+    {
+      "id": "348ecd38-918e-4972-a19f-b0cc87fa9c31",
+      "revision": "608355cf37247134d6f8e89368fae042cd939897",
+      "magnet": "magnet:?xt=urn:btih:e8f56d7e7d1da7c8a8d98d93f1b3ffc550679dcd&xt=urn:btmh:122005246532a1aba8328131244e82aa0f34392ad057412cb9a5df59ae1ab42c566a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanekyuk%2Fbert-uncased-keyword-discriminator%2F608355cf37247134d6f8e89368fae042cd939897%2F",
+      "infohash": "e8f56d7e7d1da7c8a8d98d93f1b3ffc550679dcd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T03:18:42.195Z",
+      "infohashV2": "05246532a1aba8328131244e82aa0f34392ad057412cb9a5df59ae1ab42c566a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "608355cf37247134d6f8e89368fae042cd939897",
+      "infohash": "e8f56d7e7d1da7c8a8d98d93f1b3ffc550679dcd",
+      "infohash_v2": "05246532a1aba8328131244e82aa0f34392ad057412cb9a5df59ae1ab42c566a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T03:18:42.195Z",
+      "magnet": "magnet:?xt=urn:btih:e8f56d7e7d1da7c8a8d98d93f1b3ffc550679dcd&xt=urn:btmh:122005246532a1aba8328131244e82aa0f34392ad057412cb9a5df59ae1ab42c566a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanekyuk%2Fbert-uncased-keyword-discriminator%2F608355cf37247134d6f8e89368fae042cd939897%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e8f56d7e7d1da7c8a8d98d93f1b3ffc550679dcd&xt=urn:btmh:122005246532a1aba8328131244e82aa0f34392ad057412cb9a5df59ae1ab42c566a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanekyuk%2Fbert-uncased-keyword-discriminator%2F608355cf37247134d6f8e89368fae042cd939897%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Sico-GUI-0.8B-GGUF",
+  "fetched_at": "2026-12-19T06:15:02.481132+00:00",
+  "owner": "Xylolabs",
+  "model": "Sico-GUI-0.8B-GGUF",
+  "swarms": [
+    {
+      "id": "baf939aa-0e44-4fef-a5bd-5d7305c2bc60",
+      "revision": "9ec8e4636acefe63cde89fedbaf2259dd0a52010",
+      "magnet": "magnet:?xt=urn:btih:fe3629875fcde4ab502be69322aaf7410898aa92&xt=urn:btmh:1220cd4dc2124c69f5114046f75a7d47267d88078ed19342cb1dbb90323cfbde5ab0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-0.8B-GGUF%2F9ec8e4636acefe63cde89fedbaf2259dd0a52010%2F",
+      "infohash": "fe3629875fcde4ab502be69322aaf7410898aa92",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T09:49:48.715Z",
+      "infohashV2": "cd4dc2124c69f5114046f75a7d47267d88078ed19342cb1dbb90323cfbde5ab0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9ec8e4636acefe63cde89fedbaf2259dd0a52010",
+      "infohash": "fe3629875fcde4ab502be69322aaf7410898aa92",
+      "infohash_v2": "cd4dc2124c69f5114046f75a7d47267d88078ed19342cb1dbb90323cfbde5ab0",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T09:49:48.715Z",
+      "magnet": "magnet:?xt=urn:btih:fe3629875fcde4ab502be69322aaf7410898aa92&xt=urn:btmh:1220cd4dc2124c69f5114046f75a7d47267d88078ed19342cb1dbb90323cfbde5ab0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-0.8B-GGUF%2F9ec8e4636acefe63cde89fedbaf2259dd0a52010%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fe3629875fcde4ab502be69322aaf7410898aa92&xt=urn:btmh:1220cd4dc2124c69f5114046f75a7d47267d88078ed19342cb1dbb90323cfbde5ab0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-0.8B-GGUF%2F9ec8e4636acefe63cde89fedbaf2259dd0a52010%2F"
+  ],
+  "torrents": []
+}

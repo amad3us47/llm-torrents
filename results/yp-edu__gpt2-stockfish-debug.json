@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yp-edu/gpt2-stockfish-debug",
+  "fetched_at": "2026-12-19T08:07:13.621547+00:00",
+  "owner": "yp-edu",
+  "model": "gpt2-stockfish-debug",
+  "swarms": [
+    {
+      "id": "084f07ac-1512-4380-bd79-60ad8254abe2",
+      "revision": "b9c940121ff31b1aa60b2ce20e89a2ad28f40480",
+      "magnet": "magnet:?xt=urn:btih:369ebebfe924e4048dea9a3c691d60d2daeacb02&xt=urn:btmh:1220d1ce43b66fab2cfaeaed2dabe8cda8776081efe105f4d6b27df8302cfe7ecda3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyp-edu%2Fgpt2-stockfish-debug%2Fb9c940121ff31b1aa60b2ce20e89a2ad28f40480%2F",
+      "infohash": "369ebebfe924e4048dea9a3c691d60d2daeacb02",
+      "license": "mit",
+      "reviewedAt": "2026-11-27T21:53:09.794Z",
+      "infohashV2": "d1ce43b66fab2cfaeaed2dabe8cda8776081efe105f4d6b27df8302cfe7ecda3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b9c940121ff31b1aa60b2ce20e89a2ad28f40480",
+      "infohash": "369ebebfe924e4048dea9a3c691d60d2daeacb02",
+      "infohash_v2": "d1ce43b66fab2cfaeaed2dabe8cda8776081efe105f4d6b27df8302cfe7ecda3",
+      "license": "mit",
+      "reviewed_at": "2026-11-27T21:53:09.794Z",
+      "magnet": "magnet:?xt=urn:btih:369ebebfe924e4048dea9a3c691d60d2daeacb02&xt=urn:btmh:1220d1ce43b66fab2cfaeaed2dabe8cda8776081efe105f4d6b27df8302cfe7ecda3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyp-edu%2Fgpt2-stockfish-debug%2Fb9c940121ff31b1aa60b2ce20e89a2ad28f40480%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:369ebebfe924e4048dea9a3c691d60d2daeacb02&xt=urn:btmh:1220d1ce43b66fab2cfaeaed2dabe8cda8776081efe105f4d6b27df8302cfe7ecda3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyp-edu%2Fgpt2-stockfish-debug%2Fb9c940121ff31b1aa60b2ce20e89a2ad28f40480%2F"
+  ],
+  "torrents": []
+}

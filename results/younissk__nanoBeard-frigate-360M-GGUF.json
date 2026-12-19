@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/younissk/nanoBeard-frigate-360M-GGUF",
+  "fetched_at": "2026-12-19T07:58:16.927211+00:00",
+  "owner": "younissk",
+  "model": "nanoBeard-frigate-360M-GGUF",
+  "swarms": [
+    {
+      "id": "a7f7d8d5-00d7-4694-9629-c4068e7988ab",
+      "revision": "aab127e93d44b6ae72a75d3422385afe3fedb0bd",
+      "magnet": "magnet:?xt=urn:btih:b4c63fe0fb3ad8b12b17bfc8b6155212a5ea90fa&xt=urn:btmh:1220805646db981ad5dd59c09ed8828b70d3335edda930e2fbf05779f8288652db63&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounissk%2FnanoBeard-frigate-360M-GGUF%2Faab127e93d44b6ae72a75d3422385afe3fedb0bd%2F",
+      "infohash": "b4c63fe0fb3ad8b12b17bfc8b6155212a5ea90fa",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T08:46:49.022Z",
+      "infohashV2": "805646db981ad5dd59c09ed8828b70d3335edda930e2fbf05779f8288652db63",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "aab127e93d44b6ae72a75d3422385afe3fedb0bd",
+      "infohash": "b4c63fe0fb3ad8b12b17bfc8b6155212a5ea90fa",
+      "infohash_v2": "805646db981ad5dd59c09ed8828b70d3335edda930e2fbf05779f8288652db63",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T08:46:49.022Z",
+      "magnet": "magnet:?xt=urn:btih:b4c63fe0fb3ad8b12b17bfc8b6155212a5ea90fa&xt=urn:btmh:1220805646db981ad5dd59c09ed8828b70d3335edda930e2fbf05779f8288652db63&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounissk%2FnanoBeard-frigate-360M-GGUF%2Faab127e93d44b6ae72a75d3422385afe3fedb0bd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b4c63fe0fb3ad8b12b17bfc8b6155212a5ea90fa&xt=urn:btmh:1220805646db981ad5dd59c09ed8828b70d3335edda930e2fbf05779f8288652db63&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounissk%2FnanoBeard-frigate-360M-GGUF%2Faab127e93d44b6ae72a75d3422385afe3fedb0bd%2F"
+  ],
+  "torrents": []
+}

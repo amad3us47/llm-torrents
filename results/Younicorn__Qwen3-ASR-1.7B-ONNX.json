@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/Qwen3-ASR-1.7B-ONNX",
+  "fetched_at": "2026-12-19T07:55:38.207262+00:00",
+  "owner": "Younicorn",
+  "model": "Qwen3-ASR-1.7B-ONNX",
+  "swarms": [
+    {
+      "id": "5eed678e-2787-442b-972c-93f91aa71cb6",
+      "revision": "cb382d9540f8804e880ad150c0d0acda9d08354d",
+      "magnet": "magnet:?xt=urn:btih:58a1718a1fdee517567b1930e766ba704381fafd&xt=urn:btmh:1220a7b9cc6d35b4e16e4f7bd2bbd531dab93d740ea55c2f6110755ac5f5775fc991&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FQwen3-ASR-1.7B-ONNX%2Fcb382d9540f8804e880ad150c0d0acda9d08354d%2F",
+      "infohash": "58a1718a1fdee517567b1930e766ba704381fafd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T07:29:55.808Z",
+      "infohashV2": "a7b9cc6d35b4e16e4f7bd2bbd531dab93d740ea55c2f6110755ac5f5775fc991",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cb382d9540f8804e880ad150c0d0acda9d08354d",
+      "infohash": "58a1718a1fdee517567b1930e766ba704381fafd",
+      "infohash_v2": "a7b9cc6d35b4e16e4f7bd2bbd531dab93d740ea55c2f6110755ac5f5775fc991",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T07:29:55.808Z",
+      "magnet": "magnet:?xt=urn:btih:58a1718a1fdee517567b1930e766ba704381fafd&xt=urn:btmh:1220a7b9cc6d35b4e16e4f7bd2bbd531dab93d740ea55c2f6110755ac5f5775fc991&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FQwen3-ASR-1.7B-ONNX%2Fcb382d9540f8804e880ad150c0d0acda9d08354d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:58a1718a1fdee517567b1930e766ba704381fafd&xt=urn:btmh:1220a7b9cc6d35b4e16e4f7bd2bbd531dab93d740ea55c2f6110755ac5f5775fc991&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FQwen3-ASR-1.7B-ONNX%2Fcb382d9540f8804e880ad150c0d0acda9d08354d%2F"
+  ],
+  "torrents": []
+}

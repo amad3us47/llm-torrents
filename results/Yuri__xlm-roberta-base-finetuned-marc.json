@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuri/xlm-roberta-base-finetuned-marc",
+  "fetched_at": "2026-12-19T08:37:01.284262+00:00",
+  "owner": "Yuri",
+  "model": "xlm-roberta-base-finetuned-marc",
+  "swarms": [
+    {
+      "id": "197f8bf9-8a2a-4773-8d79-56e074ef21b2",
+      "revision": "dc58ef71019e5fa253f6ed12542e9beb06e19617",
+      "magnet": "magnet:?xt=urn:btih:38ad1562ddf7f48911018680faac99be87d02455&xt=urn:btmh:1220a30302eff7a5ee566273a959713bfc842ba91f41a05cccb87d8832dae55d67a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuri%2Fxlm-roberta-base-finetuned-marc%2Fdc58ef71019e5fa253f6ed12542e9beb06e19617%2F",
+      "infohash": "38ad1562ddf7f48911018680faac99be87d02455",
+      "license": "mit",
+      "reviewedAt": "2026-11-20T10:13:20.827Z",
+      "infohashV2": "a30302eff7a5ee566273a959713bfc842ba91f41a05cccb87d8832dae55d67a6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dc58ef71019e5fa253f6ed12542e9beb06e19617",
+      "infohash": "38ad1562ddf7f48911018680faac99be87d02455",
+      "infohash_v2": "a30302eff7a5ee566273a959713bfc842ba91f41a05cccb87d8832dae55d67a6",
+      "license": "mit",
+      "reviewed_at": "2026-11-20T10:13:20.827Z",
+      "magnet": "magnet:?xt=urn:btih:38ad1562ddf7f48911018680faac99be87d02455&xt=urn:btmh:1220a30302eff7a5ee566273a959713bfc842ba91f41a05cccb87d8832dae55d67a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuri%2Fxlm-roberta-base-finetuned-marc%2Fdc58ef71019e5fa253f6ed12542e9beb06e19617%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:38ad1562ddf7f48911018680faac99be87d02455&xt=urn:btmh:1220a30302eff7a5ee566273a959713bfc842ba91f41a05cccb87d8832dae55d67a6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuri%2Fxlm-roberta-base-finetuned-marc%2Fdc58ef71019e5fa253f6ed12542e9beb06e19617%2F"
+  ],
+  "torrents": []
+}

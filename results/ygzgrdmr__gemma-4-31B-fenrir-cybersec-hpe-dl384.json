@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ygzgrdmr/gemma-4-31B-fenrir-cybersec-hpe-dl384",
+  "fetched_at": "2026-12-19T07:12:52.178669+00:00",
+  "owner": "ygzgrdmr",
+  "model": "gemma-4-31B-fenrir-cybersec-hpe-dl384",
+  "swarms": [
+    {
+      "id": "219e82a4-8276-482b-91ad-890944428bd0",
+      "revision": "d01ab72ff678af93bfeb6163395d13aaf7353c20",
+      "magnet": "",
+      "infohash": "de152d840f35cf0add30d8f3582c4f3e82a81662",
+      "license": "gemma",
+      "reviewedAt": "2026-12-17T05:24:32.595Z",
+      "infohashV2": "6dcc0e7beb93dc41848b94c9987a83ce63a062f7f2521f105a97f9aadc16a0e2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d01ab72ff678af93bfeb6163395d13aaf7353c20",
+      "infohash": "de152d840f35cf0add30d8f3582c4f3e82a81662",
+      "infohash_v2": "6dcc0e7beb93dc41848b94c9987a83ce63a062f7f2521f105a97f9aadc16a0e2",
+      "license": "gemma",
+      "reviewed_at": "2026-12-17T05:24:32.595Z",
+      "magnet": "magnet:?xt=urn:btih:de152d840f35cf0add30d8f3582c4f3e82a81662&dn=gemma-4-31B-fenrir-cybersec-hpe-dl384"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:de152d840f35cf0add30d8f3582c4f3e82a81662&dn=gemma-4-31B-fenrir-cybersec-hpe-dl384"
+  ],
+  "torrents": []
+}

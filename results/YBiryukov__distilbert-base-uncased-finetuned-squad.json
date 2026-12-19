@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YBiryukov/distilbert-base-uncased-finetuned-squad",
+  "fetched_at": "2026-12-19T06:59:06.643912+00:00",
+  "owner": "YBiryukov",
+  "model": "distilbert-base-uncased-finetuned-squad",
+  "swarms": [
+    {
+      "id": "9d8e9cc3-6e19-4136-a0e0-1f563ec50cc9",
+      "revision": "a098a3de6092ce173834b8885443848909706950",
+      "magnet": "magnet:?xt=urn:btih:e1e61951725a5cc1e593dcbaa0bb81dca59f7166&xt=urn:btmh:12204548c0ce4d8ce53ce8dccf18948ebaac4486ea7611cadd8adf559ed330776ae0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYBiryukov%2Fdistilbert-base-uncased-finetuned-squad%2Fa098a3de6092ce173834b8885443848909706950%2F",
+      "infohash": "e1e61951725a5cc1e593dcbaa0bb81dca59f7166",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T06:09:34.213Z",
+      "infohashV2": "4548c0ce4d8ce53ce8dccf18948ebaac4486ea7611cadd8adf559ed330776ae0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a098a3de6092ce173834b8885443848909706950",
+      "infohash": "e1e61951725a5cc1e593dcbaa0bb81dca59f7166",
+      "infohash_v2": "4548c0ce4d8ce53ce8dccf18948ebaac4486ea7611cadd8adf559ed330776ae0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T06:09:34.213Z",
+      "magnet": "magnet:?xt=urn:btih:e1e61951725a5cc1e593dcbaa0bb81dca59f7166&xt=urn:btmh:12204548c0ce4d8ce53ce8dccf18948ebaac4486ea7611cadd8adf559ed330776ae0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYBiryukov%2Fdistilbert-base-uncased-finetuned-squad%2Fa098a3de6092ce173834b8885443848909706950%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e1e61951725a5cc1e593dcbaa0bb81dca59f7166&xt=urn:btmh:12204548c0ce4d8ce53ce8dccf18948ebaac4486ea7611cadd8adf559ed330776ae0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYBiryukov%2Fdistilbert-base-uncased-finetuned-squad%2Fa098a3de6092ce173834b8885443848909706950%2F"
+  ],
+  "torrents": []
+}

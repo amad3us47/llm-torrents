@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YorkieOH10/granite-4.0-1b-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T07:43:54.557461+00:00",
+  "owner": "YorkieOH10",
+  "model": "granite-4.0-1b-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "5cb147e8-76bb-4845-8670-839e46e04bfb",
+      "revision": "51ae130dff15c89f5251d6f64afa8e4262055537",
+      "magnet": "magnet:?xt=urn:btih:da313b59c05b1aa5c4b52e95fcdc3164a89ac984&xt=urn:btmh:12204b1151d8ff1f3bd9638d4746ccdd593ea3f668c2c9e992d0f8c6413b32453fa1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2Fgranite-4.0-1b-Q8_0-GGUF%2F51ae130dff15c89f5251d6f64afa8e4262055537%2F",
+      "infohash": "da313b59c05b1aa5c4b52e95fcdc3164a89ac984",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:39:15.885Z",
+      "infohashV2": "4b1151d8ff1f3bd9638d4746ccdd593ea3f668c2c9e992d0f8c6413b32453fa1",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "51ae130dff15c89f5251d6f64afa8e4262055537",
+      "infohash": "da313b59c05b1aa5c4b52e95fcdc3164a89ac984",
+      "infohash_v2": "4b1151d8ff1f3bd9638d4746ccdd593ea3f668c2c9e992d0f8c6413b32453fa1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:39:15.885Z",
+      "magnet": "magnet:?xt=urn:btih:da313b59c05b1aa5c4b52e95fcdc3164a89ac984&xt=urn:btmh:12204b1151d8ff1f3bd9638d4746ccdd593ea3f668c2c9e992d0f8c6413b32453fa1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2Fgranite-4.0-1b-Q8_0-GGUF%2F51ae130dff15c89f5251d6f64afa8e4262055537%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:da313b59c05b1aa5c4b52e95fcdc3164a89ac984&xt=urn:btmh:12204b1151d8ff1f3bd9638d4746ccdd593ea3f668c2c9e992d0f8c6413b32453fa1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2Fgranite-4.0-1b-Q8_0-GGUF%2F51ae130dff15c89f5251d6f64afa8e4262055537%2F"
+  ],
+  "torrents": []
+}

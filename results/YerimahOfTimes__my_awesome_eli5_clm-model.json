@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YerimahOfTimes/my_awesome_eli5_clm-model",
+  "fetched_at": "2026-12-19T07:08:28.925442+00:00",
+  "owner": "YerimahOfTimes",
+  "model": "my_awesome_eli5_clm-model",
+  "swarms": [
+    {
+      "id": "cbb0d77d-60e7-4d5a-9b7b-939325104b3f",
+      "revision": "43608f6e3406309aae6fb7607d763e22ae01c8e7",
+      "magnet": "magnet:?xt=urn:btih:19456ba04f5b2a2da5a87daa676f486b3fc10bc9&xt=urn:btmh:1220442de43bb43568ef74901d8e4f0a5d71933a411b6e6ba8cc3183d2a2cc21a104&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYerimahOfTimes%2Fmy_awesome_eli5_clm-model%2F43608f6e3406309aae6fb7607d763e22ae01c8e7%2F",
+      "infohash": "19456ba04f5b2a2da5a87daa676f486b3fc10bc9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T09:23:01.483Z",
+      "infohashV2": "442de43bb43568ef74901d8e4f0a5d71933a411b6e6ba8cc3183d2a2cc21a104",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "43608f6e3406309aae6fb7607d763e22ae01c8e7",
+      "infohash": "19456ba04f5b2a2da5a87daa676f486b3fc10bc9",
+      "infohash_v2": "442de43bb43568ef74901d8e4f0a5d71933a411b6e6ba8cc3183d2a2cc21a104",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T09:23:01.483Z",
+      "magnet": "magnet:?xt=urn:btih:19456ba04f5b2a2da5a87daa676f486b3fc10bc9&xt=urn:btmh:1220442de43bb43568ef74901d8e4f0a5d71933a411b6e6ba8cc3183d2a2cc21a104&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYerimahOfTimes%2Fmy_awesome_eli5_clm-model%2F43608f6e3406309aae6fb7607d763e22ae01c8e7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:19456ba04f5b2a2da5a87daa676f486b3fc10bc9&xt=urn:btmh:1220442de43bb43568ef74901d8e4f0a5d71933a411b6e6ba8cc3183d2a2cc21a104&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYerimahOfTimes%2Fmy_awesome_eli5_clm-model%2F43608f6e3406309aae6fb7607d763e22ae01c8e7%2F"
+  ],
+  "torrents": []
+}

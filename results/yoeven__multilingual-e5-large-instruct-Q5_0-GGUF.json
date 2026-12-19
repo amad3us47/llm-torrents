@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoeven/multilingual-e5-large-instruct-Q5_0-GGUF",
+  "fetched_at": "2026-12-19T07:35:05.258455+00:00",
+  "owner": "yoeven",
+  "model": "multilingual-e5-large-instruct-Q5_0-GGUF",
+  "swarms": [
+    {
+      "id": "881462ce-55cd-4661-8785-746affd57ca5",
+      "revision": "cedb781fd371d97bd4e884db2bf32689b40ba5b7",
+      "magnet": "magnet:?xt=urn:btih:7d0fc6e4043a94646d7c781d59f04ec4bf9dbf56&xt=urn:btmh:1220452a30603324b937b163f2d0b7359aeed728d0f60c7ced7537a95923f2afbce2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoeven%2Fmultilingual-e5-large-instruct-Q5_0-GGUF%2Fcedb781fd371d97bd4e884db2bf32689b40ba5b7%2F",
+      "infohash": "7d0fc6e4043a94646d7c781d59f04ec4bf9dbf56",
+      "license": "mit",
+      "reviewedAt": "2026-12-09T07:09:00.420Z",
+      "infohashV2": "452a30603324b937b163f2d0b7359aeed728d0f60c7ced7537a95923f2afbce2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cedb781fd371d97bd4e884db2bf32689b40ba5b7",
+      "infohash": "7d0fc6e4043a94646d7c781d59f04ec4bf9dbf56",
+      "infohash_v2": "452a30603324b937b163f2d0b7359aeed728d0f60c7ced7537a95923f2afbce2",
+      "license": "mit",
+      "reviewed_at": "2026-12-09T07:09:00.420Z",
+      "magnet": "magnet:?xt=urn:btih:7d0fc6e4043a94646d7c781d59f04ec4bf9dbf56&xt=urn:btmh:1220452a30603324b937b163f2d0b7359aeed728d0f60c7ced7537a95923f2afbce2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoeven%2Fmultilingual-e5-large-instruct-Q5_0-GGUF%2Fcedb781fd371d97bd4e884db2bf32689b40ba5b7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7d0fc6e4043a94646d7c781d59f04ec4bf9dbf56&xt=urn:btmh:1220452a30603324b937b163f2d0b7359aeed728d0f60c7ced7537a95923f2afbce2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoeven%2Fmultilingual-e5-large-instruct-Q5_0-GGUF%2Fcedb781fd371d97bd4e884db2bf32689b40ba5b7%2F"
+  ],
+  "torrents": []
+}

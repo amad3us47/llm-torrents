@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-VL-8B-Instruct-QC",
+  "fetched_at": "2026-12-19T06:13:34.768587+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-VL-8B-Instruct-QC",
+  "swarms": [
+    {
+      "id": "2d7b0a9a-59f9-4c35-a7f3-0b2f963dc5e1",
+      "revision": "3ad39757eea7f352989cafbf076ea5cfc9b5077c",
+      "magnet": "magnet:?xt=urn:btih:25993fb12335cc4969b10e10fceb95e25e3e7009&xt=urn:btmh:1220255c496d445eb169f14556469c3117c80e89272b9a0c75fd0e168068e4417a99&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-8B-Instruct-QC%2F3ad39757eea7f352989cafbf076ea5cfc9b5077c%2F",
+      "infohash": "25993fb12335cc4969b10e10fceb95e25e3e7009",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T02:19:00.433Z",
+      "infohashV2": "255c496d445eb169f14556469c3117c80e89272b9a0c75fd0e168068e4417a99",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3ad39757eea7f352989cafbf076ea5cfc9b5077c",
+      "infohash": "25993fb12335cc4969b10e10fceb95e25e3e7009",
+      "infohash_v2": "255c496d445eb169f14556469c3117c80e89272b9a0c75fd0e168068e4417a99",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T02:19:00.433Z",
+      "magnet": "magnet:?xt=urn:btih:25993fb12335cc4969b10e10fceb95e25e3e7009&xt=urn:btmh:1220255c496d445eb169f14556469c3117c80e89272b9a0c75fd0e168068e4417a99&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-8B-Instruct-QC%2F3ad39757eea7f352989cafbf076ea5cfc9b5077c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:25993fb12335cc4969b10e10fceb95e25e3e7009&xt=urn:btmh:1220255c496d445eb169f14556469c3117c80e89272b9a0c75fd0e168068e4417a99&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-8B-Instruct-QC%2F3ad39757eea7f352989cafbf076ea5cfc9b5077c%2F"
+  ],
+  "torrents": []
+}

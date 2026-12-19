@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeroAgency/Zero-Mistral-Small-24B-Instruct-2501",
+  "fetched_at": "2026-12-19T09:20:56.371071+00:00",
+  "owner": "ZeroAgency",
+  "model": "Zero-Mistral-Small-24B-Instruct-2501",
+  "swarms": [
+    {
+      "id": "1d6a6e12-981a-4be0-ad97-a58c8bfe98b5",
+      "revision": "a49646d8be772926ecdd0eef8c9f4c022fc52953",
+      "magnet": "magnet:?xt=urn:btih:2f3280d8dce0fea489b44daad5d4c4a529429707&xt=urn:btmh:1220606813ca15109459b55ed25d43c93a85dfa18b02a0b191930a3ad58bb2f4fabc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2FZero-Mistral-Small-24B-Instruct-2501%2Fa49646d8be772926ecdd0eef8c9f4c022fc52953%2F",
+      "infohash": "2f3280d8dce0fea489b44daad5d4c4a529429707",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T07:16:15.650Z",
+      "infohashV2": "606813ca15109459b55ed25d43c93a85dfa18b02a0b191930a3ad58bb2f4fabc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a49646d8be772926ecdd0eef8c9f4c022fc52953",
+      "infohash": "2f3280d8dce0fea489b44daad5d4c4a529429707",
+      "infohash_v2": "606813ca15109459b55ed25d43c93a85dfa18b02a0b191930a3ad58bb2f4fabc",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T07:16:15.650Z",
+      "magnet": "magnet:?xt=urn:btih:2f3280d8dce0fea489b44daad5d4c4a529429707&xt=urn:btmh:1220606813ca15109459b55ed25d43c93a85dfa18b02a0b191930a3ad58bb2f4fabc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2FZero-Mistral-Small-24B-Instruct-2501%2Fa49646d8be772926ecdd0eef8c9f4c022fc52953%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2f3280d8dce0fea489b44daad5d4c4a529429707&xt=urn:btmh:1220606813ca15109459b55ed25d43c93a85dfa18b02a0b191930a3ad58bb2f4fabc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2FZero-Mistral-Small-24B-Instruct-2501%2Fa49646d8be772926ecdd0eef8c9f4c022fc52953%2F"
+  ],
+  "torrents": []
+}

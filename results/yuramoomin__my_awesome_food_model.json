@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuramoomin/my_awesome_food_model",
+  "fetched_at": "2026-12-19T08:36:40.859950+00:00",
+  "owner": "yuramoomin",
+  "model": "my_awesome_food_model",
+  "swarms": [
+    {
+      "id": "d67713c3-ef87-4aea-ac25-c89d7fabc5a3",
+      "revision": "9407b71657dd63278716626ad208f0e0c6494179",
+      "magnet": "magnet:?xt=urn:btih:61e7ceb01ab2053da130ee1de1f8f109818f15c3&xt=urn:btmh:122002cfbbdca38ac1c357b7f003b69c61df1fdc70470eb1048bd28bac6b47087692&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuramoomin%2Fmy_awesome_food_model%2F9407b71657dd63278716626ad208f0e0c6494179%2F",
+      "infohash": "61e7ceb01ab2053da130ee1de1f8f109818f15c3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:25:13.231Z",
+      "infohashV2": "02cfbbdca38ac1c357b7f003b69c61df1fdc70470eb1048bd28bac6b47087692",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9407b71657dd63278716626ad208f0e0c6494179",
+      "infohash": "61e7ceb01ab2053da130ee1de1f8f109818f15c3",
+      "infohash_v2": "02cfbbdca38ac1c357b7f003b69c61df1fdc70470eb1048bd28bac6b47087692",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:25:13.231Z",
+      "magnet": "magnet:?xt=urn:btih:61e7ceb01ab2053da130ee1de1f8f109818f15c3&xt=urn:btmh:122002cfbbdca38ac1c357b7f003b69c61df1fdc70470eb1048bd28bac6b47087692&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuramoomin%2Fmy_awesome_food_model%2F9407b71657dd63278716626ad208f0e0c6494179%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:61e7ceb01ab2053da130ee1de1f8f109818f15c3&xt=urn:btmh:122002cfbbdca38ac1c357b7f003b69c61df1fdc70470eb1048bd28bac6b47087692&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuramoomin%2Fmy_awesome_food_model%2F9407b71657dd63278716626ad208f0e0c6494179%2F"
+  ],
+  "torrents": []
+}

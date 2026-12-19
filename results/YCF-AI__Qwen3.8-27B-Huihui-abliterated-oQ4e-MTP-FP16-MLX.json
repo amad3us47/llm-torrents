@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YCF-AI/Qwen3.8-27B-Huihui-abliterated-oQ4e-MTP-FP16-MLX",
+  "fetched_at": "2026-12-19T06:59:37.411950+00:00",
+  "owner": "YCF-AI",
+  "model": "Qwen3.8-27B-Huihui-abliterated-oQ4e-MTP-FP16-MLX",
+  "swarms": [
+    {
+      "id": "a92e6832-8272-4634-b08e-124b8843ac1e",
+      "revision": "b2719718074321d1313f32cb40f92c38c2c481af",
+      "magnet": "magnet:?xt=urn:btih:97e696311a152b32b02cf2e8225f8c3425e3b30a&xt=urn:btmh:12201c0d78d436b58020ea2c08e54314bc02c89df2010b12da82b781d52d393beda7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FQwen3.8-27B-Huihui-abliterated-oQ4e-MTP-FP16-MLX%2Fb2719718074321d1313f32cb40f92c38c2c481af%2F",
+      "infohash": "97e696311a152b32b02cf2e8225f8c3425e3b30a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T09:32:21.192Z",
+      "infohashV2": "1c0d78d436b58020ea2c08e54314bc02c89df2010b12da82b781d52d393beda7",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b2719718074321d1313f32cb40f92c38c2c481af",
+      "infohash": "97e696311a152b32b02cf2e8225f8c3425e3b30a",
+      "infohash_v2": "1c0d78d436b58020ea2c08e54314bc02c89df2010b12da82b781d52d393beda7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T09:32:21.192Z",
+      "magnet": "magnet:?xt=urn:btih:97e696311a152b32b02cf2e8225f8c3425e3b30a&xt=urn:btmh:12201c0d78d436b58020ea2c08e54314bc02c89df2010b12da82b781d52d393beda7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FQwen3.8-27B-Huihui-abliterated-oQ4e-MTP-FP16-MLX%2Fb2719718074321d1313f32cb40f92c38c2c481af%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:97e696311a152b32b02cf2e8225f8c3425e3b30a&xt=urn:btmh:12201c0d78d436b58020ea2c08e54314bc02c89df2010b12da82b781d52d393beda7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCF-AI%2FQwen3.8-27B-Huihui-abliterated-oQ4e-MTP-FP16-MLX%2Fb2719718074321d1313f32cb40f92c38c2c481af%2F"
+  ],
+  "torrents": []
+}

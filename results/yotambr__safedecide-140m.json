@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yotambr/safedecide-140m",
+  "fetched_at": "2026-12-19T07:47:55.185805+00:00",
+  "owner": "yotambr",
+  "model": "safedecide-140m",
+  "swarms": [
+    {
+      "id": "7ecb6099-30e5-4767-8891-34648e189bde",
+      "revision": "b177358c8d3f01c5ae564d837db61dd7cc0007af",
+      "magnet": "magnet:?xt=urn:btih:14ac9041147e24121166bc892171401f87ada2a4&xt=urn:btmh:1220ee886c7e154b4ee2fcef1593d12a81eeb34c0bb6df2ea1e3cd34ea9382f0dc08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyotambr%2Fsafedecide-140m%2Fb177358c8d3f01c5ae564d837db61dd7cc0007af%2F",
+      "infohash": "14ac9041147e24121166bc892171401f87ada2a4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T05:57:13.109Z",
+      "infohashV2": "ee886c7e154b4ee2fcef1593d12a81eeb34c0bb6df2ea1e3cd34ea9382f0dc08",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b177358c8d3f01c5ae564d837db61dd7cc0007af",
+      "infohash": "14ac9041147e24121166bc892171401f87ada2a4",
+      "infohash_v2": "ee886c7e154b4ee2fcef1593d12a81eeb34c0bb6df2ea1e3cd34ea9382f0dc08",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T05:57:13.109Z",
+      "magnet": "magnet:?xt=urn:btih:14ac9041147e24121166bc892171401f87ada2a4&xt=urn:btmh:1220ee886c7e154b4ee2fcef1593d12a81eeb34c0bb6df2ea1e3cd34ea9382f0dc08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyotambr%2Fsafedecide-140m%2Fb177358c8d3f01c5ae564d837db61dd7cc0007af%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:14ac9041147e24121166bc892171401f87ada2a4&xt=urn:btmh:1220ee886c7e154b4ee2fcef1593d12a81eeb34c0bb6df2ea1e3cd34ea9382f0dc08&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyotambr%2Fsafedecide-140m%2Fb177358c8d3f01c5ae564d837db61dd7cc0007af%2F"
+  ],
+  "torrents": []
+}

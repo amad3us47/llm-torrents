@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeRyeongLee/albert-base-v2-finetuned-filtered-0609",
+  "fetched_at": "2026-12-19T07:08:52.575717+00:00",
+  "owner": "YeRyeongLee",
+  "model": "albert-base-v2-finetuned-filtered-0609",
+  "swarms": [
+    {
+      "id": "0d760052-2de8-4513-9b51-06f36c58e089",
+      "revision": "90cc520a57070352b952b0584877a5b9d9739e3d",
+      "magnet": "magnet:?xt=urn:btih:7867266c5355a8249d083642ee6e513ef8e0b178&xt=urn:btmh:1220881357b2942fe2c2fd6aff486a179b43cd579493f23b6a5973a14e050852c8d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Falbert-base-v2-finetuned-filtered-0609%2F90cc520a57070352b952b0584877a5b9d9739e3d%2F",
+      "infohash": "7867266c5355a8249d083642ee6e513ef8e0b178",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-01T06:56:25.694Z",
+      "infohashV2": "881357b2942fe2c2fd6aff486a179b43cd579493f23b6a5973a14e050852c8d3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "90cc520a57070352b952b0584877a5b9d9739e3d",
+      "infohash": "7867266c5355a8249d083642ee6e513ef8e0b178",
+      "infohash_v2": "881357b2942fe2c2fd6aff486a179b43cd579493f23b6a5973a14e050852c8d3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-01T06:56:25.694Z",
+      "magnet": "magnet:?xt=urn:btih:7867266c5355a8249d083642ee6e513ef8e0b178&xt=urn:btmh:1220881357b2942fe2c2fd6aff486a179b43cd579493f23b6a5973a14e050852c8d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Falbert-base-v2-finetuned-filtered-0609%2F90cc520a57070352b952b0584877a5b9d9739e3d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7867266c5355a8249d083642ee6e513ef8e0b178&xt=urn:btmh:1220881357b2942fe2c2fd6aff486a179b43cd579493f23b6a5973a14e050852c8d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Falbert-base-v2-finetuned-filtered-0609%2F90cc520a57070352b952b0584877a5b9d9739e3d%2F"
+  ],
+  "torrents": []
+}

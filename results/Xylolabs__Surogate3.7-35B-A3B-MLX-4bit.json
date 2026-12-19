@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Surogate3.7-35B-A3B-MLX-4bit",
+  "fetched_at": "2026-12-19T06:17:39.839942+00:00",
+  "owner": "Xylolabs",
+  "model": "Surogate3.7-35B-A3B-MLX-4bit",
+  "swarms": [
+    {
+      "id": "5df5a037-572a-4c12-82fd-d84a86b77d97",
+      "revision": "a518e3c53b9c909bce580af2e46a5bba6a7d1e00",
+      "magnet": "magnet:?xt=urn:btih:6ed322bc9825f9f3512ca839c52237e98d4b2c81&xt=urn:btmh:1220901b275a1d4e989bbd6911cc0978447efee063ac051d8c4c08e1f40d4f9f9066&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSurogate3.7-35B-A3B-MLX-4bit%2Fa518e3c53b9c909bce580af2e46a5bba6a7d1e00%2F",
+      "infohash": "6ed322bc9825f9f3512ca839c52237e98d4b2c81",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:44:03.577Z",
+      "infohashV2": "901b275a1d4e989bbd6911cc0978447efee063ac051d8c4c08e1f40d4f9f9066",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a518e3c53b9c909bce580af2e46a5bba6a7d1e00",
+      "infohash": "6ed322bc9825f9f3512ca839c52237e98d4b2c81",
+      "infohash_v2": "901b275a1d4e989bbd6911cc0978447efee063ac051d8c4c08e1f40d4f9f9066",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:44:03.577Z",
+      "magnet": "magnet:?xt=urn:btih:6ed322bc9825f9f3512ca839c52237e98d4b2c81&xt=urn:btmh:1220901b275a1d4e989bbd6911cc0978447efee063ac051d8c4c08e1f40d4f9f9066&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSurogate3.7-35B-A3B-MLX-4bit%2Fa518e3c53b9c909bce580af2e46a5bba6a7d1e00%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6ed322bc9825f9f3512ca839c52237e98d4b2c81&xt=urn:btmh:1220901b275a1d4e989bbd6911cc0978447efee063ac051d8c4c08e1f40d4f9f9066&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSurogate3.7-35B-A3B-MLX-4bit%2Fa518e3c53b9c909bce580af2e46a5bba6a7d1e00%2F"
+  ],
+  "torrents": []
+}

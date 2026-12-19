@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuygg/all-MiniLM-L6-v2",
+  "fetched_at": "2026-12-19T08:44:51.503117+00:00",
+  "owner": "yuygg",
+  "model": "all-MiniLM-L6-v2",
+  "swarms": [
+    {
+      "id": "b2744109-640c-4b99-a633-52ab71b2d802",
+      "revision": "0b16e574698c4d4e0790b44f5768be851d310933",
+      "magnet": "magnet:?xt=urn:btih:b61d25dc6c38b5e7bb0c5b2e6b9262a6486a88b9&xt=urn:btmh:12202760b6e790c67b2f9693a3d179ad8b9dae15d91b13ad048054f5014542fe0cb5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuygg%2Fall-MiniLM-L6-v2%2F0b16e574698c4d4e0790b44f5768be851d310933%2F",
+      "infohash": "b61d25dc6c38b5e7bb0c5b2e6b9262a6486a88b9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-01T00:03:12.432Z",
+      "infohashV2": "2760b6e790c67b2f9693a3d179ad8b9dae15d91b13ad048054f5014542fe0cb5",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0b16e574698c4d4e0790b44f5768be851d310933",
+      "infohash": "b61d25dc6c38b5e7bb0c5b2e6b9262a6486a88b9",
+      "infohash_v2": "2760b6e790c67b2f9693a3d179ad8b9dae15d91b13ad048054f5014542fe0cb5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-01T00:03:12.432Z",
+      "magnet": "magnet:?xt=urn:btih:b61d25dc6c38b5e7bb0c5b2e6b9262a6486a88b9&xt=urn:btmh:12202760b6e790c67b2f9693a3d179ad8b9dae15d91b13ad048054f5014542fe0cb5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuygg%2Fall-MiniLM-L6-v2%2F0b16e574698c4d4e0790b44f5768be851d310933%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b61d25dc6c38b5e7bb0c5b2e6b9262a6486a88b9&xt=urn:btmh:12202760b6e790c67b2f9693a3d179ad8b9dae15d91b13ad048054f5014542fe0cb5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuygg%2Fall-MiniLM-L6-v2%2F0b16e574698c4d4e0790b44f5768be851d310933%2F"
+  ],
+  "torrents": []
+}

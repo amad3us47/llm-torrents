@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yadavkapil7155/Falcon3-10B-Instruct-GGUF",
+  "fetched_at": "2026-12-19T06:23:07.796872+00:00",
+  "owner": "yadavkapil7155",
+  "model": "Falcon3-10B-Instruct-GGUF",
+  "swarms": [
+    {
+      "id": "87b5daf7-0c5d-4365-ac10-b8d75d6ac51d",
+      "revision": "586bb88249c0a5b9f8d7201ed4b972d1cf82b3f3",
+      "magnet": "magnet:?xt=urn:btih:7da2adfb6c90344ef3c798770cc54dfa53b3955d&xt=urn:btmh:1220e3c34376644e073f29c04aa6c91401771897bceacc188c6acf6a8f684b1e2882&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyadavkapil7155%2FFalcon3-10B-Instruct-GGUF%2F586bb88249c0a5b9f8d7201ed4b972d1cf82b3f3%2F",
+      "infohash": "7da2adfb6c90344ef3c798770cc54dfa53b3955d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T02:31:59.975Z",
+      "infohashV2": "e3c34376644e073f29c04aa6c91401771897bceacc188c6acf6a8f684b1e2882",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "586bb88249c0a5b9f8d7201ed4b972d1cf82b3f3",
+      "infohash": "7da2adfb6c90344ef3c798770cc54dfa53b3955d",
+      "infohash_v2": "e3c34376644e073f29c04aa6c91401771897bceacc188c6acf6a8f684b1e2882",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T02:31:59.975Z",
+      "magnet": "magnet:?xt=urn:btih:7da2adfb6c90344ef3c798770cc54dfa53b3955d&xt=urn:btmh:1220e3c34376644e073f29c04aa6c91401771897bceacc188c6acf6a8f684b1e2882&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyadavkapil7155%2FFalcon3-10B-Instruct-GGUF%2F586bb88249c0a5b9f8d7201ed4b972d1cf82b3f3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7da2adfb6c90344ef3c798770cc54dfa53b3955d&xt=urn:btmh:1220e3c34376644e073f29c04aa6c91401771897bceacc188c6acf6a8f684b1e2882&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyadavkapil7155%2FFalcon3-10B-Instruct-GGUF%2F586bb88249c0a5b9f8d7201ed4b972d1cf82b3f3%2F"
+  ],
+  "torrents": []
+}

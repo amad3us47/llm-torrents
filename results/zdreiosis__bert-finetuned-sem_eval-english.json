@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zdreiosis/bert-finetuned-sem_eval-english",
+  "fetched_at": "2026-12-19T09:02:33.641672+00:00",
+  "owner": "zdreiosis",
+  "model": "bert-finetuned-sem_eval-english",
+  "swarms": [
+    {
+      "id": "cf65fca4-2b73-42fe-a6ba-1ca96c7b1dc2",
+      "revision": "900ee6cf8545751a3d1b53a8e30f48d3e9476be4",
+      "magnet": "magnet:?xt=urn:btih:701839ff7f4cb7606cb3be6b00ccef8b644cad89&xt=urn:btmh:122042cf66468000b0f1f71cfd3dcef337c988a739d9ee66be009deee83789b5ca23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdreiosis%2Fbert-finetuned-sem_eval-english%2F900ee6cf8545751a3d1b53a8e30f48d3e9476be4%2F",
+      "infohash": "701839ff7f4cb7606cb3be6b00ccef8b644cad89",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T09:51:19.989Z",
+      "infohashV2": "42cf66468000b0f1f71cfd3dcef337c988a739d9ee66be009deee83789b5ca23",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "900ee6cf8545751a3d1b53a8e30f48d3e9476be4",
+      "infohash": "701839ff7f4cb7606cb3be6b00ccef8b644cad89",
+      "infohash_v2": "42cf66468000b0f1f71cfd3dcef337c988a739d9ee66be009deee83789b5ca23",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T09:51:19.989Z",
+      "magnet": "magnet:?xt=urn:btih:701839ff7f4cb7606cb3be6b00ccef8b644cad89&xt=urn:btmh:122042cf66468000b0f1f71cfd3dcef337c988a739d9ee66be009deee83789b5ca23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdreiosis%2Fbert-finetuned-sem_eval-english%2F900ee6cf8545751a3d1b53a8e30f48d3e9476be4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:701839ff7f4cb7606cb3be6b00ccef8b644cad89&xt=urn:btmh:122042cf66468000b0f1f71cfd3dcef337c988a739d9ee66be009deee83789b5ca23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdreiosis%2Fbert-finetuned-sem_eval-english%2F900ee6cf8545751a3d1b53a8e30f48d3e9476be4%2F"
+  ],
+  "torrents": []
+}

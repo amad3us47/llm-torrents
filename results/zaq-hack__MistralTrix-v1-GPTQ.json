@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaq-hack/MistralTrix-v1-GPTQ",
+  "fetched_at": "2026-12-19T08:58:45.677417+00:00",
+  "owner": "zaq-hack",
+  "model": "MistralTrix-v1-GPTQ",
+  "swarms": [
+    {
+      "id": "2db7f38b-794a-4352-be3c-a6be3cc8659b",
+      "revision": "467c42e2977112fe6e3e69b649a5428273c17ee1",
+      "magnet": "magnet:?xt=urn:btih:16634657a765dc4f22132139f7ceea4158d4c5df&xt=urn:btmh:12207fd3e582597a5b3d58859df608ce09a8ce566f28547141146b01ae1fbe85c916&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaq-hack%2FMistralTrix-v1-GPTQ%2F467c42e2977112fe6e3e69b649a5428273c17ee1%2F",
+      "infohash": "16634657a765dc4f22132139f7ceea4158d4c5df",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T17:45:44.972Z",
+      "infohashV2": "7fd3e582597a5b3d58859df608ce09a8ce566f28547141146b01ae1fbe85c916",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "467c42e2977112fe6e3e69b649a5428273c17ee1",
+      "infohash": "16634657a765dc4f22132139f7ceea4158d4c5df",
+      "infohash_v2": "7fd3e582597a5b3d58859df608ce09a8ce566f28547141146b01ae1fbe85c916",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T17:45:44.972Z",
+      "magnet": "magnet:?xt=urn:btih:16634657a765dc4f22132139f7ceea4158d4c5df&xt=urn:btmh:12207fd3e582597a5b3d58859df608ce09a8ce566f28547141146b01ae1fbe85c916&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaq-hack%2FMistralTrix-v1-GPTQ%2F467c42e2977112fe6e3e69b649a5428273c17ee1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:16634657a765dc4f22132139f7ceea4158d4c5df&xt=urn:btmh:12207fd3e582597a5b3d58859df608ce09a8ce566f28547141146b01ae1fbe85c916&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaq-hack%2FMistralTrix-v1-GPTQ%2F467c42e2977112fe6e3e69b649a5428273c17ee1%2F"
+  ],
+  "torrents": []
+}

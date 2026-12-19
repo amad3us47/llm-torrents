@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xyzhang626/dinov2-base-patch16-256",
+  "fetched_at": "2026-12-19T06:20:33.526558+00:00",
+  "owner": "xyzhang626",
+  "model": "dinov2-base-patch16-256",
+  "swarms": [
+    {
+      "id": "2b91bf96-a40f-448e-b335-2fa363ff9220",
+      "revision": "3d819e4c28f8e2899576d2f5ec58924004c4550f",
+      "magnet": "magnet:?xt=urn:btih:507aa4929b79a750174f0488340a2351c7b70fd4&xt=urn:btmh:1220eff916d816203a648ad407e33a4103a5a6b8aaa14631bb5af6521b5b53d53aaf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyzhang626%2Fdinov2-base-patch16-256%2F3d819e4c28f8e2899576d2f5ec58924004c4550f%2F",
+      "infohash": "507aa4929b79a750174f0488340a2351c7b70fd4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T05:33:43.197Z",
+      "infohashV2": "eff916d816203a648ad407e33a4103a5a6b8aaa14631bb5af6521b5b53d53aaf",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3d819e4c28f8e2899576d2f5ec58924004c4550f",
+      "infohash": "507aa4929b79a750174f0488340a2351c7b70fd4",
+      "infohash_v2": "eff916d816203a648ad407e33a4103a5a6b8aaa14631bb5af6521b5b53d53aaf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T05:33:43.197Z",
+      "magnet": "magnet:?xt=urn:btih:507aa4929b79a750174f0488340a2351c7b70fd4&xt=urn:btmh:1220eff916d816203a648ad407e33a4103a5a6b8aaa14631bb5af6521b5b53d53aaf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyzhang626%2Fdinov2-base-patch16-256%2F3d819e4c28f8e2899576d2f5ec58924004c4550f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:507aa4929b79a750174f0488340a2351c7b70fd4&xt=urn:btmh:1220eff916d816203a648ad407e33a4103a5a6b8aaa14631bb5af6521b5b53d53aaf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyzhang626%2Fdinov2-base-patch16-256%2F3d819e4c28f8e2899576d2f5ec58924004c4550f%2F"
+  ],
+  "torrents": []
+}

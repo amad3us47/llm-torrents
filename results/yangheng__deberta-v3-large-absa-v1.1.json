@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangheng/deberta-v3-large-absa-v1.1",
+  "fetched_at": "2026-12-19T06:43:42.524456+00:00",
+  "owner": "yangheng",
+  "model": "deberta-v3-large-absa-v1.1",
+  "swarms": [
+    {
+      "id": "957404da-76d1-4d6c-866d-31fb3ecd4050",
+      "revision": "45cff78c46ca96d6fb6b5c40f2bd6943837cf7c8",
+      "magnet": "magnet:?xt=urn:btih:695c831a1ead7a3ce7fa2c57e5e52f1f6140e567&xt=urn:btmh:1220b7d9638774e4e3d36a9513de7f8ac7be29ba6f77e88f3347498236ad2c5b9c87&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2Fdeberta-v3-large-absa-v1.1%2F45cff78c46ca96d6fb6b5c40f2bd6943837cf7c8%2F",
+      "infohash": "695c831a1ead7a3ce7fa2c57e5e52f1f6140e567",
+      "license": "mit",
+      "reviewedAt": "2026-11-17T07:54:34.410Z",
+      "infohashV2": "b7d9638774e4e3d36a9513de7f8ac7be29ba6f77e88f3347498236ad2c5b9c87",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "45cff78c46ca96d6fb6b5c40f2bd6943837cf7c8",
+      "infohash": "695c831a1ead7a3ce7fa2c57e5e52f1f6140e567",
+      "infohash_v2": "b7d9638774e4e3d36a9513de7f8ac7be29ba6f77e88f3347498236ad2c5b9c87",
+      "license": "mit",
+      "reviewed_at": "2026-11-17T07:54:34.410Z",
+      "magnet": "magnet:?xt=urn:btih:695c831a1ead7a3ce7fa2c57e5e52f1f6140e567&xt=urn:btmh:1220b7d9638774e4e3d36a9513de7f8ac7be29ba6f77e88f3347498236ad2c5b9c87&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2Fdeberta-v3-large-absa-v1.1%2F45cff78c46ca96d6fb6b5c40f2bd6943837cf7c8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:695c831a1ead7a3ce7fa2c57e5e52f1f6140e567&xt=urn:btmh:1220b7d9638774e4e3d36a9513de7f8ac7be29ba6f77e88f3347498236ad2c5b9c87&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2Fdeberta-v3-large-absa-v1.1%2F45cff78c46ca96d6fb6b5c40f2bd6943837cf7c8%2F"
+  ],
+  "torrents": []
+}

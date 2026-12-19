@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/rf-detr-small-ONNX",
+  "fetched_at": "2026-12-19T07:56:06.469873+00:00",
+  "owner": "Younicorn",
+  "model": "rf-detr-small-ONNX",
+  "swarms": [
+    {
+      "id": "9dcdd954-e8cc-4bc6-b3fd-a1978beb2d19",
+      "revision": "f9dc0a62e0a715fd50bc5c6579eb6e1d0d2269a9",
+      "magnet": "magnet:?xt=urn:btih:9e08e1b622b7d8354ec56591ff9a7340f5ace960&xt=urn:btmh:122032f8986fb9097f03fcf6024102821f5f76e4155cf8856aabae64225386502f90&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frf-detr-small-ONNX%2Ff9dc0a62e0a715fd50bc5c6579eb6e1d0d2269a9%2F",
+      "infohash": "9e08e1b622b7d8354ec56591ff9a7340f5ace960",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T02:42:26.975Z",
+      "infohashV2": "32f8986fb9097f03fcf6024102821f5f76e4155cf8856aabae64225386502f90",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f9dc0a62e0a715fd50bc5c6579eb6e1d0d2269a9",
+      "infohash": "9e08e1b622b7d8354ec56591ff9a7340f5ace960",
+      "infohash_v2": "32f8986fb9097f03fcf6024102821f5f76e4155cf8856aabae64225386502f90",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T02:42:26.975Z",
+      "magnet": "magnet:?xt=urn:btih:9e08e1b622b7d8354ec56591ff9a7340f5ace960&xt=urn:btmh:122032f8986fb9097f03fcf6024102821f5f76e4155cf8856aabae64225386502f90&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frf-detr-small-ONNX%2Ff9dc0a62e0a715fd50bc5c6579eb6e1d0d2269a9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9e08e1b622b7d8354ec56591ff9a7340f5ace960&xt=urn:btmh:122032f8986fb9097f03fcf6024102821f5f76e4155cf8856aabae64225386502f90&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frf-detr-small-ONNX%2Ff9dc0a62e0a715fd50bc5c6579eb6e1d0d2269a9%2F"
+  ],
+  "torrents": []
+}

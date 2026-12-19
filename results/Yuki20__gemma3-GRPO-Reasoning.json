@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuki20/gemma3-GRPO-Reasoning",
+  "fetched_at": "2026-12-19T08:31:07.383579+00:00",
+  "owner": "Yuki20",
+  "model": "gemma3-GRPO-Reasoning",
+  "swarms": [
+    {
+      "id": "f53d08de-0864-466f-a0e4-7dc5f006eb00",
+      "revision": "757481b2b42012945589493c0f0bf276ce7e3cb0",
+      "magnet": "magnet:?xt=urn:btih:57dc0d82289bf27593350316de31be1dc7c35941&xt=urn:btmh:1220db02a0b0e803c0354c8dec9a30e25f42ac607b2491411de796c39f76d3e3a424&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fgemma3-GRPO-Reasoning%2F757481b2b42012945589493c0f0bf276ce7e3cb0%2F",
+      "infohash": "57dc0d82289bf27593350316de31be1dc7c35941",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:48:08.785Z",
+      "infohashV2": "db02a0b0e803c0354c8dec9a30e25f42ac607b2491411de796c39f76d3e3a424",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "757481b2b42012945589493c0f0bf276ce7e3cb0",
+      "infohash": "57dc0d82289bf27593350316de31be1dc7c35941",
+      "infohash_v2": "db02a0b0e803c0354c8dec9a30e25f42ac607b2491411de796c39f76d3e3a424",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:48:08.785Z",
+      "magnet": "magnet:?xt=urn:btih:57dc0d82289bf27593350316de31be1dc7c35941&xt=urn:btmh:1220db02a0b0e803c0354c8dec9a30e25f42ac607b2491411de796c39f76d3e3a424&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fgemma3-GRPO-Reasoning%2F757481b2b42012945589493c0f0bf276ce7e3cb0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:57dc0d82289bf27593350316de31be1dc7c35941&xt=urn:btmh:1220db02a0b0e803c0354c8dec9a30e25f42ac607b2491411de796c39f76d3e3a424&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fgemma3-GRPO-Reasoning%2F757481b2b42012945589493c0f0bf276ce7e3cb0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yostaa/bookcafefinetuned",
+  "fetched_at": "2026-12-19T07:47:43.281202+00:00",
+  "owner": "yostaa",
+  "model": "bookcafefinetuned",
+  "swarms": [
+    {
+      "id": "6555177b-ba43-4fed-9787-2499c4dfa332",
+      "revision": "488a0dd452dff5bf35e52187db40682b4aee0d5c",
+      "magnet": "magnet:?xt=urn:btih:9cfe14bf319539bf089aba9f9b1c4d954bfffe6b&xt=urn:btmh:12207be6b38e0c342f7ae0f0c4e7d05cbdb3d2493df672d38a3eae69b94fcffb04f1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyostaa%2Fbookcafefinetuned%2F488a0dd452dff5bf35e52187db40682b4aee0d5c%2F",
+      "infohash": "9cfe14bf319539bf089aba9f9b1c4d954bfffe6b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T22:56:23.610Z",
+      "infohashV2": "7be6b38e0c342f7ae0f0c4e7d05cbdb3d2493df672d38a3eae69b94fcffb04f1",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "488a0dd452dff5bf35e52187db40682b4aee0d5c",
+      "infohash": "9cfe14bf319539bf089aba9f9b1c4d954bfffe6b",
+      "infohash_v2": "7be6b38e0c342f7ae0f0c4e7d05cbdb3d2493df672d38a3eae69b94fcffb04f1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T22:56:23.610Z",
+      "magnet": "magnet:?xt=urn:btih:9cfe14bf319539bf089aba9f9b1c4d954bfffe6b&xt=urn:btmh:12207be6b38e0c342f7ae0f0c4e7d05cbdb3d2493df672d38a3eae69b94fcffb04f1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyostaa%2Fbookcafefinetuned%2F488a0dd452dff5bf35e52187db40682b4aee0d5c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9cfe14bf319539bf089aba9f9b1c4d954bfffe6b&xt=urn:btmh:12207be6b38e0c342f7ae0f0c4e7d05cbdb3d2493df672d38a3eae69b94fcffb04f1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyostaa%2Fbookcafefinetuned%2F488a0dd452dff5bf35e52187db40682b4aee0d5c%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yjoonjang/preranker-v1",
+  "fetched_at": "2026-12-19T07:25:44.991312+00:00",
+  "owner": "yjoonjang",
+  "model": "preranker-v1",
+  "swarms": [
+    {
+      "id": "af3d3180-1f4d-43af-ba24-98a0699d6b0c",
+      "revision": "c4ad9c8f4b094eef4a6c299ae2edb7594b6e6dfe",
+      "magnet": "magnet:?xt=urn:btih:cf81678c80ee0c4346b982853989aed5cd8c4ab5&xt=urn:btmh:12205be6613ffd5ebda134b1d799c40eda592c7ad2f36a4e94bd680876b9f8c00c05&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjoonjang%2Fpreranker-v1%2Fc4ad9c8f4b094eef4a6c299ae2edb7594b6e6dfe%2F",
+      "infohash": "cf81678c80ee0c4346b982853989aed5cd8c4ab5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-01T18:22:39.978Z",
+      "infohashV2": "5be6613ffd5ebda134b1d799c40eda592c7ad2f36a4e94bd680876b9f8c00c05",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c4ad9c8f4b094eef4a6c299ae2edb7594b6e6dfe",
+      "infohash": "cf81678c80ee0c4346b982853989aed5cd8c4ab5",
+      "infohash_v2": "5be6613ffd5ebda134b1d799c40eda592c7ad2f36a4e94bd680876b9f8c00c05",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-01T18:22:39.978Z",
+      "magnet": "magnet:?xt=urn:btih:cf81678c80ee0c4346b982853989aed5cd8c4ab5&xt=urn:btmh:12205be6613ffd5ebda134b1d799c40eda592c7ad2f36a4e94bd680876b9f8c00c05&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjoonjang%2Fpreranker-v1%2Fc4ad9c8f4b094eef4a6c299ae2edb7594b6e6dfe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cf81678c80ee0c4346b982853989aed5cd8c4ab5&xt=urn:btmh:12205be6613ffd5ebda134b1d799c40eda592c7ad2f36a4e94bd680876b9f8c00c05&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjoonjang%2Fpreranker-v1%2Fc4ad9c8f4b094eef4a6c299ae2edb7594b6e6dfe%2F"
+  ],
+  "torrents": []
+}

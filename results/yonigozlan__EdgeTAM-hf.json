@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yonigozlan/EdgeTAM-hf",
+  "fetched_at": "2026-12-19T07:41:06.665022+00:00",
+  "owner": "yonigozlan",
+  "model": "EdgeTAM-hf",
+  "swarms": [
+    {
+      "id": "6b86c7a3-7876-4b64-bd31-c650cced493f",
+      "revision": "c266ce53b3fc00f0f495b583f6a116c4e57f53bb",
+      "magnet": "magnet:?xt=urn:btih:cd863450a482f596df6b3eff19482d49b827c1db&xt=urn:btmh:12206266c70e6707b7924f98d26afac91d085acaba3fa03765aaf134094cbbfd1c92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonigozlan%2FEdgeTAM-hf%2Fc266ce53b3fc00f0f495b583f6a116c4e57f53bb%2F",
+      "infohash": "cd863450a482f596df6b3eff19482d49b827c1db",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-10T21:31:22.741Z",
+      "infohashV2": "6266c70e6707b7924f98d26afac91d085acaba3fa03765aaf134094cbbfd1c92",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c266ce53b3fc00f0f495b583f6a116c4e57f53bb",
+      "infohash": "cd863450a482f596df6b3eff19482d49b827c1db",
+      "infohash_v2": "6266c70e6707b7924f98d26afac91d085acaba3fa03765aaf134094cbbfd1c92",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-10T21:31:22.741Z",
+      "magnet": "magnet:?xt=urn:btih:cd863450a482f596df6b3eff19482d49b827c1db&xt=urn:btmh:12206266c70e6707b7924f98d26afac91d085acaba3fa03765aaf134094cbbfd1c92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonigozlan%2FEdgeTAM-hf%2Fc266ce53b3fc00f0f495b583f6a116c4e57f53bb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cd863450a482f596df6b3eff19482d49b827c1db&xt=urn:btmh:12206266c70e6707b7924f98d26afac91d085acaba3fa03765aaf134094cbbfd1c92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonigozlan%2FEdgeTAM-hf%2Fc266ce53b3fc00f0f495b583f6a116c4e57f53bb%2F"
+  ],
+  "torrents": []
+}

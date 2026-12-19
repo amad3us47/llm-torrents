@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/opus-mt-tc-big-en-fr-ONNX",
+  "fetched_at": "2026-12-19T07:54:59.724188+00:00",
+  "owner": "Younicorn",
+  "model": "opus-mt-tc-big-en-fr-ONNX",
+  "swarms": [
+    {
+      "id": "5e59ffcd-f6b5-4310-bd4c-ec11b7b3c550",
+      "revision": "126a1b75c4a466f58ef07b70cd2fc66a2d58c20b",
+      "magnet": "magnet:?xt=urn:btih:c7e6d71f4c2e32ef32b27ea7e267bc715d6923b8&xt=urn:btmh:122043fdc47889b186cd40decf3be7d909d491e030df11a0f0d3389634de68765b20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fopus-mt-tc-big-en-fr-ONNX%2F126a1b75c4a466f58ef07b70cd2fc66a2d58c20b%2F",
+      "infohash": "c7e6d71f4c2e32ef32b27ea7e267bc715d6923b8",
+      "license": "cc-by-4.0",
+      "reviewedAt": "2026-12-12T04:21:43.387Z",
+      "infohashV2": "43fdc47889b186cd40decf3be7d909d491e030df11a0f0d3389634de68765b20",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "126a1b75c4a466f58ef07b70cd2fc66a2d58c20b",
+      "infohash": "c7e6d71f4c2e32ef32b27ea7e267bc715d6923b8",
+      "infohash_v2": "43fdc47889b186cd40decf3be7d909d491e030df11a0f0d3389634de68765b20",
+      "license": "cc-by-4.0",
+      "reviewed_at": "2026-12-12T04:21:43.387Z",
+      "magnet": "magnet:?xt=urn:btih:c7e6d71f4c2e32ef32b27ea7e267bc715d6923b8&xt=urn:btmh:122043fdc47889b186cd40decf3be7d909d491e030df11a0f0d3389634de68765b20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fopus-mt-tc-big-en-fr-ONNX%2F126a1b75c4a466f58ef07b70cd2fc66a2d58c20b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c7e6d71f4c2e32ef32b27ea7e267bc715d6923b8&xt=urn:btmh:122043fdc47889b186cd40decf3be7d909d491e030df11a0f0d3389634de68765b20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fopus-mt-tc-big-en-fr-ONNX%2F126a1b75c4a466f58ef07b70cd2fc66a2d58c20b%2F"
+  ],
+  "torrents": []
+}

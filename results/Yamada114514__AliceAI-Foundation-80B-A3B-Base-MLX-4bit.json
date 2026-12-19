@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yamada114514/AliceAI-Foundation-80B-A3B-Base-MLX-4bit",
+  "fetched_at": "2026-12-19T06:37:48.910899+00:00",
+  "owner": "Yamada114514",
+  "model": "AliceAI-Foundation-80B-A3B-Base-MLX-4bit",
+  "swarms": [
+    {
+      "id": "572f01a0-a16d-4ced-ab6f-b27941944afd",
+      "revision": "c0af5a7022b92fe531ec69cb15c6ad322cc0369c",
+      "magnet": "magnet:?xt=urn:btih:a36aed072c8de93b34f840acdffca805129a67d7&xt=urn:btmh:1220c85deae357417ba780c71de0df930b3229ca2c8debdf423964211c56c79cde56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamada114514%2FAliceAI-Foundation-80B-A3B-Base-MLX-4bit%2Fc0af5a7022b92fe531ec69cb15c6ad322cc0369c%2F",
+      "infohash": "a36aed072c8de93b34f840acdffca805129a67d7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T17:00:44.492Z",
+      "infohashV2": "c85deae357417ba780c71de0df930b3229ca2c8debdf423964211c56c79cde56",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c0af5a7022b92fe531ec69cb15c6ad322cc0369c",
+      "infohash": "a36aed072c8de93b34f840acdffca805129a67d7",
+      "infohash_v2": "c85deae357417ba780c71de0df930b3229ca2c8debdf423964211c56c79cde56",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T17:00:44.492Z",
+      "magnet": "magnet:?xt=urn:btih:a36aed072c8de93b34f840acdffca805129a67d7&xt=urn:btmh:1220c85deae357417ba780c71de0df930b3229ca2c8debdf423964211c56c79cde56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamada114514%2FAliceAI-Foundation-80B-A3B-Base-MLX-4bit%2Fc0af5a7022b92fe531ec69cb15c6ad322cc0369c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a36aed072c8de93b34f840acdffca805129a67d7&xt=urn:btmh:1220c85deae357417ba780c71de0df930b3229ca2c8debdf423964211c56c79cde56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamada114514%2FAliceAI-Foundation-80B-A3B-Base-MLX-4bit%2Fc0af5a7022b92fe531ec69cb15c6ad322cc0369c%2F"
+  ],
+  "torrents": []
+}

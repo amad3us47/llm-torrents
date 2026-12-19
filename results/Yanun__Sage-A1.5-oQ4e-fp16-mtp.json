@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yanun/Sage-A1.5-oQ4e-fp16-mtp",
+  "fetched_at": "2026-12-19T06:48:05.562790+00:00",
+  "owner": "Yanun",
+  "model": "Sage-A1.5-oQ4e-fp16-mtp",
+  "swarms": [
+    {
+      "id": "383cbbd7-e656-42dd-ba19-e305522b023e",
+      "revision": "0f5904daad68aa7ad5795112392ad54e8eaf6cf9",
+      "magnet": "magnet:?xt=urn:btih:a69e8785cf8a1fcbba3f4986c93ff0fdca130c37&xt=urn:btmh:122020d29946150ecff1c80db3fc0cd103acdf1f6ec2f93072a2051f049dca14c1c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanun%2FSage-A1.5-oQ4e-fp16-mtp%2F0f5904daad68aa7ad5795112392ad54e8eaf6cf9%2F",
+      "infohash": "a69e8785cf8a1fcbba3f4986c93ff0fdca130c37",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:42:11.952Z",
+      "infohashV2": "20d29946150ecff1c80db3fc0cd103acdf1f6ec2f93072a2051f049dca14c1c6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0f5904daad68aa7ad5795112392ad54e8eaf6cf9",
+      "infohash": "a69e8785cf8a1fcbba3f4986c93ff0fdca130c37",
+      "infohash_v2": "20d29946150ecff1c80db3fc0cd103acdf1f6ec2f93072a2051f049dca14c1c6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:42:11.952Z",
+      "magnet": "magnet:?xt=urn:btih:a69e8785cf8a1fcbba3f4986c93ff0fdca130c37&xt=urn:btmh:122020d29946150ecff1c80db3fc0cd103acdf1f6ec2f93072a2051f049dca14c1c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanun%2FSage-A1.5-oQ4e-fp16-mtp%2F0f5904daad68aa7ad5795112392ad54e8eaf6cf9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a69e8785cf8a1fcbba3f4986c93ff0fdca130c37&xt=urn:btmh:122020d29946150ecff1c80db3fc0cd103acdf1f6ec2f93072a2051f049dca14c1c6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanun%2FSage-A1.5-oQ4e-fp16-mtp%2F0f5904daad68aa7ad5795112392ad54e8eaf6cf9%2F"
+  ],
+  "torrents": []
+}

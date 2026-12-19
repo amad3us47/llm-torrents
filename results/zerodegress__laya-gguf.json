@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodegress/laya-gguf",
+  "fetched_at": "2026-12-19T09:21:40.124349+00:00",
+  "owner": "zerodegress",
+  "model": "laya-gguf",
+  "swarms": [
+    {
+      "id": "1fd5c434-ee32-4e8d-b359-61b89227b8f0",
+      "revision": "ff850ac9c08707e926847711a4d1819dc228ecc7",
+      "magnet": "magnet:?xt=urn:btih:885880a74f44978bb8ce3ed90d48887a4be87a44&xt=urn:btmh:1220ad640f56b042d226e746141bc4ffd797bf1264dca3eae79f6d892a03562692d2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2Flaya-gguf%2Fff850ac9c08707e926847711a4d1819dc228ecc7%2F",
+      "infohash": "885880a74f44978bb8ce3ed90d48887a4be87a44",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:49:05.437Z",
+      "infohashV2": "ad640f56b042d226e746141bc4ffd797bf1264dca3eae79f6d892a03562692d2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ff850ac9c08707e926847711a4d1819dc228ecc7",
+      "infohash": "885880a74f44978bb8ce3ed90d48887a4be87a44",
+      "infohash_v2": "ad640f56b042d226e746141bc4ffd797bf1264dca3eae79f6d892a03562692d2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:49:05.437Z",
+      "magnet": "magnet:?xt=urn:btih:885880a74f44978bb8ce3ed90d48887a4be87a44&xt=urn:btmh:1220ad640f56b042d226e746141bc4ffd797bf1264dca3eae79f6d892a03562692d2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2Flaya-gguf%2Fff850ac9c08707e926847711a4d1819dc228ecc7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:885880a74f44978bb8ce3ed90d48887a4be87a44&xt=urn:btmh:1220ad640f56b042d226e746141bc4ffd797bf1264dca3eae79f6d892a03562692d2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2Flaya-gguf%2Fff850ac9c08707e926847711a4d1819dc228ecc7%2F"
+  ],
+  "torrents": []
+}

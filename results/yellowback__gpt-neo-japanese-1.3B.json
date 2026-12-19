@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yellowback/gpt-neo-japanese-1.3B",
+  "fetched_at": "2026-12-19T07:04:07.176725+00:00",
+  "owner": "yellowback",
+  "model": "gpt-neo-japanese-1.3B",
+  "swarms": [
+    {
+      "id": "c732f138-4cc1-4f58-bf77-fec036242863",
+      "revision": "69add767a2591d8d1d5445077e7656f453da19de",
+      "magnet": "magnet:?xt=urn:btih:ab9379fc195653a695003964ddfdcb28ecf5b76c&xt=urn:btmh:1220ab80f48a64ae3d44595a7ad27b8a5cf210f0a379dcac3f614ee82db111d2707b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyellowback%2Fgpt-neo-japanese-1.3B%2F69add767a2591d8d1d5445077e7656f453da19de%2F",
+      "infohash": "ab9379fc195653a695003964ddfdcb28ecf5b76c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:31:26.386Z",
+      "infohashV2": "ab80f48a64ae3d44595a7ad27b8a5cf210f0a379dcac3f614ee82db111d2707b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "69add767a2591d8d1d5445077e7656f453da19de",
+      "infohash": "ab9379fc195653a695003964ddfdcb28ecf5b76c",
+      "infohash_v2": "ab80f48a64ae3d44595a7ad27b8a5cf210f0a379dcac3f614ee82db111d2707b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:31:26.386Z",
+      "magnet": "magnet:?xt=urn:btih:ab9379fc195653a695003964ddfdcb28ecf5b76c&xt=urn:btmh:1220ab80f48a64ae3d44595a7ad27b8a5cf210f0a379dcac3f614ee82db111d2707b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyellowback%2Fgpt-neo-japanese-1.3B%2F69add767a2591d8d1d5445077e7656f453da19de%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ab9379fc195653a695003964ddfdcb28ecf5b76c&xt=urn:btmh:1220ab80f48a64ae3d44595a7ad27b8a5cf210f0a379dcac3f614ee82db111d2707b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyellowback%2Fgpt-neo-japanese-1.3B%2F69add767a2591d8d1d5445077e7656f453da19de%2F"
+  ],
+  "torrents": []
+}

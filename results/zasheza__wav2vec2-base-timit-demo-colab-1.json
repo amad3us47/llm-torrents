@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zasheza/wav2vec2-base-timit-demo-colab-1",
+  "fetched_at": "2026-12-19T08:59:54.605088+00:00",
+  "owner": "zasheza",
+  "model": "wav2vec2-base-timit-demo-colab-1",
+  "swarms": [
+    {
+      "id": "428f266d-21ed-40ac-a312-4fd88f8d6453",
+      "revision": "180c977229ccac67d7de3d107e8dbecdc8135559",
+      "magnet": "magnet:?xt=urn:btih:a26d167c34a998a5fd2a8951da52ec61d870c948&xt=urn:btmh:1220611e3f26ffec9b9ba9c3f34524db65aa82a5cbcf7e337feb3ea5599a7bee939c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzasheza%2Fwav2vec2-base-timit-demo-colab-1%2F180c977229ccac67d7de3d107e8dbecdc8135559%2F",
+      "infohash": "a26d167c34a998a5fd2a8951da52ec61d870c948",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T21:52:49.793Z",
+      "infohashV2": "611e3f26ffec9b9ba9c3f34524db65aa82a5cbcf7e337feb3ea5599a7bee939c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "180c977229ccac67d7de3d107e8dbecdc8135559",
+      "infohash": "a26d167c34a998a5fd2a8951da52ec61d870c948",
+      "infohash_v2": "611e3f26ffec9b9ba9c3f34524db65aa82a5cbcf7e337feb3ea5599a7bee939c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T21:52:49.793Z",
+      "magnet": "magnet:?xt=urn:btih:a26d167c34a998a5fd2a8951da52ec61d870c948&xt=urn:btmh:1220611e3f26ffec9b9ba9c3f34524db65aa82a5cbcf7e337feb3ea5599a7bee939c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzasheza%2Fwav2vec2-base-timit-demo-colab-1%2F180c977229ccac67d7de3d107e8dbecdc8135559%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a26d167c34a998a5fd2a8951da52ec61d870c948&xt=urn:btmh:1220611e3f26ffec9b9ba9c3f34524db65aa82a5cbcf7e337feb3ea5599a7bee939c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzasheza%2Fwav2vec2-base-timit-demo-colab-1%2F180c977229ccac67d7de3d107e8dbecdc8135559%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ynklab/Qwen2.5-7B-Sep_1c1t",
+  "fetched_at": "2026-12-19T07:33:48.335874+00:00",
+  "owner": "ynklab",
+  "model": "Qwen2.5-7B-Sep_1c1t",
+  "swarms": [
+    {
+      "id": "878f34ed-7958-441e-b7b8-c797e70ea72a",
+      "revision": "930b720f76556e2429f665bde42b80e50fb590cb",
+      "magnet": "magnet:?xt=urn:btih:8d32ad26bae7b4f404ea66b463e2a97edc5a4d2e&xt=urn:btmh:12208a17b153b8abe1d9122edfdd96d54a51a29f52829a7f87451dc165d59b17815d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynklab%2FQwen2.5-7B-Sep_1c1t%2F930b720f76556e2429f665bde42b80e50fb590cb%2F",
+      "infohash": "8d32ad26bae7b4f404ea66b463e2a97edc5a4d2e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:33:40.517Z",
+      "infohashV2": "8a17b153b8abe1d9122edfdd96d54a51a29f52829a7f87451dc165d59b17815d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "930b720f76556e2429f665bde42b80e50fb590cb",
+      "infohash": "8d32ad26bae7b4f404ea66b463e2a97edc5a4d2e",
+      "infohash_v2": "8a17b153b8abe1d9122edfdd96d54a51a29f52829a7f87451dc165d59b17815d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:33:40.517Z",
+      "magnet": "magnet:?xt=urn:btih:8d32ad26bae7b4f404ea66b463e2a97edc5a4d2e&xt=urn:btmh:12208a17b153b8abe1d9122edfdd96d54a51a29f52829a7f87451dc165d59b17815d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynklab%2FQwen2.5-7B-Sep_1c1t%2F930b720f76556e2429f665bde42b80e50fb590cb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8d32ad26bae7b4f404ea66b463e2a97edc5a4d2e&xt=urn:btmh:12208a17b153b8abe1d9122edfdd96d54a51a29f52829a7f87451dc165d59b17815d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fynklab%2FQwen2.5-7B-Sep_1c1t%2F930b720f76556e2429f665bde42b80e50fb590cb%2F"
+  ],
+  "torrents": []
+}

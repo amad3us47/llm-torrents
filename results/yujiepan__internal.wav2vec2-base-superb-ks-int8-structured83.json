@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yujiepan/internal.wav2vec2-base-superb-ks-int8-structured83",
+  "fetched_at": "2026-12-19T08:30:11.402926+00:00",
+  "owner": "yujiepan",
+  "model": "internal.wav2vec2-base-superb-ks-int8-structured83",
+  "swarms": [
+    {
+      "id": "db652a4e-d17a-4367-8627-7b2489c7d129",
+      "revision": "54d48ddf353bdfcac5efd136e391c44a4189bedf",
+      "magnet": "magnet:?xt=urn:btih:f749c3318e512372c30a9bded60cbd543d98b670&xt=urn:btmh:1220d3659d8ed3013a73d4d28648ce025ed99ff33a90f1c8abbf5875bafe9c86503c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Finternal.wav2vec2-base-superb-ks-int8-structured83%2F54d48ddf353bdfcac5efd136e391c44a4189bedf%2F",
+      "infohash": "f749c3318e512372c30a9bded60cbd543d98b670",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T00:05:32.141Z",
+      "infohashV2": "d3659d8ed3013a73d4d28648ce025ed99ff33a90f1c8abbf5875bafe9c86503c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "54d48ddf353bdfcac5efd136e391c44a4189bedf",
+      "infohash": "f749c3318e512372c30a9bded60cbd543d98b670",
+      "infohash_v2": "d3659d8ed3013a73d4d28648ce025ed99ff33a90f1c8abbf5875bafe9c86503c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T00:05:32.141Z",
+      "magnet": "magnet:?xt=urn:btih:f749c3318e512372c30a9bded60cbd543d98b670&xt=urn:btmh:1220d3659d8ed3013a73d4d28648ce025ed99ff33a90f1c8abbf5875bafe9c86503c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Finternal.wav2vec2-base-superb-ks-int8-structured83%2F54d48ddf353bdfcac5efd136e391c44a4189bedf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f749c3318e512372c30a9bded60cbd543d98b670&xt=urn:btmh:1220d3659d8ed3013a73d4d28648ce025ed99ff33a90f1c8abbf5875bafe9c86503c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Finternal.wav2vec2-base-superb-ks-int8-structured83%2F54d48ddf353bdfcac5efd136e391c44a4189bedf%2F"
+  ],
+  "torrents": []
+}

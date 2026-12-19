@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yamura4/limite-1b-violetto-GGUF",
+  "fetched_at": "2026-12-19T06:38:31.451442+00:00",
+  "owner": "yamura4",
+  "model": "limite-1b-violetto-GGUF",
+  "swarms": [
+    {
+      "id": "38386df7-dc8e-477a-ae7d-776e633ab2a5",
+      "revision": "1099469126d1cd6153315413b8537775446217e4",
+      "magnet": "magnet:?xt=urn:btih:a8f528c10277504128cc4ac45fe5ede3f5ea436d&xt=urn:btmh:1220f9b8e7962c9fcb38cde7084c5120b8af4cd0482451e657081e353fb9a4ade698&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamura4%2Flimite-1b-violetto-GGUF%2F1099469126d1cd6153315413b8537775446217e4%2F",
+      "infohash": "a8f528c10277504128cc4ac45fe5ede3f5ea436d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T00:41:40.138Z",
+      "infohashV2": "f9b8e7962c9fcb38cde7084c5120b8af4cd0482451e657081e353fb9a4ade698",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1099469126d1cd6153315413b8537775446217e4",
+      "infohash": "a8f528c10277504128cc4ac45fe5ede3f5ea436d",
+      "infohash_v2": "f9b8e7962c9fcb38cde7084c5120b8af4cd0482451e657081e353fb9a4ade698",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T00:41:40.138Z",
+      "magnet": "magnet:?xt=urn:btih:a8f528c10277504128cc4ac45fe5ede3f5ea436d&xt=urn:btmh:1220f9b8e7962c9fcb38cde7084c5120b8af4cd0482451e657081e353fb9a4ade698&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamura4%2Flimite-1b-violetto-GGUF%2F1099469126d1cd6153315413b8537775446217e4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a8f528c10277504128cc4ac45fe5ede3f5ea436d&xt=urn:btmh:1220f9b8e7962c9fcb38cde7084c5120b8af4cd0482451e657081e353fb9a4ade698&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamura4%2Flimite-1b-violetto-GGUF%2F1099469126d1cd6153315413b8537775446217e4%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhfgyyf/loop-Qwen3.8-27B-FP8",
+  "fetched_at": "2026-12-19T07:13:41.722748+00:00",
+  "owner": "yhfgyyf",
+  "model": "loop-Qwen3.8-27B-FP8",
+  "swarms": [
+    {
+      "id": "5247b7a8-8bb8-42b8-81a1-cae5c73e6561",
+      "revision": "b2aef7932d21d65a8b3e80cd733d9962c1bf0cc0",
+      "magnet": "magnet:?xt=urn:btih:431befecd863087fe4e197e9066021498733a36e&xt=urn:btmh:1220862ef6045e904866f0aaf8bb422ed15d76d8664afb7bb426ad3d4e205da99b98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhfgyyf%2Floop-Qwen3.8-27B-FP8%2Fb2aef7932d21d65a8b3e80cd733d9962c1bf0cc0%2F",
+      "infohash": "431befecd863087fe4e197e9066021498733a36e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T02:57:49.847Z",
+      "infohashV2": "862ef6045e904866f0aaf8bb422ed15d76d8664afb7bb426ad3d4e205da99b98",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b2aef7932d21d65a8b3e80cd733d9962c1bf0cc0",
+      "infohash": "431befecd863087fe4e197e9066021498733a36e",
+      "infohash_v2": "862ef6045e904866f0aaf8bb422ed15d76d8664afb7bb426ad3d4e205da99b98",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T02:57:49.847Z",
+      "magnet": "magnet:?xt=urn:btih:431befecd863087fe4e197e9066021498733a36e&xt=urn:btmh:1220862ef6045e904866f0aaf8bb422ed15d76d8664afb7bb426ad3d4e205da99b98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhfgyyf%2Floop-Qwen3.8-27B-FP8%2Fb2aef7932d21d65a8b3e80cd733d9962c1bf0cc0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:431befecd863087fe4e197e9066021498733a36e&xt=urn:btmh:1220862ef6045e904866f0aaf8bb422ed15d76d8664afb7bb426ad3d4e205da99b98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhfgyyf%2Floop-Qwen3.8-27B-FP8%2Fb2aef7932d21d65a8b3e80cd733d9962c1bf0cc0%2F"
+  ],
+  "torrents": []
+}

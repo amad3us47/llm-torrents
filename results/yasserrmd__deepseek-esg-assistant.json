@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/deepseek-esg-assistant",
+  "fetched_at": "2026-12-19T06:53:29.988555+00:00",
+  "owner": "yasserrmd",
+  "model": "deepseek-esg-assistant",
+  "swarms": [
+    {
+      "id": "f6e8586c-11a7-4d66-8ff2-f53dabf7c11b",
+      "revision": "db9c789b722b4460246776071829ed91d63e1ec0",
+      "magnet": "magnet:?xt=urn:btih:333909325dd36e8b8e7ed96fbfe2034a4fbc7aae&xt=urn:btmh:1220303298bdc8fb3fc8ee0b218b31a5bb13e948240286392188cb33201ff598d9a1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fdeepseek-esg-assistant%2Fdb9c789b722b4460246776071829ed91d63e1ec0%2F",
+      "infohash": "333909325dd36e8b8e7ed96fbfe2034a4fbc7aae",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:07:50.571Z",
+      "infohashV2": "303298bdc8fb3fc8ee0b218b31a5bb13e948240286392188cb33201ff598d9a1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "db9c789b722b4460246776071829ed91d63e1ec0",
+      "infohash": "333909325dd36e8b8e7ed96fbfe2034a4fbc7aae",
+      "infohash_v2": "303298bdc8fb3fc8ee0b218b31a5bb13e948240286392188cb33201ff598d9a1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:07:50.571Z",
+      "magnet": "magnet:?xt=urn:btih:333909325dd36e8b8e7ed96fbfe2034a4fbc7aae&xt=urn:btmh:1220303298bdc8fb3fc8ee0b218b31a5bb13e948240286392188cb33201ff598d9a1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fdeepseek-esg-assistant%2Fdb9c789b722b4460246776071829ed91d63e1ec0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:333909325dd36e8b8e7ed96fbfe2034a4fbc7aae&xt=urn:btmh:1220303298bdc8fb3fc8ee0b218b31a5bb13e948240286392188cb33201ff598d9a1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fdeepseek-esg-assistant%2Fdb9c789b722b4460246776071829ed91d63e1ec0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zannabethl/opus-mt-en-ro-finetuned-en-to-ro",
+  "fetched_at": "2026-12-19T08:58:26.452983+00:00",
+  "owner": "zannabethl",
+  "model": "opus-mt-en-ro-finetuned-en-to-ro",
+  "swarms": [
+    {
+      "id": "9d5764cf-43b2-4491-b7c4-d55b2a6d8816",
+      "revision": "b9a3f07fbfd5b56f52b7f554a4f5f7b9ee6b8ab9",
+      "magnet": "magnet:?xt=urn:btih:b6cfbf2b0abeb98b4f8d1f2fa192c1ab672b503a&xt=urn:btmh:1220cd0ca9d833b2228521d9073518cdf471ce3ef6b36d58d0b88203a40781537115&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzannabethl%2Fopus-mt-en-ro-finetuned-en-to-ro%2Fb9a3f07fbfd5b56f52b7f554a4f5f7b9ee6b8ab9%2F",
+      "infohash": "b6cfbf2b0abeb98b4f8d1f2fa192c1ab672b503a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T00:10:17.755Z",
+      "infohashV2": "cd0ca9d833b2228521d9073518cdf471ce3ef6b36d58d0b88203a40781537115",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b9a3f07fbfd5b56f52b7f554a4f5f7b9ee6b8ab9",
+      "infohash": "b6cfbf2b0abeb98b4f8d1f2fa192c1ab672b503a",
+      "infohash_v2": "cd0ca9d833b2228521d9073518cdf471ce3ef6b36d58d0b88203a40781537115",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T00:10:17.755Z",
+      "magnet": "magnet:?xt=urn:btih:b6cfbf2b0abeb98b4f8d1f2fa192c1ab672b503a&xt=urn:btmh:1220cd0ca9d833b2228521d9073518cdf471ce3ef6b36d58d0b88203a40781537115&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzannabethl%2Fopus-mt-en-ro-finetuned-en-to-ro%2Fb9a3f07fbfd5b56f52b7f554a4f5f7b9ee6b8ab9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b6cfbf2b0abeb98b4f8d1f2fa192c1ab672b503a&xt=urn:btmh:1220cd0ca9d833b2228521d9073518cdf471ce3ef6b36d58d0b88203a40781537115&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzannabethl%2Fopus-mt-en-ro-finetuned-en-to-ro%2Fb9a3f07fbfd5b56f52b7f554a4f5f7b9ee6b8ab9%2F"
+  ],
+  "torrents": []
+}

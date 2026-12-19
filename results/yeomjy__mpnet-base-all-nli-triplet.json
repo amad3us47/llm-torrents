@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeomjy/mpnet-base-all-nli-triplet",
+  "fetched_at": "2026-12-19T07:07:02.486478+00:00",
+  "owner": "yeomjy",
+  "model": "mpnet-base-all-nli-triplet",
+  "swarms": [
+    {
+      "id": "bb62e61d-ff4e-45f7-aa52-d4eda7097b8e",
+      "revision": "58a9d94f93d330cd66110db78f36da8204a7669b",
+      "magnet": "magnet:?xt=urn:btih:cf3f7d90758429bca8db71a62a9d87261e8cb3e8&xt=urn:btmh:1220f0dca7d9ad398ca70cb42b9389dba4649b9d11abd8c95bb424386af5c5f481bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeomjy%2Fmpnet-base-all-nli-triplet%2F58a9d94f93d330cd66110db78f36da8204a7669b%2F",
+      "infohash": "cf3f7d90758429bca8db71a62a9d87261e8cb3e8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T21:10:46.039Z",
+      "infohashV2": "f0dca7d9ad398ca70cb42b9389dba4649b9d11abd8c95bb424386af5c5f481bf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "58a9d94f93d330cd66110db78f36da8204a7669b",
+      "infohash": "cf3f7d90758429bca8db71a62a9d87261e8cb3e8",
+      "infohash_v2": "f0dca7d9ad398ca70cb42b9389dba4649b9d11abd8c95bb424386af5c5f481bf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T21:10:46.039Z",
+      "magnet": "magnet:?xt=urn:btih:cf3f7d90758429bca8db71a62a9d87261e8cb3e8&xt=urn:btmh:1220f0dca7d9ad398ca70cb42b9389dba4649b9d11abd8c95bb424386af5c5f481bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeomjy%2Fmpnet-base-all-nli-triplet%2F58a9d94f93d330cd66110db78f36da8204a7669b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cf3f7d90758429bca8db71a62a9d87261e8cb3e8&xt=urn:btmh:1220f0dca7d9ad398ca70cb42b9389dba4649b9d11abd8c95bb424386af5c5f481bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeomjy%2Fmpnet-base-all-nli-triplet%2F58a9d94f93d330cd66110db78f36da8204a7669b%2F"
+  ],
+  "torrents": []
+}

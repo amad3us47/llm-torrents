@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZA-zhengan/LightOnOCR-1B-1025-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T09:00:52.143812+00:00",
+  "owner": "ZA-zhengan",
+  "model": "LightOnOCR-1B-1025-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "0d70f6c9-7550-4452-85c0-991ef4a65d08",
+      "revision": "63f1462db54caec98cae4d0813efe14dcc8844ec",
+      "magnet": "magnet:?xt=urn:btih:c5917d518d00f4fbf1859b25ef13cc1723d1c7b8&xt=urn:btmh:12200ab9fe8d3b79ec074a6dff75983962b454187dee3b0f2ffc82fd149ca1519ddf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZA-zhengan%2FLightOnOCR-1B-1025-Q4_K_M-GGUF%2F63f1462db54caec98cae4d0813efe14dcc8844ec%2F",
+      "infohash": "c5917d518d00f4fbf1859b25ef13cc1723d1c7b8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T12:54:11.269Z",
+      "infohashV2": "0ab9fe8d3b79ec074a6dff75983962b454187dee3b0f2ffc82fd149ca1519ddf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "63f1462db54caec98cae4d0813efe14dcc8844ec",
+      "infohash": "c5917d518d00f4fbf1859b25ef13cc1723d1c7b8",
+      "infohash_v2": "0ab9fe8d3b79ec074a6dff75983962b454187dee3b0f2ffc82fd149ca1519ddf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T12:54:11.269Z",
+      "magnet": "magnet:?xt=urn:btih:c5917d518d00f4fbf1859b25ef13cc1723d1c7b8&xt=urn:btmh:12200ab9fe8d3b79ec074a6dff75983962b454187dee3b0f2ffc82fd149ca1519ddf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZA-zhengan%2FLightOnOCR-1B-1025-Q4_K_M-GGUF%2F63f1462db54caec98cae4d0813efe14dcc8844ec%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c5917d518d00f4fbf1859b25ef13cc1723d1c7b8&xt=urn:btmh:12200ab9fe8d3b79ec074a6dff75983962b454187dee3b0f2ffc82fd149ca1519ddf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZA-zhengan%2FLightOnOCR-1B-1025-Q4_K_M-GGUF%2F63f1462db54caec98cae4d0813efe14dcc8844ec%2F"
+  ],
+  "torrents": []
+}

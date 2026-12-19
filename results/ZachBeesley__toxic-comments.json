@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZachBeesley/toxic-comments",
+  "fetched_at": "2026-12-19T08:50:25.506037+00:00",
+  "owner": "ZachBeesley",
+  "model": "toxic-comments",
+  "swarms": [
+    {
+      "id": "2f882c61-0367-4088-8476-1934f8dd3088",
+      "revision": "9d6c3dfce0ccb2b47cb0271095ee890f45f7d39e",
+      "magnet": "magnet:?xt=urn:btih:6c65b3463758e1ea0b7c92fbc371481bd6e06463&xt=urn:btmh:1220fb0371d742f68b79e08b1c88a893edb1e7a6f24004aa31cfa9677d641e3bed36&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZachBeesley%2Ftoxic-comments%2F9d6c3dfce0ccb2b47cb0271095ee890f45f7d39e%2F",
+      "infohash": "6c65b3463758e1ea0b7c92fbc371481bd6e06463",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T16:14:59.292Z",
+      "infohashV2": "fb0371d742f68b79e08b1c88a893edb1e7a6f24004aa31cfa9677d641e3bed36",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9d6c3dfce0ccb2b47cb0271095ee890f45f7d39e",
+      "infohash": "6c65b3463758e1ea0b7c92fbc371481bd6e06463",
+      "infohash_v2": "fb0371d742f68b79e08b1c88a893edb1e7a6f24004aa31cfa9677d641e3bed36",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T16:14:59.292Z",
+      "magnet": "magnet:?xt=urn:btih:6c65b3463758e1ea0b7c92fbc371481bd6e06463&xt=urn:btmh:1220fb0371d742f68b79e08b1c88a893edb1e7a6f24004aa31cfa9677d641e3bed36&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZachBeesley%2Ftoxic-comments%2F9d6c3dfce0ccb2b47cb0271095ee890f45f7d39e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6c65b3463758e1ea0b7c92fbc371481bd6e06463&xt=urn:btmh:1220fb0371d742f68b79e08b1c88a893edb1e7a6f24004aa31cfa9677d641e3bed36&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZachBeesley%2Ftoxic-comments%2F9d6c3dfce0ccb2b47cb0271095ee890f45f7d39e%2F"
+  ],
+  "torrents": []
+}

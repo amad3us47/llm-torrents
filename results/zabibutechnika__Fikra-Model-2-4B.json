@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zabibutechnika/Fikra-Model-2-4B",
+  "fetched_at": "2026-12-19T08:49:36.062367+00:00",
+  "owner": "zabibutechnika",
+  "model": "Fikra-Model-2-4B",
+  "swarms": [
+    {
+      "id": "9b87d572-ce9e-4c78-b240-b76b9e5cf232",
+      "revision": "5f65db8491116c65ec7fd21014839c440dc637fe",
+      "magnet": "magnet:?xt=urn:btih:623f7c0978ad58ab2b0fdaab460cc140b50e9dee&xt=urn:btmh:12204f88ae35fac1fdc6b7fc2d9443975030332636b0893ea095792374b6fb24917e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzabibutechnika%2FFikra-Model-2-4B%2F5f65db8491116c65ec7fd21014839c440dc637fe%2F",
+      "infohash": "623f7c0978ad58ab2b0fdaab460cc140b50e9dee",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-14T00:01:59.235Z",
+      "infohashV2": "4f88ae35fac1fdc6b7fc2d9443975030332636b0893ea095792374b6fb24917e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5f65db8491116c65ec7fd21014839c440dc637fe",
+      "infohash": "623f7c0978ad58ab2b0fdaab460cc140b50e9dee",
+      "infohash_v2": "4f88ae35fac1fdc6b7fc2d9443975030332636b0893ea095792374b6fb24917e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-14T00:01:59.235Z",
+      "magnet": "magnet:?xt=urn:btih:623f7c0978ad58ab2b0fdaab460cc140b50e9dee&xt=urn:btmh:12204f88ae35fac1fdc6b7fc2d9443975030332636b0893ea095792374b6fb24917e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzabibutechnika%2FFikra-Model-2-4B%2F5f65db8491116c65ec7fd21014839c440dc637fe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:623f7c0978ad58ab2b0fdaab460cc140b50e9dee&xt=urn:btmh:12204f88ae35fac1fdc6b7fc2d9443975030332636b0893ea095792374b6fb24917e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzabibutechnika%2FFikra-Model-2-4B%2F5f65db8491116c65ec7fd21014839c440dc637fe%2F"
+  ],
+  "torrents": []
+}

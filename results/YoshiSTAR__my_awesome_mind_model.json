@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoshiSTAR/my_awesome_mind_model",
+  "fetched_at": "2026-12-19T07:46:08.457886+00:00",
+  "owner": "YoshiSTAR",
+  "model": "my_awesome_mind_model",
+  "swarms": [
+    {
+      "id": "d405f52f-6411-4638-99ac-eb1287d29392",
+      "revision": "a614e053928cacab09b342542eebee79b4b5b606",
+      "magnet": "magnet:?xt=urn:btih:12637bdf6b886fa335dd20d83f9824ac92d93f68&xt=urn:btmh:122060770f8d533b7b4d50cf704f013393b6fc9f1ffff3ad367c82331c06576b0802&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoshiSTAR%2Fmy_awesome_mind_model%2Fa614e053928cacab09b342542eebee79b4b5b606%2F",
+      "infohash": "12637bdf6b886fa335dd20d83f9824ac92d93f68",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T04:12:25.958Z",
+      "infohashV2": "60770f8d533b7b4d50cf704f013393b6fc9f1ffff3ad367c82331c06576b0802",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a614e053928cacab09b342542eebee79b4b5b606",
+      "infohash": "12637bdf6b886fa335dd20d83f9824ac92d93f68",
+      "infohash_v2": "60770f8d533b7b4d50cf704f013393b6fc9f1ffff3ad367c82331c06576b0802",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T04:12:25.958Z",
+      "magnet": "magnet:?xt=urn:btih:12637bdf6b886fa335dd20d83f9824ac92d93f68&xt=urn:btmh:122060770f8d533b7b4d50cf704f013393b6fc9f1ffff3ad367c82331c06576b0802&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoshiSTAR%2Fmy_awesome_mind_model%2Fa614e053928cacab09b342542eebee79b4b5b606%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:12637bdf6b886fa335dd20d83f9824ac92d93f68&xt=urn:btmh:122060770f8d533b7b4d50cf704f013393b6fc9f1ffff3ad367c82331c06576b0802&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoshiSTAR%2Fmy_awesome_mind_model%2Fa614e053928cacab09b342542eebee79b4b5b606%2F"
+  ],
+  "torrents": []
+}

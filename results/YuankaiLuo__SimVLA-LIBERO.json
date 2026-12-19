@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuankaiLuo/SimVLA-LIBERO",
+  "fetched_at": "2026-12-19T08:22:34.218776+00:00",
+  "owner": "YuankaiLuo",
+  "model": "SimVLA-LIBERO",
+  "swarms": [
+    {
+      "id": "13b4b2d2-e3f0-4594-94dd-2688366e1a10",
+      "revision": "93dc4d90b0596c652ad2840ad743c62b9c4473fb",
+      "magnet": "magnet:?xt=urn:btih:210caa1f17e027330053875b26c986ed69c78208&xt=urn:btmh:1220ae32ad3b88f3348e96c0694b612d3cb80052824f5032c08e01a84126887a7dfb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuankaiLuo%2FSimVLA-LIBERO%2F93dc4d90b0596c652ad2840ad743c62b9c4473fb%2F",
+      "infohash": "210caa1f17e027330053875b26c986ed69c78208",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-17T07:00:50.986Z",
+      "infohashV2": "ae32ad3b88f3348e96c0694b612d3cb80052824f5032c08e01a84126887a7dfb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "93dc4d90b0596c652ad2840ad743c62b9c4473fb",
+      "infohash": "210caa1f17e027330053875b26c986ed69c78208",
+      "infohash_v2": "ae32ad3b88f3348e96c0694b612d3cb80052824f5032c08e01a84126887a7dfb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-17T07:00:50.986Z",
+      "magnet": "magnet:?xt=urn:btih:210caa1f17e027330053875b26c986ed69c78208&xt=urn:btmh:1220ae32ad3b88f3348e96c0694b612d3cb80052824f5032c08e01a84126887a7dfb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuankaiLuo%2FSimVLA-LIBERO%2F93dc4d90b0596c652ad2840ad743c62b9c4473fb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:210caa1f17e027330053875b26c986ed69c78208&xt=urn:btmh:1220ae32ad3b88f3348e96c0694b612d3cb80052824f5032c08e01a84126887a7dfb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuankaiLuo%2FSimVLA-LIBERO%2F93dc4d90b0596c652ad2840ad743c62b9c4473fb%2F"
+  ],
+  "torrents": []
+}

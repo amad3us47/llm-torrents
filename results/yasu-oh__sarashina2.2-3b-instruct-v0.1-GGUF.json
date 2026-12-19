@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasu-oh/sarashina2.2-3b-instruct-v0.1-GGUF",
+  "fetched_at": "2026-12-19T06:55:14.071432+00:00",
+  "owner": "yasu-oh",
+  "model": "sarashina2.2-3b-instruct-v0.1-GGUF",
+  "swarms": [
+    {
+      "id": "e62bd372-0213-4f3f-84dd-b6d205d77a6f",
+      "revision": "d150b523c638141167b88f480fff6319723d4c3e",
+      "magnet": "magnet:?xt=urn:btih:a833c37b9e22e97020d7a25b711c892e7505b35d&xt=urn:btmh:12200ea6095195ca697cae848de89a0a86d5164de777a101b17a9c496db2204be99a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasu-oh%2Fsarashina2.2-3b-instruct-v0.1-GGUF%2Fd150b523c638141167b88f480fff6319723d4c3e%2F",
+      "infohash": "a833c37b9e22e97020d7a25b711c892e7505b35d",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T07:20:27.707Z",
+      "infohashV2": "0ea6095195ca697cae848de89a0a86d5164de777a101b17a9c496db2204be99a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d150b523c638141167b88f480fff6319723d4c3e",
+      "infohash": "a833c37b9e22e97020d7a25b711c892e7505b35d",
+      "infohash_v2": "0ea6095195ca697cae848de89a0a86d5164de777a101b17a9c496db2204be99a",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T07:20:27.707Z",
+      "magnet": "magnet:?xt=urn:btih:a833c37b9e22e97020d7a25b711c892e7505b35d&xt=urn:btmh:12200ea6095195ca697cae848de89a0a86d5164de777a101b17a9c496db2204be99a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasu-oh%2Fsarashina2.2-3b-instruct-v0.1-GGUF%2Fd150b523c638141167b88f480fff6319723d4c3e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a833c37b9e22e97020d7a25b711c892e7505b35d&xt=urn:btmh:12200ea6095195ca697cae848de89a0a86d5164de777a101b17a9c496db2204be99a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasu-oh%2Fsarashina2.2-3b-instruct-v0.1-GGUF%2Fd150b523c638141167b88f480fff6319723d4c3e%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanauto/Inkling-2-Mini-heretic-full-GGUF",
+  "fetched_at": "2026-12-19T06:41:50.093741+00:00",
+  "owner": "yanauto",
+  "model": "Inkling-2-Mini-heretic-full-GGUF",
+  "swarms": [
+    {
+      "id": "3d229844-1d5c-4126-a4aa-b8ca856df3e5",
+      "revision": "5d85568b0ccc18dd79dbc1521bedf6067eb7edda",
+      "magnet": "magnet:?xt=urn:btih:2a3c42f4922c2f1c78fea9457e6bbd8c1e80771c&xt=urn:btmh:122056b29bef8a2005e00d7259baf1faae3582f016f76e957260126267b7e58ee4a4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FInkling-2-Mini-heretic-full-GGUF%2F5d85568b0ccc18dd79dbc1521bedf6067eb7edda%2F",
+      "infohash": "2a3c42f4922c2f1c78fea9457e6bbd8c1e80771c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T11:16:03.757Z",
+      "infohashV2": "56b29bef8a2005e00d7259baf1faae3582f016f76e957260126267b7e58ee4a4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5d85568b0ccc18dd79dbc1521bedf6067eb7edda",
+      "infohash": "2a3c42f4922c2f1c78fea9457e6bbd8c1e80771c",
+      "infohash_v2": "56b29bef8a2005e00d7259baf1faae3582f016f76e957260126267b7e58ee4a4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T11:16:03.757Z",
+      "magnet": "magnet:?xt=urn:btih:2a3c42f4922c2f1c78fea9457e6bbd8c1e80771c&xt=urn:btmh:122056b29bef8a2005e00d7259baf1faae3582f016f76e957260126267b7e58ee4a4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FInkling-2-Mini-heretic-full-GGUF%2F5d85568b0ccc18dd79dbc1521bedf6067eb7edda%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2a3c42f4922c2f1c78fea9457e6bbd8c1e80771c&xt=urn:btmh:122056b29bef8a2005e00d7259baf1faae3582f016f76e957260126267b7e58ee4a4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FInkling-2-Mini-heretic-full-GGUF%2F5d85568b0ccc18dd79dbc1521bedf6067eb7edda%2F"
+  ],
+  "torrents": []
+}

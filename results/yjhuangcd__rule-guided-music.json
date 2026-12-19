@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yjhuangcd/rule-guided-music",
+  "fetched_at": "2026-12-19T07:25:03.825039+00:00",
+  "owner": "yjhuangcd",
+  "model": "rule-guided-music",
+  "swarms": [
+    {
+      "id": "e771c4c4-0499-4516-97a3-284eb9ecb4dd",
+      "revision": "e2e1e2530adffc016cb9c047f00cb49282b276a3",
+      "magnet": "magnet:?xt=urn:btih:30165bf87cc491fb79c002dad0482ad1a97464c1&xt=urn:btmh:1220ec1cb87a8c16c4035a485c9f472c942ecf76e92d7296fb015ebabc11cc93491d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjhuangcd%2Frule-guided-music%2Fe2e1e2530adffc016cb9c047f00cb49282b276a3%2F",
+      "infohash": "30165bf87cc491fb79c002dad0482ad1a97464c1",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T17:40:34.998Z",
+      "infohashV2": "ec1cb87a8c16c4035a485c9f472c942ecf76e92d7296fb015ebabc11cc93491d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e2e1e2530adffc016cb9c047f00cb49282b276a3",
+      "infohash": "30165bf87cc491fb79c002dad0482ad1a97464c1",
+      "infohash_v2": "ec1cb87a8c16c4035a485c9f472c942ecf76e92d7296fb015ebabc11cc93491d",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T17:40:34.998Z",
+      "magnet": "magnet:?xt=urn:btih:30165bf87cc491fb79c002dad0482ad1a97464c1&xt=urn:btmh:1220ec1cb87a8c16c4035a485c9f472c942ecf76e92d7296fb015ebabc11cc93491d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjhuangcd%2Frule-guided-music%2Fe2e1e2530adffc016cb9c047f00cb49282b276a3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:30165bf87cc491fb79c002dad0482ad1a97464c1&xt=urn:btmh:1220ec1cb87a8c16c4035a485c9f472c942ecf76e92d7296fb015ebabc11cc93491d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjhuangcd%2Frule-guided-music%2Fe2e1e2530adffc016cb9c047f00cb49282b276a3%2F"
+  ],
+  "torrents": []
+}

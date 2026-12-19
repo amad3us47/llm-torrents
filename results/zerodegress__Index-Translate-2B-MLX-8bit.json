@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodegress/Index-Translate-2B-MLX-8bit",
+  "fetched_at": "2026-12-19T09:21:35.151224+00:00",
+  "owner": "zerodegress",
+  "model": "Index-Translate-2B-MLX-8bit",
+  "swarms": [
+    {
+      "id": "0dde3f1b-0a41-4138-8199-99cbd83a8b73",
+      "revision": "8a474abbc09961a982ef1f356aec289b6c595981",
+      "magnet": "magnet:?xt=urn:btih:2fe3157e7518f9ac1da44a7aa027c35f6fe8697b&xt=urn:btmh:1220811a7e70a90dc29c59d8ce1c9b034a6f055e9e954de8abf2a8058814add4929e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2FIndex-Translate-2B-MLX-8bit%2F8a474abbc09961a982ef1f356aec289b6c595981%2F",
+      "infohash": "2fe3157e7518f9ac1da44a7aa027c35f6fe8697b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T08:53:50.565Z",
+      "infohashV2": "811a7e70a90dc29c59d8ce1c9b034a6f055e9e954de8abf2a8058814add4929e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8a474abbc09961a982ef1f356aec289b6c595981",
+      "infohash": "2fe3157e7518f9ac1da44a7aa027c35f6fe8697b",
+      "infohash_v2": "811a7e70a90dc29c59d8ce1c9b034a6f055e9e954de8abf2a8058814add4929e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T08:53:50.565Z",
+      "magnet": "magnet:?xt=urn:btih:2fe3157e7518f9ac1da44a7aa027c35f6fe8697b&xt=urn:btmh:1220811a7e70a90dc29c59d8ce1c9b034a6f055e9e954de8abf2a8058814add4929e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2FIndex-Translate-2B-MLX-8bit%2F8a474abbc09961a982ef1f356aec289b6c595981%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2fe3157e7518f9ac1da44a7aa027c35f6fe8697b&xt=urn:btmh:1220811a7e70a90dc29c59d8ce1c9b034a6f055e9e954de8abf2a8058814add4929e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2FIndex-Translate-2B-MLX-8bit%2F8a474abbc09961a982ef1f356aec289b6c595981%2F"
+  ],
+  "torrents": []
+}

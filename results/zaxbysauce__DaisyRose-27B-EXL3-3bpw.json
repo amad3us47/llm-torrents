@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaxbysauce/DaisyRose-27B-EXL3-3bpw",
+  "fetched_at": "2026-12-19T09:00:18.749022+00:00",
+  "owner": "zaxbysauce",
+  "model": "DaisyRose-27B-EXL3-3bpw",
+  "swarms": [
+    {
+      "id": "d9f38a5f-46e0-49ec-8795-675537d58842",
+      "revision": "74ddecb9e3da8ded8306ccdcd79f78f1c0b96186",
+      "magnet": "magnet:?xt=urn:btih:a32e9c750c1f94a1be2cd8f2b825572ebc6d480b&xt=urn:btmh:12203b078fe1374ba8e43a86cd1007f2ebccc8fbd20a5ca760672bb9c1905139b767&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaxbysauce%2FDaisyRose-27B-EXL3-3bpw%2F74ddecb9e3da8ded8306ccdcd79f78f1c0b96186%2F",
+      "infohash": "a32e9c750c1f94a1be2cd8f2b825572ebc6d480b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T23:14:47.132Z",
+      "infohashV2": "3b078fe1374ba8e43a86cd1007f2ebccc8fbd20a5ca760672bb9c1905139b767",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "74ddecb9e3da8ded8306ccdcd79f78f1c0b96186",
+      "infohash": "a32e9c750c1f94a1be2cd8f2b825572ebc6d480b",
+      "infohash_v2": "3b078fe1374ba8e43a86cd1007f2ebccc8fbd20a5ca760672bb9c1905139b767",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T23:14:47.132Z",
+      "magnet": "magnet:?xt=urn:btih:a32e9c750c1f94a1be2cd8f2b825572ebc6d480b&xt=urn:btmh:12203b078fe1374ba8e43a86cd1007f2ebccc8fbd20a5ca760672bb9c1905139b767&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaxbysauce%2FDaisyRose-27B-EXL3-3bpw%2F74ddecb9e3da8ded8306ccdcd79f78f1c0b96186%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a32e9c750c1f94a1be2cd8f2b825572ebc6d480b&xt=urn:btmh:12203b078fe1374ba8e43a86cd1007f2ebccc8fbd20a5ca760672bb9c1905139b767&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaxbysauce%2FDaisyRose-27B-EXL3-3bpw%2F74ddecb9e3da8ded8306ccdcd79f78f1c0b96186%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ystemsrx/Qwen2.5-Interpreter",
+  "fetched_at": "2026-12-19T08:15:29.914121+00:00",
+  "owner": "ystemsrx",
+  "model": "Qwen2.5-Interpreter",
+  "swarms": [
+    {
+      "id": "bda89960-ce01-4159-9413-cbb8cb4616f7",
+      "revision": "d3660ca13776c35cd47d79a9b92a5920837f1925",
+      "magnet": "magnet:?xt=urn:btih:e0453b1c622e3cd615ead623e1261287bcd56e59&xt=urn:btmh:122057548fc16d5689e041bdf0ac837249937dddd626892651d28e6fcc021f402207&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fystemsrx%2FQwen2.5-Interpreter%2Fd3660ca13776c35cd47d79a9b92a5920837f1925%2F",
+      "infohash": "e0453b1c622e3cd615ead623e1261287bcd56e59",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:25:58.328Z",
+      "infohashV2": "57548fc16d5689e041bdf0ac837249937dddd626892651d28e6fcc021f402207",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d3660ca13776c35cd47d79a9b92a5920837f1925",
+      "infohash": "e0453b1c622e3cd615ead623e1261287bcd56e59",
+      "infohash_v2": "57548fc16d5689e041bdf0ac837249937dddd626892651d28e6fcc021f402207",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:25:58.328Z",
+      "magnet": "magnet:?xt=urn:btih:e0453b1c622e3cd615ead623e1261287bcd56e59&xt=urn:btmh:122057548fc16d5689e041bdf0ac837249937dddd626892651d28e6fcc021f402207&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fystemsrx%2FQwen2.5-Interpreter%2Fd3660ca13776c35cd47d79a9b92a5920837f1925%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e0453b1c622e3cd615ead623e1261287bcd56e59&xt=urn:btmh:122057548fc16d5689e041bdf0ac837249937dddd626892651d28e6fcc021f402207&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fystemsrx%2FQwen2.5-Interpreter%2Fd3660ca13776c35cd47d79a9b92a5920837f1925%2F"
+  ],
+  "torrents": []
+}

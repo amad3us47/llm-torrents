@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ydongs/distilbert-base-uncased-finetuned-cola",
+  "fetched_at": "2026-12-19T07:00:56.101774+00:00",
+  "owner": "ydongs",
+  "model": "distilbert-base-uncased-finetuned-cola",
+  "swarms": [
+    {
+      "id": "c94cf25f-ecf3-424c-98f4-2101849f371e",
+      "revision": "5b00011537aab0ba7836ee86b7729407486b616a",
+      "magnet": "magnet:?xt=urn:btih:f74d6f52988e944047e0296b7b5df7277ddb38ba&xt=urn:btmh:12201758c3641ac1fdc3672ec87d67bdd1646a624d5b2c73628b6cc429d3a28d95b3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydongs%2Fdistilbert-base-uncased-finetuned-cola%2F5b00011537aab0ba7836ee86b7729407486b616a%2F",
+      "infohash": "f74d6f52988e944047e0296b7b5df7277ddb38ba",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T00:12:14.232Z",
+      "infohashV2": "1758c3641ac1fdc3672ec87d67bdd1646a624d5b2c73628b6cc429d3a28d95b3",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5b00011537aab0ba7836ee86b7729407486b616a",
+      "infohash": "f74d6f52988e944047e0296b7b5df7277ddb38ba",
+      "infohash_v2": "1758c3641ac1fdc3672ec87d67bdd1646a624d5b2c73628b6cc429d3a28d95b3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T00:12:14.232Z",
+      "magnet": "magnet:?xt=urn:btih:f74d6f52988e944047e0296b7b5df7277ddb38ba&xt=urn:btmh:12201758c3641ac1fdc3672ec87d67bdd1646a624d5b2c73628b6cc429d3a28d95b3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydongs%2Fdistilbert-base-uncased-finetuned-cola%2F5b00011537aab0ba7836ee86b7729407486b616a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f74d6f52988e944047e0296b7b5df7277ddb38ba&xt=urn:btmh:12201758c3641ac1fdc3672ec87d67bdd1646a624d5b2c73628b6cc429d3a28d95b3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fydongs%2Fdistilbert-base-uncased-finetuned-cola%2F5b00011537aab0ba7836ee86b7729407486b616a%2F"
+  ],
+  "torrents": []
+}

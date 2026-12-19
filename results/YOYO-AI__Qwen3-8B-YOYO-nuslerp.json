@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/Qwen3-8B-YOYO-nuslerp",
+  "fetched_at": "2026-12-19T08:06:17.058892+00:00",
+  "owner": "YOYO-AI",
+  "model": "Qwen3-8B-YOYO-nuslerp",
+  "swarms": [
+    {
+      "id": "5c2a179f-6ee8-419d-956f-a76f18105112",
+      "revision": "a3ab8333435c627d55335108a22ebe7f75f797c0",
+      "magnet": "magnet:?xt=urn:btih:3744fd47cff60f7f2b42d84b3582c97f0f4f2b4e&xt=urn:btmh:12206a98460de28b80c01ac446da32fe6ef100902c3f55bccf33865f597763bddf5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-8B-YOYO-nuslerp%2Fa3ab8333435c627d55335108a22ebe7f75f797c0%2F",
+      "infohash": "3744fd47cff60f7f2b42d84b3582c97f0f4f2b4e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T13:45:51.933Z",
+      "infohashV2": "6a98460de28b80c01ac446da32fe6ef100902c3f55bccf33865f597763bddf5a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a3ab8333435c627d55335108a22ebe7f75f797c0",
+      "infohash": "3744fd47cff60f7f2b42d84b3582c97f0f4f2b4e",
+      "infohash_v2": "6a98460de28b80c01ac446da32fe6ef100902c3f55bccf33865f597763bddf5a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T13:45:51.933Z",
+      "magnet": "magnet:?xt=urn:btih:3744fd47cff60f7f2b42d84b3582c97f0f4f2b4e&xt=urn:btmh:12206a98460de28b80c01ac446da32fe6ef100902c3f55bccf33865f597763bddf5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-8B-YOYO-nuslerp%2Fa3ab8333435c627d55335108a22ebe7f75f797c0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3744fd47cff60f7f2b42d84b3582c97f0f4f2b4e&xt=urn:btmh:12206a98460de28b80c01ac446da32fe6ef100902c3f55bccf33865f597763bddf5a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-8B-YOYO-nuslerp%2Fa3ab8333435c627d55335108a22ebe7f75f797c0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/Bielik-11B-v3.2-Instruct-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:10:55.707373+00:00",
+  "owner": "zelusmeetai",
+  "model": "Bielik-11B-v3.2-Instruct-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "9077d4d6-676b-4f01-ada1-787ea74b1a41",
+      "revision": "f3795678221c0a69da7c790f0963765173249e74",
+      "magnet": "magnet:?xt=urn:btih:7162340a7413a10d3dbe2902430e928aef1b9041&xt=urn:btmh:122033b1c83ba212f52789848762b659f915bbfb4b2de8e9e58dff5955a3bef15e1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FBielik-11B-v3.2-Instruct-Q4_0-GGUF%2Ff3795678221c0a69da7c790f0963765173249e74%2F",
+      "infohash": "7162340a7413a10d3dbe2902430e928aef1b9041",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T20:18:27.812Z",
+      "infohashV2": "33b1c83ba212f52789848762b659f915bbfb4b2de8e9e58dff5955a3bef15e1b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f3795678221c0a69da7c790f0963765173249e74",
+      "infohash": "7162340a7413a10d3dbe2902430e928aef1b9041",
+      "infohash_v2": "33b1c83ba212f52789848762b659f915bbfb4b2de8e9e58dff5955a3bef15e1b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T20:18:27.812Z",
+      "magnet": "magnet:?xt=urn:btih:7162340a7413a10d3dbe2902430e928aef1b9041&xt=urn:btmh:122033b1c83ba212f52789848762b659f915bbfb4b2de8e9e58dff5955a3bef15e1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FBielik-11B-v3.2-Instruct-Q4_0-GGUF%2Ff3795678221c0a69da7c790f0963765173249e74%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7162340a7413a10d3dbe2902430e928aef1b9041&xt=urn:btmh:122033b1c83ba212f52789848762b659f915bbfb4b2de8e9e58dff5955a3bef15e1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FBielik-11B-v3.2-Instruct-Q4_0-GGUF%2Ff3795678221c0a69da7c790f0963765173249e74%2F"
+  ],
+  "torrents": []
+}

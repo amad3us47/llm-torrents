@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeroByte-ai/Qwen3.5-4B-antislop-es",
+  "fetched_at": "2026-12-19T09:21:03.461911+00:00",
+  "owner": "ZeroByte-ai",
+  "model": "Qwen3.5-4B-antislop-es",
+  "swarms": [
+    {
+      "id": "6f84b6b4-9eb8-4543-b50e-fa81620fe19a",
+      "revision": "ee650df28bf158a4a074b93f7fcb559e4eacad19",
+      "magnet": "magnet:?xt=urn:btih:a13bc3cd9ee4c7716bf15931ec37df1ffa57e15c&xt=urn:btmh:122091818b4bab6ebbb9eda9449efac456457fe69360ec65c37f114fa976aec50a1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroByte-ai%2FQwen3.5-4B-antislop-es%2Fee650df28bf158a4a074b93f7fcb559e4eacad19%2F",
+      "infohash": "a13bc3cd9ee4c7716bf15931ec37df1ffa57e15c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T17:45:37.664Z",
+      "infohashV2": "91818b4bab6ebbb9eda9449efac456457fe69360ec65c37f114fa976aec50a1f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ee650df28bf158a4a074b93f7fcb559e4eacad19",
+      "infohash": "a13bc3cd9ee4c7716bf15931ec37df1ffa57e15c",
+      "infohash_v2": "91818b4bab6ebbb9eda9449efac456457fe69360ec65c37f114fa976aec50a1f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T17:45:37.664Z",
+      "magnet": "magnet:?xt=urn:btih:a13bc3cd9ee4c7716bf15931ec37df1ffa57e15c&xt=urn:btmh:122091818b4bab6ebbb9eda9449efac456457fe69360ec65c37f114fa976aec50a1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroByte-ai%2FQwen3.5-4B-antislop-es%2Fee650df28bf158a4a074b93f7fcb559e4eacad19%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a13bc3cd9ee4c7716bf15931ec37df1ffa57e15c&xt=urn:btmh:122091818b4bab6ebbb9eda9449efac456457fe69360ec65c37f114fa976aec50a1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroByte-ai%2FQwen3.5-4B-antislop-es%2Fee650df28bf158a4a074b93f7fcb559e4eacad19%2F"
+  ],
+  "torrents": []
+}

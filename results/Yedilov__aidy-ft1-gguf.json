@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yedilov/aidy-ft1-gguf",
+  "fetched_at": "2026-12-19T07:02:15.895341+00:00",
+  "owner": "Yedilov",
+  "model": "aidy-ft1-gguf",
+  "swarms": [
+    {
+      "id": "c43d5734-3925-4b05-9891-6ce597b3c13e",
+      "revision": "92a917191a30ce459799d3fbed0003a33b89adad",
+      "magnet": "magnet:?xt=urn:btih:5d3ec75abd965ff642dda885b9da69d49c318923&xt=urn:btmh:1220b3d452924db2414e516128b141cd599ea99209319035388743fa0ff84a669339&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYedilov%2Faidy-ft1-gguf%2F92a917191a30ce459799d3fbed0003a33b89adad%2F",
+      "infohash": "5d3ec75abd965ff642dda885b9da69d49c318923",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T18:09:53.501Z",
+      "infohashV2": "b3d452924db2414e516128b141cd599ea99209319035388743fa0ff84a669339",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "92a917191a30ce459799d3fbed0003a33b89adad",
+      "infohash": "5d3ec75abd965ff642dda885b9da69d49c318923",
+      "infohash_v2": "b3d452924db2414e516128b141cd599ea99209319035388743fa0ff84a669339",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T18:09:53.501Z",
+      "magnet": "magnet:?xt=urn:btih:5d3ec75abd965ff642dda885b9da69d49c318923&xt=urn:btmh:1220b3d452924db2414e516128b141cd599ea99209319035388743fa0ff84a669339&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYedilov%2Faidy-ft1-gguf%2F92a917191a30ce459799d3fbed0003a33b89adad%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5d3ec75abd965ff642dda885b9da69d49c318923&xt=urn:btmh:1220b3d452924db2414e516128b141cd599ea99209319035388743fa0ff84a669339&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYedilov%2Faidy-ft1-gguf%2F92a917191a30ce459799d3fbed0003a33b89adad%2F"
+  ],
+  "torrents": []
+}

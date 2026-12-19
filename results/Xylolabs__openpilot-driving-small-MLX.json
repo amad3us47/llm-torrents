@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/openpilot-driving-small-MLX",
+  "fetched_at": "2026-12-19T06:04:27.788656+00:00",
+  "owner": "Xylolabs",
+  "model": "openpilot-driving-small-MLX",
+  "swarms": [
+    {
+      "id": "2bd35990-eebd-4a67-94cd-4f8c98cfd4d6",
+      "revision": "87bd0c4ebeb6c623ff91ec455f4aa0d5b3be62d7",
+      "magnet": "magnet:?xt=urn:btih:b72d213477a1cd40c275435aced6bb919345b447&xt=urn:btmh:1220aa50f8508f609e21ef0d65fbed0ee770f708515204363bb1c4e9bd85bf0ef750&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fopenpilot-driving-small-MLX%2F87bd0c4ebeb6c623ff91ec455f4aa0d5b3be62d7%2F",
+      "infohash": "b72d213477a1cd40c275435aced6bb919345b447",
+      "license": "mit",
+      "reviewedAt": "2026-12-03T03:42:51.115Z",
+      "infohashV2": "aa50f8508f609e21ef0d65fbed0ee770f708515204363bb1c4e9bd85bf0ef750",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "87bd0c4ebeb6c623ff91ec455f4aa0d5b3be62d7",
+      "infohash": "b72d213477a1cd40c275435aced6bb919345b447",
+      "infohash_v2": "aa50f8508f609e21ef0d65fbed0ee770f708515204363bb1c4e9bd85bf0ef750",
+      "license": "mit",
+      "reviewed_at": "2026-12-03T03:42:51.115Z",
+      "magnet": "magnet:?xt=urn:btih:b72d213477a1cd40c275435aced6bb919345b447&xt=urn:btmh:1220aa50f8508f609e21ef0d65fbed0ee770f708515204363bb1c4e9bd85bf0ef750&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fopenpilot-driving-small-MLX%2F87bd0c4ebeb6c623ff91ec455f4aa0d5b3be62d7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b72d213477a1cd40c275435aced6bb919345b447&xt=urn:btmh:1220aa50f8508f609e21ef0d65fbed0ee770f708515204363bb1c4e9bd85bf0ef750&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fopenpilot-driving-small-MLX%2F87bd0c4ebeb6c623ff91ec455f4aa0d5b3be62d7%2F"
+  ],
+  "torrents": []
+}

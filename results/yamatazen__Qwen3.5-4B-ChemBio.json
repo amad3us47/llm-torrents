@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yamatazen/Qwen3.5-4B-ChemBio",
+  "fetched_at": "2026-12-19T06:38:01.360747+00:00",
+  "owner": "yamatazen",
+  "model": "Qwen3.5-4B-ChemBio",
+  "swarms": [
+    {
+      "id": "56c985fd-dedd-4fc8-8f40-0c8b989358a1",
+      "revision": "cb774ee2e69ad1c94c31c7c9a04760c594246f4f",
+      "magnet": "magnet:?xt=urn:btih:03cd2a0ca8d30a207303964529648b2243644e99&xt=urn:btmh:12203311c518a5be0efee5a0b0d9303bd3cc9f5d4b5e8ef2754d98931582b413eaaa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamatazen%2FQwen3.5-4B-ChemBio%2Fcb774ee2e69ad1c94c31c7c9a04760c594246f4f%2F",
+      "infohash": "03cd2a0ca8d30a207303964529648b2243644e99",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:58:43.420Z",
+      "infohashV2": "3311c518a5be0efee5a0b0d9303bd3cc9f5d4b5e8ef2754d98931582b413eaaa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cb774ee2e69ad1c94c31c7c9a04760c594246f4f",
+      "infohash": "03cd2a0ca8d30a207303964529648b2243644e99",
+      "infohash_v2": "3311c518a5be0efee5a0b0d9303bd3cc9f5d4b5e8ef2754d98931582b413eaaa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:58:43.420Z",
+      "magnet": "magnet:?xt=urn:btih:03cd2a0ca8d30a207303964529648b2243644e99&xt=urn:btmh:12203311c518a5be0efee5a0b0d9303bd3cc9f5d4b5e8ef2754d98931582b413eaaa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamatazen%2FQwen3.5-4B-ChemBio%2Fcb774ee2e69ad1c94c31c7c9a04760c594246f4f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:03cd2a0ca8d30a207303964529648b2243644e99&xt=urn:btmh:12203311c518a5be0efee5a0b0d9303bd3cc9f5d4b5e8ef2754d98931582b413eaaa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamatazen%2FQwen3.5-4B-ChemBio%2Fcb774ee2e69ad1c94c31c7c9a04760c594246f4f%2F"
+  ],
+  "torrents": []
+}

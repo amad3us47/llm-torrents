@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangyingjie1997/test-any-format",
+  "fetched_at": "2026-12-19T06:44:42.448767+00:00",
+  "owner": "yangyingjie1997",
+  "model": "test-any-format",
+  "swarms": [
+    {
+      "id": "7709d232-7577-4555-bf14-21a612fdc98f",
+      "revision": "63fa9837ce77879310fef047e70699949db64655",
+      "magnet": "magnet:?xt=urn:btih:24121847a3e9b54901956ca6aabf8a652e206bac&xt=urn:btmh:122088fb07d7ca35b5f46d40dab5a531d34a438f359e039345b9adc2197879ea3e0a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangyingjie1997%2Ftest-any-format%2F63fa9837ce77879310fef047e70699949db64655%2F",
+      "infohash": "24121847a3e9b54901956ca6aabf8a652e206bac",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T09:50:28.213Z",
+      "infohashV2": "88fb07d7ca35b5f46d40dab5a531d34a438f359e039345b9adc2197879ea3e0a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "63fa9837ce77879310fef047e70699949db64655",
+      "infohash": "24121847a3e9b54901956ca6aabf8a652e206bac",
+      "infohash_v2": "88fb07d7ca35b5f46d40dab5a531d34a438f359e039345b9adc2197879ea3e0a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T09:50:28.213Z",
+      "magnet": "magnet:?xt=urn:btih:24121847a3e9b54901956ca6aabf8a652e206bac&xt=urn:btmh:122088fb07d7ca35b5f46d40dab5a531d34a438f359e039345b9adc2197879ea3e0a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangyingjie1997%2Ftest-any-format%2F63fa9837ce77879310fef047e70699949db64655%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:24121847a3e9b54901956ca6aabf8a652e206bac&xt=urn:btmh:122088fb07d7ca35b5f46d40dab5a531d34a438f359e039345b9adc2197879ea3e0a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangyingjie1997%2Ftest-any-format%2F63fa9837ce77879310fef047e70699949db64655%2F"
+  ],
+  "torrents": []
+}

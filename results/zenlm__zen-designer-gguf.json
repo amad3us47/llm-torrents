@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-designer-gguf",
+  "fetched_at": "2026-12-19T09:15:24.241452+00:00",
+  "owner": "zenlm",
+  "model": "zen-designer-gguf",
+  "swarms": [
+    {
+      "id": "6314e618-2859-45cb-a5ba-3a75863f3023",
+      "revision": "1160320076c27742846cf7a087e3b441d1de5079",
+      "magnet": "magnet:?xt=urn:btih:ac7e66bc6281aff5019b742a9f10b1c5e0b63009&xt=urn:btmh:1220613f3439d687d4390f02ec304bd6c0a3a930ff8ada0367f796c90fe2db28be18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-designer-gguf%2F1160320076c27742846cf7a087e3b441d1de5079%2F",
+      "infohash": "ac7e66bc6281aff5019b742a9f10b1c5e0b63009",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:53:57.217Z",
+      "infohashV2": "613f3439d687d4390f02ec304bd6c0a3a930ff8ada0367f796c90fe2db28be18",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1160320076c27742846cf7a087e3b441d1de5079",
+      "infohash": "ac7e66bc6281aff5019b742a9f10b1c5e0b63009",
+      "infohash_v2": "613f3439d687d4390f02ec304bd6c0a3a930ff8ada0367f796c90fe2db28be18",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:53:57.217Z",
+      "magnet": "magnet:?xt=urn:btih:ac7e66bc6281aff5019b742a9f10b1c5e0b63009&xt=urn:btmh:1220613f3439d687d4390f02ec304bd6c0a3a930ff8ada0367f796c90fe2db28be18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-designer-gguf%2F1160320076c27742846cf7a087e3b441d1de5079%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ac7e66bc6281aff5019b742a9f10b1c5e0b63009&xt=urn:btmh:1220613f3439d687d4390f02ec304bd6c0a3a930ff8ada0367f796c90fe2db28be18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-designer-gguf%2F1160320076c27742846cf7a087e3b441d1de5079%2F"
+  ],
+  "torrents": []
+}

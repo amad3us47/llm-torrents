@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ychxmp/nemotron-3.5-lightning-opsgym-grpo",
+  "fetched_at": "2026-12-19T07:00:10.451614+00:00",
+  "owner": "ychxmp",
+  "model": "nemotron-3.5-lightning-opsgym-grpo",
+  "swarms": [
+    {
+      "id": "9418d3d8-1105-4e42-9b9a-a26db33ce66f",
+      "revision": "bbeb0b4afc5936f287f8e40c20c191f53fd942ed",
+      "magnet": "magnet:?xt=urn:btih:17d79f19103d395e0b2f68481e0b1938dd0720a2&xt=urn:btmh:12205f19d97b3c2e5c19c002518d10c8a174e61fce0b1fdb21e35431e70f0a14d09c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fychxmp%2Fnemotron-3.5-lightning-opsgym-grpo%2Fbbeb0b4afc5936f287f8e40c20c191f53fd942ed%2F",
+      "infohash": "17d79f19103d395e0b2f68481e0b1938dd0720a2",
+      "license": "openmdw-1.1",
+      "reviewedAt": "2026-12-02T23:36:08.942Z",
+      "infohashV2": "5f19d97b3c2e5c19c002518d10c8a174e61fce0b1fdb21e35431e70f0a14d09c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bbeb0b4afc5936f287f8e40c20c191f53fd942ed",
+      "infohash": "17d79f19103d395e0b2f68481e0b1938dd0720a2",
+      "infohash_v2": "5f19d97b3c2e5c19c002518d10c8a174e61fce0b1fdb21e35431e70f0a14d09c",
+      "license": "openmdw-1.1",
+      "reviewed_at": "2026-12-02T23:36:08.942Z",
+      "magnet": "magnet:?xt=urn:btih:17d79f19103d395e0b2f68481e0b1938dd0720a2&xt=urn:btmh:12205f19d97b3c2e5c19c002518d10c8a174e61fce0b1fdb21e35431e70f0a14d09c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fychxmp%2Fnemotron-3.5-lightning-opsgym-grpo%2Fbbeb0b4afc5936f287f8e40c20c191f53fd942ed%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:17d79f19103d395e0b2f68481e0b1938dd0720a2&xt=urn:btmh:12205f19d97b3c2e5c19c002518d10c8a174e61fce0b1fdb21e35431e70f0a14d09c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fychxmp%2Fnemotron-3.5-lightning-opsgym-grpo%2Fbbeb0b4afc5936f287f8e40c20c191f53fd942ed%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuan19/my-gpt2",
+  "fetched_at": "2026-12-19T08:20:31.483337+00:00",
+  "owner": "yuan19",
+  "model": "my-gpt2",
+  "swarms": [
+    {
+      "id": "638bd55e-4a0b-47ff-9b1d-68a22beaf2f9",
+      "revision": "7f35dc0487744233fe8ac33e12cda65447c8b3cd",
+      "magnet": "magnet:?xt=urn:btih:09a9f56a23207bf50f940034dcee6e223c3d4809&xt=urn:btmh:1220c929bd0da1b7a41ab1eeac9820dc54c8fa36c52f439d477e5dcf9fe59a3bab2c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan19%2Fmy-gpt2%2F7f35dc0487744233fe8ac33e12cda65447c8b3cd%2F",
+      "infohash": "09a9f56a23207bf50f940034dcee6e223c3d4809",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T19:26:42.262Z",
+      "infohashV2": "c929bd0da1b7a41ab1eeac9820dc54c8fa36c52f439d477e5dcf9fe59a3bab2c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7f35dc0487744233fe8ac33e12cda65447c8b3cd",
+      "infohash": "09a9f56a23207bf50f940034dcee6e223c3d4809",
+      "infohash_v2": "c929bd0da1b7a41ab1eeac9820dc54c8fa36c52f439d477e5dcf9fe59a3bab2c",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T19:26:42.262Z",
+      "magnet": "magnet:?xt=urn:btih:09a9f56a23207bf50f940034dcee6e223c3d4809&xt=urn:btmh:1220c929bd0da1b7a41ab1eeac9820dc54c8fa36c52f439d477e5dcf9fe59a3bab2c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan19%2Fmy-gpt2%2F7f35dc0487744233fe8ac33e12cda65447c8b3cd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:09a9f56a23207bf50f940034dcee6e223c3d4809&xt=urn:btmh:1220c929bd0da1b7a41ab1eeac9820dc54c8fa36c52f439d477e5dcf9fe59a3bab2c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuan19%2Fmy-gpt2%2F7f35dc0487744233fe8ac33e12cda65447c8b3cd%2F"
+  ],
+  "torrents": []
+}

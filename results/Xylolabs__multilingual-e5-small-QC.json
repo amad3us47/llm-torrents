@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/multilingual-e5-small-QC",
+  "fetched_at": "2026-12-19T06:03:26.878664+00:00",
+  "owner": "Xylolabs",
+  "model": "multilingual-e5-small-QC",
+  "swarms": [
+    {
+      "id": "bda29e4d-7fd5-40e9-829b-35416ff5dbb5",
+      "revision": "0162e3f5e510701f8ff83808453964a08517612b",
+      "magnet": "magnet:?xt=urn:btih:cfe5728f56d7fb44a91bc33d746840de3c1e03b1&xt=urn:btmh:1220a1b199f39641ab7a8be666920f5df68e0c0b10ca66760ef7a29b0e4ad194469c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmultilingual-e5-small-QC%2F0162e3f5e510701f8ff83808453964a08517612b%2F",
+      "infohash": "cfe5728f56d7fb44a91bc33d746840de3c1e03b1",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T19:40:07.992Z",
+      "infohashV2": "a1b199f39641ab7a8be666920f5df68e0c0b10ca66760ef7a29b0e4ad194469c",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0162e3f5e510701f8ff83808453964a08517612b",
+      "infohash": "cfe5728f56d7fb44a91bc33d746840de3c1e03b1",
+      "infohash_v2": "a1b199f39641ab7a8be666920f5df68e0c0b10ca66760ef7a29b0e4ad194469c",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T19:40:07.992Z",
+      "magnet": "magnet:?xt=urn:btih:cfe5728f56d7fb44a91bc33d746840de3c1e03b1&xt=urn:btmh:1220a1b199f39641ab7a8be666920f5df68e0c0b10ca66760ef7a29b0e4ad194469c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmultilingual-e5-small-QC%2F0162e3f5e510701f8ff83808453964a08517612b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cfe5728f56d7fb44a91bc33d746840de3c1e03b1&xt=urn:btmh:1220a1b199f39641ab7a8be666920f5df68e0c0b10ca66760ef7a29b0e4ad194469c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fmultilingual-e5-small-QC%2F0162e3f5e510701f8ff83808453964a08517612b%2F"
+  ],
+  "torrents": []
+}

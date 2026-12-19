@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuxinJiang/debate-alpaca-lora_7b_002",
+  "fetched_at": "2026-12-19T08:43:47.948678+00:00",
+  "owner": "YuxinJiang",
+  "model": "debate-alpaca-lora_7b_002",
+  "swarms": [
+    {
+      "id": "30e15a99-af36-453b-a970-64b481f2358c",
+      "revision": "209e451624ec6abcefdd81513972ce6873895704",
+      "magnet": "magnet:?xt=urn:btih:1c774b9aaa3d6572d17bf39efc4be62987e5c442&xt=urn:btmh:122003aa8dda1be0e68d28e8b16d03552267673ab37ec9e63d943f54e566ffeca5dc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuxinJiang%2Fdebate-alpaca-lora_7b_002%2F209e451624ec6abcefdd81513972ce6873895704%2F",
+      "infohash": "1c774b9aaa3d6572d17bf39efc4be62987e5c442",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T05:13:50.464Z",
+      "infohashV2": "03aa8dda1be0e68d28e8b16d03552267673ab37ec9e63d943f54e566ffeca5dc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "209e451624ec6abcefdd81513972ce6873895704",
+      "infohash": "1c774b9aaa3d6572d17bf39efc4be62987e5c442",
+      "infohash_v2": "03aa8dda1be0e68d28e8b16d03552267673ab37ec9e63d943f54e566ffeca5dc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T05:13:50.464Z",
+      "magnet": "magnet:?xt=urn:btih:1c774b9aaa3d6572d17bf39efc4be62987e5c442&xt=urn:btmh:122003aa8dda1be0e68d28e8b16d03552267673ab37ec9e63d943f54e566ffeca5dc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuxinJiang%2Fdebate-alpaca-lora_7b_002%2F209e451624ec6abcefdd81513972ce6873895704%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1c774b9aaa3d6572d17bf39efc4be62987e5c442&xt=urn:btmh:122003aa8dda1be0e68d28e8b16d03552267673ab37ec9e63d943f54e566ffeca5dc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuxinJiang%2Fdebate-alpaca-lora_7b_002%2F209e451624ec6abcefdd81513972ce6873895704%2F"
+  ],
+  "torrents": []
+}

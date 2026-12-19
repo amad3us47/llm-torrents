@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoheikobashi/ptcg-dusknoir-deberta-reranker",
+  "fetched_at": "2026-12-19T07:36:32.916712+00:00",
+  "owner": "yoheikobashi",
+  "model": "ptcg-dusknoir-deberta-reranker",
+  "swarms": [
+    {
+      "id": "c80cf1f2-457a-4c7a-8309-fd6909d56969",
+      "revision": "eedd5aa29325b74aa8b94f9c8d43901ec57a7e2a",
+      "magnet": "magnet:?xt=urn:btih:1af7ddfe6a848d703fdce88bfd4aae32e43bcef2&xt=urn:btmh:12203a34e85297672796573f08a8e876914a805fde17a96c2e1457dab0a0678e5ecf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoheikobashi%2Fptcg-dusknoir-deberta-reranker%2Feedd5aa29325b74aa8b94f9c8d43901ec57a7e2a%2F",
+      "infohash": "1af7ddfe6a848d703fdce88bfd4aae32e43bcef2",
+      "license": "mit",
+      "reviewedAt": "2026-12-04T07:10:10.262Z",
+      "infohashV2": "3a34e85297672796573f08a8e876914a805fde17a96c2e1457dab0a0678e5ecf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eedd5aa29325b74aa8b94f9c8d43901ec57a7e2a",
+      "infohash": "1af7ddfe6a848d703fdce88bfd4aae32e43bcef2",
+      "infohash_v2": "3a34e85297672796573f08a8e876914a805fde17a96c2e1457dab0a0678e5ecf",
+      "license": "mit",
+      "reviewed_at": "2026-12-04T07:10:10.262Z",
+      "magnet": "magnet:?xt=urn:btih:1af7ddfe6a848d703fdce88bfd4aae32e43bcef2&xt=urn:btmh:12203a34e85297672796573f08a8e876914a805fde17a96c2e1457dab0a0678e5ecf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoheikobashi%2Fptcg-dusknoir-deberta-reranker%2Feedd5aa29325b74aa8b94f9c8d43901ec57a7e2a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1af7ddfe6a848d703fdce88bfd4aae32e43bcef2&xt=urn:btmh:12203a34e85297672796573f08a8e876914a805fde17a96c2e1457dab0a0678e5ecf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoheikobashi%2Fptcg-dusknoir-deberta-reranker%2Feedd5aa29325b74aa8b94f9c8d43901ec57a7e2a%2F"
+  ],
+  "torrents": []
+}

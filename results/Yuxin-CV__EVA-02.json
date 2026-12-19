@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuxin-CV/EVA-02",
+  "fetched_at": "2026-12-19T08:43:43.831993+00:00",
+  "owner": "Yuxin-CV",
+  "model": "EVA-02",
+  "swarms": [
+    {
+      "id": "45054864-3d9b-4fc4-aef0-609e1e46b68c",
+      "revision": "5e2d173774b77fff142d315266fa38f668bc054e",
+      "magnet": "magnet:?xt=urn:btih:0e56650f06235854a67e36ae659de795b981efcc&xt=urn:btmh:1220df436afbe2d65488541560dea25a08e4ef17c42b0f368f4094458a7f24ab0314&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuxin-CV%2FEVA-02%2F5e2d173774b77fff142d315266fa38f668bc054e%2F",
+      "infohash": "0e56650f06235854a67e36ae659de795b981efcc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T15:19:50.307Z",
+      "infohashV2": "df436afbe2d65488541560dea25a08e4ef17c42b0f368f4094458a7f24ab0314",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5e2d173774b77fff142d315266fa38f668bc054e",
+      "infohash": "0e56650f06235854a67e36ae659de795b981efcc",
+      "infohash_v2": "df436afbe2d65488541560dea25a08e4ef17c42b0f368f4094458a7f24ab0314",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T15:19:50.307Z",
+      "magnet": "magnet:?xt=urn:btih:0e56650f06235854a67e36ae659de795b981efcc&xt=urn:btmh:1220df436afbe2d65488541560dea25a08e4ef17c42b0f368f4094458a7f24ab0314&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuxin-CV%2FEVA-02%2F5e2d173774b77fff142d315266fa38f668bc054e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0e56650f06235854a67e36ae659de795b981efcc&xt=urn:btmh:1220df436afbe2d65488541560dea25a08e4ef17c42b0f368f4094458a7f24ab0314&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuxin-CV%2FEVA-02%2F5e2d173774b77fff142d315266fa38f668bc054e%2F"
+  ],
+  "torrents": []
+}

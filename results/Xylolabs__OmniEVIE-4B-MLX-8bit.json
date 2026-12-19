@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/OmniEVIE-4B-MLX-8bit",
+  "fetched_at": "2026-12-19T06:04:13.554633+00:00",
+  "owner": "Xylolabs",
+  "model": "OmniEVIE-4B-MLX-8bit",
+  "swarms": [
+    {
+      "id": "0f81338e-ff51-46bb-8307-c67546c71d1a",
+      "revision": "fc4cb9bab58de9983693010682a3d942608228fc",
+      "magnet": "magnet:?xt=urn:btih:5892a43d48a8aae0828bc27a5ffedc95a65772c1&xt=urn:btmh:122093a72cfeecb91a4f2cb4e1c512be85cd36e9572de24f33f399780f0bc2f31927&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOmniEVIE-4B-MLX-8bit%2Ffc4cb9bab58de9983693010682a3d942608228fc%2F",
+      "infohash": "5892a43d48a8aae0828bc27a5ffedc95a65772c1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T07:49:19.978Z",
+      "infohashV2": "93a72cfeecb91a4f2cb4e1c512be85cd36e9572de24f33f399780f0bc2f31927",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fc4cb9bab58de9983693010682a3d942608228fc",
+      "infohash": "5892a43d48a8aae0828bc27a5ffedc95a65772c1",
+      "infohash_v2": "93a72cfeecb91a4f2cb4e1c512be85cd36e9572de24f33f399780f0bc2f31927",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T07:49:19.978Z",
+      "magnet": "magnet:?xt=urn:btih:5892a43d48a8aae0828bc27a5ffedc95a65772c1&xt=urn:btmh:122093a72cfeecb91a4f2cb4e1c512be85cd36e9572de24f33f399780f0bc2f31927&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOmniEVIE-4B-MLX-8bit%2Ffc4cb9bab58de9983693010682a3d942608228fc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5892a43d48a8aae0828bc27a5ffedc95a65772c1&xt=urn:btmh:122093a72cfeecb91a4f2cb4e1c512be85cd36e9572de24f33f399780f0bc2f31927&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOmniEVIE-4B-MLX-8bit%2Ffc4cb9bab58de9983693010682a3d942608228fc%2F"
+  ],
+  "torrents": []
+}

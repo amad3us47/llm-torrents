@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/siglip2-so400m-patch14-224-QC",
+  "fetched_at": "2026-12-19T06:16:08.475087+00:00",
+  "owner": "Xylolabs",
+  "model": "siglip2-so400m-patch14-224-QC",
+  "swarms": [
+    {
+      "id": "d6410f4a-5777-4f35-a17a-a1dab4a4d431",
+      "revision": "a33e2b8658f447998589f7445cff56520d1b53d3",
+      "magnet": "magnet:?xt=urn:btih:855bd2f91fea8e31c7bf970ebb89bfe44a8ce350&xt=urn:btmh:122096ca908e5d9f49baa815a53e56a4f105935154935078c54382537932049979ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fsiglip2-so400m-patch14-224-QC%2Fa33e2b8658f447998589f7445cff56520d1b53d3%2F",
+      "infohash": "855bd2f91fea8e31c7bf970ebb89bfe44a8ce350",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T16:03:59.481Z",
+      "infohashV2": "96ca908e5d9f49baa815a53e56a4f105935154935078c54382537932049979ff",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a33e2b8658f447998589f7445cff56520d1b53d3",
+      "infohash": "855bd2f91fea8e31c7bf970ebb89bfe44a8ce350",
+      "infohash_v2": "96ca908e5d9f49baa815a53e56a4f105935154935078c54382537932049979ff",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T16:03:59.481Z",
+      "magnet": "magnet:?xt=urn:btih:855bd2f91fea8e31c7bf970ebb89bfe44a8ce350&xt=urn:btmh:122096ca908e5d9f49baa815a53e56a4f105935154935078c54382537932049979ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fsiglip2-so400m-patch14-224-QC%2Fa33e2b8658f447998589f7445cff56520d1b53d3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:855bd2f91fea8e31c7bf970ebb89bfe44a8ce350&xt=urn:btmh:122096ca908e5d9f49baa815a53e56a4f105935154935078c54382537932049979ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fsiglip2-so400m-patch14-224-QC%2Fa33e2b8658f447998589f7445cff56520d1b53d3%2F"
+  ],
+  "torrents": []
+}

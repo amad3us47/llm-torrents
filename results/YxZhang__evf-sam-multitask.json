@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YxZhang/evf-sam-multitask",
+  "fetched_at": "2026-12-19T08:46:53.748767+00:00",
+  "owner": "YxZhang",
+  "model": "evf-sam-multitask",
+  "swarms": [
+    {
+      "id": "0c6282ad-bfaf-410a-a13a-54e1bcca819d",
+      "revision": "d07bae5c95577811f51d06f7edc7ea51e375bd94",
+      "magnet": "magnet:?xt=urn:btih:6be5a162f007648ceee73b5ba35e908c8e9e9b96&xt=urn:btmh:12207001f0593bc8b731dbb805c948ed8074bf30c8224ea401b686eb37a7c15beff8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYxZhang%2Fevf-sam-multitask%2Fd07bae5c95577811f51d06f7edc7ea51e375bd94%2F",
+      "infohash": "6be5a162f007648ceee73b5ba35e908c8e9e9b96",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:59:20.954Z",
+      "infohashV2": "7001f0593bc8b731dbb805c948ed8074bf30c8224ea401b686eb37a7c15beff8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d07bae5c95577811f51d06f7edc7ea51e375bd94",
+      "infohash": "6be5a162f007648ceee73b5ba35e908c8e9e9b96",
+      "infohash_v2": "7001f0593bc8b731dbb805c948ed8074bf30c8224ea401b686eb37a7c15beff8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:59:20.954Z",
+      "magnet": "magnet:?xt=urn:btih:6be5a162f007648ceee73b5ba35e908c8e9e9b96&xt=urn:btmh:12207001f0593bc8b731dbb805c948ed8074bf30c8224ea401b686eb37a7c15beff8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYxZhang%2Fevf-sam-multitask%2Fd07bae5c95577811f51d06f7edc7ea51e375bd94%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6be5a162f007648ceee73b5ba35e908c8e9e9b96&xt=urn:btmh:12207001f0593bc8b731dbb805c948ed8074bf30c8224ea401b686eb37a7c15beff8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYxZhang%2Fevf-sam-multitask%2Fd07bae5c95577811f51d06f7edc7ea51e375bd94%2F"
+  ],
+  "torrents": []
+}

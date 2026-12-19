@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-embedding-2",
+  "fetched_at": "2026-12-19T09:15:32.993911+00:00",
+  "owner": "zenlm",
+  "model": "zen-embedding-2",
+  "swarms": [
+    {
+      "id": "386dec46-2031-4599-9d8a-791753f01a1b",
+      "revision": "097ee2edfc2c20d44af9d5e654c27731e4e49e7c",
+      "magnet": "magnet:?xt=urn:btih:d69ea2ae28efbfaf2e4e6db7792a7a919d5899f7&xt=urn:btmh:1220e858e9fe86d4da9750eff4f414bdde37891cb04e70ae11ef8402e5447c64af93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-embedding-2%2F097ee2edfc2c20d44af9d5e654c27731e4e49e7c%2F",
+      "infohash": "d69ea2ae28efbfaf2e4e6db7792a7a919d5899f7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T18:16:06.130Z",
+      "infohashV2": "e858e9fe86d4da9750eff4f414bdde37891cb04e70ae11ef8402e5447c64af93",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "097ee2edfc2c20d44af9d5e654c27731e4e49e7c",
+      "infohash": "d69ea2ae28efbfaf2e4e6db7792a7a919d5899f7",
+      "infohash_v2": "e858e9fe86d4da9750eff4f414bdde37891cb04e70ae11ef8402e5447c64af93",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T18:16:06.130Z",
+      "magnet": "magnet:?xt=urn:btih:d69ea2ae28efbfaf2e4e6db7792a7a919d5899f7&xt=urn:btmh:1220e858e9fe86d4da9750eff4f414bdde37891cb04e70ae11ef8402e5447c64af93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-embedding-2%2F097ee2edfc2c20d44af9d5e654c27731e4e49e7c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d69ea2ae28efbfaf2e4e6db7792a7a919d5899f7&xt=urn:btmh:1220e858e9fe86d4da9750eff4f414bdde37891cb04e70ae11ef8402e5447c64af93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-embedding-2%2F097ee2edfc2c20d44af9d5e654c27731e4e49e7c%2F"
+  ],
+  "torrents": []
+}

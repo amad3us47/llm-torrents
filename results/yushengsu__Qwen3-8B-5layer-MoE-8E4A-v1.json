@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yushengsu/Qwen3-8B-5layer-MoE-8E4A-v1",
+  "fetched_at": "2026-12-19T08:38:50.303681+00:00",
+  "owner": "yushengsu",
+  "model": "Qwen3-8B-5layer-MoE-8E4A-v1",
+  "swarms": [
+    {
+      "id": "63374749-06d4-42cb-a3d7-c4542c2d09bf",
+      "revision": "c60d0816d88f46e6d0b727784e2227de5097de1a",
+      "magnet": "magnet:?xt=urn:btih:45b413a3e458f1e646582573aebaff7a94f1ad3c&xt=urn:btmh:12205529c6cbd459d07cc4c45b0359a652ae2326175066d2352a0ca490ea5c4c5adf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyushengsu%2FQwen3-8B-5layer-MoE-8E4A-v1%2Fc60d0816d88f46e6d0b727784e2227de5097de1a%2F",
+      "infohash": "45b413a3e458f1e646582573aebaff7a94f1ad3c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:09:55.868Z",
+      "infohashV2": "5529c6cbd459d07cc4c45b0359a652ae2326175066d2352a0ca490ea5c4c5adf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c60d0816d88f46e6d0b727784e2227de5097de1a",
+      "infohash": "45b413a3e458f1e646582573aebaff7a94f1ad3c",
+      "infohash_v2": "5529c6cbd459d07cc4c45b0359a652ae2326175066d2352a0ca490ea5c4c5adf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:09:55.868Z",
+      "magnet": "magnet:?xt=urn:btih:45b413a3e458f1e646582573aebaff7a94f1ad3c&xt=urn:btmh:12205529c6cbd459d07cc4c45b0359a652ae2326175066d2352a0ca490ea5c4c5adf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyushengsu%2FQwen3-8B-5layer-MoE-8E4A-v1%2Fc60d0816d88f46e6d0b727784e2227de5097de1a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:45b413a3e458f1e646582573aebaff7a94f1ad3c&xt=urn:btmh:12205529c6cbd459d07cc4c45b0359a652ae2326175066d2352a0ca490ea5c4c5adf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyushengsu%2FQwen3-8B-5layer-MoE-8E4A-v1%2Fc60d0816d88f46e6d0b727784e2227de5097de1a%2F"
+  ],
+  "torrents": []
+}

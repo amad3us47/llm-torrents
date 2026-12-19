@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yunhao-Feng/AdaGuard-4B",
+  "fetched_at": "2026-12-19T08:34:13.166439+00:00",
+  "owner": "Yunhao-Feng",
+  "model": "AdaGuard-4B",
+  "swarms": [
+    {
+      "id": "bbbbb5af-715a-42d3-832c-9ac865b0e936",
+      "revision": "def2f93989b64d15510a63451b9d5b1a1532bac2",
+      "magnet": "magnet:?xt=urn:btih:d1d79a3a4693e9e71d2235a55c4035410afc1f91&xt=urn:btmh:12202acceb4ac404f3cb845f22be97b358798dc2b38b3d887c6f394e395522159c43&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunhao-Feng%2FAdaGuard-4B%2Fdef2f93989b64d15510a63451b9d5b1a1532bac2%2F",
+      "infohash": "d1d79a3a4693e9e71d2235a55c4035410afc1f91",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T15:03:17.044Z",
+      "infohashV2": "2acceb4ac404f3cb845f22be97b358798dc2b38b3d887c6f394e395522159c43",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "def2f93989b64d15510a63451b9d5b1a1532bac2",
+      "infohash": "d1d79a3a4693e9e71d2235a55c4035410afc1f91",
+      "infohash_v2": "2acceb4ac404f3cb845f22be97b358798dc2b38b3d887c6f394e395522159c43",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T15:03:17.044Z",
+      "magnet": "magnet:?xt=urn:btih:d1d79a3a4693e9e71d2235a55c4035410afc1f91&xt=urn:btmh:12202acceb4ac404f3cb845f22be97b358798dc2b38b3d887c6f394e395522159c43&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunhao-Feng%2FAdaGuard-4B%2Fdef2f93989b64d15510a63451b9d5b1a1532bac2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d1d79a3a4693e9e71d2235a55c4035410afc1f91&xt=urn:btmh:12202acceb4ac404f3cb845f22be97b358798dc2b38b3d887c6f394e395522159c43&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunhao-Feng%2FAdaGuard-4B%2Fdef2f93989b64d15510a63451b9d5b1a1532bac2%2F"
+  ],
+  "torrents": []
+}

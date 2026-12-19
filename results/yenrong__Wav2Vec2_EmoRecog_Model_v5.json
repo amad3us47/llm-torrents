@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yenrong/Wav2Vec2_EmoRecog_Model_v5",
+  "fetched_at": "2026-12-19T07:06:21.022016+00:00",
+  "owner": "yenrong",
+  "model": "Wav2Vec2_EmoRecog_Model_v5",
+  "swarms": [
+    {
+      "id": "643806ba-4042-48f2-95fc-05c0fabe9f1c",
+      "revision": "3507f9131401d76f15cf25304daa09d32ce1668e",
+      "magnet": "magnet:?xt=urn:btih:b63bd74454de5c6ab24b240124b4408f7c476150&xt=urn:btmh:122038c646804e8e3b991a0bf15f1d6fe70aa2c4e639765b39195a92441ca2df78bc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyenrong%2FWav2Vec2_EmoRecog_Model_v5%2F3507f9131401d76f15cf25304daa09d32ce1668e%2F",
+      "infohash": "b63bd74454de5c6ab24b240124b4408f7c476150",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-05T21:55:02.248Z",
+      "infohashV2": "38c646804e8e3b991a0bf15f1d6fe70aa2c4e639765b39195a92441ca2df78bc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3507f9131401d76f15cf25304daa09d32ce1668e",
+      "infohash": "b63bd74454de5c6ab24b240124b4408f7c476150",
+      "infohash_v2": "38c646804e8e3b991a0bf15f1d6fe70aa2c4e639765b39195a92441ca2df78bc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-05T21:55:02.248Z",
+      "magnet": "magnet:?xt=urn:btih:b63bd74454de5c6ab24b240124b4408f7c476150&xt=urn:btmh:122038c646804e8e3b991a0bf15f1d6fe70aa2c4e639765b39195a92441ca2df78bc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyenrong%2FWav2Vec2_EmoRecog_Model_v5%2F3507f9131401d76f15cf25304daa09d32ce1668e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b63bd74454de5c6ab24b240124b4408f7c476150&xt=urn:btmh:122038c646804e8e3b991a0bf15f1d6fe70aa2c4e639765b39195a92441ca2df78bc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyenrong%2FWav2Vec2_EmoRecog_Model_v5%2F3507f9131401d76f15cf25304daa09d32ce1668e%2F"
+  ],
+  "torrents": []
+}

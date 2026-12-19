@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ybelkada/Mixtral-8x7B-Instruct-v0.1-bnb-4bit",
+  "fetched_at": "2026-12-19T06:58:52.659966+00:00",
+  "owner": "ybelkada",
+  "model": "Mixtral-8x7B-Instruct-v0.1-bnb-4bit",
+  "swarms": [
+    {
+      "id": "765acc08-5b5c-47b3-8cea-3e54b9b0907b",
+      "revision": "25bbb90a20db5e78b203c544dff5c0c92aa11901",
+      "magnet": "magnet:?xt=urn:btih:75bc205d768fe118fe5dc418d11964a153053af2&xt=urn:btmh:1220c56699cec5b198cfed140d4a4514f7ce1414b5b3d9a662273a088298987ce7c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2FMixtral-8x7B-Instruct-v0.1-bnb-4bit%2F25bbb90a20db5e78b203c544dff5c0c92aa11901%2F",
+      "infohash": "75bc205d768fe118fe5dc418d11964a153053af2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T20:23:33.116Z",
+      "infohashV2": "c56699cec5b198cfed140d4a4514f7ce1414b5b3d9a662273a088298987ce7c2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "25bbb90a20db5e78b203c544dff5c0c92aa11901",
+      "infohash": "75bc205d768fe118fe5dc418d11964a153053af2",
+      "infohash_v2": "c56699cec5b198cfed140d4a4514f7ce1414b5b3d9a662273a088298987ce7c2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T20:23:33.116Z",
+      "magnet": "magnet:?xt=urn:btih:75bc205d768fe118fe5dc418d11964a153053af2&xt=urn:btmh:1220c56699cec5b198cfed140d4a4514f7ce1414b5b3d9a662273a088298987ce7c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2FMixtral-8x7B-Instruct-v0.1-bnb-4bit%2F25bbb90a20db5e78b203c544dff5c0c92aa11901%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:75bc205d768fe118fe5dc418d11964a153053af2&xt=urn:btmh:1220c56699cec5b198cfed140d4a4514f7ce1414b5b3d9a662273a088298987ce7c2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2FMixtral-8x7B-Instruct-v0.1-bnb-4bit%2F25bbb90a20db5e78b203c544dff5c0c92aa11901%2F"
+  ],
+  "torrents": []
+}

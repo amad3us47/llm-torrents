@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yogeswara-dev/gpt-news-model",
+  "fetched_at": "2026-12-19T07:36:00.664723+00:00",
+  "owner": "yogeswara-dev",
+  "model": "gpt-news-model",
+  "swarms": [
+    {
+      "id": "61f130d5-321f-4bcc-9f7e-5e7b597eec6c",
+      "revision": "d63c86cbb2bd5e894f900b8bbb720314a51340e4",
+      "magnet": "magnet:?xt=urn:btih:ad67742191a3203f70a3176d1f8488c0d264b896&xt=urn:btmh:1220f7c2aaf124b6f943a756c410489244320204af7bd3df09001710792de021bc09&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeswara-dev%2Fgpt-news-model%2Fd63c86cbb2bd5e894f900b8bbb720314a51340e4%2F",
+      "infohash": "ad67742191a3203f70a3176d1f8488c0d264b896",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T02:21:30.655Z",
+      "infohashV2": "f7c2aaf124b6f943a756c410489244320204af7bd3df09001710792de021bc09",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d63c86cbb2bd5e894f900b8bbb720314a51340e4",
+      "infohash": "ad67742191a3203f70a3176d1f8488c0d264b896",
+      "infohash_v2": "f7c2aaf124b6f943a756c410489244320204af7bd3df09001710792de021bc09",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T02:21:30.655Z",
+      "magnet": "magnet:?xt=urn:btih:ad67742191a3203f70a3176d1f8488c0d264b896&xt=urn:btmh:1220f7c2aaf124b6f943a756c410489244320204af7bd3df09001710792de021bc09&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeswara-dev%2Fgpt-news-model%2Fd63c86cbb2bd5e894f900b8bbb720314a51340e4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ad67742191a3203f70a3176d1f8488c0d264b896&xt=urn:btmh:1220f7c2aaf124b6f943a756c410489244320204af7bd3df09001710792de021bc09&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeswara-dev%2Fgpt-news-model%2Fd63c86cbb2bd5e894f900b8bbb720314a51340e4%2F"
+  ],
+  "torrents": []
+}

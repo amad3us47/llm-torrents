@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/whisper-tiny.en",
+  "fetched_at": "2026-12-19T07:56:46.353873+00:00",
+  "owner": "Younicorn",
+  "model": "whisper-tiny.en",
+  "swarms": [
+    {
+      "id": "9b7a31e1-dc85-40f3-8b76-0dddf0da757a",
+      "revision": "0be961bc472d00da13038221345cb4065f68ca3c",
+      "magnet": "magnet:?xt=urn:btih:5f4a8d79f6f919f2d643e1bdfa26f025ab14b6f0&xt=urn:btmh:1220860ef2174939db8464d93ec3cf39416fdc4d15c8e0c1d4acb448dc380bed44a7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-tiny.en%2F0be961bc472d00da13038221345cb4065f68ca3c%2F",
+      "infohash": "5f4a8d79f6f919f2d643e1bdfa26f025ab14b6f0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T11:39:52.103Z",
+      "infohashV2": "860ef2174939db8464d93ec3cf39416fdc4d15c8e0c1d4acb448dc380bed44a7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0be961bc472d00da13038221345cb4065f68ca3c",
+      "infohash": "5f4a8d79f6f919f2d643e1bdfa26f025ab14b6f0",
+      "infohash_v2": "860ef2174939db8464d93ec3cf39416fdc4d15c8e0c1d4acb448dc380bed44a7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T11:39:52.103Z",
+      "magnet": "magnet:?xt=urn:btih:5f4a8d79f6f919f2d643e1bdfa26f025ab14b6f0&xt=urn:btmh:1220860ef2174939db8464d93ec3cf39416fdc4d15c8e0c1d4acb448dc380bed44a7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-tiny.en%2F0be961bc472d00da13038221345cb4065f68ca3c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5f4a8d79f6f919f2d643e1bdfa26f025ab14b6f0&xt=urn:btmh:1220860ef2174939db8464d93ec3cf39416fdc4d15c8e0c1d4acb448dc380bed44a7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-tiny.en%2F0be961bc472d00da13038221345cb4065f68ca3c%2F"
+  ],
+  "torrents": []
+}

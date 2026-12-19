@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yrkelia/Qwen2.5-14B-1M-Plume4o-BF16-v1",
+  "fetched_at": "2026-12-19T08:09:00.999012+00:00",
+  "owner": "Yrkelia",
+  "model": "Qwen2.5-14B-1M-Plume4o-BF16-v1",
+  "swarms": [
+    {
+      "id": "02f2a0a7-a533-40a0-b0ec-10180740c277",
+      "revision": "bd4dbc15aa59ab5bc1317673f68f4afe3972a68b",
+      "magnet": "magnet:?xt=urn:btih:6332d5933195ce492f36e4e7f2366ef002475c45&xt=urn:btmh:1220865bdb8d1fd95f87a05832b21f412c30dd649d8e38fc4df3ed8763f8327ec782&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYrkelia%2FQwen2.5-14B-1M-Plume4o-BF16-v1%2Fbd4dbc15aa59ab5bc1317673f68f4afe3972a68b%2F",
+      "infohash": "6332d5933195ce492f36e4e7f2366ef002475c45",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T23:14:51.916Z",
+      "infohashV2": "865bdb8d1fd95f87a05832b21f412c30dd649d8e38fc4df3ed8763f8327ec782",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bd4dbc15aa59ab5bc1317673f68f4afe3972a68b",
+      "infohash": "6332d5933195ce492f36e4e7f2366ef002475c45",
+      "infohash_v2": "865bdb8d1fd95f87a05832b21f412c30dd649d8e38fc4df3ed8763f8327ec782",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T23:14:51.916Z",
+      "magnet": "magnet:?xt=urn:btih:6332d5933195ce492f36e4e7f2366ef002475c45&xt=urn:btmh:1220865bdb8d1fd95f87a05832b21f412c30dd649d8e38fc4df3ed8763f8327ec782&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYrkelia%2FQwen2.5-14B-1M-Plume4o-BF16-v1%2Fbd4dbc15aa59ab5bc1317673f68f4afe3972a68b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6332d5933195ce492f36e4e7f2366ef002475c45&xt=urn:btmh:1220865bdb8d1fd95f87a05832b21f412c30dd649d8e38fc4df3ed8763f8327ec782&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYrkelia%2FQwen2.5-14B-1M-Plume4o-BF16-v1%2Fbd4dbc15aa59ab5bc1317673f68f4afe3972a68b%2F"
+  ],
+  "torrents": []
+}

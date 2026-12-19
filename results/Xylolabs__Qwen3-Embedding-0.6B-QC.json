@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-Embedding-0.6B-QC",
+  "fetched_at": "2026-12-19T06:12:30.272004+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-Embedding-0.6B-QC",
+  "swarms": [
+    {
+      "id": "1e6c4c03-6c8e-4714-8233-6d98c03d0aee",
+      "revision": "952fec06ccc1cb75f905aa1b94bddc8f0748991b",
+      "magnet": "magnet:?xt=urn:btih:b4bb5bf8b8634c6d702f3f3ceb472fc0e34df80f&xt=urn:btmh:122086589c1f90d4e6b9c79fecf8a6b11c25c9a318d58838b4fcdb784ce0f3eb4169&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-Embedding-0.6B-QC%2F952fec06ccc1cb75f905aa1b94bddc8f0748991b%2F",
+      "infohash": "b4bb5bf8b8634c6d702f3f3ceb472fc0e34df80f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T12:29:57.095Z",
+      "infohashV2": "86589c1f90d4e6b9c79fecf8a6b11c25c9a318d58838b4fcdb784ce0f3eb4169",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "952fec06ccc1cb75f905aa1b94bddc8f0748991b",
+      "infohash": "b4bb5bf8b8634c6d702f3f3ceb472fc0e34df80f",
+      "infohash_v2": "86589c1f90d4e6b9c79fecf8a6b11c25c9a318d58838b4fcdb784ce0f3eb4169",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T12:29:57.095Z",
+      "magnet": "magnet:?xt=urn:btih:b4bb5bf8b8634c6d702f3f3ceb472fc0e34df80f&xt=urn:btmh:122086589c1f90d4e6b9c79fecf8a6b11c25c9a318d58838b4fcdb784ce0f3eb4169&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-Embedding-0.6B-QC%2F952fec06ccc1cb75f905aa1b94bddc8f0748991b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b4bb5bf8b8634c6d702f3f3ceb472fc0e34df80f&xt=urn:btmh:122086589c1f90d4e6b9c79fecf8a6b11c25c9a318d58838b4fcdb784ce0f3eb4169&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-Embedding-0.6B-QC%2F952fec06ccc1cb75f905aa1b94bddc8f0748991b%2F"
+  ],
+  "torrents": []
+}

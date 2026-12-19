@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zen-E/PLatour-SFT-Qwen3-8B-to-1.7B-MMLU-Redux",
+  "fetched_at": "2026-12-19T09:13:39.616230+00:00",
+  "owner": "zen-E",
+  "model": "PLatour-SFT-Qwen3-8B-to-1.7B-MMLU-Redux",
+  "swarms": [
+    {
+      "id": "c69ed5c6-a39f-401f-aab4-ca3fd135d4c7",
+      "revision": "adb70b913374a28275298fef6b5754e47cbe4083",
+      "magnet": "magnet:?xt=urn:btih:24c0ae5016717769c810c7421b78c5e246147d51&xt=urn:btmh:122078ae2a0d525ca102c7cdc74dfeaf6480ec3e77542425ebb918ba69a431ac5f16&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-SFT-Qwen3-8B-to-1.7B-MMLU-Redux%2Fadb70b913374a28275298fef6b5754e47cbe4083%2F",
+      "infohash": "24c0ae5016717769c810c7421b78c5e246147d51",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T17:23:57.797Z",
+      "infohashV2": "78ae2a0d525ca102c7cdc74dfeaf6480ec3e77542425ebb918ba69a431ac5f16",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "adb70b913374a28275298fef6b5754e47cbe4083",
+      "infohash": "24c0ae5016717769c810c7421b78c5e246147d51",
+      "infohash_v2": "78ae2a0d525ca102c7cdc74dfeaf6480ec3e77542425ebb918ba69a431ac5f16",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T17:23:57.797Z",
+      "magnet": "magnet:?xt=urn:btih:24c0ae5016717769c810c7421b78c5e246147d51&xt=urn:btmh:122078ae2a0d525ca102c7cdc74dfeaf6480ec3e77542425ebb918ba69a431ac5f16&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-SFT-Qwen3-8B-to-1.7B-MMLU-Redux%2Fadb70b913374a28275298fef6b5754e47cbe4083%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:24c0ae5016717769c810c7421b78c5e246147d51&xt=urn:btmh:122078ae2a0d525ca102c7cdc74dfeaf6480ec3e77542425ebb918ba69a431ac5f16&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-SFT-Qwen3-8B-to-1.7B-MMLU-Redux%2Fadb70b913374a28275298fef6b5754e47cbe4083%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZaaCo/deberta-v3-small-finetuned-cola",
+  "fetched_at": "2026-12-19T08:49:06.559597+00:00",
+  "owner": "ZaaCo",
+  "model": "deberta-v3-small-finetuned-cola",
+  "swarms": [
+    {
+      "id": "fbb7239f-2585-45a0-927a-326c3bd648f6",
+      "revision": "a827e710633b8ef6785024d920a535875f05211d",
+      "magnet": "magnet:?xt=urn:btih:64bdb577bea58fdf95568eaf9c7cbfdcf2f2fe32&xt=urn:btmh:12209749c76380925260edcc188dff62ef72e219ad291ac4d5a0e5752b5c213651f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaaCo%2Fdeberta-v3-small-finetuned-cola%2Fa827e710633b8ef6785024d920a535875f05211d%2F",
+      "infohash": "64bdb577bea58fdf95568eaf9c7cbfdcf2f2fe32",
+      "license": "mit",
+      "reviewedAt": "2026-11-16T13:08:21.126Z",
+      "infohashV2": "9749c76380925260edcc188dff62ef72e219ad291ac4d5a0e5752b5c213651f4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a827e710633b8ef6785024d920a535875f05211d",
+      "infohash": "64bdb577bea58fdf95568eaf9c7cbfdcf2f2fe32",
+      "infohash_v2": "9749c76380925260edcc188dff62ef72e219ad291ac4d5a0e5752b5c213651f4",
+      "license": "mit",
+      "reviewed_at": "2026-11-16T13:08:21.126Z",
+      "magnet": "magnet:?xt=urn:btih:64bdb577bea58fdf95568eaf9c7cbfdcf2f2fe32&xt=urn:btmh:12209749c76380925260edcc188dff62ef72e219ad291ac4d5a0e5752b5c213651f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaaCo%2Fdeberta-v3-small-finetuned-cola%2Fa827e710633b8ef6785024d920a535875f05211d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:64bdb577bea58fdf95568eaf9c7cbfdcf2f2fe32&xt=urn:btmh:12209749c76380925260edcc188dff62ef72e219ad291ac4d5a0e5752b5c213651f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaaCo%2Fdeberta-v3-small-finetuned-cola%2Fa827e710633b8ef6785024d920a535875f05211d%2F"
+  ],
+  "torrents": []
+}

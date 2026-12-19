@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YangYangGirl/ParVL-2B",
+  "fetched_at": "2026-12-19T06:44:40.621174+00:00",
+  "owner": "YangYangGirl",
+  "model": "ParVL-2B",
+  "swarms": [
+    {
+      "id": "37e23cc6-dd18-4b17-8380-9f2ab21d53ee",
+      "revision": "20c857aa0a85e1bef99deabd92f40937b8411bf7",
+      "magnet": "magnet:?xt=urn:btih:8c7b9a5a9bd193fff455e10148d6b0a0dd061a11&xt=urn:btmh:1220cfa00c8be9da3db558cb64caa92fc89076e2097136d72bfbf3599c0f66c83c73&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYangYangGirl%2FParVL-2B%2F20c857aa0a85e1bef99deabd92f40937b8411bf7%2F",
+      "infohash": "8c7b9a5a9bd193fff455e10148d6b0a0dd061a11",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-07T09:20:47.341Z",
+      "infohashV2": "cfa00c8be9da3db558cb64caa92fc89076e2097136d72bfbf3599c0f66c83c73",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "20c857aa0a85e1bef99deabd92f40937b8411bf7",
+      "infohash": "8c7b9a5a9bd193fff455e10148d6b0a0dd061a11",
+      "infohash_v2": "cfa00c8be9da3db558cb64caa92fc89076e2097136d72bfbf3599c0f66c83c73",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-07T09:20:47.341Z",
+      "magnet": "magnet:?xt=urn:btih:8c7b9a5a9bd193fff455e10148d6b0a0dd061a11&xt=urn:btmh:1220cfa00c8be9da3db558cb64caa92fc89076e2097136d72bfbf3599c0f66c83c73&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYangYangGirl%2FParVL-2B%2F20c857aa0a85e1bef99deabd92f40937b8411bf7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8c7b9a5a9bd193fff455e10148d6b0a0dd061a11&xt=urn:btmh:1220cfa00c8be9da3db558cb64caa92fc89076e2097136d72bfbf3599c0f66c83c73&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYangYangGirl%2FParVL-2B%2F20c857aa0a85e1bef99deabd92f40937b8411bf7%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yznlp/bart-large-ReflectSumm",
+  "fetched_at": "2026-12-19T08:48:23.213065+00:00",
+  "owner": "yznlp",
+  "model": "bart-large-ReflectSumm",
+  "swarms": [
+    {
+      "id": "52b26f6f-bbce-4465-b195-f2911a892ff8",
+      "revision": "b29e0cff29a00bf0849758e98b73ffad72d931e3",
+      "magnet": "magnet:?xt=urn:btih:6f09ad488efbf5f696188c99318add6c6bed4cb7&xt=urn:btmh:1220f2d663bd3d89754b1e30012a061b03a6afb3676999340effbb5c22d4bd8610ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyznlp%2Fbart-large-ReflectSumm%2Fb29e0cff29a00bf0849758e98b73ffad72d931e3%2F",
+      "infohash": "6f09ad488efbf5f696188c99318add6c6bed4cb7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T03:19:38.873Z",
+      "infohashV2": "f2d663bd3d89754b1e30012a061b03a6afb3676999340effbb5c22d4bd8610ce",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b29e0cff29a00bf0849758e98b73ffad72d931e3",
+      "infohash": "6f09ad488efbf5f696188c99318add6c6bed4cb7",
+      "infohash_v2": "f2d663bd3d89754b1e30012a061b03a6afb3676999340effbb5c22d4bd8610ce",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T03:19:38.873Z",
+      "magnet": "magnet:?xt=urn:btih:6f09ad488efbf5f696188c99318add6c6bed4cb7&xt=urn:btmh:1220f2d663bd3d89754b1e30012a061b03a6afb3676999340effbb5c22d4bd8610ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyznlp%2Fbart-large-ReflectSumm%2Fb29e0cff29a00bf0849758e98b73ffad72d931e3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6f09ad488efbf5f696188c99318add6c6bed4cb7&xt=urn:btmh:1220f2d663bd3d89754b1e30012a061b03a6afb3676999340effbb5c22d4bd8610ce&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyznlp%2Fbart-large-ReflectSumm%2Fb29e0cff29a00bf0849758e98b73ffad72d931e3%2F"
+  ],
+  "torrents": []
+}

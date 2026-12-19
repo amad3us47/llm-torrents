@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yaniseuranova/vit-base-beans",
+  "fetched_at": "2026-12-19T06:45:02.668624+00:00",
+  "owner": "yaniseuranova",
+  "model": "vit-base-beans",
+  "swarms": [
+    {
+      "id": "24be8a2b-371d-44a8-845e-0a9dbbaa0321",
+      "revision": "552831dffb7b336192fefce9d5bf124b53915f19",
+      "magnet": "magnet:?xt=urn:btih:ad3f1f454d0144c45585d1f76c76b2b257141c9c&xt=urn:btmh:1220234e75344a956d08a26efbabdc0bc76de4be4e2b262548a067395da5d9a4e572&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaniseuranova%2Fvit-base-beans%2F552831dffb7b336192fefce9d5bf124b53915f19%2F",
+      "infohash": "ad3f1f454d0144c45585d1f76c76b2b257141c9c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T23:12:51.120Z",
+      "infohashV2": "234e75344a956d08a26efbabdc0bc76de4be4e2b262548a067395da5d9a4e572",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "552831dffb7b336192fefce9d5bf124b53915f19",
+      "infohash": "ad3f1f454d0144c45585d1f76c76b2b257141c9c",
+      "infohash_v2": "234e75344a956d08a26efbabdc0bc76de4be4e2b262548a067395da5d9a4e572",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T23:12:51.120Z",
+      "magnet": "magnet:?xt=urn:btih:ad3f1f454d0144c45585d1f76c76b2b257141c9c&xt=urn:btmh:1220234e75344a956d08a26efbabdc0bc76de4be4e2b262548a067395da5d9a4e572&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaniseuranova%2Fvit-base-beans%2F552831dffb7b336192fefce9d5bf124b53915f19%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ad3f1f454d0144c45585d1f76c76b2b257141c9c&xt=urn:btmh:1220234e75344a956d08a26efbabdc0bc76de4be4e2b262548a067395da5d9a4e572&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaniseuranova%2Fvit-base-beans%2F552831dffb7b336192fefce9d5bf124b53915f19%2F"
+  ],
+  "torrents": []
+}

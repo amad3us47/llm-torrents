@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YourIdentity/MiniCPM5-2B-heretic",
+  "fetched_at": "2026-12-19T07:58:40.296831+00:00",
+  "owner": "YourIdentity",
+  "model": "MiniCPM5-2B-heretic",
+  "swarms": [
+    {
+      "id": "38542f12-cbc5-48aa-ad3a-d8982cd07377",
+      "revision": "5c4d27a8da945d3aab11ed35ce653a12a33da19d",
+      "magnet": "magnet:?xt=urn:btih:6accad643007c576d8b8a9d6a9055a752832a7b4&xt=urn:btmh:122019a29572957ca961aa5ab0f3f8281b1b27cabbe031ff5a7be86e3b569f83994f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYourIdentity%2FMiniCPM5-2B-heretic%2F5c4d27a8da945d3aab11ed35ce653a12a33da19d%2F",
+      "infohash": "6accad643007c576d8b8a9d6a9055a752832a7b4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T23:44:35.703Z",
+      "infohashV2": "19a29572957ca961aa5ab0f3f8281b1b27cabbe031ff5a7be86e3b569f83994f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5c4d27a8da945d3aab11ed35ce653a12a33da19d",
+      "infohash": "6accad643007c576d8b8a9d6a9055a752832a7b4",
+      "infohash_v2": "19a29572957ca961aa5ab0f3f8281b1b27cabbe031ff5a7be86e3b569f83994f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T23:44:35.703Z",
+      "magnet": "magnet:?xt=urn:btih:6accad643007c576d8b8a9d6a9055a752832a7b4&xt=urn:btmh:122019a29572957ca961aa5ab0f3f8281b1b27cabbe031ff5a7be86e3b569f83994f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYourIdentity%2FMiniCPM5-2B-heretic%2F5c4d27a8da945d3aab11ed35ce653a12a33da19d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6accad643007c576d8b8a9d6a9055a752832a7b4&xt=urn:btmh:122019a29572957ca961aa5ab0f3f8281b1b27cabbe031ff5a7be86e3b569f83994f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYourIdentity%2FMiniCPM5-2B-heretic%2F5c4d27a8da945d3aab11ed35ce653a12a33da19d%2F"
+  ],
+  "torrents": []
+}

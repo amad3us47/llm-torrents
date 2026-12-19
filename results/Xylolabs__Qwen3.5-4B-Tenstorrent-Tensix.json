@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3.5-4B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:10:16.248858+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3.5-4B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "cc4fb01e-fa13-4136-8be2-d1ce49c85f84",
+      "revision": "249f80b78efdfc08e68718f66f21b63f21cbafe7",
+      "magnet": "magnet:?xt=urn:btih:48648a37c992bb9723f6274dd91d4a234ed4fc65&xt=urn:btmh:122007ec6695e6e767bbb9aae07d0cefd5ce5b2f2b53d2cd778b1d275cbe890b6543&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.5-4B-Tenstorrent-Tensix%2F249f80b78efdfc08e68718f66f21b63f21cbafe7%2F",
+      "infohash": "48648a37c992bb9723f6274dd91d4a234ed4fc65",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:12:00.716Z",
+      "infohashV2": "07ec6695e6e767bbb9aae07d0cefd5ce5b2f2b53d2cd778b1d275cbe890b6543",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "249f80b78efdfc08e68718f66f21b63f21cbafe7",
+      "infohash": "48648a37c992bb9723f6274dd91d4a234ed4fc65",
+      "infohash_v2": "07ec6695e6e767bbb9aae07d0cefd5ce5b2f2b53d2cd778b1d275cbe890b6543",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:12:00.716Z",
+      "magnet": "magnet:?xt=urn:btih:48648a37c992bb9723f6274dd91d4a234ed4fc65&xt=urn:btmh:122007ec6695e6e767bbb9aae07d0cefd5ce5b2f2b53d2cd778b1d275cbe890b6543&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.5-4B-Tenstorrent-Tensix%2F249f80b78efdfc08e68718f66f21b63f21cbafe7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:48648a37c992bb9723f6274dd91d4a234ed4fc65&xt=urn:btmh:122007ec6695e6e767bbb9aae07d0cefd5ce5b2f2b53d2cd778b1d275cbe890b6543&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.5-4B-Tenstorrent-Tensix%2F249f80b78efdfc08e68718f66f21b63f21cbafe7%2F"
+  ],
+  "torrents": []
+}

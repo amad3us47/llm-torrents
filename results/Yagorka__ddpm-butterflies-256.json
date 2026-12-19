@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yagorka/ddpm-butterflies-256",
+  "fetched_at": "2026-12-19T06:24:23.508539+00:00",
+  "owner": "Yagorka",
+  "model": "ddpm-butterflies-256",
+  "swarms": [
+    {
+      "id": "b15e4846-339f-4e10-94da-1521763e76ce",
+      "revision": "627bb8f8f2fc1ab35551bb73ebb20dc670f79685",
+      "magnet": "magnet:?xt=urn:btih:9c056f9e1a5a57879a0f8748b043721d026d04f7&xt=urn:btmh:1220db7771611280ef0940c537f223fd2998fda6cb7fe856e798ef94bf17d2b2996b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYagorka%2Fddpm-butterflies-256%2F627bb8f8f2fc1ab35551bb73ebb20dc670f79685%2F",
+      "infohash": "9c056f9e1a5a57879a0f8748b043721d026d04f7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T00:51:06.630Z",
+      "infohashV2": "db7771611280ef0940c537f223fd2998fda6cb7fe856e798ef94bf17d2b2996b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "627bb8f8f2fc1ab35551bb73ebb20dc670f79685",
+      "infohash": "9c056f9e1a5a57879a0f8748b043721d026d04f7",
+      "infohash_v2": "db7771611280ef0940c537f223fd2998fda6cb7fe856e798ef94bf17d2b2996b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T00:51:06.630Z",
+      "magnet": "magnet:?xt=urn:btih:9c056f9e1a5a57879a0f8748b043721d026d04f7&xt=urn:btmh:1220db7771611280ef0940c537f223fd2998fda6cb7fe856e798ef94bf17d2b2996b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYagorka%2Fddpm-butterflies-256%2F627bb8f8f2fc1ab35551bb73ebb20dc670f79685%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9c056f9e1a5a57879a0f8748b043721d026d04f7&xt=urn:btmh:1220db7771611280ef0940c537f223fd2998fda6cb7fe856e798ef94bf17d2b2996b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYagorka%2Fddpm-butterflies-256%2F627bb8f8f2fc1ab35551bb73ebb20dc670f79685%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-musician",
+  "fetched_at": "2026-12-19T09:15:42.867771+00:00",
+  "owner": "zenlm",
+  "model": "zen-musician",
+  "swarms": [
+    {
+      "id": "d640c60a-436a-4040-b306-c87d38414d47",
+      "revision": "1407ad3485344520bc34410c8478cbb750002273",
+      "magnet": "magnet:?xt=urn:btih:78ca68d55f4a40e85fb8543ef741ccda7e2117c0&xt=urn:btmh:12202bcea5777bf80f41a6ca0a8c8fcdcf99d3a4d489af879a8165722fa1c919ecc5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-musician%2F1407ad3485344520bc34410c8478cbb750002273%2F",
+      "infohash": "78ca68d55f4a40e85fb8543ef741ccda7e2117c0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T12:39:24.579Z",
+      "infohashV2": "2bcea5777bf80f41a6ca0a8c8fcdcf99d3a4d489af879a8165722fa1c919ecc5",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1407ad3485344520bc34410c8478cbb750002273",
+      "infohash": "78ca68d55f4a40e85fb8543ef741ccda7e2117c0",
+      "infohash_v2": "2bcea5777bf80f41a6ca0a8c8fcdcf99d3a4d489af879a8165722fa1c919ecc5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T12:39:24.579Z",
+      "magnet": "magnet:?xt=urn:btih:78ca68d55f4a40e85fb8543ef741ccda7e2117c0&xt=urn:btmh:12202bcea5777bf80f41a6ca0a8c8fcdcf99d3a4d489af879a8165722fa1c919ecc5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-musician%2F1407ad3485344520bc34410c8478cbb750002273%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:78ca68d55f4a40e85fb8543ef741ccda7e2117c0&xt=urn:btmh:12202bcea5777bf80f41a6ca0a8c8fcdcf99d3a4d489af879a8165722fa1c919ecc5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-musician%2F1407ad3485344520bc34410c8478cbb750002273%2F"
+  ],
+  "torrents": []
+}

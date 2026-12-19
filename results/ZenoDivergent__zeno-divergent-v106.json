@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZenoDivergent/zeno-divergent-v106",
+  "fetched_at": "2026-12-19T09:16:30.545603+00:00",
+  "owner": "ZenoDivergent",
+  "model": "zeno-divergent-v106",
+  "swarms": [
+    {
+      "id": "99d5b0ee-1ec2-43bb-9098-1b419bb21dca",
+      "revision": "9be7e266d795c12742fec9cb157ad62ab2d306fa",
+      "magnet": "magnet:?xt=urn:btih:abe41d4135c4de1fb02547fb2f06602baa05b08d&xt=urn:btmh:1220977d57e1852f631dd7c111e5a8a49f6e7dff987b8d8483d9d90e98cd61ebba18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-v106%2F9be7e266d795c12742fec9cb157ad62ab2d306fa%2F",
+      "infohash": "abe41d4135c4de1fb02547fb2f06602baa05b08d",
+      "license": "mit",
+      "reviewedAt": "2026-11-24T07:32:04.695Z",
+      "infohashV2": "977d57e1852f631dd7c111e5a8a49f6e7dff987b8d8483d9d90e98cd61ebba18",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9be7e266d795c12742fec9cb157ad62ab2d306fa",
+      "infohash": "abe41d4135c4de1fb02547fb2f06602baa05b08d",
+      "infohash_v2": "977d57e1852f631dd7c111e5a8a49f6e7dff987b8d8483d9d90e98cd61ebba18",
+      "license": "mit",
+      "reviewed_at": "2026-11-24T07:32:04.695Z",
+      "magnet": "magnet:?xt=urn:btih:abe41d4135c4de1fb02547fb2f06602baa05b08d&xt=urn:btmh:1220977d57e1852f631dd7c111e5a8a49f6e7dff987b8d8483d9d90e98cd61ebba18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-v106%2F9be7e266d795c12742fec9cb157ad62ab2d306fa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:abe41d4135c4de1fb02547fb2f06602baa05b08d&xt=urn:btmh:1220977d57e1852f631dd7c111e5a8a49f6e7dff987b8d8483d9d90e98cd61ebba18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-v106%2F9be7e266d795c12742fec9cb157ad62ab2d306fa%2F"
+  ],
+  "torrents": []
+}

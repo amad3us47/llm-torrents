@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/smollm3-gguf",
+  "fetched_at": "2026-12-19T06:54:25.556893+00:00",
+  "owner": "yasserrmd",
+  "model": "smollm3-gguf",
+  "swarms": [
+    {
+      "id": "630bde6d-2380-41b9-9fce-0c36a06d997b",
+      "revision": "e9f46800b3b75e6d0b5d2edf35832512a3cf0bd8",
+      "magnet": "magnet:?xt=urn:btih:a790d6b5147fd9c99f5123a57ab32f20232f2eac&xt=urn:btmh:122047cf13df15d59be5e7106c2bd552d9b06be0117408d18727ee97b169e9db3338&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fsmollm3-gguf%2Fe9f46800b3b75e6d0b5d2edf35832512a3cf0bd8%2F",
+      "infohash": "a790d6b5147fd9c99f5123a57ab32f20232f2eac",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:10:12.165Z",
+      "infohashV2": "47cf13df15d59be5e7106c2bd552d9b06be0117408d18727ee97b169e9db3338",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e9f46800b3b75e6d0b5d2edf35832512a3cf0bd8",
+      "infohash": "a790d6b5147fd9c99f5123a57ab32f20232f2eac",
+      "infohash_v2": "47cf13df15d59be5e7106c2bd552d9b06be0117408d18727ee97b169e9db3338",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:10:12.165Z",
+      "magnet": "magnet:?xt=urn:btih:a790d6b5147fd9c99f5123a57ab32f20232f2eac&xt=urn:btmh:122047cf13df15d59be5e7106c2bd552d9b06be0117408d18727ee97b169e9db3338&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fsmollm3-gguf%2Fe9f46800b3b75e6d0b5d2edf35832512a3cf0bd8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a790d6b5147fd9c99f5123a57ab32f20232f2eac&xt=urn:btmh:122047cf13df15d59be5e7106c2bd552d9b06be0117408d18727ee97b169e9db3338&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fsmollm3-gguf%2Fe9f46800b3b75e6d0b5d2edf35832512a3cf0bd8%2F"
+  ],
+  "torrents": []
+}

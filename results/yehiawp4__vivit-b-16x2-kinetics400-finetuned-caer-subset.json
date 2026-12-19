@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yehiawp4/vivit-b-16x2-kinetics400-finetuned-caer-subset",
+  "fetched_at": "2026-12-19T07:03:06.194855+00:00",
+  "owner": "yehiawp4",
+  "model": "vivit-b-16x2-kinetics400-finetuned-caer-subset",
+  "swarms": [
+    {
+      "id": "d0028da5-f6e8-4a27-baf1-2eb5dcdfdde7",
+      "revision": "4d812951212c864f699e9267a5d850997ab30351",
+      "magnet": "magnet:?xt=urn:btih:06ea142f43e98b2e3645a5b9634822b1622bdead&xt=urn:btmh:1220149075f943703cbee2998f0cb30ccfdbbd14836ac8aa22d936852fafe579e156&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyehiawp4%2Fvivit-b-16x2-kinetics400-finetuned-caer-subset%2F4d812951212c864f699e9267a5d850997ab30351%2F",
+      "infohash": "06ea142f43e98b2e3645a5b9634822b1622bdead",
+      "license": "mit",
+      "reviewedAt": "2026-11-27T11:29:38.533Z",
+      "infohashV2": "149075f943703cbee2998f0cb30ccfdbbd14836ac8aa22d936852fafe579e156",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4d812951212c864f699e9267a5d850997ab30351",
+      "infohash": "06ea142f43e98b2e3645a5b9634822b1622bdead",
+      "infohash_v2": "149075f943703cbee2998f0cb30ccfdbbd14836ac8aa22d936852fafe579e156",
+      "license": "mit",
+      "reviewed_at": "2026-11-27T11:29:38.533Z",
+      "magnet": "magnet:?xt=urn:btih:06ea142f43e98b2e3645a5b9634822b1622bdead&xt=urn:btmh:1220149075f943703cbee2998f0cb30ccfdbbd14836ac8aa22d936852fafe579e156&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyehiawp4%2Fvivit-b-16x2-kinetics400-finetuned-caer-subset%2F4d812951212c864f699e9267a5d850997ab30351%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:06ea142f43e98b2e3645a5b9634822b1622bdead&xt=urn:btmh:1220149075f943703cbee2998f0cb30ccfdbbd14836ac8aa22d936852fafe579e156&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyehiawp4%2Fvivit-b-16x2-kinetics400-finetuned-caer-subset%2F4d812951212c864f699e9267a5d850997ab30351%2F"
+  ],
+  "torrents": []
+}

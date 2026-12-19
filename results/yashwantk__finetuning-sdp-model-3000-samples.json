@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashwantk/finetuning-sdp-model-3000-samples",
+  "fetched_at": "2026-12-19T06:52:09.946940+00:00",
+  "owner": "yashwantk",
+  "model": "finetuning-sdp-model-3000-samples",
+  "swarms": [
+    {
+      "id": "2622e235-05de-483c-b6ef-f6b5f516f7c8",
+      "revision": "02f1e493a31b3894dbf7f20bccfe2b8617cde4f4",
+      "magnet": "magnet:?xt=urn:btih:6871b7ce1feb8e1b2c86947f447187000f485700&xt=urn:btmh:12205c6e0a9327b71fd43284eb58667fd2c3ad0fdf69edc912c9103cad72aa027dae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashwantk%2Ffinetuning-sdp-model-3000-samples%2F02f1e493a31b3894dbf7f20bccfe2b8617cde4f4%2F",
+      "infohash": "6871b7ce1feb8e1b2c86947f447187000f485700",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T00:28:51.811Z",
+      "infohashV2": "5c6e0a9327b71fd43284eb58667fd2c3ad0fdf69edc912c9103cad72aa027dae",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "02f1e493a31b3894dbf7f20bccfe2b8617cde4f4",
+      "infohash": "6871b7ce1feb8e1b2c86947f447187000f485700",
+      "infohash_v2": "5c6e0a9327b71fd43284eb58667fd2c3ad0fdf69edc912c9103cad72aa027dae",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T00:28:51.811Z",
+      "magnet": "magnet:?xt=urn:btih:6871b7ce1feb8e1b2c86947f447187000f485700&xt=urn:btmh:12205c6e0a9327b71fd43284eb58667fd2c3ad0fdf69edc912c9103cad72aa027dae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashwantk%2Ffinetuning-sdp-model-3000-samples%2F02f1e493a31b3894dbf7f20bccfe2b8617cde4f4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6871b7ce1feb8e1b2c86947f447187000f485700&xt=urn:btmh:12205c6e0a9327b71fd43284eb58667fd2c3ad0fdf69edc912c9103cad72aa027dae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashwantk%2Ffinetuning-sdp-model-3000-samples%2F02f1e493a31b3894dbf7f20bccfe2b8617cde4f4%2F"
+  ],
+  "torrents": []
+}

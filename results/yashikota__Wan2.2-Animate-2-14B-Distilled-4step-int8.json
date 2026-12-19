@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashikota/Wan2.2-Animate-2-14B-Distilled-4step-int8",
+  "fetched_at": "2026-12-19T06:50:52.582916+00:00",
+  "owner": "yashikota",
+  "model": "Wan2.2-Animate-2-14B-Distilled-4step-int8",
+  "swarms": [
+    {
+      "id": "350ab6c4-902c-44aa-b1b0-4e2546bbfd21",
+      "revision": "4ab9c04599a1bbc5ae96654a500cd6351fa5fd75",
+      "magnet": "magnet:?xt=urn:btih:bfd4f8e3c548f6328be45d5496b8baf40cee7eee&xt=urn:btmh:12204755ab57b637acfd79efdda42b56020307818eaee75eb32226a884dff5d86961&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashikota%2FWan2.2-Animate-2-14B-Distilled-4step-int8%2F4ab9c04599a1bbc5ae96654a500cd6351fa5fd75%2F",
+      "infohash": "bfd4f8e3c548f6328be45d5496b8baf40cee7eee",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T21:12:30.844Z",
+      "infohashV2": "4755ab57b637acfd79efdda42b56020307818eaee75eb32226a884dff5d86961",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4ab9c04599a1bbc5ae96654a500cd6351fa5fd75",
+      "infohash": "bfd4f8e3c548f6328be45d5496b8baf40cee7eee",
+      "infohash_v2": "4755ab57b637acfd79efdda42b56020307818eaee75eb32226a884dff5d86961",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T21:12:30.844Z",
+      "magnet": "magnet:?xt=urn:btih:bfd4f8e3c548f6328be45d5496b8baf40cee7eee&xt=urn:btmh:12204755ab57b637acfd79efdda42b56020307818eaee75eb32226a884dff5d86961&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashikota%2FWan2.2-Animate-2-14B-Distilled-4step-int8%2F4ab9c04599a1bbc5ae96654a500cd6351fa5fd75%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bfd4f8e3c548f6328be45d5496b8baf40cee7eee&xt=urn:btmh:12204755ab57b637acfd79efdda42b56020307818eaee75eb32226a884dff5d86961&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashikota%2FWan2.2-Animate-2-14B-Distilled-4step-int8%2F4ab9c04599a1bbc5ae96654a500cd6351fa5fd75%2F"
+  ],
+  "torrents": []
+}

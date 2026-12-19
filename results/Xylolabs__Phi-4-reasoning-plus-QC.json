@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Phi-4-reasoning-plus-QC",
+  "fetched_at": "2026-12-19T06:05:55.799619+00:00",
+  "owner": "Xylolabs",
+  "model": "Phi-4-reasoning-plus-QC",
+  "swarms": [
+    {
+      "id": "b9250249-ee91-46f1-a70f-35f6ec890d1e",
+      "revision": "92c4f28886e5c9e242326b7d3bfbfb2f8074f3ac",
+      "magnet": "magnet:?xt=urn:btih:d6e75da649fe025d91fe5559a66ef66bbd63b53b&xt=urn:btmh:12203b805b1a03429681a044d98340878102f8caf0123c6de6c99fd1bb313d3c44cf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-plus-QC%2F92c4f28886e5c9e242326b7d3bfbfb2f8074f3ac%2F",
+      "infohash": "d6e75da649fe025d91fe5559a66ef66bbd63b53b",
+      "license": "mit",
+      "reviewedAt": "2026-12-18T14:44:03.798Z",
+      "infohashV2": "3b805b1a03429681a044d98340878102f8caf0123c6de6c99fd1bb313d3c44cf",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "92c4f28886e5c9e242326b7d3bfbfb2f8074f3ac",
+      "infohash": "d6e75da649fe025d91fe5559a66ef66bbd63b53b",
+      "infohash_v2": "3b805b1a03429681a044d98340878102f8caf0123c6de6c99fd1bb313d3c44cf",
+      "license": "mit",
+      "reviewed_at": "2026-12-18T14:44:03.798Z",
+      "magnet": "magnet:?xt=urn:btih:d6e75da649fe025d91fe5559a66ef66bbd63b53b&xt=urn:btmh:12203b805b1a03429681a044d98340878102f8caf0123c6de6c99fd1bb313d3c44cf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-plus-QC%2F92c4f28886e5c9e242326b7d3bfbfb2f8074f3ac%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d6e75da649fe025d91fe5559a66ef66bbd63b53b&xt=urn:btmh:12203b805b1a03429681a044d98340878102f8caf0123c6de6c99fd1bb313d3c44cf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-plus-QC%2F92c4f28886e5c9e242326b7d3bfbfb2f8074f3ac%2F"
+  ],
+  "torrents": []
+}

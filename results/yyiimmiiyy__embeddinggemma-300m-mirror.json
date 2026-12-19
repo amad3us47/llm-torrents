@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yyiimmiiyy/embeddinggemma-300m-mirror",
+  "fetched_at": "2026-12-19T08:47:13.171227+00:00",
+  "owner": "yyiimmiiyy",
+  "model": "embeddinggemma-300m-mirror",
+  "swarms": [
+    {
+      "id": "5253b6fe-6eed-4be9-ad06-aef88bdaea87",
+      "revision": "d95d027ab3301e56eeaf9c21ea1eea44bf9b72bb",
+      "magnet": "",
+      "infohash": "3339701744363b623f0b3ed1df4b44e47df40377",
+      "license": "gemma",
+      "reviewedAt": "2026-11-26T08:46:46.867Z",
+      "infohashV2": "a4589ba00a57c3ec8eea2b1e1b49821978981d9b3ea319d8ee5cefd550ea4321",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d95d027ab3301e56eeaf9c21ea1eea44bf9b72bb",
+      "infohash": "3339701744363b623f0b3ed1df4b44e47df40377",
+      "infohash_v2": "a4589ba00a57c3ec8eea2b1e1b49821978981d9b3ea319d8ee5cefd550ea4321",
+      "license": "gemma",
+      "reviewed_at": "2026-11-26T08:46:46.867Z",
+      "magnet": "magnet:?xt=urn:btih:3339701744363b623f0b3ed1df4b44e47df40377&dn=embeddinggemma-300m-mirror"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3339701744363b623f0b3ed1df4b44e47df40377&dn=embeddinggemma-300m-mirror"
+  ],
+  "torrents": []
+}

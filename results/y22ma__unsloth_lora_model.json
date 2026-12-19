@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y22ma/unsloth_lora_model",
+  "fetched_at": "2026-12-19T06:21:59.161787+00:00",
+  "owner": "y22ma",
+  "model": "unsloth_lora_model",
+  "swarms": [
+    {
+      "id": "40897edc-52b9-4cd0-a24c-7d71bf2873f2",
+      "revision": "7ba996c6c4b78c380294036030416a1aa76d0869",
+      "magnet": "magnet:?xt=urn:btih:7c04d24b2f857ac74f72fd6a3a0563f67f13e1cd&xt=urn:btmh:12200fe0c48225f617374ff9501fcb7b469add569ce7780bcefe74f081e80380ad2e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Funsloth_lora_model%2F7ba996c6c4b78c380294036030416a1aa76d0869%2F",
+      "infohash": "7c04d24b2f857ac74f72fd6a3a0563f67f13e1cd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:45:25.804Z",
+      "infohashV2": "0fe0c48225f617374ff9501fcb7b469add569ce7780bcefe74f081e80380ad2e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7ba996c6c4b78c380294036030416a1aa76d0869",
+      "infohash": "7c04d24b2f857ac74f72fd6a3a0563f67f13e1cd",
+      "infohash_v2": "0fe0c48225f617374ff9501fcb7b469add569ce7780bcefe74f081e80380ad2e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:45:25.804Z",
+      "magnet": "magnet:?xt=urn:btih:7c04d24b2f857ac74f72fd6a3a0563f67f13e1cd&xt=urn:btmh:12200fe0c48225f617374ff9501fcb7b469add569ce7780bcefe74f081e80380ad2e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Funsloth_lora_model%2F7ba996c6c4b78c380294036030416a1aa76d0869%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7c04d24b2f857ac74f72fd6a3a0563f67f13e1cd&xt=urn:btmh:12200fe0c48225f617374ff9501fcb7b469add569ce7780bcefe74f081e80380ad2e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2Funsloth_lora_model%2F7ba996c6c4b78c380294036030416a1aa76d0869%2F"
+  ],
+  "torrents": []
+}

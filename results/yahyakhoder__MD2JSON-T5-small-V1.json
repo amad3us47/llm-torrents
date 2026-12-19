@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yahyakhoder/MD2JSON-T5-small-V1",
+  "fetched_at": "2026-12-19T06:25:10.372392+00:00",
+  "owner": "yahyakhoder",
+  "model": "MD2JSON-T5-small-V1",
+  "swarms": [
+    {
+      "id": "fcaf1072-45f0-4005-9e90-9555d9dbea5f",
+      "revision": "72d257914d82ab02ad866986cc809bcc32e63dfa",
+      "magnet": "magnet:?xt=urn:btih:8e536b712cbf0901488e135a6b1856f1538abb16&xt=urn:btmh:1220e06c952669bfd339fc1a822ccf4d77fddd668d923ad00550c058021328ff40a9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyahyakhoder%2FMD2JSON-T5-small-V1%2F72d257914d82ab02ad866986cc809bcc32e63dfa%2F",
+      "infohash": "8e536b712cbf0901488e135a6b1856f1538abb16",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T09:01:41.426Z",
+      "infohashV2": "e06c952669bfd339fc1a822ccf4d77fddd668d923ad00550c058021328ff40a9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "72d257914d82ab02ad866986cc809bcc32e63dfa",
+      "infohash": "8e536b712cbf0901488e135a6b1856f1538abb16",
+      "infohash_v2": "e06c952669bfd339fc1a822ccf4d77fddd668d923ad00550c058021328ff40a9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T09:01:41.426Z",
+      "magnet": "magnet:?xt=urn:btih:8e536b712cbf0901488e135a6b1856f1538abb16&xt=urn:btmh:1220e06c952669bfd339fc1a822ccf4d77fddd668d923ad00550c058021328ff40a9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyahyakhoder%2FMD2JSON-T5-small-V1%2F72d257914d82ab02ad866986cc809bcc32e63dfa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8e536b712cbf0901488e135a6b1856f1538abb16&xt=urn:btmh:1220e06c952669bfd339fc1a822ccf4d77fddd668d923ad00550c058021328ff40a9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyahyakhoder%2FMD2JSON-T5-small-V1%2F72d257914d82ab02ad866986cc809bcc32e63dfa%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashshinde0080/mobilenetv3_small_100.lamb_in1k-finetuned-chest_xray-pneumonia",
+  "fetched_at": "2026-12-19T06:51:28.875248+00:00",
+  "owner": "yashshinde0080",
+  "model": "mobilenetv3_small_100.lamb_in1k-finetuned-chest_xray-pneumonia",
+  "swarms": [
+    {
+      "id": "991c10cc-d504-441a-80d6-b1ce64fc7625",
+      "revision": "222a78c9987b16fe750a786fa4304a5d27cd7a95",
+      "magnet": "magnet:?xt=urn:btih:7ed7fd545c775b47835c56639911b3d488e7fabe&xt=urn:btmh:1220122166b18930af675bbd7c480fb256a5abc9d67e6f7dc36963309f21095e353d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashshinde0080%2Fmobilenetv3_small_100.lamb_in1k-finetuned-chest_xray-pneumonia%2F222a78c9987b16fe750a786fa4304a5d27cd7a95%2F",
+      "infohash": "7ed7fd545c775b47835c56639911b3d488e7fabe",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-31T20:40:04.038Z",
+      "infohashV2": "122166b18930af675bbd7c480fb256a5abc9d67e6f7dc36963309f21095e353d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "222a78c9987b16fe750a786fa4304a5d27cd7a95",
+      "infohash": "7ed7fd545c775b47835c56639911b3d488e7fabe",
+      "infohash_v2": "122166b18930af675bbd7c480fb256a5abc9d67e6f7dc36963309f21095e353d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-31T20:40:04.038Z",
+      "magnet": "magnet:?xt=urn:btih:7ed7fd545c775b47835c56639911b3d488e7fabe&xt=urn:btmh:1220122166b18930af675bbd7c480fb256a5abc9d67e6f7dc36963309f21095e353d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashshinde0080%2Fmobilenetv3_small_100.lamb_in1k-finetuned-chest_xray-pneumonia%2F222a78c9987b16fe750a786fa4304a5d27cd7a95%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7ed7fd545c775b47835c56639911b3d488e7fabe&xt=urn:btmh:1220122166b18930af675bbd7c480fb256a5abc9d67e6f7dc36963309f21095e353d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashshinde0080%2Fmobilenetv3_small_100.lamb_in1k-finetuned-chest_xray-pneumonia%2F222a78c9987b16fe750a786fa4304a5d27cd7a95%2F"
+  ],
+  "torrents": []
+}

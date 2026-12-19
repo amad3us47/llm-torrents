@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youliang/llama3-70b-instruct-lora-derta-100step",
+  "fetched_at": "2026-12-19T07:49:07.409406+00:00",
+  "owner": "Youliang",
+  "model": "llama3-70b-instruct-lora-derta-100step",
+  "swarms": [
+    {
+      "id": "c768d738-13aa-4add-a798-5ff820ea8421",
+      "revision": "cccb9154ef5bbfbc1e330feac96668d7b43c8458",
+      "magnet": "magnet:?xt=urn:btih:7c5ca1d447c954ac72d8cc06d4d8eac5dd3ce324&xt=urn:btmh:1220c44cf26f0e7e7b34b09f8eac6575bf1db212d93075eaa56bce51cfa275b50762&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-70b-instruct-lora-derta-100step%2Fcccb9154ef5bbfbc1e330feac96668d7b43c8458%2F",
+      "infohash": "7c5ca1d447c954ac72d8cc06d4d8eac5dd3ce324",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T00:25:55.053Z",
+      "infohashV2": "c44cf26f0e7e7b34b09f8eac6575bf1db212d93075eaa56bce51cfa275b50762",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cccb9154ef5bbfbc1e330feac96668d7b43c8458",
+      "infohash": "7c5ca1d447c954ac72d8cc06d4d8eac5dd3ce324",
+      "infohash_v2": "c44cf26f0e7e7b34b09f8eac6575bf1db212d93075eaa56bce51cfa275b50762",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T00:25:55.053Z",
+      "magnet": "magnet:?xt=urn:btih:7c5ca1d447c954ac72d8cc06d4d8eac5dd3ce324&xt=urn:btmh:1220c44cf26f0e7e7b34b09f8eac6575bf1db212d93075eaa56bce51cfa275b50762&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-70b-instruct-lora-derta-100step%2Fcccb9154ef5bbfbc1e330feac96668d7b43c8458%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7c5ca1d447c954ac72d8cc06d4d8eac5dd3ce324&xt=urn:btmh:1220c44cf26f0e7e7b34b09f8eac6575bf1db212d93075eaa56bce51cfa275b50762&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-70b-instruct-lora-derta-100step%2Fcccb9154ef5bbfbc1e330feac96668d7b43c8458%2F"
+  ],
+  "torrents": []
+}

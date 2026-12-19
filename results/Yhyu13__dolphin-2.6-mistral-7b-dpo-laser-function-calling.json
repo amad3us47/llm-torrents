@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yhyu13/dolphin-2.6-mistral-7b-dpo-laser-function-calling",
+  "fetched_at": "2026-12-19T07:14:13.775066+00:00",
+  "owner": "Yhyu13",
+  "model": "dolphin-2.6-mistral-7b-dpo-laser-function-calling",
+  "swarms": [
+    {
+      "id": "acae6663-dbfc-43d3-8723-b06fd6ebb744",
+      "revision": "2c3845574d052058cfef20bb7a1570650450861b",
+      "magnet": "magnet:?xt=urn:btih:675e65c843dcc9673f297f0eb12ce445a5b90cd5&xt=urn:btmh:12205b3d73ebbb607f193ecf337f691e7c6eee15d0d75ab8c13bd7cbf4d1c138ea60&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fdolphin-2.6-mistral-7b-dpo-laser-function-calling%2F2c3845574d052058cfef20bb7a1570650450861b%2F",
+      "infohash": "675e65c843dcc9673f297f0eb12ce445a5b90cd5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T13:18:03.535Z",
+      "infohashV2": "5b3d73ebbb607f193ecf337f691e7c6eee15d0d75ab8c13bd7cbf4d1c138ea60",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2c3845574d052058cfef20bb7a1570650450861b",
+      "infohash": "675e65c843dcc9673f297f0eb12ce445a5b90cd5",
+      "infohash_v2": "5b3d73ebbb607f193ecf337f691e7c6eee15d0d75ab8c13bd7cbf4d1c138ea60",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T13:18:03.535Z",
+      "magnet": "magnet:?xt=urn:btih:675e65c843dcc9673f297f0eb12ce445a5b90cd5&xt=urn:btmh:12205b3d73ebbb607f193ecf337f691e7c6eee15d0d75ab8c13bd7cbf4d1c138ea60&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fdolphin-2.6-mistral-7b-dpo-laser-function-calling%2F2c3845574d052058cfef20bb7a1570650450861b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:675e65c843dcc9673f297f0eb12ce445a5b90cd5&xt=urn:btmh:12205b3d73ebbb607f193ecf337f691e7c6eee15d0d75ab8c13bd7cbf4d1c138ea60&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fdolphin-2.6-mistral-7b-dpo-laser-function-calling%2F2c3845574d052058cfef20bb7a1570650450861b%2F"
+  ],
+  "torrents": []
+}

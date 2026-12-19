@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuelin/bert-finetuned-ner",
+  "fetched_at": "2026-12-19T08:26:13.918845+00:00",
+  "owner": "Yuelin",
+  "model": "bert-finetuned-ner",
+  "swarms": [
+    {
+      "id": "b83c76ec-cfe5-4f57-bcb7-ee48c3e21a0e",
+      "revision": "be742a269e099fd4ddd441158e881b410246c160",
+      "magnet": "magnet:?xt=urn:btih:41476eaf4ca92cc9bc0b245bdb5fdb631b92d7a6&xt=urn:btmh:12208c2aa8d10910e0115a0c573d786738620ce2fe6202162bc35ebec9e41be54c20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuelin%2Fbert-finetuned-ner%2Fbe742a269e099fd4ddd441158e881b410246c160%2F",
+      "infohash": "41476eaf4ca92cc9bc0b245bdb5fdb631b92d7a6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-10T05:11:25.294Z",
+      "infohashV2": "8c2aa8d10910e0115a0c573d786738620ce2fe6202162bc35ebec9e41be54c20",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "be742a269e099fd4ddd441158e881b410246c160",
+      "infohash": "41476eaf4ca92cc9bc0b245bdb5fdb631b92d7a6",
+      "infohash_v2": "8c2aa8d10910e0115a0c573d786738620ce2fe6202162bc35ebec9e41be54c20",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-10T05:11:25.294Z",
+      "magnet": "magnet:?xt=urn:btih:41476eaf4ca92cc9bc0b245bdb5fdb631b92d7a6&xt=urn:btmh:12208c2aa8d10910e0115a0c573d786738620ce2fe6202162bc35ebec9e41be54c20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuelin%2Fbert-finetuned-ner%2Fbe742a269e099fd4ddd441158e881b410246c160%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:41476eaf4ca92cc9bc0b245bdb5fdb631b92d7a6&xt=urn:btmh:12208c2aa8d10910e0115a0c573d786738620ce2fe6202162bc35ebec9e41be54c20&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuelin%2Fbert-finetuned-ner%2Fbe742a269e099fd4ddd441158e881b410246c160%2F"
+  ],
+  "torrents": []
+}

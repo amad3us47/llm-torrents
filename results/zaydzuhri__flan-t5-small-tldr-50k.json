@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaydzuhri/flan-t5-small-tldr-50k",
+  "fetched_at": "2026-12-19T09:00:38.977860+00:00",
+  "owner": "zaydzuhri",
+  "model": "flan-t5-small-tldr-50k",
+  "swarms": [
+    {
+      "id": "977d95f6-f2c6-4e8d-92cd-0d0fa79fd761",
+      "revision": "8609d768e677c1a05061cdce9f5756c303dc3947",
+      "magnet": "magnet:?xt=urn:btih:34327a4ee91a5d6078f76120dfdf97eb8ac7e8fe&xt=urn:btmh:122067953e91c8f6f677a465455b13da41a2603ac2cbbcf6071be4624daac1408fb9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaydzuhri%2Fflan-t5-small-tldr-50k%2F8609d768e677c1a05061cdce9f5756c303dc3947%2F",
+      "infohash": "34327a4ee91a5d6078f76120dfdf97eb8ac7e8fe",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T13:08:56.626Z",
+      "infohashV2": "67953e91c8f6f677a465455b13da41a2603ac2cbbcf6071be4624daac1408fb9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8609d768e677c1a05061cdce9f5756c303dc3947",
+      "infohash": "34327a4ee91a5d6078f76120dfdf97eb8ac7e8fe",
+      "infohash_v2": "67953e91c8f6f677a465455b13da41a2603ac2cbbcf6071be4624daac1408fb9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T13:08:56.626Z",
+      "magnet": "magnet:?xt=urn:btih:34327a4ee91a5d6078f76120dfdf97eb8ac7e8fe&xt=urn:btmh:122067953e91c8f6f677a465455b13da41a2603ac2cbbcf6071be4624daac1408fb9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaydzuhri%2Fflan-t5-small-tldr-50k%2F8609d768e677c1a05061cdce9f5756c303dc3947%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:34327a4ee91a5d6078f76120dfdf97eb8ac7e8fe&xt=urn:btmh:122067953e91c8f6f677a465455b13da41a2603ac2cbbcf6071be4624daac1408fb9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaydzuhri%2Fflan-t5-small-tldr-50k%2F8609d768e677c1a05061cdce9f5756c303dc3947%2F"
+  ],
+  "torrents": []
+}

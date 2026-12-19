@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-VL-4B-Instruct-MLX-8bit",
+  "fetched_at": "2026-12-19T06:13:13.215736+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-VL-4B-Instruct-MLX-8bit",
+  "swarms": [
+    {
+      "id": "c56222ef-ee07-4059-8055-e46dea7cb589",
+      "revision": "ee237affaaf858aa88328ea8c17deb97e9d6d8d4",
+      "magnet": "magnet:?xt=urn:btih:dc713421b3b3abf4747c0ed3c7135f4c8c357b45&xt=urn:btmh:1220c7b205b5fb1f4c49a06d03f45604693176f82d1381753b4fcb65d337c1897e70&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Instruct-MLX-8bit%2Fee237affaaf858aa88328ea8c17deb97e9d6d8d4%2F",
+      "infohash": "dc713421b3b3abf4747c0ed3c7135f4c8c357b45",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T09:44:20.341Z",
+      "infohashV2": "c7b205b5fb1f4c49a06d03f45604693176f82d1381753b4fcb65d337c1897e70",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ee237affaaf858aa88328ea8c17deb97e9d6d8d4",
+      "infohash": "dc713421b3b3abf4747c0ed3c7135f4c8c357b45",
+      "infohash_v2": "c7b205b5fb1f4c49a06d03f45604693176f82d1381753b4fcb65d337c1897e70",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T09:44:20.341Z",
+      "magnet": "magnet:?xt=urn:btih:dc713421b3b3abf4747c0ed3c7135f4c8c357b45&xt=urn:btmh:1220c7b205b5fb1f4c49a06d03f45604693176f82d1381753b4fcb65d337c1897e70&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Instruct-MLX-8bit%2Fee237affaaf858aa88328ea8c17deb97e9d6d8d4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dc713421b3b3abf4747c0ed3c7135f4c8c357b45&xt=urn:btmh:1220c7b205b5fb1f4c49a06d03f45604693176f82d1381753b4fcb65d337c1897e70&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Instruct-MLX-8bit%2Fee237affaaf858aa88328ea8c17deb97e9d6d8d4%2F"
+  ],
+  "torrents": []
+}

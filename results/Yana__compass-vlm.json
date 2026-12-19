@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yana/compass-vlm",
+  "fetched_at": "2026-12-19T06:38:53.639690+00:00",
+  "owner": "Yana",
+  "model": "compass-vlm",
+  "swarms": [
+    {
+      "id": "3ef5fcaf-c5ac-408c-8771-cf566870d63e",
+      "revision": "fa4fe4ac44ab4075f8b749e7266ab494038c6f14",
+      "magnet": "magnet:?xt=urn:btih:57c671d99b2c5e9c81821ead142d15e780a05777&xt=urn:btmh:1220e8490089c2f7d8260801b4211729c200b3702d864781cf3366d546a865026702&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYana%2Fcompass-vlm%2Ffa4fe4ac44ab4075f8b749e7266ab494038c6f14%2F",
+      "infohash": "57c671d99b2c5e9c81821ead142d15e780a05777",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T04:29:11.264Z",
+      "infohashV2": "e8490089c2f7d8260801b4211729c200b3702d864781cf3366d546a865026702",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fa4fe4ac44ab4075f8b749e7266ab494038c6f14",
+      "infohash": "57c671d99b2c5e9c81821ead142d15e780a05777",
+      "infohash_v2": "e8490089c2f7d8260801b4211729c200b3702d864781cf3366d546a865026702",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T04:29:11.264Z",
+      "magnet": "magnet:?xt=urn:btih:57c671d99b2c5e9c81821ead142d15e780a05777&xt=urn:btmh:1220e8490089c2f7d8260801b4211729c200b3702d864781cf3366d546a865026702&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYana%2Fcompass-vlm%2Ffa4fe4ac44ab4075f8b749e7266ab494038c6f14%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:57c671d99b2c5e9c81821ead142d15e780a05777&xt=urn:btmh:1220e8490089c2f7d8260801b4211729c200b3702d864781cf3366d546a865026702&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYana%2Fcompass-vlm%2Ffa4fe4ac44ab4075f8b749e7266ab494038c6f14%2F"
+  ],
+  "torrents": []
+}

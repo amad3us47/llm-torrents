@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/WeMM-Embedding-4B-GGUF",
+  "fetched_at": "2026-12-19T06:18:24.542743+00:00",
+  "owner": "Xylolabs",
+  "model": "WeMM-Embedding-4B-GGUF",
+  "swarms": [
+    {
+      "id": "9b3f2f5f-72ad-49fc-ac2d-aa8b24890d7e",
+      "revision": "a4899336ea13b562cddc725f7c05789c2e01e316",
+      "magnet": "magnet:?xt=urn:btih:6117d751d8193536361c34629b38b34e67c9e551&xt=urn:btmh:122016cdf92c66826462f6cbd6ba4677c5a3ff07861814774fb251b64455d10a7fb9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FWeMM-Embedding-4B-GGUF%2Fa4899336ea13b562cddc725f7c05789c2e01e316%2F",
+      "infohash": "6117d751d8193536361c34629b38b34e67c9e551",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T17:13:04.157Z",
+      "infohashV2": "16cdf92c66826462f6cbd6ba4677c5a3ff07861814774fb251b64455d10a7fb9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a4899336ea13b562cddc725f7c05789c2e01e316",
+      "infohash": "6117d751d8193536361c34629b38b34e67c9e551",
+      "infohash_v2": "16cdf92c66826462f6cbd6ba4677c5a3ff07861814774fb251b64455d10a7fb9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T17:13:04.157Z",
+      "magnet": "magnet:?xt=urn:btih:6117d751d8193536361c34629b38b34e67c9e551&xt=urn:btmh:122016cdf92c66826462f6cbd6ba4677c5a3ff07861814774fb251b64455d10a7fb9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FWeMM-Embedding-4B-GGUF%2Fa4899336ea13b562cddc725f7c05789c2e01e316%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6117d751d8193536361c34629b38b34e67c9e551&xt=urn:btmh:122016cdf92c66826462f6cbd6ba4677c5a3ff07861814774fb251b64455d10a7fb9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FWeMM-Embedding-4B-GGUF%2Fa4899336ea13b562cddc725f7c05789c2e01e316%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1",
+  "fetched_at": "2026-12-19T08:44:05.531534+00:00",
+  "owner": "yuxinlu1",
+  "model": "gemma-4-12B-coder-fable5-composer2.5-v1",
+  "swarms": [
+    {
+      "id": "be294deb-5f32-4fc1-b4f3-244a4355d17c",
+      "revision": "237e5d8e72fb70e2c4d5df2676bc95308aad279c",
+      "magnet": "magnet:?xt=urn:btih:b07cbe64477cf540759fe0960510060befb6b7f8&xt=urn:btmh:1220d7b81d9b286174b78ab8cfdfc5ade62a2fedbe30bd155ef6c38af1357273e7cf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fgemma-4-12B-coder-fable5-composer2.5-v1%2F237e5d8e72fb70e2c4d5df2676bc95308aad279c%2F",
+      "infohash": "b07cbe64477cf540759fe0960510060befb6b7f8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T19:00:10.565Z",
+      "infohashV2": "d7b81d9b286174b78ab8cfdfc5ade62a2fedbe30bd155ef6c38af1357273e7cf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "237e5d8e72fb70e2c4d5df2676bc95308aad279c",
+      "infohash": "b07cbe64477cf540759fe0960510060befb6b7f8",
+      "infohash_v2": "d7b81d9b286174b78ab8cfdfc5ade62a2fedbe30bd155ef6c38af1357273e7cf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T19:00:10.565Z",
+      "magnet": "magnet:?xt=urn:btih:b07cbe64477cf540759fe0960510060befb6b7f8&xt=urn:btmh:1220d7b81d9b286174b78ab8cfdfc5ade62a2fedbe30bd155ef6c38af1357273e7cf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fgemma-4-12B-coder-fable5-composer2.5-v1%2F237e5d8e72fb70e2c4d5df2676bc95308aad279c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b07cbe64477cf540759fe0960510060befb6b7f8&xt=urn:btmh:1220d7b81d9b286174b78ab8cfdfc5ade62a2fedbe30bd155ef6c38af1357273e7cf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fgemma-4-12B-coder-fable5-composer2.5-v1%2F237e5d8e72fb70e2c4d5df2676bc95308aad279c%2F"
+  ],
+  "torrents": []
+}

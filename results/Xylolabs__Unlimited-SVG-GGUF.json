@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Unlimited-SVG-GGUF",
+  "fetched_at": "2026-12-19T06:18:04.492369+00:00",
+  "owner": "Xylolabs",
+  "model": "Unlimited-SVG-GGUF",
+  "swarms": [
+    {
+      "id": "6e74ed25-5d9c-45e9-8144-d8268b41ec08",
+      "revision": "06a5fd99294b3c32131fb7afbe3a2d50dc47e7bf",
+      "magnet": "magnet:?xt=urn:btih:4f51530893de9040711f9ac2b2b8f4527a130b5e&xt=urn:btmh:122079873d11b29cbdc585d0fccc6d9cd77c0a7785802824bceeee39083b6c5dc7a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FUnlimited-SVG-GGUF%2F06a5fd99294b3c32131fb7afbe3a2d50dc47e7bf%2F",
+      "infohash": "4f51530893de9040711f9ac2b2b8f4527a130b5e",
+      "license": "mit",
+      "reviewedAt": "2026-12-06T10:22:06.610Z",
+      "infohashV2": "79873d11b29cbdc585d0fccc6d9cd77c0a7785802824bceeee39083b6c5dc7a8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "06a5fd99294b3c32131fb7afbe3a2d50dc47e7bf",
+      "infohash": "4f51530893de9040711f9ac2b2b8f4527a130b5e",
+      "infohash_v2": "79873d11b29cbdc585d0fccc6d9cd77c0a7785802824bceeee39083b6c5dc7a8",
+      "license": "mit",
+      "reviewed_at": "2026-12-06T10:22:06.610Z",
+      "magnet": "magnet:?xt=urn:btih:4f51530893de9040711f9ac2b2b8f4527a130b5e&xt=urn:btmh:122079873d11b29cbdc585d0fccc6d9cd77c0a7785802824bceeee39083b6c5dc7a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FUnlimited-SVG-GGUF%2F06a5fd99294b3c32131fb7afbe3a2d50dc47e7bf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4f51530893de9040711f9ac2b2b8f4527a130b5e&xt=urn:btmh:122079873d11b29cbdc585d0fccc6d9cd77c0a7785802824bceeee39083b6c5dc7a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FUnlimited-SVG-GGUF%2F06a5fd99294b3c32131fb7afbe3a2d50dc47e7bf%2F"
+  ],
+  "torrents": []
+}

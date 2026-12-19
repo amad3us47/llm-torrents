@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ylacombe/parler_tts_mini_v0.1",
+  "fetched_at": "2026-12-19T07:29:18.471298+00:00",
+  "owner": "ylacombe",
+  "model": "parler_tts_mini_v0.1",
+  "swarms": [
+    {
+      "id": "4f8de811-0ada-488a-8c29-006b9b74e055",
+      "revision": "32e9bab6e54dd615b8c7ae89d9f321c4f571d6e8",
+      "magnet": "magnet:?xt=urn:btih:a402ea7bbb6429755055f99c1577df82f0e7470c&xt=urn:btmh:122070b7df557cc698145b067231f101154fdefcf3559120e560edf39e51a892fadb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylacombe%2Fparler_tts_mini_v0.1%2F32e9bab6e54dd615b8c7ae89d9f321c4f571d6e8%2F",
+      "infohash": "a402ea7bbb6429755055f99c1577df82f0e7470c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T22:15:31.963Z",
+      "infohashV2": "70b7df557cc698145b067231f101154fdefcf3559120e560edf39e51a892fadb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "32e9bab6e54dd615b8c7ae89d9f321c4f571d6e8",
+      "infohash": "a402ea7bbb6429755055f99c1577df82f0e7470c",
+      "infohash_v2": "70b7df557cc698145b067231f101154fdefcf3559120e560edf39e51a892fadb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T22:15:31.963Z",
+      "magnet": "magnet:?xt=urn:btih:a402ea7bbb6429755055f99c1577df82f0e7470c&xt=urn:btmh:122070b7df557cc698145b067231f101154fdefcf3559120e560edf39e51a892fadb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylacombe%2Fparler_tts_mini_v0.1%2F32e9bab6e54dd615b8c7ae89d9f321c4f571d6e8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a402ea7bbb6429755055f99c1577df82f0e7470c&xt=urn:btmh:122070b7df557cc698145b067231f101154fdefcf3559120e560edf39e51a892fadb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylacombe%2Fparler_tts_mini_v0.1%2F32e9bab6e54dd615b8c7ae89d9f321c4f571d6e8%2F"
+  ],
+  "torrents": []
+}

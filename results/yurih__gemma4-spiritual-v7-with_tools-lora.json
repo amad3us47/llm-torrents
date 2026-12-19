@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yurih/gemma4-spiritual-v7-with_tools-lora",
+  "fetched_at": "2026-12-19T08:36:52.884402+00:00",
+  "owner": "yurih",
+  "model": "gemma4-spiritual-v7-with_tools-lora",
+  "swarms": [
+    {
+      "id": "e03cea7e-6c2e-4a46-985c-407fe746dbbc",
+      "revision": "83ad2b2dcb13d09d9d24c648312074a0fdd97342",
+      "magnet": "magnet:?xt=urn:btih:bb519b0a65d72760d51315bffd5dd4e8296cfeea&xt=urn:btmh:12207fde5a637bce489924348837ab2adfe30b082fe412745759772b45d72be9381e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyurih%2Fgemma4-spiritual-v7-with_tools-lora%2F83ad2b2dcb13d09d9d24c648312074a0fdd97342%2F",
+      "infohash": "bb519b0a65d72760d51315bffd5dd4e8296cfeea",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T16:53:26.838Z",
+      "infohashV2": "7fde5a637bce489924348837ab2adfe30b082fe412745759772b45d72be9381e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "83ad2b2dcb13d09d9d24c648312074a0fdd97342",
+      "infohash": "bb519b0a65d72760d51315bffd5dd4e8296cfeea",
+      "infohash_v2": "7fde5a637bce489924348837ab2adfe30b082fe412745759772b45d72be9381e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T16:53:26.838Z",
+      "magnet": "magnet:?xt=urn:btih:bb519b0a65d72760d51315bffd5dd4e8296cfeea&xt=urn:btmh:12207fde5a637bce489924348837ab2adfe30b082fe412745759772b45d72be9381e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyurih%2Fgemma4-spiritual-v7-with_tools-lora%2F83ad2b2dcb13d09d9d24c648312074a0fdd97342%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bb519b0a65d72760d51315bffd5dd4e8296cfeea&xt=urn:btmh:12207fde5a637bce489924348837ab2adfe30b082fe412745759772b45d72be9381e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyurih%2Fgemma4-spiritual-v7-with_tools-lora%2F83ad2b2dcb13d09d9d24c648312074a0fdd97342%2F"
+  ],
+  "torrents": []
+}

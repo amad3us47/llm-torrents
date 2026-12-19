@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yiyang-hou/whisper-tiny-spanish",
+  "fetched_at": "2026-12-19T07:24:08.149163+00:00",
+  "owner": "Yiyang-hou",
+  "model": "whisper-tiny-spanish",
+  "swarms": [
+    {
+      "id": "415617e1-4430-4e5d-b316-408c5265b598",
+      "revision": "01a6aa24aeac7ced31d042574bdf6969a9c10101",
+      "magnet": "magnet:?xt=urn:btih:b98943548610a5dbbc48b6a49d3dc65e238c96e9&xt=urn:btmh:122099ce8316f50a7f493e9b2eefbf551809c933ba076bd50703e303707ea4262a81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-spanish%2F01a6aa24aeac7ced31d042574bdf6969a9c10101%2F",
+      "infohash": "b98943548610a5dbbc48b6a49d3dc65e238c96e9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-03T17:39:06.091Z",
+      "infohashV2": "99ce8316f50a7f493e9b2eefbf551809c933ba076bd50703e303707ea4262a81",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "01a6aa24aeac7ced31d042574bdf6969a9c10101",
+      "infohash": "b98943548610a5dbbc48b6a49d3dc65e238c96e9",
+      "infohash_v2": "99ce8316f50a7f493e9b2eefbf551809c933ba076bd50703e303707ea4262a81",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-03T17:39:06.091Z",
+      "magnet": "magnet:?xt=urn:btih:b98943548610a5dbbc48b6a49d3dc65e238c96e9&xt=urn:btmh:122099ce8316f50a7f493e9b2eefbf551809c933ba076bd50703e303707ea4262a81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-spanish%2F01a6aa24aeac7ced31d042574bdf6969a9c10101%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b98943548610a5dbbc48b6a49d3dc65e238c96e9&xt=urn:btmh:122099ce8316f50a7f493e9b2eefbf551809c933ba076bd50703e303707ea4262a81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiyang-hou%2Fwhisper-tiny-spanish%2F01a6aa24aeac7ced31d042574bdf6969a9c10101%2F"
+  ],
+  "torrents": []
+}

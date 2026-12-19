@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrrhall/AraModernBert_m2v_model",
+  "fetched_at": "2026-12-19T08:09:16.311241+00:00",
+  "owner": "yrrhall",
+  "model": "AraModernBert_m2v_model",
+  "swarms": [
+    {
+      "id": "d81de4be-98b6-41dc-ab21-eebb92659394",
+      "revision": "12db40b750ed8e5c793aaa78e374dc8be5189564",
+      "magnet": "magnet:?xt=urn:btih:6cad3edae2550d892da42ad905a69e4b12e0d40d&xt=urn:btmh:122099b5bc3954494cc0a89df99ce91ba009aa0a67a6f72093589ba405344d59c3b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2FAraModernBert_m2v_model%2F12db40b750ed8e5c793aaa78e374dc8be5189564%2F",
+      "infohash": "6cad3edae2550d892da42ad905a69e4b12e0d40d",
+      "license": "mit",
+      "reviewedAt": "2026-10-15T08:33:10.950Z",
+      "infohashV2": "99b5bc3954494cc0a89df99ce91ba009aa0a67a6f72093589ba405344d59c3b2",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "12db40b750ed8e5c793aaa78e374dc8be5189564",
+      "infohash": "6cad3edae2550d892da42ad905a69e4b12e0d40d",
+      "infohash_v2": "99b5bc3954494cc0a89df99ce91ba009aa0a67a6f72093589ba405344d59c3b2",
+      "license": "mit",
+      "reviewed_at": "2026-10-15T08:33:10.950Z",
+      "magnet": "magnet:?xt=urn:btih:6cad3edae2550d892da42ad905a69e4b12e0d40d&xt=urn:btmh:122099b5bc3954494cc0a89df99ce91ba009aa0a67a6f72093589ba405344d59c3b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2FAraModernBert_m2v_model%2F12db40b750ed8e5c793aaa78e374dc8be5189564%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6cad3edae2550d892da42ad905a69e4b12e0d40d&xt=urn:btmh:122099b5bc3954494cc0a89df99ce91ba009aa0a67a6f72093589ba405344d59c3b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2FAraModernBert_m2v_model%2F12db40b750ed8e5c793aaa78e374dc8be5189564%2F"
+  ],
+  "torrents": []
+}

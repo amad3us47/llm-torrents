@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yujiepan/internal.mobilebert-uncased-12blks-squadv1-int8-quantize-embedding",
+  "fetched_at": "2026-12-19T08:30:05.103817+00:00",
+  "owner": "yujiepan",
+  "model": "internal.mobilebert-uncased-12blks-squadv1-int8-quantize-embedding",
+  "swarms": [
+    {
+      "id": "88b3af87-f1a1-4e86-af21-47de9be19247",
+      "revision": "3236bc16521c64ca7430d48bba01db66ed52b2a9",
+      "magnet": "magnet:?xt=urn:btih:d95ee9427e23b185b11358c5726c85bfc4abc155&xt=urn:btmh:12200168eefc57a9df2b4303c4562c51b6b65b66dd7056e1d0c43a957c59f0f1cbc2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Finternal.mobilebert-uncased-12blks-squadv1-int8-quantize-embedding%2F3236bc16521c64ca7430d48bba01db66ed52b2a9%2F",
+      "infohash": "d95ee9427e23b185b11358c5726c85bfc4abc155",
+      "license": "mit",
+      "reviewedAt": "2026-11-01T02:29:13.112Z",
+      "infohashV2": "0168eefc57a9df2b4303c4562c51b6b65b66dd7056e1d0c43a957c59f0f1cbc2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3236bc16521c64ca7430d48bba01db66ed52b2a9",
+      "infohash": "d95ee9427e23b185b11358c5726c85bfc4abc155",
+      "infohash_v2": "0168eefc57a9df2b4303c4562c51b6b65b66dd7056e1d0c43a957c59f0f1cbc2",
+      "license": "mit",
+      "reviewed_at": "2026-11-01T02:29:13.112Z",
+      "magnet": "magnet:?xt=urn:btih:d95ee9427e23b185b11358c5726c85bfc4abc155&xt=urn:btmh:12200168eefc57a9df2b4303c4562c51b6b65b66dd7056e1d0c43a957c59f0f1cbc2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Finternal.mobilebert-uncased-12blks-squadv1-int8-quantize-embedding%2F3236bc16521c64ca7430d48bba01db66ed52b2a9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d95ee9427e23b185b11358c5726c85bfc4abc155&xt=urn:btmh:12200168eefc57a9df2b4303c4562c51b6b65b66dd7056e1d0c43a957c59f0f1cbc2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Finternal.mobilebert-uncased-12blks-squadv1-int8-quantize-embedding%2F3236bc16521c64ca7430d48bba01db66ed52b2a9%2F"
+  ],
+  "torrents": []
+}

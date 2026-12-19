@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yixuan-chia/multilingual-e5-base-gguf",
+  "fetched_at": "2026-12-19T07:23:51.502821+00:00",
+  "owner": "yixuan-chia",
+  "model": "multilingual-e5-base-gguf",
+  "swarms": [
+    {
+      "id": "59d1dc49-513f-4349-a00e-2265b04b702a",
+      "revision": "8a6f6cb284d54c798cc364ba497c976fbb8fe6bc",
+      "magnet": "magnet:?xt=urn:btih:f920fcb75d3304084ad5b8e53eb87d2b95a73d2f&xt=urn:btmh:122022b506dbc24abc3a86baf6e3b5c255195032e8fbc6accdf9f332d31eceb7d42c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyixuan-chia%2Fmultilingual-e5-base-gguf%2F8a6f6cb284d54c798cc364ba497c976fbb8fe6bc%2F",
+      "infohash": "f920fcb75d3304084ad5b8e53eb87d2b95a73d2f",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T07:44:15.697Z",
+      "infohashV2": "22b506dbc24abc3a86baf6e3b5c255195032e8fbc6accdf9f332d31eceb7d42c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8a6f6cb284d54c798cc364ba497c976fbb8fe6bc",
+      "infohash": "f920fcb75d3304084ad5b8e53eb87d2b95a73d2f",
+      "infohash_v2": "22b506dbc24abc3a86baf6e3b5c255195032e8fbc6accdf9f332d31eceb7d42c",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T07:44:15.697Z",
+      "magnet": "magnet:?xt=urn:btih:f920fcb75d3304084ad5b8e53eb87d2b95a73d2f&xt=urn:btmh:122022b506dbc24abc3a86baf6e3b5c255195032e8fbc6accdf9f332d31eceb7d42c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyixuan-chia%2Fmultilingual-e5-base-gguf%2F8a6f6cb284d54c798cc364ba497c976fbb8fe6bc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f920fcb75d3304084ad5b8e53eb87d2b95a73d2f&xt=urn:btmh:122022b506dbc24abc3a86baf6e3b5c255195032e8fbc6accdf9f332d31eceb7d42c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyixuan-chia%2Fmultilingual-e5-base-gguf%2F8a6f6cb284d54c798cc364ba497c976fbb8fe6bc%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yonigo/distilbert-base-cased-pii-en",
+  "fetched_at": "2026-12-19T07:41:01.611762+00:00",
+  "owner": "yonigo",
+  "model": "distilbert-base-cased-pii-en",
+  "swarms": [
+    {
+      "id": "7a75d98e-647a-46d2-93da-4e5dd89b2f97",
+      "revision": "f804b23d45b73a097b143fdeb0ec3b0e0c896268",
+      "magnet": "magnet:?xt=urn:btih:8e345cb11ffdb9937e851e4ce7209688c59b9ed0&xt=urn:btmh:1220aa9f54bdfd5fad69bd621cb55936112079ed4062989787e3e58bb5e62e065209&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonigo%2Fdistilbert-base-cased-pii-en%2Ff804b23d45b73a097b143fdeb0ec3b0e0c896268%2F",
+      "infohash": "8e345cb11ffdb9937e851e4ce7209688c59b9ed0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:10:20.778Z",
+      "infohashV2": "aa9f54bdfd5fad69bd621cb55936112079ed4062989787e3e58bb5e62e065209",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f804b23d45b73a097b143fdeb0ec3b0e0c896268",
+      "infohash": "8e345cb11ffdb9937e851e4ce7209688c59b9ed0",
+      "infohash_v2": "aa9f54bdfd5fad69bd621cb55936112079ed4062989787e3e58bb5e62e065209",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:10:20.778Z",
+      "magnet": "magnet:?xt=urn:btih:8e345cb11ffdb9937e851e4ce7209688c59b9ed0&xt=urn:btmh:1220aa9f54bdfd5fad69bd621cb55936112079ed4062989787e3e58bb5e62e065209&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonigo%2Fdistilbert-base-cased-pii-en%2Ff804b23d45b73a097b143fdeb0ec3b0e0c896268%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8e345cb11ffdb9937e851e4ce7209688c59b9ed0&xt=urn:btmh:1220aa9f54bdfd5fad69bd621cb55936112079ed4062989787e3e58bb5e62e065209&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyonigo%2Fdistilbert-base-cased-pii-en%2Ff804b23d45b73a097b143fdeb0ec3b0e0c896268%2F"
+  ],
+  "torrents": []
+}

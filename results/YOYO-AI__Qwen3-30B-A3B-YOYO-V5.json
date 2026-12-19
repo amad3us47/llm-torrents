@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/Qwen3-30B-A3B-YOYO-V5",
+  "fetched_at": "2026-12-19T08:05:59.226934+00:00",
+  "owner": "YOYO-AI",
+  "model": "Qwen3-30B-A3B-YOYO-V5",
+  "swarms": [
+    {
+      "id": "a8711256-a186-4a8e-952b-8f753ad0c299",
+      "revision": "49303ce62fba3fce289133d54262ae8eca6f8a82",
+      "magnet": "magnet:?xt=urn:btih:794599f7e2516d449421082bc016ffbac1690143&xt=urn:btmh:1220f2a28446c9c1f5381c02fc46881c8893db9c9aa2c3f14f54a42d1e9e7280fc61&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-30B-A3B-YOYO-V5%2F49303ce62fba3fce289133d54262ae8eca6f8a82%2F",
+      "infohash": "794599f7e2516d449421082bc016ffbac1690143",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T05:26:57.123Z",
+      "infohashV2": "f2a28446c9c1f5381c02fc46881c8893db9c9aa2c3f14f54a42d1e9e7280fc61",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "49303ce62fba3fce289133d54262ae8eca6f8a82",
+      "infohash": "794599f7e2516d449421082bc016ffbac1690143",
+      "infohash_v2": "f2a28446c9c1f5381c02fc46881c8893db9c9aa2c3f14f54a42d1e9e7280fc61",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T05:26:57.123Z",
+      "magnet": "magnet:?xt=urn:btih:794599f7e2516d449421082bc016ffbac1690143&xt=urn:btmh:1220f2a28446c9c1f5381c02fc46881c8893db9c9aa2c3f14f54a42d1e9e7280fc61&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-30B-A3B-YOYO-V5%2F49303ce62fba3fce289133d54262ae8eca6f8a82%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:794599f7e2516d449421082bc016ffbac1690143&xt=urn:btmh:1220f2a28446c9c1f5381c02fc46881c8893db9c9aa2c3f14f54a42d1e9e7280fc61&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-30B-A3B-YOYO-V5%2F49303ce62fba3fce289133d54262ae8eca6f8a82%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/qwen2.5-html-0.5b-gguf",
+  "fetched_at": "2026-12-19T06:54:16.062527+00:00",
+  "owner": "yasserrmd",
+  "model": "qwen2.5-html-0.5b-gguf",
+  "swarms": [
+    {
+      "id": "d68ca7e9-0206-4d8c-afeb-0b5f6f08673b",
+      "revision": "49d318adf5c62cd340d1a10eafe468db393339a2",
+      "magnet": "magnet:?xt=urn:btih:5be3c06f535671ae95870385fa4668be7ddc6e83&xt=urn:btmh:12200586e3baed63cb16e843a117b7cdd7521f85088de57a1806a2a3dbf6d925b125&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fqwen2.5-html-0.5b-gguf%2F49d318adf5c62cd340d1a10eafe468db393339a2%2F",
+      "infohash": "5be3c06f535671ae95870385fa4668be7ddc6e83",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:55:17.395Z",
+      "infohashV2": "0586e3baed63cb16e843a117b7cdd7521f85088de57a1806a2a3dbf6d925b125",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "49d318adf5c62cd340d1a10eafe468db393339a2",
+      "infohash": "5be3c06f535671ae95870385fa4668be7ddc6e83",
+      "infohash_v2": "0586e3baed63cb16e843a117b7cdd7521f85088de57a1806a2a3dbf6d925b125",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:55:17.395Z",
+      "magnet": "magnet:?xt=urn:btih:5be3c06f535671ae95870385fa4668be7ddc6e83&xt=urn:btmh:12200586e3baed63cb16e843a117b7cdd7521f85088de57a1806a2a3dbf6d925b125&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fqwen2.5-html-0.5b-gguf%2F49d318adf5c62cd340d1a10eafe468db393339a2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5be3c06f535671ae95870385fa4668be7ddc6e83&xt=urn:btmh:12200586e3baed63cb16e843a117b7cdd7521f85088de57a1806a2a3dbf6d925b125&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fqwen2.5-html-0.5b-gguf%2F49d318adf5c62cd340d1a10eafe468db393339a2%2F"
+  ],
+  "torrents": []
+}

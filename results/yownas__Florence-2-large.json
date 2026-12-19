@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yownas/Florence-2-large",
+  "fetched_at": "2026-12-19T08:05:05.032359+00:00",
+  "owner": "yownas",
+  "model": "Florence-2-large",
+  "swarms": [
+    {
+      "id": "2d483204-d902-4c9e-bafc-0f7bd073a703",
+      "revision": "64fbfcccd050424111c078fed4e0f76539afb827",
+      "magnet": "magnet:?xt=urn:btih:e87bb2d7808a54335c8e68faddce4a7c6e6034fd&xt=urn:btmh:1220abfdf0665cc9249d0e4bb5643059243a94429722ad653ba0c61c3614b1e838ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyownas%2FFlorence-2-large%2F64fbfcccd050424111c078fed4e0f76539afb827%2F",
+      "infohash": "e87bb2d7808a54335c8e68faddce4a7c6e6034fd",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:15:14.927Z",
+      "infohashV2": "abfdf0665cc9249d0e4bb5643059243a94429722ad653ba0c61c3614b1e838ec",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "64fbfcccd050424111c078fed4e0f76539afb827",
+      "infohash": "e87bb2d7808a54335c8e68faddce4a7c6e6034fd",
+      "infohash_v2": "abfdf0665cc9249d0e4bb5643059243a94429722ad653ba0c61c3614b1e838ec",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:15:14.927Z",
+      "magnet": "magnet:?xt=urn:btih:e87bb2d7808a54335c8e68faddce4a7c6e6034fd&xt=urn:btmh:1220abfdf0665cc9249d0e4bb5643059243a94429722ad653ba0c61c3614b1e838ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyownas%2FFlorence-2-large%2F64fbfcccd050424111c078fed4e0f76539afb827%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e87bb2d7808a54335c8e68faddce4a7c6e6034fd&xt=urn:btmh:1220abfdf0665cc9249d0e4bb5643059243a94429722ad653ba0c61c3614b1e838ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyownas%2FFlorence-2-large%2F64fbfcccd050424111c078fed4e0f76539afb827%2F"
+  ],
+  "torrents": []
+}

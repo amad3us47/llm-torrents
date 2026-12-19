@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/modernbert-tr-guardrail",
+  "fetched_at": "2026-12-19T08:19:11.857720+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "modernbert-tr-guardrail",
+  "swarms": [
+    {
+      "id": "5184388c-5fba-4cbf-8620-a6e60deeefc1",
+      "revision": "b19585c4ae526f9539f7e3213f56624222c0526e",
+      "magnet": "magnet:?xt=urn:btih:fd24a96a01c50d95c3bae7b174e8a5f8a73f291b&xt=urn:btmh:12204a141373062d650d1fa5a5ffc0dd92ea5f2e47c7886d709ce43bce1188bc98e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-guardrail%2Fb19585c4ae526f9539f7e3213f56624222c0526e%2F",
+      "infohash": "fd24a96a01c50d95c3bae7b174e8a5f8a73f291b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T03:10:04.151Z",
+      "infohashV2": "4a141373062d650d1fa5a5ffc0dd92ea5f2e47c7886d709ce43bce1188bc98e9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b19585c4ae526f9539f7e3213f56624222c0526e",
+      "infohash": "fd24a96a01c50d95c3bae7b174e8a5f8a73f291b",
+      "infohash_v2": "4a141373062d650d1fa5a5ffc0dd92ea5f2e47c7886d709ce43bce1188bc98e9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T03:10:04.151Z",
+      "magnet": "magnet:?xt=urn:btih:fd24a96a01c50d95c3bae7b174e8a5f8a73f291b&xt=urn:btmh:12204a141373062d650d1fa5a5ffc0dd92ea5f2e47c7886d709ce43bce1188bc98e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-guardrail%2Fb19585c4ae526f9539f7e3213f56624222c0526e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fd24a96a01c50d95c3bae7b174e8a5f8a73f291b&xt=urn:btmh:12204a141373062d650d1fa5a5ffc0dd92ea5f2e47c7886d709ce43bce1188bc98e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fmodernbert-tr-guardrail%2Fb19585c4ae526f9539f7e3213f56624222c0526e%2F"
+  ],
+  "torrents": []
+}

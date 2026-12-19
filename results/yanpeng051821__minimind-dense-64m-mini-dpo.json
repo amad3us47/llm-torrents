@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanpeng051821/minimind-dense-64m-mini-dpo",
+  "fetched_at": "2026-12-19T06:47:20.880129+00:00",
+  "owner": "yanpeng051821",
+  "model": "minimind-dense-64m-mini-dpo",
+  "swarms": [
+    {
+      "id": "71a2a0f1-eaad-4ca9-9b63-fcf871c91a96",
+      "revision": "4de971a7fe7f160ffd5da338dfeb3c4005710569",
+      "magnet": "magnet:?xt=urn:btih:94fc3161b6f60f9cd30180f4918f1a5c8b1121c4&xt=urn:btmh:1220232785938a8d8e88ca9de5eea354af76fd6ecf2edbf68142d4d6aff2f2a198e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanpeng051821%2Fminimind-dense-64m-mini-dpo%2F4de971a7fe7f160ffd5da338dfeb3c4005710569%2F",
+      "infohash": "94fc3161b6f60f9cd30180f4918f1a5c8b1121c4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T04:35:46.558Z",
+      "infohashV2": "232785938a8d8e88ca9de5eea354af76fd6ecf2edbf68142d4d6aff2f2a198e6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4de971a7fe7f160ffd5da338dfeb3c4005710569",
+      "infohash": "94fc3161b6f60f9cd30180f4918f1a5c8b1121c4",
+      "infohash_v2": "232785938a8d8e88ca9de5eea354af76fd6ecf2edbf68142d4d6aff2f2a198e6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T04:35:46.558Z",
+      "magnet": "magnet:?xt=urn:btih:94fc3161b6f60f9cd30180f4918f1a5c8b1121c4&xt=urn:btmh:1220232785938a8d8e88ca9de5eea354af76fd6ecf2edbf68142d4d6aff2f2a198e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanpeng051821%2Fminimind-dense-64m-mini-dpo%2F4de971a7fe7f160ffd5da338dfeb3c4005710569%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:94fc3161b6f60f9cd30180f4918f1a5c8b1121c4&xt=urn:btmh:1220232785938a8d8e88ca9de5eea354af76fd6ecf2edbf68142d4d6aff2f2a198e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanpeng051821%2Fminimind-dense-64m-mini-dpo%2F4de971a7fe7f160ffd5da338dfeb3c4005710569%2F"
+  ],
+  "torrents": []
+}

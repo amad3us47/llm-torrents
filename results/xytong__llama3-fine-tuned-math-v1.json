@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xytong/llama3-fine-tuned-math-v1",
+  "fetched_at": "2026-12-19T06:20:17.939058+00:00",
+  "owner": "xytong",
+  "model": "llama3-fine-tuned-math-v1",
+  "swarms": [
+    {
+      "id": "47068f91-6a73-4f0f-825f-605823499457",
+      "revision": "f0c133ea23b77998125b17ead3e6002ea9fbd513",
+      "magnet": "magnet:?xt=urn:btih:b403f33367c830cdb937cbeb4f6680f591a4247d&xt=urn:btmh:122002893f5fda6d597a89bcfd2957998ce22d30e70f7143751dc6f30af338b96d56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxytong%2Fllama3-fine-tuned-math-v1%2Ff0c133ea23b77998125b17ead3e6002ea9fbd513%2F",
+      "infohash": "b403f33367c830cdb937cbeb4f6680f591a4247d",
+      "license": "mit",
+      "reviewedAt": "2026-12-18T22:36:30.650Z",
+      "infohashV2": "02893f5fda6d597a89bcfd2957998ce22d30e70f7143751dc6f30af338b96d56",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f0c133ea23b77998125b17ead3e6002ea9fbd513",
+      "infohash": "b403f33367c830cdb937cbeb4f6680f591a4247d",
+      "infohash_v2": "02893f5fda6d597a89bcfd2957998ce22d30e70f7143751dc6f30af338b96d56",
+      "license": "mit",
+      "reviewed_at": "2026-12-18T22:36:30.650Z",
+      "magnet": "magnet:?xt=urn:btih:b403f33367c830cdb937cbeb4f6680f591a4247d&xt=urn:btmh:122002893f5fda6d597a89bcfd2957998ce22d30e70f7143751dc6f30af338b96d56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxytong%2Fllama3-fine-tuned-math-v1%2Ff0c133ea23b77998125b17ead3e6002ea9fbd513%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b403f33367c830cdb937cbeb4f6680f591a4247d&xt=urn:btmh:122002893f5fda6d597a89bcfd2957998ce22d30e70f7143751dc6f30af338b96d56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxytong%2Fllama3-fine-tuned-math-v1%2Ff0c133ea23b77998125b17ead3e6002ea9fbd513%2F"
+  ],
+  "torrents": []
+}

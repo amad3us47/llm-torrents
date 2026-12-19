@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zephel01/Ornith-1.5-122B-IQ4_XS-24G64G-GGUF",
+  "fetched_at": "2026-12-19T09:18:49.546108+00:00",
+  "owner": "zephel01",
+  "model": "Ornith-1.5-122B-IQ4_XS-24G64G-GGUF",
+  "swarms": [
+    {
+      "id": "3e20024d-81eb-46f1-9c06-e0db8695f1ce",
+      "revision": "ac1aa761651019fa5eef36f46ed8239dd7a8d33e",
+      "magnet": "magnet:?xt=urn:btih:f309ff2c6d86e1588ffa14045dd30e0afa8f1185&xt=urn:btmh:122060a9bfcfacc4f5feae4be3806e73d740bc5123f0192080d9bee4fbcefb27f27f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FOrnith-1.5-122B-IQ4_XS-24G64G-GGUF%2Fac1aa761651019fa5eef36f46ed8239dd7a8d33e%2F",
+      "infohash": "f309ff2c6d86e1588ffa14045dd30e0afa8f1185",
+      "license": "mit",
+      "reviewedAt": "2026-11-28T06:07:17.772Z",
+      "infohashV2": "60a9bfcfacc4f5feae4be3806e73d740bc5123f0192080d9bee4fbcefb27f27f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ac1aa761651019fa5eef36f46ed8239dd7a8d33e",
+      "infohash": "f309ff2c6d86e1588ffa14045dd30e0afa8f1185",
+      "infohash_v2": "60a9bfcfacc4f5feae4be3806e73d740bc5123f0192080d9bee4fbcefb27f27f",
+      "license": "mit",
+      "reviewed_at": "2026-11-28T06:07:17.772Z",
+      "magnet": "magnet:?xt=urn:btih:f309ff2c6d86e1588ffa14045dd30e0afa8f1185&xt=urn:btmh:122060a9bfcfacc4f5feae4be3806e73d740bc5123f0192080d9bee4fbcefb27f27f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FOrnith-1.5-122B-IQ4_XS-24G64G-GGUF%2Fac1aa761651019fa5eef36f46ed8239dd7a8d33e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f309ff2c6d86e1588ffa14045dd30e0afa8f1185&xt=urn:btmh:122060a9bfcfacc4f5feae4be3806e73d740bc5123f0192080d9bee4fbcefb27f27f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FOrnith-1.5-122B-IQ4_XS-24G64G-GGUF%2Fac1aa761651019fa5eef36f46ed8239dd7a8d33e%2F"
+  ],
+  "torrents": []
+}

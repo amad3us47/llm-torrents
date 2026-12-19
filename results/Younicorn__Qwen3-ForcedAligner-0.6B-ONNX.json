@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/Qwen3-ForcedAligner-0.6B-ONNX",
+  "fetched_at": "2026-12-19T07:55:42.071430+00:00",
+  "owner": "Younicorn",
+  "model": "Qwen3-ForcedAligner-0.6B-ONNX",
+  "swarms": [
+    {
+      "id": "a3356881-a822-4a75-aa59-6f7723decf0a",
+      "revision": "0fbffbec379d1a66f970e002989eee071701fdc1",
+      "magnet": "magnet:?xt=urn:btih:51de6d11616eca444d0973d3154ed80a97e14ca0&xt=urn:btmh:12206fd74e8bbb3ffb093fbd02827083591146b0e463eb17f9094540739a5adf6fd2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FQwen3-ForcedAligner-0.6B-ONNX%2F0fbffbec379d1a66f970e002989eee071701fdc1%2F",
+      "infohash": "51de6d11616eca444d0973d3154ed80a97e14ca0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T05:33:11.877Z",
+      "infohashV2": "6fd74e8bbb3ffb093fbd02827083591146b0e463eb17f9094540739a5adf6fd2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0fbffbec379d1a66f970e002989eee071701fdc1",
+      "infohash": "51de6d11616eca444d0973d3154ed80a97e14ca0",
+      "infohash_v2": "6fd74e8bbb3ffb093fbd02827083591146b0e463eb17f9094540739a5adf6fd2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T05:33:11.877Z",
+      "magnet": "magnet:?xt=urn:btih:51de6d11616eca444d0973d3154ed80a97e14ca0&xt=urn:btmh:12206fd74e8bbb3ffb093fbd02827083591146b0e463eb17f9094540739a5adf6fd2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FQwen3-ForcedAligner-0.6B-ONNX%2F0fbffbec379d1a66f970e002989eee071701fdc1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:51de6d11616eca444d0973d3154ed80a97e14ca0&xt=urn:btmh:12206fd74e8bbb3ffb093fbd02827083591146b0e463eb17f9094540739a5adf6fd2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2FQwen3-ForcedAligner-0.6B-ONNX%2F0fbffbec379d1a66f970e002989eee071701fdc1%2F"
+  ],
+  "torrents": []
+}

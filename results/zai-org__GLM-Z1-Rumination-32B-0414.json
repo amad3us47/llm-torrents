@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/GLM-Z1-Rumination-32B-0414",
+  "fetched_at": "2026-12-19T08:55:39.971025+00:00",
+  "owner": "zai-org",
+  "model": "GLM-Z1-Rumination-32B-0414",
+  "swarms": [
+    {
+      "id": "7400085c-7a8b-4b0b-9746-73f09cc1c52e",
+      "revision": "6ae9ac6152a7d85761409d6d6ef201d9e8e8aeb1",
+      "magnet": "magnet:?xt=urn:btih:7a2c164f57138cfa09b73a2da72af1deb1a26ad7&xt=urn:btmh:1220301d8bf34cc62279ede5b7d571f29b1202e8debc4778b2467694c03d8c32324d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-Z1-Rumination-32B-0414%2F6ae9ac6152a7d85761409d6d6ef201d9e8e8aeb1%2F",
+      "infohash": "7a2c164f57138cfa09b73a2da72af1deb1a26ad7",
+      "license": "mit",
+      "reviewedAt": "2026-11-29T12:46:41.263Z",
+      "infohashV2": "301d8bf34cc62279ede5b7d571f29b1202e8debc4778b2467694c03d8c32324d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6ae9ac6152a7d85761409d6d6ef201d9e8e8aeb1",
+      "infohash": "7a2c164f57138cfa09b73a2da72af1deb1a26ad7",
+      "infohash_v2": "301d8bf34cc62279ede5b7d571f29b1202e8debc4778b2467694c03d8c32324d",
+      "license": "mit",
+      "reviewed_at": "2026-11-29T12:46:41.263Z",
+      "magnet": "magnet:?xt=urn:btih:7a2c164f57138cfa09b73a2da72af1deb1a26ad7&xt=urn:btmh:1220301d8bf34cc62279ede5b7d571f29b1202e8debc4778b2467694c03d8c32324d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-Z1-Rumination-32B-0414%2F6ae9ac6152a7d85761409d6d6ef201d9e8e8aeb1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7a2c164f57138cfa09b73a2da72af1deb1a26ad7&xt=urn:btmh:1220301d8bf34cc62279ede5b7d571f29b1202e8debc4778b2467694c03d8c32324d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-Z1-Rumination-32B-0414%2F6ae9ac6152a7d85761409d6d6ef201d9e8e8aeb1%2F"
+  ],
+  "torrents": []
+}

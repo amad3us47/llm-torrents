@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yusin/ReTokenGS-grad",
+  "fetched_at": "2026-12-19T08:39:06.260826+00:00",
+  "owner": "Yusin",
+  "model": "ReTokenGS-grad",
+  "swarms": [
+    {
+      "id": "b73c3d31-cab8-4bbc-bc73-377f2fc179db",
+      "revision": "3c7b76d0e63f4247df069f46179a306ee13a98c7",
+      "magnet": "magnet:?xt=urn:btih:7f805caa1bda8e18a746644bf925a7c421c36cd1&xt=urn:btmh:12201ec215cbdb16bace1e4fa9339f9d65aaa863bfb906be1d67ce725f7ab4ce7193&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYusin%2FReTokenGS-grad%2F3c7b76d0e63f4247df069f46179a306ee13a98c7%2F",
+      "infohash": "7f805caa1bda8e18a746644bf925a7c421c36cd1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T21:43:28.472Z",
+      "infohashV2": "1ec215cbdb16bace1e4fa9339f9d65aaa863bfb906be1d67ce725f7ab4ce7193",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3c7b76d0e63f4247df069f46179a306ee13a98c7",
+      "infohash": "7f805caa1bda8e18a746644bf925a7c421c36cd1",
+      "infohash_v2": "1ec215cbdb16bace1e4fa9339f9d65aaa863bfb906be1d67ce725f7ab4ce7193",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T21:43:28.472Z",
+      "magnet": "magnet:?xt=urn:btih:7f805caa1bda8e18a746644bf925a7c421c36cd1&xt=urn:btmh:12201ec215cbdb16bace1e4fa9339f9d65aaa863bfb906be1d67ce725f7ab4ce7193&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYusin%2FReTokenGS-grad%2F3c7b76d0e63f4247df069f46179a306ee13a98c7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7f805caa1bda8e18a746644bf925a7c421c36cd1&xt=urn:btmh:12201ec215cbdb16bace1e4fa9339f9d65aaa863bfb906be1d67ce725f7ab4ce7193&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYusin%2FReTokenGS-grad%2F3c7b76d0e63f4247df069f46179a306ee13a98c7%2F"
+  ],
+  "torrents": []
+}

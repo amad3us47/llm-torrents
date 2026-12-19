@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/LongAlign-13B-64k",
+  "fetched_at": "2026-12-19T08:55:47.379736+00:00",
+  "owner": "zai-org",
+  "model": "LongAlign-13B-64k",
+  "swarms": [
+    {
+      "id": "302de882-c959-4cb4-8f04-06ec4060e33c",
+      "revision": "4bd5c5eba03d6f99fd346e264475eb7af535f36a",
+      "magnet": "magnet:?xt=urn:btih:e855a2514bf7ba3c52ef76929b3eceb6ad2c8512&xt=urn:btmh:12206b51e2c89ab05bfc4f317becc94b24969e42e22bc58eeab5550b233a6b56ce90&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FLongAlign-13B-64k%2F4bd5c5eba03d6f99fd346e264475eb7af535f36a%2F",
+      "infohash": "e855a2514bf7ba3c52ef76929b3eceb6ad2c8512",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T02:23:54.359Z",
+      "infohashV2": "6b51e2c89ab05bfc4f317becc94b24969e42e22bc58eeab5550b233a6b56ce90",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4bd5c5eba03d6f99fd346e264475eb7af535f36a",
+      "infohash": "e855a2514bf7ba3c52ef76929b3eceb6ad2c8512",
+      "infohash_v2": "6b51e2c89ab05bfc4f317becc94b24969e42e22bc58eeab5550b233a6b56ce90",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T02:23:54.359Z",
+      "magnet": "magnet:?xt=urn:btih:e855a2514bf7ba3c52ef76929b3eceb6ad2c8512&xt=urn:btmh:12206b51e2c89ab05bfc4f317becc94b24969e42e22bc58eeab5550b233a6b56ce90&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FLongAlign-13B-64k%2F4bd5c5eba03d6f99fd346e264475eb7af535f36a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e855a2514bf7ba3c52ef76929b3eceb6ad2c8512&xt=urn:btmh:12206b51e2c89ab05bfc4f317becc94b24969e42e22bc58eeab5550b233a6b56ce90&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FLongAlign-13B-64k%2F4bd5c5eba03d6f99fd346e264475eb7af535f36a%2F"
+  ],
+  "torrents": []
+}

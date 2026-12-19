@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youssofal/Qwen3.5-4B-MTPLX-Optimized-Speed-V2-FP16",
+  "fetched_at": "2026-12-19T08:03:06.031929+00:00",
+  "owner": "Youssofal",
+  "model": "Qwen3.5-4B-MTPLX-Optimized-Speed-V2-FP16",
+  "swarms": [
+    {
+      "id": "f67b6d2c-f3a7-4b33-abb6-05798276b677",
+      "revision": "ce8a8b72deee3dba59fa3b661bc9a09bac9db9ec",
+      "magnet": "magnet:?xt=urn:btih:c0f92eb81266d37044f322b7cff1c1cf7e2fd154&xt=urn:btmh:12203a23c08ed5da6cacca904bc9ee9027e76610d8bc34da903943aaed9664503a7c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussofal%2FQwen3.5-4B-MTPLX-Optimized-Speed-V2-FP16%2Fce8a8b72deee3dba59fa3b661bc9a09bac9db9ec%2F",
+      "infohash": "c0f92eb81266d37044f322b7cff1c1cf7e2fd154",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T23:21:54.301Z",
+      "infohashV2": "3a23c08ed5da6cacca904bc9ee9027e76610d8bc34da903943aaed9664503a7c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ce8a8b72deee3dba59fa3b661bc9a09bac9db9ec",
+      "infohash": "c0f92eb81266d37044f322b7cff1c1cf7e2fd154",
+      "infohash_v2": "3a23c08ed5da6cacca904bc9ee9027e76610d8bc34da903943aaed9664503a7c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T23:21:54.301Z",
+      "magnet": "magnet:?xt=urn:btih:c0f92eb81266d37044f322b7cff1c1cf7e2fd154&xt=urn:btmh:12203a23c08ed5da6cacca904bc9ee9027e76610d8bc34da903943aaed9664503a7c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussofal%2FQwen3.5-4B-MTPLX-Optimized-Speed-V2-FP16%2Fce8a8b72deee3dba59fa3b661bc9a09bac9db9ec%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c0f92eb81266d37044f322b7cff1c1cf7e2fd154&xt=urn:btmh:12203a23c08ed5da6cacca904bc9ee9027e76610d8bc34da903943aaed9664503a7c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussofal%2FQwen3.5-4B-MTPLX-Optimized-Speed-V2-FP16%2Fce8a8b72deee3dba59fa3b661bc9a09bac9db9ec%2F"
+  ],
+  "torrents": []
+}

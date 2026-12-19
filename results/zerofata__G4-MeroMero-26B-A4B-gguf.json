@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerofata/G4-MeroMero-26B-A4B-gguf",
+  "fetched_at": "2026-12-19T09:22:23.989196+00:00",
+  "owner": "zerofata",
+  "model": "G4-MeroMero-26B-A4B-gguf",
+  "swarms": [
+    {
+      "id": "dd702787-ae0c-46bf-b71e-0dc68f56e1df",
+      "revision": "a02bab4e99d3350d2c29fd79de86d72a06cdeed3",
+      "magnet": "magnet:?xt=urn:btih:81143d93df4f7f1ad58858d7c5bb57baf19e0aa4&xt=urn:btmh:1220daf1a58a502c865ede2aaab8229c86766fd05af84312c5ab10706704be3e4a49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-26B-A4B-gguf%2Fa02bab4e99d3350d2c29fd79de86d72a06cdeed3%2F",
+      "infohash": "81143d93df4f7f1ad58858d7c5bb57baf19e0aa4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-17T22:56:36.290Z",
+      "infohashV2": "daf1a58a502c865ede2aaab8229c86766fd05af84312c5ab10706704be3e4a49",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a02bab4e99d3350d2c29fd79de86d72a06cdeed3",
+      "infohash": "81143d93df4f7f1ad58858d7c5bb57baf19e0aa4",
+      "infohash_v2": "daf1a58a502c865ede2aaab8229c86766fd05af84312c5ab10706704be3e4a49",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-17T22:56:36.290Z",
+      "magnet": "magnet:?xt=urn:btih:81143d93df4f7f1ad58858d7c5bb57baf19e0aa4&xt=urn:btmh:1220daf1a58a502c865ede2aaab8229c86766fd05af84312c5ab10706704be3e4a49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-26B-A4B-gguf%2Fa02bab4e99d3350d2c29fd79de86d72a06cdeed3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:81143d93df4f7f1ad58858d7c5bb57baf19e0aa4&xt=urn:btmh:1220daf1a58a502c865ede2aaab8229c86766fd05af84312c5ab10706704be3e4a49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-26B-A4B-gguf%2Fa02bab4e99d3350d2c29fd79de86d72a06cdeed3%2F"
+  ],
+  "torrents": []
+}

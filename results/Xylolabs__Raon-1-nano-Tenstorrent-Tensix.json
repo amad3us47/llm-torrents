@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Raon-1-nano-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:14:27.871440+00:00",
+  "owner": "Xylolabs",
+  "model": "Raon-1-nano-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "e5ca53e9-84ac-465c-b39a-bf8350992040",
+      "revision": "641b5b857b9d22ddea58d06cbd06573c7506764f",
+      "magnet": "magnet:?xt=urn:btih:f0ed94257e56932f1d13397e29fd23d2ad2fae85&xt=urn:btmh:12203365ad2c4be4a46d1cd7c7f4dfac9101340fb3472031d17025c3bd8a9821ccb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-nano-Tenstorrent-Tensix%2F641b5b857b9d22ddea58d06cbd06573c7506764f%2F",
+      "infohash": "f0ed94257e56932f1d13397e29fd23d2ad2fae85",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:04:52.804Z",
+      "infohashV2": "3365ad2c4be4a46d1cd7c7f4dfac9101340fb3472031d17025c3bd8a9821ccb1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "641b5b857b9d22ddea58d06cbd06573c7506764f",
+      "infohash": "f0ed94257e56932f1d13397e29fd23d2ad2fae85",
+      "infohash_v2": "3365ad2c4be4a46d1cd7c7f4dfac9101340fb3472031d17025c3bd8a9821ccb1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:04:52.804Z",
+      "magnet": "magnet:?xt=urn:btih:f0ed94257e56932f1d13397e29fd23d2ad2fae85&xt=urn:btmh:12203365ad2c4be4a46d1cd7c7f4dfac9101340fb3472031d17025c3bd8a9821ccb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-nano-Tenstorrent-Tensix%2F641b5b857b9d22ddea58d06cbd06573c7506764f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f0ed94257e56932f1d13397e29fd23d2ad2fae85&xt=urn:btmh:12203365ad2c4be4a46d1cd7c7f4dfac9101340fb3472031d17025c3bd8a9821ccb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FRaon-1-nano-Tenstorrent-Tensix%2F641b5b857b9d22ddea58d06cbd06573c7506764f%2F"
+  ],
+  "torrents": []
+}

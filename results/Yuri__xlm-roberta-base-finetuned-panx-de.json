@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuri/xlm-roberta-base-finetuned-panx-de",
+  "fetched_at": "2026-12-19T08:37:03.459637+00:00",
+  "owner": "Yuri",
+  "model": "xlm-roberta-base-finetuned-panx-de",
+  "swarms": [
+    {
+      "id": "f9f53048-753a-4c33-a932-83f53fa6fa39",
+      "revision": "29782b88f6ea41071107fc6dac7304265558dcb9",
+      "magnet": "magnet:?xt=urn:btih:8f98ea4e08dd21ebd13d548258c6fe4495bfdd80&xt=urn:btmh:1220edacfbdec17acbc392e7f98068aa44e338b5986c13470379cebe90e2088b787b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuri%2Fxlm-roberta-base-finetuned-panx-de%2F29782b88f6ea41071107fc6dac7304265558dcb9%2F",
+      "infohash": "8f98ea4e08dd21ebd13d548258c6fe4495bfdd80",
+      "license": "mit",
+      "reviewedAt": "2026-11-24T15:10:47.055Z",
+      "infohashV2": "edacfbdec17acbc392e7f98068aa44e338b5986c13470379cebe90e2088b787b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "29782b88f6ea41071107fc6dac7304265558dcb9",
+      "infohash": "8f98ea4e08dd21ebd13d548258c6fe4495bfdd80",
+      "infohash_v2": "edacfbdec17acbc392e7f98068aa44e338b5986c13470379cebe90e2088b787b",
+      "license": "mit",
+      "reviewed_at": "2026-11-24T15:10:47.055Z",
+      "magnet": "magnet:?xt=urn:btih:8f98ea4e08dd21ebd13d548258c6fe4495bfdd80&xt=urn:btmh:1220edacfbdec17acbc392e7f98068aa44e338b5986c13470379cebe90e2088b787b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuri%2Fxlm-roberta-base-finetuned-panx-de%2F29782b88f6ea41071107fc6dac7304265558dcb9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8f98ea4e08dd21ebd13d548258c6fe4495bfdd80&xt=urn:btmh:1220edacfbdec17acbc392e7f98068aa44e338b5986c13470379cebe90e2088b787b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuri%2Fxlm-roberta-base-finetuned-panx-de%2F29782b88f6ea41071107fc6dac7304265558dcb9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangswei/snacks_classification",
+  "fetched_at": "2026-12-19T06:44:18.060544+00:00",
+  "owner": "yangswei",
+  "model": "snacks_classification",
+  "swarms": [
+    {
+      "id": "3c71631e-393c-4ca8-bf08-4ab532520934",
+      "revision": "5d4055942467c3ce1f40fd04b8da2522adb5bb47",
+      "magnet": "magnet:?xt=urn:btih:6a5068d1b217fc08186b664830112fd9fbde4c2b&xt=urn:btmh:12207dcc1a903a3650b2051b9915ff8ed0d6d8abad25aa6589731f71d17694973bf1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangswei%2Fsnacks_classification%2F5d4055942467c3ce1f40fd04b8da2522adb5bb47%2F",
+      "infohash": "6a5068d1b217fc08186b664830112fd9fbde4c2b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:55:05.737Z",
+      "infohashV2": "7dcc1a903a3650b2051b9915ff8ed0d6d8abad25aa6589731f71d17694973bf1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5d4055942467c3ce1f40fd04b8da2522adb5bb47",
+      "infohash": "6a5068d1b217fc08186b664830112fd9fbde4c2b",
+      "infohash_v2": "7dcc1a903a3650b2051b9915ff8ed0d6d8abad25aa6589731f71d17694973bf1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:55:05.737Z",
+      "magnet": "magnet:?xt=urn:btih:6a5068d1b217fc08186b664830112fd9fbde4c2b&xt=urn:btmh:12207dcc1a903a3650b2051b9915ff8ed0d6d8abad25aa6589731f71d17694973bf1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangswei%2Fsnacks_classification%2F5d4055942467c3ce1f40fd04b8da2522adb5bb47%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6a5068d1b217fc08186b664830112fd9fbde4c2b&xt=urn:btmh:12207dcc1a903a3650b2051b9915ff8ed0d6d8abad25aa6589731f71d17694973bf1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangswei%2Fsnacks_classification%2F5d4055942467c3ce1f40fd04b8da2522adb5bb47%2F"
+  ],
+  "torrents": []
+}

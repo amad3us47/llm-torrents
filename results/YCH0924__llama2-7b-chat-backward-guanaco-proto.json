@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YCH0924/llama2-7b-chat-backward-guanaco-proto",
+  "fetched_at": "2026-12-19T06:59:42.627797+00:00",
+  "owner": "YCH0924",
+  "model": "llama2-7b-chat-backward-guanaco-proto",
+  "swarms": [
+    {
+      "id": "74e8f5bd-9089-4174-8dc1-6258a9be96bc",
+      "revision": "c15a4cd5548f11bddc2a96a8ee73a089307faa77",
+      "magnet": "magnet:?xt=urn:btih:bac8e7e7c25d55d24d55c7a20e8691f8f8aea74e&xt=urn:btmh:1220ecad5ef460a9c8d00d9c333ad74a97f4d9ebcf5fa6a59ecd4c31ad98c63bf91e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCH0924%2Fllama2-7b-chat-backward-guanaco-proto%2Fc15a4cd5548f11bddc2a96a8ee73a089307faa77%2F",
+      "infohash": "bac8e7e7c25d55d24d55c7a20e8691f8f8aea74e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T01:21:57.599Z",
+      "infohashV2": "ecad5ef460a9c8d00d9c333ad74a97f4d9ebcf5fa6a59ecd4c31ad98c63bf91e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c15a4cd5548f11bddc2a96a8ee73a089307faa77",
+      "infohash": "bac8e7e7c25d55d24d55c7a20e8691f8f8aea74e",
+      "infohash_v2": "ecad5ef460a9c8d00d9c333ad74a97f4d9ebcf5fa6a59ecd4c31ad98c63bf91e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T01:21:57.599Z",
+      "magnet": "magnet:?xt=urn:btih:bac8e7e7c25d55d24d55c7a20e8691f8f8aea74e&xt=urn:btmh:1220ecad5ef460a9c8d00d9c333ad74a97f4d9ebcf5fa6a59ecd4c31ad98c63bf91e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCH0924%2Fllama2-7b-chat-backward-guanaco-proto%2Fc15a4cd5548f11bddc2a96a8ee73a089307faa77%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bac8e7e7c25d55d24d55c7a20e8691f8f8aea74e&xt=urn:btmh:1220ecad5ef460a9c8d00d9c333ad74a97f4d9ebcf5fa6a59ecd4c31ad98c63bf91e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYCH0924%2Fllama2-7b-chat-backward-guanaco-proto%2Fc15a4cd5548f11bddc2a96a8ee73a089307faa77%2F"
+  ],
+  "torrents": []
+}

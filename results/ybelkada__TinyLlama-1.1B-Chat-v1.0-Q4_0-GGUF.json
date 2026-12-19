@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ybelkada/TinyLlama-1.1B-Chat-v1.0-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T06:59:02.578077+00:00",
+  "owner": "ybelkada",
+  "model": "TinyLlama-1.1B-Chat-v1.0-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "7a33452d-1d75-48e7-a1d2-1c79fcf90a44",
+      "revision": "21f46b43223a8cb473192e0cdfc09567ec811f7a",
+      "magnet": "magnet:?xt=urn:btih:64ad3833b4568e61272b2e794113f39fc3831022&xt=urn:btmh:122038568f8be004eab723647fa78eada5e44e86eb3e5fa66de5f05daf4ead567446&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2FTinyLlama-1.1B-Chat-v1.0-Q4_0-GGUF%2F21f46b43223a8cb473192e0cdfc09567ec811f7a%2F",
+      "infohash": "64ad3833b4568e61272b2e794113f39fc3831022",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T22:20:09.810Z",
+      "infohashV2": "38568f8be004eab723647fa78eada5e44e86eb3e5fa66de5f05daf4ead567446",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "21f46b43223a8cb473192e0cdfc09567ec811f7a",
+      "infohash": "64ad3833b4568e61272b2e794113f39fc3831022",
+      "infohash_v2": "38568f8be004eab723647fa78eada5e44e86eb3e5fa66de5f05daf4ead567446",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T22:20:09.810Z",
+      "magnet": "magnet:?xt=urn:btih:64ad3833b4568e61272b2e794113f39fc3831022&xt=urn:btmh:122038568f8be004eab723647fa78eada5e44e86eb3e5fa66de5f05daf4ead567446&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2FTinyLlama-1.1B-Chat-v1.0-Q4_0-GGUF%2F21f46b43223a8cb473192e0cdfc09567ec811f7a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:64ad3833b4568e61272b2e794113f39fc3831022&xt=urn:btmh:122038568f8be004eab723647fa78eada5e44e86eb3e5fa66de5f05daf4ead567446&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2FTinyLlama-1.1B-Chat-v1.0-Q4_0-GGUF%2F21f46b43223a8cb473192e0cdfc09567ec811f7a%2F"
+  ],
+  "torrents": []
+}

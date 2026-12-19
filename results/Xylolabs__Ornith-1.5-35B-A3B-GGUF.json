@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Ornith-1.5-35B-A3B-GGUF",
+  "fetched_at": "2026-12-19T06:04:35.226142+00:00",
+  "owner": "Xylolabs",
+  "model": "Ornith-1.5-35B-A3B-GGUF",
+  "swarms": [
+    {
+      "id": "8e899a28-5278-406b-a0a8-b4774fa28cda",
+      "revision": "b32213e251a5d385d6965a5a373a9dff2094612b",
+      "magnet": "magnet:?xt=urn:btih:99948831032f3cc2ed71529aad6390e89324c770&xt=urn:btmh:12206389346a9617579fd6a067663f907a835c2ef56b3cd09e953728eb071e68e1dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-35B-A3B-GGUF%2Fb32213e251a5d385d6965a5a373a9dff2094612b%2F",
+      "infohash": "99948831032f3cc2ed71529aad6390e89324c770",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T10:05:16.643Z",
+      "infohashV2": "6389346a9617579fd6a067663f907a835c2ef56b3cd09e953728eb071e68e1dd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b32213e251a5d385d6965a5a373a9dff2094612b",
+      "infohash": "99948831032f3cc2ed71529aad6390e89324c770",
+      "infohash_v2": "6389346a9617579fd6a067663f907a835c2ef56b3cd09e953728eb071e68e1dd",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T10:05:16.643Z",
+      "magnet": "magnet:?xt=urn:btih:99948831032f3cc2ed71529aad6390e89324c770&xt=urn:btmh:12206389346a9617579fd6a067663f907a835c2ef56b3cd09e953728eb071e68e1dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-35B-A3B-GGUF%2Fb32213e251a5d385d6965a5a373a9dff2094612b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:99948831032f3cc2ed71529aad6390e89324c770&xt=urn:btmh:12206389346a9617579fd6a067663f907a835c2ef56b3cd09e953728eb071e68e1dd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOrnith-1.5-35B-A3B-GGUF%2Fb32213e251a5d385d6965a5a373a9dff2094612b%2F"
+  ],
+  "torrents": []
+}

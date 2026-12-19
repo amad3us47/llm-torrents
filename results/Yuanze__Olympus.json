@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuanze/Olympus",
+  "fetched_at": "2026-12-19T08:23:07.926075+00:00",
+  "owner": "Yuanze",
+  "model": "Olympus",
+  "swarms": [
+    {
+      "id": "6e9a365c-1ca7-4fe9-9130-3fd693443b95",
+      "revision": "b2db3d4139a43ffbd34e66bbedaa359ce5e6abb6",
+      "magnet": "magnet:?xt=urn:btih:72dbf628ba67406790e23767d652eda6bd8ee660&xt=urn:btmh:1220139eac460eb04b27e3ddf80c50d087ca40cae718cde559a64a40612a8a8a2309&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanze%2FOlympus%2Fb2db3d4139a43ffbd34e66bbedaa359ce5e6abb6%2F",
+      "infohash": "72dbf628ba67406790e23767d652eda6bd8ee660",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T04:40:57.292Z",
+      "infohashV2": "139eac460eb04b27e3ddf80c50d087ca40cae718cde559a64a40612a8a8a2309",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b2db3d4139a43ffbd34e66bbedaa359ce5e6abb6",
+      "infohash": "72dbf628ba67406790e23767d652eda6bd8ee660",
+      "infohash_v2": "139eac460eb04b27e3ddf80c50d087ca40cae718cde559a64a40612a8a8a2309",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T04:40:57.292Z",
+      "magnet": "magnet:?xt=urn:btih:72dbf628ba67406790e23767d652eda6bd8ee660&xt=urn:btmh:1220139eac460eb04b27e3ddf80c50d087ca40cae718cde559a64a40612a8a8a2309&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanze%2FOlympus%2Fb2db3d4139a43ffbd34e66bbedaa359ce5e6abb6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:72dbf628ba67406790e23767d652eda6bd8ee660&xt=urn:btmh:1220139eac460eb04b27e3ddf80c50d087ca40cae718cde559a64a40612a8a8a2309&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanze%2FOlympus%2Fb2db3d4139a43ffbd34e66bbedaa359ce5e6abb6%2F"
+  ],
+  "torrents": []
+}

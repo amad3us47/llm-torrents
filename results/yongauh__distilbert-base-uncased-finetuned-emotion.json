@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yongauh/distilbert-base-uncased-finetuned-emotion",
+  "fetched_at": "2026-12-19T07:39:25.252075+00:00",
+  "owner": "yongauh",
+  "model": "distilbert-base-uncased-finetuned-emotion",
+  "swarms": [
+    {
+      "id": "50fc15d3-5a32-4424-958c-328077e46021",
+      "revision": "a8dd3fe9bf26e7c83778335fd0b56d8a1794caf3",
+      "magnet": "magnet:?xt=urn:btih:1d18395857e1e4882dca77cd54c3ccff5928d2e2&xt=urn:btmh:1220d0fb98e957ba867bcdfb8379f321b5bfe87b9e78ae4af6ef31d2ec67635ec5b8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongauh%2Fdistilbert-base-uncased-finetuned-emotion%2Fa8dd3fe9bf26e7c83778335fd0b56d8a1794caf3%2F",
+      "infohash": "1d18395857e1e4882dca77cd54c3ccff5928d2e2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T05:27:10.486Z",
+      "infohashV2": "d0fb98e957ba867bcdfb8379f321b5bfe87b9e78ae4af6ef31d2ec67635ec5b8",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a8dd3fe9bf26e7c83778335fd0b56d8a1794caf3",
+      "infohash": "1d18395857e1e4882dca77cd54c3ccff5928d2e2",
+      "infohash_v2": "d0fb98e957ba867bcdfb8379f321b5bfe87b9e78ae4af6ef31d2ec67635ec5b8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T05:27:10.486Z",
+      "magnet": "magnet:?xt=urn:btih:1d18395857e1e4882dca77cd54c3ccff5928d2e2&xt=urn:btmh:1220d0fb98e957ba867bcdfb8379f321b5bfe87b9e78ae4af6ef31d2ec67635ec5b8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongauh%2Fdistilbert-base-uncased-finetuned-emotion%2Fa8dd3fe9bf26e7c83778335fd0b56d8a1794caf3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1d18395857e1e4882dca77cd54c3ccff5928d2e2&xt=urn:btmh:1220d0fb98e957ba867bcdfb8379f321b5bfe87b9e78ae4af6ef31d2ec67635ec5b8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongauh%2Fdistilbert-base-uncased-finetuned-emotion%2Fa8dd3fe9bf26e7c83778335fd0b56d8a1794caf3%2F"
+  ],
+  "torrents": []
+}

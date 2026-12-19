@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YALA-Robo/act-mixer-failsafe",
+  "fetched_at": "2026-12-19T06:37:06.589658+00:00",
+  "owner": "YALA-Robo",
+  "model": "act-mixer-failsafe",
+  "swarms": [
+    {
+      "id": "beb5eb46-7d62-4355-9eb0-8dbd448759c6",
+      "revision": "df0884dc20580ad5260686261c4cd47b80540b86",
+      "magnet": "magnet:?xt=urn:btih:d01aafe40eab5cef2a45a916e347a2ec1ecc560b&xt=urn:btmh:12202bd8c3f9ff5234cef9f5951712979cd7330139be2af81ccb4b688ba8a23b176b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYALA-Robo%2Fact-mixer-failsafe%2Fdf0884dc20580ad5260686261c4cd47b80540b86%2F",
+      "infohash": "d01aafe40eab5cef2a45a916e347a2ec1ecc560b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T02:05:24.391Z",
+      "infohashV2": "2bd8c3f9ff5234cef9f5951712979cd7330139be2af81ccb4b688ba8a23b176b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "df0884dc20580ad5260686261c4cd47b80540b86",
+      "infohash": "d01aafe40eab5cef2a45a916e347a2ec1ecc560b",
+      "infohash_v2": "2bd8c3f9ff5234cef9f5951712979cd7330139be2af81ccb4b688ba8a23b176b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T02:05:24.391Z",
+      "magnet": "magnet:?xt=urn:btih:d01aafe40eab5cef2a45a916e347a2ec1ecc560b&xt=urn:btmh:12202bd8c3f9ff5234cef9f5951712979cd7330139be2af81ccb4b688ba8a23b176b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYALA-Robo%2Fact-mixer-failsafe%2Fdf0884dc20580ad5260686261c4cd47b80540b86%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d01aafe40eab5cef2a45a916e347a2ec1ecc560b&xt=urn:btmh:12202bd8c3f9ff5234cef9f5951712979cd7330139be2af81ccb4b688ba8a23b176b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYALA-Robo%2Fact-mixer-failsafe%2Fdf0884dc20580ad5260686261c4cd47b80540b86%2F"
+  ],
+  "torrents": []
+}

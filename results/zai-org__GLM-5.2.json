@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/GLM-5.2",
+  "fetched_at": "2026-12-19T08:55:15.619465+00:00",
+  "owner": "zai-org",
+  "model": "GLM-5.2",
+  "swarms": [
+    {
+      "id": "7678f8cd-db23-466a-aed6-270d4818250c",
+      "revision": "cf457fa734ab149ffef225f80893eb38c6ff5cdc",
+      "magnet": "magnet:?xt=urn:btih:ee9bdb98bd2ea232836212cba3657673f8e27c8e&xt=urn:btmh:1220d8f051c57606b2093411b6b85a6419c07a179095a3e2a5700c4107465aa36b2e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-5.2%2Fcf457fa734ab149ffef225f80893eb38c6ff5cdc%2F",
+      "infohash": "ee9bdb98bd2ea232836212cba3657673f8e27c8e",
+      "license": "mit",
+      "reviewedAt": "2026-10-05T16:18:27.602Z",
+      "infohashV2": "d8f051c57606b2093411b6b85a6419c07a179095a3e2a5700c4107465aa36b2e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cf457fa734ab149ffef225f80893eb38c6ff5cdc",
+      "infohash": "ee9bdb98bd2ea232836212cba3657673f8e27c8e",
+      "infohash_v2": "d8f051c57606b2093411b6b85a6419c07a179095a3e2a5700c4107465aa36b2e",
+      "license": "mit",
+      "reviewed_at": "2026-10-05T16:18:27.602Z",
+      "magnet": "magnet:?xt=urn:btih:ee9bdb98bd2ea232836212cba3657673f8e27c8e&xt=urn:btmh:1220d8f051c57606b2093411b6b85a6419c07a179095a3e2a5700c4107465aa36b2e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-5.2%2Fcf457fa734ab149ffef225f80893eb38c6ff5cdc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ee9bdb98bd2ea232836212cba3657673f8e27c8e&xt=urn:btmh:1220d8f051c57606b2093411b6b85a6419c07a179095a3e2a5700c4107465aa36b2e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-5.2%2Fcf457fa734ab149ffef225f80893eb38c6ff5cdc%2F"
+  ],
+  "torrents": []
+}

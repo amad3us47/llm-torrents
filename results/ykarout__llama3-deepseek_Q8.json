@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/llama3-deepseek_Q8",
+  "fetched_at": "2026-12-19T07:26:37.746764+00:00",
+  "owner": "ykarout",
+  "model": "llama3-deepseek_Q8",
+  "swarms": [
+    {
+      "id": "944347aa-25e2-4c16-a16e-c77dbccfb551",
+      "revision": "e7c08ae7aa1501f9a89a36eae2e43a0ecf000d9c",
+      "magnet": "magnet:?xt=urn:btih:f155a92f99f0e4f62a4d6e904c8b7db5b46c4248&xt=urn:btmh:1220e0b691f65928ff9712051531d8cb93e95107a5a97f59029d3f771bb72afa0ed0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fllama3-deepseek_Q8%2Fe7c08ae7aa1501f9a89a36eae2e43a0ecf000d9c%2F",
+      "infohash": "f155a92f99f0e4f62a4d6e904c8b7db5b46c4248",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:08:20.071Z",
+      "infohashV2": "e0b691f65928ff9712051531d8cb93e95107a5a97f59029d3f771bb72afa0ed0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e7c08ae7aa1501f9a89a36eae2e43a0ecf000d9c",
+      "infohash": "f155a92f99f0e4f62a4d6e904c8b7db5b46c4248",
+      "infohash_v2": "e0b691f65928ff9712051531d8cb93e95107a5a97f59029d3f771bb72afa0ed0",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:08:20.071Z",
+      "magnet": "magnet:?xt=urn:btih:f155a92f99f0e4f62a4d6e904c8b7db5b46c4248&xt=urn:btmh:1220e0b691f65928ff9712051531d8cb93e95107a5a97f59029d3f771bb72afa0ed0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fllama3-deepseek_Q8%2Fe7c08ae7aa1501f9a89a36eae2e43a0ecf000d9c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f155a92f99f0e4f62a4d6e904c8b7db5b46c4248&xt=urn:btmh:1220e0b691f65928ff9712051531d8cb93e95107a5a97f59029d3f771bb72afa0ed0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2Fllama3-deepseek_Q8%2Fe7c08ae7aa1501f9a89a36eae2e43a0ecf000d9c%2F"
+  ],
+  "torrents": []
+}

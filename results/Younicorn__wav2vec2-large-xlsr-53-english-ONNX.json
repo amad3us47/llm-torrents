@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/wav2vec2-large-xlsr-53-english-ONNX",
+  "fetched_at": "2026-12-19T07:56:23.990839+00:00",
+  "owner": "Younicorn",
+  "model": "wav2vec2-large-xlsr-53-english-ONNX",
+  "swarms": [
+    {
+      "id": "fdf204a2-1685-4130-a9ca-ebca19d5bc03",
+      "revision": "a9fac3c7353a5eab9d8311a0425ee969e81c0207",
+      "magnet": "magnet:?xt=urn:btih:2f3b5ec740c89231fbedce0775e1dc6b3d197779&xt=urn:btmh:122089a78d0d31ca2f5c0f12afc1d085edb4526c8049906bc4e558ef030f5b57b505&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwav2vec2-large-xlsr-53-english-ONNX%2Fa9fac3c7353a5eab9d8311a0425ee969e81c0207%2F",
+      "infohash": "2f3b5ec740c89231fbedce0775e1dc6b3d197779",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T02:41:14.660Z",
+      "infohashV2": "89a78d0d31ca2f5c0f12afc1d085edb4526c8049906bc4e558ef030f5b57b505",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a9fac3c7353a5eab9d8311a0425ee969e81c0207",
+      "infohash": "2f3b5ec740c89231fbedce0775e1dc6b3d197779",
+      "infohash_v2": "89a78d0d31ca2f5c0f12afc1d085edb4526c8049906bc4e558ef030f5b57b505",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T02:41:14.660Z",
+      "magnet": "magnet:?xt=urn:btih:2f3b5ec740c89231fbedce0775e1dc6b3d197779&xt=urn:btmh:122089a78d0d31ca2f5c0f12afc1d085edb4526c8049906bc4e558ef030f5b57b505&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwav2vec2-large-xlsr-53-english-ONNX%2Fa9fac3c7353a5eab9d8311a0425ee969e81c0207%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2f3b5ec740c89231fbedce0775e1dc6b3d197779&xt=urn:btmh:122089a78d0d31ca2f5c0f12afc1d085edb4526c8049906bc4e558ef030f5b57b505&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwav2vec2-large-xlsr-53-english-ONNX%2Fa9fac3c7353a5eab9d8311a0425ee969e81c0207%2F"
+  ],
+  "torrents": []
+}

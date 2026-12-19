@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yosriii/whisper-small-french",
+  "fetched_at": "2026-12-19T07:47:27.555920+00:00",
+  "owner": "Yosriii",
+  "model": "whisper-small-french",
+  "swarms": [
+    {
+      "id": "9ea0d40d-6088-4de9-ba7d-2c203552dae8",
+      "revision": "86ce27572eec95f45d10d0218b36f06d5bc48512",
+      "magnet": "magnet:?xt=urn:btih:0c831733606a6566729586a6b44c63966d0bc916&xt=urn:btmh:1220a04a7a2072116bcfc6339a12927198a178e9e17bf8f4a6aea22f5dbdd00f92f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYosriii%2Fwhisper-small-french%2F86ce27572eec95f45d10d0218b36f06d5bc48512%2F",
+      "infohash": "0c831733606a6566729586a6b44c63966d0bc916",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T07:18:50.533Z",
+      "infohashV2": "a04a7a2072116bcfc6339a12927198a178e9e17bf8f4a6aea22f5dbdd00f92f0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "86ce27572eec95f45d10d0218b36f06d5bc48512",
+      "infohash": "0c831733606a6566729586a6b44c63966d0bc916",
+      "infohash_v2": "a04a7a2072116bcfc6339a12927198a178e9e17bf8f4a6aea22f5dbdd00f92f0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T07:18:50.533Z",
+      "magnet": "magnet:?xt=urn:btih:0c831733606a6566729586a6b44c63966d0bc916&xt=urn:btmh:1220a04a7a2072116bcfc6339a12927198a178e9e17bf8f4a6aea22f5dbdd00f92f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYosriii%2Fwhisper-small-french%2F86ce27572eec95f45d10d0218b36f06d5bc48512%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0c831733606a6566729586a6b44c63966d0bc916&xt=urn:btmh:1220a04a7a2072116bcfc6339a12927198a178e9e17bf8f4a6aea22f5dbdd00f92f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYosriii%2Fwhisper-small-french%2F86ce27572eec95f45d10d0218b36f06d5bc48512%2F"
+  ],
+  "torrents": []
+}

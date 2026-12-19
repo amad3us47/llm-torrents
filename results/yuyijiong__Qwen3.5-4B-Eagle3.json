@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuyijiong/Qwen3.5-4B-Eagle3",
+  "fetched_at": "2026-12-19T08:44:59.377513+00:00",
+  "owner": "yuyijiong",
+  "model": "Qwen3.5-4B-Eagle3",
+  "swarms": [
+    {
+      "id": "0b1ae45c-c89b-4044-a330-35bcdc034cda",
+      "revision": "f33c6e5e4fbfff68e8374a7eafebfd420fb37109",
+      "magnet": "magnet:?xt=urn:btih:a1ddfd01500d8702e51a468b60ca5370b769a25c&xt=urn:btmh:12206b654ead8f478d37d1447ed8626a5e2b28157a58ce7fe9befcf076e1f265a939&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyijiong%2FQwen3.5-4B-Eagle3%2Ff33c6e5e4fbfff68e8374a7eafebfd420fb37109%2F",
+      "infohash": "a1ddfd01500d8702e51a468b60ca5370b769a25c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T21:18:01.665Z",
+      "infohashV2": "6b654ead8f478d37d1447ed8626a5e2b28157a58ce7fe9befcf076e1f265a939",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f33c6e5e4fbfff68e8374a7eafebfd420fb37109",
+      "infohash": "a1ddfd01500d8702e51a468b60ca5370b769a25c",
+      "infohash_v2": "6b654ead8f478d37d1447ed8626a5e2b28157a58ce7fe9befcf076e1f265a939",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T21:18:01.665Z",
+      "magnet": "magnet:?xt=urn:btih:a1ddfd01500d8702e51a468b60ca5370b769a25c&xt=urn:btmh:12206b654ead8f478d37d1447ed8626a5e2b28157a58ce7fe9befcf076e1f265a939&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyijiong%2FQwen3.5-4B-Eagle3%2Ff33c6e5e4fbfff68e8374a7eafebfd420fb37109%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a1ddfd01500d8702e51a468b60ca5370b769a25c&xt=urn:btmh:12206b654ead8f478d37d1447ed8626a5e2b28157a58ce7fe9befcf076e1f265a939&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyijiong%2FQwen3.5-4B-Eagle3%2Ff33c6e5e4fbfff68e8374a7eafebfd420fb37109%2F"
+  ],
+  "torrents": []
+}

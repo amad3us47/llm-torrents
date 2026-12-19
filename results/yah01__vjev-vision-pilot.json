@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yah01/vjev-vision-pilot",
+  "fetched_at": "2026-12-19T06:24:28.302015+00:00",
+  "owner": "yah01",
+  "model": "vjev-vision-pilot",
+  "swarms": [
+    {
+      "id": "c790051a-b565-48da-831c-8405097ee98b",
+      "revision": "616a851a6b828c466d81d287659918b71cfb5803",
+      "magnet": "magnet:?xt=urn:btih:b66883c163667fad2601d9c55ab5275241d68209&xt=urn:btmh:1220ab0587a73f3636ac42a61e863b3f71ba7e20224590e7c735832f2da1b3246563&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyah01%2Fvjev-vision-pilot%2F616a851a6b828c466d81d287659918b71cfb5803%2F",
+      "infohash": "b66883c163667fad2601d9c55ab5275241d68209",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T16:53:56.583Z",
+      "infohashV2": "ab0587a73f3636ac42a61e863b3f71ba7e20224590e7c735832f2da1b3246563",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "616a851a6b828c466d81d287659918b71cfb5803",
+      "infohash": "b66883c163667fad2601d9c55ab5275241d68209",
+      "infohash_v2": "ab0587a73f3636ac42a61e863b3f71ba7e20224590e7c735832f2da1b3246563",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T16:53:56.583Z",
+      "magnet": "magnet:?xt=urn:btih:b66883c163667fad2601d9c55ab5275241d68209&xt=urn:btmh:1220ab0587a73f3636ac42a61e863b3f71ba7e20224590e7c735832f2da1b3246563&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyah01%2Fvjev-vision-pilot%2F616a851a6b828c466d81d287659918b71cfb5803%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b66883c163667fad2601d9c55ab5275241d68209&xt=urn:btmh:1220ab0587a73f3636ac42a61e863b3f71ba7e20224590e7c735832f2da1b3246563&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyah01%2Fvjev-vision-pilot%2F616a851a6b828c466d81d287659918b71cfb5803%2F"
+  ],
+  "torrents": []
+}

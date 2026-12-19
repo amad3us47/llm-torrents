@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yunyus/bert-base-uncased-finetuned-rte-run_1",
+  "fetched_at": "2026-12-19T08:35:48.551634+00:00",
+  "owner": "yunyus",
+  "model": "bert-base-uncased-finetuned-rte-run_1",
+  "swarms": [
+    {
+      "id": "ddba9a8b-233b-4dda-b09e-45a354502cc8",
+      "revision": "1021f3f01af5ca19a3f45e5991ca634cf6c90ecb",
+      "magnet": "magnet:?xt=urn:btih:2f2ef5680323c42978fb8c36d103720a81e17502&xt=urn:btmh:12208cd585dca50222dc77858916e2a030ac2aef8cbdcfaf377e55ed5f64bc693bca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunyus%2Fbert-base-uncased-finetuned-rte-run_1%2F1021f3f01af5ca19a3f45e5991ca634cf6c90ecb%2F",
+      "infohash": "2f2ef5680323c42978fb8c36d103720a81e17502",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T21:33:07.623Z",
+      "infohashV2": "8cd585dca50222dc77858916e2a030ac2aef8cbdcfaf377e55ed5f64bc693bca",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1021f3f01af5ca19a3f45e5991ca634cf6c90ecb",
+      "infohash": "2f2ef5680323c42978fb8c36d103720a81e17502",
+      "infohash_v2": "8cd585dca50222dc77858916e2a030ac2aef8cbdcfaf377e55ed5f64bc693bca",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T21:33:07.623Z",
+      "magnet": "magnet:?xt=urn:btih:2f2ef5680323c42978fb8c36d103720a81e17502&xt=urn:btmh:12208cd585dca50222dc77858916e2a030ac2aef8cbdcfaf377e55ed5f64bc693bca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunyus%2Fbert-base-uncased-finetuned-rte-run_1%2F1021f3f01af5ca19a3f45e5991ca634cf6c90ecb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2f2ef5680323c42978fb8c36d103720a81e17502&xt=urn:btmh:12208cd585dca50222dc77858916e2a030ac2aef8cbdcfaf377e55ed5f64bc693bca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunyus%2Fbert-base-uncased-finetuned-rte-run_1%2F1021f3f01af5ca19a3f45e5991ca634cf6c90ecb%2F"
+  ],
+  "torrents": []
+}

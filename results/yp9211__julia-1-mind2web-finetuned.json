@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yp9211/julia-1-mind2web-finetuned",
+  "fetched_at": "2026-12-19T08:07:11.746170+00:00",
+  "owner": "yp9211",
+  "model": "julia-1-mind2web-finetuned",
+  "swarms": [
+    {
+      "id": "ad2e2bca-0416-4b25-8a82-a6b878d828af",
+      "revision": "15695a6284929c6c223e1f101e894ae01b332eb1",
+      "magnet": "magnet:?xt=urn:btih:26a3566e610f0d367a1ce522e6a08ea40fcad5ed&xt=urn:btmh:1220d86c6f2ed9dc00b65535bc1cfdd27cb5dff79cbc44bf9f39ca85cfb3806a8176&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyp9211%2Fjulia-1-mind2web-finetuned%2F15695a6284929c6c223e1f101e894ae01b332eb1%2F",
+      "infohash": "26a3566e610f0d367a1ce522e6a08ea40fcad5ed",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-12T05:55:48.398Z",
+      "infohashV2": "d86c6f2ed9dc00b65535bc1cfdd27cb5dff79cbc44bf9f39ca85cfb3806a8176",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "15695a6284929c6c223e1f101e894ae01b332eb1",
+      "infohash": "26a3566e610f0d367a1ce522e6a08ea40fcad5ed",
+      "infohash_v2": "d86c6f2ed9dc00b65535bc1cfdd27cb5dff79cbc44bf9f39ca85cfb3806a8176",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-12T05:55:48.398Z",
+      "magnet": "magnet:?xt=urn:btih:26a3566e610f0d367a1ce522e6a08ea40fcad5ed&xt=urn:btmh:1220d86c6f2ed9dc00b65535bc1cfdd27cb5dff79cbc44bf9f39ca85cfb3806a8176&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyp9211%2Fjulia-1-mind2web-finetuned%2F15695a6284929c6c223e1f101e894ae01b332eb1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:26a3566e610f0d367a1ce522e6a08ea40fcad5ed&xt=urn:btmh:1220d86c6f2ed9dc00b65535bc1cfdd27cb5dff79cbc44bf9f39ca85cfb3806a8176&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyp9211%2Fjulia-1-mind2web-finetuned%2F15695a6284929c6c223e1f101e894ae01b332eb1%2F"
+  ],
+  "torrents": []
+}

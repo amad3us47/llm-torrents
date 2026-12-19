@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yingyaeliae/Hypnos-i1-8B-heretic",
+  "fetched_at": "2026-12-19T07:19:27.587384+00:00",
+  "owner": "Yingyaeliae",
+  "model": "Hypnos-i1-8B-heretic",
+  "swarms": [
+    {
+      "id": "13448727-fb0e-470d-b2a0-0aab443dc48f",
+      "revision": "de54454d84c408bdd4ce2d990e124c94563de206",
+      "magnet": "magnet:?xt=urn:btih:6de41721f0b17ee70b2ccce172bae84fdceb3532&xt=urn:btmh:12202991c22864b33fe3d83dc494440399b84b5465437994e3509768afedf0989048&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYingyaeliae%2FHypnos-i1-8B-heretic%2Fde54454d84c408bdd4ce2d990e124c94563de206%2F",
+      "infohash": "6de41721f0b17ee70b2ccce172bae84fdceb3532",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:49:06.927Z",
+      "infohashV2": "2991c22864b33fe3d83dc494440399b84b5465437994e3509768afedf0989048",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "de54454d84c408bdd4ce2d990e124c94563de206",
+      "infohash": "6de41721f0b17ee70b2ccce172bae84fdceb3532",
+      "infohash_v2": "2991c22864b33fe3d83dc494440399b84b5465437994e3509768afedf0989048",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:49:06.927Z",
+      "magnet": "magnet:?xt=urn:btih:6de41721f0b17ee70b2ccce172bae84fdceb3532&xt=urn:btmh:12202991c22864b33fe3d83dc494440399b84b5465437994e3509768afedf0989048&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYingyaeliae%2FHypnos-i1-8B-heretic%2Fde54454d84c408bdd4ce2d990e124c94563de206%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6de41721f0b17ee70b2ccce172bae84fdceb3532&xt=urn:btmh:12202991c22864b33fe3d83dc494440399b84b5465437994e3509768afedf0989048&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYingyaeliae%2FHypnos-i1-8B-heretic%2Fde54454d84c408bdd4ce2d990e124c94563de206%2F"
+  ],
+  "torrents": []
+}

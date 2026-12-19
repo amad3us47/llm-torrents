@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yongchao98/CodeSteer-v1",
+  "fetched_at": "2026-12-19T07:39:29.545329+00:00",
+  "owner": "yongchao98",
+  "model": "CodeSteer-v1",
+  "swarms": [
+    {
+      "id": "3dbd45a2-46be-415a-b260-5a1c47e5b522",
+      "revision": "7d9bb99740ac32aa63910cfa927250c9272ac6d9",
+      "magnet": "magnet:?xt=urn:btih:9284ba4283fd2a17f7130ea85718c260d21a2e30&xt=urn:btmh:1220bf4b28bb11d169caf4715dd87688e98256683c59cd282bc3dc699d30ffb0ccc0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongchao98%2FCodeSteer-v1%2F7d9bb99740ac32aa63910cfa927250c9272ac6d9%2F",
+      "infohash": "9284ba4283fd2a17f7130ea85718c260d21a2e30",
+      "license": "cc-by-4.0",
+      "reviewedAt": "2026-12-12T16:48:08.244Z",
+      "infohashV2": "bf4b28bb11d169caf4715dd87688e98256683c59cd282bc3dc699d30ffb0ccc0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7d9bb99740ac32aa63910cfa927250c9272ac6d9",
+      "infohash": "9284ba4283fd2a17f7130ea85718c260d21a2e30",
+      "infohash_v2": "bf4b28bb11d169caf4715dd87688e98256683c59cd282bc3dc699d30ffb0ccc0",
+      "license": "cc-by-4.0",
+      "reviewed_at": "2026-12-12T16:48:08.244Z",
+      "magnet": "magnet:?xt=urn:btih:9284ba4283fd2a17f7130ea85718c260d21a2e30&xt=urn:btmh:1220bf4b28bb11d169caf4715dd87688e98256683c59cd282bc3dc699d30ffb0ccc0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongchao98%2FCodeSteer-v1%2F7d9bb99740ac32aa63910cfa927250c9272ac6d9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9284ba4283fd2a17f7130ea85718c260d21a2e30&xt=urn:btmh:1220bf4b28bb11d169caf4715dd87688e98256683c59cd282bc3dc699d30ffb0ccc0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyongchao98%2FCodeSteer-v1%2F7d9bb99740ac32aa63910cfa927250c9272ac6d9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/LongAlign-6B-64k-base",
+  "fetched_at": "2026-12-19T08:55:53.050328+00:00",
+  "owner": "zai-org",
+  "model": "LongAlign-6B-64k-base",
+  "swarms": [
+    {
+      "id": "b0798cba-9052-43b9-b3a2-aba2a1e79558",
+      "revision": "40e73d871811e89876712fe3825a42b8f96771b3",
+      "magnet": "magnet:?xt=urn:btih:7b7b045dc63cf6c9a7c1581acacaaa0b51ce1ff7&xt=urn:btmh:1220acf329b9a359fbaa99ce5cd4efc2e85bbbecce94e2a300a0eafbfffe5c926d28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FLongAlign-6B-64k-base%2F40e73d871811e89876712fe3825a42b8f96771b3%2F",
+      "infohash": "7b7b045dc63cf6c9a7c1581acacaaa0b51ce1ff7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T08:09:51.014Z",
+      "infohashV2": "acf329b9a359fbaa99ce5cd4efc2e85bbbecce94e2a300a0eafbfffe5c926d28",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "40e73d871811e89876712fe3825a42b8f96771b3",
+      "infohash": "7b7b045dc63cf6c9a7c1581acacaaa0b51ce1ff7",
+      "infohash_v2": "acf329b9a359fbaa99ce5cd4efc2e85bbbecce94e2a300a0eafbfffe5c926d28",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T08:09:51.014Z",
+      "magnet": "magnet:?xt=urn:btih:7b7b045dc63cf6c9a7c1581acacaaa0b51ce1ff7&xt=urn:btmh:1220acf329b9a359fbaa99ce5cd4efc2e85bbbecce94e2a300a0eafbfffe5c926d28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FLongAlign-6B-64k-base%2F40e73d871811e89876712fe3825a42b8f96771b3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7b7b045dc63cf6c9a7c1581acacaaa0b51ce1ff7&xt=urn:btmh:1220acf329b9a359fbaa99ce5cd4efc2e85bbbecce94e2a300a0eafbfffe5c926d28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FLongAlign-6B-64k-base%2F40e73d871811e89876712fe3825a42b8f96771b3%2F"
+  ],
+  "torrents": []
+}

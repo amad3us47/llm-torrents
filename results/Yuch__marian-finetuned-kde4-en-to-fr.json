@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuch/marian-finetuned-kde4-en-to-fr",
+  "fetched_at": "2026-12-19T08:24:32.811176+00:00",
+  "owner": "Yuch",
+  "model": "marian-finetuned-kde4-en-to-fr",
+  "swarms": [
+    {
+      "id": "6d15dc3a-7da7-4926-b264-9a1d0deef490",
+      "revision": "46cb69a18f8cc0420681968feaf0a16da8733473",
+      "magnet": "magnet:?xt=urn:btih:e4b9cfcd3e98889a2f28935b2fa843239d44ecf0&xt=urn:btmh:1220d11f74c3e816f189100c2a6ded22e9e4df80ba7a0d6935f6328b69d1c4af0200&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuch%2Fmarian-finetuned-kde4-en-to-fr%2F46cb69a18f8cc0420681968feaf0a16da8733473%2F",
+      "infohash": "e4b9cfcd3e98889a2f28935b2fa843239d44ecf0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T03:01:44.254Z",
+      "infohashV2": "d11f74c3e816f189100c2a6ded22e9e4df80ba7a0d6935f6328b69d1c4af0200",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "46cb69a18f8cc0420681968feaf0a16da8733473",
+      "infohash": "e4b9cfcd3e98889a2f28935b2fa843239d44ecf0",
+      "infohash_v2": "d11f74c3e816f189100c2a6ded22e9e4df80ba7a0d6935f6328b69d1c4af0200",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T03:01:44.254Z",
+      "magnet": "magnet:?xt=urn:btih:e4b9cfcd3e98889a2f28935b2fa843239d44ecf0&xt=urn:btmh:1220d11f74c3e816f189100c2a6ded22e9e4df80ba7a0d6935f6328b69d1c4af0200&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuch%2Fmarian-finetuned-kde4-en-to-fr%2F46cb69a18f8cc0420681968feaf0a16da8733473%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e4b9cfcd3e98889a2f28935b2fa843239d44ecf0&xt=urn:btmh:1220d11f74c3e816f189100c2a6ded22e9e4df80ba7a0d6935f6328b69d1c4af0200&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuch%2Fmarian-finetuned-kde4-en-to-fr%2F46cb69a18f8cc0420681968feaf0a16da8733473%2F"
+  ],
+  "torrents": []
+}

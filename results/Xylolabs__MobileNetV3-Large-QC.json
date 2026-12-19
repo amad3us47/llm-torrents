@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/MobileNetV3-Large-QC",
+  "fetched_at": "2026-12-19T06:03:12.311606+00:00",
+  "owner": "Xylolabs",
+  "model": "MobileNetV3-Large-QC",
+  "swarms": [
+    {
+      "id": "347a8cb5-df1c-4fd6-9b37-a20676a4709a",
+      "revision": "a5ba8c1ff7ec24af3a409cac61fbf315e23b0377",
+      "magnet": "magnet:?xt=urn:btih:35c881a3cf209c8c267ec94836f6113bde2404e2&xt=urn:btmh:1220670f095d00a9d202bd414902acf45e286fb6198f5eb6b9a28c343925f1e0be3d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMobileNetV3-Large-QC%2Fa5ba8c1ff7ec24af3a409cac61fbf315e23b0377%2F",
+      "infohash": "35c881a3cf209c8c267ec94836f6113bde2404e2",
+      "license": "bsd-3-clause",
+      "reviewedAt": "2026-12-16T19:09:29.275Z",
+      "infohashV2": "670f095d00a9d202bd414902acf45e286fb6198f5eb6b9a28c343925f1e0be3d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a5ba8c1ff7ec24af3a409cac61fbf315e23b0377",
+      "infohash": "35c881a3cf209c8c267ec94836f6113bde2404e2",
+      "infohash_v2": "670f095d00a9d202bd414902acf45e286fb6198f5eb6b9a28c343925f1e0be3d",
+      "license": "bsd-3-clause",
+      "reviewed_at": "2026-12-16T19:09:29.275Z",
+      "magnet": "magnet:?xt=urn:btih:35c881a3cf209c8c267ec94836f6113bde2404e2&xt=urn:btmh:1220670f095d00a9d202bd414902acf45e286fb6198f5eb6b9a28c343925f1e0be3d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMobileNetV3-Large-QC%2Fa5ba8c1ff7ec24af3a409cac61fbf315e23b0377%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:35c881a3cf209c8c267ec94836f6113bde2404e2&xt=urn:btmh:1220670f095d00a9d202bd414902acf45e286fb6198f5eb6b9a28c343925f1e0be3d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMobileNetV3-Large-QC%2Fa5ba8c1ff7ec24af3a409cac61fbf315e23b0377%2F"
+  ],
+  "torrents": []
+}

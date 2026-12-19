@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/GLM-4.1V-9B-Base",
+  "fetched_at": "2026-12-19T08:53:48.954495+00:00",
+  "owner": "zai-org",
+  "model": "GLM-4.1V-9B-Base",
+  "swarms": [
+    {
+      "id": "319dd392-ed31-4a16-ad3d-416d5c99f2c3",
+      "revision": "5e8d1942554a9277eabcf9e83211bbf9c86136ee",
+      "magnet": "magnet:?xt=urn:btih:42efed6f91f9a757b94aa6d8aea3f71afc84a5db&xt=urn:btmh:122049d0c90411fc98235b073118841f98806139720b96c947b7d0e0bfdc03373858&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4.1V-9B-Base%2F5e8d1942554a9277eabcf9e83211bbf9c86136ee%2F",
+      "infohash": "42efed6f91f9a757b94aa6d8aea3f71afc84a5db",
+      "license": "mit",
+      "reviewedAt": "2026-11-29T17:55:34.491Z",
+      "infohashV2": "49d0c90411fc98235b073118841f98806139720b96c947b7d0e0bfdc03373858",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5e8d1942554a9277eabcf9e83211bbf9c86136ee",
+      "infohash": "42efed6f91f9a757b94aa6d8aea3f71afc84a5db",
+      "infohash_v2": "49d0c90411fc98235b073118841f98806139720b96c947b7d0e0bfdc03373858",
+      "license": "mit",
+      "reviewed_at": "2026-11-29T17:55:34.491Z",
+      "magnet": "magnet:?xt=urn:btih:42efed6f91f9a757b94aa6d8aea3f71afc84a5db&xt=urn:btmh:122049d0c90411fc98235b073118841f98806139720b96c947b7d0e0bfdc03373858&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4.1V-9B-Base%2F5e8d1942554a9277eabcf9e83211bbf9c86136ee%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:42efed6f91f9a757b94aa6d8aea3f71afc84a5db&xt=urn:btmh:122049d0c90411fc98235b073118841f98806139720b96c947b7d0e0bfdc03373858&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4.1V-9B-Base%2F5e8d1942554a9277eabcf9e83211bbf9c86136ee%2F"
+  ],
+  "torrents": []
+}

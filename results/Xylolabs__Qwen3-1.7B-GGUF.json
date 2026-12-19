@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-1.7B-GGUF",
+  "fetched_at": "2026-12-19T06:07:41.261653+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-1.7B-GGUF",
+  "swarms": [
+    {
+      "id": "331f316e-bbd5-4999-bcd7-7da6126efb1a",
+      "revision": "eb91f9152aedd5880008d903e45374abd0ff244f",
+      "magnet": "magnet:?xt=urn:btih:ebcd46c280e1b61ea536868e98950d5213b9d1b4&xt=urn:btmh:1220bbb76e764b637e917b647f93dd01ac9c7a42637f2119b30e45ee7b8502700e23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-1.7B-GGUF%2Feb91f9152aedd5880008d903e45374abd0ff244f%2F",
+      "infohash": "ebcd46c280e1b61ea536868e98950d5213b9d1b4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T03:10:05.419Z",
+      "infohashV2": "bbb76e764b637e917b647f93dd01ac9c7a42637f2119b30e45ee7b8502700e23",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eb91f9152aedd5880008d903e45374abd0ff244f",
+      "infohash": "ebcd46c280e1b61ea536868e98950d5213b9d1b4",
+      "infohash_v2": "bbb76e764b637e917b647f93dd01ac9c7a42637f2119b30e45ee7b8502700e23",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T03:10:05.419Z",
+      "magnet": "magnet:?xt=urn:btih:ebcd46c280e1b61ea536868e98950d5213b9d1b4&xt=urn:btmh:1220bbb76e764b637e917b647f93dd01ac9c7a42637f2119b30e45ee7b8502700e23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-1.7B-GGUF%2Feb91f9152aedd5880008d903e45374abd0ff244f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ebcd46c280e1b61ea536868e98950d5213b9d1b4&xt=urn:btmh:1220bbb76e764b637e917b647f93dd01ac9c7a42637f2119b30e45ee7b8502700e23&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-1.7B-GGUF%2Feb91f9152aedd5880008d903e45374abd0ff244f%2F"
+  ],
+  "torrents": []
+}

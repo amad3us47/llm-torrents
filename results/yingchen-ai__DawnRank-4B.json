@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yingchen-ai/DawnRank-4B",
+  "fetched_at": "2026-12-19T07:18:37.853883+00:00",
+  "owner": "yingchen-ai",
+  "model": "DawnRank-4B",
+  "swarms": [
+    {
+      "id": "16f1db60-1dab-40d0-9335-133f1e7fb16a",
+      "revision": "4d47f0df02d02b7e125b5d9127b770c9c1a7faf3",
+      "magnet": "magnet:?xt=urn:btih:dfd892ccff52bc60fb3193640b70b8edd59402b3&xt=urn:btmh:12209b16a15f559770812f56c0bc9532455330dbe13d40845e325c9d33a9a50a1022&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingchen-ai%2FDawnRank-4B%2F4d47f0df02d02b7e125b5d9127b770c9c1a7faf3%2F",
+      "infohash": "dfd892ccff52bc60fb3193640b70b8edd59402b3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T12:44:48.806Z",
+      "infohashV2": "9b16a15f559770812f56c0bc9532455330dbe13d40845e325c9d33a9a50a1022",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4d47f0df02d02b7e125b5d9127b770c9c1a7faf3",
+      "infohash": "dfd892ccff52bc60fb3193640b70b8edd59402b3",
+      "infohash_v2": "9b16a15f559770812f56c0bc9532455330dbe13d40845e325c9d33a9a50a1022",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T12:44:48.806Z",
+      "magnet": "magnet:?xt=urn:btih:dfd892ccff52bc60fb3193640b70b8edd59402b3&xt=urn:btmh:12209b16a15f559770812f56c0bc9532455330dbe13d40845e325c9d33a9a50a1022&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingchen-ai%2FDawnRank-4B%2F4d47f0df02d02b7e125b5d9127b770c9c1a7faf3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dfd892ccff52bc60fb3193640b70b8edd59402b3&xt=urn:btmh:12209b16a15f559770812f56c0bc9532455330dbe13d40845e325c9d33a9a50a1022&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingchen-ai%2FDawnRank-4B%2F4d47f0df02d02b7e125b5d9127b770c9c1a7faf3%2F"
+  ],
+  "torrents": []
+}

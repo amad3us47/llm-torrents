@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zer0like/Qwen3.8-27B-think-pi-heretic-mtp",
+  "fetched_at": "2026-12-19T09:19:40.645361+00:00",
+  "owner": "zer0like",
+  "model": "Qwen3.8-27B-think-pi-heretic-mtp",
+  "swarms": [
+    {
+      "id": "ff670bfa-84f5-40f1-9fe6-91c9ed280213",
+      "revision": "5aeabd384fc7d1c58e6581532570a8c66551849d",
+      "magnet": "magnet:?xt=urn:btih:09525a4aa9936e157369280229b67269576a6a3e&xt=urn:btmh:1220d39e55cd77f017837613da09722b25b9648361a124b36f937cd4e2746fd700e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0like%2FQwen3.8-27B-think-pi-heretic-mtp%2F5aeabd384fc7d1c58e6581532570a8c66551849d%2F",
+      "infohash": "09525a4aa9936e157369280229b67269576a6a3e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-02T08:26:50.975Z",
+      "infohashV2": "d39e55cd77f017837613da09722b25b9648361a124b36f937cd4e2746fd700e6",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5aeabd384fc7d1c58e6581532570a8c66551849d",
+      "infohash": "09525a4aa9936e157369280229b67269576a6a3e",
+      "infohash_v2": "d39e55cd77f017837613da09722b25b9648361a124b36f937cd4e2746fd700e6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-02T08:26:50.975Z",
+      "magnet": "magnet:?xt=urn:btih:09525a4aa9936e157369280229b67269576a6a3e&xt=urn:btmh:1220d39e55cd77f017837613da09722b25b9648361a124b36f937cd4e2746fd700e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0like%2FQwen3.8-27B-think-pi-heretic-mtp%2F5aeabd384fc7d1c58e6581532570a8c66551849d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:09525a4aa9936e157369280229b67269576a6a3e&xt=urn:btmh:1220d39e55cd77f017837613da09722b25b9648361a124b36f937cd4e2746fd700e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0like%2FQwen3.8-27B-think-pi-heretic-mtp%2F5aeabd384fc7d1c58e6581532570a8c66551849d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrrhall/Qwen2-Audio-7B",
+  "fetched_at": "2026-12-19T08:09:42.019380+00:00",
+  "owner": "yrrhall",
+  "model": "Qwen2-Audio-7B",
+  "swarms": [
+    {
+      "id": "6cc5bd15-1937-4d9d-b3ac-b27ed20725a0",
+      "revision": "8c1d3e4be5aac747d34d24741e423025b964a94a",
+      "magnet": "magnet:?xt=urn:btih:f6aebb63d047f55663b32be621e1f7101cbe2b27&xt=urn:btmh:122064dfd523ec367b7433fa7d0921a968e98282b5e35b6f11b524526b7012d3911e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2FQwen2-Audio-7B%2F8c1d3e4be5aac747d34d24741e423025b964a94a%2F",
+      "infohash": "f6aebb63d047f55663b32be621e1f7101cbe2b27",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:23:59.470Z",
+      "infohashV2": "64dfd523ec367b7433fa7d0921a968e98282b5e35b6f11b524526b7012d3911e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8c1d3e4be5aac747d34d24741e423025b964a94a",
+      "infohash": "f6aebb63d047f55663b32be621e1f7101cbe2b27",
+      "infohash_v2": "64dfd523ec367b7433fa7d0921a968e98282b5e35b6f11b524526b7012d3911e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:23:59.470Z",
+      "magnet": "magnet:?xt=urn:btih:f6aebb63d047f55663b32be621e1f7101cbe2b27&xt=urn:btmh:122064dfd523ec367b7433fa7d0921a968e98282b5e35b6f11b524526b7012d3911e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2FQwen2-Audio-7B%2F8c1d3e4be5aac747d34d24741e423025b964a94a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f6aebb63d047f55663b32be621e1f7101cbe2b27&xt=urn:btmh:122064dfd523ec367b7433fa7d0921a968e98282b5e35b6f11b524526b7012d3911e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2FQwen2-Audio-7B%2F8c1d3e4be5aac747d34d24741e423025b964a94a%2F"
+  ],
+  "torrents": []
+}

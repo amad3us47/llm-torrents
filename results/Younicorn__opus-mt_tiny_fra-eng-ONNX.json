@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/opus-mt_tiny_fra-eng-ONNX",
+  "fetched_at": "2026-12-19T07:55:11.705027+00:00",
+  "owner": "Younicorn",
+  "model": "opus-mt_tiny_fra-eng-ONNX",
+  "swarms": [
+    {
+      "id": "4db898dd-51e9-4275-a09c-b05cb43a7938",
+      "revision": "a584b21ba85b8afede9acab69a7fce97280e966a",
+      "magnet": "magnet:?xt=urn:btih:128592a17492e611e57cff72a50a47a9b6ca2416&xt=urn:btmh:12209a84810a06a1c12d3cb42e2f191e716aafbd3ce1eed3ebf17db809f6ffd1d05a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fopus-mt_tiny_fra-eng-ONNX%2Fa584b21ba85b8afede9acab69a7fce97280e966a%2F",
+      "infohash": "128592a17492e611e57cff72a50a47a9b6ca2416",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T02:41:02.519Z",
+      "infohashV2": "9a84810a06a1c12d3cb42e2f191e716aafbd3ce1eed3ebf17db809f6ffd1d05a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a584b21ba85b8afede9acab69a7fce97280e966a",
+      "infohash": "128592a17492e611e57cff72a50a47a9b6ca2416",
+      "infohash_v2": "9a84810a06a1c12d3cb42e2f191e716aafbd3ce1eed3ebf17db809f6ffd1d05a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T02:41:02.519Z",
+      "magnet": "magnet:?xt=urn:btih:128592a17492e611e57cff72a50a47a9b6ca2416&xt=urn:btmh:12209a84810a06a1c12d3cb42e2f191e716aafbd3ce1eed3ebf17db809f6ffd1d05a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fopus-mt_tiny_fra-eng-ONNX%2Fa584b21ba85b8afede9acab69a7fce97280e966a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:128592a17492e611e57cff72a50a47a9b6ca2416&xt=urn:btmh:12209a84810a06a1c12d3cb42e2f191e716aafbd3ce1eed3ebf17db809f6ffd1d05a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fopus-mt_tiny_fra-eng-ONNX%2Fa584b21ba85b8afede9acab69a7fce97280e966a%2F"
+  ],
+  "torrents": []
+}

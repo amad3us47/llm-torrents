@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuriyvnv/whisper-small-high-mixed-nl",
+  "fetched_at": "2026-12-19T08:37:45.215732+00:00",
+  "owner": "yuriyvnv",
+  "model": "whisper-small-high-mixed-nl",
+  "swarms": [
+    {
+      "id": "01066749-1ffa-420d-925e-2b5e654f743c",
+      "revision": "c86a47a8183a1d55869d68db1771a90ac402ebf6",
+      "magnet": "magnet:?xt=urn:btih:32f37e75cef0199caf4a42c9c4e42318e4d6ccfe&xt=urn:btmh:122063273b02798f211ac045bb2e2d90970115b16213931ea7f5e096203f65b425ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-small-high-mixed-nl%2Fc86a47a8183a1d55869d68db1771a90ac402ebf6%2F",
+      "infohash": "32f37e75cef0199caf4a42c9c4e42318e4d6ccfe",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-05T04:21:56.357Z",
+      "infohashV2": "63273b02798f211ac045bb2e2d90970115b16213931ea7f5e096203f65b425ec",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c86a47a8183a1d55869d68db1771a90ac402ebf6",
+      "infohash": "32f37e75cef0199caf4a42c9c4e42318e4d6ccfe",
+      "infohash_v2": "63273b02798f211ac045bb2e2d90970115b16213931ea7f5e096203f65b425ec",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-05T04:21:56.357Z",
+      "magnet": "magnet:?xt=urn:btih:32f37e75cef0199caf4a42c9c4e42318e4d6ccfe&xt=urn:btmh:122063273b02798f211ac045bb2e2d90970115b16213931ea7f5e096203f65b425ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-small-high-mixed-nl%2Fc86a47a8183a1d55869d68db1771a90ac402ebf6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:32f37e75cef0199caf4a42c9c4e42318e4d6ccfe&xt=urn:btmh:122063273b02798f211ac045bb2e2d90970115b16213931ea7f5e096203f65b425ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuriyvnv%2Fwhisper-small-high-mixed-nl%2Fc86a47a8183a1d55869d68db1771a90ac402ebf6%2F"
+  ],
+  "torrents": []
+}

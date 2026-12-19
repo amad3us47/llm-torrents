@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeRyeongLee/roberta-base-finetuned-filtered-0609",
+  "fetched_at": "2026-12-19T07:09:29.905154+00:00",
+  "owner": "YeRyeongLee",
+  "model": "roberta-base-finetuned-filtered-0609",
+  "swarms": [
+    {
+      "id": "c7da0a09-4b44-40d8-ad15-28b4d5320301",
+      "revision": "7018846b296fbf5e8d29aa78ba84e4bc9540b020",
+      "magnet": "magnet:?xt=urn:btih:704b6528d29a481e55fae237dba353cb5f75e0ab&xt=urn:btmh:12200c520d10ed6327b39aeb562aa32487b49cae15caa8668e1fc36205cd337227f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Froberta-base-finetuned-filtered-0609%2F7018846b296fbf5e8d29aa78ba84e4bc9540b020%2F",
+      "infohash": "704b6528d29a481e55fae237dba353cb5f75e0ab",
+      "license": "mit",
+      "reviewedAt": "2026-11-22T15:16:05.438Z",
+      "infohashV2": "0c520d10ed6327b39aeb562aa32487b49cae15caa8668e1fc36205cd337227f4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7018846b296fbf5e8d29aa78ba84e4bc9540b020",
+      "infohash": "704b6528d29a481e55fae237dba353cb5f75e0ab",
+      "infohash_v2": "0c520d10ed6327b39aeb562aa32487b49cae15caa8668e1fc36205cd337227f4",
+      "license": "mit",
+      "reviewed_at": "2026-11-22T15:16:05.438Z",
+      "magnet": "magnet:?xt=urn:btih:704b6528d29a481e55fae237dba353cb5f75e0ab&xt=urn:btmh:12200c520d10ed6327b39aeb562aa32487b49cae15caa8668e1fc36205cd337227f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Froberta-base-finetuned-filtered-0609%2F7018846b296fbf5e8d29aa78ba84e4bc9540b020%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:704b6528d29a481e55fae237dba353cb5f75e0ab&xt=urn:btmh:12200c520d10ed6327b39aeb562aa32487b49cae15caa8668e1fc36205cd337227f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeRyeongLee%2Froberta-base-finetuned-filtered-0609%2F7018846b296fbf5e8d29aa78ba84e4bc9540b020%2F"
+  ],
+  "torrents": []
+}

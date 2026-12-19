@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yiminghuang47/esm2_t33_650M_UR50D-finetuned-MHC",
+  "fetched_at": "2026-12-19T07:17:55.297233+00:00",
+  "owner": "yiminghuang47",
+  "model": "esm2_t33_650M_UR50D-finetuned-MHC",
+  "swarms": [
+    {
+      "id": "f9a62904-5a92-4990-8258-f4179229c41e",
+      "revision": "6dc599cda9df87b35f2707c8864caf3e6a31d667",
+      "magnet": "magnet:?xt=urn:btih:12abd74a0fa8cf7c5a3ea244001c8b1e5c613dc7&xt=urn:btmh:1220386b3ac8061fd8a94725397972bdeca0f231aa1d25907d100bbf6ae604446b42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiminghuang47%2Fesm2_t33_650M_UR50D-finetuned-MHC%2F6dc599cda9df87b35f2707c8864caf3e6a31d667%2F",
+      "infohash": "12abd74a0fa8cf7c5a3ea244001c8b1e5c613dc7",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:04:27.683Z",
+      "infohashV2": "386b3ac8061fd8a94725397972bdeca0f231aa1d25907d100bbf6ae604446b42",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6dc599cda9df87b35f2707c8864caf3e6a31d667",
+      "infohash": "12abd74a0fa8cf7c5a3ea244001c8b1e5c613dc7",
+      "infohash_v2": "386b3ac8061fd8a94725397972bdeca0f231aa1d25907d100bbf6ae604446b42",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:04:27.683Z",
+      "magnet": "magnet:?xt=urn:btih:12abd74a0fa8cf7c5a3ea244001c8b1e5c613dc7&xt=urn:btmh:1220386b3ac8061fd8a94725397972bdeca0f231aa1d25907d100bbf6ae604446b42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiminghuang47%2Fesm2_t33_650M_UR50D-finetuned-MHC%2F6dc599cda9df87b35f2707c8864caf3e6a31d667%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:12abd74a0fa8cf7c5a3ea244001c8b1e5c613dc7&xt=urn:btmh:1220386b3ac8061fd8a94725397972bdeca0f231aa1d25907d100bbf6ae604446b42&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyiminghuang47%2Fesm2_t33_650M_UR50D-finetuned-MHC%2F6dc599cda9df87b35f2707c8864caf3e6a31d667%2F"
+  ],
+  "torrents": []
+}

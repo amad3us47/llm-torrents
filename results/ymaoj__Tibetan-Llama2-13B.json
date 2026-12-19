@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymaoj/Tibetan-Llama2-13B",
+  "fetched_at": "2026-12-19T07:30:05.201367+00:00",
+  "owner": "ymaoj",
+  "model": "Tibetan-Llama2-13B",
+  "swarms": [
+    {
+      "id": "f4a8ada2-a854-411c-89aa-15ccd9b4f456",
+      "revision": "705d11597f2f56feb31aa34079e8e31e918be64b",
+      "magnet": "magnet:?xt=urn:btih:882c3680b989f137d3ef0e5af4444ef9203d34fb&xt=urn:btmh:1220fc4093d4bce86acc1803a4f3325383e12abb9d750dfbfec1a169fd6baa6105ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymaoj%2FTibetan-Llama2-13B%2F705d11597f2f56feb31aa34079e8e31e918be64b%2F",
+      "infohash": "882c3680b989f137d3ef0e5af4444ef9203d34fb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T02:39:43.677Z",
+      "infohashV2": "fc4093d4bce86acc1803a4f3325383e12abb9d750dfbfec1a169fd6baa6105ed",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "705d11597f2f56feb31aa34079e8e31e918be64b",
+      "infohash": "882c3680b989f137d3ef0e5af4444ef9203d34fb",
+      "infohash_v2": "fc4093d4bce86acc1803a4f3325383e12abb9d750dfbfec1a169fd6baa6105ed",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T02:39:43.677Z",
+      "magnet": "magnet:?xt=urn:btih:882c3680b989f137d3ef0e5af4444ef9203d34fb&xt=urn:btmh:1220fc4093d4bce86acc1803a4f3325383e12abb9d750dfbfec1a169fd6baa6105ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymaoj%2FTibetan-Llama2-13B%2F705d11597f2f56feb31aa34079e8e31e918be64b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:882c3680b989f137d3ef0e5af4444ef9203d34fb&xt=urn:btmh:1220fc4093d4bce86acc1803a4f3325383e12abb9d750dfbfec1a169fd6baa6105ed&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymaoj%2FTibetan-Llama2-13B%2F705d11597f2f56feb31aa34079e8e31e918be64b%2F"
+  ],
+  "torrents": []
+}

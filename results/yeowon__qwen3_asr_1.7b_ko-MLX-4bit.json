@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeowon/qwen3_asr_1.7b_ko-MLX-4bit",
+  "fetched_at": "2026-12-19T07:07:53.473021+00:00",
+  "owner": "yeowon",
+  "model": "qwen3_asr_1.7b_ko-MLX-4bit",
+  "swarms": [
+    {
+      "id": "87e70221-b599-4afa-a7de-a629ceb4e6d8",
+      "revision": "b2923686ba2b55ff0479f18a08a7fd81b4445675",
+      "magnet": "magnet:?xt=urn:btih:949768a6565120e6ea4f14851dd987c152e6e2fe&xt=urn:btmh:12204937c89ad4a9103450eb0a4aea219c54a50e79bf95dff04469ffc99747208abe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeowon%2Fqwen3_asr_1.7b_ko-MLX-4bit%2Fb2923686ba2b55ff0479f18a08a7fd81b4445675%2F",
+      "infohash": "949768a6565120e6ea4f14851dd987c152e6e2fe",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T01:37:46.781Z",
+      "infohashV2": "4937c89ad4a9103450eb0a4aea219c54a50e79bf95dff04469ffc99747208abe",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b2923686ba2b55ff0479f18a08a7fd81b4445675",
+      "infohash": "949768a6565120e6ea4f14851dd987c152e6e2fe",
+      "infohash_v2": "4937c89ad4a9103450eb0a4aea219c54a50e79bf95dff04469ffc99747208abe",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T01:37:46.781Z",
+      "magnet": "magnet:?xt=urn:btih:949768a6565120e6ea4f14851dd987c152e6e2fe&xt=urn:btmh:12204937c89ad4a9103450eb0a4aea219c54a50e79bf95dff04469ffc99747208abe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeowon%2Fqwen3_asr_1.7b_ko-MLX-4bit%2Fb2923686ba2b55ff0479f18a08a7fd81b4445675%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:949768a6565120e6ea4f14851dd987c152e6e2fe&xt=urn:btmh:12204937c89ad4a9103450eb0a4aea219c54a50e79bf95dff04469ffc99747208abe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeowon%2Fqwen3_asr_1.7b_ko-MLX-4bit%2Fb2923686ba2b55ff0479f18a08a7fd81b4445675%2F"
+  ],
+  "torrents": []
+}

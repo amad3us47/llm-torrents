@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Nanbeige4.3-3B-NVFP4",
+  "fetched_at": "2026-12-19T06:03:57.439389+00:00",
+  "owner": "Xylolabs",
+  "model": "Nanbeige4.3-3B-NVFP4",
+  "swarms": [
+    {
+      "id": "9cb12a29-3936-47ae-878f-de696baf937d",
+      "revision": "cc1005b788c6b3debeab6873217b42714d26ebb4",
+      "magnet": "magnet:?xt=urn:btih:f1d8bd780e7ac155deb83422f721c8595d5ad951&xt=urn:btmh:1220927770dbe8d8f49cf658049076e06f814d7c7743c3000191f770a06cde7af2d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-3B-NVFP4%2Fcc1005b788c6b3debeab6873217b42714d26ebb4%2F",
+      "infohash": "f1d8bd780e7ac155deb83422f721c8595d5ad951",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T01:22:56.813Z",
+      "infohashV2": "927770dbe8d8f49cf658049076e06f814d7c7743c3000191f770a06cde7af2d0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cc1005b788c6b3debeab6873217b42714d26ebb4",
+      "infohash": "f1d8bd780e7ac155deb83422f721c8595d5ad951",
+      "infohash_v2": "927770dbe8d8f49cf658049076e06f814d7c7743c3000191f770a06cde7af2d0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T01:22:56.813Z",
+      "magnet": "magnet:?xt=urn:btih:f1d8bd780e7ac155deb83422f721c8595d5ad951&xt=urn:btmh:1220927770dbe8d8f49cf658049076e06f814d7c7743c3000191f770a06cde7af2d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-3B-NVFP4%2Fcc1005b788c6b3debeab6873217b42714d26ebb4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f1d8bd780e7ac155deb83422f721c8595d5ad951&xt=urn:btmh:1220927770dbe8d8f49cf658049076e06f814d7c7743c3000191f770a06cde7af2d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-3B-NVFP4%2Fcc1005b788c6b3debeab6873217b42714d26ebb4%2F"
+  ],
+  "torrents": []
+}

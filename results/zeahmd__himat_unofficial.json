@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeahmd/himat_unofficial",
+  "fetched_at": "2026-12-19T09:02:44.393656+00:00",
+  "owner": "zeahmd",
+  "model": "himat_unofficial",
+  "swarms": [
+    {
+      "id": "56a2efcb-9f5f-49e7-a185-6d2b10a99988",
+      "revision": "15386209546e6c8f11de9f082ae4583214127506",
+      "magnet": "magnet:?xt=urn:btih:7fc594fd2439ee7e156624fe0e6887009ddbbeea&xt=urn:btmh:1220b11cc87885d75e04b411558f869d349b029b8476edeec8379456a4e372b695de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeahmd%2Fhimat_unofficial%2F15386209546e6c8f11de9f082ae4583214127506%2F",
+      "infohash": "7fc594fd2439ee7e156624fe0e6887009ddbbeea",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:41:28.838Z",
+      "infohashV2": "b11cc87885d75e04b411558f869d349b029b8476edeec8379456a4e372b695de",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "15386209546e6c8f11de9f082ae4583214127506",
+      "infohash": "7fc594fd2439ee7e156624fe0e6887009ddbbeea",
+      "infohash_v2": "b11cc87885d75e04b411558f869d349b029b8476edeec8379456a4e372b695de",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:41:28.838Z",
+      "magnet": "magnet:?xt=urn:btih:7fc594fd2439ee7e156624fe0e6887009ddbbeea&xt=urn:btmh:1220b11cc87885d75e04b411558f869d349b029b8476edeec8379456a4e372b695de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeahmd%2Fhimat_unofficial%2F15386209546e6c8f11de9f082ae4583214127506%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7fc594fd2439ee7e156624fe0e6887009ddbbeea&xt=urn:btmh:1220b11cc87885d75e04b411558f869d349b029b8476edeec8379456a4e372b695de&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeahmd%2Fhimat_unofficial%2F15386209546e6c8f11de9f082ae4583214127506%2F"
+  ],
+  "torrents": []
+}

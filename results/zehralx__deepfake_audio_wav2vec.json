@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zehralx/deepfake_audio_wav2vec",
+  "fetched_at": "2026-12-19T09:08:18.870032+00:00",
+  "owner": "zehralx",
+  "model": "deepfake_audio_wav2vec",
+  "swarms": [
+    {
+      "id": "5b36a91a-5e71-4bdf-8a43-464bab654c31",
+      "revision": "9c5382a0d01bacca84b0d20e7e1a28003f9ad6b1",
+      "magnet": "magnet:?xt=urn:btih:8848635d6a49b1f6ef6c069b63c12e77b29a91c4&xt=urn:btmh:12206af9498944330aa90eb8e595cea36c4d58506b817e5d8b3fd33ebf79de393940&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehralx%2Fdeepfake_audio_wav2vec%2F9c5382a0d01bacca84b0d20e7e1a28003f9ad6b1%2F",
+      "infohash": "8848635d6a49b1f6ef6c069b63c12e77b29a91c4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T19:00:10.519Z",
+      "infohashV2": "6af9498944330aa90eb8e595cea36c4d58506b817e5d8b3fd33ebf79de393940",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9c5382a0d01bacca84b0d20e7e1a28003f9ad6b1",
+      "infohash": "8848635d6a49b1f6ef6c069b63c12e77b29a91c4",
+      "infohash_v2": "6af9498944330aa90eb8e595cea36c4d58506b817e5d8b3fd33ebf79de393940",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T19:00:10.519Z",
+      "magnet": "magnet:?xt=urn:btih:8848635d6a49b1f6ef6c069b63c12e77b29a91c4&xt=urn:btmh:12206af9498944330aa90eb8e595cea36c4d58506b817e5d8b3fd33ebf79de393940&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehralx%2Fdeepfake_audio_wav2vec%2F9c5382a0d01bacca84b0d20e7e1a28003f9ad6b1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8848635d6a49b1f6ef6c069b63c12e77b29a91c4&xt=urn:btmh:12206af9498944330aa90eb8e595cea36c4d58506b817e5d8b3fd33ebf79de393940&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzehralx%2Fdeepfake_audio_wav2vec%2F9c5382a0d01bacca84b0d20e7e1a28003f9ad6b1%2F"
+  ],
+  "torrents": []
+}

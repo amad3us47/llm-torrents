@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yueliu1999/GuardReasoner-8B",
+  "fetched_at": "2026-12-19T08:26:15.861552+00:00",
+  "owner": "yueliu1999",
+  "model": "GuardReasoner-8B",
+  "swarms": [
+    {
+      "id": "f4c9f52a-cdaf-47ff-b382-d49b8dd60775",
+      "revision": "f3f57a9c3e94c94dd029903b667aa144b7d7dfb8",
+      "magnet": "magnet:?xt=urn:btih:0a2b6a110acb6ffac279a45f997e14c039021f2f&xt=urn:btmh:1220b6c20034eafc8e603e6880cdfb21a396681d4ed3d652a00cb433302224d19baa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyueliu1999%2FGuardReasoner-8B%2Ff3f57a9c3e94c94dd029903b667aa144b7d7dfb8%2F",
+      "infohash": "0a2b6a110acb6ffac279a45f997e14c039021f2f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T23:38:29.281Z",
+      "infohashV2": "b6c20034eafc8e603e6880cdfb21a396681d4ed3d652a00cb433302224d19baa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f3f57a9c3e94c94dd029903b667aa144b7d7dfb8",
+      "infohash": "0a2b6a110acb6ffac279a45f997e14c039021f2f",
+      "infohash_v2": "b6c20034eafc8e603e6880cdfb21a396681d4ed3d652a00cb433302224d19baa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T23:38:29.281Z",
+      "magnet": "magnet:?xt=urn:btih:0a2b6a110acb6ffac279a45f997e14c039021f2f&xt=urn:btmh:1220b6c20034eafc8e603e6880cdfb21a396681d4ed3d652a00cb433302224d19baa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyueliu1999%2FGuardReasoner-8B%2Ff3f57a9c3e94c94dd029903b667aa144b7d7dfb8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0a2b6a110acb6ffac279a45f997e14c039021f2f&xt=urn:btmh:1220b6c20034eafc8e603e6880cdfb21a396681d4ed3d652a00cb433302224d19baa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyueliu1999%2FGuardReasoner-8B%2Ff3f57a9c3e94c94dd029903b667aa144b7d7dfb8%2F"
+  ],
+  "torrents": []
+}

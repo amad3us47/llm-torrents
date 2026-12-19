@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZelligeAI/Tessera-27B-B-CJK",
+  "fetched_at": "2026-12-19T09:10:40.808389+00:00",
+  "owner": "ZelligeAI",
+  "model": "Tessera-27B-B-CJK",
+  "swarms": [
+    {
+      "id": "92d7cf05-3889-4529-87bb-12b1c0ca91f5",
+      "revision": "0bb9066e29a08a466b5b97f096c590bab96de119",
+      "magnet": "magnet:?xt=urn:btih:7ef964ecfecb0c2bad5216abaa7d88f0f200010d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZelligeAI%2FTessera-27B-B-CJK%2F0bb9066e29a08a466b5b97f096c590bab96de119%2F",
+      "infohash": "7ef964ecfecb0c2bad5216abaa7d88f0f200010d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-22T02:02:38.250Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0bb9066e29a08a466b5b97f096c590bab96de119",
+      "infohash": "7ef964ecfecb0c2bad5216abaa7d88f0f200010d",
+      "infohash_v2": null,
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-22T02:02:38.250Z",
+      "magnet": "magnet:?xt=urn:btih:7ef964ecfecb0c2bad5216abaa7d88f0f200010d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZelligeAI%2FTessera-27B-B-CJK%2F0bb9066e29a08a466b5b97f096c590bab96de119%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7ef964ecfecb0c2bad5216abaa7d88f0f200010d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZelligeAI%2FTessera-27B-B-CJK%2F0bb9066e29a08a466b5b97f096c590bab96de119%2F"
+  ],
+  "torrents": []
+}

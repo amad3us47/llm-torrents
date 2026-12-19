@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yassh10/bert-finetuned-squad",
+  "fetched_at": "2026-12-19T06:54:40.906672+00:00",
+  "owner": "yassh10",
+  "model": "bert-finetuned-squad",
+  "swarms": [
+    {
+      "id": "46e5bb28-bd40-43d2-9650-688fae1dab98",
+      "revision": "762bfaf0f854d6a604802d4e79ebb96f0f452955",
+      "magnet": "magnet:?xt=urn:btih:87956ea70d0b28c09181c9659ee75251220be49e&xt=urn:btmh:1220855af151ed127a58e4ee72889d0b80c242fcde163a22cd58cd3f3135d288df05&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyassh10%2Fbert-finetuned-squad%2F762bfaf0f854d6a604802d4e79ebb96f0f452955%2F",
+      "infohash": "87956ea70d0b28c09181c9659ee75251220be49e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T01:22:50.007Z",
+      "infohashV2": "855af151ed127a58e4ee72889d0b80c242fcde163a22cd58cd3f3135d288df05",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "762bfaf0f854d6a604802d4e79ebb96f0f452955",
+      "infohash": "87956ea70d0b28c09181c9659ee75251220be49e",
+      "infohash_v2": "855af151ed127a58e4ee72889d0b80c242fcde163a22cd58cd3f3135d288df05",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T01:22:50.007Z",
+      "magnet": "magnet:?xt=urn:btih:87956ea70d0b28c09181c9659ee75251220be49e&xt=urn:btmh:1220855af151ed127a58e4ee72889d0b80c242fcde163a22cd58cd3f3135d288df05&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyassh10%2Fbert-finetuned-squad%2F762bfaf0f854d6a604802d4e79ebb96f0f452955%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:87956ea70d0b28c09181c9659ee75251220be49e&xt=urn:btmh:1220855af151ed127a58e4ee72889d0b80c242fcde163a22cd58cd3f3135d288df05&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyassh10%2Fbert-finetuned-squad%2F762bfaf0f854d6a604802d4e79ebb96f0f452955%2F"
+  ],
+  "torrents": []
+}

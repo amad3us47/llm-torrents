@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZelligeAI/tessera-compressor",
+  "fetched_at": "2026-12-19T09:10:48.334682+00:00",
+  "owner": "ZelligeAI",
+  "model": "tessera-compressor",
+  "swarms": [
+    {
+      "id": "227727ba-88fb-432e-8d4c-e1f23f586445",
+      "revision": "9107aa841e08e8319dcfd6738557580792632e8a",
+      "magnet": "magnet:?xt=urn:btih:3b8ccd9f981f0532555e0bfeaf9b9eeaf6d3b7cd&xt=urn:btmh:12209c9be4d4ae1e3d83510b6b6db43de364b8a1431da615613fe8466d6224bee4ee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZelligeAI%2Ftessera-compressor%2F9107aa841e08e8319dcfd6738557580792632e8a%2F",
+      "infohash": "3b8ccd9f981f0532555e0bfeaf9b9eeaf6d3b7cd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T01:14:35.189Z",
+      "infohashV2": "9c9be4d4ae1e3d83510b6b6db43de364b8a1431da615613fe8466d6224bee4ee",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9107aa841e08e8319dcfd6738557580792632e8a",
+      "infohash": "3b8ccd9f981f0532555e0bfeaf9b9eeaf6d3b7cd",
+      "infohash_v2": "9c9be4d4ae1e3d83510b6b6db43de364b8a1431da615613fe8466d6224bee4ee",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T01:14:35.189Z",
+      "magnet": "magnet:?xt=urn:btih:3b8ccd9f981f0532555e0bfeaf9b9eeaf6d3b7cd&xt=urn:btmh:12209c9be4d4ae1e3d83510b6b6db43de364b8a1431da615613fe8466d6224bee4ee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZelligeAI%2Ftessera-compressor%2F9107aa841e08e8319dcfd6738557580792632e8a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3b8ccd9f981f0532555e0bfeaf9b9eeaf6d3b7cd&xt=urn:btmh:12209c9be4d4ae1e3d83510b6b6db43de364b8a1431da615613fe8466d6224bee4ee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZelligeAI%2Ftessera-compressor%2F9107aa841e08e8319dcfd6738557580792632e8a%2F"
+  ],
+  "torrents": []
+}

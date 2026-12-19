@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeongha/vilt_finetuned_200",
+  "fetched_at": "2026-12-19T07:07:13.861652+00:00",
+  "owner": "yeongha",
+  "model": "vilt_finetuned_200",
+  "swarms": [
+    {
+      "id": "50be453a-26bf-483d-827a-b16829e91a86",
+      "revision": "1a6624c3bd040f803085180f9fa166424f2db7ef",
+      "magnet": "magnet:?xt=urn:btih:b41ab60ef3865c60118aeee8c49925db6de7ad1a&xt=urn:btmh:122066c5af3da68850c5567e4671a61ef9092ee929364cfd681276a2aeb067e016c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeongha%2Fvilt_finetuned_200%2F1a6624c3bd040f803085180f9fa166424f2db7ef%2F",
+      "infohash": "b41ab60ef3865c60118aeee8c49925db6de7ad1a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T14:26:04.960Z",
+      "infohashV2": "66c5af3da68850c5567e4671a61ef9092ee929364cfd681276a2aeb067e016c1",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1a6624c3bd040f803085180f9fa166424f2db7ef",
+      "infohash": "b41ab60ef3865c60118aeee8c49925db6de7ad1a",
+      "infohash_v2": "66c5af3da68850c5567e4671a61ef9092ee929364cfd681276a2aeb067e016c1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T14:26:04.960Z",
+      "magnet": "magnet:?xt=urn:btih:b41ab60ef3865c60118aeee8c49925db6de7ad1a&xt=urn:btmh:122066c5af3da68850c5567e4671a61ef9092ee929364cfd681276a2aeb067e016c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeongha%2Fvilt_finetuned_200%2F1a6624c3bd040f803085180f9fa166424f2db7ef%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b41ab60ef3865c60118aeee8c49925db6de7ad1a&xt=urn:btmh:122066c5af3da68850c5567e4671a61ef9092ee929364cfd681276a2aeb067e016c1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeongha%2Fvilt_finetuned_200%2F1a6624c3bd040f803085180f9fa166424f2db7ef%2F"
+  ],
+  "torrents": []
+}

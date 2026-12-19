@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zen-E/PLatour-Qwen3.5-397B-FP8-to-4B-DAPO",
+  "fetched_at": "2026-12-19T09:13:05.806582+00:00",
+  "owner": "zen-E",
+  "model": "PLatour-Qwen3.5-397B-FP8-to-4B-DAPO",
+  "swarms": [
+    {
+      "id": "5b59f2db-f68b-4867-9290-ba933cc36605",
+      "revision": "7c1ac1081f3c0b74486ad728b7f0d4ad72cd3401",
+      "magnet": "magnet:?xt=urn:btih:278afa3139519599276f9c751e486cea99877abd&xt=urn:btmh:1220adb9653096f55e41a58ce16540270ed1f543f8a491513e8579149c66c52c6981&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-Qwen3.5-397B-FP8-to-4B-DAPO%2F7c1ac1081f3c0b74486ad728b7f0d4ad72cd3401%2F",
+      "infohash": "278afa3139519599276f9c751e486cea99877abd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T17:52:09.445Z",
+      "infohashV2": "adb9653096f55e41a58ce16540270ed1f543f8a491513e8579149c66c52c6981",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7c1ac1081f3c0b74486ad728b7f0d4ad72cd3401",
+      "infohash": "278afa3139519599276f9c751e486cea99877abd",
+      "infohash_v2": "adb9653096f55e41a58ce16540270ed1f543f8a491513e8579149c66c52c6981",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T17:52:09.445Z",
+      "magnet": "magnet:?xt=urn:btih:278afa3139519599276f9c751e486cea99877abd&xt=urn:btmh:1220adb9653096f55e41a58ce16540270ed1f543f8a491513e8579149c66c52c6981&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-Qwen3.5-397B-FP8-to-4B-DAPO%2F7c1ac1081f3c0b74486ad728b7f0d4ad72cd3401%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:278afa3139519599276f9c751e486cea99877abd&xt=urn:btmh:1220adb9653096f55e41a58ce16540270ed1f543f8a491513e8579149c66c52c6981&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-Qwen3.5-397B-FP8-to-4B-DAPO%2F7c1ac1081f3c0b74486ad728b7f0d4ad72cd3401%2F"
+  ],
+  "torrents": []
+}

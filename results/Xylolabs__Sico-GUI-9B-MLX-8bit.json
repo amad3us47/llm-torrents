@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Sico-GUI-9B-MLX-8bit",
+  "fetched_at": "2026-12-19T06:15:45.261781+00:00",
+  "owner": "Xylolabs",
+  "model": "Sico-GUI-9B-MLX-8bit",
+  "swarms": [
+    {
+      "id": "b878eff1-188a-40e7-823e-f08dd6dd9e96",
+      "revision": "a4a3a040f8f4d9d15d59c14e6c5812b564b0cacb",
+      "magnet": "magnet:?xt=urn:btih:eee8530d46f29935250a70e53c5ed6b02fe5a77d&xt=urn:btmh:1220c08622a1e07e06bf591bbf028ea27233288fa795b343aca3e8284db20e234d79&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-9B-MLX-8bit%2Fa4a3a040f8f4d9d15d59c14e6c5812b564b0cacb%2F",
+      "infohash": "eee8530d46f29935250a70e53c5ed6b02fe5a77d",
+      "license": "mit",
+      "reviewedAt": "2026-12-13T09:44:26.902Z",
+      "infohashV2": "c08622a1e07e06bf591bbf028ea27233288fa795b343aca3e8284db20e234d79",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a4a3a040f8f4d9d15d59c14e6c5812b564b0cacb",
+      "infohash": "eee8530d46f29935250a70e53c5ed6b02fe5a77d",
+      "infohash_v2": "c08622a1e07e06bf591bbf028ea27233288fa795b343aca3e8284db20e234d79",
+      "license": "mit",
+      "reviewed_at": "2026-12-13T09:44:26.902Z",
+      "magnet": "magnet:?xt=urn:btih:eee8530d46f29935250a70e53c5ed6b02fe5a77d&xt=urn:btmh:1220c08622a1e07e06bf591bbf028ea27233288fa795b343aca3e8284db20e234d79&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-9B-MLX-8bit%2Fa4a3a040f8f4d9d15d59c14e6c5812b564b0cacb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eee8530d46f29935250a70e53c5ed6b02fe5a77d&xt=urn:btmh:1220c08622a1e07e06bf591bbf028ea27233288fa795b343aca3e8284db20e234d79&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSico-GUI-9B-MLX-8bit%2Fa4a3a040f8f4d9d15d59c14e6c5812b564b0cacb%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yifanyu/I-DLM-32B",
+  "fetched_at": "2026-12-19T07:15:36.858140+00:00",
+  "owner": "yifanyu",
+  "model": "I-DLM-32B",
+  "swarms": [
+    {
+      "id": "94d01170-97eb-4e23-89ae-f5ba4069358d",
+      "revision": "704533defdf1e14247ebac285cfa78de076d680d",
+      "magnet": "magnet:?xt=urn:btih:c6f0ea5113305f952fdc044d1571265537342e80&xt=urn:btmh:1220e9f5df15f0b144e1da8a8e46cd6df5374f2158bff3f48b36a5ef1b6019cc171d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FI-DLM-32B%2F704533defdf1e14247ebac285cfa78de076d680d%2F",
+      "infohash": "c6f0ea5113305f952fdc044d1571265537342e80",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T01:58:52.653Z",
+      "infohashV2": "e9f5df15f0b144e1da8a8e46cd6df5374f2158bff3f48b36a5ef1b6019cc171d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "704533defdf1e14247ebac285cfa78de076d680d",
+      "infohash": "c6f0ea5113305f952fdc044d1571265537342e80",
+      "infohash_v2": "e9f5df15f0b144e1da8a8e46cd6df5374f2158bff3f48b36a5ef1b6019cc171d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T01:58:52.653Z",
+      "magnet": "magnet:?xt=urn:btih:c6f0ea5113305f952fdc044d1571265537342e80&xt=urn:btmh:1220e9f5df15f0b144e1da8a8e46cd6df5374f2158bff3f48b36a5ef1b6019cc171d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FI-DLM-32B%2F704533defdf1e14247ebac285cfa78de076d680d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c6f0ea5113305f952fdc044d1571265537342e80&xt=urn:btmh:1220e9f5df15f0b144e1da8a8e46cd6df5374f2158bff3f48b36a5ef1b6019cc171d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FI-DLM-32B%2F704533defdf1e14247ebac285cfa78de076d680d%2F"
+  ],
+  "torrents": []
+}

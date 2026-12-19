@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen3-image-fast",
+  "fetched_at": "2026-12-19T09:14:34.028017+00:00",
+  "owner": "zenlm",
+  "model": "zen3-image-fast",
+  "swarms": [
+    {
+      "id": "f4509583-f091-413f-b30a-068961d4a907",
+      "revision": "78eaf5f89e354b96cb00bb4dd2cc000281601365",
+      "magnet": "magnet:?xt=urn:btih:eb32ef2b9e73a91bde82669c8d7f6a3b909fe8c9&xt=urn:btmh:12202efd74dcfddc786c81839b14392da03037b45e84732560d4a60846892fe4a832&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen3-image-fast%2F78eaf5f89e354b96cb00bb4dd2cc000281601365%2F",
+      "infohash": "eb32ef2b9e73a91bde82669c8d7f6a3b909fe8c9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T12:56:46.761Z",
+      "infohashV2": "2efd74dcfddc786c81839b14392da03037b45e84732560d4a60846892fe4a832",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "78eaf5f89e354b96cb00bb4dd2cc000281601365",
+      "infohash": "eb32ef2b9e73a91bde82669c8d7f6a3b909fe8c9",
+      "infohash_v2": "2efd74dcfddc786c81839b14392da03037b45e84732560d4a60846892fe4a832",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T12:56:46.761Z",
+      "magnet": "magnet:?xt=urn:btih:eb32ef2b9e73a91bde82669c8d7f6a3b909fe8c9&xt=urn:btmh:12202efd74dcfddc786c81839b14392da03037b45e84732560d4a60846892fe4a832&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen3-image-fast%2F78eaf5f89e354b96cb00bb4dd2cc000281601365%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eb32ef2b9e73a91bde82669c8d7f6a3b909fe8c9&xt=urn:btmh:12202efd74dcfddc786c81839b14392da03037b45e84732560d4a60846892fe4a832&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen3-image-fast%2F78eaf5f89e354b96cb00bb4dd2cc000281601365%2F"
+  ],
+  "torrents": []
+}

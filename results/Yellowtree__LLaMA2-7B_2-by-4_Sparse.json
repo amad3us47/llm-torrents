@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yellowtree/LLaMA2-7B_2-by-4_Sparse",
+  "fetched_at": "2026-12-19T07:04:15.903725+00:00",
+  "owner": "Yellowtree",
+  "model": "LLaMA2-7B_2-by-4_Sparse",
+  "swarms": [
+    {
+      "id": "143857f7-f88d-4c4c-a31f-811d278f7d18",
+      "revision": "fc1f6657e8ea84eed6a3c8157f5a8630e6cecb59",
+      "magnet": "magnet:?xt=urn:btih:3311735591c2f53f1f0879ee5ab6e9c3b6c75b29&xt=urn:btmh:1220d2479471f9246426af9bcf1c044621d6cf31a7924b2ab73991ca620fac5c211f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYellowtree%2FLLaMA2-7B_2-by-4_Sparse%2Ffc1f6657e8ea84eed6a3c8157f5a8630e6cecb59%2F",
+      "infohash": "3311735591c2f53f1f0879ee5ab6e9c3b6c75b29",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T06:14:28.444Z",
+      "infohashV2": "d2479471f9246426af9bcf1c044621d6cf31a7924b2ab73991ca620fac5c211f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fc1f6657e8ea84eed6a3c8157f5a8630e6cecb59",
+      "infohash": "3311735591c2f53f1f0879ee5ab6e9c3b6c75b29",
+      "infohash_v2": "d2479471f9246426af9bcf1c044621d6cf31a7924b2ab73991ca620fac5c211f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T06:14:28.444Z",
+      "magnet": "magnet:?xt=urn:btih:3311735591c2f53f1f0879ee5ab6e9c3b6c75b29&xt=urn:btmh:1220d2479471f9246426af9bcf1c044621d6cf31a7924b2ab73991ca620fac5c211f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYellowtree%2FLLaMA2-7B_2-by-4_Sparse%2Ffc1f6657e8ea84eed6a3c8157f5a8630e6cecb59%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3311735591c2f53f1f0879ee5ab6e9c3b6c75b29&xt=urn:btmh:1220d2479471f9246426af9bcf1c044621d6cf31a7924b2ab73991ca620fac5c211f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYellowtree%2FLLaMA2-7B_2-by-4_Sparse%2Ffc1f6657e8ea84eed6a3c8157f5a8630e6cecb59%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashz71/Qwen-3B-CyberSec-LoRa-V2",
+  "fetched_at": "2026-12-19T06:52:16.405765+00:00",
+  "owner": "yashz71",
+  "model": "Qwen-3B-CyberSec-LoRa-V2",
+  "swarms": [
+    {
+      "id": "2bef40cf-3b4e-4982-8f07-82b4dc64e3e9",
+      "revision": "3b4c887a1a6a05581cb420ac5c45ba2be53f5d1c",
+      "magnet": "magnet:?xt=urn:btih:5f1772058d0102cf20a0c0ee51f11a62eddf280d&xt=urn:btmh:1220263edb1faf0851c0787f6ace4a7ba0f70ad3785d432019c8fd8b042f2f241e5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashz71%2FQwen-3B-CyberSec-LoRa-V2%2F3b4c887a1a6a05581cb420ac5c45ba2be53f5d1c%2F",
+      "infohash": "5f1772058d0102cf20a0c0ee51f11a62eddf280d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T23:29:12.059Z",
+      "infohashV2": "263edb1faf0851c0787f6ace4a7ba0f70ad3785d432019c8fd8b042f2f241e5b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3b4c887a1a6a05581cb420ac5c45ba2be53f5d1c",
+      "infohash": "5f1772058d0102cf20a0c0ee51f11a62eddf280d",
+      "infohash_v2": "263edb1faf0851c0787f6ace4a7ba0f70ad3785d432019c8fd8b042f2f241e5b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T23:29:12.059Z",
+      "magnet": "magnet:?xt=urn:btih:5f1772058d0102cf20a0c0ee51f11a62eddf280d&xt=urn:btmh:1220263edb1faf0851c0787f6ace4a7ba0f70ad3785d432019c8fd8b042f2f241e5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashz71%2FQwen-3B-CyberSec-LoRa-V2%2F3b4c887a1a6a05581cb420ac5c45ba2be53f5d1c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5f1772058d0102cf20a0c0ee51f11a62eddf280d&xt=urn:btmh:1220263edb1faf0851c0787f6ace4a7ba0f70ad3785d432019c8fd8b042f2f241e5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashz71%2FQwen-3B-CyberSec-LoRa-V2%2F3b4c887a1a6a05581cb420ac5c45ba2be53f5d1c%2F"
+  ],
+  "torrents": []
+}

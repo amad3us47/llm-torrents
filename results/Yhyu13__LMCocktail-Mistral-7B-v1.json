@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yhyu13/LMCocktail-Mistral-7B-v1",
+  "fetched_at": "2026-12-19T07:14:24.357195+00:00",
+  "owner": "Yhyu13",
+  "model": "LMCocktail-Mistral-7B-v1",
+  "swarms": [
+    {
+      "id": "925e0f9e-fd02-4953-93ad-66ed9ba1b281",
+      "revision": "a4563de72fd5fe07b4fcec736e9efe83431df25a",
+      "magnet": "magnet:?xt=urn:btih:445ebbdc1ffb46f3400b56dc094107fe23df81f8&xt=urn:btmh:122030c7052b93ba550afd283370104665f5001587a6b867ddb19484b44f094faf1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2FLMCocktail-Mistral-7B-v1%2Fa4563de72fd5fe07b4fcec736e9efe83431df25a%2F",
+      "infohash": "445ebbdc1ffb46f3400b56dc094107fe23df81f8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T02:09:31.364Z",
+      "infohashV2": "30c7052b93ba550afd283370104665f5001587a6b867ddb19484b44f094faf1f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a4563de72fd5fe07b4fcec736e9efe83431df25a",
+      "infohash": "445ebbdc1ffb46f3400b56dc094107fe23df81f8",
+      "infohash_v2": "30c7052b93ba550afd283370104665f5001587a6b867ddb19484b44f094faf1f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T02:09:31.364Z",
+      "magnet": "magnet:?xt=urn:btih:445ebbdc1ffb46f3400b56dc094107fe23df81f8&xt=urn:btmh:122030c7052b93ba550afd283370104665f5001587a6b867ddb19484b44f094faf1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2FLMCocktail-Mistral-7B-v1%2Fa4563de72fd5fe07b4fcec736e9efe83431df25a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:445ebbdc1ffb46f3400b56dc094107fe23df81f8&xt=urn:btmh:122030c7052b93ba550afd283370104665f5001587a6b867ddb19484b44f094faf1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2FLMCocktail-Mistral-7B-v1%2Fa4563de72fd5fe07b4fcec736e9efe83431df25a%2F"
+  ],
+  "torrents": []
+}

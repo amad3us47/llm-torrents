@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YUNSUN7/natty",
+  "fetched_at": "2026-12-19T08:34:58.150760+00:00",
+  "owner": "YUNSUN7",
+  "model": "natty",
+  "swarms": [
+    {
+      "id": "556fb56b-513e-4d8f-a92b-67f915688dbf",
+      "revision": "6be4537e38184b0ea0212e699f34c2788513fb5a",
+      "magnet": "magnet:?xt=urn:btih:33558623d6c2c587b1e5909685cdb6096ccbd938&xt=urn:btmh:122004cd4385999d57b155ff234a261057652217f0e6af6fc198e3f2f3a04009e5e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYUNSUN7%2Fnatty%2F6be4537e38184b0ea0212e699f34c2788513fb5a%2F",
+      "infohash": "33558623d6c2c587b1e5909685cdb6096ccbd938",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:26:10.690Z",
+      "infohashV2": "04cd4385999d57b155ff234a261057652217f0e6af6fc198e3f2f3a04009e5e6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6be4537e38184b0ea0212e699f34c2788513fb5a",
+      "infohash": "33558623d6c2c587b1e5909685cdb6096ccbd938",
+      "infohash_v2": "04cd4385999d57b155ff234a261057652217f0e6af6fc198e3f2f3a04009e5e6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:26:10.690Z",
+      "magnet": "magnet:?xt=urn:btih:33558623d6c2c587b1e5909685cdb6096ccbd938&xt=urn:btmh:122004cd4385999d57b155ff234a261057652217f0e6af6fc198e3f2f3a04009e5e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYUNSUN7%2Fnatty%2F6be4537e38184b0ea0212e699f34c2788513fb5a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:33558623d6c2c587b1e5909685cdb6096ccbd938&xt=urn:btmh:122004cd4385999d57b155ff234a261057652217f0e6af6fc198e3f2f3a04009e5e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYUNSUN7%2Fnatty%2F6be4537e38184b0ea0212e699f34c2788513fb5a%2F"
+  ],
+  "torrents": []
+}

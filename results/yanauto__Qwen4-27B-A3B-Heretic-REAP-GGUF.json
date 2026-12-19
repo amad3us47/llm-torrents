@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanauto/Qwen4-27B-A3B-Heretic-REAP-GGUF",
+  "fetched_at": "2026-12-19T06:42:00.099028+00:00",
+  "owner": "yanauto",
+  "model": "Qwen4-27B-A3B-Heretic-REAP-GGUF",
+  "swarms": [
+    {
+      "id": "b89d6d1b-25c0-4ae4-8eea-3fa6d00546d7",
+      "revision": "3fa999904fb0989ccf8a5b50c4b73eae36bd0050",
+      "magnet": "magnet:?xt=urn:btih:176dd053f19ddf31c493d2753c00aac42d44403e&xt=urn:btmh:1220bbdb41566aa119839020624b78a0259e07843919b54d29b7110bd59425526938&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FQwen4-27B-A3B-Heretic-REAP-GGUF%2F3fa999904fb0989ccf8a5b50c4b73eae36bd0050%2F",
+      "infohash": "176dd053f19ddf31c493d2753c00aac42d44403e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T15:24:00.505Z",
+      "infohashV2": "bbdb41566aa119839020624b78a0259e07843919b54d29b7110bd59425526938",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3fa999904fb0989ccf8a5b50c4b73eae36bd0050",
+      "infohash": "176dd053f19ddf31c493d2753c00aac42d44403e",
+      "infohash_v2": "bbdb41566aa119839020624b78a0259e07843919b54d29b7110bd59425526938",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T15:24:00.505Z",
+      "magnet": "magnet:?xt=urn:btih:176dd053f19ddf31c493d2753c00aac42d44403e&xt=urn:btmh:1220bbdb41566aa119839020624b78a0259e07843919b54d29b7110bd59425526938&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FQwen4-27B-A3B-Heretic-REAP-GGUF%2F3fa999904fb0989ccf8a5b50c4b73eae36bd0050%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:176dd053f19ddf31c493d2753c00aac42d44403e&xt=urn:btmh:1220bbdb41566aa119839020624b78a0259e07843919b54d29b7110bd59425526938&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanauto%2FQwen4-27B-A3B-Heretic-REAP-GGUF%2F3fa999904fb0989ccf8a5b50c4b73eae36bd0050%2F"
+  ],
+  "torrents": []
+}

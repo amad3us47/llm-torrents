@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xzlinuxmodels/ollama3.1",
+  "fetched_at": "2026-12-19T06:20:58.734889+00:00",
+  "owner": "xzlinuxmodels",
+  "model": "ollama3.1",
+  "swarms": [
+    {
+      "id": "c5ff7c60-9512-4163-8e74-c0fae98a56dc",
+      "revision": "8627418eb7ce83a62e524afbc9644809b3b71ee3",
+      "magnet": "magnet:?xt=urn:btih:9595925e97c4a2e9f41c881e8420b23a75cd4240&xt=urn:btmh:12200b1c46eba611e9db13f52546cd7970c1e9a16967e830a64514c8a8267edf3fea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxzlinuxmodels%2Follama3.1%2F8627418eb7ce83a62e524afbc9644809b3b71ee3%2F",
+      "infohash": "9595925e97c4a2e9f41c881e8420b23a75cd4240",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T08:11:09.522Z",
+      "infohashV2": "0b1c46eba611e9db13f52546cd7970c1e9a16967e830a64514c8a8267edf3fea",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8627418eb7ce83a62e524afbc9644809b3b71ee3",
+      "infohash": "9595925e97c4a2e9f41c881e8420b23a75cd4240",
+      "infohash_v2": "0b1c46eba611e9db13f52546cd7970c1e9a16967e830a64514c8a8267edf3fea",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T08:11:09.522Z",
+      "magnet": "magnet:?xt=urn:btih:9595925e97c4a2e9f41c881e8420b23a75cd4240&xt=urn:btmh:12200b1c46eba611e9db13f52546cd7970c1e9a16967e830a64514c8a8267edf3fea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxzlinuxmodels%2Follama3.1%2F8627418eb7ce83a62e524afbc9644809b3b71ee3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9595925e97c4a2e9f41c881e8420b23a75cd4240&xt=urn:btmh:12200b1c46eba611e9db13f52546cd7970c1e9a16967e830a64514c8a8267edf3fea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxzlinuxmodels%2Follama3.1%2F8627418eb7ce83a62e524afbc9644809b3b71ee3%2F"
+  ],
+  "torrents": []
+}

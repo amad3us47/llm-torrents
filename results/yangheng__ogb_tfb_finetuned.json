@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangheng/ogb_tfb_finetuned",
+  "fetched_at": "2026-12-19T06:43:50.666726+00:00",
+  "owner": "yangheng",
+  "model": "ogb_tfb_finetuned",
+  "swarms": [
+    {
+      "id": "3ab6eeea-5346-4bbe-b055-ebbd5b150f91",
+      "revision": "28be5b340eee73b885941b2f4118c7d3b099f526",
+      "magnet": "magnet:?xt=urn:btih:f597940fcda73a86ccd731d0645605a5b53a941c&xt=urn:btmh:122088256a73b20dc98a168801dad376c83f018f419824ec66bef31f74f63a1dd718&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2Fogb_tfb_finetuned%2F28be5b340eee73b885941b2f4118c7d3b099f526%2F",
+      "infohash": "f597940fcda73a86ccd731d0645605a5b53a941c",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T04:58:50.471Z",
+      "infohashV2": "88256a73b20dc98a168801dad376c83f018f419824ec66bef31f74f63a1dd718",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "28be5b340eee73b885941b2f4118c7d3b099f526",
+      "infohash": "f597940fcda73a86ccd731d0645605a5b53a941c",
+      "infohash_v2": "88256a73b20dc98a168801dad376c83f018f419824ec66bef31f74f63a1dd718",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T04:58:50.471Z",
+      "magnet": "magnet:?xt=urn:btih:f597940fcda73a86ccd731d0645605a5b53a941c&xt=urn:btmh:122088256a73b20dc98a168801dad376c83f018f419824ec66bef31f74f63a1dd718&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2Fogb_tfb_finetuned%2F28be5b340eee73b885941b2f4118c7d3b099f526%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f597940fcda73a86ccd731d0645605a5b53a941c&xt=urn:btmh:122088256a73b20dc98a168801dad376c83f018f419824ec66bef31f74f63a1dd718&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2Fogb_tfb_finetuned%2F28be5b340eee73b885941b2f4118c7d3b099f526%2F"
+  ],
+  "torrents": []
+}

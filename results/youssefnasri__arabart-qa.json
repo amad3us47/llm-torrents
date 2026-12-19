@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youssefnasri/arabart-qa",
+  "fetched_at": "2026-12-19T08:01:52.879443+00:00",
+  "owner": "youssefnasri",
+  "model": "arabart-qa",
+  "swarms": [
+    {
+      "id": "b4790e8d-cbd2-4035-8102-44401dba8ae6",
+      "revision": "731dcabbc7a000033b98aa627e0740d38125aa0e",
+      "magnet": "magnet:?xt=urn:btih:61039595e349272251736f85b0edeb099cf3aebb&xt=urn:btmh:1220f00ee4e44d979f8c96531ac96946ba3d1f61cd863c1561205e370f050b153830&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefnasri%2Farabart-qa%2F731dcabbc7a000033b98aa627e0740d38125aa0e%2F",
+      "infohash": "61039595e349272251736f85b0edeb099cf3aebb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T00:09:24.083Z",
+      "infohashV2": "f00ee4e44d979f8c96531ac96946ba3d1f61cd863c1561205e370f050b153830",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "731dcabbc7a000033b98aa627e0740d38125aa0e",
+      "infohash": "61039595e349272251736f85b0edeb099cf3aebb",
+      "infohash_v2": "f00ee4e44d979f8c96531ac96946ba3d1f61cd863c1561205e370f050b153830",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T00:09:24.083Z",
+      "magnet": "magnet:?xt=urn:btih:61039595e349272251736f85b0edeb099cf3aebb&xt=urn:btmh:1220f00ee4e44d979f8c96531ac96946ba3d1f61cd863c1561205e370f050b153830&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefnasri%2Farabart-qa%2F731dcabbc7a000033b98aa627e0740d38125aa0e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:61039595e349272251736f85b0edeb099cf3aebb&xt=urn:btmh:1220f00ee4e44d979f8c96531ac96946ba3d1f61cd863c1561205e370f050b153830&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefnasri%2Farabart-qa%2F731dcabbc7a000033b98aa627e0740d38125aa0e%2F"
+  ],
+  "torrents": []
+}

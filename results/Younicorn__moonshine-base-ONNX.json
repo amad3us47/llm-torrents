@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/moonshine-base-ONNX",
+  "fetched_at": "2026-12-19T07:53:59.834915+00:00",
+  "owner": "Younicorn",
+  "model": "moonshine-base-ONNX",
+  "swarms": [
+    {
+      "id": "0b50ddaa-fe75-4e3e-8864-99179cc7bbe4",
+      "revision": "d7ca7a389ada52936dc11de418682c44285c2872",
+      "magnet": "magnet:?xt=urn:btih:502203e0025759f8554bbde88cd2d8bc0a2bc55d&xt=urn:btmh:1220d9c840a7f982d766e0792b532f196280e1225cedfc1773e31059f175cf33afa9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmoonshine-base-ONNX%2Fd7ca7a389ada52936dc11de418682c44285c2872%2F",
+      "infohash": "502203e0025759f8554bbde88cd2d8bc0a2bc55d",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T02:41:09.141Z",
+      "infohashV2": "d9c840a7f982d766e0792b532f196280e1225cedfc1773e31059f175cf33afa9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d7ca7a389ada52936dc11de418682c44285c2872",
+      "infohash": "502203e0025759f8554bbde88cd2d8bc0a2bc55d",
+      "infohash_v2": "d9c840a7f982d766e0792b532f196280e1225cedfc1773e31059f175cf33afa9",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T02:41:09.141Z",
+      "magnet": "magnet:?xt=urn:btih:502203e0025759f8554bbde88cd2d8bc0a2bc55d&xt=urn:btmh:1220d9c840a7f982d766e0792b532f196280e1225cedfc1773e31059f175cf33afa9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmoonshine-base-ONNX%2Fd7ca7a389ada52936dc11de418682c44285c2872%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:502203e0025759f8554bbde88cd2d8bc0a2bc55d&xt=urn:btmh:1220d9c840a7f982d766e0792b532f196280e1225cedfc1773e31059f175cf33afa9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fmoonshine-base-ONNX%2Fd7ca7a389ada52936dc11de418682c44285c2872%2F"
+  ],
+  "torrents": []
+}

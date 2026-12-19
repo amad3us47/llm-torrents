@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerofata/G4-MeroMero-v2-31B-GGUF",
+  "fetched_at": "2026-12-19T09:22:31.275978+00:00",
+  "owner": "zerofata",
+  "model": "G4-MeroMero-v2-31B-GGUF",
+  "swarms": [
+    {
+      "id": "e0191965-6012-4608-b399-9bf7aac5dfaf",
+      "revision": "705d96bf79fb69ac7fb902e1149cc0ee868dda26",
+      "magnet": "magnet:?xt=urn:btih:c84c0b3559421d87b77403a20c5e2ac790fc0da7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-v2-31B-GGUF%2F705d96bf79fb69ac7fb902e1149cc0ee868dda26%2F",
+      "infohash": "c84c0b3559421d87b77403a20c5e2ac790fc0da7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-30T20:12:02.154Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "705d96bf79fb69ac7fb902e1149cc0ee868dda26",
+      "infohash": "c84c0b3559421d87b77403a20c5e2ac790fc0da7",
+      "infohash_v2": null,
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-30T20:12:02.154Z",
+      "magnet": "magnet:?xt=urn:btih:c84c0b3559421d87b77403a20c5e2ac790fc0da7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-v2-31B-GGUF%2F705d96bf79fb69ac7fb902e1149cc0ee868dda26%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c84c0b3559421d87b77403a20c5e2ac790fc0da7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerofata%2FG4-MeroMero-v2-31B-GGUF%2F705d96bf79fb69ac7fb902e1149cc0ee868dda26%2F"
+  ],
+  "torrents": []
+}

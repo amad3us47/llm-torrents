@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zabin/Flux2_Klein_9B_Base_LoRAs",
+  "fetched_at": "2026-12-19T08:49:46.226319+00:00",
+  "owner": "Zabin",
+  "model": "Flux2_Klein_9B_Base_LoRAs",
+  "swarms": [
+    {
+      "id": "e4665de6-aab7-4ba2-8f16-29b7a8c4c2c2",
+      "revision": "3886c61887baa478c08d290cf8cfb84724e6fbc7",
+      "magnet": "magnet:?xt=urn:btih:ed51d521cc93a591eda4f6bb47b2ac34107063da&xt=urn:btmh:12201088914f2a5a5e58ee164acaef54f6d2cbe4692d395e18fe7e9448ac78cd885b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZabin%2FFlux2_Klein_9B_Base_LoRAs%2F3886c61887baa478c08d290cf8cfb84724e6fbc7%2F",
+      "infohash": "ed51d521cc93a591eda4f6bb47b2ac34107063da",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T15:14:32.877Z",
+      "infohashV2": "1088914f2a5a5e58ee164acaef54f6d2cbe4692d395e18fe7e9448ac78cd885b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3886c61887baa478c08d290cf8cfb84724e6fbc7",
+      "infohash": "ed51d521cc93a591eda4f6bb47b2ac34107063da",
+      "infohash_v2": "1088914f2a5a5e58ee164acaef54f6d2cbe4692d395e18fe7e9448ac78cd885b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T15:14:32.877Z",
+      "magnet": "magnet:?xt=urn:btih:ed51d521cc93a591eda4f6bb47b2ac34107063da&xt=urn:btmh:12201088914f2a5a5e58ee164acaef54f6d2cbe4692d395e18fe7e9448ac78cd885b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZabin%2FFlux2_Klein_9B_Base_LoRAs%2F3886c61887baa478c08d290cf8cfb84724e6fbc7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ed51d521cc93a591eda4f6bb47b2ac34107063da&xt=urn:btmh:12201088914f2a5a5e58ee164acaef54f6d2cbe4692d395e18fe7e9448ac78cd885b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZabin%2FFlux2_Klein_9B_Base_LoRAs%2F3886c61887baa478c08d290cf8cfb84724e6fbc7%2F"
+  ],
+  "torrents": []
+}

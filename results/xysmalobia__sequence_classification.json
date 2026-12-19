@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xysmalobia/sequence_classification",
+  "fetched_at": "2026-12-19T06:20:09.486777+00:00",
+  "owner": "xysmalobia",
+  "model": "sequence_classification",
+  "swarms": [
+    {
+      "id": "2e1dad92-a67b-4476-aba6-a9f681ac9acb",
+      "revision": "5c8749329b7a864a77419d22ecd9e3a57807df83",
+      "magnet": "magnet:?xt=urn:btih:9cd2a836b108aaeb23f583be4ee8adc76d943be2&xt=urn:btmh:1220a1feb23d4f4cc5572638d1cb0d22646e3bdd2215762b1d6bb60f785115dcc4b9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxysmalobia%2Fsequence_classification%2F5c8749329b7a864a77419d22ecd9e3a57807df83%2F",
+      "infohash": "9cd2a836b108aaeb23f583be4ee8adc76d943be2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T13:06:39.830Z",
+      "infohashV2": "a1feb23d4f4cc5572638d1cb0d22646e3bdd2215762b1d6bb60f785115dcc4b9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5c8749329b7a864a77419d22ecd9e3a57807df83",
+      "infohash": "9cd2a836b108aaeb23f583be4ee8adc76d943be2",
+      "infohash_v2": "a1feb23d4f4cc5572638d1cb0d22646e3bdd2215762b1d6bb60f785115dcc4b9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T13:06:39.830Z",
+      "magnet": "magnet:?xt=urn:btih:9cd2a836b108aaeb23f583be4ee8adc76d943be2&xt=urn:btmh:1220a1feb23d4f4cc5572638d1cb0d22646e3bdd2215762b1d6bb60f785115dcc4b9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxysmalobia%2Fsequence_classification%2F5c8749329b7a864a77419d22ecd9e3a57807df83%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9cd2a836b108aaeb23f583be4ee8adc76d943be2&xt=urn:btmh:1220a1feb23d4f4cc5572638d1cb0d22646e3bdd2215762b1d6bb60f785115dcc4b9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxysmalobia%2Fsequence_classification%2F5c8749329b7a864a77419d22ecd9e3a57807df83%2F"
+  ],
+  "torrents": []
+}

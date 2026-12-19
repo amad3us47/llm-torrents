@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yehezkielhaganta/NimoLM-244M-base",
+  "fetched_at": "2026-12-19T07:03:01.070456+00:00",
+  "owner": "yehezkielhaganta",
+  "model": "NimoLM-244M-base",
+  "swarms": [
+    {
+      "id": "8dcec714-5871-41c0-8b3f-2624ff7216c5",
+      "revision": "c2f12299c33bc0695ad59e533d6b283e6e43a1ad",
+      "magnet": "magnet:?xt=urn:btih:e3c93f13f1e786f020c7de659b32d5c17af121e4&xt=urn:btmh:1220487b4cca547d7f679a2912fc47dd9d55865b2d8171c7564bbd00cde04e5262ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyehezkielhaganta%2FNimoLM-244M-base%2Fc2f12299c33bc0695ad59e533d6b283e6e43a1ad%2F",
+      "infohash": "e3c93f13f1e786f020c7de659b32d5c17af121e4",
+      "license": "mit",
+      "reviewedAt": "2026-12-17T11:56:37.481Z",
+      "infohashV2": "487b4cca547d7f679a2912fc47dd9d55865b2d8171c7564bbd00cde04e5262ad",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c2f12299c33bc0695ad59e533d6b283e6e43a1ad",
+      "infohash": "e3c93f13f1e786f020c7de659b32d5c17af121e4",
+      "infohash_v2": "487b4cca547d7f679a2912fc47dd9d55865b2d8171c7564bbd00cde04e5262ad",
+      "license": "mit",
+      "reviewed_at": "2026-12-17T11:56:37.481Z",
+      "magnet": "magnet:?xt=urn:btih:e3c93f13f1e786f020c7de659b32d5c17af121e4&xt=urn:btmh:1220487b4cca547d7f679a2912fc47dd9d55865b2d8171c7564bbd00cde04e5262ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyehezkielhaganta%2FNimoLM-244M-base%2Fc2f12299c33bc0695ad59e533d6b283e6e43a1ad%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e3c93f13f1e786f020c7de659b32d5c17af121e4&xt=urn:btmh:1220487b4cca547d7f679a2912fc47dd9d55865b2d8171c7564bbd00cde04e5262ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyehezkielhaganta%2FNimoLM-244M-base%2Fc2f12299c33bc0695ad59e533d6b283e6e43a1ad%2F"
+  ],
+  "torrents": []
+}

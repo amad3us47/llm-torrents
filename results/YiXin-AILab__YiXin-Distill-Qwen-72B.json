@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YiXin-AILab/YiXin-Distill-Qwen-72B",
+  "fetched_at": "2026-12-19T07:23:47.742995+00:00",
+  "owner": "YiXin-AILab",
+  "model": "YiXin-Distill-Qwen-72B",
+  "swarms": [
+    {
+      "id": "34c0c928-5376-4acf-ad93-1a666d1b23dd",
+      "revision": "beffb5d66a940a61d73c75eea1f96b7ff628611b",
+      "magnet": "magnet:?xt=urn:btih:de5c18d3135610f36c323373bbe90c55387cd1dc&xt=urn:btmh:1220e21fa917cc677c2b0bf616b339223bc998562e69c73901a92884aed1bab2fb8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiXin-AILab%2FYiXin-Distill-Qwen-72B%2Fbeffb5d66a940a61d73c75eea1f96b7ff628611b%2F",
+      "infohash": "de5c18d3135610f36c323373bbe90c55387cd1dc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T11:12:42.620Z",
+      "infohashV2": "e21fa917cc677c2b0bf616b339223bc998562e69c73901a92884aed1bab2fb8f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "beffb5d66a940a61d73c75eea1f96b7ff628611b",
+      "infohash": "de5c18d3135610f36c323373bbe90c55387cd1dc",
+      "infohash_v2": "e21fa917cc677c2b0bf616b339223bc998562e69c73901a92884aed1bab2fb8f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T11:12:42.620Z",
+      "magnet": "magnet:?xt=urn:btih:de5c18d3135610f36c323373bbe90c55387cd1dc&xt=urn:btmh:1220e21fa917cc677c2b0bf616b339223bc998562e69c73901a92884aed1bab2fb8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiXin-AILab%2FYiXin-Distill-Qwen-72B%2Fbeffb5d66a940a61d73c75eea1f96b7ff628611b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:de5c18d3135610f36c323373bbe90c55387cd1dc&xt=urn:btmh:1220e21fa917cc677c2b0bf616b339223bc998562e69c73901a92884aed1bab2fb8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiXin-AILab%2FYiXin-Distill-Qwen-72B%2Fbeffb5d66a940a61d73c75eea1f96b7ff628611b%2F"
+  ],
+  "torrents": []
+}

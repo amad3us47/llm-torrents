@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Phi-4-reasoning-GGUF",
+  "fetched_at": "2026-12-19T06:05:42.561880+00:00",
+  "owner": "Xylolabs",
+  "model": "Phi-4-reasoning-GGUF",
+  "swarms": [
+    {
+      "id": "a6af02d6-b1af-4dd6-a197-9187dda4ea22",
+      "revision": "3503b2a9d1543488b535f70c28bf9363a8afa6ee",
+      "magnet": "magnet:?xt=urn:btih:c3d560e02e7453d5af49ca74c8e1e46a064c2267&xt=urn:btmh:12201b5be7defc5d4fc80e4c00061c9b57356242fb45c081fbf4c23ced64726e5c93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-GGUF%2F3503b2a9d1543488b535f70c28bf9363a8afa6ee%2F",
+      "infohash": "c3d560e02e7453d5af49ca74c8e1e46a064c2267",
+      "license": "mit",
+      "reviewedAt": "2026-12-09T08:20:48.257Z",
+      "infohashV2": "1b5be7defc5d4fc80e4c00061c9b57356242fb45c081fbf4c23ced64726e5c93",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3503b2a9d1543488b535f70c28bf9363a8afa6ee",
+      "infohash": "c3d560e02e7453d5af49ca74c8e1e46a064c2267",
+      "infohash_v2": "1b5be7defc5d4fc80e4c00061c9b57356242fb45c081fbf4c23ced64726e5c93",
+      "license": "mit",
+      "reviewed_at": "2026-12-09T08:20:48.257Z",
+      "magnet": "magnet:?xt=urn:btih:c3d560e02e7453d5af49ca74c8e1e46a064c2267&xt=urn:btmh:12201b5be7defc5d4fc80e4c00061c9b57356242fb45c081fbf4c23ced64726e5c93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-GGUF%2F3503b2a9d1543488b535f70c28bf9363a8afa6ee%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c3d560e02e7453d5af49ca74c8e1e46a064c2267&xt=urn:btmh:12201b5be7defc5d4fc80e4c00061c9b57356242fb45c081fbf4c23ced64726e5c93&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-reasoning-GGUF%2F3503b2a9d1543488b535f70c28bf9363a8afa6ee%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/OpenThinker2-7B-GGUF",
+  "fetched_at": "2026-12-19T08:14:34.737424+00:00",
+  "owner": "ysn-rfd",
+  "model": "OpenThinker2-7B-GGUF",
+  "swarms": [
+    {
+      "id": "de526b4e-12f4-496f-82bc-da3dc918bd7a",
+      "revision": "c674baf5662a62cd80b91270b1e74bd85d587c2f",
+      "magnet": "magnet:?xt=urn:btih:f998d3adf59dd2a162d28f17997d4a2b57571785&xt=urn:btmh:12204189848e7c3e942850e571567c091e2f6b828875c491fbcb4318a10b2fc6e4f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FOpenThinker2-7B-GGUF%2Fc674baf5662a62cd80b91270b1e74bd85d587c2f%2F",
+      "infohash": "f998d3adf59dd2a162d28f17997d4a2b57571785",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:31:02.142Z",
+      "infohashV2": "4189848e7c3e942850e571567c091e2f6b828875c491fbcb4318a10b2fc6e4f9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c674baf5662a62cd80b91270b1e74bd85d587c2f",
+      "infohash": "f998d3adf59dd2a162d28f17997d4a2b57571785",
+      "infohash_v2": "4189848e7c3e942850e571567c091e2f6b828875c491fbcb4318a10b2fc6e4f9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:31:02.142Z",
+      "magnet": "magnet:?xt=urn:btih:f998d3adf59dd2a162d28f17997d4a2b57571785&xt=urn:btmh:12204189848e7c3e942850e571567c091e2f6b828875c491fbcb4318a10b2fc6e4f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FOpenThinker2-7B-GGUF%2Fc674baf5662a62cd80b91270b1e74bd85d587c2f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f998d3adf59dd2a162d28f17997d4a2b57571785&xt=urn:btmh:12204189848e7c3e942850e571567c091e2f6b828875c491fbcb4318a10b2fc6e4f9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FOpenThinker2-7B-GGUF%2Fc674baf5662a62cd80b91270b1e74bd85d587c2f%2F"
+  ],
+  "torrents": []
+}

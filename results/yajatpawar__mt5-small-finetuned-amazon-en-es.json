@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yajatpawar/mt5-small-finetuned-amazon-en-es",
+  "fetched_at": "2026-12-19T06:25:58.930198+00:00",
+  "owner": "yajatpawar",
+  "model": "mt5-small-finetuned-amazon-en-es",
+  "swarms": [
+    {
+      "id": "b4b7aad3-1c07-49ff-9869-6cbe43f532d2",
+      "revision": "dd3d18d49736ab1f60a631c487f1502f59707baf",
+      "magnet": "magnet:?xt=urn:btih:b74f05d1e40e23952f2b28ce0bdd0c022830b959&xt=urn:btmh:1220fc590f8d6f6fc7d4c7d0fbd37837fc42384f98b2d7f4ba6ba3881cdf2e17d02d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fmt5-small-finetuned-amazon-en-es%2Fdd3d18d49736ab1f60a631c487f1502f59707baf%2F",
+      "infohash": "b74f05d1e40e23952f2b28ce0bdd0c022830b959",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:50:54.179Z",
+      "infohashV2": "fc590f8d6f6fc7d4c7d0fbd37837fc42384f98b2d7f4ba6ba3881cdf2e17d02d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dd3d18d49736ab1f60a631c487f1502f59707baf",
+      "infohash": "b74f05d1e40e23952f2b28ce0bdd0c022830b959",
+      "infohash_v2": "fc590f8d6f6fc7d4c7d0fbd37837fc42384f98b2d7f4ba6ba3881cdf2e17d02d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:50:54.179Z",
+      "magnet": "magnet:?xt=urn:btih:b74f05d1e40e23952f2b28ce0bdd0c022830b959&xt=urn:btmh:1220fc590f8d6f6fc7d4c7d0fbd37837fc42384f98b2d7f4ba6ba3881cdf2e17d02d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fmt5-small-finetuned-amazon-en-es%2Fdd3d18d49736ab1f60a631c487f1502f59707baf%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b74f05d1e40e23952f2b28ce0bdd0c022830b959&xt=urn:btmh:1220fc590f8d6f6fc7d4c7d0fbd37837fc42384f98b2d7f4ba6ba3881cdf2e17d02d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fmt5-small-finetuned-amazon-en-es%2Fdd3d18d49736ab1f60a631c487f1502f59707baf%2F"
+  ],
+  "torrents": []
+}

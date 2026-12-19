@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-14B-QC",
+  "fetched_at": "2026-12-19T06:07:37.444002+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-14B-QC",
+  "swarms": [
+    {
+      "id": "652ae6da-7bcb-43ff-8f1b-6ba10f819adb",
+      "revision": "2877ac2022ab57e0b8827d3550cd2003a5df5308",
+      "magnet": "magnet:?xt=urn:btih:8448026d8c343075683e20b6fd862e3cd92f83e6&xt=urn:btmh:122014a86ff7d83dcc8ac5819881224b76191a982fa0e912743a9ab4d766b7102f68&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-14B-QC%2F2877ac2022ab57e0b8827d3550cd2003a5df5308%2F",
+      "infohash": "8448026d8c343075683e20b6fd862e3cd92f83e6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T11:34:39.088Z",
+      "infohashV2": "14a86ff7d83dcc8ac5819881224b76191a982fa0e912743a9ab4d766b7102f68",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2877ac2022ab57e0b8827d3550cd2003a5df5308",
+      "infohash": "8448026d8c343075683e20b6fd862e3cd92f83e6",
+      "infohash_v2": "14a86ff7d83dcc8ac5819881224b76191a982fa0e912743a9ab4d766b7102f68",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T11:34:39.088Z",
+      "magnet": "magnet:?xt=urn:btih:8448026d8c343075683e20b6fd862e3cd92f83e6&xt=urn:btmh:122014a86ff7d83dcc8ac5819881224b76191a982fa0e912743a9ab4d766b7102f68&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-14B-QC%2F2877ac2022ab57e0b8827d3550cd2003a5df5308%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8448026d8c343075683e20b6fd862e3cd92f83e6&xt=urn:btmh:122014a86ff7d83dcc8ac5819881224b76191a982fa0e912743a9ab4d766b7102f68&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-14B-QC%2F2877ac2022ab57e0b8827d3550cd2003a5df5308%2F"
+  ],
+  "torrents": []
+}

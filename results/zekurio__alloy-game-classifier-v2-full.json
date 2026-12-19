@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zekurio/alloy-game-classifier-v2-full",
+  "fetched_at": "2026-12-19T09:09:24.229244+00:00",
+  "owner": "zekurio",
+  "model": "alloy-game-classifier-v2-full",
+  "swarms": [
+    {
+      "id": "1c05cd86-19b3-4b97-98d3-f5d0258da4f1",
+      "revision": "5fc6632783bf7dbd4d733a225b742caffbcf629c",
+      "magnet": "magnet:?xt=urn:btih:41245fe2632caac412d244019aa37f401ce6fefd&xt=urn:btmh:12205547847a3337cdf759253a58b81fd375a02a1f9aa9582a15624486cb5a9e9499&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzekurio%2Falloy-game-classifier-v2-full%2F5fc6632783bf7dbd4d733a225b742caffbcf629c%2F",
+      "infohash": "41245fe2632caac412d244019aa37f401ce6fefd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T05:13:42.218Z",
+      "infohashV2": "5547847a3337cdf759253a58b81fd375a02a1f9aa9582a15624486cb5a9e9499",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5fc6632783bf7dbd4d733a225b742caffbcf629c",
+      "infohash": "41245fe2632caac412d244019aa37f401ce6fefd",
+      "infohash_v2": "5547847a3337cdf759253a58b81fd375a02a1f9aa9582a15624486cb5a9e9499",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T05:13:42.218Z",
+      "magnet": "magnet:?xt=urn:btih:41245fe2632caac412d244019aa37f401ce6fefd&xt=urn:btmh:12205547847a3337cdf759253a58b81fd375a02a1f9aa9582a15624486cb5a9e9499&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzekurio%2Falloy-game-classifier-v2-full%2F5fc6632783bf7dbd4d733a225b742caffbcf629c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:41245fe2632caac412d244019aa37f401ce6fefd&xt=urn:btmh:12205547847a3337cdf759253a58b81fd375a02a1f9aa9582a15624486cb5a9e9499&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzekurio%2Falloy-game-classifier-v2-full%2F5fc6632783bf7dbd4d733a225b742caffbcf629c%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/bart-large-xsum-CT2",
+  "fetched_at": "2026-12-19T07:52:19.911839+00:00",
+  "owner": "Younicorn",
+  "model": "bart-large-xsum-CT2",
+  "swarms": [
+    {
+      "id": "853e3b29-0957-4ae3-afc9-7dcd4fcaebf5",
+      "revision": "547831c36f7dff598ec9254c6bdad1c4a6301d2f",
+      "magnet": "magnet:?xt=urn:btih:258403919778dd620dee5879f0da85e7803e8499&xt=urn:btmh:1220dd76c4e43a01b3f9a415ad9b54b880a0b46f595a57afe48adf645affc754f20e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fbart-large-xsum-CT2%2F547831c36f7dff598ec9254c6bdad1c4a6301d2f%2F",
+      "infohash": "258403919778dd620dee5879f0da85e7803e8499",
+      "license": "mit",
+      "reviewedAt": "2026-12-12T02:40:10.428Z",
+      "infohashV2": "dd76c4e43a01b3f9a415ad9b54b880a0b46f595a57afe48adf645affc754f20e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "547831c36f7dff598ec9254c6bdad1c4a6301d2f",
+      "infohash": "258403919778dd620dee5879f0da85e7803e8499",
+      "infohash_v2": "dd76c4e43a01b3f9a415ad9b54b880a0b46f595a57afe48adf645affc754f20e",
+      "license": "mit",
+      "reviewed_at": "2026-12-12T02:40:10.428Z",
+      "magnet": "magnet:?xt=urn:btih:258403919778dd620dee5879f0da85e7803e8499&xt=urn:btmh:1220dd76c4e43a01b3f9a415ad9b54b880a0b46f595a57afe48adf645affc754f20e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fbart-large-xsum-CT2%2F547831c36f7dff598ec9254c6bdad1c4a6301d2f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:258403919778dd620dee5879f0da85e7803e8499&xt=urn:btmh:1220dd76c4e43a01b3f9a415ad9b54b880a0b46f595a57afe48adf645affc754f20e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fbart-large-xsum-CT2%2F547831c36f7dff598ec9254c6bdad1c4a6301d2f%2F"
+  ],
+  "torrents": []
+}

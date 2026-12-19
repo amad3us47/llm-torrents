@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yunfengwang/MiniCPM5-2B-MNN-4bit",
+  "fetched_at": "2026-12-19T08:34:05.257870+00:00",
+  "owner": "yunfengwang",
+  "model": "MiniCPM5-2B-MNN-4bit",
+  "swarms": [
+    {
+      "id": "2b20d98e-fe39-4597-9a71-3fd4f31a2109",
+      "revision": "1e5c7f548d10fffb55f3cfa27ca60ce7d37b1505",
+      "magnet": "magnet:?xt=urn:btih:7f009c18774f9802999de92cbbb61859480ecbc8&xt=urn:btmh:1220341c0fa5f12d563812821f64ef76f2f7b31babd69c0e716a070f5db799ce2d07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunfengwang%2FMiniCPM5-2B-MNN-4bit%2F1e5c7f548d10fffb55f3cfa27ca60ce7d37b1505%2F",
+      "infohash": "7f009c18774f9802999de92cbbb61859480ecbc8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T19:24:53.268Z",
+      "infohashV2": "341c0fa5f12d563812821f64ef76f2f7b31babd69c0e716a070f5db799ce2d07",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1e5c7f548d10fffb55f3cfa27ca60ce7d37b1505",
+      "infohash": "7f009c18774f9802999de92cbbb61859480ecbc8",
+      "infohash_v2": "341c0fa5f12d563812821f64ef76f2f7b31babd69c0e716a070f5db799ce2d07",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T19:24:53.268Z",
+      "magnet": "magnet:?xt=urn:btih:7f009c18774f9802999de92cbbb61859480ecbc8&xt=urn:btmh:1220341c0fa5f12d563812821f64ef76f2f7b31babd69c0e716a070f5db799ce2d07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunfengwang%2FMiniCPM5-2B-MNN-4bit%2F1e5c7f548d10fffb55f3cfa27ca60ce7d37b1505%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7f009c18774f9802999de92cbbb61859480ecbc8&xt=urn:btmh:1220341c0fa5f12d563812821f64ef76f2f7b31babd69c0e716a070f5db799ce2d07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunfengwang%2FMiniCPM5-2B-MNN-4bit%2F1e5c7f548d10fffb55f3cfa27ca60ce7d37b1505%2F"
+  ],
+  "torrents": []
+}

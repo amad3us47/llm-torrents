@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YagiASAFAS/PoliBERT-MY",
+  "fetched_at": "2026-12-19T06:23:58.196176+00:00",
+  "owner": "YagiASAFAS",
+  "model": "PoliBERT-MY",
+  "swarms": [
+    {
+      "id": "2c4a860f-046a-466d-9db4-c1d361f7a5cf",
+      "revision": "4fe9ef45aa9b73604ae6c9e436d07256d500bcac",
+      "magnet": "magnet:?xt=urn:btih:22212154db0561a4e6d22882925574e23bc94768&xt=urn:btmh:1220bd3e07f26cd167ec0c07140f8369ce3c331c68e11f3d89bffd1c7450a011fdee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYagiASAFAS%2FPoliBERT-MY%2F4fe9ef45aa9b73604ae6c9e436d07256d500bcac%2F",
+      "infohash": "22212154db0561a4e6d22882925574e23bc94768",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T20:54:50.672Z",
+      "infohashV2": "bd3e07f26cd167ec0c07140f8369ce3c331c68e11f3d89bffd1c7450a011fdee",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4fe9ef45aa9b73604ae6c9e436d07256d500bcac",
+      "infohash": "22212154db0561a4e6d22882925574e23bc94768",
+      "infohash_v2": "bd3e07f26cd167ec0c07140f8369ce3c331c68e11f3d89bffd1c7450a011fdee",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T20:54:50.672Z",
+      "magnet": "magnet:?xt=urn:btih:22212154db0561a4e6d22882925574e23bc94768&xt=urn:btmh:1220bd3e07f26cd167ec0c07140f8369ce3c331c68e11f3d89bffd1c7450a011fdee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYagiASAFAS%2FPoliBERT-MY%2F4fe9ef45aa9b73604ae6c9e436d07256d500bcac%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:22212154db0561a4e6d22882925574e23bc94768&xt=urn:btmh:1220bd3e07f26cd167ec0c07140f8369ce3c331c68e11f3d89bffd1c7450a011fdee&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYagiASAFAS%2FPoliBERT-MY%2F4fe9ef45aa9b73604ae6c9e436d07256d500bcac%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/parakeet-tdt-0.6b-v3-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:05:02.074843+00:00",
+  "owner": "Xylolabs",
+  "model": "parakeet-tdt-0.6b-v3-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "270b6707-0728-401d-bdda-372db83839eb",
+      "revision": "c8b782b275d4cf10bda1b9bf61f844c395eec70b",
+      "magnet": "magnet:?xt=urn:btih:3cb97e490fa4876615b0effa3c84d8925ec7a650&xt=urn:btmh:12205b6a963542fd4cb50b546a54e7a9a3eee545be2bffebd0da85c5c99c72444175&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fparakeet-tdt-0.6b-v3-Tenstorrent-Tensix%2Fc8b782b275d4cf10bda1b9bf61f844c395eec70b%2F",
+      "infohash": "3cb97e490fa4876615b0effa3c84d8925ec7a650",
+      "license": "cc-by-4.0",
+      "reviewedAt": "2026-12-10T19:29:26.817Z",
+      "infohashV2": "5b6a963542fd4cb50b546a54e7a9a3eee545be2bffebd0da85c5c99c72444175",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c8b782b275d4cf10bda1b9bf61f844c395eec70b",
+      "infohash": "3cb97e490fa4876615b0effa3c84d8925ec7a650",
+      "infohash_v2": "5b6a963542fd4cb50b546a54e7a9a3eee545be2bffebd0da85c5c99c72444175",
+      "license": "cc-by-4.0",
+      "reviewed_at": "2026-12-10T19:29:26.817Z",
+      "magnet": "magnet:?xt=urn:btih:3cb97e490fa4876615b0effa3c84d8925ec7a650&xt=urn:btmh:12205b6a963542fd4cb50b546a54e7a9a3eee545be2bffebd0da85c5c99c72444175&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fparakeet-tdt-0.6b-v3-Tenstorrent-Tensix%2Fc8b782b275d4cf10bda1b9bf61f844c395eec70b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3cb97e490fa4876615b0effa3c84d8925ec7a650&xt=urn:btmh:12205b6a963542fd4cb50b546a54e7a9a3eee545be2bffebd0da85c5c99c72444175&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fparakeet-tdt-0.6b-v3-Tenstorrent-Tensix%2Fc8b782b275d4cf10bda1b9bf61f844c395eec70b%2F"
+  ],
+  "torrents": []
+}

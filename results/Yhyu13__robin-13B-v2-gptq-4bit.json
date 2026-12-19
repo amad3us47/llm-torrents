@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yhyu13/robin-13B-v2-gptq-4bit",
+  "fetched_at": "2026-12-19T07:14:34.474458+00:00",
+  "owner": "Yhyu13",
+  "model": "robin-13B-v2-gptq-4bit",
+  "swarms": [
+    {
+      "id": "607ddfec-0671-4279-8838-cae9d3ab4265",
+      "revision": "87ae68447d5b944bc6de543c2bc358452c349563",
+      "magnet": "magnet:?xt=urn:btih:67ac52783995b2310f4415b2d8a2924177731ae8&xt=urn:btmh:1220e56e60989f7197bea1f93a2a95736c3544bb5b08ec65a1fa44d4e85f7bb1f28a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Frobin-13B-v2-gptq-4bit%2F87ae68447d5b944bc6de543c2bc358452c349563%2F",
+      "infohash": "67ac52783995b2310f4415b2d8a2924177731ae8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T07:48:31.313Z",
+      "infohashV2": "e56e60989f7197bea1f93a2a95736c3544bb5b08ec65a1fa44d4e85f7bb1f28a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "87ae68447d5b944bc6de543c2bc358452c349563",
+      "infohash": "67ac52783995b2310f4415b2d8a2924177731ae8",
+      "infohash_v2": "e56e60989f7197bea1f93a2a95736c3544bb5b08ec65a1fa44d4e85f7bb1f28a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T07:48:31.313Z",
+      "magnet": "magnet:?xt=urn:btih:67ac52783995b2310f4415b2d8a2924177731ae8&xt=urn:btmh:1220e56e60989f7197bea1f93a2a95736c3544bb5b08ec65a1fa44d4e85f7bb1f28a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Frobin-13B-v2-gptq-4bit%2F87ae68447d5b944bc6de543c2bc358452c349563%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:67ac52783995b2310f4415b2d8a2924177731ae8&xt=urn:btmh:1220e56e60989f7197bea1f93a2a95736c3544bb5b08ec65a1fa44d4e85f7bb1f28a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Frobin-13B-v2-gptq-4bit%2F87ae68447d5b944bc6de543c2bc358452c349563%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhks/act_my_task_chunk10",
+  "fetched_at": "2026-12-19T07:13:55.397775+00:00",
+  "owner": "yhks",
+  "model": "act_my_task_chunk10",
+  "swarms": [
+    {
+      "id": "51d2fdee-f68a-4be7-b9cc-798b9bed85cd",
+      "revision": "809f1c76bc29edfb4f07ebbe8f91d08aebc5c7c0",
+      "magnet": "magnet:?xt=urn:btih:9ac2f03b3a5bfe830d9b2996a231db9acc6596d2&xt=urn:btmh:1220d55ad4964846df43bbde57d56746cdd823891d5b4a32c365dd3404d6a7a6e84f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhks%2Fact_my_task_chunk10%2F809f1c76bc29edfb4f07ebbe8f91d08aebc5c7c0%2F",
+      "infohash": "9ac2f03b3a5bfe830d9b2996a231db9acc6596d2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T20:03:14.674Z",
+      "infohashV2": "d55ad4964846df43bbde57d56746cdd823891d5b4a32c365dd3404d6a7a6e84f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "809f1c76bc29edfb4f07ebbe8f91d08aebc5c7c0",
+      "infohash": "9ac2f03b3a5bfe830d9b2996a231db9acc6596d2",
+      "infohash_v2": "d55ad4964846df43bbde57d56746cdd823891d5b4a32c365dd3404d6a7a6e84f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T20:03:14.674Z",
+      "magnet": "magnet:?xt=urn:btih:9ac2f03b3a5bfe830d9b2996a231db9acc6596d2&xt=urn:btmh:1220d55ad4964846df43bbde57d56746cdd823891d5b4a32c365dd3404d6a7a6e84f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhks%2Fact_my_task_chunk10%2F809f1c76bc29edfb4f07ebbe8f91d08aebc5c7c0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9ac2f03b3a5bfe830d9b2996a231db9acc6596d2&xt=urn:btmh:1220d55ad4964846df43bbde57d56746cdd823891d5b4a32c365dd3404d6a7a6e84f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhks%2Fact_my_task_chunk10%2F809f1c76bc29edfb4f07ebbe8f91d08aebc5c7c0%2F"
+  ],
+  "torrents": []
+}

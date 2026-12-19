@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuu1ch13/Musasabi-27B",
+  "fetched_at": "2026-12-19T08:40:41.241703+00:00",
+  "owner": "yuu1ch13",
+  "model": "Musasabi-27B",
+  "swarms": [
+    {
+      "id": "f4246a20-44a5-4d12-ba2d-25e9d24ac574",
+      "revision": "6ef70c8e72ac0cce4d47c9c710b9d125357f391d",
+      "magnet": "magnet:?xt=urn:btih:b27484c34f9ba7fba6bd99060eb7306b90e09550&xt=urn:btmh:12202cce80456e467eaa92a3375e0442b38ee16c0bd7e93d8d643e583cd850188ea9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuu1ch13%2FMusasabi-27B%2F6ef70c8e72ac0cce4d47c9c710b9d125357f391d%2F",
+      "infohash": "b27484c34f9ba7fba6bd99060eb7306b90e09550",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T18:58:54.644Z",
+      "infohashV2": "2cce80456e467eaa92a3375e0442b38ee16c0bd7e93d8d643e583cd850188ea9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6ef70c8e72ac0cce4d47c9c710b9d125357f391d",
+      "infohash": "b27484c34f9ba7fba6bd99060eb7306b90e09550",
+      "infohash_v2": "2cce80456e467eaa92a3375e0442b38ee16c0bd7e93d8d643e583cd850188ea9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T18:58:54.644Z",
+      "magnet": "magnet:?xt=urn:btih:b27484c34f9ba7fba6bd99060eb7306b90e09550&xt=urn:btmh:12202cce80456e467eaa92a3375e0442b38ee16c0bd7e93d8d643e583cd850188ea9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuu1ch13%2FMusasabi-27B%2F6ef70c8e72ac0cce4d47c9c710b9d125357f391d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b27484c34f9ba7fba6bd99060eb7306b90e09550&xt=urn:btmh:12202cce80456e467eaa92a3375e0442b38ee16c0bd7e93d8d643e583cd850188ea9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuu1ch13%2FMusasabi-27B%2F6ef70c8e72ac0cce4d47c9c710b9d125357f391d%2F"
+  ],
+  "torrents": []
+}

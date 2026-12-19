@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yamada114514/AliceAI-Foundation-80B-A3B-Base-GGUF",
+  "fetched_at": "2026-12-19T06:37:47.092928+00:00",
+  "owner": "Yamada114514",
+  "model": "AliceAI-Foundation-80B-A3B-Base-GGUF",
+  "swarms": [
+    {
+      "id": "c3c079af-e806-4291-94bf-e9b16a226682",
+      "revision": "cd1cd12567febe8749773abfb9c26885df6ad853",
+      "magnet": "magnet:?xt=urn:btih:18b209e9cab97eb6965db13a6c1709de33f382ae&xt=urn:btmh:1220569a84bdea12f95f8dafc175297145da10ba75cb409746978fa0de8e0dd1b71f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamada114514%2FAliceAI-Foundation-80B-A3B-Base-GGUF%2Fcd1cd12567febe8749773abfb9c26885df6ad853%2F",
+      "infohash": "18b209e9cab97eb6965db13a6c1709de33f382ae",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T16:22:22.805Z",
+      "infohashV2": "569a84bdea12f95f8dafc175297145da10ba75cb409746978fa0de8e0dd1b71f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cd1cd12567febe8749773abfb9c26885df6ad853",
+      "infohash": "18b209e9cab97eb6965db13a6c1709de33f382ae",
+      "infohash_v2": "569a84bdea12f95f8dafc175297145da10ba75cb409746978fa0de8e0dd1b71f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T16:22:22.805Z",
+      "magnet": "magnet:?xt=urn:btih:18b209e9cab97eb6965db13a6c1709de33f382ae&xt=urn:btmh:1220569a84bdea12f95f8dafc175297145da10ba75cb409746978fa0de8e0dd1b71f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamada114514%2FAliceAI-Foundation-80B-A3B-Base-GGUF%2Fcd1cd12567febe8749773abfb9c26885df6ad853%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:18b209e9cab97eb6965db13a6c1709de33f382ae&xt=urn:btmh:1220569a84bdea12f95f8dafc175297145da10ba75cb409746978fa0de8e0dd1b71f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamada114514%2FAliceAI-Foundation-80B-A3B-Base-GGUF%2Fcd1cd12567febe8749773abfb9c26885df6ad853%2F"
+  ],
+  "torrents": []
+}

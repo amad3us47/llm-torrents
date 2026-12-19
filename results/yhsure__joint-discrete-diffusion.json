@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhsure/joint-discrete-diffusion",
+  "fetched_at": "2026-12-19T07:14:02.949655+00:00",
+  "owner": "yhsure",
+  "model": "joint-discrete-diffusion",
+  "swarms": [
+    {
+      "id": "7c21e79c-8a7e-4a65-ab14-f48322d695b5",
+      "revision": "ab6410d51b535c5535d8304ab4c3946d1a78a604",
+      "magnet": "magnet:?xt=urn:btih:7d1ea79948aaf3ea6c0bf077eaf82dcaf7135ad3&xt=urn:btmh:122010e44b1de1e6f453a07eccc4f84bec2ce2f4e01868f54d8cedf5773a03ee3b49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhsure%2Fjoint-discrete-diffusion%2Fab6410d51b535c5535d8304ab4c3946d1a78a604%2F",
+      "infohash": "7d1ea79948aaf3ea6c0bf077eaf82dcaf7135ad3",
+      "license": "mit",
+      "reviewedAt": "2026-12-18T01:54:51.892Z",
+      "infohashV2": "10e44b1de1e6f453a07eccc4f84bec2ce2f4e01868f54d8cedf5773a03ee3b49",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ab6410d51b535c5535d8304ab4c3946d1a78a604",
+      "infohash": "7d1ea79948aaf3ea6c0bf077eaf82dcaf7135ad3",
+      "infohash_v2": "10e44b1de1e6f453a07eccc4f84bec2ce2f4e01868f54d8cedf5773a03ee3b49",
+      "license": "mit",
+      "reviewed_at": "2026-12-18T01:54:51.892Z",
+      "magnet": "magnet:?xt=urn:btih:7d1ea79948aaf3ea6c0bf077eaf82dcaf7135ad3&xt=urn:btmh:122010e44b1de1e6f453a07eccc4f84bec2ce2f4e01868f54d8cedf5773a03ee3b49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhsure%2Fjoint-discrete-diffusion%2Fab6410d51b535c5535d8304ab4c3946d1a78a604%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7d1ea79948aaf3ea6c0bf077eaf82dcaf7135ad3&xt=urn:btmh:122010e44b1de1e6f453a07eccc4f84bec2ce2f4e01868f54d8cedf5773a03ee3b49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhsure%2Fjoint-discrete-diffusion%2Fab6410d51b535c5535d8304ab4c3946d1a78a604%2F"
+  ],
+  "torrents": []
+}

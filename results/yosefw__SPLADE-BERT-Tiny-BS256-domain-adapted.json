@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosefw/SPLADE-BERT-Tiny-BS256-domain-adapted",
+  "fetched_at": "2026-12-19T07:45:49.479118+00:00",
+  "owner": "yosefw",
+  "model": "SPLADE-BERT-Tiny-BS256-domain-adapted",
+  "swarms": [
+    {
+      "id": "52b31e13-3b5e-4fdf-a410-d90864940438",
+      "revision": "7c51c73af0222b91f2889b6498984cc5aa51436b",
+      "magnet": "magnet:?xt=urn:btih:fd2948fd075796718095b56c7b0e60a4f1bed04c&xt=urn:btmh:12207e4a428946a37e559a5707e59ffc239ec2dce8809d117140a5b3e3d7806b40b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FSPLADE-BERT-Tiny-BS256-domain-adapted%2F7c51c73af0222b91f2889b6498984cc5aa51436b%2F",
+      "infohash": "fd2948fd075796718095b56c7b0e60a4f1bed04c",
+      "license": "mit",
+      "reviewedAt": "2026-10-31T20:50:26.752Z",
+      "infohashV2": "7e4a428946a37e559a5707e59ffc239ec2dce8809d117140a5b3e3d7806b40b2",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7c51c73af0222b91f2889b6498984cc5aa51436b",
+      "infohash": "fd2948fd075796718095b56c7b0e60a4f1bed04c",
+      "infohash_v2": "7e4a428946a37e559a5707e59ffc239ec2dce8809d117140a5b3e3d7806b40b2",
+      "license": "mit",
+      "reviewed_at": "2026-10-31T20:50:26.752Z",
+      "magnet": "magnet:?xt=urn:btih:fd2948fd075796718095b56c7b0e60a4f1bed04c&xt=urn:btmh:12207e4a428946a37e559a5707e59ffc239ec2dce8809d117140a5b3e3d7806b40b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FSPLADE-BERT-Tiny-BS256-domain-adapted%2F7c51c73af0222b91f2889b6498984cc5aa51436b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fd2948fd075796718095b56c7b0e60a4f1bed04c&xt=urn:btmh:12207e4a428946a37e559a5707e59ffc239ec2dce8809d117140a5b3e3d7806b40b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FSPLADE-BERT-Tiny-BS256-domain-adapted%2F7c51c73af0222b91f2889b6498984cc5aa51436b%2F"
+  ],
+  "torrents": []
+}

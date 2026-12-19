@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-8B-NVFP4",
+  "fetched_at": "2026-12-19T06:12:16.686838+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-8B-NVFP4",
+  "swarms": [
+    {
+      "id": "b0dc7978-1ded-4b6a-87ee-a6c0dd070022",
+      "revision": "2334aa897742f609c6d9fd21719dccf674f9067b",
+      "magnet": "magnet:?xt=urn:btih:cb197c032707bd7eb5b17b37f5e5a6b3c32920ce&xt=urn:btmh:12208fec8f7d6ed6f2c4a7614657ba97d2472852a64d092a909272cf084e3c32507b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-8B-NVFP4%2F2334aa897742f609c6d9fd21719dccf674f9067b%2F",
+      "infohash": "cb197c032707bd7eb5b17b37f5e5a6b3c32920ce",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:44:22.565Z",
+      "infohashV2": "8fec8f7d6ed6f2c4a7614657ba97d2472852a64d092a909272cf084e3c32507b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2334aa897742f609c6d9fd21719dccf674f9067b",
+      "infohash": "cb197c032707bd7eb5b17b37f5e5a6b3c32920ce",
+      "infohash_v2": "8fec8f7d6ed6f2c4a7614657ba97d2472852a64d092a909272cf084e3c32507b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:44:22.565Z",
+      "magnet": "magnet:?xt=urn:btih:cb197c032707bd7eb5b17b37f5e5a6b3c32920ce&xt=urn:btmh:12208fec8f7d6ed6f2c4a7614657ba97d2472852a64d092a909272cf084e3c32507b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-8B-NVFP4%2F2334aa897742f609c6d9fd21719dccf674f9067b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cb197c032707bd7eb5b17b37f5e5a6b3c32920ce&xt=urn:btmh:12208fec8f7d6ed6f2c4a7614657ba97d2472852a64d092a909272cf084e3c32507b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-8B-NVFP4%2F2334aa897742f609c6d9fd21719dccf674f9067b%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youchun/elec5690-docker",
+  "fetched_at": "2026-12-19T07:48:17.273527+00:00",
+  "owner": "youchun",
+  "model": "elec5690-docker",
+  "swarms": [
+    {
+      "id": "997e176e-2e59-4d8f-8bf5-c629508b4679",
+      "revision": "2a7a688e96e1a7b0793a037da55d55304c21fdc4",
+      "magnet": "magnet:?xt=urn:btih:3fb438117c426718573d1cd1539c786e971868eb&xt=urn:btmh:122074c1f341cc88b362bd4c73f32b769460626640a6d2041e94e4f716b8984c4685&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouchun%2Felec5690-docker%2F2a7a688e96e1a7b0793a037da55d55304c21fdc4%2F",
+      "infohash": "3fb438117c426718573d1cd1539c786e971868eb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T14:15:08.657Z",
+      "infohashV2": "74c1f341cc88b362bd4c73f32b769460626640a6d2041e94e4f716b8984c4685",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2a7a688e96e1a7b0793a037da55d55304c21fdc4",
+      "infohash": "3fb438117c426718573d1cd1539c786e971868eb",
+      "infohash_v2": "74c1f341cc88b362bd4c73f32b769460626640a6d2041e94e4f716b8984c4685",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T14:15:08.657Z",
+      "magnet": "magnet:?xt=urn:btih:3fb438117c426718573d1cd1539c786e971868eb&xt=urn:btmh:122074c1f341cc88b362bd4c73f32b769460626640a6d2041e94e4f716b8984c4685&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouchun%2Felec5690-docker%2F2a7a688e96e1a7b0793a037da55d55304c21fdc4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3fb438117c426718573d1cd1539c786e971868eb&xt=urn:btmh:122074c1f341cc88b362bd4c73f32b769460626640a6d2041e94e4f716b8984c4685&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyouchun%2Felec5690-docker%2F2a7a688e96e1a7b0793a037da55d55304c21fdc4%2F"
+  ],
+  "torrents": []
+}

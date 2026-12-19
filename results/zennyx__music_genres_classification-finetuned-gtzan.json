@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zennyx/music_genres_classification-finetuned-gtzan",
+  "fetched_at": "2026-12-19T09:16:13.672815+00:00",
+  "owner": "zennyx",
+  "model": "music_genres_classification-finetuned-gtzan",
+  "swarms": [
+    {
+      "id": "95e2971d-0591-415a-8c8a-1301a0b40c7b",
+      "revision": "ed52a2657364a77e845077cefea363dda4930364",
+      "magnet": "magnet:?xt=urn:btih:7ff56d54f5d0f104ee8ececf5f423a3d164aaae5&xt=urn:btmh:12202a56adb586449df572e212a81edf066a31d7f771b3a6566b34337d0c68db2e4e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzennyx%2Fmusic_genres_classification-finetuned-gtzan%2Fed52a2657364a77e845077cefea363dda4930364%2F",
+      "infohash": "7ff56d54f5d0f104ee8ececf5f423a3d164aaae5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T15:31:34.197Z",
+      "infohashV2": "2a56adb586449df572e212a81edf066a31d7f771b3a6566b34337d0c68db2e4e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ed52a2657364a77e845077cefea363dda4930364",
+      "infohash": "7ff56d54f5d0f104ee8ececf5f423a3d164aaae5",
+      "infohash_v2": "2a56adb586449df572e212a81edf066a31d7f771b3a6566b34337d0c68db2e4e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T15:31:34.197Z",
+      "magnet": "magnet:?xt=urn:btih:7ff56d54f5d0f104ee8ececf5f423a3d164aaae5&xt=urn:btmh:12202a56adb586449df572e212a81edf066a31d7f771b3a6566b34337d0c68db2e4e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzennyx%2Fmusic_genres_classification-finetuned-gtzan%2Fed52a2657364a77e845077cefea363dda4930364%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7ff56d54f5d0f104ee8ececf5f423a3d164aaae5&xt=urn:btmh:12202a56adb586449df572e212a81edf066a31d7f771b3a6566b34337d0c68db2e4e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzennyx%2Fmusic_genres_classification-finetuned-gtzan%2Fed52a2657364a77e845077cefea363dda4930364%2F"
+  ],
+  "torrents": []
+}

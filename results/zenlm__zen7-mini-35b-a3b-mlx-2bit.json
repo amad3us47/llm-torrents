@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen7-mini-35b-a3b-mlx-2bit",
+  "fetched_at": "2026-12-19T09:15:18.012333+00:00",
+  "owner": "zenlm",
+  "model": "zen7-mini-35b-a3b-mlx-2bit",
+  "swarms": [
+    {
+      "id": "ba4e668c-fa39-4e4d-9f05-31668b3ff379",
+      "revision": "7f7061e5d1d7d3e61f74c81ce1bb65479c344cdb",
+      "magnet": "magnet:?xt=urn:btih:afa84e1d431480cd9cd43b1080aa8f36f6bc1ce6&xt=urn:btmh:1220f4b329e89bdebbc0bfbbe9adbbefaaf8031e179d1bc497d0bae461544a53571c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-mini-35b-a3b-mlx-2bit%2F7f7061e5d1d7d3e61f74c81ce1bb65479c344cdb%2F",
+      "infohash": "afa84e1d431480cd9cd43b1080aa8f36f6bc1ce6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T04:20:18.184Z",
+      "infohashV2": "f4b329e89bdebbc0bfbbe9adbbefaaf8031e179d1bc497d0bae461544a53571c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7f7061e5d1d7d3e61f74c81ce1bb65479c344cdb",
+      "infohash": "afa84e1d431480cd9cd43b1080aa8f36f6bc1ce6",
+      "infohash_v2": "f4b329e89bdebbc0bfbbe9adbbefaaf8031e179d1bc497d0bae461544a53571c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T04:20:18.184Z",
+      "magnet": "magnet:?xt=urn:btih:afa84e1d431480cd9cd43b1080aa8f36f6bc1ce6&xt=urn:btmh:1220f4b329e89bdebbc0bfbbe9adbbefaaf8031e179d1bc497d0bae461544a53571c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-mini-35b-a3b-mlx-2bit%2F7f7061e5d1d7d3e61f74c81ce1bb65479c344cdb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:afa84e1d431480cd9cd43b1080aa8f36f6bc1ce6&xt=urn:btmh:1220f4b329e89bdebbc0bfbbe9adbbefaaf8031e179d1bc497d0bae461544a53571c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen7-mini-35b-a3b-mlx-2bit%2F7f7061e5d1d7d3e61f74c81ce1bb65479c344cdb%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/whisper-tiny-QC",
+  "fetched_at": "2026-12-19T06:19:04.728343+00:00",
+  "owner": "Xylolabs",
+  "model": "whisper-tiny-QC",
+  "swarms": [
+    {
+      "id": "5d74020d-1373-4ffb-a021-5f86d34cef6f",
+      "revision": "1397bf2b704d5f8d222bf85353c855c9b86e4646",
+      "magnet": "magnet:?xt=urn:btih:bd68629a0d272e7c52b2252d6267ba866f82f788&xt=urn:btmh:12209f509537b4f4f3f189638fa60cc1b82a596225b0b0b85fbeaeec5c1c8dab90f2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-tiny-QC%2F1397bf2b704d5f8d222bf85353c855c9b86e4646%2F",
+      "infohash": "bd68629a0d272e7c52b2252d6267ba866f82f788",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T13:10:40.762Z",
+      "infohashV2": "9f509537b4f4f3f189638fa60cc1b82a596225b0b0b85fbeaeec5c1c8dab90f2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1397bf2b704d5f8d222bf85353c855c9b86e4646",
+      "infohash": "bd68629a0d272e7c52b2252d6267ba866f82f788",
+      "infohash_v2": "9f509537b4f4f3f189638fa60cc1b82a596225b0b0b85fbeaeec5c1c8dab90f2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T13:10:40.762Z",
+      "magnet": "magnet:?xt=urn:btih:bd68629a0d272e7c52b2252d6267ba866f82f788&xt=urn:btmh:12209f509537b4f4f3f189638fa60cc1b82a596225b0b0b85fbeaeec5c1c8dab90f2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-tiny-QC%2F1397bf2b704d5f8d222bf85353c855c9b86e4646%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bd68629a0d272e7c52b2252d6267ba866f82f788&xt=urn:btmh:12209f509537b4f4f3f189638fa60cc1b82a596225b0b0b85fbeaeec5c1c8dab90f2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-tiny-QC%2F1397bf2b704d5f8d222bf85353c855c9b86e4646%2F"
+  ],
+  "torrents": []
+}

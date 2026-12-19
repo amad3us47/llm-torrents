@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yulan-team/YuLan-Chat-2-13b-fp16",
+  "fetched_at": "2026-12-19T08:32:39.551981+00:00",
+  "owner": "yulan-team",
+  "model": "YuLan-Chat-2-13b-fp16",
+  "swarms": [
+    {
+      "id": "9a1ab427-e074-44ae-be91-4cb2e3014394",
+      "revision": "85959c27ee413d03425ab0fd3dbce9dce7204340",
+      "magnet": "magnet:?xt=urn:btih:c0848bac0ee17075a90ddad173ad673ec5981001&xt=urn:btmh:12209cb2d3b36bbe6a5fdc8377e3e1421e59f8bdacb9e1da04bc1cce004e58189f2f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Chat-2-13b-fp16%2F85959c27ee413d03425ab0fd3dbce9dce7204340%2F",
+      "infohash": "c0848bac0ee17075a90ddad173ad673ec5981001",
+      "license": "mit",
+      "reviewedAt": "2026-12-01T00:40:17.799Z",
+      "infohashV2": "9cb2d3b36bbe6a5fdc8377e3e1421e59f8bdacb9e1da04bc1cce004e58189f2f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "85959c27ee413d03425ab0fd3dbce9dce7204340",
+      "infohash": "c0848bac0ee17075a90ddad173ad673ec5981001",
+      "infohash_v2": "9cb2d3b36bbe6a5fdc8377e3e1421e59f8bdacb9e1da04bc1cce004e58189f2f",
+      "license": "mit",
+      "reviewed_at": "2026-12-01T00:40:17.799Z",
+      "magnet": "magnet:?xt=urn:btih:c0848bac0ee17075a90ddad173ad673ec5981001&xt=urn:btmh:12209cb2d3b36bbe6a5fdc8377e3e1421e59f8bdacb9e1da04bc1cce004e58189f2f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Chat-2-13b-fp16%2F85959c27ee413d03425ab0fd3dbce9dce7204340%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c0848bac0ee17075a90ddad173ad673ec5981001&xt=urn:btmh:12209cb2d3b36bbe6a5fdc8377e3e1421e59f8bdacb9e1da04bc1cce004e58189f2f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyulan-team%2FYuLan-Chat-2-13b-fp16%2F85959c27ee413d03425ab0fd3dbce9dce7204340%2F"
+  ],
+  "torrents": []
+}

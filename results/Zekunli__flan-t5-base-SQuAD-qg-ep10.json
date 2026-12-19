@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zekunli/flan-t5-base-SQuAD-qg-ep10",
+  "fetched_at": "2026-12-19T09:08:42.685545+00:00",
+  "owner": "Zekunli",
+  "model": "flan-t5-base-SQuAD-qg-ep10",
+  "swarms": [
+    {
+      "id": "8dbbb61a-a3d5-4c80-a3fd-8dd602d15030",
+      "revision": "d37711cd1b44530f415e7ac640dfd705e4ae08c1",
+      "magnet": "magnet:?xt=urn:btih:0a84bc5bb1b6a4921440e7b912607e1b68365ae0&xt=urn:btmh:1220d3ad0ef9037b3e621c0208502accee729da2626337a71bad4e44af85b3a7243a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-base-SQuAD-qg-ep10%2Fd37711cd1b44530f415e7ac640dfd705e4ae08c1%2F",
+      "infohash": "0a84bc5bb1b6a4921440e7b912607e1b68365ae0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T03:20:57.123Z",
+      "infohashV2": "d3ad0ef9037b3e621c0208502accee729da2626337a71bad4e44af85b3a7243a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d37711cd1b44530f415e7ac640dfd705e4ae08c1",
+      "infohash": "0a84bc5bb1b6a4921440e7b912607e1b68365ae0",
+      "infohash_v2": "d3ad0ef9037b3e621c0208502accee729da2626337a71bad4e44af85b3a7243a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T03:20:57.123Z",
+      "magnet": "magnet:?xt=urn:btih:0a84bc5bb1b6a4921440e7b912607e1b68365ae0&xt=urn:btmh:1220d3ad0ef9037b3e621c0208502accee729da2626337a71bad4e44af85b3a7243a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-base-SQuAD-qg-ep10%2Fd37711cd1b44530f415e7ac640dfd705e4ae08c1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0a84bc5bb1b6a4921440e7b912607e1b68365ae0&xt=urn:btmh:1220d3ad0ef9037b3e621c0208502accee729da2626337a71bad4e44af85b3a7243a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Fflan-t5-base-SQuAD-qg-ep10%2Fd37711cd1b44530f415e7ac640dfd705e4ae08c1%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerocopyeng/gemma-4-26b-a4b-mast-planning-stages",
+  "fetched_at": "2026-12-19T09:21:21.316141+00:00",
+  "owner": "zerocopyeng",
+  "model": "gemma-4-26b-a4b-mast-planning-stages",
+  "swarms": [
+    {
+      "id": "3861584a-5b07-4880-80ce-69332e1ef95d",
+      "revision": "eba73039dd5e2650fa0732616b40cc82b6203487",
+      "magnet": "magnet:?xt=urn:btih:60dbe19f8f2481d111f0d610e2ebd866723ff312&xt=urn:btmh:12205cf5100c5eed59f5e2c564575d4de7ef37dbf89f80419d7ef811eb69a6d56571&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerocopyeng%2Fgemma-4-26b-a4b-mast-planning-stages%2Feba73039dd5e2650fa0732616b40cc82b6203487%2F",
+      "infohash": "60dbe19f8f2481d111f0d610e2ebd866723ff312",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T16:04:08.618Z",
+      "infohashV2": "5cf5100c5eed59f5e2c564575d4de7ef37dbf89f80419d7ef811eb69a6d56571",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eba73039dd5e2650fa0732616b40cc82b6203487",
+      "infohash": "60dbe19f8f2481d111f0d610e2ebd866723ff312",
+      "infohash_v2": "5cf5100c5eed59f5e2c564575d4de7ef37dbf89f80419d7ef811eb69a6d56571",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T16:04:08.618Z",
+      "magnet": "magnet:?xt=urn:btih:60dbe19f8f2481d111f0d610e2ebd866723ff312&xt=urn:btmh:12205cf5100c5eed59f5e2c564575d4de7ef37dbf89f80419d7ef811eb69a6d56571&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerocopyeng%2Fgemma-4-26b-a4b-mast-planning-stages%2Feba73039dd5e2650fa0732616b40cc82b6203487%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:60dbe19f8f2481d111f0d610e2ebd866723ff312&xt=urn:btmh:12205cf5100c5eed59f5e2c564575d4de7ef37dbf89f80419d7ef811eb69a6d56571&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerocopyeng%2Fgemma-4-26b-a4b-mast-planning-stages%2Feba73039dd5e2650fa0732616b40cc82b6203487%2F"
+  ],
+  "torrents": []
+}

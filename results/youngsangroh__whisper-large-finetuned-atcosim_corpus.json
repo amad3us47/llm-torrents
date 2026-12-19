@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youngsangroh/whisper-large-finetuned-atcosim_corpus",
+  "fetched_at": "2026-12-19T07:51:10.293293+00:00",
+  "owner": "youngsangroh",
+  "model": "whisper-large-finetuned-atcosim_corpus",
+  "swarms": [
+    {
+      "id": "60aecb01-b9de-4ff9-af28-6e105331e4e8",
+      "revision": "e4898a1dbf0a3e524cb6fc5463a029c4499929e2",
+      "magnet": "magnet:?xt=urn:btih:d9425d4c6f8a657ac089d8cae98695ed70688313&xt=urn:btmh:122050a12fa1d52c59dc023fc6a3653801a0d0ec3e017b2f1b5122b8a7eeecb91638&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungsangroh%2Fwhisper-large-finetuned-atcosim_corpus%2Fe4898a1dbf0a3e524cb6fc5463a029c4499929e2%2F",
+      "infohash": "d9425d4c6f8a657ac089d8cae98695ed70688313",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:54:20.310Z",
+      "infohashV2": "50a12fa1d52c59dc023fc6a3653801a0d0ec3e017b2f1b5122b8a7eeecb91638",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e4898a1dbf0a3e524cb6fc5463a029c4499929e2",
+      "infohash": "d9425d4c6f8a657ac089d8cae98695ed70688313",
+      "infohash_v2": "50a12fa1d52c59dc023fc6a3653801a0d0ec3e017b2f1b5122b8a7eeecb91638",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:54:20.310Z",
+      "magnet": "magnet:?xt=urn:btih:d9425d4c6f8a657ac089d8cae98695ed70688313&xt=urn:btmh:122050a12fa1d52c59dc023fc6a3653801a0d0ec3e017b2f1b5122b8a7eeecb91638&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungsangroh%2Fwhisper-large-finetuned-atcosim_corpus%2Fe4898a1dbf0a3e524cb6fc5463a029c4499929e2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d9425d4c6f8a657ac089d8cae98695ed70688313&xt=urn:btmh:122050a12fa1d52c59dc023fc6a3653801a0d0ec3e017b2f1b5122b8a7eeecb91638&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoungsangroh%2Fwhisper-large-finetuned-atcosim_corpus%2Fe4898a1dbf0a3e524cb6fc5463a029c4499929e2%2F"
+  ],
+  "torrents": []
+}

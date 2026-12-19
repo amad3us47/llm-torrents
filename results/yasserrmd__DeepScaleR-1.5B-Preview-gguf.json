@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/DeepScaleR-1.5B-Preview-gguf",
+  "fetched_at": "2026-12-19T06:53:26.204744+00:00",
+  "owner": "yasserrmd",
+  "model": "DeepScaleR-1.5B-Preview-gguf",
+  "swarms": [
+    {
+      "id": "5b9bf0f0-c4fc-4018-b83e-d326d9bb09c0",
+      "revision": "e0025cdd49b5ba896f1373e7d726ee2482d87d26",
+      "magnet": "magnet:?xt=urn:btih:fae5ea16297d15ca04f3154b570ca3e4a501c912&xt=urn:btmh:12205615e0f8ed759f6e7cc6d607b961ac461206bbfb407313dc7531732a4ebf4413&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FDeepScaleR-1.5B-Preview-gguf%2Fe0025cdd49b5ba896f1373e7d726ee2482d87d26%2F",
+      "infohash": "fae5ea16297d15ca04f3154b570ca3e4a501c912",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:53:38.790Z",
+      "infohashV2": "5615e0f8ed759f6e7cc6d607b961ac461206bbfb407313dc7531732a4ebf4413",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e0025cdd49b5ba896f1373e7d726ee2482d87d26",
+      "infohash": "fae5ea16297d15ca04f3154b570ca3e4a501c912",
+      "infohash_v2": "5615e0f8ed759f6e7cc6d607b961ac461206bbfb407313dc7531732a4ebf4413",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:53:38.790Z",
+      "magnet": "magnet:?xt=urn:btih:fae5ea16297d15ca04f3154b570ca3e4a501c912&xt=urn:btmh:12205615e0f8ed759f6e7cc6d607b961ac461206bbfb407313dc7531732a4ebf4413&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FDeepScaleR-1.5B-Preview-gguf%2Fe0025cdd49b5ba896f1373e7d726ee2482d87d26%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fae5ea16297d15ca04f3154b570ca3e4a501c912&xt=urn:btmh:12205615e0f8ed759f6e7cc6d607b961ac461206bbfb407313dc7531732a4ebf4413&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2FDeepScaleR-1.5B-Preview-gguf%2Fe0025cdd49b5ba896f1373e7d726ee2482d87d26%2F"
+  ],
+  "torrents": []
+}

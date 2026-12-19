@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YKXBCi/vit-base-patch16-224-in21k-ucSat",
+  "fetched_at": "2026-12-19T07:28:48.169453+00:00",
+  "owner": "YKXBCi",
+  "model": "vit-base-patch16-224-in21k-ucSat",
+  "swarms": [
+    {
+      "id": "ca6b174c-4811-4298-814f-4585a99a1aac",
+      "revision": "8c1cc9e578067d339cf60349dd453a1acadd1dec",
+      "magnet": "magnet:?xt=urn:btih:d44126f8ff1cc15083d663c12b9daa42d8bc6e97&xt=urn:btmh:1220dc0167f6ebfa80957da7125e0bf36a1f3dc64798887c15a7bd574b39c7a59e0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYKXBCi%2Fvit-base-patch16-224-in21k-ucSat%2F8c1cc9e578067d339cf60349dd453a1acadd1dec%2F",
+      "infohash": "d44126f8ff1cc15083d663c12b9daa42d8bc6e97",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T01:19:50.681Z",
+      "infohashV2": "dc0167f6ebfa80957da7125e0bf36a1f3dc64798887c15a7bd574b39c7a59e0c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8c1cc9e578067d339cf60349dd453a1acadd1dec",
+      "infohash": "d44126f8ff1cc15083d663c12b9daa42d8bc6e97",
+      "infohash_v2": "dc0167f6ebfa80957da7125e0bf36a1f3dc64798887c15a7bd574b39c7a59e0c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T01:19:50.681Z",
+      "magnet": "magnet:?xt=urn:btih:d44126f8ff1cc15083d663c12b9daa42d8bc6e97&xt=urn:btmh:1220dc0167f6ebfa80957da7125e0bf36a1f3dc64798887c15a7bd574b39c7a59e0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYKXBCi%2Fvit-base-patch16-224-in21k-ucSat%2F8c1cc9e578067d339cf60349dd453a1acadd1dec%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d44126f8ff1cc15083d663c12b9daa42d8bc6e97&xt=urn:btmh:1220dc0167f6ebfa80957da7125e0bf36a1f3dc64798887c15a7bd574b39c7a59e0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYKXBCi%2Fvit-base-patch16-224-in21k-ucSat%2F8c1cc9e578067d339cf60349dd453a1acadd1dec%2F"
+  ],
+  "torrents": []
+}

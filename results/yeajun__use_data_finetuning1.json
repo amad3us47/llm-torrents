@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeajun/use_data_finetuning1",
+  "fetched_at": "2026-12-19T07:01:30.150214+00:00",
+  "owner": "yeajun",
+  "model": "use_data_finetuning1",
+  "swarms": [
+    {
+      "id": "7c59b626-d2ca-43e8-b94e-89b269494027",
+      "revision": "e2869d761cf3f8e3854a4de35d693d17d30af594",
+      "magnet": "magnet:?xt=urn:btih:d2fc3b1ab66a9c5c0265fa7dcc41fd37d6481a5f&xt=urn:btmh:1220bd73302368ef5c3db2c362f1a141926a20a316c7c5797064a83d8e9dd2b2c863&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeajun%2Fuse_data_finetuning1%2Fe2869d761cf3f8e3854a4de35d693d17d30af594%2F",
+      "infohash": "d2fc3b1ab66a9c5c0265fa7dcc41fd37d6481a5f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T01:03:01.077Z",
+      "infohashV2": "bd73302368ef5c3db2c362f1a141926a20a316c7c5797064a83d8e9dd2b2c863",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e2869d761cf3f8e3854a4de35d693d17d30af594",
+      "infohash": "d2fc3b1ab66a9c5c0265fa7dcc41fd37d6481a5f",
+      "infohash_v2": "bd73302368ef5c3db2c362f1a141926a20a316c7c5797064a83d8e9dd2b2c863",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T01:03:01.077Z",
+      "magnet": "magnet:?xt=urn:btih:d2fc3b1ab66a9c5c0265fa7dcc41fd37d6481a5f&xt=urn:btmh:1220bd73302368ef5c3db2c362f1a141926a20a316c7c5797064a83d8e9dd2b2c863&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeajun%2Fuse_data_finetuning1%2Fe2869d761cf3f8e3854a4de35d693d17d30af594%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d2fc3b1ab66a9c5c0265fa7dcc41fd37d6481a5f&xt=urn:btmh:1220bd73302368ef5c3db2c362f1a141926a20a316c7c5797064a83d8e9dd2b2c863&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeajun%2Fuse_data_finetuning1%2Fe2869d761cf3f8e3854a4de35d693d17d30af594%2F"
+  ],
+  "torrents": []
+}

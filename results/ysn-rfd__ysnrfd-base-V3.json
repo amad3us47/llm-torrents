@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/ysnrfd-base-V3",
+  "fetched_at": "2026-12-19T08:15:07.502782+00:00",
+  "owner": "ysn-rfd",
+  "model": "ysnrfd-base-V3",
+  "swarms": [
+    {
+      "id": "cdab925a-f418-4fd8-8893-487549770aec",
+      "revision": "10ef4875bafd396d14b1ba5fb8de1424c81ff69d",
+      "magnet": "magnet:?xt=urn:btih:3f01566beb1658804caad53469f1302003d7e501&xt=urn:btmh:1220aa50bed3b36b3fe2ef34c454254f8f473b999744b4346eb444219fa0a2d53c1e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fysnrfd-base-V3%2F10ef4875bafd396d14b1ba5fb8de1424c81ff69d%2F",
+      "infohash": "3f01566beb1658804caad53469f1302003d7e501",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T18:34:05.118Z",
+      "infohashV2": "aa50bed3b36b3fe2ef34c454254f8f473b999744b4346eb444219fa0a2d53c1e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "10ef4875bafd396d14b1ba5fb8de1424c81ff69d",
+      "infohash": "3f01566beb1658804caad53469f1302003d7e501",
+      "infohash_v2": "aa50bed3b36b3fe2ef34c454254f8f473b999744b4346eb444219fa0a2d53c1e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T18:34:05.118Z",
+      "magnet": "magnet:?xt=urn:btih:3f01566beb1658804caad53469f1302003d7e501&xt=urn:btmh:1220aa50bed3b36b3fe2ef34c454254f8f473b999744b4346eb444219fa0a2d53c1e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fysnrfd-base-V3%2F10ef4875bafd396d14b1ba5fb8de1424c81ff69d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3f01566beb1658804caad53469f1302003d7e501&xt=urn:btmh:1220aa50bed3b36b3fe2ef34c454254f8f473b999744b4346eb444219fa0a2d53c1e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fysnrfd-base-V3%2F10ef4875bafd396d14b1ba5fb8de1424c81ff69d%2F"
+  ],
+  "torrents": []
+}

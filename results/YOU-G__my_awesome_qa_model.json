@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOU-G/my_awesome_qa_model",
+  "fetched_at": "2026-12-19T07:48:30.668911+00:00",
+  "owner": "YOU-G",
+  "model": "my_awesome_qa_model",
+  "swarms": [
+    {
+      "id": "de87076d-f157-4f4d-b29f-5717ec06e2f1",
+      "revision": "11bc20237d49c99a439d0dbc96526e03a5f83fef",
+      "magnet": "magnet:?xt=urn:btih:690600cc4b871893ea6e39285080ae6557cfe1ec&xt=urn:btmh:122024b2eed4131f37288d11886387b90174c11ea98068f4b6cb9f322179aa099fa4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOU-G%2Fmy_awesome_qa_model%2F11bc20237d49c99a439d0dbc96526e03a5f83fef%2F",
+      "infohash": "690600cc4b871893ea6e39285080ae6557cfe1ec",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T09:10:01.106Z",
+      "infohashV2": "24b2eed4131f37288d11886387b90174c11ea98068f4b6cb9f322179aa099fa4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "11bc20237d49c99a439d0dbc96526e03a5f83fef",
+      "infohash": "690600cc4b871893ea6e39285080ae6557cfe1ec",
+      "infohash_v2": "24b2eed4131f37288d11886387b90174c11ea98068f4b6cb9f322179aa099fa4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T09:10:01.106Z",
+      "magnet": "magnet:?xt=urn:btih:690600cc4b871893ea6e39285080ae6557cfe1ec&xt=urn:btmh:122024b2eed4131f37288d11886387b90174c11ea98068f4b6cb9f322179aa099fa4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOU-G%2Fmy_awesome_qa_model%2F11bc20237d49c99a439d0dbc96526e03a5f83fef%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:690600cc4b871893ea6e39285080ae6557cfe1ec&xt=urn:btmh:122024b2eed4131f37288d11886387b90174c11ea98068f4b6cb9f322179aa099fa4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOU-G%2Fmy_awesome_qa_model%2F11bc20237d49c99a439d0dbc96526e03a5f83fef%2F"
+  ],
+  "torrents": []
+}

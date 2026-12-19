@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/turkish-gpt2-large-750m-instruct-v0.1",
+  "fetched_at": "2026-12-19T08:19:41.001990+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "turkish-gpt2-large-750m-instruct-v0.1",
+  "swarms": [
+    {
+      "id": "0a654045-da71-47d7-b95f-18604e5acceb",
+      "revision": "7b0f8554ee38e5c3ab273700de5f414544ca7875",
+      "magnet": "magnet:?xt=urn:btih:4e80fbcc9fcb63904f41d450a7400a47499875ac&xt=urn:btmh:12209858188bf28df86c41e35391655e6c37305c5dcf3376d538a06292dcfbaeb0bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-gpt2-large-750m-instruct-v0.1%2F7b0f8554ee38e5c3ab273700de5f414544ca7875%2F",
+      "infohash": "4e80fbcc9fcb63904f41d450a7400a47499875ac",
+      "license": "mit",
+      "reviewedAt": "2026-11-17T06:15:11.889Z",
+      "infohashV2": "9858188bf28df86c41e35391655e6c37305c5dcf3376d538a06292dcfbaeb0bf",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7b0f8554ee38e5c3ab273700de5f414544ca7875",
+      "infohash": "4e80fbcc9fcb63904f41d450a7400a47499875ac",
+      "infohash_v2": "9858188bf28df86c41e35391655e6c37305c5dcf3376d538a06292dcfbaeb0bf",
+      "license": "mit",
+      "reviewed_at": "2026-11-17T06:15:11.889Z",
+      "magnet": "magnet:?xt=urn:btih:4e80fbcc9fcb63904f41d450a7400a47499875ac&xt=urn:btmh:12209858188bf28df86c41e35391655e6c37305c5dcf3376d538a06292dcfbaeb0bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-gpt2-large-750m-instruct-v0.1%2F7b0f8554ee38e5c3ab273700de5f414544ca7875%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4e80fbcc9fcb63904f41d450a7400a47499875ac&xt=urn:btmh:12209858188bf28df86c41e35391655e6c37305c5dcf3376d538a06292dcfbaeb0bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-gpt2-large-750m-instruct-v0.1%2F7b0f8554ee38e5c3ab273700de5f414544ca7875%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangheng/ogb_te_finetuned",
+  "fetched_at": "2026-12-19T06:43:48.691122+00:00",
+  "owner": "yangheng",
+  "model": "ogb_te_finetuned",
+  "swarms": [
+    {
+      "id": "3a54de88-3bf9-4501-a1ac-5ea334a85a0b",
+      "revision": "de0ad5ac91f4c146949ba1177ffa0de9502f50d7",
+      "magnet": "magnet:?xt=urn:btih:240a88de44bd8056c71a0853a5f4b07838622991&xt=urn:btmh:1220d3b6965987c54d311c4c369c2d0fe60108fe55c70959d8eab0943d35681f72e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2Fogb_te_finetuned%2Fde0ad5ac91f4c146949ba1177ffa0de9502f50d7%2F",
+      "infohash": "240a88de44bd8056c71a0853a5f4b07838622991",
+      "license": "mit",
+      "reviewedAt": "2026-11-28T02:49:04.466Z",
+      "infohashV2": "d3b6965987c54d311c4c369c2d0fe60108fe55c70959d8eab0943d35681f72e3",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "de0ad5ac91f4c146949ba1177ffa0de9502f50d7",
+      "infohash": "240a88de44bd8056c71a0853a5f4b07838622991",
+      "infohash_v2": "d3b6965987c54d311c4c369c2d0fe60108fe55c70959d8eab0943d35681f72e3",
+      "license": "mit",
+      "reviewed_at": "2026-11-28T02:49:04.466Z",
+      "magnet": "magnet:?xt=urn:btih:240a88de44bd8056c71a0853a5f4b07838622991&xt=urn:btmh:1220d3b6965987c54d311c4c369c2d0fe60108fe55c70959d8eab0943d35681f72e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2Fogb_te_finetuned%2Fde0ad5ac91f4c146949ba1177ffa0de9502f50d7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:240a88de44bd8056c71a0853a5f4b07838622991&xt=urn:btmh:1220d3b6965987c54d311c4c369c2d0fe60108fe55c70959d8eab0943d35681f72e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2Fogb_te_finetuned%2Fde0ad5ac91f4c146949ba1177ffa0de9502f50d7%2F"
+  ],
+  "torrents": []
+}

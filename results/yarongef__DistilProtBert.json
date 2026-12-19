@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yarongef/DistilProtBert",
+  "fetched_at": "2026-12-19T06:49:45.047460+00:00",
+  "owner": "yarongef",
+  "model": "DistilProtBert",
+  "swarms": [
+    {
+      "id": "6ae1e3e1-5e5d-407d-bfb6-00b8411e94d1",
+      "revision": "4e7949fde6c65dd571b7533e7f64dfb6c6cd9d38",
+      "magnet": "magnet:?xt=urn:btih:733554c53ec25bffc2769f408f62b6b2a99fe49a&xt=urn:btmh:1220a6dcdf7b96db1c25498dbd143adff43c1127f9c1f2aeb19403bce789dfa8035d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyarongef%2FDistilProtBert%2F4e7949fde6c65dd571b7533e7f64dfb6c6cd9d38%2F",
+      "infohash": "733554c53ec25bffc2769f408f62b6b2a99fe49a",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T11:37:19.506Z",
+      "infohashV2": "a6dcdf7b96db1c25498dbd143adff43c1127f9c1f2aeb19403bce789dfa8035d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4e7949fde6c65dd571b7533e7f64dfb6c6cd9d38",
+      "infohash": "733554c53ec25bffc2769f408f62b6b2a99fe49a",
+      "infohash_v2": "a6dcdf7b96db1c25498dbd143adff43c1127f9c1f2aeb19403bce789dfa8035d",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T11:37:19.506Z",
+      "magnet": "magnet:?xt=urn:btih:733554c53ec25bffc2769f408f62b6b2a99fe49a&xt=urn:btmh:1220a6dcdf7b96db1c25498dbd143adff43c1127f9c1f2aeb19403bce789dfa8035d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyarongef%2FDistilProtBert%2F4e7949fde6c65dd571b7533e7f64dfb6c6cd9d38%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:733554c53ec25bffc2769f408f62b6b2a99fe49a&xt=urn:btmh:1220a6dcdf7b96db1c25498dbd143adff43c1127f9c1f2aeb19403bce789dfa8035d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyarongef%2FDistilProtBert%2F4e7949fde6c65dd571b7533e7f64dfb6c6cd9d38%2F"
+  ],
+  "torrents": []
+}

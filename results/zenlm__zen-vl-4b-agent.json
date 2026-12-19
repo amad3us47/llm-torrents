@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-vl-4b-agent",
+  "fetched_at": "2026-12-19T09:15:49.021259+00:00",
+  "owner": "zenlm",
+  "model": "zen-vl-4b-agent",
+  "swarms": [
+    {
+      "id": "a4421049-18dc-4f60-b909-e9aea5075d43",
+      "revision": "c3dc103feaf8ed31d0d0130c2a9e03157d5692c3",
+      "magnet": "magnet:?xt=urn:btih:ce7e11fa5d9654dfa9c711cc9011eab73700df22&xt=urn:btmh:12202e44bca2c8d87b497053ea7507862881649fcc0f6c7ff0db769b6dcd8a969ffc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-vl-4b-agent%2Fc3dc103feaf8ed31d0d0130c2a9e03157d5692c3%2F",
+      "infohash": "ce7e11fa5d9654dfa9c711cc9011eab73700df22",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:20:16.285Z",
+      "infohashV2": "2e44bca2c8d87b497053ea7507862881649fcc0f6c7ff0db769b6dcd8a969ffc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c3dc103feaf8ed31d0d0130c2a9e03157d5692c3",
+      "infohash": "ce7e11fa5d9654dfa9c711cc9011eab73700df22",
+      "infohash_v2": "2e44bca2c8d87b497053ea7507862881649fcc0f6c7ff0db769b6dcd8a969ffc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:20:16.285Z",
+      "magnet": "magnet:?xt=urn:btih:ce7e11fa5d9654dfa9c711cc9011eab73700df22&xt=urn:btmh:12202e44bca2c8d87b497053ea7507862881649fcc0f6c7ff0db769b6dcd8a969ffc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-vl-4b-agent%2Fc3dc103feaf8ed31d0d0130c2a9e03157d5692c3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ce7e11fa5d9654dfa9c711cc9011eab73700df22&xt=urn:btmh:12202e44bca2c8d87b497053ea7507862881649fcc0f6c7ff0db769b6dcd8a969ffc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-vl-4b-agent%2Fc3dc103feaf8ed31d0d0130c2a9e03157d5692c3%2F"
+  ],
+  "torrents": []
+}

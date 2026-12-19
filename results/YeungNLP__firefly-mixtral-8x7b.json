@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeungNLP/firefly-mixtral-8x7b",
+  "fetched_at": "2026-12-19T07:10:50.581494+00:00",
+  "owner": "YeungNLP",
+  "model": "firefly-mixtral-8x7b",
+  "swarms": [
+    {
+      "id": "5d29c3a8-4f1c-482a-8346-e23cfb8984eb",
+      "revision": "cccf0fe99b8e1e191c8630f7403e6e8d2735a798",
+      "magnet": "magnet:?xt=urn:btih:ecc3cfcc47374f5f300ad7d1c09f80967868e1c5&xt=urn:btmh:1220f3954c4c0e506ec6249dd1c19e2ed7246a29fd478df610d0f75ba73f1194b3c7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeungNLP%2Ffirefly-mixtral-8x7b%2Fcccf0fe99b8e1e191c8630f7403e6e8d2735a798%2F",
+      "infohash": "ecc3cfcc47374f5f300ad7d1c09f80967868e1c5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T22:24:21.136Z",
+      "infohashV2": "f3954c4c0e506ec6249dd1c19e2ed7246a29fd478df610d0f75ba73f1194b3c7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cccf0fe99b8e1e191c8630f7403e6e8d2735a798",
+      "infohash": "ecc3cfcc47374f5f300ad7d1c09f80967868e1c5",
+      "infohash_v2": "f3954c4c0e506ec6249dd1c19e2ed7246a29fd478df610d0f75ba73f1194b3c7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T22:24:21.136Z",
+      "magnet": "magnet:?xt=urn:btih:ecc3cfcc47374f5f300ad7d1c09f80967868e1c5&xt=urn:btmh:1220f3954c4c0e506ec6249dd1c19e2ed7246a29fd478df610d0f75ba73f1194b3c7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeungNLP%2Ffirefly-mixtral-8x7b%2Fcccf0fe99b8e1e191c8630f7403e6e8d2735a798%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ecc3cfcc47374f5f300ad7d1c09f80967868e1c5&xt=urn:btmh:1220f3954c4c0e506ec6249dd1c19e2ed7246a29fd478df610d0f75ba73f1194b3c7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeungNLP%2Ffirefly-mixtral-8x7b%2Fcccf0fe99b8e1e191c8630f7403e6e8d2735a798%2F"
+  ],
+  "torrents": []
+}

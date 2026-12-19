@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YTan2000/Qwopus3.8-27B-Flash-TQ3_4S",
+  "fetched_at": "2026-12-19T08:17:58.700405+00:00",
+  "owner": "YTan2000",
+  "model": "Qwopus3.8-27B-Flash-TQ3_4S",
+  "swarms": [
+    {
+      "id": "82fe28a0-5d19-400c-8c62-7ce872d7edc3",
+      "revision": "4ef81575b9a30f6f969f7cbf9b058c8febf48a5b",
+      "magnet": "magnet:?xt=urn:btih:e5b85360750c749ffe9c7270666557d54e237141&xt=urn:btmh:1220b298526b33ab79dcbaffabfe3d972dcb8e1acd2657e3f0f9206fb6d9d0e43e52&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwopus3.8-27B-Flash-TQ3_4S%2F4ef81575b9a30f6f969f7cbf9b058c8febf48a5b%2F",
+      "infohash": "e5b85360750c749ffe9c7270666557d54e237141",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T13:20:26.778Z",
+      "infohashV2": "b298526b33ab79dcbaffabfe3d972dcb8e1acd2657e3f0f9206fb6d9d0e43e52",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4ef81575b9a30f6f969f7cbf9b058c8febf48a5b",
+      "infohash": "e5b85360750c749ffe9c7270666557d54e237141",
+      "infohash_v2": "b298526b33ab79dcbaffabfe3d972dcb8e1acd2657e3f0f9206fb6d9d0e43e52",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T13:20:26.778Z",
+      "magnet": "magnet:?xt=urn:btih:e5b85360750c749ffe9c7270666557d54e237141&xt=urn:btmh:1220b298526b33ab79dcbaffabfe3d972dcb8e1acd2657e3f0f9206fb6d9d0e43e52&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwopus3.8-27B-Flash-TQ3_4S%2F4ef81575b9a30f6f969f7cbf9b058c8febf48a5b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e5b85360750c749ffe9c7270666557d54e237141&xt=urn:btmh:1220b298526b33ab79dcbaffabfe3d972dcb8e1acd2657e3f0f9206fb6d9d0e43e52&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwopus3.8-27B-Flash-TQ3_4S%2F4ef81575b9a30f6f969f7cbf9b058c8febf48a5b%2F"
+  ],
+  "torrents": []
+}

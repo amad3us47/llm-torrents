@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yjkim0000/Qwen3-14B-ROKI-Overlap-GGUF",
+  "fetched_at": "2026-12-19T07:25:09.320003+00:00",
+  "owner": "yjkim0000",
+  "model": "Qwen3-14B-ROKI-Overlap-GGUF",
+  "swarms": [
+    {
+      "id": "b1661830-0b7e-4a0c-945a-10aec71b0bdc",
+      "revision": "f18d9b7924bfd09ef70201fca7c54191748467a5",
+      "magnet": "magnet:?xt=urn:btih:e5f9da6a700c2caa093ab17b6e545c7cdc27c169&xt=urn:btmh:1220859f5107af10177b15cacf80900ea41c259bdf4141a45d7c7509847d6007de9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjkim0000%2FQwen3-14B-ROKI-Overlap-GGUF%2Ff18d9b7924bfd09ef70201fca7c54191748467a5%2F",
+      "infohash": "e5f9da6a700c2caa093ab17b6e545c7cdc27c169",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T05:41:10.290Z",
+      "infohashV2": "859f5107af10177b15cacf80900ea41c259bdf4141a45d7c7509847d6007de9c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f18d9b7924bfd09ef70201fca7c54191748467a5",
+      "infohash": "e5f9da6a700c2caa093ab17b6e545c7cdc27c169",
+      "infohash_v2": "859f5107af10177b15cacf80900ea41c259bdf4141a45d7c7509847d6007de9c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T05:41:10.290Z",
+      "magnet": "magnet:?xt=urn:btih:e5f9da6a700c2caa093ab17b6e545c7cdc27c169&xt=urn:btmh:1220859f5107af10177b15cacf80900ea41c259bdf4141a45d7c7509847d6007de9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjkim0000%2FQwen3-14B-ROKI-Overlap-GGUF%2Ff18d9b7924bfd09ef70201fca7c54191748467a5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e5f9da6a700c2caa093ab17b6e545c7cdc27c169&xt=urn:btmh:1220859f5107af10177b15cacf80900ea41c259bdf4141a45d7c7509847d6007de9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyjkim0000%2FQwen3-14B-ROKI-Overlap-GGUF%2Ff18d9b7924bfd09ef70201fca7c54191748467a5%2F"
+  ],
+  "torrents": []
+}

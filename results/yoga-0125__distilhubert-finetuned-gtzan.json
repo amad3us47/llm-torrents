@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoga-0125/distilhubert-finetuned-gtzan",
+  "fetched_at": "2026-12-19T07:35:10.520770+00:00",
+  "owner": "yoga-0125",
+  "model": "distilhubert-finetuned-gtzan",
+  "swarms": [
+    {
+      "id": "810dd5f8-5fb1-44c6-9131-9dffe32de9f1",
+      "revision": "417604729d554d6ab0f67a8bb28f15af900e8106",
+      "magnet": "magnet:?xt=urn:btih:eda8d722099092889ccf947fe504f90db511f10b&xt=urn:btmh:1220149a4f7bebe96a35872dc1e2af73dabc98cb204595b28640a1e91490ef528909&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoga-0125%2Fdistilhubert-finetuned-gtzan%2F417604729d554d6ab0f67a8bb28f15af900e8106%2F",
+      "infohash": "eda8d722099092889ccf947fe504f90db511f10b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T22:09:05.613Z",
+      "infohashV2": "149a4f7bebe96a35872dc1e2af73dabc98cb204595b28640a1e91490ef528909",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "417604729d554d6ab0f67a8bb28f15af900e8106",
+      "infohash": "eda8d722099092889ccf947fe504f90db511f10b",
+      "infohash_v2": "149a4f7bebe96a35872dc1e2af73dabc98cb204595b28640a1e91490ef528909",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T22:09:05.613Z",
+      "magnet": "magnet:?xt=urn:btih:eda8d722099092889ccf947fe504f90db511f10b&xt=urn:btmh:1220149a4f7bebe96a35872dc1e2af73dabc98cb204595b28640a1e91490ef528909&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoga-0125%2Fdistilhubert-finetuned-gtzan%2F417604729d554d6ab0f67a8bb28f15af900e8106%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eda8d722099092889ccf947fe504f90db511f10b&xt=urn:btmh:1220149a4f7bebe96a35872dc1e2af73dabc98cb204595b28640a1e91490ef528909&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoga-0125%2Fdistilhubert-finetuned-gtzan%2F417604729d554d6ab0f67a8bb28f15af900e8106%2F"
+  ],
+  "torrents": []
+}

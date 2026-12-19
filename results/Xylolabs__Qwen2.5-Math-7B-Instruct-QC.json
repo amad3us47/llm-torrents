@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen2.5-Math-7B-Instruct-QC",
+  "fetched_at": "2026-12-19T06:07:26.877022+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen2.5-Math-7B-Instruct-QC",
+  "swarms": [
+    {
+      "id": "ad0c0d7d-7cde-4b65-a41d-94df0c306846",
+      "revision": "e117119e24cfb6404155c26cc6df64df71ec1f83",
+      "magnet": "magnet:?xt=urn:btih:abab380fbd319fcc8fef32236dd6757cd2c4a85a&xt=urn:btmh:12203c2a019f65f6e7348ba953ffc884ed958843e4faeed02e83fe7c36120f73a02b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Math-7B-Instruct-QC%2Fe117119e24cfb6404155c26cc6df64df71ec1f83%2F",
+      "infohash": "abab380fbd319fcc8fef32236dd6757cd2c4a85a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T16:17:15.393Z",
+      "infohashV2": "3c2a019f65f6e7348ba953ffc884ed958843e4faeed02e83fe7c36120f73a02b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e117119e24cfb6404155c26cc6df64df71ec1f83",
+      "infohash": "abab380fbd319fcc8fef32236dd6757cd2c4a85a",
+      "infohash_v2": "3c2a019f65f6e7348ba953ffc884ed958843e4faeed02e83fe7c36120f73a02b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T16:17:15.393Z",
+      "magnet": "magnet:?xt=urn:btih:abab380fbd319fcc8fef32236dd6757cd2c4a85a&xt=urn:btmh:12203c2a019f65f6e7348ba953ffc884ed958843e4faeed02e83fe7c36120f73a02b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Math-7B-Instruct-QC%2Fe117119e24cfb6404155c26cc6df64df71ec1f83%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:abab380fbd319fcc8fef32236dd6757cd2c4a85a&xt=urn:btmh:12203c2a019f65f6e7348ba953ffc884ed958843e4faeed02e83fe7c36120f73a02b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-Math-7B-Instruct-QC%2Fe117119e24cfb6404155c26cc6df64df71ec1f83%2F"
+  ],
+  "torrents": []
+}

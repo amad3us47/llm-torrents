@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2",
+  "fetched_at": "2026-12-19T08:44:01.458488+00:00",
+  "owner": "yuxinlu1",
+  "model": "gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2",
+  "swarms": [
+    {
+      "id": "256016c4-48f7-44ce-a306-bc26121eeb62",
+      "revision": "af644ab1c593a95a994257343b04b99546f431b2",
+      "magnet": "magnet:?xt=urn:btih:159ae7df3290610dd1241c775a26214350a01260&xt=urn:btmh:12202c9ece2d1b8a69e6fdec019bca965eeed7e1d8da734f2a4f59a9e1d19d5d0db2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fgemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2%2Faf644ab1c593a95a994257343b04b99546f431b2%2F",
+      "infohash": "159ae7df3290610dd1241c775a26214350a01260",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T18:32:06.277Z",
+      "infohashV2": "2c9ece2d1b8a69e6fdec019bca965eeed7e1d8da734f2a4f59a9e1d19d5d0db2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "af644ab1c593a95a994257343b04b99546f431b2",
+      "infohash": "159ae7df3290610dd1241c775a26214350a01260",
+      "infohash_v2": "2c9ece2d1b8a69e6fdec019bca965eeed7e1d8da734f2a4f59a9e1d19d5d0db2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T18:32:06.277Z",
+      "magnet": "magnet:?xt=urn:btih:159ae7df3290610dd1241c775a26214350a01260&xt=urn:btmh:12202c9ece2d1b8a69e6fdec019bca965eeed7e1d8da734f2a4f59a9e1d19d5d0db2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fgemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2%2Faf644ab1c593a95a994257343b04b99546f431b2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:159ae7df3290610dd1241c775a26214350a01260&xt=urn:btmh:12202c9ece2d1b8a69e6fdec019bca965eeed7e1d8da734f2a4f59a9e1d19d5d0db2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuxinlu1%2Fgemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2%2Faf644ab1c593a95a994257343b04b99546f431b2%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yudhaht/opus-mt-en-id-q8b8g4fp16",
+  "fetched_at": "2026-12-19T08:25:23.341418+00:00",
+  "owner": "yudhaht",
+  "model": "opus-mt-en-id-q8b8g4fp16",
+  "swarms": [
+    {
+      "id": "5f6011b5-b5d1-4b67-adb4-76f8ef4a2601",
+      "revision": "6f7986a5c8145c649df7980639f4ade2be9b0df8",
+      "magnet": "magnet:?xt=urn:btih:534d27f372f3fb549109f968c893ce4e05533165&xt=urn:btmh:1220a176743d471364c08c365c1d53f83734d0123738b622a84926b4ee60531e6f0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyudhaht%2Fopus-mt-en-id-q8b8g4fp16%2F6f7986a5c8145c649df7980639f4ade2be9b0df8%2F",
+      "infohash": "534d27f372f3fb549109f968c893ce4e05533165",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T05:30:52.119Z",
+      "infohashV2": "a176743d471364c08c365c1d53f83734d0123738b622a84926b4ee60531e6f0c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6f7986a5c8145c649df7980639f4ade2be9b0df8",
+      "infohash": "534d27f372f3fb549109f968c893ce4e05533165",
+      "infohash_v2": "a176743d471364c08c365c1d53f83734d0123738b622a84926b4ee60531e6f0c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T05:30:52.119Z",
+      "magnet": "magnet:?xt=urn:btih:534d27f372f3fb549109f968c893ce4e05533165&xt=urn:btmh:1220a176743d471364c08c365c1d53f83734d0123738b622a84926b4ee60531e6f0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyudhaht%2Fopus-mt-en-id-q8b8g4fp16%2F6f7986a5c8145c649df7980639f4ade2be9b0df8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:534d27f372f3fb549109f968c893ce4e05533165&xt=urn:btmh:1220a176743d471364c08c365c1d53f83734d0123738b622a84926b4ee60531e6f0c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyudhaht%2Fopus-mt-en-id-q8b8g4fp16%2F6f7986a5c8145c649df7980639f4ade2be9b0df8%2F"
+  ],
+  "torrents": []
+}

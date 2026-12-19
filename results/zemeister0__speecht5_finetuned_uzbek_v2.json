@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zemeister0/speecht5_finetuned_uzbek_v2",
+  "fetched_at": "2026-12-19T09:12:22.590616+00:00",
+  "owner": "zemeister0",
+  "model": "speecht5_finetuned_uzbek_v2",
+  "swarms": [
+    {
+      "id": "03368904-030d-415d-8b2b-65eec4f1bea6",
+      "revision": "d1d3bc2402308f156cd053806a9aeae7b7147c6b",
+      "magnet": "magnet:?xt=urn:btih:b7e8f0f69c3b038b89cb86871f8e2b7b7ab4020f&xt=urn:btmh:1220a3cb70752d5cf76028650d789cb4c8c057a2f155228fee8ff50c5bd7e5030544&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzemeister0%2Fspeecht5_finetuned_uzbek_v2%2Fd1d3bc2402308f156cd053806a9aeae7b7147c6b%2F",
+      "infohash": "b7e8f0f69c3b038b89cb86871f8e2b7b7ab4020f",
+      "license": "mit",
+      "reviewedAt": "2026-11-16T22:59:34.049Z",
+      "infohashV2": "a3cb70752d5cf76028650d789cb4c8c057a2f155228fee8ff50c5bd7e5030544",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d1d3bc2402308f156cd053806a9aeae7b7147c6b",
+      "infohash": "b7e8f0f69c3b038b89cb86871f8e2b7b7ab4020f",
+      "infohash_v2": "a3cb70752d5cf76028650d789cb4c8c057a2f155228fee8ff50c5bd7e5030544",
+      "license": "mit",
+      "reviewed_at": "2026-11-16T22:59:34.049Z",
+      "magnet": "magnet:?xt=urn:btih:b7e8f0f69c3b038b89cb86871f8e2b7b7ab4020f&xt=urn:btmh:1220a3cb70752d5cf76028650d789cb4c8c057a2f155228fee8ff50c5bd7e5030544&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzemeister0%2Fspeecht5_finetuned_uzbek_v2%2Fd1d3bc2402308f156cd053806a9aeae7b7147c6b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b7e8f0f69c3b038b89cb86871f8e2b7b7ab4020f&xt=urn:btmh:1220a3cb70752d5cf76028650d789cb4c8c057a2f155228fee8ff50c5bd7e5030544&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzemeister0%2Fspeecht5_finetuned_uzbek_v2%2Fd1d3bc2402308f156cd053806a9aeae7b7147c6b%2F"
+  ],
+  "torrents": []
+}

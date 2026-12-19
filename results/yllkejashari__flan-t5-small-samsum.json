@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yllkejashari/flan-t5-small-samsum",
+  "fetched_at": "2026-12-19T07:29:44.508786+00:00",
+  "owner": "yllkejashari",
+  "model": "flan-t5-small-samsum",
+  "swarms": [
+    {
+      "id": "b36f0425-28ae-4267-aefa-49fbc9bf0f1c",
+      "revision": "b56d49a6ddeacec725947427901afb4069c02c9d",
+      "magnet": "magnet:?xt=urn:btih:1c7e170e6542a0957d7d953ef1fffb7d6365cf7e&xt=urn:btmh:1220dd92a67d6a64155bc6e903e4ae879fe326eb61d6a4be1a290597bfa3570405f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyllkejashari%2Fflan-t5-small-samsum%2Fb56d49a6ddeacec725947427901afb4069c02c9d%2F",
+      "infohash": "1c7e170e6542a0957d7d953ef1fffb7d6365cf7e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T13:07:57.535Z",
+      "infohashV2": "dd92a67d6a64155bc6e903e4ae879fe326eb61d6a4be1a290597bfa3570405f8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b56d49a6ddeacec725947427901afb4069c02c9d",
+      "infohash": "1c7e170e6542a0957d7d953ef1fffb7d6365cf7e",
+      "infohash_v2": "dd92a67d6a64155bc6e903e4ae879fe326eb61d6a4be1a290597bfa3570405f8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T13:07:57.535Z",
+      "magnet": "magnet:?xt=urn:btih:1c7e170e6542a0957d7d953ef1fffb7d6365cf7e&xt=urn:btmh:1220dd92a67d6a64155bc6e903e4ae879fe326eb61d6a4be1a290597bfa3570405f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyllkejashari%2Fflan-t5-small-samsum%2Fb56d49a6ddeacec725947427901afb4069c02c9d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1c7e170e6542a0957d7d953ef1fffb7d6365cf7e&xt=urn:btmh:1220dd92a67d6a64155bc6e903e4ae879fe326eb61d6a4be1a290597bfa3570405f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyllkejashari%2Fflan-t5-small-samsum%2Fb56d49a6ddeacec725947427901afb4069c02c9d%2F"
+  ],
+  "torrents": []
+}

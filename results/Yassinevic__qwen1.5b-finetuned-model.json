@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yassinevic/qwen1.5b-finetuned-model",
+  "fetched_at": "2026-12-19T06:54:49.866551+00:00",
+  "owner": "Yassinevic",
+  "model": "qwen1.5b-finetuned-model",
+  "swarms": [
+    {
+      "id": "a2f014aa-cbb6-4eb0-b440-5fd22e59c55d",
+      "revision": "f9248b9737e56de35ed00d8cf157eb78a996b294",
+      "magnet": "magnet:?xt=urn:btih:67896baae24b9b47bfbc07ce6dbc0e27b1329b3a&xt=urn:btmh:1220bb037dac68f4a32997e33de46cc7e9fb74906c8a35a065eec8e3db13ae2fda0b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYassinevic%2Fqwen1.5b-finetuned-model%2Ff9248b9737e56de35ed00d8cf157eb78a996b294%2F",
+      "infohash": "67896baae24b9b47bfbc07ce6dbc0e27b1329b3a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T08:28:18.733Z",
+      "infohashV2": "bb037dac68f4a32997e33de46cc7e9fb74906c8a35a065eec8e3db13ae2fda0b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f9248b9737e56de35ed00d8cf157eb78a996b294",
+      "infohash": "67896baae24b9b47bfbc07ce6dbc0e27b1329b3a",
+      "infohash_v2": "bb037dac68f4a32997e33de46cc7e9fb74906c8a35a065eec8e3db13ae2fda0b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T08:28:18.733Z",
+      "magnet": "magnet:?xt=urn:btih:67896baae24b9b47bfbc07ce6dbc0e27b1329b3a&xt=urn:btmh:1220bb037dac68f4a32997e33de46cc7e9fb74906c8a35a065eec8e3db13ae2fda0b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYassinevic%2Fqwen1.5b-finetuned-model%2Ff9248b9737e56de35ed00d8cf157eb78a996b294%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:67896baae24b9b47bfbc07ce6dbc0e27b1329b3a&xt=urn:btmh:1220bb037dac68f4a32997e33de46cc7e9fb74906c8a35a065eec8e3db13ae2fda0b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYassinevic%2Fqwen1.5b-finetuned-model%2Ff9248b9737e56de35ed00d8cf157eb78a996b294%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yukimakura/Qwen3.8-27B-Q4_K_M-GGUF-2GB-split",
+  "fetched_at": "2026-12-19T08:31:47.312231+00:00",
+  "owner": "yukimakura",
+  "model": "Qwen3.8-27B-Q4_K_M-GGUF-2GB-split",
+  "swarms": [
+    {
+      "id": "3829bfe8-1a46-4c30-9567-31bac58da6c8",
+      "revision": "81521a6556af779346867f4f28fff081ddcec4c0",
+      "magnet": "magnet:?xt=urn:btih:d4fcb28347ba6d195fd6227eb699a5b06c18c3db&xt=urn:btmh:12206c687bf46fd73e82b85a798f4b2f88343e8fb4c5311eb3e09ed89bcd42fea06e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukimakura%2FQwen3.8-27B-Q4_K_M-GGUF-2GB-split%2F81521a6556af779346867f4f28fff081ddcec4c0%2F",
+      "infohash": "d4fcb28347ba6d195fd6227eb699a5b06c18c3db",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:35:48.343Z",
+      "infohashV2": "6c687bf46fd73e82b85a798f4b2f88343e8fb4c5311eb3e09ed89bcd42fea06e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "81521a6556af779346867f4f28fff081ddcec4c0",
+      "infohash": "d4fcb28347ba6d195fd6227eb699a5b06c18c3db",
+      "infohash_v2": "6c687bf46fd73e82b85a798f4b2f88343e8fb4c5311eb3e09ed89bcd42fea06e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:35:48.343Z",
+      "magnet": "magnet:?xt=urn:btih:d4fcb28347ba6d195fd6227eb699a5b06c18c3db&xt=urn:btmh:12206c687bf46fd73e82b85a798f4b2f88343e8fb4c5311eb3e09ed89bcd42fea06e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukimakura%2FQwen3.8-27B-Q4_K_M-GGUF-2GB-split%2F81521a6556af779346867f4f28fff081ddcec4c0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d4fcb28347ba6d195fd6227eb699a5b06c18c3db&xt=urn:btmh:12206c687bf46fd73e82b85a798f4b2f88343e8fb4c5311eb3e09ed89bcd42fea06e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukimakura%2FQwen3.8-27B-Q4_K_M-GGUF-2GB-split%2F81521a6556af779346867f4f28fff081ddcec4c0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosefw/SPLADE-BERT-Medium-BS384",
+  "fetched_at": "2026-12-19T07:45:44.491284+00:00",
+  "owner": "yosefw",
+  "model": "SPLADE-BERT-Medium-BS384",
+  "swarms": [
+    {
+      "id": "8a32e79d-5441-42c8-929f-2b21b81f2308",
+      "revision": "20ab96e695f3dc18277b52a9841f829c98d41449",
+      "magnet": "magnet:?xt=urn:btih:67231d04a404ce2b9fcd47f802bbaaaab04884f8&xt=urn:btmh:1220ad37b951bcba5ab7e23cc5b1801473310d74c45523972362c6a2420de5a8fa49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FSPLADE-BERT-Medium-BS384%2F20ab96e695f3dc18277b52a9841f829c98d41449%2F",
+      "infohash": "67231d04a404ce2b9fcd47f802bbaaaab04884f8",
+      "license": "mit",
+      "reviewedAt": "2026-11-05T22:49:56.229Z",
+      "infohashV2": "ad37b951bcba5ab7e23cc5b1801473310d74c45523972362c6a2420de5a8fa49",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "20ab96e695f3dc18277b52a9841f829c98d41449",
+      "infohash": "67231d04a404ce2b9fcd47f802bbaaaab04884f8",
+      "infohash_v2": "ad37b951bcba5ab7e23cc5b1801473310d74c45523972362c6a2420de5a8fa49",
+      "license": "mit",
+      "reviewed_at": "2026-11-05T22:49:56.229Z",
+      "magnet": "magnet:?xt=urn:btih:67231d04a404ce2b9fcd47f802bbaaaab04884f8&xt=urn:btmh:1220ad37b951bcba5ab7e23cc5b1801473310d74c45523972362c6a2420de5a8fa49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FSPLADE-BERT-Medium-BS384%2F20ab96e695f3dc18277b52a9841f829c98d41449%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:67231d04a404ce2b9fcd47f802bbaaaab04884f8&xt=urn:btmh:1220ad37b951bcba5ab7e23cc5b1801473310d74c45523972362c6a2420de5a8fa49&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FSPLADE-BERT-Medium-BS384%2F20ab96e695f3dc18277b52a9841f829c98d41449%2F"
+  ],
+  "torrents": []
+}

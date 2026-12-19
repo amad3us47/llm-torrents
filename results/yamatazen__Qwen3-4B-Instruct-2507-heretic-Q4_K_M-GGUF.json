@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yamatazen/Qwen3-4B-Instruct-2507-heretic-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T06:37:59.613259+00:00",
+  "owner": "yamatazen",
+  "model": "Qwen3-4B-Instruct-2507-heretic-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "e487da95-f395-4eb4-bc74-7d1c2e655ddd",
+      "revision": "4880be0af3c08cd2cf41fa8181bb2b4320348f2d",
+      "magnet": "magnet:?xt=urn:btih:4d6e9cf5fdcbfaf3447c209f6968436c90b6fc7f&xt=urn:btmh:1220fd08669d4795b398231c09ef417c82f64592bdba1f3d4d08a82ffdc6274c5e03&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamatazen%2FQwen3-4B-Instruct-2507-heretic-Q4_K_M-GGUF%2F4880be0af3c08cd2cf41fa8181bb2b4320348f2d%2F",
+      "infohash": "4d6e9cf5fdcbfaf3447c209f6968436c90b6fc7f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:53:35.515Z",
+      "infohashV2": "fd08669d4795b398231c09ef417c82f64592bdba1f3d4d08a82ffdc6274c5e03",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4880be0af3c08cd2cf41fa8181bb2b4320348f2d",
+      "infohash": "4d6e9cf5fdcbfaf3447c209f6968436c90b6fc7f",
+      "infohash_v2": "fd08669d4795b398231c09ef417c82f64592bdba1f3d4d08a82ffdc6274c5e03",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:53:35.515Z",
+      "magnet": "magnet:?xt=urn:btih:4d6e9cf5fdcbfaf3447c209f6968436c90b6fc7f&xt=urn:btmh:1220fd08669d4795b398231c09ef417c82f64592bdba1f3d4d08a82ffdc6274c5e03&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamatazen%2FQwen3-4B-Instruct-2507-heretic-Q4_K_M-GGUF%2F4880be0af3c08cd2cf41fa8181bb2b4320348f2d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4d6e9cf5fdcbfaf3447c209f6968436c90b6fc7f&xt=urn:btmh:1220fd08669d4795b398231c09ef417c82f64592bdba1f3d4d08a82ffdc6274c5e03&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyamatazen%2FQwen3-4B-Instruct-2507-heretic-Q4_K_M-GGUF%2F4880be0af3c08cd2cf41fa8181bb2b4320348f2d%2F"
+  ],
+  "torrents": []
+}

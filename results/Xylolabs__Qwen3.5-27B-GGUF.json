@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3.5-27B-GGUF",
+  "fetched_at": "2026-12-19T06:09:15.932881+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3.5-27B-GGUF",
+  "swarms": [
+    {
+      "id": "0d128e0c-d806-4306-ad97-00a8705cc068",
+      "revision": "5b04fd55bc6948dc6e38ea09445cbe1d53a661ec",
+      "magnet": "magnet:?xt=urn:btih:16990f48dfc77ee3c32d7d6cfe166d5655431b62&xt=urn:btmh:12207a7b0e65073861e9da933e0e4b92714572d97d4ba6da740c172709e9f762fbaa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.5-27B-GGUF%2F5b04fd55bc6948dc6e38ea09445cbe1d53a661ec%2F",
+      "infohash": "16990f48dfc77ee3c32d7d6cfe166d5655431b62",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T06:36:13.883Z",
+      "infohashV2": "7a7b0e65073861e9da933e0e4b92714572d97d4ba6da740c172709e9f762fbaa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5b04fd55bc6948dc6e38ea09445cbe1d53a661ec",
+      "infohash": "16990f48dfc77ee3c32d7d6cfe166d5655431b62",
+      "infohash_v2": "7a7b0e65073861e9da933e0e4b92714572d97d4ba6da740c172709e9f762fbaa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T06:36:13.883Z",
+      "magnet": "magnet:?xt=urn:btih:16990f48dfc77ee3c32d7d6cfe166d5655431b62&xt=urn:btmh:12207a7b0e65073861e9da933e0e4b92714572d97d4ba6da740c172709e9f762fbaa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.5-27B-GGUF%2F5b04fd55bc6948dc6e38ea09445cbe1d53a661ec%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:16990f48dfc77ee3c32d7d6cfe166d5655431b62&xt=urn:btmh:12207a7b0e65073861e9da933e0e4b92714572d97d4ba6da740c172709e9f762fbaa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3.5-27B-GGUF%2F5b04fd55bc6948dc6e38ea09445cbe1d53a661ec%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrrhall/granite-embedding-97m-multilingual-r2",
+  "fetched_at": "2026-12-19T08:09:30.520251+00:00",
+  "owner": "yrrhall",
+  "model": "granite-embedding-97m-multilingual-r2",
+  "swarms": [
+    {
+      "id": "8d3773b2-21e3-4e22-8f52-988c426ed60b",
+      "revision": "1c3a8167b328c00064821f735e0b9b4f930a0969",
+      "magnet": "magnet:?xt=urn:btih:1adf344e94e14389bf61bb98df7da3f946705ae5&xt=urn:btmh:1220d133b4fcfca8821a82a628d8a3dd2595d3b903bd3b77f14889ad7bef4418aa54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fgranite-embedding-97m-multilingual-r2%2F1c3a8167b328c00064821f735e0b9b4f930a0969%2F",
+      "infohash": "1adf344e94e14389bf61bb98df7da3f946705ae5",
+      "license": "mit",
+      "reviewedAt": "2026-10-31T20:46:04.055Z",
+      "infohashV2": "d133b4fcfca8821a82a628d8a3dd2595d3b903bd3b77f14889ad7bef4418aa54",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1c3a8167b328c00064821f735e0b9b4f930a0969",
+      "infohash": "1adf344e94e14389bf61bb98df7da3f946705ae5",
+      "infohash_v2": "d133b4fcfca8821a82a628d8a3dd2595d3b903bd3b77f14889ad7bef4418aa54",
+      "license": "mit",
+      "reviewed_at": "2026-10-31T20:46:04.055Z",
+      "magnet": "magnet:?xt=urn:btih:1adf344e94e14389bf61bb98df7da3f946705ae5&xt=urn:btmh:1220d133b4fcfca8821a82a628d8a3dd2595d3b903bd3b77f14889ad7bef4418aa54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fgranite-embedding-97m-multilingual-r2%2F1c3a8167b328c00064821f735e0b9b4f930a0969%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1adf344e94e14389bf61bb98df7da3f946705ae5&xt=urn:btmh:1220d133b4fcfca8821a82a628d8a3dd2595d3b903bd3b77f14889ad7bef4418aa54&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fgranite-embedding-97m-multilingual-r2%2F1c3a8167b328c00064821f735e0b9b4f930a0969%2F"
+  ],
+  "torrents": []
+}

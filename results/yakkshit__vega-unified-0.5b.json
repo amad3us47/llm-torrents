@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yakkshit/vega-unified-0.5b",
+  "fetched_at": "2026-12-19T06:26:15.516376+00:00",
+  "owner": "yakkshit",
+  "model": "vega-unified-0.5b",
+  "swarms": [
+    {
+      "id": "6176b424-3b4b-4ebd-a0ec-9689c9ebe231",
+      "revision": "3a6e81ec48ace5a3aa4015c370ffcb5a510b8288",
+      "magnet": "magnet:?xt=urn:btih:0e22c6d2915fcb8d12b9e9e42d81f128fd6b75d9&xt=urn:btmh:122041a6716489780a80a0fdde4485923a6111fd064f49cb44250eed53f889713886&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyakkshit%2Fvega-unified-0.5b%2F3a6e81ec48ace5a3aa4015c370ffcb5a510b8288%2F",
+      "infohash": "0e22c6d2915fcb8d12b9e9e42d81f128fd6b75d9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-07T16:02:13.811Z",
+      "infohashV2": "41a6716489780a80a0fdde4485923a6111fd064f49cb44250eed53f889713886",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3a6e81ec48ace5a3aa4015c370ffcb5a510b8288",
+      "infohash": "0e22c6d2915fcb8d12b9e9e42d81f128fd6b75d9",
+      "infohash_v2": "41a6716489780a80a0fdde4485923a6111fd064f49cb44250eed53f889713886",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-07T16:02:13.811Z",
+      "magnet": "magnet:?xt=urn:btih:0e22c6d2915fcb8d12b9e9e42d81f128fd6b75d9&xt=urn:btmh:122041a6716489780a80a0fdde4485923a6111fd064f49cb44250eed53f889713886&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyakkshit%2Fvega-unified-0.5b%2F3a6e81ec48ace5a3aa4015c370ffcb5a510b8288%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0e22c6d2915fcb8d12b9e9e42d81f128fd6b75d9&xt=urn:btmh:122041a6716489780a80a0fdde4485923a6111fd064f49cb44250eed53f889713886&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyakkshit%2Fvega-unified-0.5b%2F3a6e81ec48ace5a3aa4015c370ffcb5a510b8288%2F"
+  ],
+  "torrents": []
+}

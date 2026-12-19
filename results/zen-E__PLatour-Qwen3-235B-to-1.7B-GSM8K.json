@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zen-E/PLatour-Qwen3-235B-to-1.7B-GSM8K",
+  "fetched_at": "2026-12-19T09:12:58.436024+00:00",
+  "owner": "zen-E",
+  "model": "PLatour-Qwen3-235B-to-1.7B-GSM8K",
+  "swarms": [
+    {
+      "id": "beecdbcb-a287-4496-aac0-313ebd4c20fa",
+      "revision": "02d90828b889561fc9221b5cb5299ecb24c1c56f",
+      "magnet": "magnet:?xt=urn:btih:0c0c38166f2765a92b675f5a72a70ee0d30e00d1&xt=urn:btmh:1220ae7f68804ef42c0f66c48ecfcaea723ef6c643bc7f3684f5b6935b66dda34b69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-Qwen3-235B-to-1.7B-GSM8K%2F02d90828b889561fc9221b5cb5299ecb24c1c56f%2F",
+      "infohash": "0c0c38166f2765a92b675f5a72a70ee0d30e00d1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T17:34:55.429Z",
+      "infohashV2": "ae7f68804ef42c0f66c48ecfcaea723ef6c643bc7f3684f5b6935b66dda34b69",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "02d90828b889561fc9221b5cb5299ecb24c1c56f",
+      "infohash": "0c0c38166f2765a92b675f5a72a70ee0d30e00d1",
+      "infohash_v2": "ae7f68804ef42c0f66c48ecfcaea723ef6c643bc7f3684f5b6935b66dda34b69",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T17:34:55.429Z",
+      "magnet": "magnet:?xt=urn:btih:0c0c38166f2765a92b675f5a72a70ee0d30e00d1&xt=urn:btmh:1220ae7f68804ef42c0f66c48ecfcaea723ef6c643bc7f3684f5b6935b66dda34b69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-Qwen3-235B-to-1.7B-GSM8K%2F02d90828b889561fc9221b5cb5299ecb24c1c56f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0c0c38166f2765a92b675f5a72a70ee0d30e00d1&xt=urn:btmh:1220ae7f68804ef42c0f66c48ecfcaea723ef6c643bc7f3684f5b6935b66dda34b69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-Qwen3-235B-to-1.7B-GSM8K%2F02d90828b889561fc9221b5cb5299ecb24c1c56f%2F"
+  ],
+  "torrents": []
+}

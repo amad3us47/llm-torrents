@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/resnet-18-QC",
+  "fetched_at": "2026-12-19T06:14:52.700860+00:00",
+  "owner": "Xylolabs",
+  "model": "resnet-18-QC",
+  "swarms": [
+    {
+      "id": "ee6982ee-97f7-405e-90e2-e9870e04af22",
+      "revision": "ca63e174b26065f8bda68a461c923b32c9f9cc2d",
+      "magnet": "magnet:?xt=urn:btih:c69d1c4ccf4001ae01100bc7af95e6d6c15ac335&xt=urn:btmh:12204287c20c506cb9031096f645d750101bcd9fd4a9b7b5ffd957ef6a286bc33a06&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fresnet-18-QC%2Fca63e174b26065f8bda68a461c923b32c9f9cc2d%2F",
+      "infohash": "c69d1c4ccf4001ae01100bc7af95e6d6c15ac335",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T15:13:44.285Z",
+      "infohashV2": "4287c20c506cb9031096f645d750101bcd9fd4a9b7b5ffd957ef6a286bc33a06",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ca63e174b26065f8bda68a461c923b32c9f9cc2d",
+      "infohash": "c69d1c4ccf4001ae01100bc7af95e6d6c15ac335",
+      "infohash_v2": "4287c20c506cb9031096f645d750101bcd9fd4a9b7b5ffd957ef6a286bc33a06",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T15:13:44.285Z",
+      "magnet": "magnet:?xt=urn:btih:c69d1c4ccf4001ae01100bc7af95e6d6c15ac335&xt=urn:btmh:12204287c20c506cb9031096f645d750101bcd9fd4a9b7b5ffd957ef6a286bc33a06&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fresnet-18-QC%2Fca63e174b26065f8bda68a461c923b32c9f9cc2d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c69d1c4ccf4001ae01100bc7af95e6d6c15ac335&xt=urn:btmh:12204287c20c506cb9031096f645d750101bcd9fd4a9b7b5ffd957ef6a286bc33a06&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fresnet-18-QC%2Fca63e174b26065f8bda68a461c923b32c9f9cc2d%2F"
+  ],
+  "torrents": []
+}

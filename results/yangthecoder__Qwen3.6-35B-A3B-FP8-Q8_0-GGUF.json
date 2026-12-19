@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangthecoder/Qwen3.6-35B-A3B-FP8-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T06:44:27.827042+00:00",
+  "owner": "yangthecoder",
+  "model": "Qwen3.6-35B-A3B-FP8-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "eab14e6f-9b5e-4395-8c28-aeebba9597fb",
+      "revision": "e2d8f16b7e2b9a7b7d3b3d208402c37db64ea3cc",
+      "magnet": "magnet:?xt=urn:btih:6a7e327a5808962f71e14de5100afbc5d15e80d9&xt=urn:btmh:122069d058d6bdd042102c237d83a5e8f566011caacd3cec542743b7e61bde28b596&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangthecoder%2FQwen3.6-35B-A3B-FP8-Q8_0-GGUF%2Fe2d8f16b7e2b9a7b7d3b3d208402c37db64ea3cc%2F",
+      "infohash": "6a7e327a5808962f71e14de5100afbc5d15e80d9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T03:27:21.013Z",
+      "infohashV2": "69d058d6bdd042102c237d83a5e8f566011caacd3cec542743b7e61bde28b596",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e2d8f16b7e2b9a7b7d3b3d208402c37db64ea3cc",
+      "infohash": "6a7e327a5808962f71e14de5100afbc5d15e80d9",
+      "infohash_v2": "69d058d6bdd042102c237d83a5e8f566011caacd3cec542743b7e61bde28b596",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T03:27:21.013Z",
+      "magnet": "magnet:?xt=urn:btih:6a7e327a5808962f71e14de5100afbc5d15e80d9&xt=urn:btmh:122069d058d6bdd042102c237d83a5e8f566011caacd3cec542743b7e61bde28b596&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangthecoder%2FQwen3.6-35B-A3B-FP8-Q8_0-GGUF%2Fe2d8f16b7e2b9a7b7d3b3d208402c37db64ea3cc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6a7e327a5808962f71e14de5100afbc5d15e80d9&xt=urn:btmh:122069d058d6bdd042102c237d83a5e8f566011caacd3cec542743b7e61bde28b596&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangthecoder%2FQwen3.6-35B-A3B-FP8-Q8_0-GGUF%2Fe2d8f16b7e2b9a7b7d3b3d208402c37db64ea3cc%2F"
+  ],
+  "torrents": []
+}

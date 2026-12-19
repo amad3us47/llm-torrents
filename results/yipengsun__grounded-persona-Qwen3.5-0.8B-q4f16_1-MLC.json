@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yipengsun/grounded-persona-Qwen3.5-0.8B-q4f16_1-MLC",
+  "fetched_at": "2026-12-19T07:20:21.571457+00:00",
+  "owner": "yipengsun",
+  "model": "grounded-persona-Qwen3.5-0.8B-q4f16_1-MLC",
+  "swarms": [
+    {
+      "id": "3e7b0bf7-13a3-409a-8aa5-5fc0cf8ce41c",
+      "revision": "fc45281587e4b03360e97eebc0273c4d0ce190b2",
+      "magnet": "magnet:?xt=urn:btih:623093314814a973a0b5ad730f88d7ee48a09a95&xt=urn:btmh:1220c5758ed5ee22fe46043850eb931a85cf6c8f3f9837f5e496da671c6dcd884cf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyipengsun%2Fgrounded-persona-Qwen3.5-0.8B-q4f16_1-MLC%2Ffc45281587e4b03360e97eebc0273c4d0ce190b2%2F",
+      "infohash": "623093314814a973a0b5ad730f88d7ee48a09a95",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T04:44:54.062Z",
+      "infohashV2": "c5758ed5ee22fe46043850eb931a85cf6c8f3f9837f5e496da671c6dcd884cf9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fc45281587e4b03360e97eebc0273c4d0ce190b2",
+      "infohash": "623093314814a973a0b5ad730f88d7ee48a09a95",
+      "infohash_v2": "c5758ed5ee22fe46043850eb931a85cf6c8f3f9837f5e496da671c6dcd884cf9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T04:44:54.062Z",
+      "magnet": "magnet:?xt=urn:btih:623093314814a973a0b5ad730f88d7ee48a09a95&xt=urn:btmh:1220c5758ed5ee22fe46043850eb931a85cf6c8f3f9837f5e496da671c6dcd884cf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyipengsun%2Fgrounded-persona-Qwen3.5-0.8B-q4f16_1-MLC%2Ffc45281587e4b03360e97eebc0273c4d0ce190b2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:623093314814a973a0b5ad730f88d7ee48a09a95&xt=urn:btmh:1220c5758ed5ee22fe46043850eb931a85cf6c8f3f9837f5e496da671c6dcd884cf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyipengsun%2Fgrounded-persona-Qwen3.5-0.8B-q4f16_1-MLC%2Ffc45281587e4b03360e97eebc0273c4d0ce190b2%2F"
+  ],
+  "torrents": []
+}

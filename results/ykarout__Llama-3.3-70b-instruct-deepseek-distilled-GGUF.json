@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/Llama-3.3-70b-instruct-deepseek-distilled-GGUF",
+  "fetched_at": "2026-12-19T07:26:33.718222+00:00",
+  "owner": "ykarout",
+  "model": "Llama-3.3-70b-instruct-deepseek-distilled-GGUF",
+  "swarms": [
+    {
+      "id": "da639144-3432-4a1f-87ff-58c559098692",
+      "revision": "cc65b4fd3359ee22bd6c5938b7dd53e31ee6a754",
+      "magnet": "magnet:?xt=urn:btih:086bb01e061f6d02eefcac43503818e59779861c&xt=urn:btmh:1220ad8b5adbbf86040bbea7aa3fd2fb1585418c601ce6692864f3529eea6790f5a3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FLlama-3.3-70b-instruct-deepseek-distilled-GGUF%2Fcc65b4fd3359ee22bd6c5938b7dd53e31ee6a754%2F",
+      "infohash": "086bb01e061f6d02eefcac43503818e59779861c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T07:28:06.904Z",
+      "infohashV2": "ad8b5adbbf86040bbea7aa3fd2fb1585418c601ce6692864f3529eea6790f5a3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cc65b4fd3359ee22bd6c5938b7dd53e31ee6a754",
+      "infohash": "086bb01e061f6d02eefcac43503818e59779861c",
+      "infohash_v2": "ad8b5adbbf86040bbea7aa3fd2fb1585418c601ce6692864f3529eea6790f5a3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T07:28:06.904Z",
+      "magnet": "magnet:?xt=urn:btih:086bb01e061f6d02eefcac43503818e59779861c&xt=urn:btmh:1220ad8b5adbbf86040bbea7aa3fd2fb1585418c601ce6692864f3529eea6790f5a3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FLlama-3.3-70b-instruct-deepseek-distilled-GGUF%2Fcc65b4fd3359ee22bd6c5938b7dd53e31ee6a754%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:086bb01e061f6d02eefcac43503818e59779861c&xt=urn:btmh:1220ad8b5adbbf86040bbea7aa3fd2fb1585418c601ce6692864f3529eea6790f5a3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FLlama-3.3-70b-instruct-deepseek-distilled-GGUF%2Fcc65b4fd3359ee22bd6c5938b7dd53e31ee6a754%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/Mage-VL-Cowork-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:22.783011+00:00",
+  "owner": "zelusmeetai",
+  "model": "Mage-VL-Cowork-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "8776f8e4-a7fb-4168-b5b4-9f3f0e8d297b",
+      "revision": "51eaa0c92403df29e9b60719938fde9ab1a6dd63",
+      "magnet": "magnet:?xt=urn:btih:347e12c2b25607941358d8cf9e9a0bf5832a4460&xt=urn:btmh:1220609a7d7c13ff65b05932bad89c007c289b08ade9e7e46f1ab1ef88a44e33f63b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMage-VL-Cowork-Q4_0-GGUF%2F51eaa0c92403df29e9b60719938fde9ab1a6dd63%2F",
+      "infohash": "347e12c2b25607941358d8cf9e9a0bf5832a4460",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T20:13:19.314Z",
+      "infohashV2": "609a7d7c13ff65b05932bad89c007c289b08ade9e7e46f1ab1ef88a44e33f63b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "51eaa0c92403df29e9b60719938fde9ab1a6dd63",
+      "infohash": "347e12c2b25607941358d8cf9e9a0bf5832a4460",
+      "infohash_v2": "609a7d7c13ff65b05932bad89c007c289b08ade9e7e46f1ab1ef88a44e33f63b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T20:13:19.314Z",
+      "magnet": "magnet:?xt=urn:btih:347e12c2b25607941358d8cf9e9a0bf5832a4460&xt=urn:btmh:1220609a7d7c13ff65b05932bad89c007c289b08ade9e7e46f1ab1ef88a44e33f63b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMage-VL-Cowork-Q4_0-GGUF%2F51eaa0c92403df29e9b60719938fde9ab1a6dd63%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:347e12c2b25607941358d8cf9e9a0bf5832a4460&xt=urn:btmh:1220609a7d7c13ff65b05932bad89c007c289b08ade9e7e46f1ab1ef88a44e33f63b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMage-VL-Cowork-Q4_0-GGUF%2F51eaa0c92403df29e9b60719938fde9ab1a6dd63%2F"
+  ],
+  "torrents": []
+}

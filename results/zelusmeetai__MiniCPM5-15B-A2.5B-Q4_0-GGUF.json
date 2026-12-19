@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/MiniCPM5-15B-A2.5B-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:32.724369+00:00",
+  "owner": "zelusmeetai",
+  "model": "MiniCPM5-15B-A2.5B-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "c0f65df7-827d-4025-8d74-c4af609cd308",
+      "revision": "2594b9ecc84797e20c25e3c81fc4040f47c50d78",
+      "magnet": "magnet:?xt=urn:btih:56099aa51a7add983f6e18d8f8fba07207f89069&xt=urn:btmh:1220201e8fea895b2498af99700af2753949b5d34eb140faa9f10064fb607a72ddf2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMiniCPM5-15B-A2.5B-Q4_0-GGUF%2F2594b9ecc84797e20c25e3c81fc4040f47c50d78%2F",
+      "infohash": "56099aa51a7add983f6e18d8f8fba07207f89069",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T07:21:21.722Z",
+      "infohashV2": "201e8fea895b2498af99700af2753949b5d34eb140faa9f10064fb607a72ddf2",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2594b9ecc84797e20c25e3c81fc4040f47c50d78",
+      "infohash": "56099aa51a7add983f6e18d8f8fba07207f89069",
+      "infohash_v2": "201e8fea895b2498af99700af2753949b5d34eb140faa9f10064fb607a72ddf2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T07:21:21.722Z",
+      "magnet": "magnet:?xt=urn:btih:56099aa51a7add983f6e18d8f8fba07207f89069&xt=urn:btmh:1220201e8fea895b2498af99700af2753949b5d34eb140faa9f10064fb607a72ddf2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMiniCPM5-15B-A2.5B-Q4_0-GGUF%2F2594b9ecc84797e20c25e3c81fc4040f47c50d78%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:56099aa51a7add983f6e18d8f8fba07207f89069&xt=urn:btmh:1220201e8fea895b2498af99700af2753949b5d34eb140faa9f10064fb607a72ddf2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FMiniCPM5-15B-A2.5B-Q4_0-GGUF%2F2594b9ecc84797e20c25e3c81fc4040f47c50d78%2F"
+  ],
+  "torrents": []
+}

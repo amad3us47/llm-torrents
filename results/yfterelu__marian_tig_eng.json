@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yfterelu/marian_tig_eng",
+  "fetched_at": "2026-12-19T07:12:25.701641+00:00",
+  "owner": "yfterelu",
+  "model": "marian_tig_eng",
+  "swarms": [
+    {
+      "id": "a162e685-81c7-45e4-b04c-c647a57cbe41",
+      "revision": "73a19a1cbd5d4341f93027d74c29257b48938947",
+      "magnet": "magnet:?xt=urn:btih:cc618066b7ba7c77aa04b815eb0167a0c3533a97&xt=urn:btmh:1220ecf0c409a0a37cd650127bba986dced10b6588d102faa74a6135e10b05f02e3f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyfterelu%2Fmarian_tig_eng%2F73a19a1cbd5d4341f93027d74c29257b48938947%2F",
+      "infohash": "cc618066b7ba7c77aa04b815eb0167a0c3533a97",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-14T23:17:09.208Z",
+      "infohashV2": "ecf0c409a0a37cd650127bba986dced10b6588d102faa74a6135e10b05f02e3f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "73a19a1cbd5d4341f93027d74c29257b48938947",
+      "infohash": "cc618066b7ba7c77aa04b815eb0167a0c3533a97",
+      "infohash_v2": "ecf0c409a0a37cd650127bba986dced10b6588d102faa74a6135e10b05f02e3f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-14T23:17:09.208Z",
+      "magnet": "magnet:?xt=urn:btih:cc618066b7ba7c77aa04b815eb0167a0c3533a97&xt=urn:btmh:1220ecf0c409a0a37cd650127bba986dced10b6588d102faa74a6135e10b05f02e3f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyfterelu%2Fmarian_tig_eng%2F73a19a1cbd5d4341f93027d74c29257b48938947%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cc618066b7ba7c77aa04b815eb0167a0c3533a97&xt=urn:btmh:1220ecf0c409a0a37cd650127bba986dced10b6588d102faa74a6135e10b05f02e3f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyfterelu%2Fmarian_tig_eng%2F73a19a1cbd5d4341f93027d74c29257b48938947%2F"
+  ],
+  "torrents": []
+}

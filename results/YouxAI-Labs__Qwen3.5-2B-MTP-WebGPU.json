@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YouxAI-Labs/Qwen3.5-2B-MTP-WebGPU",
+  "fetched_at": "2026-12-19T08:04:42.689264+00:00",
+  "owner": "YouxAI-Labs",
+  "model": "Qwen3.5-2B-MTP-WebGPU",
+  "swarms": [
+    {
+      "id": "91cc8098-0521-491a-80a5-96f1944a4981",
+      "revision": "c06428ce1d7ee2659e0f7af0b2feaec21bb81bb8",
+      "magnet": "magnet:?xt=urn:btih:9f50e928216a4b23fb31caa9b6022abfd9dd05e0&xt=urn:btmh:1220ecc71a5813d1d2b1d4f2132ec51df8044c7a7f2c0fed06b83ac20b8dff227683&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouxAI-Labs%2FQwen3.5-2B-MTP-WebGPU%2Fc06428ce1d7ee2659e0f7af0b2feaec21bb81bb8%2F",
+      "infohash": "9f50e928216a4b23fb31caa9b6022abfd9dd05e0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T16:51:42.207Z",
+      "infohashV2": "ecc71a5813d1d2b1d4f2132ec51df8044c7a7f2c0fed06b83ac20b8dff227683",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c06428ce1d7ee2659e0f7af0b2feaec21bb81bb8",
+      "infohash": "9f50e928216a4b23fb31caa9b6022abfd9dd05e0",
+      "infohash_v2": "ecc71a5813d1d2b1d4f2132ec51df8044c7a7f2c0fed06b83ac20b8dff227683",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T16:51:42.207Z",
+      "magnet": "magnet:?xt=urn:btih:9f50e928216a4b23fb31caa9b6022abfd9dd05e0&xt=urn:btmh:1220ecc71a5813d1d2b1d4f2132ec51df8044c7a7f2c0fed06b83ac20b8dff227683&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouxAI-Labs%2FQwen3.5-2B-MTP-WebGPU%2Fc06428ce1d7ee2659e0f7af0b2feaec21bb81bb8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9f50e928216a4b23fb31caa9b6022abfd9dd05e0&xt=urn:btmh:1220ecc71a5813d1d2b1d4f2132ec51df8044c7a7f2c0fed06b83ac20b8dff227683&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouxAI-Labs%2FQwen3.5-2B-MTP-WebGPU%2Fc06428ce1d7ee2659e0f7af0b2feaec21bb81bb8%2F"
+  ],
+  "torrents": []
+}

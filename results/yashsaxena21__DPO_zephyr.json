@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashsaxena21/DPO_zephyr",
+  "fetched_at": "2026-12-19T06:51:23.468604+00:00",
+  "owner": "yashsaxena21",
+  "model": "DPO_zephyr",
+  "swarms": [
+    {
+      "id": "b95db918-3eb0-4ab4-839c-66bd5b010654",
+      "revision": "29b87fe93e597ae4cc739e0274cce9ae7a6a533a",
+      "magnet": "magnet:?xt=urn:btih:7bde9ed2b2b13bcedc7bf97b3484362f5c81f8e7&xt=urn:btmh:1220065c0fa32afad7d5de783a47565b2c662f395b7c94f8e56c086169aafec90733&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashsaxena21%2FDPO_zephyr%2F29b87fe93e597ae4cc739e0274cce9ae7a6a533a%2F",
+      "infohash": "7bde9ed2b2b13bcedc7bf97b3484362f5c81f8e7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:53:34.298Z",
+      "infohashV2": "065c0fa32afad7d5de783a47565b2c662f395b7c94f8e56c086169aafec90733",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "29b87fe93e597ae4cc739e0274cce9ae7a6a533a",
+      "infohash": "7bde9ed2b2b13bcedc7bf97b3484362f5c81f8e7",
+      "infohash_v2": "065c0fa32afad7d5de783a47565b2c662f395b7c94f8e56c086169aafec90733",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:53:34.298Z",
+      "magnet": "magnet:?xt=urn:btih:7bde9ed2b2b13bcedc7bf97b3484362f5c81f8e7&xt=urn:btmh:1220065c0fa32afad7d5de783a47565b2c662f395b7c94f8e56c086169aafec90733&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashsaxena21%2FDPO_zephyr%2F29b87fe93e597ae4cc739e0274cce9ae7a6a533a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7bde9ed2b2b13bcedc7bf97b3484362f5c81f8e7&xt=urn:btmh:1220065c0fa32afad7d5de783a47565b2c662f395b7c94f8e56c086169aafec90733&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyashsaxena21%2FDPO_zephyr%2F29b87fe93e597ae4cc739e0274cce9ae7a6a533a%2F"
+  ],
+  "torrents": []
+}

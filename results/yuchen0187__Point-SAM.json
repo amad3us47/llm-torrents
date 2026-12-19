@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuchen0187/Point-SAM",
+  "fetched_at": "2026-12-19T08:23:54.210122+00:00",
+  "owner": "yuchen0187",
+  "model": "Point-SAM",
+  "swarms": [
+    {
+      "id": "9823cd81-f6e4-4c89-a4ac-b108108dd522",
+      "revision": "fb2cd5cd8047e3681491d82fc41b880a9a914fc8",
+      "magnet": "magnet:?xt=urn:btih:1af00353d5ae4908ec8685371efdbd9700d0707e&xt=urn:btmh:122039c608979cf4534a8911970d729e411c8670e0f0bb9ee0baacaa9d4c5a7d4cc4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchen0187%2FPoint-SAM%2Ffb2cd5cd8047e3681491d82fc41b880a9a914fc8%2F",
+      "infohash": "1af00353d5ae4908ec8685371efdbd9700d0707e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T19:16:36.244Z",
+      "infohashV2": "39c608979cf4534a8911970d729e411c8670e0f0bb9ee0baacaa9d4c5a7d4cc4",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fb2cd5cd8047e3681491d82fc41b880a9a914fc8",
+      "infohash": "1af00353d5ae4908ec8685371efdbd9700d0707e",
+      "infohash_v2": "39c608979cf4534a8911970d729e411c8670e0f0bb9ee0baacaa9d4c5a7d4cc4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T19:16:36.244Z",
+      "magnet": "magnet:?xt=urn:btih:1af00353d5ae4908ec8685371efdbd9700d0707e&xt=urn:btmh:122039c608979cf4534a8911970d729e411c8670e0f0bb9ee0baacaa9d4c5a7d4cc4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchen0187%2FPoint-SAM%2Ffb2cd5cd8047e3681491d82fc41b880a9a914fc8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1af00353d5ae4908ec8685371efdbd9700d0707e&xt=urn:btmh:122039c608979cf4534a8911970d729e411c8670e0f0bb9ee0baacaa9d4c5a7d4cc4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuchen0187%2FPoint-SAM%2Ffb2cd5cd8047e3681491d82fc41b880a9a914fc8%2F"
+  ],
+  "torrents": []
+}

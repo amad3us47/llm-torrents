@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/turkish-colbert",
+  "fetched_at": "2026-12-19T08:19:27.347286+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "turkish-colbert",
+  "swarms": [
+    {
+      "id": "0ebe4b1c-57d4-4e3a-a571-6f4fc8738488",
+      "revision": "d6cd4638259216e769feac1cacf6a3bc29c272ac",
+      "magnet": "magnet:?xt=urn:btih:0d4f89a9d8946dfbc343717ca545eff1eea55888&xt=urn:btmh:122096b0306dde1e0dd2eac5917fa32626702e78eb095e9e32b834143f85636547ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-colbert%2Fd6cd4638259216e769feac1cacf6a3bc29c272ac%2F",
+      "infohash": "0d4f89a9d8946dfbc343717ca545eff1eea55888",
+      "license": "mit",
+      "reviewedAt": "2026-11-24T04:36:03.076Z",
+      "infohashV2": "96b0306dde1e0dd2eac5917fa32626702e78eb095e9e32b834143f85636547ad",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d6cd4638259216e769feac1cacf6a3bc29c272ac",
+      "infohash": "0d4f89a9d8946dfbc343717ca545eff1eea55888",
+      "infohash_v2": "96b0306dde1e0dd2eac5917fa32626702e78eb095e9e32b834143f85636547ad",
+      "license": "mit",
+      "reviewed_at": "2026-11-24T04:36:03.076Z",
+      "magnet": "magnet:?xt=urn:btih:0d4f89a9d8946dfbc343717ca545eff1eea55888&xt=urn:btmh:122096b0306dde1e0dd2eac5917fa32626702e78eb095e9e32b834143f85636547ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-colbert%2Fd6cd4638259216e769feac1cacf6a3bc29c272ac%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0d4f89a9d8946dfbc343717ca545eff1eea55888&xt=urn:btmh:122096b0306dde1e0dd2eac5917fa32626702e78eb095e9e32b834143f85636547ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-colbert%2Fd6cd4638259216e769feac1cacf6a3bc29c272ac%2F"
+  ],
+  "torrents": []
+}

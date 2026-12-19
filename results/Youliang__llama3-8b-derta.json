@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youliang/llama3-8b-derta",
+  "fetched_at": "2026-12-19T07:49:12.458618+00:00",
+  "owner": "Youliang",
+  "model": "llama3-8b-derta",
+  "swarms": [
+    {
+      "id": "118d7cb2-e9a0-4b38-88db-8d8b9b815954",
+      "revision": "00e641ffb0cee1092bf5be36dccbc6897f48d39a",
+      "magnet": "magnet:?xt=urn:btih:040822bee94c2ae01fcb2bb732d769f8eedd6e71&xt=urn:btmh:12201ee83f5943ef06410ac078882b2412fca7558bdc12194d7210576180e26bb36a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-8b-derta%2F00e641ffb0cee1092bf5be36dccbc6897f48d39a%2F",
+      "infohash": "040822bee94c2ae01fcb2bb732d769f8eedd6e71",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T00:35:49.980Z",
+      "infohashV2": "1ee83f5943ef06410ac078882b2412fca7558bdc12194d7210576180e26bb36a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "00e641ffb0cee1092bf5be36dccbc6897f48d39a",
+      "infohash": "040822bee94c2ae01fcb2bb732d769f8eedd6e71",
+      "infohash_v2": "1ee83f5943ef06410ac078882b2412fca7558bdc12194d7210576180e26bb36a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T00:35:49.980Z",
+      "magnet": "magnet:?xt=urn:btih:040822bee94c2ae01fcb2bb732d769f8eedd6e71&xt=urn:btmh:12201ee83f5943ef06410ac078882b2412fca7558bdc12194d7210576180e26bb36a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-8b-derta%2F00e641ffb0cee1092bf5be36dccbc6897f48d39a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:040822bee94c2ae01fcb2bb732d769f8eedd6e71&xt=urn:btmh:12201ee83f5943ef06410ac078882b2412fca7558bdc12194d7210576180e26bb36a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYouliang%2Fllama3-8b-derta%2F00e641ffb0cee1092bf5be36dccbc6897f48d39a%2F"
+  ],
+  "torrents": []
+}

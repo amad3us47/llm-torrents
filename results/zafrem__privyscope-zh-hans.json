@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zafrem/privyscope-zh-hans",
+  "fetched_at": "2026-12-19T08:51:29.669893+00:00",
+  "owner": "zafrem",
+  "model": "privyscope-zh-hans",
+  "swarms": [
+    {
+      "id": "ed307c03-1471-4f97-9ddf-b85ccc3b5f0e",
+      "revision": "b69c444d470598e8887bfb74bb25383774828782",
+      "magnet": "magnet:?xt=urn:btih:d34903ce57144e6457cb8ba6c0ff7b74a8904338&xt=urn:btmh:1220bd30d82515fa2f509796b49ae8d1d03abe3b2695850e279c2fca86a568e74879&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafrem%2Fprivyscope-zh-hans%2Fb69c444d470598e8887bfb74bb25383774828782%2F",
+      "infohash": "d34903ce57144e6457cb8ba6c0ff7b74a8904338",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:13:44.653Z",
+      "infohashV2": "bd30d82515fa2f509796b49ae8d1d03abe3b2695850e279c2fca86a568e74879",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b69c444d470598e8887bfb74bb25383774828782",
+      "infohash": "d34903ce57144e6457cb8ba6c0ff7b74a8904338",
+      "infohash_v2": "bd30d82515fa2f509796b49ae8d1d03abe3b2695850e279c2fca86a568e74879",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:13:44.653Z",
+      "magnet": "magnet:?xt=urn:btih:d34903ce57144e6457cb8ba6c0ff7b74a8904338&xt=urn:btmh:1220bd30d82515fa2f509796b49ae8d1d03abe3b2695850e279c2fca86a568e74879&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafrem%2Fprivyscope-zh-hans%2Fb69c444d470598e8887bfb74bb25383774828782%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d34903ce57144e6457cb8ba6c0ff7b74a8904338&xt=urn:btmh:1220bd30d82515fa2f509796b49ae8d1d03abe3b2695850e279c2fca86a568e74879&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafrem%2Fprivyscope-zh-hans%2Fb69c444d470598e8887bfb74bb25383774828782%2F"
+  ],
+  "torrents": []
+}

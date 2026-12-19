@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhavinga/t5-base-36L-ccmatrix-multi",
+  "fetched_at": "2026-12-19T07:13:09.616913+00:00",
+  "owner": "yhavinga",
+  "model": "t5-base-36L-ccmatrix-multi",
+  "swarms": [
+    {
+      "id": "c229cb9c-033e-4bc2-a7e3-0b627cff0ccf",
+      "revision": "cbd4cc42c99cf9e197cdc9980a5359094c513afa",
+      "magnet": "magnet:?xt=urn:btih:f98cb360e99bc62ce8f0959f5747559284bf87b5&xt=urn:btmh:122070669b220ee997636036085095346c69e7ef852978430fa954c540b39c3cfe91&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-base-36L-ccmatrix-multi%2Fcbd4cc42c99cf9e197cdc9980a5359094c513afa%2F",
+      "infohash": "f98cb360e99bc62ce8f0959f5747559284bf87b5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T18:45:09.024Z",
+      "infohashV2": "70669b220ee997636036085095346c69e7ef852978430fa954c540b39c3cfe91",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cbd4cc42c99cf9e197cdc9980a5359094c513afa",
+      "infohash": "f98cb360e99bc62ce8f0959f5747559284bf87b5",
+      "infohash_v2": "70669b220ee997636036085095346c69e7ef852978430fa954c540b39c3cfe91",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T18:45:09.024Z",
+      "magnet": "magnet:?xt=urn:btih:f98cb360e99bc62ce8f0959f5747559284bf87b5&xt=urn:btmh:122070669b220ee997636036085095346c69e7ef852978430fa954c540b39c3cfe91&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-base-36L-ccmatrix-multi%2Fcbd4cc42c99cf9e197cdc9980a5359094c513afa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f98cb360e99bc62ce8f0959f5747559284bf87b5&xt=urn:btmh:122070669b220ee997636036085095346c69e7ef852978430fa954c540b39c3cfe91&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Ft5-base-36L-ccmatrix-multi%2Fcbd4cc42c99cf9e197cdc9980a5359094c513afa%2F"
+  ],
+  "torrents": []
+}

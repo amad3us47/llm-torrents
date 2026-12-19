@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/TML-d24-varloop-research-GGUF",
+  "fetched_at": "2026-12-19T06:18:00.886987+00:00",
+  "owner": "Xylolabs",
+  "model": "TML-d24-varloop-research-GGUF",
+  "swarms": [
+    {
+      "id": "8cdcfbe0-d726-4274-9d3d-79ffedc60e3b",
+      "revision": "3d05f1f0ae18fcb3ae7689bef39d3fbdcf80df44",
+      "magnet": "magnet:?xt=urn:btih:93d5a29c63b5c816e5bcf9ba8765e9aae051982c&xt=urn:btmh:12209056df3eb200d73121424ee504ad6ad3441980c8e881718e491f20db84b9a329&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTML-d24-varloop-research-GGUF%2F3d05f1f0ae18fcb3ae7689bef39d3fbdcf80df44%2F",
+      "infohash": "93d5a29c63b5c816e5bcf9ba8765e9aae051982c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T00:32:31.267Z",
+      "infohashV2": "9056df3eb200d73121424ee504ad6ad3441980c8e881718e491f20db84b9a329",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3d05f1f0ae18fcb3ae7689bef39d3fbdcf80df44",
+      "infohash": "93d5a29c63b5c816e5bcf9ba8765e9aae051982c",
+      "infohash_v2": "9056df3eb200d73121424ee504ad6ad3441980c8e881718e491f20db84b9a329",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T00:32:31.267Z",
+      "magnet": "magnet:?xt=urn:btih:93d5a29c63b5c816e5bcf9ba8765e9aae051982c&xt=urn:btmh:12209056df3eb200d73121424ee504ad6ad3441980c8e881718e491f20db84b9a329&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTML-d24-varloop-research-GGUF%2F3d05f1f0ae18fcb3ae7689bef39d3fbdcf80df44%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:93d5a29c63b5c816e5bcf9ba8765e9aae051982c&xt=urn:btmh:12209056df3eb200d73121424ee504ad6ad3441980c8e881718e491f20db84b9a329&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FTML-d24-varloop-research-GGUF%2F3d05f1f0ae18fcb3ae7689bef39d3fbdcf80df44%2F"
+  ],
+  "torrents": []
+}

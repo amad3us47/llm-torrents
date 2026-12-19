@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zafaralsathiq/aletheia-minilm-l12",
+  "fetched_at": "2026-12-19T08:51:18.059789+00:00",
+  "owner": "zafaralsathiq",
+  "model": "aletheia-minilm-l12",
+  "swarms": [
+    {
+      "id": "7a17bfa4-866f-4549-9118-44fa42059d83",
+      "revision": "91452276e2be0c61675c066c8bdf061910a8a2e8",
+      "magnet": "magnet:?xt=urn:btih:592abe1dcc83810808df8bc6aee6fb2788310213&xt=urn:btmh:12206057ccdad401c111320d2eea85964446ef212ad9a5e7e19ea25b1cf16079fd1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafaralsathiq%2Faletheia-minilm-l12%2F91452276e2be0c61675c066c8bdf061910a8a2e8%2F",
+      "infohash": "592abe1dcc83810808df8bc6aee6fb2788310213",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T07:16:32.914Z",
+      "infohashV2": "6057ccdad401c111320d2eea85964446ef212ad9a5e7e19ea25b1cf16079fd1b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "91452276e2be0c61675c066c8bdf061910a8a2e8",
+      "infohash": "592abe1dcc83810808df8bc6aee6fb2788310213",
+      "infohash_v2": "6057ccdad401c111320d2eea85964446ef212ad9a5e7e19ea25b1cf16079fd1b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T07:16:32.914Z",
+      "magnet": "magnet:?xt=urn:btih:592abe1dcc83810808df8bc6aee6fb2788310213&xt=urn:btmh:12206057ccdad401c111320d2eea85964446ef212ad9a5e7e19ea25b1cf16079fd1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafaralsathiq%2Faletheia-minilm-l12%2F91452276e2be0c61675c066c8bdf061910a8a2e8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:592abe1dcc83810808df8bc6aee6fb2788310213&xt=urn:btmh:12206057ccdad401c111320d2eea85964446ef212ad9a5e7e19ea25b1cf16079fd1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafaralsathiq%2Faletheia-minilm-l12%2F91452276e2be0c61675c066c8bdf061910a8a2e8%2F"
+  ],
+  "torrents": []
+}

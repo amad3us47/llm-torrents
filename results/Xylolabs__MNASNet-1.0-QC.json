@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/MNASNet-1.0-QC",
+  "fetched_at": "2026-12-19T06:03:09.225631+00:00",
+  "owner": "Xylolabs",
+  "model": "MNASNet-1.0-QC",
+  "swarms": [
+    {
+      "id": "419fad18-9146-4beb-87b6-18df12fc1c2e",
+      "revision": "1ea426b7d5384ee6868c038fcdd105676aa2a9fa",
+      "magnet": "magnet:?xt=urn:btih:ae6b21f3b80af1b44384f2a5945dc42627305b88&xt=urn:btmh:1220c7a8a6b1e6352a042d0cce65424f0723957a815804cc29e8d5a1ff7102abcddb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMNASNet-1.0-QC%2F1ea426b7d5384ee6868c038fcdd105676aa2a9fa%2F",
+      "infohash": "ae6b21f3b80af1b44384f2a5945dc42627305b88",
+      "license": "bsd-3-clause",
+      "reviewedAt": "2026-12-17T03:15:23.799Z",
+      "infohashV2": "c7a8a6b1e6352a042d0cce65424f0723957a815804cc29e8d5a1ff7102abcddb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1ea426b7d5384ee6868c038fcdd105676aa2a9fa",
+      "infohash": "ae6b21f3b80af1b44384f2a5945dc42627305b88",
+      "infohash_v2": "c7a8a6b1e6352a042d0cce65424f0723957a815804cc29e8d5a1ff7102abcddb",
+      "license": "bsd-3-clause",
+      "reviewed_at": "2026-12-17T03:15:23.799Z",
+      "magnet": "magnet:?xt=urn:btih:ae6b21f3b80af1b44384f2a5945dc42627305b88&xt=urn:btmh:1220c7a8a6b1e6352a042d0cce65424f0723957a815804cc29e8d5a1ff7102abcddb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMNASNet-1.0-QC%2F1ea426b7d5384ee6868c038fcdd105676aa2a9fa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ae6b21f3b80af1b44384f2a5945dc42627305b88&xt=urn:btmh:1220c7a8a6b1e6352a042d0cce65424f0723957a815804cc29e8d5a1ff7102abcddb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMNASNet-1.0-QC%2F1ea426b7d5384ee6868c038fcdd105676aa2a9fa%2F"
+  ],
+  "torrents": []
+}

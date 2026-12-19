@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youssefkhalil320/all-mpnet-base-v2-pairscore",
+  "fetched_at": "2026-12-19T08:01:40.102792+00:00",
+  "owner": "youssefkhalil320",
+  "model": "all-mpnet-base-v2-pairscore",
+  "swarms": [
+    {
+      "id": "e6200854-e811-4ed0-b8b9-987241ee6e82",
+      "revision": "c9f0f5f63fbc441b4f16589675ffc4a6fca55fbc",
+      "magnet": "magnet:?xt=urn:btih:071fe665df8e90b6ab010d11b94b66f1df0ef938&xt=urn:btmh:12202e14c11c94c02d67aaa2d2a1ea64ddb18d37aad47909d6b2f1f7f39818a0f5ac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefkhalil320%2Fall-mpnet-base-v2-pairscore%2Fc9f0f5f63fbc441b4f16589675ffc4a6fca55fbc%2F",
+      "infohash": "071fe665df8e90b6ab010d11b94b66f1df0ef938",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T20:23:18.162Z",
+      "infohashV2": "2e14c11c94c02d67aaa2d2a1ea64ddb18d37aad47909d6b2f1f7f39818a0f5ac",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c9f0f5f63fbc441b4f16589675ffc4a6fca55fbc",
+      "infohash": "071fe665df8e90b6ab010d11b94b66f1df0ef938",
+      "infohash_v2": "2e14c11c94c02d67aaa2d2a1ea64ddb18d37aad47909d6b2f1f7f39818a0f5ac",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T20:23:18.162Z",
+      "magnet": "magnet:?xt=urn:btih:071fe665df8e90b6ab010d11b94b66f1df0ef938&xt=urn:btmh:12202e14c11c94c02d67aaa2d2a1ea64ddb18d37aad47909d6b2f1f7f39818a0f5ac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefkhalil320%2Fall-mpnet-base-v2-pairscore%2Fc9f0f5f63fbc441b4f16589675ffc4a6fca55fbc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:071fe665df8e90b6ab010d11b94b66f1df0ef938&xt=urn:btmh:12202e14c11c94c02d67aaa2d2a1ea64ddb18d37aad47909d6b2f1f7f39818a0f5ac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoussefkhalil320%2Fall-mpnet-base-v2-pairscore%2Fc9f0f5f63fbc441b4f16589675ffc4a6fca55fbc%2F"
+  ],
+  "torrents": []
+}

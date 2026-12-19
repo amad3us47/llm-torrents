@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YorkieOH10/deepseek-coder-6.7B-kexer-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T07:43:39.776675+00:00",
+  "owner": "YorkieOH10",
+  "model": "deepseek-coder-6.7B-kexer-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "8ea20ba9-8158-4455-88ce-4e49a8f254c4",
+      "revision": "4063abacfa1383630f7aa3c2eebabc87d312f7b8",
+      "magnet": "magnet:?xt=urn:btih:af1d2cdd3f78b592f142eeddc22c248320b14da5&xt=urn:btmh:12202374335efe6dc76cf72f1bcbfe4f96006ff28c425a6d67535f12a390000e389e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2Fdeepseek-coder-6.7B-kexer-Q8_0-GGUF%2F4063abacfa1383630f7aa3c2eebabc87d312f7b8%2F",
+      "infohash": "af1d2cdd3f78b592f142eeddc22c248320b14da5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-06T03:57:32.446Z",
+      "infohashV2": "2374335efe6dc76cf72f1bcbfe4f96006ff28c425a6d67535f12a390000e389e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4063abacfa1383630f7aa3c2eebabc87d312f7b8",
+      "infohash": "af1d2cdd3f78b592f142eeddc22c248320b14da5",
+      "infohash_v2": "2374335efe6dc76cf72f1bcbfe4f96006ff28c425a6d67535f12a390000e389e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-06T03:57:32.446Z",
+      "magnet": "magnet:?xt=urn:btih:af1d2cdd3f78b592f142eeddc22c248320b14da5&xt=urn:btmh:12202374335efe6dc76cf72f1bcbfe4f96006ff28c425a6d67535f12a390000e389e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2Fdeepseek-coder-6.7B-kexer-Q8_0-GGUF%2F4063abacfa1383630f7aa3c2eebabc87d312f7b8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:af1d2cdd3f78b592f142eeddc22c248320b14da5&xt=urn:btmh:12202374335efe6dc76cf72f1bcbfe4f96006ff28c425a6d67535f12a390000e389e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2Fdeepseek-coder-6.7B-kexer-Q8_0-GGUF%2F4063abacfa1383630f7aa3c2eebabc87d312f7b8%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zecanard/Qwopus3.6-35B-A3B-v1-MLX-5bit-int5-affine",
+  "fetched_at": "2026-12-19T09:06:38.302066+00:00",
+  "owner": "zecanard",
+  "model": "Qwopus3.6-35B-A3B-v1-MLX-5bit-int5-affine",
+  "swarms": [
+    {
+      "id": "06b446ac-7825-4c9d-bacf-f357dffbdbeb",
+      "revision": "2c71375a902b7c50c24a9dc8e60632539e7b4bce",
+      "magnet": "magnet:?xt=urn:btih:bce693c632d168a3ff239a5effbd72468658beaa&xt=urn:btmh:12201452daa69ced8b8a1a9d7b4645cb2af24cbbde2b1d48d9fa346bc795101b4b84&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2FQwopus3.6-35B-A3B-v1-MLX-5bit-int5-affine%2F2c71375a902b7c50c24a9dc8e60632539e7b4bce%2F",
+      "infohash": "bce693c632d168a3ff239a5effbd72468658beaa",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:49:54.200Z",
+      "infohashV2": "1452daa69ced8b8a1a9d7b4645cb2af24cbbde2b1d48d9fa346bc795101b4b84",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2c71375a902b7c50c24a9dc8e60632539e7b4bce",
+      "infohash": "bce693c632d168a3ff239a5effbd72468658beaa",
+      "infohash_v2": "1452daa69ced8b8a1a9d7b4645cb2af24cbbde2b1d48d9fa346bc795101b4b84",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:49:54.200Z",
+      "magnet": "magnet:?xt=urn:btih:bce693c632d168a3ff239a5effbd72468658beaa&xt=urn:btmh:12201452daa69ced8b8a1a9d7b4645cb2af24cbbde2b1d48d9fa346bc795101b4b84&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2FQwopus3.6-35B-A3B-v1-MLX-5bit-int5-affine%2F2c71375a902b7c50c24a9dc8e60632539e7b4bce%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bce693c632d168a3ff239a5effbd72468658beaa&xt=urn:btmh:12201452daa69ced8b8a1a9d7b4645cb2af24cbbde2b1d48d9fa346bc795101b4b84&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2FQwopus3.6-35B-A3B-v1-MLX-5bit-int5-affine%2F2c71375a902b7c50c24a9dc8e60632539e7b4bce%2F"
+  ],
+  "torrents": []
+}

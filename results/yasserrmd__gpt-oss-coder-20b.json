@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/gpt-oss-coder-20b",
+  "fetched_at": "2026-12-19T06:53:49.788040+00:00",
+  "owner": "yasserrmd",
+  "model": "gpt-oss-coder-20b",
+  "swarms": [
+    {
+      "id": "bc41ea91-aa59-4b01-95ce-9eeb77c145ba",
+      "revision": "6bd1ed23a7de0598955213ed6e78c8c08f83cb40",
+      "magnet": "magnet:?xt=urn:btih:eb921e536133d97c1ee0f4b2f4f2d53de1fea3bd&xt=urn:btmh:12203fb6600a30c2758ce991f73e0b035c044845453d8ebf52d7958f1ad44522d87a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fgpt-oss-coder-20b%2F6bd1ed23a7de0598955213ed6e78c8c08f83cb40%2F",
+      "infohash": "eb921e536133d97c1ee0f4b2f4f2d53de1fea3bd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T04:32:31.244Z",
+      "infohashV2": "3fb6600a30c2758ce991f73e0b035c044845453d8ebf52d7958f1ad44522d87a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6bd1ed23a7de0598955213ed6e78c8c08f83cb40",
+      "infohash": "eb921e536133d97c1ee0f4b2f4f2d53de1fea3bd",
+      "infohash_v2": "3fb6600a30c2758ce991f73e0b035c044845453d8ebf52d7958f1ad44522d87a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T04:32:31.244Z",
+      "magnet": "magnet:?xt=urn:btih:eb921e536133d97c1ee0f4b2f4f2d53de1fea3bd&xt=urn:btmh:12203fb6600a30c2758ce991f73e0b035c044845453d8ebf52d7958f1ad44522d87a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fgpt-oss-coder-20b%2F6bd1ed23a7de0598955213ed6e78c8c08f83cb40%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eb921e536133d97c1ee0f4b2f4f2d53de1fea3bd&xt=urn:btmh:12203fb6600a30c2758ce991f73e0b035c044845453d8ebf52d7958f1ad44522d87a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasserrmd%2Fgpt-oss-coder-20b%2F6bd1ed23a7de0598955213ed6e78c8c08f83cb40%2F"
+  ],
+  "torrents": []
+}

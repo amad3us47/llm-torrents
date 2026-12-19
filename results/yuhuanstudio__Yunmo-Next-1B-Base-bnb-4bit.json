@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuhuanstudio/Yunmo-Next-1B-Base-bnb-4bit",
+  "fetched_at": "2026-12-19T08:28:10.440480+00:00",
+  "owner": "yuhuanstudio",
+  "model": "Yunmo-Next-1B-Base-bnb-4bit",
+  "swarms": [
+    {
+      "id": "71980b62-4630-4219-80fd-ea2f122eca28",
+      "revision": "d956f17ab250593191ed80ef5c6644efd8345ae7",
+      "magnet": "magnet:?xt=urn:btih:b467080d3fcf58de38d73d91780be367c09ed096&xt=urn:btmh:1220cb9ae515f1ea2c6f534646b5ead2e866e09e28ffa3143d8daff11958ac871a4d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Base-bnb-4bit%2Fd956f17ab250593191ed80ef5c6644efd8345ae7%2F",
+      "infohash": "b467080d3fcf58de38d73d91780be367c09ed096",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T14:19:11.953Z",
+      "infohashV2": "cb9ae515f1ea2c6f534646b5ead2e866e09e28ffa3143d8daff11958ac871a4d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d956f17ab250593191ed80ef5c6644efd8345ae7",
+      "infohash": "b467080d3fcf58de38d73d91780be367c09ed096",
+      "infohash_v2": "cb9ae515f1ea2c6f534646b5ead2e866e09e28ffa3143d8daff11958ac871a4d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T14:19:11.953Z",
+      "magnet": "magnet:?xt=urn:btih:b467080d3fcf58de38d73d91780be367c09ed096&xt=urn:btmh:1220cb9ae515f1ea2c6f534646b5ead2e866e09e28ffa3143d8daff11958ac871a4d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Base-bnb-4bit%2Fd956f17ab250593191ed80ef5c6644efd8345ae7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b467080d3fcf58de38d73d91780be367c09ed096&xt=urn:btmh:1220cb9ae515f1ea2c6f534646b5ead2e866e09e28ffa3143d8daff11958ac871a4d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Base-bnb-4bit%2Fd956f17ab250593191ed80ef5c6644efd8345ae7%2F"
+  ],
+  "torrents": []
+}

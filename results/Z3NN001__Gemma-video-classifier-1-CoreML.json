@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Z3NN001/Gemma-video-classifier-1-CoreML",
+  "fetched_at": "2026-12-19T08:48:45.473303+00:00",
+  "owner": "Z3NN001",
+  "model": "Gemma-video-classifier-1-CoreML",
+  "swarms": [
+    {
+      "id": "5a7f2a6b-d98f-4879-994a-e1f477f1bed3",
+      "revision": "cb742e01d918db904484e47ef1fd7424f50569e2",
+      "magnet": "magnet:?xt=urn:btih:52926c0fe8151efb80855115c1e9a8d30fe08363&xt=urn:btmh:1220b980de550b601811a5530022b597fe7ce8a3bc4eb4255bb6c6a8189cc821e1e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ3NN001%2FGemma-video-classifier-1-CoreML%2Fcb742e01d918db904484e47ef1fd7424f50569e2%2F",
+      "infohash": "52926c0fe8151efb80855115c1e9a8d30fe08363",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T03:58:56.547Z",
+      "infohashV2": "b980de550b601811a5530022b597fe7ce8a3bc4eb4255bb6c6a8189cc821e1e9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cb742e01d918db904484e47ef1fd7424f50569e2",
+      "infohash": "52926c0fe8151efb80855115c1e9a8d30fe08363",
+      "infohash_v2": "b980de550b601811a5530022b597fe7ce8a3bc4eb4255bb6c6a8189cc821e1e9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T03:58:56.547Z",
+      "magnet": "magnet:?xt=urn:btih:52926c0fe8151efb80855115c1e9a8d30fe08363&xt=urn:btmh:1220b980de550b601811a5530022b597fe7ce8a3bc4eb4255bb6c6a8189cc821e1e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ3NN001%2FGemma-video-classifier-1-CoreML%2Fcb742e01d918db904484e47ef1fd7424f50569e2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:52926c0fe8151efb80855115c1e9a8d30fe08363&xt=urn:btmh:1220b980de550b601811a5530022b597fe7ce8a3bc4eb4255bb6c6a8189cc821e1e9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ3NN001%2FGemma-video-classifier-1-CoreML%2Fcb742e01d918db904484e47ef1fd7424f50569e2%2F"
+  ],
+  "torrents": []
+}

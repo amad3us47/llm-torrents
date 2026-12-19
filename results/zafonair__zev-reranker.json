@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zafonair/zev-reranker",
+  "fetched_at": "2026-12-19T08:51:21.911583+00:00",
+  "owner": "zafonair",
+  "model": "zev-reranker",
+  "swarms": [
+    {
+      "id": "cf059d74-98c5-4b70-971c-d3eba8d8c972",
+      "revision": "4bc50863a9cba55ba0cae79353a3de99d85791fa",
+      "magnet": "magnet:?xt=urn:btih:2815b598ea6eb199144448b4ccd55691e33843a1&xt=urn:btmh:1220e976ca8cc9bb19aa09e031c73906de48453dec0db0daf8d908038be92cbf19e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafonair%2Fzev-reranker%2F4bc50863a9cba55ba0cae79353a3de99d85791fa%2F",
+      "infohash": "2815b598ea6eb199144448b4ccd55691e33843a1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-05T11:48:24.144Z",
+      "infohashV2": "e976ca8cc9bb19aa09e031c73906de48453dec0db0daf8d908038be92cbf19e7",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4bc50863a9cba55ba0cae79353a3de99d85791fa",
+      "infohash": "2815b598ea6eb199144448b4ccd55691e33843a1",
+      "infohash_v2": "e976ca8cc9bb19aa09e031c73906de48453dec0db0daf8d908038be92cbf19e7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-05T11:48:24.144Z",
+      "magnet": "magnet:?xt=urn:btih:2815b598ea6eb199144448b4ccd55691e33843a1&xt=urn:btmh:1220e976ca8cc9bb19aa09e031c73906de48453dec0db0daf8d908038be92cbf19e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafonair%2Fzev-reranker%2F4bc50863a9cba55ba0cae79353a3de99d85791fa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2815b598ea6eb199144448b4ccd55691e33843a1&xt=urn:btmh:1220e976ca8cc9bb19aa09e031c73906de48453dec0db0daf8d908038be92cbf19e7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafonair%2Fzev-reranker%2F4bc50863a9cba55ba0cae79353a3de99d85791fa%2F"
+  ],
+  "torrents": []
+}

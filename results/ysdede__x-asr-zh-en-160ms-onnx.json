@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysdede/x-asr-zh-en-160ms-onnx",
+  "fetched_at": "2026-12-19T08:11:23.958316+00:00",
+  "owner": "ysdede",
+  "model": "x-asr-zh-en-160ms-onnx",
+  "swarms": [
+    {
+      "id": "b94ff510-afb1-48b3-b41f-271289ac6911",
+      "revision": "19e639c536041f60aface640c6e6a944fc3915c9",
+      "magnet": "magnet:?xt=urn:btih:6faa5b60744300ad9e4a9e24f6ba74d1c40e0d46&xt=urn:btmh:12207ab394aa8d13aa810c718f8ff1bdef628c88d16a307be3895344f867cc0017c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fx-asr-zh-en-160ms-onnx%2F19e639c536041f60aface640c6e6a944fc3915c9%2F",
+      "infohash": "6faa5b60744300ad9e4a9e24f6ba74d1c40e0d46",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:30:27.397Z",
+      "infohashV2": "7ab394aa8d13aa810c718f8ff1bdef628c88d16a307be3895344f867cc0017c8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "19e639c536041f60aface640c6e6a944fc3915c9",
+      "infohash": "6faa5b60744300ad9e4a9e24f6ba74d1c40e0d46",
+      "infohash_v2": "7ab394aa8d13aa810c718f8ff1bdef628c88d16a307be3895344f867cc0017c8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:30:27.397Z",
+      "magnet": "magnet:?xt=urn:btih:6faa5b60744300ad9e4a9e24f6ba74d1c40e0d46&xt=urn:btmh:12207ab394aa8d13aa810c718f8ff1bdef628c88d16a307be3895344f867cc0017c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fx-asr-zh-en-160ms-onnx%2F19e639c536041f60aface640c6e6a944fc3915c9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6faa5b60744300ad9e4a9e24f6ba74d1c40e0d46&xt=urn:btmh:12207ab394aa8d13aa810c718f8ff1bdef628c88d16a307be3895344f867cc0017c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fx-asr-zh-en-160ms-onnx%2F19e639c536041f60aface640c6e6a944fc3915c9%2F"
+  ],
+  "torrents": []
+}

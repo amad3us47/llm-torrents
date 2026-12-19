@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanLabs/Seed-OSS-36B-Instruct-MPOA-GGUF",
+  "fetched_at": "2026-12-19T06:45:45.538065+00:00",
+  "owner": "YanLabs",
+  "model": "Seed-OSS-36B-Instruct-MPOA-GGUF",
+  "swarms": [
+    {
+      "id": "5b58a714-566d-446c-8e2a-550691646639",
+      "revision": "058d027d5afedad9830a326d3176914c5479cf90",
+      "magnet": "magnet:?xt=urn:btih:a4c8fd300218c0a1817e0a65141064fe0be1a62c&xt=urn:btmh:1220b850f57e9b559b4c2987792e9d10210c75b5cd86b1b138ffce365607eaa4d342&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FSeed-OSS-36B-Instruct-MPOA-GGUF%2F058d027d5afedad9830a326d3176914c5479cf90%2F",
+      "infohash": "a4c8fd300218c0a1817e0a65141064fe0be1a62c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T08:31:01.042Z",
+      "infohashV2": "b850f57e9b559b4c2987792e9d10210c75b5cd86b1b138ffce365607eaa4d342",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "058d027d5afedad9830a326d3176914c5479cf90",
+      "infohash": "a4c8fd300218c0a1817e0a65141064fe0be1a62c",
+      "infohash_v2": "b850f57e9b559b4c2987792e9d10210c75b5cd86b1b138ffce365607eaa4d342",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T08:31:01.042Z",
+      "magnet": "magnet:?xt=urn:btih:a4c8fd300218c0a1817e0a65141064fe0be1a62c&xt=urn:btmh:1220b850f57e9b559b4c2987792e9d10210c75b5cd86b1b138ffce365607eaa4d342&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FSeed-OSS-36B-Instruct-MPOA-GGUF%2F058d027d5afedad9830a326d3176914c5479cf90%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a4c8fd300218c0a1817e0a65141064fe0be1a62c&xt=urn:btmh:1220b850f57e9b559b4c2987792e9d10210c75b5cd86b1b138ffce365607eaa4d342&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanLabs%2FSeed-OSS-36B-Instruct-MPOA-GGUF%2F058d027d5afedad9830a326d3176914c5479cf90%2F"
+  ],
+  "torrents": []
+}

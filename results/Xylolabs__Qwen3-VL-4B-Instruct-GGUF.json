@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-VL-4B-Instruct-GGUF",
+  "fetched_at": "2026-12-19T06:13:01.257496+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-VL-4B-Instruct-GGUF",
+  "swarms": [
+    {
+      "id": "1f4abd88-a89c-404a-8762-dc2f27d2054d",
+      "revision": "0e22c98f55e9b2a94482ae99dfe1d3ff01754841",
+      "magnet": "magnet:?xt=urn:btih:56044f97ffff9ebefc2dec1a30af9a0517ae3a02&xt=urn:btmh:12203062f17e391614df4cb4be6c527048790c120020901f2cb65e3591ef36fa30e0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Instruct-GGUF%2F0e22c98f55e9b2a94482ae99dfe1d3ff01754841%2F",
+      "infohash": "56044f97ffff9ebefc2dec1a30af9a0517ae3a02",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T22:17:40.197Z",
+      "infohashV2": "3062f17e391614df4cb4be6c527048790c120020901f2cb65e3591ef36fa30e0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0e22c98f55e9b2a94482ae99dfe1d3ff01754841",
+      "infohash": "56044f97ffff9ebefc2dec1a30af9a0517ae3a02",
+      "infohash_v2": "3062f17e391614df4cb4be6c527048790c120020901f2cb65e3591ef36fa30e0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T22:17:40.197Z",
+      "magnet": "magnet:?xt=urn:btih:56044f97ffff9ebefc2dec1a30af9a0517ae3a02&xt=urn:btmh:12203062f17e391614df4cb4be6c527048790c120020901f2cb65e3591ef36fa30e0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Instruct-GGUF%2F0e22c98f55e9b2a94482ae99dfe1d3ff01754841%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:56044f97ffff9ebefc2dec1a30af9a0517ae3a02&xt=urn:btmh:12203062f17e391614df4cb4be6c527048790c120020901f2cb65e3591ef36fa30e0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-4B-Instruct-GGUF%2F0e22c98f55e9b2a94482ae99dfe1d3ff01754841%2F"
+  ],
+  "torrents": []
+}

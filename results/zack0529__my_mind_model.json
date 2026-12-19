@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zack0529/my_mind_model",
+  "fetched_at": "2026-12-19T08:50:49.027684+00:00",
+  "owner": "zack0529",
+  "model": "my_mind_model",
+  "swarms": [
+    {
+      "id": "c5308e4b-b7a9-48b7-bb46-704546530434",
+      "revision": "00b7731860c8315f1c79532e04d79a1c7a5e6d4d",
+      "magnet": "magnet:?xt=urn:btih:af4e5ceea37f77fe66e01ae61ca8af5560f821db&xt=urn:btmh:1220e0e308bc8f6143787bdb3dda42bccce83014446087edfe82359347102aea9db8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzack0529%2Fmy_mind_model%2F00b7731860c8315f1c79532e04d79a1c7a5e6d4d%2F",
+      "infohash": "af4e5ceea37f77fe66e01ae61ca8af5560f821db",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T00:04:34.621Z",
+      "infohashV2": "e0e308bc8f6143787bdb3dda42bccce83014446087edfe82359347102aea9db8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "00b7731860c8315f1c79532e04d79a1c7a5e6d4d",
+      "infohash": "af4e5ceea37f77fe66e01ae61ca8af5560f821db",
+      "infohash_v2": "e0e308bc8f6143787bdb3dda42bccce83014446087edfe82359347102aea9db8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T00:04:34.621Z",
+      "magnet": "magnet:?xt=urn:btih:af4e5ceea37f77fe66e01ae61ca8af5560f821db&xt=urn:btmh:1220e0e308bc8f6143787bdb3dda42bccce83014446087edfe82359347102aea9db8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzack0529%2Fmy_mind_model%2F00b7731860c8315f1c79532e04d79a1c7a5e6d4d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:af4e5ceea37f77fe66e01ae61ca8af5560f821db&xt=urn:btmh:1220e0e308bc8f6143787bdb3dda42bccce83014446087edfe82359347102aea9db8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzack0529%2Fmy_mind_model%2F00b7731860c8315f1c79532e04d79a1c7a5e6d4d%2F"
+  ],
+  "torrents": []
+}

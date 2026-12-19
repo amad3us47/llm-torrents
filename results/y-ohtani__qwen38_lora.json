@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y-ohtani/qwen38_lora",
+  "fetched_at": "2026-12-19T07:36:47.508141+00:00",
+  "owner": "y-ohtani",
+  "model": "qwen38_lora",
+  "swarms": [
+    {
+      "id": "2c83982a-1fa3-4024-8338-93719d52e1b8",
+      "revision": "c2c878886fdca85521c336cdc78f47ba6c988d76",
+      "magnet": "magnet:?xt=urn:btih:62277be6b22e5b39e7a7f051a6bf23af7e99fa18&xt=urn:btmh:1220d3188a6fc8a87adb6dc83054fb147b8af1b43ac7470124d34c05c2693703026a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy-ohtani%2Fqwen38_lora%2Fc2c878886fdca85521c336cdc78f47ba6c988d76%2F",
+      "infohash": "62277be6b22e5b39e7a7f051a6bf23af7e99fa18",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T02:44:28.697Z",
+      "infohashV2": "d3188a6fc8a87adb6dc83054fb147b8af1b43ac7470124d34c05c2693703026a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c2c878886fdca85521c336cdc78f47ba6c988d76",
+      "infohash": "62277be6b22e5b39e7a7f051a6bf23af7e99fa18",
+      "infohash_v2": "d3188a6fc8a87adb6dc83054fb147b8af1b43ac7470124d34c05c2693703026a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T02:44:28.697Z",
+      "magnet": "magnet:?xt=urn:btih:62277be6b22e5b39e7a7f051a6bf23af7e99fa18&xt=urn:btmh:1220d3188a6fc8a87adb6dc83054fb147b8af1b43ac7470124d34c05c2693703026a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy-ohtani%2Fqwen38_lora%2Fc2c878886fdca85521c336cdc78f47ba6c988d76%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:62277be6b22e5b39e7a7f051a6bf23af7e99fa18&xt=urn:btmh:1220d3188a6fc8a87adb6dc83054fb147b8af1b43ac7470124d34c05c2693703026a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy-ohtani%2Fqwen38_lora%2Fc2c878886fdca85521c336cdc78f47ba6c988d76%2F"
+  ],
+  "torrents": []
+}

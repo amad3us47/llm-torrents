@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerolimites/Qwen3-0.6B-PTBR-EN-Professor",
+  "fetched_at": "2026-12-19T09:23:48.911119+00:00",
+  "owner": "zerolimites",
+  "model": "Qwen3-0.6B-PTBR-EN-Professor",
+  "swarms": [
+    {
+      "id": "fa534251-6a60-4886-b619-accc3141e8a0",
+      "revision": "a06f64b1a296ea1ecd5dd25ebdf31d27babf57d3",
+      "magnet": "magnet:?xt=urn:btih:a824014744ab5af39f0db22669ab8a26db417b38&xt=urn:btmh:1220ff37e63fc9993b96af2e73b72de3cafbdc8bcd617f45a72658cb9989a914e5bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolimites%2FQwen3-0.6B-PTBR-EN-Professor%2Fa06f64b1a296ea1ecd5dd25ebdf31d27babf57d3%2F",
+      "infohash": "a824014744ab5af39f0db22669ab8a26db417b38",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T14:56:01.318Z",
+      "infohashV2": "ff37e63fc9993b96af2e73b72de3cafbdc8bcd617f45a72658cb9989a914e5bd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a06f64b1a296ea1ecd5dd25ebdf31d27babf57d3",
+      "infohash": "a824014744ab5af39f0db22669ab8a26db417b38",
+      "infohash_v2": "ff37e63fc9993b96af2e73b72de3cafbdc8bcd617f45a72658cb9989a914e5bd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T14:56:01.318Z",
+      "magnet": "magnet:?xt=urn:btih:a824014744ab5af39f0db22669ab8a26db417b38&xt=urn:btmh:1220ff37e63fc9993b96af2e73b72de3cafbdc8bcd617f45a72658cb9989a914e5bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolimites%2FQwen3-0.6B-PTBR-EN-Professor%2Fa06f64b1a296ea1ecd5dd25ebdf31d27babf57d3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a824014744ab5af39f0db22669ab8a26db417b38&xt=urn:btmh:1220ff37e63fc9993b96af2e73b72de3cafbdc8bcd617f45a72658cb9989a914e5bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerolimites%2FQwen3-0.6B-PTBR-EN-Professor%2Fa06f64b1a296ea1ecd5dd25ebdf31d27babf57d3%2F"
+  ],
+  "torrents": []
+}

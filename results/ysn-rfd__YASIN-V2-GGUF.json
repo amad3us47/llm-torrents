@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/YASIN-V2-GGUF",
+  "fetched_at": "2026-12-19T08:15:05.708743+00:00",
+  "owner": "ysn-rfd",
+  "model": "YASIN-V2-GGUF",
+  "swarms": [
+    {
+      "id": "305468dc-0036-4911-b3c6-e72d2df0f210",
+      "revision": "2b9f63aa1de789bb306e54b4a45c9af9b469aff6",
+      "magnet": "magnet:?xt=urn:btih:bbadc146e77d621ff961b19e09b7da19a8b22bda&xt=urn:btmh:122087205695efdaeb0ac8ee8a07bc52e0c4373f10a63e91c0bc2a0e1d91301f15a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FYASIN-V2-GGUF%2F2b9f63aa1de789bb306e54b4a45c9af9b469aff6%2F",
+      "infohash": "bbadc146e77d621ff961b19e09b7da19a8b22bda",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T02:24:13.025Z",
+      "infohashV2": "87205695efdaeb0ac8ee8a07bc52e0c4373f10a63e91c0bc2a0e1d91301f15a8",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2b9f63aa1de789bb306e54b4a45c9af9b469aff6",
+      "infohash": "bbadc146e77d621ff961b19e09b7da19a8b22bda",
+      "infohash_v2": "87205695efdaeb0ac8ee8a07bc52e0c4373f10a63e91c0bc2a0e1d91301f15a8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T02:24:13.025Z",
+      "magnet": "magnet:?xt=urn:btih:bbadc146e77d621ff961b19e09b7da19a8b22bda&xt=urn:btmh:122087205695efdaeb0ac8ee8a07bc52e0c4373f10a63e91c0bc2a0e1d91301f15a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FYASIN-V2-GGUF%2F2b9f63aa1de789bb306e54b4a45c9af9b469aff6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bbadc146e77d621ff961b19e09b7da19a8b22bda&xt=urn:btmh:122087205695efdaeb0ac8ee8a07bc52e0c4373f10a63e91c0bc2a0e1d91301f15a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2FYASIN-V2-GGUF%2F2b9f63aa1de789bb306e54b4a45c9af9b469aff6%2F"
+  ],
+  "torrents": []
+}

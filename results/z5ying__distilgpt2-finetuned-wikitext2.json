@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/z5ying/distilgpt2-finetuned-wikitext2",
+  "fetched_at": "2026-12-19T08:48:54.061587+00:00",
+  "owner": "z5ying",
+  "model": "distilgpt2-finetuned-wikitext2",
+  "swarms": [
+    {
+      "id": "97f37ccf-469e-42b4-830f-08fdd5605f82",
+      "revision": "5959cee10edafd5b42bbd098f822408267f79f10",
+      "magnet": "magnet:?xt=urn:btih:dd943c018e5c04d880fa39a02011501f257b0348&xt=urn:btmh:122076ce8c3f7e16d4ff1e8f397a886177ba6281c296d5205fd7b2dba4cacfcf9607&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fz5ying%2Fdistilgpt2-finetuned-wikitext2%2F5959cee10edafd5b42bbd098f822408267f79f10%2F",
+      "infohash": "dd943c018e5c04d880fa39a02011501f257b0348",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T20:29:45.731Z",
+      "infohashV2": "76ce8c3f7e16d4ff1e8f397a886177ba6281c296d5205fd7b2dba4cacfcf9607",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5959cee10edafd5b42bbd098f822408267f79f10",
+      "infohash": "dd943c018e5c04d880fa39a02011501f257b0348",
+      "infohash_v2": "76ce8c3f7e16d4ff1e8f397a886177ba6281c296d5205fd7b2dba4cacfcf9607",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T20:29:45.731Z",
+      "magnet": "magnet:?xt=urn:btih:dd943c018e5c04d880fa39a02011501f257b0348&xt=urn:btmh:122076ce8c3f7e16d4ff1e8f397a886177ba6281c296d5205fd7b2dba4cacfcf9607&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fz5ying%2Fdistilgpt2-finetuned-wikitext2%2F5959cee10edafd5b42bbd098f822408267f79f10%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dd943c018e5c04d880fa39a02011501f257b0348&xt=urn:btmh:122076ce8c3f7e16d4ff1e8f397a886177ba6281c296d5205fd7b2dba4cacfcf9607&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fz5ying%2Fdistilgpt2-finetuned-wikitext2%2F5959cee10edafd5b42bbd098f822408267f79f10%2F"
+  ],
+  "torrents": []
+}

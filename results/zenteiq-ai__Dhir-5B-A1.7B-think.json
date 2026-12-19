@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenteiq-ai/Dhir-5B-A1.7B-think",
+  "fetched_at": "2026-12-19T09:17:27.728868+00:00",
+  "owner": "zenteiq-ai",
+  "model": "Dhir-5B-A1.7B-think",
+  "swarms": [
+    {
+      "id": "2a8d33c9-271e-404a-ab9c-269c57b1dc36",
+      "revision": "390fa491967c6d302c8fbdfed3e529ed51c1f17a",
+      "magnet": "magnet:?xt=urn:btih:88d79868c82d225a56fa866cb20ca37107598bc0&xt=urn:btmh:12204e6c6640a419967e6f02570311240440eae0c3f025e893f899ded39210a0e9ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-5B-A1.7B-think%2F390fa491967c6d302c8fbdfed3e529ed51c1f17a%2F",
+      "infohash": "88d79868c82d225a56fa866cb20ca37107598bc0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T07:50:06.118Z",
+      "infohashV2": "4e6c6640a419967e6f02570311240440eae0c3f025e893f899ded39210a0e9ff",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "390fa491967c6d302c8fbdfed3e529ed51c1f17a",
+      "infohash": "88d79868c82d225a56fa866cb20ca37107598bc0",
+      "infohash_v2": "4e6c6640a419967e6f02570311240440eae0c3f025e893f899ded39210a0e9ff",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T07:50:06.118Z",
+      "magnet": "magnet:?xt=urn:btih:88d79868c82d225a56fa866cb20ca37107598bc0&xt=urn:btmh:12204e6c6640a419967e6f02570311240440eae0c3f025e893f899ded39210a0e9ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-5B-A1.7B-think%2F390fa491967c6d302c8fbdfed3e529ed51c1f17a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:88d79868c82d225a56fa866cb20ca37107598bc0&xt=urn:btmh:12204e6c6640a419967e6f02570311240440eae0c3f025e893f899ded39210a0e9ff&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenteiq-ai%2FDhir-5B-A1.7B-think%2F390fa491967c6d302c8fbdfed3e529ed51c1f17a%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yannelli/gliner2.5-decide-code-review-decisions",
+  "fetched_at": "2026-12-19T06:46:02.014597+00:00",
+  "owner": "yannelli",
+  "model": "gliner2.5-decide-code-review-decisions",
+  "swarms": [
+    {
+      "id": "439d19a6-a958-4f36-92cb-ed6e0a5a4663",
+      "revision": "3d2b3c0ce1a59d6cc9d4066ea9a8ef795903df36",
+      "magnet": "magnet:?xt=urn:btih:04cf7b10df3b946b0f3d032a862342186c3014bb&xt=urn:btmh:12207fdee9cf795482d3ccefb8a9841375fa0bce34860dbbb6d8722fe8c462f9ac80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyannelli%2Fgliner2.5-decide-code-review-decisions%2F3d2b3c0ce1a59d6cc9d4066ea9a8ef795903df36%2F",
+      "infohash": "04cf7b10df3b946b0f3d032a862342186c3014bb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T15:14:09.831Z",
+      "infohashV2": "7fdee9cf795482d3ccefb8a9841375fa0bce34860dbbb6d8722fe8c462f9ac80",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3d2b3c0ce1a59d6cc9d4066ea9a8ef795903df36",
+      "infohash": "04cf7b10df3b946b0f3d032a862342186c3014bb",
+      "infohash_v2": "7fdee9cf795482d3ccefb8a9841375fa0bce34860dbbb6d8722fe8c462f9ac80",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T15:14:09.831Z",
+      "magnet": "magnet:?xt=urn:btih:04cf7b10df3b946b0f3d032a862342186c3014bb&xt=urn:btmh:12207fdee9cf795482d3ccefb8a9841375fa0bce34860dbbb6d8722fe8c462f9ac80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyannelli%2Fgliner2.5-decide-code-review-decisions%2F3d2b3c0ce1a59d6cc9d4066ea9a8ef795903df36%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:04cf7b10df3b946b0f3d032a862342186c3014bb&xt=urn:btmh:12207fdee9cf795482d3ccefb8a9841375fa0bce34860dbbb6d8722fe8c462f9ac80&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyannelli%2Fgliner2.5-decide-code-review-decisions%2F3d2b3c0ce1a59d6cc9d4066ea9a8ef795903df36%2F"
+  ],
+  "torrents": []
+}

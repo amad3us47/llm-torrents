@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanchikDev/NanoMind0.5-23M",
+  "fetched_at": "2026-12-19T06:42:12.189509+00:00",
+  "owner": "YanchikDev",
+  "model": "NanoMind0.5-23M",
+  "swarms": [
+    {
+      "id": "80176677-d833-4ca8-ad1b-a1d633a5d08e",
+      "revision": "89cd73a37d23aa507c2c1058208d63311252a80a",
+      "magnet": "magnet:?xt=urn:btih:b10f8e7592a7d7b3f6a42d725a58a55c4a5f2d98&xt=urn:btmh:1220f1bc347dffb067f240dd6bb0a814fa16a4e4901a27174037cda7f5688277a354&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanchikDev%2FNanoMind0.5-23M%2F89cd73a37d23aa507c2c1058208d63311252a80a%2F",
+      "infohash": "b10f8e7592a7d7b3f6a42d725a58a55c4a5f2d98",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T14:20:51.773Z",
+      "infohashV2": "f1bc347dffb067f240dd6bb0a814fa16a4e4901a27174037cda7f5688277a354",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "89cd73a37d23aa507c2c1058208d63311252a80a",
+      "infohash": "b10f8e7592a7d7b3f6a42d725a58a55c4a5f2d98",
+      "infohash_v2": "f1bc347dffb067f240dd6bb0a814fa16a4e4901a27174037cda7f5688277a354",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T14:20:51.773Z",
+      "magnet": "magnet:?xt=urn:btih:b10f8e7592a7d7b3f6a42d725a58a55c4a5f2d98&xt=urn:btmh:1220f1bc347dffb067f240dd6bb0a814fa16a4e4901a27174037cda7f5688277a354&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanchikDev%2FNanoMind0.5-23M%2F89cd73a37d23aa507c2c1058208d63311252a80a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b10f8e7592a7d7b3f6a42d725a58a55c4a5f2d98&xt=urn:btmh:1220f1bc347dffb067f240dd6bb0a814fa16a4e4901a27174037cda7f5688277a354&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanchikDev%2FNanoMind0.5-23M%2F89cd73a37d23aa507c2c1058208d63311252a80a%2F"
+  ],
+  "torrents": []
+}

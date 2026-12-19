@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashm/gemma4-12b-bioinfo-GGUF",
+  "fetched_at": "2026-12-19T06:51:10.735874+00:00",
+  "owner": "yashm",
+  "model": "gemma4-12b-bioinfo-GGUF",
+  "swarms": [
+    {
+      "id": "3fa30812-4bdb-40ed-903b-4bb5e9758ee1",
+      "revision": "88cb5a819542f84ea161a471aa41a7e91315e928",
+      "magnet": "",
+      "infohash": "c40416ab7813d460fd68349c3dc82f08a5a3cfac",
+      "license": "gemma",
+      "reviewedAt": "2026-12-14T11:14:45.453Z",
+      "infohashV2": "d560f8f916d1771cc1610ed07199ce1beb246beca768c93657239302fd45b7b9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "88cb5a819542f84ea161a471aa41a7e91315e928",
+      "infohash": "c40416ab7813d460fd68349c3dc82f08a5a3cfac",
+      "infohash_v2": "d560f8f916d1771cc1610ed07199ce1beb246beca768c93657239302fd45b7b9",
+      "license": "gemma",
+      "reviewed_at": "2026-12-14T11:14:45.453Z",
+      "magnet": "magnet:?xt=urn:btih:c40416ab7813d460fd68349c3dc82f08a5a3cfac&dn=gemma4-12b-bioinfo-GGUF"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c40416ab7813d460fd68349c3dc82f08a5a3cfac&dn=gemma4-12b-bioinfo-GGUF"
+  ],
+  "torrents": []
+}

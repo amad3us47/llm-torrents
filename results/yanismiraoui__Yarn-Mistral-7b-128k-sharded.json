@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanismiraoui/Yarn-Mistral-7b-128k-sharded",
+  "fetched_at": "2026-12-19T06:45:08.045152+00:00",
+  "owner": "yanismiraoui",
+  "model": "Yarn-Mistral-7b-128k-sharded",
+  "swarms": [
+    {
+      "id": "fbbe56d5-d5fc-4788-9188-82a490f5f238",
+      "revision": "2f6d1ea6f11ccf2d009c9e07fd24a015dc09addc",
+      "magnet": "magnet:?xt=urn:btih:f8919d3f1f0ae448bf952b074d365d541f3c8306&xt=urn:btmh:12205e925a0e7c69624404507e811daa868cb6859fc457b17bca18a2adfe211018c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanismiraoui%2FYarn-Mistral-7b-128k-sharded%2F2f6d1ea6f11ccf2d009c9e07fd24a015dc09addc%2F",
+      "infohash": "f8919d3f1f0ae448bf952b074d365d541f3c8306",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T01:56:30.994Z",
+      "infohashV2": "5e925a0e7c69624404507e811daa868cb6859fc457b17bca18a2adfe211018c9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2f6d1ea6f11ccf2d009c9e07fd24a015dc09addc",
+      "infohash": "f8919d3f1f0ae448bf952b074d365d541f3c8306",
+      "infohash_v2": "5e925a0e7c69624404507e811daa868cb6859fc457b17bca18a2adfe211018c9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T01:56:30.994Z",
+      "magnet": "magnet:?xt=urn:btih:f8919d3f1f0ae448bf952b074d365d541f3c8306&xt=urn:btmh:12205e925a0e7c69624404507e811daa868cb6859fc457b17bca18a2adfe211018c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanismiraoui%2FYarn-Mistral-7b-128k-sharded%2F2f6d1ea6f11ccf2d009c9e07fd24a015dc09addc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f8919d3f1f0ae448bf952b074d365d541f3c8306&xt=urn:btmh:12205e925a0e7c69624404507e811daa868cb6859fc457b17bca18a2adfe211018c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanismiraoui%2FYarn-Mistral-7b-128k-sharded%2F2f6d1ea6f11ccf2d009c9e07fd24a015dc09addc%2F"
+  ],
+  "torrents": []
+}

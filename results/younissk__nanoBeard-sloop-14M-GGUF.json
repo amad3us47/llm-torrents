@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/younissk/nanoBeard-sloop-14M-GGUF",
+  "fetched_at": "2026-12-19T07:58:21.828446+00:00",
+  "owner": "younissk",
+  "model": "nanoBeard-sloop-14M-GGUF",
+  "swarms": [
+    {
+      "id": "be1d03a2-ca09-49b5-ba41-55814202f3a2",
+      "revision": "6407bc051df3c798dc0fa4742ab5742e17d14327",
+      "magnet": "magnet:?xt=urn:btih:560e4a4eef3daa8bb8d2171a37fd6496015bcf0c&xt=urn:btmh:1220b1e673862a5ab11a70c10bae0d91681708c1ba327d43fb837cb3ba995e4b23c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounissk%2FnanoBeard-sloop-14M-GGUF%2F6407bc051df3c798dc0fa4742ab5742e17d14327%2F",
+      "infohash": "560e4a4eef3daa8bb8d2171a37fd6496015bcf0c",
+      "license": "mit",
+      "reviewedAt": "2026-11-27T17:54:11.655Z",
+      "infohashV2": "b1e673862a5ab11a70c10bae0d91681708c1ba327d43fb837cb3ba995e4b23c8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6407bc051df3c798dc0fa4742ab5742e17d14327",
+      "infohash": "560e4a4eef3daa8bb8d2171a37fd6496015bcf0c",
+      "infohash_v2": "b1e673862a5ab11a70c10bae0d91681708c1ba327d43fb837cb3ba995e4b23c8",
+      "license": "mit",
+      "reviewed_at": "2026-11-27T17:54:11.655Z",
+      "magnet": "magnet:?xt=urn:btih:560e4a4eef3daa8bb8d2171a37fd6496015bcf0c&xt=urn:btmh:1220b1e673862a5ab11a70c10bae0d91681708c1ba327d43fb837cb3ba995e4b23c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounissk%2FnanoBeard-sloop-14M-GGUF%2F6407bc051df3c798dc0fa4742ab5742e17d14327%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:560e4a4eef3daa8bb8d2171a37fd6496015bcf0c&xt=urn:btmh:1220b1e673862a5ab11a70c10bae0d91681708c1ba327d43fb837cb3ba995e4b23c8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyounissk%2FnanoBeard-sloop-14M-GGUF%2F6407bc051df3c798dc0fa4742ab5742e17d14327%2F"
+  ],
+  "torrents": []
+}

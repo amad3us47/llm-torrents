@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaringleb/homelab_binary_cube_act",
+  "fetched_at": "2026-12-19T08:59:20.138488+00:00",
+  "owner": "zaringleb",
+  "model": "homelab_binary_cube_act",
+  "swarms": [
+    {
+      "id": "f68ced74-83c9-471a-94db-f33d8e92d9fe",
+      "revision": "fb61e0491588867b58ff00d3b0f79ef95e5b4bfb",
+      "magnet": "magnet:?xt=urn:btih:24b61f381ff748667ddf5beb5343eb0f552f46cb&xt=urn:btmh:12203866b20f4ea174de8d4a59a794d657a44400554fdb8917340bb3051e3dfa143f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaringleb%2Fhomelab_binary_cube_act%2Ffb61e0491588867b58ff00d3b0f79ef95e5b4bfb%2F",
+      "infohash": "24b61f381ff748667ddf5beb5343eb0f552f46cb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T07:33:16.477Z",
+      "infohashV2": "3866b20f4ea174de8d4a59a794d657a44400554fdb8917340bb3051e3dfa143f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fb61e0491588867b58ff00d3b0f79ef95e5b4bfb",
+      "infohash": "24b61f381ff748667ddf5beb5343eb0f552f46cb",
+      "infohash_v2": "3866b20f4ea174de8d4a59a794d657a44400554fdb8917340bb3051e3dfa143f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T07:33:16.477Z",
+      "magnet": "magnet:?xt=urn:btih:24b61f381ff748667ddf5beb5343eb0f552f46cb&xt=urn:btmh:12203866b20f4ea174de8d4a59a794d657a44400554fdb8917340bb3051e3dfa143f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaringleb%2Fhomelab_binary_cube_act%2Ffb61e0491588867b58ff00d3b0f79ef95e5b4bfb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:24b61f381ff748667ddf5beb5343eb0f552f46cb&xt=urn:btmh:12203866b20f4ea174de8d4a59a794d657a44400554fdb8917340bb3051e3dfa143f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaringleb%2Fhomelab_binary_cube_act%2Ffb61e0491588867b58ff00d3b0f79ef95e5b4bfb%2F"
+  ],
+  "torrents": []
+}

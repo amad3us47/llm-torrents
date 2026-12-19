@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangheng/OmniGenome-186M",
+  "fetched_at": "2026-12-19T06:43:52.325331+00:00",
+  "owner": "yangheng",
+  "model": "OmniGenome-186M",
+  "swarms": [
+    {
+      "id": "67420fb8-350c-4182-93ca-31a9a0ca3e21",
+      "revision": "ffcd3f05afa69da6e3261e2637035282b05aa2e0",
+      "magnet": "magnet:?xt=urn:btih:66b70006f1b0c2942e9e17c897d7d66462124ecd&xt=urn:btmh:12206f6ad3266882b2f45caf6d807b469f4d0b7d5434d5766289c54815e4ba07b7f7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FOmniGenome-186M%2Fffcd3f05afa69da6e3261e2637035282b05aa2e0%2F",
+      "infohash": "66b70006f1b0c2942e9e17c897d7d66462124ecd",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T22:13:35.238Z",
+      "infohashV2": "6f6ad3266882b2f45caf6d807b469f4d0b7d5434d5766289c54815e4ba07b7f7",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ffcd3f05afa69da6e3261e2637035282b05aa2e0",
+      "infohash": "66b70006f1b0c2942e9e17c897d7d66462124ecd",
+      "infohash_v2": "6f6ad3266882b2f45caf6d807b469f4d0b7d5434d5766289c54815e4ba07b7f7",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T22:13:35.238Z",
+      "magnet": "magnet:?xt=urn:btih:66b70006f1b0c2942e9e17c897d7d66462124ecd&xt=urn:btmh:12206f6ad3266882b2f45caf6d807b469f4d0b7d5434d5766289c54815e4ba07b7f7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FOmniGenome-186M%2Fffcd3f05afa69da6e3261e2637035282b05aa2e0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:66b70006f1b0c2942e9e17c897d7d66462124ecd&xt=urn:btmh:12206f6ad3266882b2f45caf6d807b469f4d0b7d5434d5766289c54815e4ba07b7f7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FOmniGenome-186M%2Fffcd3f05afa69da6e3261e2637035282b05aa2e0%2F"
+  ],
+  "torrents": []
+}

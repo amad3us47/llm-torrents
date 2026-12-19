@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YukiTomita-CC/AKU-d_ms-0.5B-chat-v0.1",
+  "fetched_at": "2026-12-19T08:32:00.616293+00:00",
+  "owner": "YukiTomita-CC",
+  "model": "AKU-d_ms-0.5B-chat-v0.1",
+  "swarms": [
+    {
+      "id": "28d03b3f-34dd-4171-af44-27b8a77b93b7",
+      "revision": "cf7e5ca6dcb0a6c3ff61fe9d74bdaab50b3d3953",
+      "magnet": "magnet:?xt=urn:btih:ca0098c4416be939e096b35ea23ce8d1a97ba683&xt=urn:btmh:1220243a2c85363009bded6d083240e6a05c85e6230eb4169d0515affae7a8bbad81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiTomita-CC%2FAKU-d_ms-0.5B-chat-v0.1%2Fcf7e5ca6dcb0a6c3ff61fe9d74bdaab50b3d3953%2F",
+      "infohash": "ca0098c4416be939e096b35ea23ce8d1a97ba683",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T03:37:13.529Z",
+      "infohashV2": "243a2c85363009bded6d083240e6a05c85e6230eb4169d0515affae7a8bbad81",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cf7e5ca6dcb0a6c3ff61fe9d74bdaab50b3d3953",
+      "infohash": "ca0098c4416be939e096b35ea23ce8d1a97ba683",
+      "infohash_v2": "243a2c85363009bded6d083240e6a05c85e6230eb4169d0515affae7a8bbad81",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T03:37:13.529Z",
+      "magnet": "magnet:?xt=urn:btih:ca0098c4416be939e096b35ea23ce8d1a97ba683&xt=urn:btmh:1220243a2c85363009bded6d083240e6a05c85e6230eb4169d0515affae7a8bbad81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiTomita-CC%2FAKU-d_ms-0.5B-chat-v0.1%2Fcf7e5ca6dcb0a6c3ff61fe9d74bdaab50b3d3953%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ca0098c4416be939e096b35ea23ce8d1a97ba683&xt=urn:btmh:1220243a2c85363009bded6d083240e6a05c85e6230eb4169d0515affae7a8bbad81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiTomita-CC%2FAKU-d_ms-0.5B-chat-v0.1%2Fcf7e5ca6dcb0a6c3ff61fe9d74bdaab50b3d3953%2F"
+  ],
+  "torrents": []
+}

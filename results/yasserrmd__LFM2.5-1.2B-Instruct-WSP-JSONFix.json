@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasserrmd/LFM2.5-1.2B-Instruct-WSP-JSONFix",
+  "fetched_at": "2026-12-19T06:53:57.285882+00:00",
+  "owner": "yasserrmd",
+  "model": "LFM2.5-1.2B-Instruct-WSP-JSONFix",
+  "swarms": [
+    {
+      "id": "23c3744d-12c4-43d3-af12-253dfc665f58",
+      "revision": "1a2bb006c1383d0e693e90f9a91d9e5bc32a94f6",
+      "magnet": "",
+      "infohash": "f48f37a3f16b3dc74bcf1ba919a45347a8a65f56",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-11-19T11:23:00.805Z",
+      "infohashV2": "2ed94b09f0726fdfe6c4c4753ecd82003b39bcc0fc1d22f9613e20ff2136bcc6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1a2bb006c1383d0e693e90f9a91d9e5bc32a94f6",
+      "infohash": "f48f37a3f16b3dc74bcf1ba919a45347a8a65f56",
+      "infohash_v2": "2ed94b09f0726fdfe6c4c4753ecd82003b39bcc0fc1d22f9613e20ff2136bcc6",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-11-19T11:23:00.805Z",
+      "magnet": "magnet:?xt=urn:btih:f48f37a3f16b3dc74bcf1ba919a45347a8a65f56&dn=LFM2.5-1.2B-Instruct-WSP-JSONFix"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f48f37a3f16b3dc74bcf1ba919a45347a8a65f56&dn=LFM2.5-1.2B-Instruct-WSP-JSONFix"
+  ],
+  "torrents": []
+}

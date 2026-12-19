@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysdede/whisper-base-turkish-1",
+  "fetched_at": "2026-12-19T08:11:08.281422+00:00",
+  "owner": "ysdede",
+  "model": "whisper-base-turkish-1",
+  "swarms": [
+    {
+      "id": "8883d523-4e1d-4822-99a5-5d15382218d0",
+      "revision": "59d884f7fdbc63657641f700f81bbb6939f4d8aa",
+      "magnet": "magnet:?xt=urn:btih:b3e99f4a323bc48a51470fd4302df04376682608&xt=urn:btmh:1220e7f0c65b3f2a36d961931c2914d4228cf5a9e59ae328e39dfda3637365fedeae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fwhisper-base-turkish-1%2F59d884f7fdbc63657641f700f81bbb6939f4d8aa%2F",
+      "infohash": "b3e99f4a323bc48a51470fd4302df04376682608",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T20:21:20.154Z",
+      "infohashV2": "e7f0c65b3f2a36d961931c2914d4228cf5a9e59ae328e39dfda3637365fedeae",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "59d884f7fdbc63657641f700f81bbb6939f4d8aa",
+      "infohash": "b3e99f4a323bc48a51470fd4302df04376682608",
+      "infohash_v2": "e7f0c65b3f2a36d961931c2914d4228cf5a9e59ae328e39dfda3637365fedeae",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T20:21:20.154Z",
+      "magnet": "magnet:?xt=urn:btih:b3e99f4a323bc48a51470fd4302df04376682608&xt=urn:btmh:1220e7f0c65b3f2a36d961931c2914d4228cf5a9e59ae328e39dfda3637365fedeae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fwhisper-base-turkish-1%2F59d884f7fdbc63657641f700f81bbb6939f4d8aa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b3e99f4a323bc48a51470fd4302df04376682608&xt=urn:btmh:1220e7f0c65b3f2a36d961931c2914d4228cf5a9e59ae328e39dfda3637365fedeae&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysdede%2Fwhisper-base-turkish-1%2F59d884f7fdbc63657641f700f81bbb6939f4d8aa%2F"
+  ],
+  "torrents": []
+}

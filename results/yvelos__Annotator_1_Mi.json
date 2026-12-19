@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yvelos/Annotator_1_Mi",
+  "fetched_at": "2026-12-19T08:45:50.528661+00:00",
+  "owner": "yvelos",
+  "model": "Annotator_1_Mi",
+  "swarms": [
+    {
+      "id": "d1161e54-2172-47c5-a4d1-9c89f7f9303d",
+      "revision": "e8e4cab807225467bcb480fdb483303c34d8e185",
+      "magnet": "magnet:?xt=urn:btih:dae0c7c688cc0c8bf77f4f81431922001a43f920&xt=urn:btmh:1220705d8e7dc9af47feddef3cd571a2263fa5605a8d39c657e2fd56f621d3ce3638&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvelos%2FAnnotator_1_Mi%2Fe8e4cab807225467bcb480fdb483303c34d8e185%2F",
+      "infohash": "dae0c7c688cc0c8bf77f4f81431922001a43f920",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T18:51:44.718Z",
+      "infohashV2": "705d8e7dc9af47feddef3cd571a2263fa5605a8d39c657e2fd56f621d3ce3638",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e8e4cab807225467bcb480fdb483303c34d8e185",
+      "infohash": "dae0c7c688cc0c8bf77f4f81431922001a43f920",
+      "infohash_v2": "705d8e7dc9af47feddef3cd571a2263fa5605a8d39c657e2fd56f621d3ce3638",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T18:51:44.718Z",
+      "magnet": "magnet:?xt=urn:btih:dae0c7c688cc0c8bf77f4f81431922001a43f920&xt=urn:btmh:1220705d8e7dc9af47feddef3cd571a2263fa5605a8d39c657e2fd56f621d3ce3638&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvelos%2FAnnotator_1_Mi%2Fe8e4cab807225467bcb480fdb483303c34d8e185%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dae0c7c688cc0c8bf77f4f81431922001a43f920&xt=urn:btmh:1220705d8e7dc9af47feddef3cd571a2263fa5605a8d39c657e2fd56f621d3ce3638&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvelos%2FAnnotator_1_Mi%2Fe8e4cab807225467bcb480fdb483303c34d8e185%2F"
+  ],
+  "torrents": []
+}

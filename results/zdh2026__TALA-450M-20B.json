@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zdh2026/TALA-450M-20B",
+  "fetched_at": "2026-12-19T09:02:16.253428+00:00",
+  "owner": "zdh2026",
+  "model": "TALA-450M-20B",
+  "swarms": [
+    {
+      "id": "e15641b4-25e6-401f-8560-43969326c3e2",
+      "revision": "d01c7ceda0810e151e4da68a5a39162f462010f4",
+      "magnet": "magnet:?xt=urn:btih:3c6ec79822d51583c01bc72c833f630455f42a9b&xt=urn:btmh:1220b9ee109f57e2c8af7abdac59ca577a5aa15b2cf7fc55f397541762f166999025&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdh2026%2FTALA-450M-20B%2Fd01c7ceda0810e151e4da68a5a39162f462010f4%2F",
+      "infohash": "3c6ec79822d51583c01bc72c833f630455f42a9b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T12:59:58.935Z",
+      "infohashV2": "b9ee109f57e2c8af7abdac59ca577a5aa15b2cf7fc55f397541762f166999025",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d01c7ceda0810e151e4da68a5a39162f462010f4",
+      "infohash": "3c6ec79822d51583c01bc72c833f630455f42a9b",
+      "infohash_v2": "b9ee109f57e2c8af7abdac59ca577a5aa15b2cf7fc55f397541762f166999025",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T12:59:58.935Z",
+      "magnet": "magnet:?xt=urn:btih:3c6ec79822d51583c01bc72c833f630455f42a9b&xt=urn:btmh:1220b9ee109f57e2c8af7abdac59ca577a5aa15b2cf7fc55f397541762f166999025&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdh2026%2FTALA-450M-20B%2Fd01c7ceda0810e151e4da68a5a39162f462010f4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3c6ec79822d51583c01bc72c833f630455f42a9b&xt=urn:btmh:1220b9ee109f57e2c8af7abdac59ca577a5aa15b2cf7fc55f397541762f166999025&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdh2026%2FTALA-450M-20B%2Fd01c7ceda0810e151e4da68a5a39162f462010f4%2F"
+  ],
+  "torrents": []
+}

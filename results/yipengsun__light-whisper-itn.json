@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yipengsun/light-whisper-itn",
+  "fetched_at": "2026-12-19T07:20:24.222302+00:00",
+  "owner": "yipengsun",
+  "model": "light-whisper-itn",
+  "swarms": [
+    {
+      "id": "315035db-e4ce-4928-87a5-5a16c4fa7428",
+      "revision": "6321f14ff95f4b0bc9f1e4c45e5f67117b72dc38",
+      "magnet": "magnet:?xt=urn:btih:fac3c9db914f3edaa19074a0eeee2f0752d28b5b&xt=urn:btmh:12209932afd1c47d3ecaf14b1bd2db03d7f22485784c94c8099aba169faba4cf4b4b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyipengsun%2Flight-whisper-itn%2F6321f14ff95f4b0bc9f1e4c45e5f67117b72dc38%2F",
+      "infohash": "fac3c9db914f3edaa19074a0eeee2f0752d28b5b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T18:17:00.263Z",
+      "infohashV2": "9932afd1c47d3ecaf14b1bd2db03d7f22485784c94c8099aba169faba4cf4b4b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6321f14ff95f4b0bc9f1e4c45e5f67117b72dc38",
+      "infohash": "fac3c9db914f3edaa19074a0eeee2f0752d28b5b",
+      "infohash_v2": "9932afd1c47d3ecaf14b1bd2db03d7f22485784c94c8099aba169faba4cf4b4b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T18:17:00.263Z",
+      "magnet": "magnet:?xt=urn:btih:fac3c9db914f3edaa19074a0eeee2f0752d28b5b&xt=urn:btmh:12209932afd1c47d3ecaf14b1bd2db03d7f22485784c94c8099aba169faba4cf4b4b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyipengsun%2Flight-whisper-itn%2F6321f14ff95f4b0bc9f1e4c45e5f67117b72dc38%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fac3c9db914f3edaa19074a0eeee2f0752d28b5b&xt=urn:btmh:12209932afd1c47d3ecaf14b1bd2db03d7f22485784c94c8099aba169faba4cf4b4b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyipengsun%2Flight-whisper-itn%2F6321f14ff95f4b0bc9f1e4c45e5f67117b72dc38%2F"
+  ],
+  "torrents": []
+}

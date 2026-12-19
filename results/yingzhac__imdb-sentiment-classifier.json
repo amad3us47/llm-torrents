@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yingzhac/imdb-sentiment-classifier",
+  "fetched_at": "2026-12-19T07:19:44.626797+00:00",
+  "owner": "yingzhac",
+  "model": "imdb-sentiment-classifier",
+  "swarms": [
+    {
+      "id": "12c4f4d4-470e-4d42-a8f2-646610498b62",
+      "revision": "5c8ce9a3d4aca53c5919df6fb95d4b0d49594f80",
+      "magnet": "magnet:?xt=urn:btih:fef6206c2dc12178bfbf674ff5fb50f2ab3781e0&xt=urn:btmh:122016407045b02671f799f60dc302524c676876acb21b524801f4cde4ee8c605da5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingzhac%2Fimdb-sentiment-classifier%2F5c8ce9a3d4aca53c5919df6fb95d4b0d49594f80%2F",
+      "infohash": "fef6206c2dc12178bfbf674ff5fb50f2ab3781e0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T09:57:01.115Z",
+      "infohashV2": "16407045b02671f799f60dc302524c676876acb21b524801f4cde4ee8c605da5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5c8ce9a3d4aca53c5919df6fb95d4b0d49594f80",
+      "infohash": "fef6206c2dc12178bfbf674ff5fb50f2ab3781e0",
+      "infohash_v2": "16407045b02671f799f60dc302524c676876acb21b524801f4cde4ee8c605da5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T09:57:01.115Z",
+      "magnet": "magnet:?xt=urn:btih:fef6206c2dc12178bfbf674ff5fb50f2ab3781e0&xt=urn:btmh:122016407045b02671f799f60dc302524c676876acb21b524801f4cde4ee8c605da5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingzhac%2Fimdb-sentiment-classifier%2F5c8ce9a3d4aca53c5919df6fb95d4b0d49594f80%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fef6206c2dc12178bfbf674ff5fb50f2ab3781e0&xt=urn:btmh:122016407045b02671f799f60dc302524c676876acb21b524801f4cde4ee8c605da5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingzhac%2Fimdb-sentiment-classifier%2F5c8ce9a3d4aca53c5919df6fb95d4b0d49594f80%2F"
+  ],
+  "torrents": []
+}

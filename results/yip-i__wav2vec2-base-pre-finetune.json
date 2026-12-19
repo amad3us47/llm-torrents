@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yip-i/wav2vec2-base-pre-finetune",
+  "fetched_at": "2026-12-19T07:20:33.988942+00:00",
+  "owner": "yip-i",
+  "model": "wav2vec2-base-pre-finetune",
+  "swarms": [
+    {
+      "id": "4c8c97c5-19b6-4480-a3ef-dbc9d4325701",
+      "revision": "8594af1d475e04dff8620ccba252a72ad6d0c5fb",
+      "magnet": "magnet:?xt=urn:btih:7187ecb48c2c9c96dd9df6766fde5f973ac40930&xt=urn:btmh:12208289fb2a277c3861c8f3b00386432d09037d20c6c66d88c44f03e78f972697ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyip-i%2Fwav2vec2-base-pre-finetune%2F8594af1d475e04dff8620ccba252a72ad6d0c5fb%2F",
+      "infohash": "7187ecb48c2c9c96dd9df6766fde5f973ac40930",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T00:19:56.017Z",
+      "infohashV2": "8289fb2a277c3861c8f3b00386432d09037d20c6c66d88c44f03e78f972697ca",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8594af1d475e04dff8620ccba252a72ad6d0c5fb",
+      "infohash": "7187ecb48c2c9c96dd9df6766fde5f973ac40930",
+      "infohash_v2": "8289fb2a277c3861c8f3b00386432d09037d20c6c66d88c44f03e78f972697ca",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T00:19:56.017Z",
+      "magnet": "magnet:?xt=urn:btih:7187ecb48c2c9c96dd9df6766fde5f973ac40930&xt=urn:btmh:12208289fb2a277c3861c8f3b00386432d09037d20c6c66d88c44f03e78f972697ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyip-i%2Fwav2vec2-base-pre-finetune%2F8594af1d475e04dff8620ccba252a72ad6d0c5fb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7187ecb48c2c9c96dd9df6766fde5f973ac40930&xt=urn:btmh:12208289fb2a277c3861c8f3b00386432d09037d20c6c66d88c44f03e78f972697ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyip-i%2Fwav2vec2-base-pre-finetune%2F8594af1d475e04dff8620ccba252a72ad6d0c5fb%2F"
+  ],
+  "torrents": []
+}

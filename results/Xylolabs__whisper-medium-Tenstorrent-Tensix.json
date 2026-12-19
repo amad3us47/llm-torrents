@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/whisper-medium-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:18:57.474212+00:00",
+  "owner": "Xylolabs",
+  "model": "whisper-medium-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "8990a582-f4ce-4a94-9004-7fbb1b42e529",
+      "revision": "80878a59af2c0714b8ca83bc775f413aff0e6acb",
+      "magnet": "magnet:?xt=urn:btih:369574cbde7c10b7c4d4a5d0f372d263a4674b0d&xt=urn:btmh:122013527079ebdee9ea4c5b7dd6762e39d0dae3bfaf8cadf5f706da052988420609&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-medium-Tenstorrent-Tensix%2F80878a59af2c0714b8ca83bc775f413aff0e6acb%2F",
+      "infohash": "369574cbde7c10b7c4d4a5d0f372d263a4674b0d",
+      "license": "mit",
+      "reviewedAt": "2026-12-16T20:48:50.700Z",
+      "infohashV2": "13527079ebdee9ea4c5b7dd6762e39d0dae3bfaf8cadf5f706da052988420609",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "80878a59af2c0714b8ca83bc775f413aff0e6acb",
+      "infohash": "369574cbde7c10b7c4d4a5d0f372d263a4674b0d",
+      "infohash_v2": "13527079ebdee9ea4c5b7dd6762e39d0dae3bfaf8cadf5f706da052988420609",
+      "license": "mit",
+      "reviewed_at": "2026-12-16T20:48:50.700Z",
+      "magnet": "magnet:?xt=urn:btih:369574cbde7c10b7c4d4a5d0f372d263a4674b0d&xt=urn:btmh:122013527079ebdee9ea4c5b7dd6762e39d0dae3bfaf8cadf5f706da052988420609&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-medium-Tenstorrent-Tensix%2F80878a59af2c0714b8ca83bc775f413aff0e6acb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:369574cbde7c10b7c4d4a5d0f372d263a4674b0d&xt=urn:btmh:122013527079ebdee9ea4c5b7dd6762e39d0dae3bfaf8cadf5f706da052988420609&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fwhisper-medium-Tenstorrent-Tensix%2F80878a59af2c0714b8ca83bc775f413aff0e6acb%2F"
+  ],
+  "torrents": []
+}

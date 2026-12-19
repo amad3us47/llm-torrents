@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosefw/mBERT-base-16-v2-4k",
+  "fetched_at": "2026-12-19T07:45:10.136153+00:00",
+  "owner": "yosefw",
+  "model": "mBERT-base-16-v2-4k",
+  "swarms": [
+    {
+      "id": "9e68c591-ae4d-4f71-89d0-fa25caf54892",
+      "revision": "9739014c0d1e4e7d7404c75225d5ed8a5913c73f",
+      "magnet": "magnet:?xt=urn:btih:a431f7d2e6e7d216f2957b87f00bcbc328338d4f&xt=urn:btmh:1220d8e26d41f333e5a91f77181ca6990a204fe90ee294c577d3ea2e9e8baf24b90e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FmBERT-base-16-v2-4k%2F9739014c0d1e4e7d7404c75225d5ed8a5913c73f%2F",
+      "infohash": "a431f7d2e6e7d216f2957b87f00bcbc328338d4f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T20:32:03.346Z",
+      "infohashV2": "d8e26d41f333e5a91f77181ca6990a204fe90ee294c577d3ea2e9e8baf24b90e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9739014c0d1e4e7d7404c75225d5ed8a5913c73f",
+      "infohash": "a431f7d2e6e7d216f2957b87f00bcbc328338d4f",
+      "infohash_v2": "d8e26d41f333e5a91f77181ca6990a204fe90ee294c577d3ea2e9e8baf24b90e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T20:32:03.346Z",
+      "magnet": "magnet:?xt=urn:btih:a431f7d2e6e7d216f2957b87f00bcbc328338d4f&xt=urn:btmh:1220d8e26d41f333e5a91f77181ca6990a204fe90ee294c577d3ea2e9e8baf24b90e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FmBERT-base-16-v2-4k%2F9739014c0d1e4e7d7404c75225d5ed8a5913c73f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a431f7d2e6e7d216f2957b87f00bcbc328338d4f&xt=urn:btmh:1220d8e26d41f333e5a91f77181ca6990a204fe90ee294c577d3ea2e9e8baf24b90e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2FmBERT-base-16-v2-4k%2F9739014c0d1e4e7d7404c75225d5ed8a5913c73f%2F"
+  ],
+  "torrents": []
+}

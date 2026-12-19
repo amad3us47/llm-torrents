@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuki20/Alpaca_8b_unsloth_json",
+  "fetched_at": "2026-12-19T08:30:58.081143+00:00",
+  "owner": "Yuki20",
+  "model": "Alpaca_8b_unsloth_json",
+  "swarms": [
+    {
+      "id": "b0af1930-1306-4bdc-9bb3-b7164cb9167f",
+      "revision": "e40a9e5098701e544e6a70139dcf86bb74698a5f",
+      "magnet": "magnet:?xt=urn:btih:bdba8ce0d6eee7d87eda6b11ce85b12a7b5f28d7&xt=urn:btmh:1220e821cbbff96bc8d1f27a5a22ff6916fb70ddedbf14e388534ad574ce594a74b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2FAlpaca_8b_unsloth_json%2Fe40a9e5098701e544e6a70139dcf86bb74698a5f%2F",
+      "infohash": "bdba8ce0d6eee7d87eda6b11ce85b12a7b5f28d7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:58:48.267Z",
+      "infohashV2": "e821cbbff96bc8d1f27a5a22ff6916fb70ddedbf14e388534ad574ce594a74b5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e40a9e5098701e544e6a70139dcf86bb74698a5f",
+      "infohash": "bdba8ce0d6eee7d87eda6b11ce85b12a7b5f28d7",
+      "infohash_v2": "e821cbbff96bc8d1f27a5a22ff6916fb70ddedbf14e388534ad574ce594a74b5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:58:48.267Z",
+      "magnet": "magnet:?xt=urn:btih:bdba8ce0d6eee7d87eda6b11ce85b12a7b5f28d7&xt=urn:btmh:1220e821cbbff96bc8d1f27a5a22ff6916fb70ddedbf14e388534ad574ce594a74b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2FAlpaca_8b_unsloth_json%2Fe40a9e5098701e544e6a70139dcf86bb74698a5f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bdba8ce0d6eee7d87eda6b11ce85b12a7b5f28d7&xt=urn:btmh:1220e821cbbff96bc8d1f27a5a22ff6916fb70ddedbf14e388534ad574ce594a74b5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2FAlpaca_8b_unsloth_json%2Fe40a9e5098701e544e6a70139dcf86bb74698a5f%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youmeng937/distilgpt2-finetuned-wikitext2",
+  "fetched_at": "2026-12-19T07:49:49.214232+00:00",
+  "owner": "youmeng937",
+  "model": "distilgpt2-finetuned-wikitext2",
+  "swarms": [
+    {
+      "id": "b00185d8-1e58-4554-9624-1975f600259b",
+      "revision": "d73a69e23e69c41e760fbceaa6fd014cb1978cd5",
+      "magnet": "magnet:?xt=urn:btih:9da61b4ae68c48630acea662d9aa437edcaae2aa&xt=urn:btmh:1220a397d4a3a3718c5665eb5b70854264384a8adf8d03c6c9572cb7d0b8ee0963f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoumeng937%2Fdistilgpt2-finetuned-wikitext2%2Fd73a69e23e69c41e760fbceaa6fd014cb1978cd5%2F",
+      "infohash": "9da61b4ae68c48630acea662d9aa437edcaae2aa",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T12:05:00.666Z",
+      "infohashV2": "a397d4a3a3718c5665eb5b70854264384a8adf8d03c6c9572cb7d0b8ee0963f4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d73a69e23e69c41e760fbceaa6fd014cb1978cd5",
+      "infohash": "9da61b4ae68c48630acea662d9aa437edcaae2aa",
+      "infohash_v2": "a397d4a3a3718c5665eb5b70854264384a8adf8d03c6c9572cb7d0b8ee0963f4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T12:05:00.666Z",
+      "magnet": "magnet:?xt=urn:btih:9da61b4ae68c48630acea662d9aa437edcaae2aa&xt=urn:btmh:1220a397d4a3a3718c5665eb5b70854264384a8adf8d03c6c9572cb7d0b8ee0963f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoumeng937%2Fdistilgpt2-finetuned-wikitext2%2Fd73a69e23e69c41e760fbceaa6fd014cb1978cd5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9da61b4ae68c48630acea662d9aa437edcaae2aa&xt=urn:btmh:1220a397d4a3a3718c5665eb5b70854264384a8adf8d03c6c9572cb7d0b8ee0963f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoumeng937%2Fdistilgpt2-finetuned-wikitext2%2Fd73a69e23e69c41e760fbceaa6fd014cb1978cd5%2F"
+  ],
+  "torrents": []
+}

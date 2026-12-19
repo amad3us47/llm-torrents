@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B",
+  "fetched_at": "2026-12-19T08:21:49.857307+00:00",
+  "owner": "Yuanbao-Search",
+  "model": "Yuanbao-Reranker-0.6B",
+  "swarms": [
+    {
+      "id": "485eb823-07df-4583-b3f1-60f66735bfe6",
+      "revision": "67ca28e610fd09986bd572cdf70b880e412a0be3",
+      "magnet": "magnet:?xt=urn:btih:8e97c2d33167ea47c63445ba0c913d12b7d013e8&xt=urn:btmh:1220fa5f368928b3e4a3c47e00e8c3e427405df64b6ed02c49f9dc8b2dd0a0346f78&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2F",
+      "infohash": "8e97c2d33167ea47c63445ba0c913d12b7d013e8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T00:40:19.448Z",
+      "infohashV2": "fa5f368928b3e4a3c47e00e8c3e427405df64b6ed02c49f9dc8b2dd0a0346f78",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "67ca28e610fd09986bd572cdf70b880e412a0be3",
+      "infohash": "8e97c2d33167ea47c63445ba0c913d12b7d013e8",
+      "infohash_v2": "fa5f368928b3e4a3c47e00e8c3e427405df64b6ed02c49f9dc8b2dd0a0346f78",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T00:40:19.448Z",
+      "magnet": "magnet:?xt=urn:btih:8e97c2d33167ea47c63445ba0c913d12b7d013e8&xt=urn:btmh:1220fa5f368928b3e4a3c47e00e8c3e427405df64b6ed02c49f9dc8b2dd0a0346f78&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8e97c2d33167ea47c63445ba0c913d12b7d013e8&xt=urn:btmh:1220fa5f368928b3e4a3c47e00e8c3e427405df64b6ed02c49f9dc8b2dd0a0346f78&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanbao-Search%2FYuanbao-Reranker-0.6B%2F67ca28e610fd09986bd572cdf70b880e412a0be3%2F"
+  ],
+  "torrents": []
+}

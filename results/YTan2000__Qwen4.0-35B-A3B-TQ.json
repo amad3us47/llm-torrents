@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YTan2000/Qwen4.0-35B-A3B-TQ",
+  "fetched_at": "2026-12-19T08:17:47.018439+00:00",
+  "owner": "YTan2000",
+  "model": "Qwen4.0-35B-A3B-TQ",
+  "swarms": [
+    {
+      "id": "d658a8e4-bfaf-4e58-94fc-ce0fb91b724d",
+      "revision": "d5e014c255ed1b4521ff81d1e7e9fa370c029322",
+      "magnet": "magnet:?xt=urn:btih:bcac77f4f8e6a2d8115574985de69da06f4ef1fb&xt=urn:btmh:1220748b8b8cfc498a06be15ab17a9d7de9007cfe327b8dbb1c93e047535d1d3d20c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen4.0-35B-A3B-TQ%2Fd5e014c255ed1b4521ff81d1e7e9fa370c029322%2F",
+      "infohash": "bcac77f4f8e6a2d8115574985de69da06f4ef1fb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T21:18:01.349Z",
+      "infohashV2": "748b8b8cfc498a06be15ab17a9d7de9007cfe327b8dbb1c93e047535d1d3d20c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d5e014c255ed1b4521ff81d1e7e9fa370c029322",
+      "infohash": "bcac77f4f8e6a2d8115574985de69da06f4ef1fb",
+      "infohash_v2": "748b8b8cfc498a06be15ab17a9d7de9007cfe327b8dbb1c93e047535d1d3d20c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T21:18:01.349Z",
+      "magnet": "magnet:?xt=urn:btih:bcac77f4f8e6a2d8115574985de69da06f4ef1fb&xt=urn:btmh:1220748b8b8cfc498a06be15ab17a9d7de9007cfe327b8dbb1c93e047535d1d3d20c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen4.0-35B-A3B-TQ%2Fd5e014c255ed1b4521ff81d1e7e9fa370c029322%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bcac77f4f8e6a2d8115574985de69da06f4ef1fb&xt=urn:btmh:1220748b8b8cfc498a06be15ab17a9d7de9007cfe327b8dbb1c93e047535d1d3d20c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen4.0-35B-A3B-TQ%2Fd5e014c255ed1b4521ff81d1e7e9fa370c029322%2F"
+  ],
+  "torrents": []
+}

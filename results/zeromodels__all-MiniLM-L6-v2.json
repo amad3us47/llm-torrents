@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeromodels/all-MiniLM-L6-v2",
+  "fetched_at": "2026-12-19T09:23:59.621893+00:00",
+  "owner": "zeromodels",
+  "model": "all-MiniLM-L6-v2",
+  "swarms": [
+    {
+      "id": "f4dbf498-6f1e-4c45-a559-7715a910b8ee",
+      "revision": "e05486eca4801c9331aa19451e097abe5883695c",
+      "magnet": "magnet:?xt=urn:btih:08596139a8b3e182f839db4186309baaa6c42de8&xt=urn:btmh:1220d07dbdfc882fcb09d72ee9fb9d146884930a00933b4a3dd2b04300d326cad016&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeromodels%2Fall-MiniLM-L6-v2%2Fe05486eca4801c9331aa19451e097abe5883695c%2F",
+      "infohash": "08596139a8b3e182f839db4186309baaa6c42de8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:50:36.773Z",
+      "infohashV2": "d07dbdfc882fcb09d72ee9fb9d146884930a00933b4a3dd2b04300d326cad016",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e05486eca4801c9331aa19451e097abe5883695c",
+      "infohash": "08596139a8b3e182f839db4186309baaa6c42de8",
+      "infohash_v2": "d07dbdfc882fcb09d72ee9fb9d146884930a00933b4a3dd2b04300d326cad016",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:50:36.773Z",
+      "magnet": "magnet:?xt=urn:btih:08596139a8b3e182f839db4186309baaa6c42de8&xt=urn:btmh:1220d07dbdfc882fcb09d72ee9fb9d146884930a00933b4a3dd2b04300d326cad016&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeromodels%2Fall-MiniLM-L6-v2%2Fe05486eca4801c9331aa19451e097abe5883695c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:08596139a8b3e182f839db4186309baaa6c42de8&xt=urn:btmh:1220d07dbdfc882fcb09d72ee9fb9d146884930a00933b4a3dd2b04300d326cad016&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeromodels%2Fall-MiniLM-L6-v2%2Fe05486eca4801c9331aa19451e097abe5883695c%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zakarth/violet-1b4-chat",
+  "fetched_at": "2026-12-19T08:56:48.675541+00:00",
+  "owner": "zakarth",
+  "model": "violet-1b4-chat",
+  "swarms": [
+    {
+      "id": "50b8fabb-826b-4a5d-a8e0-d2fff2a6448f",
+      "revision": "d8fea83177443cd5a27e55bc52f4b434fd5a7709",
+      "magnet": "magnet:?xt=urn:btih:1c416efbcb5e22b06e2eb05f2906bdd06f98622f&xt=urn:btmh:122080ab83da1a4368dbc2c8f8386dd87c89cc98ce415a3704f343fc15cafdc6881e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakarth%2Fviolet-1b4-chat%2Fd8fea83177443cd5a27e55bc52f4b434fd5a7709%2F",
+      "infohash": "1c416efbcb5e22b06e2eb05f2906bdd06f98622f",
+      "license": "cc0-1.0",
+      "reviewedAt": "2026-12-12T17:40:48.083Z",
+      "infohashV2": "80ab83da1a4368dbc2c8f8386dd87c89cc98ce415a3704f343fc15cafdc6881e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d8fea83177443cd5a27e55bc52f4b434fd5a7709",
+      "infohash": "1c416efbcb5e22b06e2eb05f2906bdd06f98622f",
+      "infohash_v2": "80ab83da1a4368dbc2c8f8386dd87c89cc98ce415a3704f343fc15cafdc6881e",
+      "license": "cc0-1.0",
+      "reviewed_at": "2026-12-12T17:40:48.083Z",
+      "magnet": "magnet:?xt=urn:btih:1c416efbcb5e22b06e2eb05f2906bdd06f98622f&xt=urn:btmh:122080ab83da1a4368dbc2c8f8386dd87c89cc98ce415a3704f343fc15cafdc6881e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakarth%2Fviolet-1b4-chat%2Fd8fea83177443cd5a27e55bc52f4b434fd5a7709%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1c416efbcb5e22b06e2eb05f2906bdd06f98622f&xt=urn:btmh:122080ab83da1a4368dbc2c8f8386dd87c89cc98ce415a3704f343fc15cafdc6881e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzakarth%2Fviolet-1b4-chat%2Fd8fea83177443cd5a27e55bc52f4b434fd5a7709%2F"
+  ],
+  "torrents": []
+}

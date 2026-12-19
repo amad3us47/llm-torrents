@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelk12/MT4-Gen5-gemma-2-9B",
+  "fetched_at": "2026-12-19T09:10:12.018500+00:00",
+  "owner": "zelk12",
+  "model": "MT4-Gen5-gemma-2-9B",
+  "swarms": [
+    {
+      "id": "1ecd7912-1e03-44a9-899a-28422ded3df1",
+      "revision": "59681ccdc7e6f1991cc5663464806665bc3bf4c8",
+      "magnet": "",
+      "infohash": "42dbe22cb3948b99834878354d49907ac06493ee",
+      "license": "gemma",
+      "reviewedAt": "2026-12-15T06:29:22.479Z",
+      "infohashV2": "b5fd1969ba50c57fbaa95d62c52bb1237c727ceb3090154204651e2a3f1c375b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "59681ccdc7e6f1991cc5663464806665bc3bf4c8",
+      "infohash": "42dbe22cb3948b99834878354d49907ac06493ee",
+      "infohash_v2": "b5fd1969ba50c57fbaa95d62c52bb1237c727ceb3090154204651e2a3f1c375b",
+      "license": "gemma",
+      "reviewed_at": "2026-12-15T06:29:22.479Z",
+      "magnet": "magnet:?xt=urn:btih:42dbe22cb3948b99834878354d49907ac06493ee&dn=MT4-Gen5-gemma-2-9B"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:42dbe22cb3948b99834878354d49907ac06493ee&dn=MT4-Gen5-gemma-2-9B"
+  ],
+  "torrents": []
+}

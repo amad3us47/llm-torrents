@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/OmniEVIE-4B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:04:15.239281+00:00",
+  "owner": "Xylolabs",
+  "model": "OmniEVIE-4B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "fc1662e6-d8b4-4823-9dae-d454c7f8fe47",
+      "revision": "a8fc4c93b1de5757e5dccabf8a36aba12be086bc",
+      "magnet": "magnet:?xt=urn:btih:c412682828e3a1be8b669f7182d76b6aee27f285&xt=urn:btmh:122036c3aa7e9602ea3b76eebc73d096af8cfe6990efa2401c56a1073ac43494108a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOmniEVIE-4B-Tenstorrent-Tensix%2Fa8fc4c93b1de5757e5dccabf8a36aba12be086bc%2F",
+      "infohash": "c412682828e3a1be8b669f7182d76b6aee27f285",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T03:55:24.898Z",
+      "infohashV2": "36c3aa7e9602ea3b76eebc73d096af8cfe6990efa2401c56a1073ac43494108a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a8fc4c93b1de5757e5dccabf8a36aba12be086bc",
+      "infohash": "c412682828e3a1be8b669f7182d76b6aee27f285",
+      "infohash_v2": "36c3aa7e9602ea3b76eebc73d096af8cfe6990efa2401c56a1073ac43494108a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T03:55:24.898Z",
+      "magnet": "magnet:?xt=urn:btih:c412682828e3a1be8b669f7182d76b6aee27f285&xt=urn:btmh:122036c3aa7e9602ea3b76eebc73d096af8cfe6990efa2401c56a1073ac43494108a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOmniEVIE-4B-Tenstorrent-Tensix%2Fa8fc4c93b1de5757e5dccabf8a36aba12be086bc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c412682828e3a1be8b669f7182d76b6aee27f285&xt=urn:btmh:122036c3aa7e9602ea3b76eebc73d096af8cfe6990efa2401c56a1073ac43494108a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FOmniEVIE-4B-Tenstorrent-Tensix%2Fa8fc4c93b1de5757e5dccabf8a36aba12be086bc%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymelka/camembert-med-reranker-v2-base",
+  "fetched_at": "2026-12-19T07:30:48.918240+00:00",
+  "owner": "ymelka",
+  "model": "camembert-med-reranker-v2-base",
+  "swarms": [
+    {
+      "id": "2d61bde2-b4fd-4351-a031-abf2db6d395b",
+      "revision": "a5f8aa34676657ea23687b0b3385c1bc4ae4eb81",
+      "magnet": "magnet:?xt=urn:btih:24c0c3cf4abd9d6b54d0b0d30bf9bddee1c4b2ce&xt=urn:btmh:1220fd79e5c12d91a0540f14e3e5b43f4ef1d4489bca9dd9211ee6ed0fbd75577032&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymelka%2Fcamembert-med-reranker-v2-base%2Fa5f8aa34676657ea23687b0b3385c1bc4ae4eb81%2F",
+      "infohash": "24c0c3cf4abd9d6b54d0b0d30bf9bddee1c4b2ce",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T01:10:41.253Z",
+      "infohashV2": "fd79e5c12d91a0540f14e3e5b43f4ef1d4489bca9dd9211ee6ed0fbd75577032",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a5f8aa34676657ea23687b0b3385c1bc4ae4eb81",
+      "infohash": "24c0c3cf4abd9d6b54d0b0d30bf9bddee1c4b2ce",
+      "infohash_v2": "fd79e5c12d91a0540f14e3e5b43f4ef1d4489bca9dd9211ee6ed0fbd75577032",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T01:10:41.253Z",
+      "magnet": "magnet:?xt=urn:btih:24c0c3cf4abd9d6b54d0b0d30bf9bddee1c4b2ce&xt=urn:btmh:1220fd79e5c12d91a0540f14e3e5b43f4ef1d4489bca9dd9211ee6ed0fbd75577032&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymelka%2Fcamembert-med-reranker-v2-base%2Fa5f8aa34676657ea23687b0b3385c1bc4ae4eb81%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:24c0c3cf4abd9d6b54d0b0d30bf9bddee1c4b2ce&xt=urn:btmh:1220fd79e5c12d91a0540f14e3e5b43f4ef1d4489bca9dd9211ee6ed0fbd75577032&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymelka%2Fcamembert-med-reranker-v2-base%2Fa5f8aa34676657ea23687b0b3385c1bc4ae4eb81%2F"
+  ],
+  "torrents": []
+}

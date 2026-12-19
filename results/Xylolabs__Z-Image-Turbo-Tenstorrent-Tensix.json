@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Z-Image-Turbo-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:19:27.222255+00:00",
+  "owner": "Xylolabs",
+  "model": "Z-Image-Turbo-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "91f62ff4-9d93-4592-84ec-b465bb2d012f",
+      "revision": "ff77fb28c36dd9854cbbab6957914604ef8a77ab",
+      "magnet": "magnet:?xt=urn:btih:0cbfe8b0693327bd07e8a55d43923f0270f67949&xt=urn:btmh:1220db6484b6858319c11df0afa7cad9549523a0494e9476eda1fa0955ea755d89f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FZ-Image-Turbo-Tenstorrent-Tensix%2Fff77fb28c36dd9854cbbab6957914604ef8a77ab%2F",
+      "infohash": "0cbfe8b0693327bd07e8a55d43923f0270f67949",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:50:43.904Z",
+      "infohashV2": "db6484b6858319c11df0afa7cad9549523a0494e9476eda1fa0955ea755d89f0",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ff77fb28c36dd9854cbbab6957914604ef8a77ab",
+      "infohash": "0cbfe8b0693327bd07e8a55d43923f0270f67949",
+      "infohash_v2": "db6484b6858319c11df0afa7cad9549523a0494e9476eda1fa0955ea755d89f0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:50:43.904Z",
+      "magnet": "magnet:?xt=urn:btih:0cbfe8b0693327bd07e8a55d43923f0270f67949&xt=urn:btmh:1220db6484b6858319c11df0afa7cad9549523a0494e9476eda1fa0955ea755d89f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FZ-Image-Turbo-Tenstorrent-Tensix%2Fff77fb28c36dd9854cbbab6957914604ef8a77ab%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0cbfe8b0693327bd07e8a55d43923f0270f67949&xt=urn:btmh:1220db6484b6858319c11df0afa7cad9549523a0494e9476eda1fa0955ea755d89f0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FZ-Image-Turbo-Tenstorrent-Tensix%2Fff77fb28c36dd9854cbbab6957914604ef8a77ab%2F"
+  ],
+  "torrents": []
+}

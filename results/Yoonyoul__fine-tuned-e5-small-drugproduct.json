@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yoonyoul/fine-tuned-e5-small-drugproduct",
+  "fetched_at": "2026-12-19T07:42:14.286657+00:00",
+  "owner": "Yoonyoul",
+  "model": "fine-tuned-e5-small-drugproduct",
+  "swarms": [
+    {
+      "id": "5a7168aa-51f4-4eb1-acfd-763d9480bc37",
+      "revision": "38e3e29d894fe0c6dcdc14d3c837913510b9b745",
+      "magnet": "magnet:?xt=urn:btih:66380c7ff75ae5189786544925cb9c859739d412&xt=urn:btmh:12206a2374fda19e592f5af5e7a08084543e2c3ab9e9e17fb4ca8ca66dab249bbb96&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoonyoul%2Ffine-tuned-e5-small-drugproduct%2F38e3e29d894fe0c6dcdc14d3c837913510b9b745%2F",
+      "infohash": "66380c7ff75ae5189786544925cb9c859739d412",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T08:46:34.731Z",
+      "infohashV2": "6a2374fda19e592f5af5e7a08084543e2c3ab9e9e17fb4ca8ca66dab249bbb96",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "38e3e29d894fe0c6dcdc14d3c837913510b9b745",
+      "infohash": "66380c7ff75ae5189786544925cb9c859739d412",
+      "infohash_v2": "6a2374fda19e592f5af5e7a08084543e2c3ab9e9e17fb4ca8ca66dab249bbb96",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T08:46:34.731Z",
+      "magnet": "magnet:?xt=urn:btih:66380c7ff75ae5189786544925cb9c859739d412&xt=urn:btmh:12206a2374fda19e592f5af5e7a08084543e2c3ab9e9e17fb4ca8ca66dab249bbb96&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoonyoul%2Ffine-tuned-e5-small-drugproduct%2F38e3e29d894fe0c6dcdc14d3c837913510b9b745%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:66380c7ff75ae5189786544925cb9c859739d412&xt=urn:btmh:12206a2374fda19e592f5af5e7a08084543e2c3ab9e9e17fb4ca8ca66dab249bbb96&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoonyoul%2Ffine-tuned-e5-small-drugproduct%2F38e3e29d894fe0c6dcdc14d3c837913510b9b745%2F"
+  ],
+  "torrents": []
+}

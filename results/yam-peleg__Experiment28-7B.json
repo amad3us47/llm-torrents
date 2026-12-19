@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yam-peleg/Experiment28-7B",
+  "fetched_at": "2026-12-19T06:38:20.440263+00:00",
+  "owner": "yam-peleg",
+  "model": "Experiment28-7B",
+  "swarms": [
+    {
+      "id": "afed6bc7-eda2-440d-a96d-3aedbb3036b6",
+      "revision": "5efde29924cf7158e4cbd642311a92a14e85597c",
+      "magnet": "magnet:?xt=urn:btih:0e5ab49451cb853b45192f3d70823d5a624acfea&xt=urn:btmh:1220b0e3d32eec3f22d03f477e80d797ae32efc725051caa50e925fba6e262ea9f9e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyam-peleg%2FExperiment28-7B%2F5efde29924cf7158e4cbd642311a92a14e85597c%2F",
+      "infohash": "0e5ab49451cb853b45192f3d70823d5a624acfea",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T21:35:14.945Z",
+      "infohashV2": "b0e3d32eec3f22d03f477e80d797ae32efc725051caa50e925fba6e262ea9f9e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5efde29924cf7158e4cbd642311a92a14e85597c",
+      "infohash": "0e5ab49451cb853b45192f3d70823d5a624acfea",
+      "infohash_v2": "b0e3d32eec3f22d03f477e80d797ae32efc725051caa50e925fba6e262ea9f9e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T21:35:14.945Z",
+      "magnet": "magnet:?xt=urn:btih:0e5ab49451cb853b45192f3d70823d5a624acfea&xt=urn:btmh:1220b0e3d32eec3f22d03f477e80d797ae32efc725051caa50e925fba6e262ea9f9e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyam-peleg%2FExperiment28-7B%2F5efde29924cf7158e4cbd642311a92a14e85597c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0e5ab49451cb853b45192f3d70823d5a624acfea&xt=urn:btmh:1220b0e3d32eec3f22d03f477e80d797ae32efc725051caa50e925fba6e262ea9f9e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyam-peleg%2FExperiment28-7B%2F5efde29924cf7158e4cbd642311a92a14e85597c%2F"
+  ],
+  "torrents": []
+}

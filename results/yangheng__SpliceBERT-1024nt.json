@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangheng/SpliceBERT-1024nt",
+  "fetched_at": "2026-12-19T06:43:59.462660+00:00",
+  "owner": "yangheng",
+  "model": "SpliceBERT-1024nt",
+  "swarms": [
+    {
+      "id": "f52608ac-8081-4f33-84bf-6a5d3adce9ab",
+      "revision": "853c27d5206b694d8d8e9420e1ceb153dffac174",
+      "magnet": "magnet:?xt=urn:btih:0b6f8da369fbccf10af780196424158e7b472464&xt=urn:btmh:1220fafaa2eea677ce5ad46a6030135f53e57b7d3e80c8d2a8aaed361870536af41e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FSpliceBERT-1024nt%2F853c27d5206b694d8d8e9420e1ceb153dffac174%2F",
+      "infohash": "0b6f8da369fbccf10af780196424158e7b472464",
+      "license": "mit",
+      "reviewedAt": "2026-11-26T00:31:05.610Z",
+      "infohashV2": "fafaa2eea677ce5ad46a6030135f53e57b7d3e80c8d2a8aaed361870536af41e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "853c27d5206b694d8d8e9420e1ceb153dffac174",
+      "infohash": "0b6f8da369fbccf10af780196424158e7b472464",
+      "infohash_v2": "fafaa2eea677ce5ad46a6030135f53e57b7d3e80c8d2a8aaed361870536af41e",
+      "license": "mit",
+      "reviewed_at": "2026-11-26T00:31:05.610Z",
+      "magnet": "magnet:?xt=urn:btih:0b6f8da369fbccf10af780196424158e7b472464&xt=urn:btmh:1220fafaa2eea677ce5ad46a6030135f53e57b7d3e80c8d2a8aaed361870536af41e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FSpliceBERT-1024nt%2F853c27d5206b694d8d8e9420e1ceb153dffac174%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0b6f8da369fbccf10af780196424158e7b472464&xt=urn:btmh:1220fafaa2eea677ce5ad46a6030135f53e57b7d3e80c8d2a8aaed361870536af41e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangheng%2FSpliceBERT-1024nt%2F853c27d5206b694d8d8e9420e1ceb153dffac174%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zecanard/gemma-4-31B-it-Claude-Opus-Distilled-MLX-8bit-int8-affine",
+  "fetched_at": "2026-12-19T09:04:11.369336+00:00",
+  "owner": "zecanard",
+  "model": "gemma-4-31B-it-Claude-Opus-Distilled-MLX-8bit-int8-affine",
+  "swarms": [
+    {
+      "id": "f117b9ed-758d-41d9-ab72-f581ef9f5819",
+      "revision": "8bc5dd9d37758c8f0ccebaf8aef19391ef532719",
+      "magnet": "magnet:?xt=urn:btih:d042649d51aec93d687a7f3d93bb832f067f9065&xt=urn:btmh:12203318f622fecafa2799aca78aa7aea2929f4ae5269b0097911282b9a0206f68e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-31B-it-Claude-Opus-Distilled-MLX-8bit-int8-affine%2F8bc5dd9d37758c8f0ccebaf8aef19391ef532719%2F",
+      "infohash": "d042649d51aec93d687a7f3d93bb832f067f9065",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:43:50.659Z",
+      "infohashV2": "3318f622fecafa2799aca78aa7aea2929f4ae5269b0097911282b9a0206f68e5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8bc5dd9d37758c8f0ccebaf8aef19391ef532719",
+      "infohash": "d042649d51aec93d687a7f3d93bb832f067f9065",
+      "infohash_v2": "3318f622fecafa2799aca78aa7aea2929f4ae5269b0097911282b9a0206f68e5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:43:50.659Z",
+      "magnet": "magnet:?xt=urn:btih:d042649d51aec93d687a7f3d93bb832f067f9065&xt=urn:btmh:12203318f622fecafa2799aca78aa7aea2929f4ae5269b0097911282b9a0206f68e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-31B-it-Claude-Opus-Distilled-MLX-8bit-int8-affine%2F8bc5dd9d37758c8f0ccebaf8aef19391ef532719%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d042649d51aec93d687a7f3d93bb832f067f9065&xt=urn:btmh:12203318f622fecafa2799aca78aa7aea2929f4ae5269b0097911282b9a0206f68e5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2Fgemma-4-31B-it-Claude-Opus-Distilled-MLX-8bit-int8-affine%2F8bc5dd9d37758c8f0ccebaf8aef19391ef532719%2F"
+  ],
+  "torrents": []
+}

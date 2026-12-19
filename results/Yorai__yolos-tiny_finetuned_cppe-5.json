@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yorai/yolos-tiny_finetuned_cppe-5",
+  "fetched_at": "2026-12-19T07:43:11.979002+00:00",
+  "owner": "Yorai",
+  "model": "yolos-tiny_finetuned_cppe-5",
+  "swarms": [
+    {
+      "id": "8f834b41-a535-49ed-8588-7581a60ada6c",
+      "revision": "f7f5c5cc2659721ddffb3ddf92f7d33bb92bc2b9",
+      "magnet": "magnet:?xt=urn:btih:e3484d3dd949373b71bd672d9d72502280310866&xt=urn:btmh:122098702b60711e5721f067ffacdbf18f38d8a817c8960ca7c8f89c2098e323cc81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorai%2Fyolos-tiny_finetuned_cppe-5%2Ff7f5c5cc2659721ddffb3ddf92f7d33bb92bc2b9%2F",
+      "infohash": "e3484d3dd949373b71bd672d9d72502280310866",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T21:47:48.743Z",
+      "infohashV2": "98702b60711e5721f067ffacdbf18f38d8a817c8960ca7c8f89c2098e323cc81",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f7f5c5cc2659721ddffb3ddf92f7d33bb92bc2b9",
+      "infohash": "e3484d3dd949373b71bd672d9d72502280310866",
+      "infohash_v2": "98702b60711e5721f067ffacdbf18f38d8a817c8960ca7c8f89c2098e323cc81",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T21:47:48.743Z",
+      "magnet": "magnet:?xt=urn:btih:e3484d3dd949373b71bd672d9d72502280310866&xt=urn:btmh:122098702b60711e5721f067ffacdbf18f38d8a817c8960ca7c8f89c2098e323cc81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorai%2Fyolos-tiny_finetuned_cppe-5%2Ff7f5c5cc2659721ddffb3ddf92f7d33bb92bc2b9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e3484d3dd949373b71bd672d9d72502280310866&xt=urn:btmh:122098702b60711e5721f067ffacdbf18f38d8a817c8960ca7c8f89c2098e323cc81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorai%2Fyolos-tiny_finetuned_cppe-5%2Ff7f5c5cc2659721ddffb3ddf92f7d33bb92bc2b9%2F"
+  ],
+  "torrents": []
+}

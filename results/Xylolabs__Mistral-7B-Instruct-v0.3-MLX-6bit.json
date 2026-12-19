@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Mistral-7B-Instruct-v0.3-MLX-6bit",
+  "fetched_at": "2026-12-19T06:02:37.808404+00:00",
+  "owner": "Xylolabs",
+  "model": "Mistral-7B-Instruct-v0.3-MLX-6bit",
+  "swarms": [
+    {
+      "id": "e8b9b6fe-dd81-4781-b608-b277be80c316",
+      "revision": "989f71e70a3f0022d178d7bc622ab5267f19e3ce",
+      "magnet": "magnet:?xt=urn:btih:0b76ff06747d17480364cc59ddfcdd68b7673edb&xt=urn:btmh:1220b1a83717cc8eb45377f4cda1e3d71c5409e5a75dde426c4f3aade9bbecf41f92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-Instruct-v0.3-MLX-6bit%2F989f71e70a3f0022d178d7bc622ab5267f19e3ce%2F",
+      "infohash": "0b76ff06747d17480364cc59ddfcdd68b7673edb",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T09:49:43.206Z",
+      "infohashV2": "b1a83717cc8eb45377f4cda1e3d71c5409e5a75dde426c4f3aade9bbecf41f92",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "989f71e70a3f0022d178d7bc622ab5267f19e3ce",
+      "infohash": "0b76ff06747d17480364cc59ddfcdd68b7673edb",
+      "infohash_v2": "b1a83717cc8eb45377f4cda1e3d71c5409e5a75dde426c4f3aade9bbecf41f92",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T09:49:43.206Z",
+      "magnet": "magnet:?xt=urn:btih:0b76ff06747d17480364cc59ddfcdd68b7673edb&xt=urn:btmh:1220b1a83717cc8eb45377f4cda1e3d71c5409e5a75dde426c4f3aade9bbecf41f92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-Instruct-v0.3-MLX-6bit%2F989f71e70a3f0022d178d7bc622ab5267f19e3ce%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0b76ff06747d17480364cc59ddfcdd68b7673edb&xt=urn:btmh:1220b1a83717cc8eb45377f4cda1e3d71c5409e5a75dde426c4f3aade9bbecf41f92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-Instruct-v0.3-MLX-6bit%2F989f71e70a3f0022d178d7bc622ab5267f19e3ce%2F"
+  ],
+  "torrents": []
+}

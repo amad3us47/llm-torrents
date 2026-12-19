@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZefanCai/Open-Jev-27B-v1.1",
+  "fetched_at": "2026-12-19T09:08:04.336912+00:00",
+  "owner": "ZefanCai",
+  "model": "Open-Jev-27B-v1.1",
+  "swarms": [
+    {
+      "id": "c21668cd-f659-423e-803b-abed2e0ff308",
+      "revision": "28cf73067d5b337860bbef3c85b8b82ba8730956",
+      "magnet": "magnet:?xt=urn:btih:27b9ca174ab19e3dbfa7f977e1da768b095e721f&xt=urn:btmh:122095bcf43b7c807debe06973bdfed8545ecad567c36e49b11d825c14e32ba261cd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZefanCai%2FOpen-Jev-27B-v1.1%2F28cf73067d5b337860bbef3c85b8b82ba8730956%2F",
+      "infohash": "27b9ca174ab19e3dbfa7f977e1da768b095e721f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-11T02:40:33.131Z",
+      "infohashV2": "95bcf43b7c807debe06973bdfed8545ecad567c36e49b11d825c14e32ba261cd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "28cf73067d5b337860bbef3c85b8b82ba8730956",
+      "infohash": "27b9ca174ab19e3dbfa7f977e1da768b095e721f",
+      "infohash_v2": "95bcf43b7c807debe06973bdfed8545ecad567c36e49b11d825c14e32ba261cd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-11T02:40:33.131Z",
+      "magnet": "magnet:?xt=urn:btih:27b9ca174ab19e3dbfa7f977e1da768b095e721f&xt=urn:btmh:122095bcf43b7c807debe06973bdfed8545ecad567c36e49b11d825c14e32ba261cd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZefanCai%2FOpen-Jev-27B-v1.1%2F28cf73067d5b337860bbef3c85b8b82ba8730956%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:27b9ca174ab19e3dbfa7f977e1da768b095e721f&xt=urn:btmh:122095bcf43b7c807debe06973bdfed8545ecad567c36e49b11d825c14e32ba261cd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZefanCai%2FOpen-Jev-27B-v1.1%2F28cf73067d5b337860bbef3c85b8b82ba8730956%2F"
+  ],
+  "torrents": []
+}

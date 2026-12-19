@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yogeswara-dev/sentiment-model",
+  "fetched_at": "2026-12-19T07:36:03.850224+00:00",
+  "owner": "yogeswara-dev",
+  "model": "sentiment-model",
+  "swarms": [
+    {
+      "id": "67f845f0-203a-433f-9de7-4e2a310d76f1",
+      "revision": "5522132828b66ffbf9908e06bd383d9b3daf64c2",
+      "magnet": "magnet:?xt=urn:btih:dbc40f8267f47aac002826d9673d3933f22ffe1f&xt=urn:btmh:1220975f8a92bad45df789e6a0757f02bc3940ae8681878863b398305ef1affab5d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeswara-dev%2Fsentiment-model%2F5522132828b66ffbf9908e06bd383d9b3daf64c2%2F",
+      "infohash": "dbc40f8267f47aac002826d9673d3933f22ffe1f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T22:58:31.372Z",
+      "infohashV2": "975f8a92bad45df789e6a0757f02bc3940ae8681878863b398305ef1affab5d3",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5522132828b66ffbf9908e06bd383d9b3daf64c2",
+      "infohash": "dbc40f8267f47aac002826d9673d3933f22ffe1f",
+      "infohash_v2": "975f8a92bad45df789e6a0757f02bc3940ae8681878863b398305ef1affab5d3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T22:58:31.372Z",
+      "magnet": "magnet:?xt=urn:btih:dbc40f8267f47aac002826d9673d3933f22ffe1f&xt=urn:btmh:1220975f8a92bad45df789e6a0757f02bc3940ae8681878863b398305ef1affab5d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeswara-dev%2Fsentiment-model%2F5522132828b66ffbf9908e06bd383d9b3daf64c2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dbc40f8267f47aac002826d9673d3933f22ffe1f&xt=urn:btmh:1220975f8a92bad45df789e6a0757f02bc3940ae8681878863b398305ef1affab5d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyogeswara-dev%2Fsentiment-model%2F5522132828b66ffbf9908e06bd383d9b3daf64c2%2F"
+  ],
+  "torrents": []
+}

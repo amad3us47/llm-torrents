@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelusmeetai/Nemotron-3.5-Bolt-E4B-Q4_0-GGUF",
+  "fetched_at": "2026-12-19T09:11:47.228792+00:00",
+  "owner": "zelusmeetai",
+  "model": "Nemotron-3.5-Bolt-E4B-Q4_0-GGUF",
+  "swarms": [
+    {
+      "id": "58b93a56-be44-4468-8908-e4ecff099b69",
+      "revision": "bb0579878e5e886d64ce3ce4ddfd4cc8ce1a9371",
+      "magnet": "magnet:?xt=urn:btih:3928f99e61e5ad1ae2f7f1c4e626299260b03077&xt=urn:btmh:1220e291a20046974f6602d103a939999610867e731df52dcb440d217aad91b46d1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FNemotron-3.5-Bolt-E4B-Q4_0-GGUF%2Fbb0579878e5e886d64ce3ce4ddfd4cc8ce1a9371%2F",
+      "infohash": "3928f99e61e5ad1ae2f7f1c4e626299260b03077",
+      "license": "openmdw-1.1",
+      "reviewedAt": "2026-12-11T20:35:04.406Z",
+      "infohashV2": "e291a20046974f6602d103a939999610867e731df52dcb440d217aad91b46d1f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bb0579878e5e886d64ce3ce4ddfd4cc8ce1a9371",
+      "infohash": "3928f99e61e5ad1ae2f7f1c4e626299260b03077",
+      "infohash_v2": "e291a20046974f6602d103a939999610867e731df52dcb440d217aad91b46d1f",
+      "license": "openmdw-1.1",
+      "reviewed_at": "2026-12-11T20:35:04.406Z",
+      "magnet": "magnet:?xt=urn:btih:3928f99e61e5ad1ae2f7f1c4e626299260b03077&xt=urn:btmh:1220e291a20046974f6602d103a939999610867e731df52dcb440d217aad91b46d1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FNemotron-3.5-Bolt-E4B-Q4_0-GGUF%2Fbb0579878e5e886d64ce3ce4ddfd4cc8ce1a9371%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3928f99e61e5ad1ae2f7f1c4e626299260b03077&xt=urn:btmh:1220e291a20046974f6602d103a939999610867e731df52dcb440d217aad91b46d1f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzelusmeetai%2FNemotron-3.5-Bolt-E4B-Q4_0-GGUF%2Fbb0579878e5e886d64ce3ce4ddfd4cc8ce1a9371%2F"
+  ],
+  "torrents": []
+}

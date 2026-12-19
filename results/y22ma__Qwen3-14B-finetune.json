@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y22ma/Qwen3-14B-finetune",
+  "fetched_at": "2026-12-19T06:21:52.959624+00:00",
+  "owner": "y22ma",
+  "model": "Qwen3-14B-finetune",
+  "swarms": [
+    {
+      "id": "37f3db72-6c2f-4e0b-8a6e-8d30609e4211",
+      "revision": "609c88a9ce9906cbe4206989aaeb6430a05a0a5d",
+      "magnet": "magnet:?xt=urn:btih:ef076c754f7567b5754d18ef1b45df2faf208e15&xt=urn:btmh:1220ef6390422de969663d9f791646d25b110920f01b806da0fb518882ffaad166db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2FQwen3-14B-finetune%2F609c88a9ce9906cbe4206989aaeb6430a05a0a5d%2F",
+      "infohash": "ef076c754f7567b5754d18ef1b45df2faf208e15",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:14:01.041Z",
+      "infohashV2": "ef6390422de969663d9f791646d25b110920f01b806da0fb518882ffaad166db",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "609c88a9ce9906cbe4206989aaeb6430a05a0a5d",
+      "infohash": "ef076c754f7567b5754d18ef1b45df2faf208e15",
+      "infohash_v2": "ef6390422de969663d9f791646d25b110920f01b806da0fb518882ffaad166db",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:14:01.041Z",
+      "magnet": "magnet:?xt=urn:btih:ef076c754f7567b5754d18ef1b45df2faf208e15&xt=urn:btmh:1220ef6390422de969663d9f791646d25b110920f01b806da0fb518882ffaad166db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2FQwen3-14B-finetune%2F609c88a9ce9906cbe4206989aaeb6430a05a0a5d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ef076c754f7567b5754d18ef1b45df2faf208e15&xt=urn:btmh:1220ef6390422de969663d9f791646d25b110920f01b806da0fb518882ffaad166db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy22ma%2FQwen3-14B-finetune%2F609c88a9ce9906cbe4206989aaeb6430a05a0a5d%2F"
+  ],
+  "torrents": []
+}

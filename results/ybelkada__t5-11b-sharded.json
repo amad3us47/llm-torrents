@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ybelkada/t5-11b-sharded",
+  "fetched_at": "2026-12-19T06:59:00.456882+00:00",
+  "owner": "ybelkada",
+  "model": "t5-11b-sharded",
+  "swarms": [
+    {
+      "id": "2a8488c0-64ef-4e87-861f-b368136083e0",
+      "revision": "93d9be24ad2c0f1ec693b466899cd14254068604",
+      "magnet": "magnet:?xt=urn:btih:e78d187c19791f8e5adc724fc4980fa31b08c300&xt=urn:btmh:12205b6058195e5fe2b0c3b9762fc2490904246e8e11731769f9bef36b4a2b82e669&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2Ft5-11b-sharded%2F93d9be24ad2c0f1ec693b466899cd14254068604%2F",
+      "infohash": "e78d187c19791f8e5adc724fc4980fa31b08c300",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T22:50:54.829Z",
+      "infohashV2": "5b6058195e5fe2b0c3b9762fc2490904246e8e11731769f9bef36b4a2b82e669",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "93d9be24ad2c0f1ec693b466899cd14254068604",
+      "infohash": "e78d187c19791f8e5adc724fc4980fa31b08c300",
+      "infohash_v2": "5b6058195e5fe2b0c3b9762fc2490904246e8e11731769f9bef36b4a2b82e669",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T22:50:54.829Z",
+      "magnet": "magnet:?xt=urn:btih:e78d187c19791f8e5adc724fc4980fa31b08c300&xt=urn:btmh:12205b6058195e5fe2b0c3b9762fc2490904246e8e11731769f9bef36b4a2b82e669&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2Ft5-11b-sharded%2F93d9be24ad2c0f1ec693b466899cd14254068604%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e78d187c19791f8e5adc724fc4980fa31b08c300&xt=urn:btmh:12205b6058195e5fe2b0c3b9762fc2490904246e8e11731769f9bef36b4a2b82e669&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2Ft5-11b-sharded%2F93d9be24ad2c0f1ec693b466899cd14254068604%2F"
+  ],
+  "torrents": []
+}

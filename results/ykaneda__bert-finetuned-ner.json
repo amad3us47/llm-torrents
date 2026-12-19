@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykaneda/bert-finetuned-ner",
+  "fetched_at": "2026-12-19T07:26:12.230211+00:00",
+  "owner": "ykaneda",
+  "model": "bert-finetuned-ner",
+  "swarms": [
+    {
+      "id": "cb06a0e8-dc72-43bb-a587-664c287a1c05",
+      "revision": "3fd983092a54278ef2124801fa8910765ac9d433",
+      "magnet": "magnet:?xt=urn:btih:583b760c16715137b095b4afb83bc8b7e95f6f65&xt=urn:btmh:12204ab433b6c8e581c654507bfc8318d23d23653ac99296fa8ca60e64331dcbfb72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykaneda%2Fbert-finetuned-ner%2F3fd983092a54278ef2124801fa8910765ac9d433%2F",
+      "infohash": "583b760c16715137b095b4afb83bc8b7e95f6f65",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:59:30.852Z",
+      "infohashV2": "4ab433b6c8e581c654507bfc8318d23d23653ac99296fa8ca60e64331dcbfb72",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3fd983092a54278ef2124801fa8910765ac9d433",
+      "infohash": "583b760c16715137b095b4afb83bc8b7e95f6f65",
+      "infohash_v2": "4ab433b6c8e581c654507bfc8318d23d23653ac99296fa8ca60e64331dcbfb72",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:59:30.852Z",
+      "magnet": "magnet:?xt=urn:btih:583b760c16715137b095b4afb83bc8b7e95f6f65&xt=urn:btmh:12204ab433b6c8e581c654507bfc8318d23d23653ac99296fa8ca60e64331dcbfb72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykaneda%2Fbert-finetuned-ner%2F3fd983092a54278ef2124801fa8910765ac9d433%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:583b760c16715137b095b4afb83bc8b7e95f6f65&xt=urn:btmh:12204ab433b6c8e581c654507bfc8318d23d23653ac99296fa8ca60e64331dcbfb72&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykaneda%2Fbert-finetuned-ner%2F3fd983092a54278ef2124801fa8910765ac9d433%2F"
+  ],
+  "torrents": []
+}

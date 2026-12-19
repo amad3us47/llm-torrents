@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YamiSukkehirho/voxlock-distill",
+  "fetched_at": "2026-12-19T06:38:09.824162+00:00",
+  "owner": "YamiSukkehirho",
+  "model": "voxlock-distill",
+  "swarms": [
+    {
+      "id": "6cbc0b31-a810-4872-875f-dea655e96d7b",
+      "revision": "5fe7d0f22e05d0dea42c1283dcecd426d847d497",
+      "magnet": "magnet:?xt=urn:btih:e32f2b093741fb5f3201a30080f9f596dad0362a&xt=urn:btmh:122049add49039bd1b7c2904659027107a10f1c6c44a84a0524491e8dbff20b406bc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamiSukkehirho%2Fvoxlock-distill%2F5fe7d0f22e05d0dea42c1283dcecd426d847d497%2F",
+      "infohash": "e32f2b093741fb5f3201a30080f9f596dad0362a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T21:17:06.992Z",
+      "infohashV2": "49add49039bd1b7c2904659027107a10f1c6c44a84a0524491e8dbff20b406bc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5fe7d0f22e05d0dea42c1283dcecd426d847d497",
+      "infohash": "e32f2b093741fb5f3201a30080f9f596dad0362a",
+      "infohash_v2": "49add49039bd1b7c2904659027107a10f1c6c44a84a0524491e8dbff20b406bc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T21:17:06.992Z",
+      "magnet": "magnet:?xt=urn:btih:e32f2b093741fb5f3201a30080f9f596dad0362a&xt=urn:btmh:122049add49039bd1b7c2904659027107a10f1c6c44a84a0524491e8dbff20b406bc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamiSukkehirho%2Fvoxlock-distill%2F5fe7d0f22e05d0dea42c1283dcecd426d847d497%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e32f2b093741fb5f3201a30080f9f596dad0362a&xt=urn:btmh:122049add49039bd1b7c2904659027107a10f1c6c44a84a0524491e8dbff20b406bc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYamiSukkehirho%2Fvoxlock-distill%2F5fe7d0f22e05d0dea42c1283dcecd426d847d497%2F"
+  ],
+  "torrents": []
+}

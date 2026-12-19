@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodegress/Ternary-Bonsai-2-27B-DFlash2-mlx-4bit",
+  "fetched_at": "2026-12-19T09:21:44.630130+00:00",
+  "owner": "zerodegress",
+  "model": "Ternary-Bonsai-2-27B-DFlash2-mlx-4bit",
+  "swarms": [
+    {
+      "id": "f76d9d21-fbce-4f7d-9873-e5d8838210d3",
+      "revision": "d06de1900d564a2a59378833b75a8f42b95f0910",
+      "magnet": "magnet:?xt=urn:btih:bfa1c187f8b6f894a8f5297418f42935d9f4e4e2&xt=urn:btmh:122032d6fc3cf60a33e67e19dc81ac0816997a001217692da5074eb660029cf66b32&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2FTernary-Bonsai-2-27B-DFlash2-mlx-4bit%2Fd06de1900d564a2a59378833b75a8f42b95f0910%2F",
+      "infohash": "bfa1c187f8b6f894a8f5297418f42935d9f4e4e2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:59:37.982Z",
+      "infohashV2": "32d6fc3cf60a33e67e19dc81ac0816997a001217692da5074eb660029cf66b32",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d06de1900d564a2a59378833b75a8f42b95f0910",
+      "infohash": "bfa1c187f8b6f894a8f5297418f42935d9f4e4e2",
+      "infohash_v2": "32d6fc3cf60a33e67e19dc81ac0816997a001217692da5074eb660029cf66b32",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:59:37.982Z",
+      "magnet": "magnet:?xt=urn:btih:bfa1c187f8b6f894a8f5297418f42935d9f4e4e2&xt=urn:btmh:122032d6fc3cf60a33e67e19dc81ac0816997a001217692da5074eb660029cf66b32&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2FTernary-Bonsai-2-27B-DFlash2-mlx-4bit%2Fd06de1900d564a2a59378833b75a8f42b95f0910%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bfa1c187f8b6f894a8f5297418f42935d9f4e4e2&xt=urn:btmh:122032d6fc3cf60a33e67e19dc81ac0816997a001217692da5074eb660029cf66b32&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2FTernary-Bonsai-2-27B-DFlash2-mlx-4bit%2Fd06de1900d564a2a59378833b75a8f42b95f0910%2F"
+  ],
+  "torrents": []
+}

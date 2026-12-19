@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuetian/roberta-large-finetuned-plutchik-emotion",
+  "fetched_at": "2026-12-19T08:26:46.603502+00:00",
+  "owner": "Yuetian",
+  "model": "roberta-large-finetuned-plutchik-emotion",
+  "swarms": [
+    {
+      "id": "2757c122-3543-495d-bf98-89cc21bb1512",
+      "revision": "5d6e78f50f49c17631b2a4f2e89cb42423597e01",
+      "magnet": "magnet:?xt=urn:btih:c5c626494f06d9fc52d06e22b4ebad28c0bec0f7&xt=urn:btmh:1220ef0a29a18b97afa6d0636a48b6c254052d27367fca861f526e2aafea8d9faa8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuetian%2Froberta-large-finetuned-plutchik-emotion%2F5d6e78f50f49c17631b2a4f2e89cb42423597e01%2F",
+      "infohash": "c5c626494f06d9fc52d06e22b4ebad28c0bec0f7",
+      "license": "mit",
+      "reviewedAt": "2026-11-24T22:54:47.609Z",
+      "infohashV2": "ef0a29a18b97afa6d0636a48b6c254052d27367fca861f526e2aafea8d9faa8f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5d6e78f50f49c17631b2a4f2e89cb42423597e01",
+      "infohash": "c5c626494f06d9fc52d06e22b4ebad28c0bec0f7",
+      "infohash_v2": "ef0a29a18b97afa6d0636a48b6c254052d27367fca861f526e2aafea8d9faa8f",
+      "license": "mit",
+      "reviewed_at": "2026-11-24T22:54:47.609Z",
+      "magnet": "magnet:?xt=urn:btih:c5c626494f06d9fc52d06e22b4ebad28c0bec0f7&xt=urn:btmh:1220ef0a29a18b97afa6d0636a48b6c254052d27367fca861f526e2aafea8d9faa8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuetian%2Froberta-large-finetuned-plutchik-emotion%2F5d6e78f50f49c17631b2a4f2e89cb42423597e01%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c5c626494f06d9fc52d06e22b4ebad28c0bec0f7&xt=urn:btmh:1220ef0a29a18b97afa6d0636a48b6c254052d27367fca861f526e2aafea8d9faa8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuetian%2Froberta-large-finetuned-plutchik-emotion%2F5d6e78f50f49c17631b2a4f2e89cb42423597e01%2F"
+  ],
+  "torrents": []
+}

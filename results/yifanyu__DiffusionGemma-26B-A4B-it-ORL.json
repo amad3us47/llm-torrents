@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yifanyu/DiffusionGemma-26B-A4B-it-ORL",
+  "fetched_at": "2026-12-19T07:15:34.645291+00:00",
+  "owner": "yifanyu",
+  "model": "DiffusionGemma-26B-A4B-it-ORL",
+  "swarms": [
+    {
+      "id": "5a3136c5-d520-41b6-ab02-dc4509adf913",
+      "revision": "c90c55288e041ccbcca906db228788440d3d749f",
+      "magnet": "magnet:?xt=urn:btih:706cb8c91aeb6c188cc690b0b6b42e102d1c5ec4&xt=urn:btmh:122027b60aae6e2a2fba234e8151d791830bc9ee37a8b1421a789186225417093355&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FDiffusionGemma-26B-A4B-it-ORL%2Fc90c55288e041ccbcca906db228788440d3d749f%2F",
+      "infohash": "706cb8c91aeb6c188cc690b0b6b42e102d1c5ec4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:39:59.066Z",
+      "infohashV2": "27b60aae6e2a2fba234e8151d791830bc9ee37a8b1421a789186225417093355",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c90c55288e041ccbcca906db228788440d3d749f",
+      "infohash": "706cb8c91aeb6c188cc690b0b6b42e102d1c5ec4",
+      "infohash_v2": "27b60aae6e2a2fba234e8151d791830bc9ee37a8b1421a789186225417093355",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:39:59.066Z",
+      "magnet": "magnet:?xt=urn:btih:706cb8c91aeb6c188cc690b0b6b42e102d1c5ec4&xt=urn:btmh:122027b60aae6e2a2fba234e8151d791830bc9ee37a8b1421a789186225417093355&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FDiffusionGemma-26B-A4B-it-ORL%2Fc90c55288e041ccbcca906db228788440d3d749f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:706cb8c91aeb6c188cc690b0b6b42e102d1c5ec4&xt=urn:btmh:122027b60aae6e2a2fba234e8151d791830bc9ee37a8b1421a789186225417093355&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyifanyu%2FDiffusionGemma-26B-A4B-it-ORL%2Fc90c55288e041ccbcca906db228788440d3d749f%2F"
+  ],
+  "torrents": []
+}

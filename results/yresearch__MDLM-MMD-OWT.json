@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yresearch/MDLM-MMD-OWT",
+  "fetched_at": "2026-12-19T08:08:41.268719+00:00",
+  "owner": "yresearch",
+  "model": "MDLM-MMD-OWT",
+  "swarms": [
+    {
+      "id": "d2e49fae-9a5b-401e-89e2-0daf138e090e",
+      "revision": "33b6e2fdf82b0ecf3ae5b4b50a1c91d4b96630d5",
+      "magnet": "magnet:?xt=urn:btih:ad1ca32663c44e43156070bb5d3f562f8104d6f0&xt=urn:btmh:122067c409d901da0362cea65ee30b6390a9e544f288a3c6b17549062ca0cc4be6c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyresearch%2FMDLM-MMD-OWT%2F33b6e2fdf82b0ecf3ae5b4b50a1c91d4b96630d5%2F",
+      "infohash": "ad1ca32663c44e43156070bb5d3f562f8104d6f0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T07:01:36.243Z",
+      "infohashV2": "67c409d901da0362cea65ee30b6390a9e544f288a3c6b17549062ca0cc4be6c5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "33b6e2fdf82b0ecf3ae5b4b50a1c91d4b96630d5",
+      "infohash": "ad1ca32663c44e43156070bb5d3f562f8104d6f0",
+      "infohash_v2": "67c409d901da0362cea65ee30b6390a9e544f288a3c6b17549062ca0cc4be6c5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T07:01:36.243Z",
+      "magnet": "magnet:?xt=urn:btih:ad1ca32663c44e43156070bb5d3f562f8104d6f0&xt=urn:btmh:122067c409d901da0362cea65ee30b6390a9e544f288a3c6b17549062ca0cc4be6c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyresearch%2FMDLM-MMD-OWT%2F33b6e2fdf82b0ecf3ae5b4b50a1c91d4b96630d5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ad1ca32663c44e43156070bb5d3f562f8104d6f0&xt=urn:btmh:122067c409d901da0362cea65ee30b6390a9e544f288a3c6b17549062ca0cc4be6c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyresearch%2FMDLM-MMD-OWT%2F33b6e2fdf82b0ecf3ae5b4b50a1c91d4b96630d5%2F"
+  ],
+  "torrents": []
+}

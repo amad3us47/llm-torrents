@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yucongzh/echo-small-0824",
+  "fetched_at": "2026-12-19T08:25:05.689312+00:00",
+  "owner": "yucongzh",
+  "model": "echo-small-0824",
+  "swarms": [
+    {
+      "id": "b28467c0-fc95-4b51-9c2f-24e972cd51ca",
+      "revision": "85419f5bffc9d54de8c513edfe0ea78445768dc5",
+      "magnet": "magnet:?xt=urn:btih:7ec1fe97723fa8f4e3f5e5cbe6e335c0949ea7c8&xt=urn:btmh:12208d279e15020c324b8d50218b12da6401b6f07e16917d7c4517ee46dde43f96a9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyucongzh%2Fecho-small-0824%2F85419f5bffc9d54de8c513edfe0ea78445768dc5%2F",
+      "infohash": "7ec1fe97723fa8f4e3f5e5cbe6e335c0949ea7c8",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T08:42:09.182Z",
+      "infohashV2": "8d279e15020c324b8d50218b12da6401b6f07e16917d7c4517ee46dde43f96a9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "85419f5bffc9d54de8c513edfe0ea78445768dc5",
+      "infohash": "7ec1fe97723fa8f4e3f5e5cbe6e335c0949ea7c8",
+      "infohash_v2": "8d279e15020c324b8d50218b12da6401b6f07e16917d7c4517ee46dde43f96a9",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T08:42:09.182Z",
+      "magnet": "magnet:?xt=urn:btih:7ec1fe97723fa8f4e3f5e5cbe6e335c0949ea7c8&xt=urn:btmh:12208d279e15020c324b8d50218b12da6401b6f07e16917d7c4517ee46dde43f96a9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyucongzh%2Fecho-small-0824%2F85419f5bffc9d54de8c513edfe0ea78445768dc5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7ec1fe97723fa8f4e3f5e5cbe6e335c0949ea7c8&xt=urn:btmh:12208d279e15020c324b8d50218b12da6401b6f07e16917d7c4517ee46dde43f96a9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyucongzh%2Fecho-small-0824%2F85419f5bffc9d54de8c513edfe0ea78445768dc5%2F"
+  ],
+  "torrents": []
+}

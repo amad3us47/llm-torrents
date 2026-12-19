@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youlln/4PRYMMAL-GEMMA2-9B-SLERP",
+  "fetched_at": "2026-12-19T07:49:25.479099+00:00",
+  "owner": "Youlln",
+  "model": "4PRYMMAL-GEMMA2-9B-SLERP",
+  "swarms": [
+    {
+      "id": "ca498cbb-4b68-43ae-b156-6528844b2861",
+      "revision": "7dac3b4ab4298113ae3103d63bb284e1ac8bf4d4",
+      "magnet": "magnet:?xt=urn:btih:73f00b20d20c8773a3056249eb451f0ae757b220&xt=urn:btmh:1220d03ed8c5bd0e6d5af5fc1146cfaab0b1066a9534a8eb4ad8a62b52d83aadd6c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoulln%2F4PRYMMAL-GEMMA2-9B-SLERP%2F7dac3b4ab4298113ae3103d63bb284e1ac8bf4d4%2F",
+      "infohash": "73f00b20d20c8773a3056249eb451f0ae757b220",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T02:55:30.860Z",
+      "infohashV2": "d03ed8c5bd0e6d5af5fc1146cfaab0b1066a9534a8eb4ad8a62b52d83aadd6c4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7dac3b4ab4298113ae3103d63bb284e1ac8bf4d4",
+      "infohash": "73f00b20d20c8773a3056249eb451f0ae757b220",
+      "infohash_v2": "d03ed8c5bd0e6d5af5fc1146cfaab0b1066a9534a8eb4ad8a62b52d83aadd6c4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T02:55:30.860Z",
+      "magnet": "magnet:?xt=urn:btih:73f00b20d20c8773a3056249eb451f0ae757b220&xt=urn:btmh:1220d03ed8c5bd0e6d5af5fc1146cfaab0b1066a9534a8eb4ad8a62b52d83aadd6c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoulln%2F4PRYMMAL-GEMMA2-9B-SLERP%2F7dac3b4ab4298113ae3103d63bb284e1ac8bf4d4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:73f00b20d20c8773a3056249eb451f0ae757b220&xt=urn:btmh:1220d03ed8c5bd0e6d5af5fc1146cfaab0b1066a9534a8eb4ad8a62b52d83aadd6c4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoulln%2F4PRYMMAL-GEMMA2-9B-SLERP%2F7dac3b4ab4298113ae3103d63bb284e1ac8bf4d4%2F"
+  ],
+  "torrents": []
+}

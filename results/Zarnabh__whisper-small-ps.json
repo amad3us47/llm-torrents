@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zarnabh/whisper-small-ps",
+  "fetched_at": "2026-12-19T08:59:37.990342+00:00",
+  "owner": "Zarnabh",
+  "model": "whisper-small-ps",
+  "swarms": [
+    {
+      "id": "4c1df2c7-ab75-429c-a748-8f02ff7c6b3d",
+      "revision": "f1e4155bae1d7fe76ef51524c99a0dd6c3454262",
+      "magnet": "magnet:?xt=urn:btih:e3eca9d6ae0f3df9f7a4460d5c0db873847e5c8f&xt=urn:btmh:1220a285c4767db7fc7e7d4b3fa181053b67a62c85dcddadde379e27d863913bd6c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZarnabh%2Fwhisper-small-ps%2Ff1e4155bae1d7fe76ef51524c99a0dd6c3454262%2F",
+      "infohash": "e3eca9d6ae0f3df9f7a4460d5c0db873847e5c8f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T16:00:44.366Z",
+      "infohashV2": "a285c4767db7fc7e7d4b3fa181053b67a62c85dcddadde379e27d863913bd6c0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f1e4155bae1d7fe76ef51524c99a0dd6c3454262",
+      "infohash": "e3eca9d6ae0f3df9f7a4460d5c0db873847e5c8f",
+      "infohash_v2": "a285c4767db7fc7e7d4b3fa181053b67a62c85dcddadde379e27d863913bd6c0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T16:00:44.366Z",
+      "magnet": "magnet:?xt=urn:btih:e3eca9d6ae0f3df9f7a4460d5c0db873847e5c8f&xt=urn:btmh:1220a285c4767db7fc7e7d4b3fa181053b67a62c85dcddadde379e27d863913bd6c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZarnabh%2Fwhisper-small-ps%2Ff1e4155bae1d7fe76ef51524c99a0dd6c3454262%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e3eca9d6ae0f3df9f7a4460d5c0db873847e5c8f&xt=urn:btmh:1220a285c4767db7fc7e7d4b3fa181053b67a62c85dcddadde379e27d863913bd6c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZarnabh%2Fwhisper-small-ps%2Ff1e4155bae1d7fe76ef51524c99a0dd6c3454262%2F"
+  ],
+  "torrents": []
+}

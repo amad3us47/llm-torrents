@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeahdongcn/WebDancer-32B-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T07:01:26.936546+00:00",
+  "owner": "yeahdongcn",
+  "model": "WebDancer-32B-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "7f0a3fb3-9774-4610-8b28-a52d64d18426",
+      "revision": "339ac7f28f0a1cd160af679ba7c5ea0caea5ab8b",
+      "magnet": "magnet:?xt=urn:btih:624246ea04cf4d014aa96d2f3b489b9f598637dc&xt=urn:btmh:12207ad60ab51d54bda9d86a221ab2635c852b4c1c292cf77c3a79c73aa29479c785&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahdongcn%2FWebDancer-32B-Q4_K_M-GGUF%2F339ac7f28f0a1cd160af679ba7c5ea0caea5ab8b%2F",
+      "infohash": "624246ea04cf4d014aa96d2f3b489b9f598637dc",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T13:54:38.746Z",
+      "infohashV2": "7ad60ab51d54bda9d86a221ab2635c852b4c1c292cf77c3a79c73aa29479c785",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "339ac7f28f0a1cd160af679ba7c5ea0caea5ab8b",
+      "infohash": "624246ea04cf4d014aa96d2f3b489b9f598637dc",
+      "infohash_v2": "7ad60ab51d54bda9d86a221ab2635c852b4c1c292cf77c3a79c73aa29479c785",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T13:54:38.746Z",
+      "magnet": "magnet:?xt=urn:btih:624246ea04cf4d014aa96d2f3b489b9f598637dc&xt=urn:btmh:12207ad60ab51d54bda9d86a221ab2635c852b4c1c292cf77c3a79c73aa29479c785&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahdongcn%2FWebDancer-32B-Q4_K_M-GGUF%2F339ac7f28f0a1cd160af679ba7c5ea0caea5ab8b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:624246ea04cf4d014aa96d2f3b489b9f598637dc&xt=urn:btmh:12207ad60ab51d54bda9d86a221ab2635c852b4c1c292cf77c3a79c73aa29479c785&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeahdongcn%2FWebDancer-32B-Q4_K_M-GGUF%2F339ac7f28f0a1cd160af679ba7c5ea0caea5ab8b%2F"
+  ],
+  "torrents": []
+}

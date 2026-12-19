@@ -20,6 +20,11 @@ Any of these URL forms is converted to the /swarms API automatically:
     page URLs with extra parts (/tree/main, ?query, #anchor), /detail API URLs,
     bare "pirateface.co/owner/model", and several URLs on one line.
 
+Duplicates: a link is skipped ONLY when the exact same URL string appears twice.
+Different URLs for the same model (page, /detail, /swarms, /tree/main ...) are
+all processed; if they map to the same output file, later ones get a short
+hash suffix (owner__model__a1b2c3d4.json) so nothing is overwritten.
+
 urls.txt: one full URL per line (blank lines and lines starting with # are ignored)
     https://pirateface.co/y22ma/alibaba-modernbert-router
     https://pirateface.co/api/models/someuser/another-model/detail
@@ -33,6 +38,7 @@ For every line the script:
 """
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -80,7 +86,7 @@ def urls_from_line(line: str) -> list:
 
 
 def read_urls(path: str) -> list:
-    """Read URLs from a text file, skipping blanks/comments and duplicates."""
+    """Read URLs from a text file, skipping blanks/comments and exact-duplicate URLs."""
     urls, seen = [], set()
     with open(path, "r", encoding="utf-8-sig") as f:
         for n, raw in enumerate(f, 1):
@@ -452,7 +458,7 @@ def main():
             urls.extend(read_urls(args.file))
         except OSError as e:
             sys.exit(f"Could not read {args.file}: {e}")
-    if args.url and args.url not in urls:
+    if args.url and args.url not in urls:  # only an identical URL string is a duplicate
         urls.append(args.url)
     if not urls:
         sys.exit("No URLs to visit.")
@@ -465,7 +471,7 @@ def main():
     session.headers.update(HEADERS)
 
     robots_cache: dict = {}
-    seen_models: set = set()
+    used_stems: set = set()  # output file names already taken in this run
     all_magnets, all_torrents = [], []
     combined, failed = [], []
     total_ok = total_attempts = 0
@@ -492,20 +498,21 @@ def main():
             failed.append(url)
             continue
 
-        if model_info:
-            key = (model_info[0], model_info[1].lower(), model_info[2].lower())
-            if key in seen_models:
-                print("    duplicate of an earlier link, skipping")
-                continue
-            seen_models.add(key)
-            if not args.no_api:
-                for ep in args.endpoints:
-                    print(f"    -> {api_url_for(*model_info, ep)}")
+        if model_info and not args.no_api:
+            for ep in args.endpoints:
+                print(f"    -> {api_url_for(*model_info, ep)}")
 
         if args.dry_run:
             continue
 
-        out_path = outdir / (file_stem(url, model_info) + ".json")
+        # Different URLs for the same model map to the same file name; give the
+        # later ones a short hash of the full URL so nothing is overwritten.
+        stem = file_stem(url, model_info)
+        if stem in used_stems:
+            stem += "__" + hashlib.sha1(url.encode("utf-8")).hexdigest()[:8]
+        used_stems.add(stem)
+        out_path = outdir / (stem + ".json")
+
         if args.skip_existing and out_path.exists():
             print(f"    exists, skipping ({out_path.name})")
             try:
@@ -643,7 +650,7 @@ def main():
             time.sleep(args.delay)
 
     if args.dry_run:
-        print(f"\nDry run: {len(seen_models)} unique model(s), no requests made.")
+        print(f"\nDry run: {len(urls)} URL(s) checked, no requests made.")
         if failed:
             print(f"{len(failed)} URL(s) could not be converted:")
             for u in failed:
@@ -697,4 +704,3 @@ def main():
 if __name__ == "__main__":
     time.sleep(1)
     main()
-

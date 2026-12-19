@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yt7898/bert-base-uncased",
+  "fetched_at": "2026-12-19T08:15:57.142666+00:00",
+  "owner": "yt7898",
+  "model": "bert-base-uncased",
+  "swarms": [
+    {
+      "id": "f7edec7e-9aee-431f-b04b-c3b85143560d",
+      "revision": "cb7acdb5a2659903444d56c57b2710b2ac11dc43",
+      "magnet": "magnet:?xt=urn:btih:932e99a44394a0d984e9cb656cf203a3361513aa&xt=urn:btmh:12202668a558e97bf64926c6e7693c8c1d4c5f65d9608286756207bcc4863e6f402e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyt7898%2Fbert-base-uncased%2Fcb7acdb5a2659903444d56c57b2710b2ac11dc43%2F",
+      "infohash": "932e99a44394a0d984e9cb656cf203a3361513aa",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T21:32:16.869Z",
+      "infohashV2": "2668a558e97bf64926c6e7693c8c1d4c5f65d9608286756207bcc4863e6f402e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cb7acdb5a2659903444d56c57b2710b2ac11dc43",
+      "infohash": "932e99a44394a0d984e9cb656cf203a3361513aa",
+      "infohash_v2": "2668a558e97bf64926c6e7693c8c1d4c5f65d9608286756207bcc4863e6f402e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T21:32:16.869Z",
+      "magnet": "magnet:?xt=urn:btih:932e99a44394a0d984e9cb656cf203a3361513aa&xt=urn:btmh:12202668a558e97bf64926c6e7693c8c1d4c5f65d9608286756207bcc4863e6f402e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyt7898%2Fbert-base-uncased%2Fcb7acdb5a2659903444d56c57b2710b2ac11dc43%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:932e99a44394a0d984e9cb656cf203a3361513aa&xt=urn:btmh:12202668a558e97bf64926c6e7693c8c1d4c5f65d9608286756207bcc4863e6f402e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyt7898%2Fbert-base-uncased%2Fcb7acdb5a2659903444d56c57b2710b2ac11dc43%2F"
+  ],
+  "torrents": []
+}

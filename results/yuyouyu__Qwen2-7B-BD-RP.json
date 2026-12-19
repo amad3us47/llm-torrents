@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuyouyu/Qwen2-7B-BD-RP",
+  "fetched_at": "2026-12-19T08:45:05.644170+00:00",
+  "owner": "yuyouyu",
+  "model": "Qwen2-7B-BD-RP",
+  "swarms": [
+    {
+      "id": "7f358082-1f1c-4ecb-ab92-53eccceb7e90",
+      "revision": "e774adcc53a8d8c6e62d92106f670bab5eff2b86",
+      "magnet": "magnet:?xt=urn:btih:8321178bd885cdc83ed4e3506a452ef6f447c12f&xt=urn:btmh:1220b01e17fc24119f749de6028002b89d29c45aa2358ae2d815eb60a564a26133d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyouyu%2FQwen2-7B-BD-RP%2Fe774adcc53a8d8c6e62d92106f670bab5eff2b86%2F",
+      "infohash": "8321178bd885cdc83ed4e3506a452ef6f447c12f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T01:50:53.760Z",
+      "infohashV2": "b01e17fc24119f749de6028002b89d29c45aa2358ae2d815eb60a564a26133d0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e774adcc53a8d8c6e62d92106f670bab5eff2b86",
+      "infohash": "8321178bd885cdc83ed4e3506a452ef6f447c12f",
+      "infohash_v2": "b01e17fc24119f749de6028002b89d29c45aa2358ae2d815eb60a564a26133d0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T01:50:53.760Z",
+      "magnet": "magnet:?xt=urn:btih:8321178bd885cdc83ed4e3506a452ef6f447c12f&xt=urn:btmh:1220b01e17fc24119f749de6028002b89d29c45aa2358ae2d815eb60a564a26133d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyouyu%2FQwen2-7B-BD-RP%2Fe774adcc53a8d8c6e62d92106f670bab5eff2b86%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8321178bd885cdc83ed4e3506a452ef6f447c12f&xt=urn:btmh:1220b01e17fc24119f749de6028002b89d29c45aa2358ae2d815eb60a564a26133d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyouyu%2FQwen2-7B-BD-RP%2Fe774adcc53a8d8c6e62d92106f670bab5eff2b86%2F"
+  ],
+  "torrents": []
+}

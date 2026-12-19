@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yours-research/Pragma-1-4B-WGSL",
+  "fetched_at": "2026-12-19T07:58:44.601709+00:00",
+  "owner": "yours-research",
+  "model": "Pragma-1-4B-WGSL",
+  "swarms": [
+    {
+      "id": "b201d9f8-1653-4861-a874-02f28249f6b1",
+      "revision": "23926dfb1a492e5c66415cb53b9c97d7c813baac",
+      "magnet": "magnet:?xt=urn:btih:b75accb61ed029884537ccc7f1732003e5e635dd&xt=urn:btmh:122002083ba7b49dc71182001cf2589c66908f3e47a167ae5ae816ba9307df7268f5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyours-research%2FPragma-1-4B-WGSL%2F23926dfb1a492e5c66415cb53b9c97d7c813baac%2F",
+      "infohash": "b75accb61ed029884537ccc7f1732003e5e635dd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T20:38:13.883Z",
+      "infohashV2": "02083ba7b49dc71182001cf2589c66908f3e47a167ae5ae816ba9307df7268f5",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "23926dfb1a492e5c66415cb53b9c97d7c813baac",
+      "infohash": "b75accb61ed029884537ccc7f1732003e5e635dd",
+      "infohash_v2": "02083ba7b49dc71182001cf2589c66908f3e47a167ae5ae816ba9307df7268f5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T20:38:13.883Z",
+      "magnet": "magnet:?xt=urn:btih:b75accb61ed029884537ccc7f1732003e5e635dd&xt=urn:btmh:122002083ba7b49dc71182001cf2589c66908f3e47a167ae5ae816ba9307df7268f5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyours-research%2FPragma-1-4B-WGSL%2F23926dfb1a492e5c66415cb53b9c97d7c813baac%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b75accb61ed029884537ccc7f1732003e5e635dd&xt=urn:btmh:122002083ba7b49dc71182001cf2589c66908f3e47a167ae5ae816ba9307df7268f5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyours-research%2FPragma-1-4B-WGSL%2F23926dfb1a492e5c66415cb53b9c97d7c813baac%2F"
+  ],
+  "torrents": []
+}

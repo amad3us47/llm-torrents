@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ybelkada/gpt-neo-125m-detox",
+  "fetched_at": "2026-12-19T06:58:44.746467+00:00",
+  "owner": "ybelkada",
+  "model": "gpt-neo-125m-detox",
+  "swarms": [
+    {
+      "id": "e143686f-693e-40b4-863f-b113e2eaf108",
+      "revision": "0cfd1fcd3f030c6e16fe619129e075636b706ddb",
+      "magnet": "magnet:?xt=urn:btih:b424fe2771dce4ff9d927f2127cd6533dc65f831&xt=urn:btmh:12205babedc49bf8c8fb6adf7135cab5f25d1ebce66d11e31301fd3fdcbbef5f08d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2Fgpt-neo-125m-detox%2F0cfd1fcd3f030c6e16fe619129e075636b706ddb%2F",
+      "infohash": "b424fe2771dce4ff9d927f2127cd6533dc65f831",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T20:57:07.146Z",
+      "infohashV2": "5babedc49bf8c8fb6adf7135cab5f25d1ebce66d11e31301fd3fdcbbef5f08d0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0cfd1fcd3f030c6e16fe619129e075636b706ddb",
+      "infohash": "b424fe2771dce4ff9d927f2127cd6533dc65f831",
+      "infohash_v2": "5babedc49bf8c8fb6adf7135cab5f25d1ebce66d11e31301fd3fdcbbef5f08d0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T20:57:07.146Z",
+      "magnet": "magnet:?xt=urn:btih:b424fe2771dce4ff9d927f2127cd6533dc65f831&xt=urn:btmh:12205babedc49bf8c8fb6adf7135cab5f25d1ebce66d11e31301fd3fdcbbef5f08d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2Fgpt-neo-125m-detox%2F0cfd1fcd3f030c6e16fe619129e075636b706ddb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b424fe2771dce4ff9d927f2127cd6533dc65f831&xt=urn:btmh:12205babedc49bf8c8fb6adf7135cab5f25d1ebce66d11e31301fd3fdcbbef5f08d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2Fgpt-neo-125m-detox%2F0cfd1fcd3f030c6e16fe619129e075636b706ddb%2F"
+  ],
+  "torrents": []
+}

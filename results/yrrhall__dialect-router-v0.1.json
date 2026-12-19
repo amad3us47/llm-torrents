@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrrhall/dialect-router-v0.1",
+  "fetched_at": "2026-12-19T08:09:19.517866+00:00",
+  "owner": "yrrhall",
+  "model": "dialect-router-v0.1",
+  "swarms": [
+    {
+      "id": "b9396469-d0f6-4d42-a8e0-30fb7946dc64",
+      "revision": "a00f776413d2232f8f65457cd8ce82b14a58dad5",
+      "magnet": "magnet:?xt=urn:btih:a09c4e5ad8db6bf3f0dbd6e72f3edc8de18542e7&xt=urn:btmh:122077abdb0abf7f87dbc41ac081230bd200f91322a9fef027524fe4e9f81f0453c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fdialect-router-v0.1%2Fa00f776413d2232f8f65457cd8ce82b14a58dad5%2F",
+      "infohash": "a09c4e5ad8db6bf3f0dbd6e72f3edc8de18542e7",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:13:49.642Z",
+      "infohashV2": "77abdb0abf7f87dbc41ac081230bd200f91322a9fef027524fe4e9f81f0453c0",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a00f776413d2232f8f65457cd8ce82b14a58dad5",
+      "infohash": "a09c4e5ad8db6bf3f0dbd6e72f3edc8de18542e7",
+      "infohash_v2": "77abdb0abf7f87dbc41ac081230bd200f91322a9fef027524fe4e9f81f0453c0",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:13:49.642Z",
+      "magnet": "magnet:?xt=urn:btih:a09c4e5ad8db6bf3f0dbd6e72f3edc8de18542e7&xt=urn:btmh:122077abdb0abf7f87dbc41ac081230bd200f91322a9fef027524fe4e9f81f0453c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fdialect-router-v0.1%2Fa00f776413d2232f8f65457cd8ce82b14a58dad5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a09c4e5ad8db6bf3f0dbd6e72f3edc8de18542e7&xt=urn:btmh:122077abdb0abf7f87dbc41ac081230bd200f91322a9fef027524fe4e9f81f0453c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrrhall%2Fdialect-router-v0.1%2Fa00f776413d2232f8f65457cd8ce82b14a58dad5%2F"
+  ],
+  "torrents": []
+}

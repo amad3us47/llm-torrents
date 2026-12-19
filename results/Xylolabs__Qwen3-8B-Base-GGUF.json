@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-8B-Base-GGUF",
+  "fetched_at": "2026-12-19T06:11:44.768976+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-8B-Base-GGUF",
+  "swarms": [
+    {
+      "id": "ba77f497-5506-4748-b2a5-723ef70db77d",
+      "revision": "cc2e782d8478d2c916712e6e45965b1d66d5e1ca",
+      "magnet": "magnet:?xt=urn:btih:b27f7ec138e21d6eca062e0541f08c9c28249fc9&xt=urn:btmh:1220cc0f85d8bbad6b6791eccfcd6fb442be59ea02ec08a6e836c45c5a15d3d79a76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-8B-Base-GGUF%2Fcc2e782d8478d2c916712e6e45965b1d66d5e1ca%2F",
+      "infohash": "b27f7ec138e21d6eca062e0541f08c9c28249fc9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T09:40:36.441Z",
+      "infohashV2": "cc0f85d8bbad6b6791eccfcd6fb442be59ea02ec08a6e836c45c5a15d3d79a76",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cc2e782d8478d2c916712e6e45965b1d66d5e1ca",
+      "infohash": "b27f7ec138e21d6eca062e0541f08c9c28249fc9",
+      "infohash_v2": "cc0f85d8bbad6b6791eccfcd6fb442be59ea02ec08a6e836c45c5a15d3d79a76",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T09:40:36.441Z",
+      "magnet": "magnet:?xt=urn:btih:b27f7ec138e21d6eca062e0541f08c9c28249fc9&xt=urn:btmh:1220cc0f85d8bbad6b6791eccfcd6fb442be59ea02ec08a6e836c45c5a15d3d79a76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-8B-Base-GGUF%2Fcc2e782d8478d2c916712e6e45965b1d66d5e1ca%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b27f7ec138e21d6eca062e0541f08c9c28249fc9&xt=urn:btmh:1220cc0f85d8bbad6b6791eccfcd6fb442be59ea02ec08a6e836c45c5a15d3d79a76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-8B-Base-GGUF%2Fcc2e782d8478d2c916712e6e45965b1d66d5e1ca%2F"
+  ],
+  "torrents": []
+}

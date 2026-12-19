@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yrangana/ncm-lab-models",
+  "fetched_at": "2026-12-19T08:08:27.525219+00:00",
+  "owner": "yrangana",
+  "model": "ncm-lab-models",
+  "swarms": [
+    {
+      "id": "611d1049-43b2-40df-859b-23f89939555e",
+      "revision": "87ff91de6cff5d06f3dc3d2793c3289bd73013b2",
+      "magnet": "magnet:?xt=urn:btih:7f5679546ed577024a324ffd7c4da71cf6234ea0&xt=urn:btmh:12206becab036463ccb152e7c8f9e525df026f77f33fba8999a25bb1cfb2e347e99b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrangana%2Fncm-lab-models%2F87ff91de6cff5d06f3dc3d2793c3289bd73013b2%2F",
+      "infohash": "7f5679546ed577024a324ffd7c4da71cf6234ea0",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T22:06:26.561Z",
+      "infohashV2": "6becab036463ccb152e7c8f9e525df026f77f33fba8999a25bb1cfb2e347e99b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "87ff91de6cff5d06f3dc3d2793c3289bd73013b2",
+      "infohash": "7f5679546ed577024a324ffd7c4da71cf6234ea0",
+      "infohash_v2": "6becab036463ccb152e7c8f9e525df026f77f33fba8999a25bb1cfb2e347e99b",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T22:06:26.561Z",
+      "magnet": "magnet:?xt=urn:btih:7f5679546ed577024a324ffd7c4da71cf6234ea0&xt=urn:btmh:12206becab036463ccb152e7c8f9e525df026f77f33fba8999a25bb1cfb2e347e99b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrangana%2Fncm-lab-models%2F87ff91de6cff5d06f3dc3d2793c3289bd73013b2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7f5679546ed577024a324ffd7c4da71cf6234ea0&xt=urn:btmh:12206becab036463ccb152e7c8f9e525df026f77f33fba8999a25bb1cfb2e347e99b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyrangana%2Fncm-lab-models%2F87ff91de6cff5d06f3dc3d2793c3289bd73013b2%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YTan2000/Qwen3.8-27B-TQ",
+  "fetched_at": "2026-12-19T08:17:39.020233+00:00",
+  "owner": "YTan2000",
+  "model": "Qwen3.8-27B-TQ",
+  "swarms": [
+    {
+      "id": "25183598-8a2b-42fe-a979-053c8265db8c",
+      "revision": "9a318632c082c374461fc93123be28a840a57dec",
+      "magnet": "magnet:?xt=urn:btih:9a89993ea2ba0b4f59784007805d542f9757c6f4&xt=urn:btmh:12209386444003df07b9e7a93b48077f4752b2bb6ab18d184ccee9e43a634dd5fd4c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen3.8-27B-TQ%2F9a318632c082c374461fc93123be28a840a57dec%2F",
+      "infohash": "9a89993ea2ba0b4f59784007805d542f9757c6f4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T02:26:46.307Z",
+      "infohashV2": "9386444003df07b9e7a93b48077f4752b2bb6ab18d184ccee9e43a634dd5fd4c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9a318632c082c374461fc93123be28a840a57dec",
+      "infohash": "9a89993ea2ba0b4f59784007805d542f9757c6f4",
+      "infohash_v2": "9386444003df07b9e7a93b48077f4752b2bb6ab18d184ccee9e43a634dd5fd4c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T02:26:46.307Z",
+      "magnet": "magnet:?xt=urn:btih:9a89993ea2ba0b4f59784007805d542f9757c6f4&xt=urn:btmh:12209386444003df07b9e7a93b48077f4752b2bb6ab18d184ccee9e43a634dd5fd4c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen3.8-27B-TQ%2F9a318632c082c374461fc93123be28a840a57dec%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9a89993ea2ba0b4f59784007805d542f9757c6f4&xt=urn:btmh:12209386444003df07b9e7a93b48077f4752b2bb6ab18d184ccee9e43a634dd5fd4c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FQwen3.8-27B-TQ%2F9a318632c082c374461fc93123be28a840a57dec%2F"
+  ],
+  "torrents": []
+}

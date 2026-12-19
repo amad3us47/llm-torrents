@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoon6173/git-base-vqa2_finetuning_ok-vqa_epoch-30_batch-8",
+  "fetched_at": "2026-12-19T07:41:53.736710+00:00",
+  "owner": "yoon6173",
+  "model": "git-base-vqa2_finetuning_ok-vqa_epoch-30_batch-8",
+  "swarms": [
+    {
+      "id": "9e5dcc05-137d-4814-9c3b-d7e964c03b0e",
+      "revision": "bf40d7f0c3c68cbc34bfe441c980836b458eaf4d",
+      "magnet": "magnet:?xt=urn:btih:df079abd0e3b6e47366330d61106361c723cd504&xt=urn:btmh:12208e8ca460d8e534776d17be41461512539cc4090b6a60652359fc0c1b6813e2d1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoon6173%2Fgit-base-vqa2_finetuning_ok-vqa_epoch-30_batch-8%2Fbf40d7f0c3c68cbc34bfe441c980836b458eaf4d%2F",
+      "infohash": "df079abd0e3b6e47366330d61106361c723cd504",
+      "license": "mit",
+      "reviewedAt": "2026-11-28T22:55:17.623Z",
+      "infohashV2": "8e8ca460d8e534776d17be41461512539cc4090b6a60652359fc0c1b6813e2d1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bf40d7f0c3c68cbc34bfe441c980836b458eaf4d",
+      "infohash": "df079abd0e3b6e47366330d61106361c723cd504",
+      "infohash_v2": "8e8ca460d8e534776d17be41461512539cc4090b6a60652359fc0c1b6813e2d1",
+      "license": "mit",
+      "reviewed_at": "2026-11-28T22:55:17.623Z",
+      "magnet": "magnet:?xt=urn:btih:df079abd0e3b6e47366330d61106361c723cd504&xt=urn:btmh:12208e8ca460d8e534776d17be41461512539cc4090b6a60652359fc0c1b6813e2d1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoon6173%2Fgit-base-vqa2_finetuning_ok-vqa_epoch-30_batch-8%2Fbf40d7f0c3c68cbc34bfe441c980836b458eaf4d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:df079abd0e3b6e47366330d61106361c723cd504&xt=urn:btmh:12208e8ca460d8e534776d17be41461512539cc4090b6a60652359fc0c1b6813e2d1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoon6173%2Fgit-base-vqa2_finetuning_ok-vqa_epoch-30_batch-8%2Fbf40d7f0c3c68cbc34bfe441c980836b458eaf4d%2F"
+  ],
+  "torrents": []
+}

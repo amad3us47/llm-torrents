@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YujiK/distilbert-base-uncased-finetuned-emotions",
+  "fetched_at": "2026-12-19T08:30:30.982894+00:00",
+  "owner": "YujiK",
+  "model": "distilbert-base-uncased-finetuned-emotions",
+  "swarms": [
+    {
+      "id": "322dc100-3df7-46aa-9f9f-fb90c4bb1705",
+      "revision": "1c9be00e8cf43c2384fd4a740801b222619dbb59",
+      "magnet": "magnet:?xt=urn:btih:a0a471160d5efa649e096e4b30d92c147b8e8f79&xt=urn:btmh:12205435887948b4e56bc4d58284a5e5a30673690fa4ba0acd50431fafeb271d1059&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYujiK%2Fdistilbert-base-uncased-finetuned-emotions%2F1c9be00e8cf43c2384fd4a740801b222619dbb59%2F",
+      "infohash": "a0a471160d5efa649e096e4b30d92c147b8e8f79",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T23:49:50.065Z",
+      "infohashV2": "5435887948b4e56bc4d58284a5e5a30673690fa4ba0acd50431fafeb271d1059",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1c9be00e8cf43c2384fd4a740801b222619dbb59",
+      "infohash": "a0a471160d5efa649e096e4b30d92c147b8e8f79",
+      "infohash_v2": "5435887948b4e56bc4d58284a5e5a30673690fa4ba0acd50431fafeb271d1059",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T23:49:50.065Z",
+      "magnet": "magnet:?xt=urn:btih:a0a471160d5efa649e096e4b30d92c147b8e8f79&xt=urn:btmh:12205435887948b4e56bc4d58284a5e5a30673690fa4ba0acd50431fafeb271d1059&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYujiK%2Fdistilbert-base-uncased-finetuned-emotions%2F1c9be00e8cf43c2384fd4a740801b222619dbb59%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a0a471160d5efa649e096e4b30d92c147b8e8f79&xt=urn:btmh:12205435887948b4e56bc4d58284a5e5a30673690fa4ba0acd50431fafeb271d1059&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYujiK%2Fdistilbert-base-uncased-finetuned-emotions%2F1c9be00e8cf43c2384fd4a740801b222619dbb59%2F"
+  ],
+  "torrents": []
+}

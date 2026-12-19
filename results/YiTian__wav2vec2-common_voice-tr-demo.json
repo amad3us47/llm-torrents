@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YiTian/wav2vec2-common_voice-tr-demo",
+  "fetched_at": "2026-12-19T07:23:24.717510+00:00",
+  "owner": "YiTian",
+  "model": "wav2vec2-common_voice-tr-demo",
+  "swarms": [
+    {
+      "id": "75014b23-55c6-4f7e-bfeb-3a683609dcda",
+      "revision": "c0ddbaab434fdc2090e3bd1650af8c28fd96db2e",
+      "magnet": "magnet:?xt=urn:btih:61788643db69553e7602aca6fa3a44bf8162ac96&xt=urn:btmh:12202b4c979f26b5ef4c10613b8e6b2e1769ad72629a3755b0a33c0d27a8de1499d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiTian%2Fwav2vec2-common_voice-tr-demo%2Fc0ddbaab434fdc2090e3bd1650af8c28fd96db2e%2F",
+      "infohash": "61788643db69553e7602aca6fa3a44bf8162ac96",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T11:50:44.461Z",
+      "infohashV2": "2b4c979f26b5ef4c10613b8e6b2e1769ad72629a3755b0a33c0d27a8de1499d6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c0ddbaab434fdc2090e3bd1650af8c28fd96db2e",
+      "infohash": "61788643db69553e7602aca6fa3a44bf8162ac96",
+      "infohash_v2": "2b4c979f26b5ef4c10613b8e6b2e1769ad72629a3755b0a33c0d27a8de1499d6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T11:50:44.461Z",
+      "magnet": "magnet:?xt=urn:btih:61788643db69553e7602aca6fa3a44bf8162ac96&xt=urn:btmh:12202b4c979f26b5ef4c10613b8e6b2e1769ad72629a3755b0a33c0d27a8de1499d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiTian%2Fwav2vec2-common_voice-tr-demo%2Fc0ddbaab434fdc2090e3bd1650af8c28fd96db2e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:61788643db69553e7602aca6fa3a44bf8162ac96&xt=urn:btmh:12202b4c979f26b5ef4c10613b8e6b2e1769ad72629a3755b0a33c0d27a8de1499d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiTian%2Fwav2vec2-common_voice-tr-demo%2Fc0ddbaab434fdc2090e3bd1650af8c28fd96db2e%2F"
+  ],
+  "torrents": []
+}

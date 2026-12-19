@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xysmalobia/test-trainer",
+  "fetched_at": "2026-12-19T06:20:12.098695+00:00",
+  "owner": "xysmalobia",
+  "model": "test-trainer",
+  "swarms": [
+    {
+      "id": "5deca7d4-000c-4905-a7d0-dff4e4166096",
+      "revision": "f7b4d20e508976de93ab6679df899da3ee199372",
+      "magnet": "magnet:?xt=urn:btih:30fdeae0ccd99ec2c22d039ce1061105eb32c797&xt=urn:btmh:1220a5a1692b76f3172358819733ab97939f0530138d2b990b65efae4c9e26000516&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxysmalobia%2Ftest-trainer%2Ff7b4d20e508976de93ab6679df899da3ee199372%2F",
+      "infohash": "30fdeae0ccd99ec2c22d039ce1061105eb32c797",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:22:41.935Z",
+      "infohashV2": "a5a1692b76f3172358819733ab97939f0530138d2b990b65efae4c9e26000516",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f7b4d20e508976de93ab6679df899da3ee199372",
+      "infohash": "30fdeae0ccd99ec2c22d039ce1061105eb32c797",
+      "infohash_v2": "a5a1692b76f3172358819733ab97939f0530138d2b990b65efae4c9e26000516",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:22:41.935Z",
+      "magnet": "magnet:?xt=urn:btih:30fdeae0ccd99ec2c22d039ce1061105eb32c797&xt=urn:btmh:1220a5a1692b76f3172358819733ab97939f0530138d2b990b65efae4c9e26000516&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxysmalobia%2Ftest-trainer%2Ff7b4d20e508976de93ab6679df899da3ee199372%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:30fdeae0ccd99ec2c22d039ce1061105eb32c797&xt=urn:btmh:1220a5a1692b76f3172358819733ab97939f0530138d2b990b65efae4c9e26000516&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxysmalobia%2Ftest-trainer%2Ff7b4d20e508976de93ab6679df899da3ee199372%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/xlm-roberta_punctuation_fullstop_truecase-ONNX",
+  "fetched_at": "2026-12-19T07:56:50.050969+00:00",
+  "owner": "Younicorn",
+  "model": "xlm-roberta_punctuation_fullstop_truecase-ONNX",
+  "swarms": [
+    {
+      "id": "474545f8-ecb6-40ca-b0a8-d34327c6ba85",
+      "revision": "71d0ca179d93f9180a407fd47add06d146ccb030",
+      "magnet": "magnet:?xt=urn:btih:8de14cd093b8fc050e2d2b5fb9a587599d753635&xt=urn:btmh:1220ead845a0e3c0472acc5b9774a1b3532ac66070f6922a0d3a934f5ed2173a471a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fxlm-roberta_punctuation_fullstop_truecase-ONNX%2F71d0ca179d93f9180a407fd47add06d146ccb030%2F",
+      "infohash": "8de14cd093b8fc050e2d2b5fb9a587599d753635",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T03:44:39.046Z",
+      "infohashV2": "ead845a0e3c0472acc5b9774a1b3532ac66070f6922a0d3a934f5ed2173a471a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "71d0ca179d93f9180a407fd47add06d146ccb030",
+      "infohash": "8de14cd093b8fc050e2d2b5fb9a587599d753635",
+      "infohash_v2": "ead845a0e3c0472acc5b9774a1b3532ac66070f6922a0d3a934f5ed2173a471a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T03:44:39.046Z",
+      "magnet": "magnet:?xt=urn:btih:8de14cd093b8fc050e2d2b5fb9a587599d753635&xt=urn:btmh:1220ead845a0e3c0472acc5b9774a1b3532ac66070f6922a0d3a934f5ed2173a471a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fxlm-roberta_punctuation_fullstop_truecase-ONNX%2F71d0ca179d93f9180a407fd47add06d146ccb030%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8de14cd093b8fc050e2d2b5fb9a587599d753635&xt=urn:btmh:1220ead845a0e3c0472acc5b9774a1b3532ac66070f6922a0d3a934f5ed2173a471a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fxlm-roberta_punctuation_fullstop_truecase-ONNX%2F71d0ca179d93f9180a407fd47add06d146ccb030%2F"
+  ],
+  "torrents": []
+}

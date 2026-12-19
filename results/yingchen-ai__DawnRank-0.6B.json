@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yingchen-ai/DawnRank-0.6B",
+  "fetched_at": "2026-12-19T07:18:35.486845+00:00",
+  "owner": "yingchen-ai",
+  "model": "DawnRank-0.6B",
+  "swarms": [
+    {
+      "id": "aab0f136-9383-4233-9bb9-cfd15249bedf",
+      "revision": "dbf2ef62e933bd34af6e5076af6611b41f40fbd4",
+      "magnet": "magnet:?xt=urn:btih:bc70508fdef8091d97f0af5cfa25fd9402ae65d8&xt=urn:btmh:1220428cd9ea0df58ff10dee8109adabdc764548e2a24e3da1dd114a4bbff2c61b8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingchen-ai%2FDawnRank-0.6B%2Fdbf2ef62e933bd34af6e5076af6611b41f40fbd4%2F",
+      "infohash": "bc70508fdef8091d97f0af5cfa25fd9402ae65d8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T12:39:46.444Z",
+      "infohashV2": "428cd9ea0df58ff10dee8109adabdc764548e2a24e3da1dd114a4bbff2c61b8f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dbf2ef62e933bd34af6e5076af6611b41f40fbd4",
+      "infohash": "bc70508fdef8091d97f0af5cfa25fd9402ae65d8",
+      "infohash_v2": "428cd9ea0df58ff10dee8109adabdc764548e2a24e3da1dd114a4bbff2c61b8f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T12:39:46.444Z",
+      "magnet": "magnet:?xt=urn:btih:bc70508fdef8091d97f0af5cfa25fd9402ae65d8&xt=urn:btmh:1220428cd9ea0df58ff10dee8109adabdc764548e2a24e3da1dd114a4bbff2c61b8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingchen-ai%2FDawnRank-0.6B%2Fdbf2ef62e933bd34af6e5076af6611b41f40fbd4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bc70508fdef8091d97f0af5cfa25fd9402ae65d8&xt=urn:btmh:1220428cd9ea0df58ff10dee8109adabdc764548e2a24e3da1dd114a4bbff2c61b8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingchen-ai%2FDawnRank-0.6B%2Fdbf2ef62e933bd34af6e5076af6611b41f40fbd4%2F"
+  ],
+  "torrents": []
+}

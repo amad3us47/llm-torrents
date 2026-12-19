@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yirasumi/Huihui-Qwen3.8-27B-abliterated-INT4-W4A16",
+  "fetched_at": "2026-12-19T07:21:35.796500+00:00",
+  "owner": "Yirasumi",
+  "model": "Huihui-Qwen3.8-27B-abliterated-INT4-W4A16",
+  "swarms": [
+    {
+      "id": "4ab09fc3-89a9-45e7-81ef-f0b49d305278",
+      "revision": "20a47b8612367aabc149ae1c39a404feb0dc70bd",
+      "magnet": "magnet:?xt=urn:btih:0a058e08366dfbacfcbf8abe986a463d1652cfad&xt=urn:btmh:1220fc31e5f31d1d592610831cb9ef0d8ee18507970f764fd1bfea1ad3cad4609450&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYirasumi%2FHuihui-Qwen3.8-27B-abliterated-INT4-W4A16%2F20a47b8612367aabc149ae1c39a404feb0dc70bd%2F",
+      "infohash": "0a058e08366dfbacfcbf8abe986a463d1652cfad",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T08:48:01.457Z",
+      "infohashV2": "fc31e5f31d1d592610831cb9ef0d8ee18507970f764fd1bfea1ad3cad4609450",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "20a47b8612367aabc149ae1c39a404feb0dc70bd",
+      "infohash": "0a058e08366dfbacfcbf8abe986a463d1652cfad",
+      "infohash_v2": "fc31e5f31d1d592610831cb9ef0d8ee18507970f764fd1bfea1ad3cad4609450",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T08:48:01.457Z",
+      "magnet": "magnet:?xt=urn:btih:0a058e08366dfbacfcbf8abe986a463d1652cfad&xt=urn:btmh:1220fc31e5f31d1d592610831cb9ef0d8ee18507970f764fd1bfea1ad3cad4609450&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYirasumi%2FHuihui-Qwen3.8-27B-abliterated-INT4-W4A16%2F20a47b8612367aabc149ae1c39a404feb0dc70bd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0a058e08366dfbacfcbf8abe986a463d1652cfad&xt=urn:btmh:1220fc31e5f31d1d592610831cb9ef0d8ee18507970f764fd1bfea1ad3cad4609450&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYirasumi%2FHuihui-Qwen3.8-27B-abliterated-INT4-W4A16%2F20a47b8612367aabc149ae1c39a404feb0dc70bd%2F"
+  ],
+  "torrents": []
+}

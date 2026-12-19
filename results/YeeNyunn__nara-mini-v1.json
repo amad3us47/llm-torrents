@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YeeNyunn/nara-mini-v1",
+  "fetched_at": "2026-12-19T07:02:25.271060+00:00",
+  "owner": "YeeNyunn",
+  "model": "nara-mini-v1",
+  "swarms": [
+    {
+      "id": "de6383b7-9e6e-44a2-b363-c0e91904e65d",
+      "revision": "6b7a06561affaf933822c37cbbb3f98204dbabac",
+      "magnet": "magnet:?xt=urn:btih:dc209d82ce37cb0bee8106b9a1dc16884ad3ed97&xt=urn:btmh:1220befc31c35c295511ce412d2285d31dcc6d52cae69b4061a48249f82e4344899b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeeNyunn%2Fnara-mini-v1%2F6b7a06561affaf933822c37cbbb3f98204dbabac%2F",
+      "infohash": "dc209d82ce37cb0bee8106b9a1dc16884ad3ed97",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-17T05:14:50.505Z",
+      "infohashV2": "befc31c35c295511ce412d2285d31dcc6d52cae69b4061a48249f82e4344899b",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6b7a06561affaf933822c37cbbb3f98204dbabac",
+      "infohash": "dc209d82ce37cb0bee8106b9a1dc16884ad3ed97",
+      "infohash_v2": "befc31c35c295511ce412d2285d31dcc6d52cae69b4061a48249f82e4344899b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-17T05:14:50.505Z",
+      "magnet": "magnet:?xt=urn:btih:dc209d82ce37cb0bee8106b9a1dc16884ad3ed97&xt=urn:btmh:1220befc31c35c295511ce412d2285d31dcc6d52cae69b4061a48249f82e4344899b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeeNyunn%2Fnara-mini-v1%2F6b7a06561affaf933822c37cbbb3f98204dbabac%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dc209d82ce37cb0bee8106b9a1dc16884ad3ed97&xt=urn:btmh:1220befc31c35c295511ce412d2285d31dcc6d52cae69b4061a48249f82e4344899b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYeeNyunn%2Fnara-mini-v1%2F6b7a06561affaf933822c37cbbb3f98204dbabac%2F"
+  ],
+  "torrents": []
+}

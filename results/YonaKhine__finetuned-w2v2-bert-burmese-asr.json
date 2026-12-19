@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YonaKhine/finetuned-w2v2-bert-burmese-asr",
+  "fetched_at": "2026-12-19T07:38:59.430157+00:00",
+  "owner": "YonaKhine",
+  "model": "finetuned-w2v2-bert-burmese-asr",
+  "swarms": [
+    {
+      "id": "f8d94c11-45fa-4122-9d0e-9a0422b0e5a2",
+      "revision": "3a0bb058936140acfe7c905171eefc78234e93be",
+      "magnet": "magnet:?xt=urn:btih:6a342c1377fa2806862427353dec696f12729be7&xt=urn:btmh:122080a4852899395b26a8cccfeeade0034f362963c4cfa18d44b4fb8fa2d6613dde&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYonaKhine%2Ffinetuned-w2v2-bert-burmese-asr%2F3a0bb058936140acfe7c905171eefc78234e93be%2F",
+      "infohash": "6a342c1377fa2806862427353dec696f12729be7",
+      "license": "mit",
+      "reviewedAt": "2026-12-15T11:58:57.056Z",
+      "infohashV2": "80a4852899395b26a8cccfeeade0034f362963c4cfa18d44b4fb8fa2d6613dde",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3a0bb058936140acfe7c905171eefc78234e93be",
+      "infohash": "6a342c1377fa2806862427353dec696f12729be7",
+      "infohash_v2": "80a4852899395b26a8cccfeeade0034f362963c4cfa18d44b4fb8fa2d6613dde",
+      "license": "mit",
+      "reviewed_at": "2026-12-15T11:58:57.056Z",
+      "magnet": "magnet:?xt=urn:btih:6a342c1377fa2806862427353dec696f12729be7&xt=urn:btmh:122080a4852899395b26a8cccfeeade0034f362963c4cfa18d44b4fb8fa2d6613dde&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYonaKhine%2Ffinetuned-w2v2-bert-burmese-asr%2F3a0bb058936140acfe7c905171eefc78234e93be%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6a342c1377fa2806862427353dec696f12729be7&xt=urn:btmh:122080a4852899395b26a8cccfeeade0034f362963c4cfa18d44b4fb8fa2d6613dde&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYonaKhine%2Ffinetuned-w2v2-bert-burmese-asr%2F3a0bb058936140acfe7c905171eefc78234e93be%2F"
+  ],
+  "torrents": []
+}

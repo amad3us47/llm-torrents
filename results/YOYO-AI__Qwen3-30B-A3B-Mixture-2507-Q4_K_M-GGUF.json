@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/Qwen3-30B-A3B-Mixture-2507-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T08:05:39.659511+00:00",
+  "owner": "YOYO-AI",
+  "model": "Qwen3-30B-A3B-Mixture-2507-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "f66afbad-c2e6-4a35-b89b-54502fbcc846",
+      "revision": "1a5f51dba4fd0b4ad4f7c3e19f4c6a01ea6afa0c",
+      "magnet": "magnet:?xt=urn:btih:784dc4c9aa50d37c23fd56f46fb7af15206aeb0f&xt=urn:btmh:12200a989e49002bb95ed758db38039910e60c104aa5804e31f0074824d314ad827f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-30B-A3B-Mixture-2507-Q4_K_M-GGUF%2F1a5f51dba4fd0b4ad4f7c3e19f4c6a01ea6afa0c%2F",
+      "infohash": "784dc4c9aa50d37c23fd56f46fb7af15206aeb0f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T14:48:43.765Z",
+      "infohashV2": "0a989e49002bb95ed758db38039910e60c104aa5804e31f0074824d314ad827f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1a5f51dba4fd0b4ad4f7c3e19f4c6a01ea6afa0c",
+      "infohash": "784dc4c9aa50d37c23fd56f46fb7af15206aeb0f",
+      "infohash_v2": "0a989e49002bb95ed758db38039910e60c104aa5804e31f0074824d314ad827f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T14:48:43.765Z",
+      "magnet": "magnet:?xt=urn:btih:784dc4c9aa50d37c23fd56f46fb7af15206aeb0f&xt=urn:btmh:12200a989e49002bb95ed758db38039910e60c104aa5804e31f0074824d314ad827f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-30B-A3B-Mixture-2507-Q4_K_M-GGUF%2F1a5f51dba4fd0b4ad4f7c3e19f4c6a01ea6afa0c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:784dc4c9aa50d37c23fd56f46fb7af15206aeb0f&xt=urn:btmh:12200a989e49002bb95ed758db38039910e60c104aa5804e31f0074824d314ad827f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FQwen3-30B-A3B-Mixture-2507-Q4_K_M-GGUF%2F1a5f51dba4fd0b4ad4f7c3e19f4c6a01ea6afa0c%2F"
+  ],
+  "torrents": []
+}

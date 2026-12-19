@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zaiyr-v1/whisper-small-dv",
+  "fetched_at": "2026-12-19T08:56:31.809537+00:00",
+  "owner": "Zaiyr-v1",
+  "model": "whisper-small-dv",
+  "swarms": [
+    {
+      "id": "4269b677-c05f-4cfd-9cf2-813ef4a10c95",
+      "revision": "975424b9883236db156ea0d31f1bccdfe5135041",
+      "magnet": "magnet:?xt=urn:btih:de897c866725ac2066f434b9cea20ce0b8f87876&xt=urn:btmh:1220236bd8b5c65d9a7bad48c4e94b92f1314c218eeb77699a64d44b00723884d21e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaiyr-v1%2Fwhisper-small-dv%2F975424b9883236db156ea0d31f1bccdfe5135041%2F",
+      "infohash": "de897c866725ac2066f434b9cea20ce0b8f87876",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T07:49:13.318Z",
+      "infohashV2": "236bd8b5c65d9a7bad48c4e94b92f1314c218eeb77699a64d44b00723884d21e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "975424b9883236db156ea0d31f1bccdfe5135041",
+      "infohash": "de897c866725ac2066f434b9cea20ce0b8f87876",
+      "infohash_v2": "236bd8b5c65d9a7bad48c4e94b92f1314c218eeb77699a64d44b00723884d21e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T07:49:13.318Z",
+      "magnet": "magnet:?xt=urn:btih:de897c866725ac2066f434b9cea20ce0b8f87876&xt=urn:btmh:1220236bd8b5c65d9a7bad48c4e94b92f1314c218eeb77699a64d44b00723884d21e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaiyr-v1%2Fwhisper-small-dv%2F975424b9883236db156ea0d31f1bccdfe5135041%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:de897c866725ac2066f434b9cea20ce0b8f87876&xt=urn:btmh:1220236bd8b5c65d9a7bad48c4e94b92f1314c218eeb77699a64d44b00723884d21e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZaiyr-v1%2Fwhisper-small-dv%2F975424b9883236db156ea0d31f1bccdfe5135041%2F"
+  ],
+  "torrents": []
+}

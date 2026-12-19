@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YannQi/COMBO-AVS-checkpoints",
+  "fetched_at": "2026-12-19T06:46:34.181136+00:00",
+  "owner": "YannQi",
+  "model": "COMBO-AVS-checkpoints",
+  "swarms": [
+    {
+      "id": "cb2e331b-5dc6-4593-94ae-a34827875723",
+      "revision": "4089f08dc676d31d7df67f66e1384c090d05778c",
+      "magnet": "magnet:?xt=urn:btih:22cde182af3c9016c28223ffbc5efdc2990bb29f&xt=urn:btmh:12201051b79d1310f82fd1cff46e84ce542e28fcbda647d783257560cc3b3e7ef1fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYannQi%2FCOMBO-AVS-checkpoints%2F4089f08dc676d31d7df67f66e1384c090d05778c%2F",
+      "infohash": "22cde182af3c9016c28223ffbc5efdc2990bb29f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T21:39:36.122Z",
+      "infohashV2": "1051b79d1310f82fd1cff46e84ce542e28fcbda647d783257560cc3b3e7ef1fd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4089f08dc676d31d7df67f66e1384c090d05778c",
+      "infohash": "22cde182af3c9016c28223ffbc5efdc2990bb29f",
+      "infohash_v2": "1051b79d1310f82fd1cff46e84ce542e28fcbda647d783257560cc3b3e7ef1fd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T21:39:36.122Z",
+      "magnet": "magnet:?xt=urn:btih:22cde182af3c9016c28223ffbc5efdc2990bb29f&xt=urn:btmh:12201051b79d1310f82fd1cff46e84ce542e28fcbda647d783257560cc3b3e7ef1fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYannQi%2FCOMBO-AVS-checkpoints%2F4089f08dc676d31d7df67f66e1384c090d05778c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:22cde182af3c9016c28223ffbc5efdc2990bb29f&xt=urn:btmh:12201051b79d1310f82fd1cff46e84ce542e28fcbda647d783257560cc3b3e7ef1fd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYannQi%2FCOMBO-AVS-checkpoints%2F4089f08dc676d31d7df67f66e1384c090d05778c%2F"
+  ],
+  "torrents": []
+}

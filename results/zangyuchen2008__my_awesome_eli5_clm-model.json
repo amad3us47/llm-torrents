@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zangyuchen2008/my_awesome_eli5_clm-model",
+  "fetched_at": "2026-12-19T08:58:15.058034+00:00",
+  "owner": "zangyuchen2008",
+  "model": "my_awesome_eli5_clm-model",
+  "swarms": [
+    {
+      "id": "973b5245-9422-490e-a2ec-5648621285cd",
+      "revision": "2e996bade7bda9c9ff876849cdc55f2cf3a280f6",
+      "magnet": "magnet:?xt=urn:btih:7fc001ab4ed11df29bd746c7ac5fda6120b2354b&xt=urn:btmh:1220ba41ca05cf0754828d98db27f413362b3b253cd999351b4eaf86967779b9c697&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzangyuchen2008%2Fmy_awesome_eli5_clm-model%2F2e996bade7bda9c9ff876849cdc55f2cf3a280f6%2F",
+      "infohash": "7fc001ab4ed11df29bd746c7ac5fda6120b2354b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T06:47:29.192Z",
+      "infohashV2": "ba41ca05cf0754828d98db27f413362b3b253cd999351b4eaf86967779b9c697",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2e996bade7bda9c9ff876849cdc55f2cf3a280f6",
+      "infohash": "7fc001ab4ed11df29bd746c7ac5fda6120b2354b",
+      "infohash_v2": "ba41ca05cf0754828d98db27f413362b3b253cd999351b4eaf86967779b9c697",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T06:47:29.192Z",
+      "magnet": "magnet:?xt=urn:btih:7fc001ab4ed11df29bd746c7ac5fda6120b2354b&xt=urn:btmh:1220ba41ca05cf0754828d98db27f413362b3b253cd999351b4eaf86967779b9c697&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzangyuchen2008%2Fmy_awesome_eli5_clm-model%2F2e996bade7bda9c9ff876849cdc55f2cf3a280f6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7fc001ab4ed11df29bd746c7ac5fda6120b2354b&xt=urn:btmh:1220ba41ca05cf0754828d98db27f413362b3b253cd999351b4eaf86967779b9c697&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzangyuchen2008%2Fmy_awesome_eli5_clm-model%2F2e996bade7bda9c9ff876849cdc55f2cf3a280f6%2F"
+  ],
+  "torrents": []
+}

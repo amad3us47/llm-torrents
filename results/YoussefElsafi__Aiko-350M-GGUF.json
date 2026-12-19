@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YoussefElsafi/Aiko-350M-GGUF",
+  "fetched_at": "2026-12-19T08:00:08.369107+00:00",
+  "owner": "YoussefElsafi",
+  "model": "Aiko-350M-GGUF",
+  "swarms": [
+    {
+      "id": "26e1ff21-71ca-4a99-8bb1-8563daab2b28",
+      "revision": "4a75d493ef54d43c9a6d645edc5a9a43bc20ef5f",
+      "magnet": "magnet:?xt=urn:btih:869089f70ff649f19d16c90100bfa94a9da5138d&xt=urn:btmh:122093a5d2fe22297c6bc54dfb592246b60c96a0db0e9dce663bab922d6de6934ae8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussefElsafi%2FAiko-350M-GGUF%2F4a75d493ef54d43c9a6d645edc5a9a43bc20ef5f%2F",
+      "infohash": "869089f70ff649f19d16c90100bfa94a9da5138d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T09:11:38.218Z",
+      "infohashV2": "93a5d2fe22297c6bc54dfb592246b60c96a0db0e9dce663bab922d6de6934ae8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4a75d493ef54d43c9a6d645edc5a9a43bc20ef5f",
+      "infohash": "869089f70ff649f19d16c90100bfa94a9da5138d",
+      "infohash_v2": "93a5d2fe22297c6bc54dfb592246b60c96a0db0e9dce663bab922d6de6934ae8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T09:11:38.218Z",
+      "magnet": "magnet:?xt=urn:btih:869089f70ff649f19d16c90100bfa94a9da5138d&xt=urn:btmh:122093a5d2fe22297c6bc54dfb592246b60c96a0db0e9dce663bab922d6de6934ae8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussefElsafi%2FAiko-350M-GGUF%2F4a75d493ef54d43c9a6d645edc5a9a43bc20ef5f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:869089f70ff649f19d16c90100bfa94a9da5138d&xt=urn:btmh:122093a5d2fe22297c6bc54dfb592246b60c96a0db0e9dce663bab922d6de6934ae8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussefElsafi%2FAiko-350M-GGUF%2F4a75d493ef54d43c9a6d645edc5a9a43bc20ef5f%2F"
+  ],
+  "torrents": []
+}

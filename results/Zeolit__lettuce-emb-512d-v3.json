@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zeolit/lettuce-emb-512d-v3",
+  "fetched_at": "2026-12-19T09:18:23.274533+00:00",
+  "owner": "Zeolit",
+  "model": "lettuce-emb-512d-v3",
+  "swarms": [
+    {
+      "id": "7b251f64-1ddb-4613-80c9-605048869092",
+      "revision": "70328546a3cfd16ad89bc646585be0ac5fb89a90",
+      "magnet": "magnet:?xt=urn:btih:d15f2e41433765c0cdd25f4c6d8057ae2060b10f&xt=urn:btmh:1220a3efa73dcc0f959b506de6ab45907677dcb14fc2ef46e9a08b7725cc8a16af14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeolit%2Flettuce-emb-512d-v3%2F70328546a3cfd16ad89bc646585be0ac5fb89a90%2F",
+      "infohash": "d15f2e41433765c0cdd25f4c6d8057ae2060b10f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T15:01:36.679Z",
+      "infohashV2": "a3efa73dcc0f959b506de6ab45907677dcb14fc2ef46e9a08b7725cc8a16af14",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "70328546a3cfd16ad89bc646585be0ac5fb89a90",
+      "infohash": "d15f2e41433765c0cdd25f4c6d8057ae2060b10f",
+      "infohash_v2": "a3efa73dcc0f959b506de6ab45907677dcb14fc2ef46e9a08b7725cc8a16af14",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T15:01:36.679Z",
+      "magnet": "magnet:?xt=urn:btih:d15f2e41433765c0cdd25f4c6d8057ae2060b10f&xt=urn:btmh:1220a3efa73dcc0f959b506de6ab45907677dcb14fc2ef46e9a08b7725cc8a16af14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeolit%2Flettuce-emb-512d-v3%2F70328546a3cfd16ad89bc646585be0ac5fb89a90%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d15f2e41433765c0cdd25f4c6d8057ae2060b10f&xt=urn:btmh:1220a3efa73dcc0f959b506de6ab45907677dcb14fc2ef46e9a08b7725cc8a16af14&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeolit%2Flettuce-emb-512d-v3%2F70328546a3cfd16ad89bc646585be0ac5fb89a90%2F"
+  ],
+  "torrents": []
+}

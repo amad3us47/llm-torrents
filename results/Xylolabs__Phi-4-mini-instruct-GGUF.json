@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Phi-4-mini-instruct-GGUF",
+  "fetched_at": "2026-12-19T06:05:15.227335+00:00",
+  "owner": "Xylolabs",
+  "model": "Phi-4-mini-instruct-GGUF",
+  "swarms": [
+    {
+      "id": "bf53c8ee-9b47-46cf-a6d1-83f6134db102",
+      "revision": "b6a0211222a83ec7a0aeeaad7d7c72d324285756",
+      "magnet": "magnet:?xt=urn:btih:62bfaa75b701ee9a932a447276de6ae01a8e3a33&xt=urn:btmh:1220af9fda1b6f9ec4cf0dbb5b6de72ca05b6ef064f43c5968bc81f91e59ba6fc973&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-instruct-GGUF%2Fb6a0211222a83ec7a0aeeaad7d7c72d324285756%2F",
+      "infohash": "62bfaa75b701ee9a932a447276de6ae01a8e3a33",
+      "license": "mit",
+      "reviewedAt": "2026-12-03T05:35:06.015Z",
+      "infohashV2": "af9fda1b6f9ec4cf0dbb5b6de72ca05b6ef064f43c5968bc81f91e59ba6fc973",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b6a0211222a83ec7a0aeeaad7d7c72d324285756",
+      "infohash": "62bfaa75b701ee9a932a447276de6ae01a8e3a33",
+      "infohash_v2": "af9fda1b6f9ec4cf0dbb5b6de72ca05b6ef064f43c5968bc81f91e59ba6fc973",
+      "license": "mit",
+      "reviewed_at": "2026-12-03T05:35:06.015Z",
+      "magnet": "magnet:?xt=urn:btih:62bfaa75b701ee9a932a447276de6ae01a8e3a33&xt=urn:btmh:1220af9fda1b6f9ec4cf0dbb5b6de72ca05b6ef064f43c5968bc81f91e59ba6fc973&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-instruct-GGUF%2Fb6a0211222a83ec7a0aeeaad7d7c72d324285756%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:62bfaa75b701ee9a932a447276de6ae01a8e3a33&xt=urn:btmh:1220af9fda1b6f9ec4cf0dbb5b6de72ca05b6ef064f43c5968bc81f91e59ba6fc973&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FPhi-4-mini-instruct-GGUF%2Fb6a0211222a83ec7a0aeeaad7d7c72d324285756%2F"
+  ],
+  "torrents": []
+}

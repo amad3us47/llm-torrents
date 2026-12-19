@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaebee/speecht5_tts_common_ru",
+  "fetched_at": "2026-12-19T08:51:12.509961+00:00",
+  "owner": "zaebee",
+  "model": "speecht5_tts_common_ru",
+  "swarms": [
+    {
+      "id": "600639c2-f5cf-4b01-9365-f4fdaf293866",
+      "revision": "46c7069f0bacd60242f6ae15b043a3d2f3cb9e75",
+      "magnet": "magnet:?xt=urn:btih:38034c1165a296a0cf5ae007c67475282e64533c&xt=urn:btmh:12209c94653518786d2ede04809594c216aaafbfa4c81c7511e8d5845810b6164f6d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaebee%2Fspeecht5_tts_common_ru%2F46c7069f0bacd60242f6ae15b043a3d2f3cb9e75%2F",
+      "infohash": "38034c1165a296a0cf5ae007c67475282e64533c",
+      "license": "mit",
+      "reviewedAt": "2026-11-16T22:59:25.891Z",
+      "infohashV2": "9c94653518786d2ede04809594c216aaafbfa4c81c7511e8d5845810b6164f6d",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "46c7069f0bacd60242f6ae15b043a3d2f3cb9e75",
+      "infohash": "38034c1165a296a0cf5ae007c67475282e64533c",
+      "infohash_v2": "9c94653518786d2ede04809594c216aaafbfa4c81c7511e8d5845810b6164f6d",
+      "license": "mit",
+      "reviewed_at": "2026-11-16T22:59:25.891Z",
+      "magnet": "magnet:?xt=urn:btih:38034c1165a296a0cf5ae007c67475282e64533c&xt=urn:btmh:12209c94653518786d2ede04809594c216aaafbfa4c81c7511e8d5845810b6164f6d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaebee%2Fspeecht5_tts_common_ru%2F46c7069f0bacd60242f6ae15b043a3d2f3cb9e75%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:38034c1165a296a0cf5ae007c67475282e64533c&xt=urn:btmh:12209c94653518786d2ede04809594c216aaafbfa4c81c7511e8d5845810b6164f6d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaebee%2Fspeecht5_tts_common_ru%2F46c7069f0bacd60242f6ae15b043a3d2f3cb9e75%2F"
+  ],
+  "torrents": []
+}

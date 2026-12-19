@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yale-nlp/MDCure-Qwen2-7B-Instruct",
+  "fetched_at": "2026-12-19T06:37:24.036234+00:00",
+  "owner": "yale-nlp",
+  "model": "MDCure-Qwen2-7B-Instruct",
+  "swarms": [
+    {
+      "id": "83393d34-87f4-4327-9167-8f22185ecbf1",
+      "revision": "953dafa1740307137f8cdcd64965c69abd2c3f46",
+      "magnet": "magnet:?xt=urn:btih:a370bbd6e5bb595a88cdc12ba6cce34da4089517&xt=urn:btmh:12201fe34175c3bf9aa53e4e5cbb2e31f1ec5c33a5e8e21e095eae47d2b770aaed8b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyale-nlp%2FMDCure-Qwen2-7B-Instruct%2F953dafa1740307137f8cdcd64965c69abd2c3f46%2F",
+      "infohash": "a370bbd6e5bb595a88cdc12ba6cce34da4089517",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T04:24:06.928Z",
+      "infohashV2": "1fe34175c3bf9aa53e4e5cbb2e31f1ec5c33a5e8e21e095eae47d2b770aaed8b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "953dafa1740307137f8cdcd64965c69abd2c3f46",
+      "infohash": "a370bbd6e5bb595a88cdc12ba6cce34da4089517",
+      "infohash_v2": "1fe34175c3bf9aa53e4e5cbb2e31f1ec5c33a5e8e21e095eae47d2b770aaed8b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T04:24:06.928Z",
+      "magnet": "magnet:?xt=urn:btih:a370bbd6e5bb595a88cdc12ba6cce34da4089517&xt=urn:btmh:12201fe34175c3bf9aa53e4e5cbb2e31f1ec5c33a5e8e21e095eae47d2b770aaed8b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyale-nlp%2FMDCure-Qwen2-7B-Instruct%2F953dafa1740307137f8cdcd64965c69abd2c3f46%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a370bbd6e5bb595a88cdc12ba6cce34da4089517&xt=urn:btmh:12201fe34175c3bf9aa53e4e5cbb2e31f1ec5c33a5e8e21e095eae47d2b770aaed8b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyale-nlp%2FMDCure-Qwen2-7B-Instruct%2F953dafa1740307137f8cdcd64965c69abd2c3f46%2F"
+  ],
+  "torrents": []
+}

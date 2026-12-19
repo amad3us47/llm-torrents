@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen2.5-7B-MLX-4bit",
+  "fetched_at": "2026-12-19T06:07:09.668669+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen2.5-7B-MLX-4bit",
+  "swarms": [
+    {
+      "id": "7e9814de-403b-4c8e-aa5f-fbcdb64d8532",
+      "revision": "3a274a4b0d737fcc2f299a245466f5483d04b6aa",
+      "magnet": "magnet:?xt=urn:btih:1b3a1fde6f85fda2e6abab784ae7c208d1d5d4ca&xt=urn:btmh:122006d14af380c14afc22a9c8fda0838070b8674cf3411b75974f9202518dc5f827&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-7B-MLX-4bit%2F3a274a4b0d737fcc2f299a245466f5483d04b6aa%2F",
+      "infohash": "1b3a1fde6f85fda2e6abab784ae7c208d1d5d4ca",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T05:24:42.223Z",
+      "infohashV2": "06d14af380c14afc22a9c8fda0838070b8674cf3411b75974f9202518dc5f827",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3a274a4b0d737fcc2f299a245466f5483d04b6aa",
+      "infohash": "1b3a1fde6f85fda2e6abab784ae7c208d1d5d4ca",
+      "infohash_v2": "06d14af380c14afc22a9c8fda0838070b8674cf3411b75974f9202518dc5f827",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T05:24:42.223Z",
+      "magnet": "magnet:?xt=urn:btih:1b3a1fde6f85fda2e6abab784ae7c208d1d5d4ca&xt=urn:btmh:122006d14af380c14afc22a9c8fda0838070b8674cf3411b75974f9202518dc5f827&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-7B-MLX-4bit%2F3a274a4b0d737fcc2f299a245466f5483d04b6aa%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1b3a1fde6f85fda2e6abab784ae7c208d1d5d4ca&xt=urn:btmh:122006d14af380c14afc22a9c8fda0838070b8674cf3411b75974f9202518dc5f827&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen2.5-7B-MLX-4bit%2F3a274a4b0d737fcc2f299a245466f5483d04b6aa%2F"
+  ],
+  "torrents": []
+}

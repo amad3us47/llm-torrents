@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasyf/bert-for-patents",
+  "fetched_at": "2026-12-19T06:55:39.572646+00:00",
+  "owner": "yasyf",
+  "model": "bert-for-patents",
+  "swarms": [
+    {
+      "id": "9fd769e7-2fa1-491d-aae5-80676183545a",
+      "revision": "a2f95a9090c8141b5d469d86082b7d63796bfd05",
+      "magnet": "magnet:?xt=urn:btih:395876b885b631ef8a0dfb718b554d2993fb9fd0&xt=urn:btmh:12206df463c8e9200907eff8024376b63c7e57f5c93ebabbf6b7c43f6168ec08d8fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasyf%2Fbert-for-patents%2Fa2f95a9090c8141b5d469d86082b7d63796bfd05%2F",
+      "infohash": "395876b885b631ef8a0dfb718b554d2993fb9fd0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T23:54:21.416Z",
+      "infohashV2": "6df463c8e9200907eff8024376b63c7e57f5c93ebabbf6b7c43f6168ec08d8fa",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a2f95a9090c8141b5d469d86082b7d63796bfd05",
+      "infohash": "395876b885b631ef8a0dfb718b554d2993fb9fd0",
+      "infohash_v2": "6df463c8e9200907eff8024376b63c7e57f5c93ebabbf6b7c43f6168ec08d8fa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T23:54:21.416Z",
+      "magnet": "magnet:?xt=urn:btih:395876b885b631ef8a0dfb718b554d2993fb9fd0&xt=urn:btmh:12206df463c8e9200907eff8024376b63c7e57f5c93ebabbf6b7c43f6168ec08d8fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasyf%2Fbert-for-patents%2Fa2f95a9090c8141b5d469d86082b7d63796bfd05%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:395876b885b631ef8a0dfb718b554d2993fb9fd0&xt=urn:btmh:12206df463c8e9200907eff8024376b63c7e57f5c93ebabbf6b7c43f6168ec08d8fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyasyf%2Fbert-for-patents%2Fa2f95a9090c8141b5d469d86082b7d63796bfd05%2F"
+  ],
+  "torrents": []
+}

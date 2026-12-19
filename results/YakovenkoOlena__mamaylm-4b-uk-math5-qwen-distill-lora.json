@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YakovenkoOlena/mamaylm-4b-uk-math5-qwen-distill-lora",
+  "fetched_at": "2026-12-19T06:36:59.529771+00:00",
+  "owner": "YakovenkoOlena",
+  "model": "mamaylm-4b-uk-math5-qwen-distill-lora",
+  "swarms": [
+    {
+      "id": "6c50a79f-1e84-438c-a13c-6355961d3ed0",
+      "revision": "085b5b1462473e41d0c5e5b31f2743a5cf799d8b",
+      "magnet": "",
+      "infohash": "28fa83688908beacaf68165699e01a2e4634fb1f",
+      "license": "gemma",
+      "reviewedAt": "2026-12-12T11:14:18.608Z",
+      "infohashV2": "d4b3876e9d804a4e90ef7f36cbbf71bfd0a55c47f4ea3242766543934a3dc343",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "085b5b1462473e41d0c5e5b31f2743a5cf799d8b",
+      "infohash": "28fa83688908beacaf68165699e01a2e4634fb1f",
+      "infohash_v2": "d4b3876e9d804a4e90ef7f36cbbf71bfd0a55c47f4ea3242766543934a3dc343",
+      "license": "gemma",
+      "reviewed_at": "2026-12-12T11:14:18.608Z",
+      "magnet": "magnet:?xt=urn:btih:28fa83688908beacaf68165699e01a2e4634fb1f&dn=mamaylm-4b-uk-math5-qwen-distill-lora"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:28fa83688908beacaf68165699e01a2e4634fb1f&dn=mamaylm-4b-uk-math5-qwen-distill-lora"
+  ],
+  "torrents": []
+}

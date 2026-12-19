@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zemelee/qwen2.5-jailbreak",
+  "fetched_at": "2026-12-19T09:12:24.422405+00:00",
+  "owner": "zemelee",
+  "model": "qwen2.5-jailbreak",
+  "swarms": [
+    {
+      "id": "faeff32e-c471-4563-88a1-1448a77bbe5a",
+      "revision": "dbb502ceca8c4b3760ae78249a60410a11518905",
+      "magnet": "magnet:?xt=urn:btih:34b087f52a9792d944581110d3c0601a1190a9d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzemelee%2Fqwen2.5-jailbreak%2Fdbb502ceca8c4b3760ae78249a60410a11518905%2F",
+      "infohash": "34b087f52a9792d944581110d3c0601a1190a9d0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-20T22:08:15.854Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dbb502ceca8c4b3760ae78249a60410a11518905",
+      "infohash": "34b087f52a9792d944581110d3c0601a1190a9d0",
+      "infohash_v2": null,
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-20T22:08:15.854Z",
+      "magnet": "magnet:?xt=urn:btih:34b087f52a9792d944581110d3c0601a1190a9d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzemelee%2Fqwen2.5-jailbreak%2Fdbb502ceca8c4b3760ae78249a60410a11518905%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:34b087f52a9792d944581110d3c0601a1190a9d0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzemelee%2Fqwen2.5-jailbreak%2Fdbb502ceca8c4b3760ae78249a60410a11518905%2F"
+  ],
+  "torrents": []
+}

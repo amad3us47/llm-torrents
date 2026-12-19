@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykae/monarch-bert-base-mnli-hybrid",
+  "fetched_at": "2026-12-19T07:26:10.324816+00:00",
+  "owner": "ykae",
+  "model": "monarch-bert-base-mnli-hybrid",
+  "swarms": [
+    {
+      "id": "eab50a58-00e2-4da8-832c-1f953d4cc50b",
+      "revision": "1a74937e69e9e40e50a9a20e9173a7fcce503d0d",
+      "magnet": "magnet:?xt=urn:btih:0efa33d6ee7659f05459ea61dd59de69814da033&xt=urn:btmh:1220e1d9b6566d883d6ab4b33b677ee93e03d535d5cde7d759f67719a85439f7a895&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykae%2Fmonarch-bert-base-mnli-hybrid%2F1a74937e69e9e40e50a9a20e9173a7fcce503d0d%2F",
+      "infohash": "0efa33d6ee7659f05459ea61dd59de69814da033",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T23:02:45.800Z",
+      "infohashV2": "e1d9b6566d883d6ab4b33b677ee93e03d535d5cde7d759f67719a85439f7a895",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1a74937e69e9e40e50a9a20e9173a7fcce503d0d",
+      "infohash": "0efa33d6ee7659f05459ea61dd59de69814da033",
+      "infohash_v2": "e1d9b6566d883d6ab4b33b677ee93e03d535d5cde7d759f67719a85439f7a895",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T23:02:45.800Z",
+      "magnet": "magnet:?xt=urn:btih:0efa33d6ee7659f05459ea61dd59de69814da033&xt=urn:btmh:1220e1d9b6566d883d6ab4b33b677ee93e03d535d5cde7d759f67719a85439f7a895&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykae%2Fmonarch-bert-base-mnli-hybrid%2F1a74937e69e9e40e50a9a20e9173a7fcce503d0d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0efa33d6ee7659f05459ea61dd59de69814da033&xt=urn:btmh:1220e1d9b6566d883d6ab4b33b677ee93e03d535d5cde7d759f67719a85439f7a895&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykae%2Fmonarch-bert-base-mnli-hybrid%2F1a74937e69e9e40e50a9a20e9173a7fcce503d0d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yang0104/OryzaG3-32k",
+  "fetched_at": "2026-12-19T06:43:01.285638+00:00",
+  "owner": "yang0104",
+  "model": "OryzaG3-32k",
+  "swarms": [
+    {
+      "id": "b34cda3e-6fde-4351-959e-25ab8b2d3bd0",
+      "revision": "28a028c7983bb1602b60ae1b37af4481af95833f",
+      "magnet": "magnet:?xt=urn:btih:2b67753439d52644dc864222b0d2aeea7f85e292&xt=urn:btmh:12209740bf02e7c9f5e87dd7ec5f5566f9e4c35e7426c51e0e58bf92e088868d9360&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyang0104%2FOryzaG3-32k%2F28a028c7983bb1602b60ae1b37af4481af95833f%2F",
+      "infohash": "2b67753439d52644dc864222b0d2aeea7f85e292",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T06:04:40.011Z",
+      "infohashV2": "9740bf02e7c9f5e87dd7ec5f5566f9e4c35e7426c51e0e58bf92e088868d9360",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "28a028c7983bb1602b60ae1b37af4481af95833f",
+      "infohash": "2b67753439d52644dc864222b0d2aeea7f85e292",
+      "infohash_v2": "9740bf02e7c9f5e87dd7ec5f5566f9e4c35e7426c51e0e58bf92e088868d9360",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T06:04:40.011Z",
+      "magnet": "magnet:?xt=urn:btih:2b67753439d52644dc864222b0d2aeea7f85e292&xt=urn:btmh:12209740bf02e7c9f5e87dd7ec5f5566f9e4c35e7426c51e0e58bf92e088868d9360&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyang0104%2FOryzaG3-32k%2F28a028c7983bb1602b60ae1b37af4481af95833f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2b67753439d52644dc864222b0d2aeea7f85e292&xt=urn:btmh:12209740bf02e7c9f5e87dd7ec5f5566f9e4c35e7426c51e0e58bf92e088868d9360&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyang0104%2FOryzaG3-32k%2F28a028c7983bb1602b60ae1b37af4481af95833f%2F"
+  ],
+  "torrents": []
+}

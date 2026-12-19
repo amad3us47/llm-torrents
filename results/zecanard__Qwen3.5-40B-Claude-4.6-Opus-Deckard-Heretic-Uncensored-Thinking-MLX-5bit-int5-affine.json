@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zecanard/Qwen3.5-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-MLX-5bit-int5-affine",
+  "fetched_at": "2026-12-19T09:06:11.268628+00:00",
+  "owner": "zecanard",
+  "model": "Qwen3.5-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-MLX-5bit-int5-affine",
+  "swarms": [
+    {
+      "id": "c8d24d79-d522-4f95-881b-6b848927926e",
+      "revision": "fe25a41f58294b5d763bef35b0b544d4d637efc3",
+      "magnet": "magnet:?xt=urn:btih:75bc270b2a5fe826167471bffe3123a52d3cad98&xt=urn:btmh:1220c82dfe009b72672040eea22ec69e7ba017d468b9291575ab4e3f48630e9180bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2FQwen3.5-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-MLX-5bit-int5-affine%2Ffe25a41f58294b5d763bef35b0b544d4d637efc3%2F",
+      "infohash": "75bc270b2a5fe826167471bffe3123a52d3cad98",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T18:44:00.645Z",
+      "infohashV2": "c82dfe009b72672040eea22ec69e7ba017d468b9291575ab4e3f48630e9180bb",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fe25a41f58294b5d763bef35b0b544d4d637efc3",
+      "infohash": "75bc270b2a5fe826167471bffe3123a52d3cad98",
+      "infohash_v2": "c82dfe009b72672040eea22ec69e7ba017d468b9291575ab4e3f48630e9180bb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T18:44:00.645Z",
+      "magnet": "magnet:?xt=urn:btih:75bc270b2a5fe826167471bffe3123a52d3cad98&xt=urn:btmh:1220c82dfe009b72672040eea22ec69e7ba017d468b9291575ab4e3f48630e9180bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2FQwen3.5-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-MLX-5bit-int5-affine%2Ffe25a41f58294b5d763bef35b0b544d4d637efc3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:75bc270b2a5fe826167471bffe3123a52d3cad98&xt=urn:btmh:1220c82dfe009b72672040eea22ec69e7ba017d468b9291575ab4e3f48630e9180bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecanard%2FQwen3.5-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-MLX-5bit-int5-affine%2Ffe25a41f58294b5d763bef35b0b544d4d637efc3%2F"
+  ],
+  "torrents": []
+}

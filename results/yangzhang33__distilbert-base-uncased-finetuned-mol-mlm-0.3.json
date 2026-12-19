@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yangzhang33/distilbert-base-uncased-finetuned-mol-mlm-0.3",
+  "fetched_at": "2026-12-19T06:44:53.060982+00:00",
+  "owner": "yangzhang33",
+  "model": "distilbert-base-uncased-finetuned-mol-mlm-0.3",
+  "swarms": [
+    {
+      "id": "a22895ab-6059-434d-8015-315adb7f0b8e",
+      "revision": "4a022d5d1ae627987b863aa7c01ba6ca3e9fc2b1",
+      "magnet": "magnet:?xt=urn:btih:883d7615cfbe29e1fda27f593f421bbbe75f0d42&xt=urn:btmh:12202b64121f6acb148442c4b977b4d8a327f9e5c86182b3bb2dbb9b76e0f043a52b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangzhang33%2Fdistilbert-base-uncased-finetuned-mol-mlm-0.3%2F4a022d5d1ae627987b863aa7c01ba6ca3e9fc2b1%2F",
+      "infohash": "883d7615cfbe29e1fda27f593f421bbbe75f0d42",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T06:10:26.449Z",
+      "infohashV2": "2b64121f6acb148442c4b977b4d8a327f9e5c86182b3bb2dbb9b76e0f043a52b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4a022d5d1ae627987b863aa7c01ba6ca3e9fc2b1",
+      "infohash": "883d7615cfbe29e1fda27f593f421bbbe75f0d42",
+      "infohash_v2": "2b64121f6acb148442c4b977b4d8a327f9e5c86182b3bb2dbb9b76e0f043a52b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T06:10:26.449Z",
+      "magnet": "magnet:?xt=urn:btih:883d7615cfbe29e1fda27f593f421bbbe75f0d42&xt=urn:btmh:12202b64121f6acb148442c4b977b4d8a327f9e5c86182b3bb2dbb9b76e0f043a52b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangzhang33%2Fdistilbert-base-uncased-finetuned-mol-mlm-0.3%2F4a022d5d1ae627987b863aa7c01ba6ca3e9fc2b1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:883d7615cfbe29e1fda27f593f421bbbe75f0d42&xt=urn:btmh:12202b64121f6acb148442c4b977b4d8a327f9e5c86182b3bb2dbb9b76e0f043a52b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyangzhang33%2Fdistilbert-base-uncased-finetuned-mol-mlm-0.3%2F4a022d5d1ae627987b863aa7c01ba6ca3e9fc2b1%2F"
+  ],
+  "torrents": []
+}

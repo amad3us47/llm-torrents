@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zafrem/privyscope-en",
+  "fetched_at": "2026-12-19T08:51:24.114002+00:00",
+  "owner": "zafrem",
+  "model": "privyscope-en",
+  "swarms": [
+    {
+      "id": "86f6e87c-bbca-4b79-bdce-dfc7a5fd8f0e",
+      "revision": "01fbbfd5d250566e4f597741eade86de7d9bce4d",
+      "magnet": "magnet:?xt=urn:btih:ecc8920bb9182ba404834dfb08cbd74b591e9875&xt=urn:btmh:12207deb787e798c85839ea6979ca92334af8449ef12e10632a680a82ac3cd025148&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafrem%2Fprivyscope-en%2F01fbbfd5d250566e4f597741eade86de7d9bce4d%2F",
+      "infohash": "ecc8920bb9182ba404834dfb08cbd74b591e9875",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:13:43.572Z",
+      "infohashV2": "7deb787e798c85839ea6979ca92334af8449ef12e10632a680a82ac3cd025148",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "01fbbfd5d250566e4f597741eade86de7d9bce4d",
+      "infohash": "ecc8920bb9182ba404834dfb08cbd74b591e9875",
+      "infohash_v2": "7deb787e798c85839ea6979ca92334af8449ef12e10632a680a82ac3cd025148",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:13:43.572Z",
+      "magnet": "magnet:?xt=urn:btih:ecc8920bb9182ba404834dfb08cbd74b591e9875&xt=urn:btmh:12207deb787e798c85839ea6979ca92334af8449ef12e10632a680a82ac3cd025148&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafrem%2Fprivyscope-en%2F01fbbfd5d250566e4f597741eade86de7d9bce4d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ecc8920bb9182ba404834dfb08cbd74b591e9875&xt=urn:btmh:12207deb787e798c85839ea6979ca92334af8449ef12e10632a680a82ac3cd025148&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzafrem%2Fprivyscope-en%2F01fbbfd5d250566e4f597741eade86de7d9bce4d%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodigest/Qwen3.8-Flash-Next-REAP-320-YMQ-GGUF",
+  "fetched_at": "2026-12-19T09:21:58.637190+00:00",
+  "owner": "zerodigest",
+  "model": "Qwen3.8-Flash-Next-REAP-320-YMQ-GGUF",
+  "swarms": [
+    {
+      "id": "2ac8d893-6215-4b4f-9fe3-20c15b83a371",
+      "revision": "0ac76481b14ea1eddd25d13ed6b06e2752053f40",
+      "magnet": "magnet:?xt=urn:btih:3fde850942c6484322f89a53fb652a1dab3fc9e6&xt=urn:btmh:122068d3bf4483dc20a4be10184472ca5ecd271b59cbe2283a418abefada875b9118&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.8-Flash-Next-REAP-320-YMQ-GGUF%2F0ac76481b14ea1eddd25d13ed6b06e2752053f40%2F",
+      "infohash": "3fde850942c6484322f89a53fb652a1dab3fc9e6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T06:28:23.764Z",
+      "infohashV2": "68d3bf4483dc20a4be10184472ca5ecd271b59cbe2283a418abefada875b9118",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0ac76481b14ea1eddd25d13ed6b06e2752053f40",
+      "infohash": "3fde850942c6484322f89a53fb652a1dab3fc9e6",
+      "infohash_v2": "68d3bf4483dc20a4be10184472ca5ecd271b59cbe2283a418abefada875b9118",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T06:28:23.764Z",
+      "magnet": "magnet:?xt=urn:btih:3fde850942c6484322f89a53fb652a1dab3fc9e6&xt=urn:btmh:122068d3bf4483dc20a4be10184472ca5ecd271b59cbe2283a418abefada875b9118&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.8-Flash-Next-REAP-320-YMQ-GGUF%2F0ac76481b14ea1eddd25d13ed6b06e2752053f40%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3fde850942c6484322f89a53fb652a1dab3fc9e6&xt=urn:btmh:122068d3bf4483dc20a4be10184472ca5ecd271b59cbe2283a418abefada875b9118&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodigest%2FQwen3.8-Flash-Next-REAP-320-YMQ-GGUF%2F0ac76481b14ea1eddd25d13ed6b06e2752053f40%2F"
+  ],
+  "torrents": []
+}

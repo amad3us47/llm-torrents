@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YAHTHANT/Uthant",
+  "fetched_at": "2026-12-19T06:24:56.875454+00:00",
+  "owner": "YAHTHANT",
+  "model": "Uthant",
+  "swarms": [
+    {
+      "id": "d5722de0-18f0-41ab-afe5-f6badbca9a35",
+      "revision": "df5f75dfc5ff74989b53566f5295d4e7708228ac",
+      "magnet": "magnet:?xt=urn:btih:25ed2dc0bd85c78a07faa2b570e72e22b1ec9f66&xt=urn:btmh:122052ebaf9808326194524a7a4b2f1e961b68267f06e87b9726a9c78fd092cc1664&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYAHTHANT%2FUthant%2Fdf5f75dfc5ff74989b53566f5295d4e7708228ac%2F",
+      "infohash": "25ed2dc0bd85c78a07faa2b570e72e22b1ec9f66",
+      "license": "mit",
+      "reviewedAt": "2026-12-05T14:19:04.808Z",
+      "infohashV2": "52ebaf9808326194524a7a4b2f1e961b68267f06e87b9726a9c78fd092cc1664",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "df5f75dfc5ff74989b53566f5295d4e7708228ac",
+      "infohash": "25ed2dc0bd85c78a07faa2b570e72e22b1ec9f66",
+      "infohash_v2": "52ebaf9808326194524a7a4b2f1e961b68267f06e87b9726a9c78fd092cc1664",
+      "license": "mit",
+      "reviewed_at": "2026-12-05T14:19:04.808Z",
+      "magnet": "magnet:?xt=urn:btih:25ed2dc0bd85c78a07faa2b570e72e22b1ec9f66&xt=urn:btmh:122052ebaf9808326194524a7a4b2f1e961b68267f06e87b9726a9c78fd092cc1664&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYAHTHANT%2FUthant%2Fdf5f75dfc5ff74989b53566f5295d4e7708228ac%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:25ed2dc0bd85c78a07faa2b570e72e22b1ec9f66&xt=urn:btmh:122052ebaf9808326194524a7a4b2f1e961b68267f06e87b9726a9c78fd092cc1664&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYAHTHANT%2FUthant%2Fdf5f75dfc5ff74989b53566f5295d4e7708228ac%2F"
+  ],
+  "torrents": []
+}

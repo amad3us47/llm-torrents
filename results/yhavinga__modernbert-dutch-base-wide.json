@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhavinga/modernbert-dutch-base-wide",
+  "fetched_at": "2026-12-19T07:13:07.196743+00:00",
+  "owner": "yhavinga",
+  "model": "modernbert-dutch-base-wide",
+  "swarms": [
+    {
+      "id": "f740ef6d-3e60-4c0f-b7bc-f247c8b862f8",
+      "revision": "4d8d01b7ddf795529a295e6f053370281008923c",
+      "magnet": "magnet:?xt=urn:btih:c91d5f1bccc7e320648f1b904fcc02b16eb726a5&xt=urn:btmh:1220f331703461d155a376267c96f92104cb12067a386f3ba5bcbdc09f635d07e5b6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Fmodernbert-dutch-base-wide%2F4d8d01b7ddf795529a295e6f053370281008923c%2F",
+      "infohash": "c91d5f1bccc7e320648f1b904fcc02b16eb726a5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T08:18:02.752Z",
+      "infohashV2": "f331703461d155a376267c96f92104cb12067a386f3ba5bcbdc09f635d07e5b6",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4d8d01b7ddf795529a295e6f053370281008923c",
+      "infohash": "c91d5f1bccc7e320648f1b904fcc02b16eb726a5",
+      "infohash_v2": "f331703461d155a376267c96f92104cb12067a386f3ba5bcbdc09f635d07e5b6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T08:18:02.752Z",
+      "magnet": "magnet:?xt=urn:btih:c91d5f1bccc7e320648f1b904fcc02b16eb726a5&xt=urn:btmh:1220f331703461d155a376267c96f92104cb12067a386f3ba5bcbdc09f635d07e5b6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Fmodernbert-dutch-base-wide%2F4d8d01b7ddf795529a295e6f053370281008923c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c91d5f1bccc7e320648f1b904fcc02b16eb726a5&xt=urn:btmh:1220f331703461d155a376267c96f92104cb12067a386f3ba5bcbdc09f635d07e5b6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Fmodernbert-dutch-base-wide%2F4d8d01b7ddf795529a295e6f053370281008923c%2F"
+  ],
+  "torrents": []
+}

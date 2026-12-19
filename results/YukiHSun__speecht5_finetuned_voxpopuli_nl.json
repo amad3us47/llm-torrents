@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YukiHSun/speecht5_finetuned_voxpopuli_nl",
+  "fetched_at": "2026-12-19T08:31:36.022912+00:00",
+  "owner": "YukiHSun",
+  "model": "speecht5_finetuned_voxpopuli_nl",
+  "swarms": [
+    {
+      "id": "c200ef28-711d-458c-be90-1de8788ad7ae",
+      "revision": "ac80197a59d53e0d1c1783ff14e579ad881a637f",
+      "magnet": "magnet:?xt=urn:btih:dc3294e65b569cc93d78b1f76601d4aa168e9471&xt=urn:btmh:12200a47ca112af1bd7680f50eed5cbb100ea86591d93696f458cbe5822e1bf13f8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiHSun%2Fspeecht5_finetuned_voxpopuli_nl%2Fac80197a59d53e0d1c1783ff14e579ad881a637f%2F",
+      "infohash": "dc3294e65b569cc93d78b1f76601d4aa168e9471",
+      "license": "mit",
+      "reviewedAt": "2026-12-11T22:26:38.391Z",
+      "infohashV2": "0a47ca112af1bd7680f50eed5cbb100ea86591d93696f458cbe5822e1bf13f8f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ac80197a59d53e0d1c1783ff14e579ad881a637f",
+      "infohash": "dc3294e65b569cc93d78b1f76601d4aa168e9471",
+      "infohash_v2": "0a47ca112af1bd7680f50eed5cbb100ea86591d93696f458cbe5822e1bf13f8f",
+      "license": "mit",
+      "reviewed_at": "2026-12-11T22:26:38.391Z",
+      "magnet": "magnet:?xt=urn:btih:dc3294e65b569cc93d78b1f76601d4aa168e9471&xt=urn:btmh:12200a47ca112af1bd7680f50eed5cbb100ea86591d93696f458cbe5822e1bf13f8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiHSun%2Fspeecht5_finetuned_voxpopuli_nl%2Fac80197a59d53e0d1c1783ff14e579ad881a637f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dc3294e65b569cc93d78b1f76601d4aa168e9471&xt=urn:btmh:12200a47ca112af1bd7680f50eed5cbb100ea86591d93696f458cbe5822e1bf13f8f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYukiHSun%2Fspeecht5_finetuned_voxpopuli_nl%2Fac80197a59d53e0d1c1783ff14e579ad881a637f%2F"
+  ],
+  "torrents": []
+}

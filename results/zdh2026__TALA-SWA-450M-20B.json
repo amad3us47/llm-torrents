@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zdh2026/TALA-SWA-450M-20B",
+  "fetched_at": "2026-12-19T09:02:21.372694+00:00",
+  "owner": "zdh2026",
+  "model": "TALA-SWA-450M-20B",
+  "swarms": [
+    {
+      "id": "a296c2ea-1a6f-415c-b64c-5b6a9df369d6",
+      "revision": "c3b18fe5e406720961bb905770828997182a3d6a",
+      "magnet": "magnet:?xt=urn:btih:c5b41f1bafc0d5c0e9a7847feade6bca8cc59b13&xt=urn:btmh:1220799ff2718ef0e04996ff53c24e51c9eef78cb189fd9a4a84788ab59e5e39614d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdh2026%2FTALA-SWA-450M-20B%2Fc3b18fe5e406720961bb905770828997182a3d6a%2F",
+      "infohash": "c5b41f1bafc0d5c0e9a7847feade6bca8cc59b13",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T13:10:07.061Z",
+      "infohashV2": "799ff2718ef0e04996ff53c24e51c9eef78cb189fd9a4a84788ab59e5e39614d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c3b18fe5e406720961bb905770828997182a3d6a",
+      "infohash": "c5b41f1bafc0d5c0e9a7847feade6bca8cc59b13",
+      "infohash_v2": "799ff2718ef0e04996ff53c24e51c9eef78cb189fd9a4a84788ab59e5e39614d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T13:10:07.061Z",
+      "magnet": "magnet:?xt=urn:btih:c5b41f1bafc0d5c0e9a7847feade6bca8cc59b13&xt=urn:btmh:1220799ff2718ef0e04996ff53c24e51c9eef78cb189fd9a4a84788ab59e5e39614d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdh2026%2FTALA-SWA-450M-20B%2Fc3b18fe5e406720961bb905770828997182a3d6a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c5b41f1bafc0d5c0e9a7847feade6bca8cc59b13&xt=urn:btmh:1220799ff2718ef0e04996ff53c24e51c9eef78cb189fd9a4a84788ab59e5e39614d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzdh2026%2FTALA-SWA-450M-20B%2Fc3b18fe5e406720961bb905770828997182a3d6a%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoyo224477/logic-beast-3b-VL-v1",
+  "fetched_at": "2026-12-19T08:05:06.804803+00:00",
+  "owner": "yoyo224477",
+  "model": "logic-beast-3b-VL-v1",
+  "swarms": [
+    {
+      "id": "c3c71280-f895-46c6-b439-b21590c2a299",
+      "revision": "ec9bb9fd879c035ae24a01796dab1de4dfad3b81",
+      "magnet": "magnet:?xt=urn:btih:c969c0743c8b811aa4e346c8771fc363d347cca1&xt=urn:btmh:1220fae6cca55be2d08641b96aedf6499417f5ba824f1b315d57cc1bce1b626ac88a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoyo224477%2Flogic-beast-3b-VL-v1%2Fec9bb9fd879c035ae24a01796dab1de4dfad3b81%2F",
+      "infohash": "c969c0743c8b811aa4e346c8771fc363d347cca1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T04:54:10.304Z",
+      "infohashV2": "fae6cca55be2d08641b96aedf6499417f5ba824f1b315d57cc1bce1b626ac88a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ec9bb9fd879c035ae24a01796dab1de4dfad3b81",
+      "infohash": "c969c0743c8b811aa4e346c8771fc363d347cca1",
+      "infohash_v2": "fae6cca55be2d08641b96aedf6499417f5ba824f1b315d57cc1bce1b626ac88a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T04:54:10.304Z",
+      "magnet": "magnet:?xt=urn:btih:c969c0743c8b811aa4e346c8771fc363d347cca1&xt=urn:btmh:1220fae6cca55be2d08641b96aedf6499417f5ba824f1b315d57cc1bce1b626ac88a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoyo224477%2Flogic-beast-3b-VL-v1%2Fec9bb9fd879c035ae24a01796dab1de4dfad3b81%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:c969c0743c8b811aa4e346c8771fc363d347cca1&xt=urn:btmh:1220fae6cca55be2d08641b96aedf6499417f5ba824f1b315d57cc1bce1b626ac88a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoyo224477%2Flogic-beast-3b-VL-v1%2Fec9bb9fd879c035ae24a01796dab1de4dfad3b81%2F"
+  ],
+  "torrents": []
+}

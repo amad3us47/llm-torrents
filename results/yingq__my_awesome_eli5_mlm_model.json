@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yingq/my_awesome_eli5_mlm_model",
+  "fetched_at": "2026-12-19T07:18:44.815901+00:00",
+  "owner": "yingq",
+  "model": "my_awesome_eli5_mlm_model",
+  "swarms": [
+    {
+      "id": "dc541242-05a8-4914-9d8c-baba8ad07d3c",
+      "revision": "0ad406a7ee27df9bd00db941abfa0b136e24cc5b",
+      "magnet": "magnet:?xt=urn:btih:a3aafccd9a3ba21811a364ed6d42b28f449f2951&xt=urn:btmh:1220a7b1c20a8c9d703fb1b9c5144df1552c317f6f8877b4ad094304940769f7c87b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingq%2Fmy_awesome_eli5_mlm_model%2F0ad406a7ee27df9bd00db941abfa0b136e24cc5b%2F",
+      "infohash": "a3aafccd9a3ba21811a364ed6d42b28f449f2951",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T20:40:35.604Z",
+      "infohashV2": "a7b1c20a8c9d703fb1b9c5144df1552c317f6f8877b4ad094304940769f7c87b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0ad406a7ee27df9bd00db941abfa0b136e24cc5b",
+      "infohash": "a3aafccd9a3ba21811a364ed6d42b28f449f2951",
+      "infohash_v2": "a7b1c20a8c9d703fb1b9c5144df1552c317f6f8877b4ad094304940769f7c87b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T20:40:35.604Z",
+      "magnet": "magnet:?xt=urn:btih:a3aafccd9a3ba21811a364ed6d42b28f449f2951&xt=urn:btmh:1220a7b1c20a8c9d703fb1b9c5144df1552c317f6f8877b4ad094304940769f7c87b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingq%2Fmy_awesome_eli5_mlm_model%2F0ad406a7ee27df9bd00db941abfa0b136e24cc5b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a3aafccd9a3ba21811a364ed6d42b28f449f2951&xt=urn:btmh:1220a7b1c20a8c9d703fb1b9c5144df1552c317f6f8877b4ad094304940769f7c87b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyingq%2Fmy_awesome_eli5_mlm_model%2F0ad406a7ee27df9bd00db941abfa0b136e24cc5b%2F"
+  ],
+  "torrents": []
+}

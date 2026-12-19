@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ying-tina/wav2vec2-xlsr-53-torgo-8batch-30epochs-500steps",
+  "fetched_at": "2026-12-19T07:19:05.141568+00:00",
+  "owner": "ying-tina",
+  "model": "wav2vec2-xlsr-53-torgo-8batch-30epochs-500steps",
+  "swarms": [
+    {
+      "id": "f043669d-5c24-4684-8ed9-087eea73616f",
+      "revision": "43056b5ed01375d873bd39b5399f84ea8278c07c",
+      "magnet": "magnet:?xt=urn:btih:d97a009a82b8858c1e6600ffb03af362e237906d&xt=urn:btmh:12203511fc14d75771e8027483b421e859ab2bad8ad007c440ad1abf56ec815ca797&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fying-tina%2Fwav2vec2-xlsr-53-torgo-8batch-30epochs-500steps%2F43056b5ed01375d873bd39b5399f84ea8278c07c%2F",
+      "infohash": "d97a009a82b8858c1e6600ffb03af362e237906d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T03:36:47.678Z",
+      "infohashV2": "3511fc14d75771e8027483b421e859ab2bad8ad007c440ad1abf56ec815ca797",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "43056b5ed01375d873bd39b5399f84ea8278c07c",
+      "infohash": "d97a009a82b8858c1e6600ffb03af362e237906d",
+      "infohash_v2": "3511fc14d75771e8027483b421e859ab2bad8ad007c440ad1abf56ec815ca797",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T03:36:47.678Z",
+      "magnet": "magnet:?xt=urn:btih:d97a009a82b8858c1e6600ffb03af362e237906d&xt=urn:btmh:12203511fc14d75771e8027483b421e859ab2bad8ad007c440ad1abf56ec815ca797&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fying-tina%2Fwav2vec2-xlsr-53-torgo-8batch-30epochs-500steps%2F43056b5ed01375d873bd39b5399f84ea8278c07c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d97a009a82b8858c1e6600ffb03af362e237906d&xt=urn:btmh:12203511fc14d75771e8027483b421e859ab2bad8ad007c440ad1abf56ec815ca797&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fying-tina%2Fwav2vec2-xlsr-53-torgo-8batch-30epochs-500steps%2F43056b5ed01375d873bd39b5399f84ea8278c07c%2F"
+  ],
+  "torrents": []
+}

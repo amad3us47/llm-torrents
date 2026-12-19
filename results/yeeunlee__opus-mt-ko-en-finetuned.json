@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeeunlee/opus-mt-ko-en-finetuned",
+  "fetched_at": "2026-12-19T07:02:34.790030+00:00",
+  "owner": "yeeunlee",
+  "model": "opus-mt-ko-en-finetuned",
+  "swarms": [
+    {
+      "id": "c0754f47-6865-438a-b254-c744b1fc83bd",
+      "revision": "a1d134ef367506293be6b682a905366f6cc5266a",
+      "magnet": "magnet:?xt=urn:btih:95e4ddb0702447511aa204168b54b4e5bad55e11&xt=urn:btmh:122016f992276bfb26e7af203ee918c51756c1469f28796e7ad5e5b48ed01f4d19fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeeunlee%2Fopus-mt-ko-en-finetuned%2Fa1d134ef367506293be6b682a905366f6cc5266a%2F",
+      "infohash": "95e4ddb0702447511aa204168b54b4e5bad55e11",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T07:20:17.705Z",
+      "infohashV2": "16f992276bfb26e7af203ee918c51756c1469f28796e7ad5e5b48ed01f4d19fa",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a1d134ef367506293be6b682a905366f6cc5266a",
+      "infohash": "95e4ddb0702447511aa204168b54b4e5bad55e11",
+      "infohash_v2": "16f992276bfb26e7af203ee918c51756c1469f28796e7ad5e5b48ed01f4d19fa",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T07:20:17.705Z",
+      "magnet": "magnet:?xt=urn:btih:95e4ddb0702447511aa204168b54b4e5bad55e11&xt=urn:btmh:122016f992276bfb26e7af203ee918c51756c1469f28796e7ad5e5b48ed01f4d19fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeeunlee%2Fopus-mt-ko-en-finetuned%2Fa1d134ef367506293be6b682a905366f6cc5266a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:95e4ddb0702447511aa204168b54b4e5bad55e11&xt=urn:btmh:122016f992276bfb26e7af203ee918c51756c1469f28796e7ad5e5b48ed01f4d19fa&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeeunlee%2Fopus-mt-ko-en-finetuned%2Fa1d134ef367506293be6b682a905366f6cc5266a%2F"
+  ],
+  "torrents": []
+}

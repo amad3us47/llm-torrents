@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykarout/RPT-DeepSeek-R1-0528-Qwen3-8B",
+  "fetched_at": "2026-12-19T07:28:19.998902+00:00",
+  "owner": "ykarout",
+  "model": "RPT-DeepSeek-R1-0528-Qwen3-8B",
+  "swarms": [
+    {
+      "id": "a3a46697-f5fd-4786-aea8-3b8611737420",
+      "revision": "6c94f95b71f856ba45ef63679f9bf19adae6ebcc",
+      "magnet": "magnet:?xt=urn:btih:59559c2f8f65ab657ca871aab07acd1198fac990&xt=urn:btmh:122066979445976bdb53971604888a0e4f82de463244f9d0fb9e59ef2af2c1d1a1ac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FRPT-DeepSeek-R1-0528-Qwen3-8B%2F6c94f95b71f856ba45ef63679f9bf19adae6ebcc%2F",
+      "infohash": "59559c2f8f65ab657ca871aab07acd1198fac990",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T13:33:32.320Z",
+      "infohashV2": "66979445976bdb53971604888a0e4f82de463244f9d0fb9e59ef2af2c1d1a1ac",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6c94f95b71f856ba45ef63679f9bf19adae6ebcc",
+      "infohash": "59559c2f8f65ab657ca871aab07acd1198fac990",
+      "infohash_v2": "66979445976bdb53971604888a0e4f82de463244f9d0fb9e59ef2af2c1d1a1ac",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T13:33:32.320Z",
+      "magnet": "magnet:?xt=urn:btih:59559c2f8f65ab657ca871aab07acd1198fac990&xt=urn:btmh:122066979445976bdb53971604888a0e4f82de463244f9d0fb9e59ef2af2c1d1a1ac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FRPT-DeepSeek-R1-0528-Qwen3-8B%2F6c94f95b71f856ba45ef63679f9bf19adae6ebcc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:59559c2f8f65ab657ca871aab07acd1198fac990&xt=urn:btmh:122066979445976bdb53971604888a0e4f82de463244f9d0fb9e59ef2af2c1d1a1ac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykarout%2FRPT-DeepSeek-R1-0528-Qwen3-8B%2F6c94f95b71f856ba45ef63679f9bf19adae6ebcc%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yashMaini/face-verification-resnet50",
+  "fetched_at": "2026-12-19T06:51:07.097004+00:00",
+  "owner": "yashMaini",
+  "model": "face-verification-resnet50",
+  "swarms": [
+    {
+      "id": "447735a8-afc3-4bb4-9c81-e913a775c05f",
+      "revision": "09c4f108252dab8732f7b3ee00582f98ba183f87",
+      "magnet": "magnet:?xt=urn:btih:7c2ab7a445f231557811967f1148311e2ab8cf7b&xt=urn:btmh:1220959416d18e2c2caf68a551e3476bc9a1a3756fc6fc1271a517152d87eab68b56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyashMaini%2Fface-verification-resnet50%2F09c4f108252dab8732f7b3ee00582f98ba183f87%2F",
+      "infohash": "7c2ab7a445f231557811967f1148311e2ab8cf7b",
+      "license": "mit",
+      "reviewedAt": "2026-12-04T01:19:26.986Z",
+      "infohashV2": "959416d18e2c2caf68a551e3476bc9a1a3756fc6fc1271a517152d87eab68b56",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "09c4f108252dab8732f7b3ee00582f98ba183f87",
+      "infohash": "7c2ab7a445f231557811967f1148311e2ab8cf7b",
+      "infohash_v2": "959416d18e2c2caf68a551e3476bc9a1a3756fc6fc1271a517152d87eab68b56",
+      "license": "mit",
+      "reviewed_at": "2026-12-04T01:19:26.986Z",
+      "magnet": "magnet:?xt=urn:btih:7c2ab7a445f231557811967f1148311e2ab8cf7b&xt=urn:btmh:1220959416d18e2c2caf68a551e3476bc9a1a3756fc6fc1271a517152d87eab68b56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyashMaini%2Fface-verification-resnet50%2F09c4f108252dab8732f7b3ee00582f98ba183f87%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7c2ab7a445f231557811967f1148311e2ab8cf7b&xt=urn:btmh:1220959416d18e2c2caf68a551e3476bc9a1a3756fc6fc1271a517152d87eab68b56&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FyashMaini%2Fface-verification-resnet50%2F09c4f108252dab8732f7b3ee00582f98ba183f87%2F"
+  ],
+  "torrents": []
+}

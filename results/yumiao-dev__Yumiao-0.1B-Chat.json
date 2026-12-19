@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yumiao-dev/Yumiao-0.1B-Chat",
+  "fetched_at": "2026-12-19T08:33:33.904087+00:00",
+  "owner": "yumiao-dev",
+  "model": "Yumiao-0.1B-Chat",
+  "swarms": [
+    {
+      "id": "ec293ade-74d9-4b84-9f5d-02f07e683b35",
+      "revision": "39f894605487476febba832685c05780acb7dd59",
+      "magnet": "magnet:?xt=urn:btih:89464cdb89291eb56a44a26ad672921cbbb8c6bf&xt=urn:btmh:1220624dbbe1a1784bbc8d3aa305794e180527e2c06eb284ebebbb7da6133370f89f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumiao-dev%2FYumiao-0.1B-Chat%2F39f894605487476febba832685c05780acb7dd59%2F",
+      "infohash": "89464cdb89291eb56a44a26ad672921cbbb8c6bf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T01:33:57.232Z",
+      "infohashV2": "624dbbe1a1784bbc8d3aa305794e180527e2c06eb284ebebbb7da6133370f89f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "39f894605487476febba832685c05780acb7dd59",
+      "infohash": "89464cdb89291eb56a44a26ad672921cbbb8c6bf",
+      "infohash_v2": "624dbbe1a1784bbc8d3aa305794e180527e2c06eb284ebebbb7da6133370f89f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T01:33:57.232Z",
+      "magnet": "magnet:?xt=urn:btih:89464cdb89291eb56a44a26ad672921cbbb8c6bf&xt=urn:btmh:1220624dbbe1a1784bbc8d3aa305794e180527e2c06eb284ebebbb7da6133370f89f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumiao-dev%2FYumiao-0.1B-Chat%2F39f894605487476febba832685c05780acb7dd59%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:89464cdb89291eb56a44a26ad672921cbbb8c6bf&xt=urn:btmh:1220624dbbe1a1784bbc8d3aa305794e180527e2c06eb284ebebbb7da6133370f89f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyumiao-dev%2FYumiao-0.1B-Chat%2F39f894605487476febba832685c05780acb7dd59%2F"
+  ],
+  "torrents": []
+}

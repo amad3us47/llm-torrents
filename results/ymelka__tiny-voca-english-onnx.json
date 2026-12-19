@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ymelka/tiny-voca-english-onnx",
+  "fetched_at": "2026-12-19T07:30:57.943374+00:00",
+  "owner": "ymelka",
+  "model": "tiny-voca-english-onnx",
+  "swarms": [
+    {
+      "id": "56fd9422-d05a-4c4b-99f5-feda9129f82f",
+      "revision": "5c744146836d6c0d27c31f0ae7efe14762ebb971",
+      "magnet": "magnet:?xt=urn:btih:29b22c77bf90247087e36490859afd30f04f9b8e&xt=urn:btmh:1220b640d52ded74622c2eec78f17638d2e7eb38a6887ea25fe12404a5daa07ab1ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymelka%2Ftiny-voca-english-onnx%2F5c744146836d6c0d27c31f0ae7efe14762ebb971%2F",
+      "infohash": "29b22c77bf90247087e36490859afd30f04f9b8e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T10:45:40.419Z",
+      "infohashV2": "b640d52ded74622c2eec78f17638d2e7eb38a6887ea25fe12404a5daa07ab1ca",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5c744146836d6c0d27c31f0ae7efe14762ebb971",
+      "infohash": "29b22c77bf90247087e36490859afd30f04f9b8e",
+      "infohash_v2": "b640d52ded74622c2eec78f17638d2e7eb38a6887ea25fe12404a5daa07ab1ca",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T10:45:40.419Z",
+      "magnet": "magnet:?xt=urn:btih:29b22c77bf90247087e36490859afd30f04f9b8e&xt=urn:btmh:1220b640d52ded74622c2eec78f17638d2e7eb38a6887ea25fe12404a5daa07ab1ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymelka%2Ftiny-voca-english-onnx%2F5c744146836d6c0d27c31f0ae7efe14762ebb971%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:29b22c77bf90247087e36490859afd30f04f9b8e&xt=urn:btmh:1220b640d52ded74622c2eec78f17638d2e7eb38a6887ea25fe12404a5daa07ab1ca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fymelka%2Ftiny-voca-english-onnx%2F5c744146836d6c0d27c31f0ae7efe14762ebb971%2F"
+  ],
+  "torrents": []
+}

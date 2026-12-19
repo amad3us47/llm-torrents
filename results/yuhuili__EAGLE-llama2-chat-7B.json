@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuhuili/EAGLE-llama2-chat-7B",
+  "fetched_at": "2026-12-19T08:28:47.481645+00:00",
+  "owner": "yuhuili",
+  "model": "EAGLE-llama2-chat-7B",
+  "swarms": [
+    {
+      "id": "48695e01-3817-4184-8806-170108491a2d",
+      "revision": "44e37ec383348306fe9b1dfe7c79e145c96db3d0",
+      "magnet": "magnet:?xt=urn:btih:617ac96116b81ce1e9ae16c43d15be42fd5da2ca&xt=urn:btmh:12204f4d980d12317e5a209d0e8ec001d2900cd921ff8f4cf794c28a783051502bcc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE-llama2-chat-7B%2F44e37ec383348306fe9b1dfe7c79e145c96db3d0%2F",
+      "infohash": "617ac96116b81ce1e9ae16c43d15be42fd5da2ca",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T05:20:23.614Z",
+      "infohashV2": "4f4d980d12317e5a209d0e8ec001d2900cd921ff8f4cf794c28a783051502bcc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "44e37ec383348306fe9b1dfe7c79e145c96db3d0",
+      "infohash": "617ac96116b81ce1e9ae16c43d15be42fd5da2ca",
+      "infohash_v2": "4f4d980d12317e5a209d0e8ec001d2900cd921ff8f4cf794c28a783051502bcc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T05:20:23.614Z",
+      "magnet": "magnet:?xt=urn:btih:617ac96116b81ce1e9ae16c43d15be42fd5da2ca&xt=urn:btmh:12204f4d980d12317e5a209d0e8ec001d2900cd921ff8f4cf794c28a783051502bcc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE-llama2-chat-7B%2F44e37ec383348306fe9b1dfe7c79e145c96db3d0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:617ac96116b81ce1e9ae16c43d15be42fd5da2ca&xt=urn:btmh:12204f4d980d12317e5a209d0e8ec001d2900cd921ff8f4cf794c28a783051502bcc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE-llama2-chat-7B%2F44e37ec383348306fe9b1dfe7c79e145c96db3d0%2F"
+  ],
+  "torrents": []
+}

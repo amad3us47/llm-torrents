@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZAIR-X/MT-SLM-7B",
+  "fetched_at": "2026-12-19T08:56:21.051632+00:00",
+  "owner": "ZAIR-X",
+  "model": "MT-SLM-7B",
+  "swarms": [
+    {
+      "id": "e2f599f6-39e9-47ee-94eb-0ea44c5abd47",
+      "revision": "44afe0ec31bb53491620740139d214103544dfa7",
+      "magnet": "magnet:?xt=urn:btih:3e674b3252d22cdd9d24e3ab5f1d9a886df979ab&xt=urn:btmh:1220bf1a60bdca35bbbaac6db22306f1a98cbafb253191ebf03e56ed4c64414ab8d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZAIR-X%2FMT-SLM-7B%2F44afe0ec31bb53491620740139d214103544dfa7%2F",
+      "infohash": "3e674b3252d22cdd9d24e3ab5f1d9a886df979ab",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T10:54:30.914Z",
+      "infohashV2": "bf1a60bdca35bbbaac6db22306f1a98cbafb253191ebf03e56ed4c64414ab8d3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "44afe0ec31bb53491620740139d214103544dfa7",
+      "infohash": "3e674b3252d22cdd9d24e3ab5f1d9a886df979ab",
+      "infohash_v2": "bf1a60bdca35bbbaac6db22306f1a98cbafb253191ebf03e56ed4c64414ab8d3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T10:54:30.914Z",
+      "magnet": "magnet:?xt=urn:btih:3e674b3252d22cdd9d24e3ab5f1d9a886df979ab&xt=urn:btmh:1220bf1a60bdca35bbbaac6db22306f1a98cbafb253191ebf03e56ed4c64414ab8d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZAIR-X%2FMT-SLM-7B%2F44afe0ec31bb53491620740139d214103544dfa7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3e674b3252d22cdd9d24e3ab5f1d9a886df979ab&xt=urn:btmh:1220bf1a60bdca35bbbaac6db22306f1a98cbafb253191ebf03e56ed4c64414ab8d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZAIR-X%2FMT-SLM-7B%2F44afe0ec31bb53491620740139d214103544dfa7%2F"
+  ],
+  "torrents": []
+}

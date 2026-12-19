@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zefty/distilbert-ner-email-org",
+  "fetched_at": "2026-12-19T09:08:07.960499+00:00",
+  "owner": "Zefty",
+  "model": "distilbert-ner-email-org",
+  "swarms": [
+    {
+      "id": "60de7ced-f3cc-47ce-9df8-27adf3210ccc",
+      "revision": "0845caeb49d4fd53dd978f4b151fbee0e6a2b50e",
+      "magnet": "magnet:?xt=urn:btih:20422c62da82d13cccd352eb6ea4ffd235d05ab5&xt=urn:btmh:1220e85617fcd839925ad1c089ae67b258eadad484be13444fee252573b976bbfb92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZefty%2Fdistilbert-ner-email-org%2F0845caeb49d4fd53dd978f4b151fbee0e6a2b50e%2F",
+      "infohash": "20422c62da82d13cccd352eb6ea4ffd235d05ab5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-06T14:04:38.791Z",
+      "infohashV2": "e85617fcd839925ad1c089ae67b258eadad484be13444fee252573b976bbfb92",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0845caeb49d4fd53dd978f4b151fbee0e6a2b50e",
+      "infohash": "20422c62da82d13cccd352eb6ea4ffd235d05ab5",
+      "infohash_v2": "e85617fcd839925ad1c089ae67b258eadad484be13444fee252573b976bbfb92",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-06T14:04:38.791Z",
+      "magnet": "magnet:?xt=urn:btih:20422c62da82d13cccd352eb6ea4ffd235d05ab5&xt=urn:btmh:1220e85617fcd839925ad1c089ae67b258eadad484be13444fee252573b976bbfb92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZefty%2Fdistilbert-ner-email-org%2F0845caeb49d4fd53dd978f4b151fbee0e6a2b50e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:20422c62da82d13cccd352eb6ea4ffd235d05ab5&xt=urn:btmh:1220e85617fcd839925ad1c089ae67b258eadad484be13444fee252573b976bbfb92&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZefty%2Fdistilbert-ner-email-org%2F0845caeb49d4fd53dd978f4b151fbee0e6a2b50e%2F"
+  ],
+  "torrents": []
+}

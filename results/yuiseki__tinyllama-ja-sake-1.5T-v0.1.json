@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuiseki/tinyllama-ja-sake-1.5T-v0.1",
+  "fetched_at": "2026-12-19T08:29:36.656979+00:00",
+  "owner": "yuiseki",
+  "model": "tinyllama-ja-sake-1.5T-v0.1",
+  "swarms": [
+    {
+      "id": "c54d1e0b-67a5-4ffa-94a1-8c9c38088eb6",
+      "revision": "ef8849bedc875604738b903a1322f7d8e294dbc2",
+      "magnet": "magnet:?xt=urn:btih:5d28c5ff4b467656ab4f26309594145e11357b44&xt=urn:btmh:12204397ed10570a57817d2f6d2562b09f003927b71c36ec3b4935fdf19764c9c6d2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Ftinyllama-ja-sake-1.5T-v0.1%2Fef8849bedc875604738b903a1322f7d8e294dbc2%2F",
+      "infohash": "5d28c5ff4b467656ab4f26309594145e11357b44",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T19:46:32.279Z",
+      "infohashV2": "4397ed10570a57817d2f6d2562b09f003927b71c36ec3b4935fdf19764c9c6d2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ef8849bedc875604738b903a1322f7d8e294dbc2",
+      "infohash": "5d28c5ff4b467656ab4f26309594145e11357b44",
+      "infohash_v2": "4397ed10570a57817d2f6d2562b09f003927b71c36ec3b4935fdf19764c9c6d2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T19:46:32.279Z",
+      "magnet": "magnet:?xt=urn:btih:5d28c5ff4b467656ab4f26309594145e11357b44&xt=urn:btmh:12204397ed10570a57817d2f6d2562b09f003927b71c36ec3b4935fdf19764c9c6d2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Ftinyllama-ja-sake-1.5T-v0.1%2Fef8849bedc875604738b903a1322f7d8e294dbc2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5d28c5ff4b467656ab4f26309594145e11357b44&xt=urn:btmh:12204397ed10570a57817d2f6d2562b09f003927b71c36ec3b4935fdf19764c9c6d2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Ftinyllama-ja-sake-1.5T-v0.1%2Fef8849bedc875604738b903a1322f7d8e294dbc2%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Nanbeige4.3-33B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:03:44.359500+00:00",
+  "owner": "Xylolabs",
+  "model": "Nanbeige4.3-33B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "1bff7038-6958-4b4e-be4a-f5b1e015674b",
+      "revision": "cdad6bc50e0dcde7c2340ca8d746b1e32e7672d3",
+      "magnet": "magnet:?xt=urn:btih:e54746f45849ec71b510e9b358903b2d7fe93164&xt=urn:btmh:122035f10bb2121f9a6bc708dd661cfeb6bf0b5a92c6148b811e6d622aca2ad22cd6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-33B-Tenstorrent-Tensix%2Fcdad6bc50e0dcde7c2340ca8d746b1e32e7672d3%2F",
+      "infohash": "e54746f45849ec71b510e9b358903b2d7fe93164",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T11:34:54.787Z",
+      "infohashV2": "35f10bb2121f9a6bc708dd661cfeb6bf0b5a92c6148b811e6d622aca2ad22cd6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cdad6bc50e0dcde7c2340ca8d746b1e32e7672d3",
+      "infohash": "e54746f45849ec71b510e9b358903b2d7fe93164",
+      "infohash_v2": "35f10bb2121f9a6bc708dd661cfeb6bf0b5a92c6148b811e6d622aca2ad22cd6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T11:34:54.787Z",
+      "magnet": "magnet:?xt=urn:btih:e54746f45849ec71b510e9b358903b2d7fe93164&xt=urn:btmh:122035f10bb2121f9a6bc708dd661cfeb6bf0b5a92c6148b811e6d622aca2ad22cd6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-33B-Tenstorrent-Tensix%2Fcdad6bc50e0dcde7c2340ca8d746b1e32e7672d3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e54746f45849ec71b510e9b358903b2d7fe93164&xt=urn:btmh:122035f10bb2121f9a6bc708dd661cfeb6bf0b5a92c6148b811e6d622aca2ad22cd6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-33B-Tenstorrent-Tensix%2Fcdad6bc50e0dcde7c2340ca8d746b1e32e7672d3%2F"
+  ],
+  "torrents": []
+}

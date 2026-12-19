@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yehor/whisper-large-v3-turbo-quantized-uk",
+  "fetched_at": "2026-12-19T07:03:43.707216+00:00",
+  "owner": "Yehor",
+  "model": "whisper-large-v3-turbo-quantized-uk",
+  "swarms": [
+    {
+      "id": "9fdba3a3-006f-4af9-b300-e43894806d9f",
+      "revision": "e23ab61b516ae01b751d3987233a4a29493f4622",
+      "magnet": "magnet:?xt=urn:btih:01f8086afc854262c9137b7a801cb0fe733510b5&xt=urn:btmh:12205ab3f5b25a385bbdffacc50b64084ecef36314fa990c5921002391f98c62c3cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYehor%2Fwhisper-large-v3-turbo-quantized-uk%2Fe23ab61b516ae01b751d3987233a4a29493f4622%2F",
+      "infohash": "01f8086afc854262c9137b7a801cb0fe733510b5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-12T03:59:12.209Z",
+      "infohashV2": "5ab3f5b25a385bbdffacc50b64084ecef36314fa990c5921002391f98c62c3cc",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e23ab61b516ae01b751d3987233a4a29493f4622",
+      "infohash": "01f8086afc854262c9137b7a801cb0fe733510b5",
+      "infohash_v2": "5ab3f5b25a385bbdffacc50b64084ecef36314fa990c5921002391f98c62c3cc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-12T03:59:12.209Z",
+      "magnet": "magnet:?xt=urn:btih:01f8086afc854262c9137b7a801cb0fe733510b5&xt=urn:btmh:12205ab3f5b25a385bbdffacc50b64084ecef36314fa990c5921002391f98c62c3cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYehor%2Fwhisper-large-v3-turbo-quantized-uk%2Fe23ab61b516ae01b751d3987233a4a29493f4622%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:01f8086afc854262c9137b7a801cb0fe733510b5&xt=urn:btmh:12205ab3f5b25a385bbdffacc50b64084ecef36314fa990c5921002391f98c62c3cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYehor%2Fwhisper-large-v3-turbo-quantized-uk%2Fe23ab61b516ae01b751d3987233a4a29493f4622%2F"
+  ],
+  "torrents": []
+}

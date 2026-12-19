@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhyxgwy/ddpm-butterflies-128",
+  "fetched_at": "2026-12-19T07:14:38.744556+00:00",
+  "owner": "yhyxgwy",
+  "model": "ddpm-butterflies-128",
+  "swarms": [
+    {
+      "id": "0b876a48-c31c-4baf-adc3-1fb2d43fc67b",
+      "revision": "42aad880cbcbe4e31bc8a9ec627dea402ea397ae",
+      "magnet": "magnet:?xt=urn:btih:ef1be746531ed782e229abe4e4145483eaaaf758&xt=urn:btmh:12208530226070a943131a34a867af86c51ddb9403d2cec7480542678d21181cbb45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhyxgwy%2Fddpm-butterflies-128%2F42aad880cbcbe4e31bc8a9ec627dea402ea397ae%2F",
+      "infohash": "ef1be746531ed782e229abe4e4145483eaaaf758",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T16:09:45.139Z",
+      "infohashV2": "8530226070a943131a34a867af86c51ddb9403d2cec7480542678d21181cbb45",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "42aad880cbcbe4e31bc8a9ec627dea402ea397ae",
+      "infohash": "ef1be746531ed782e229abe4e4145483eaaaf758",
+      "infohash_v2": "8530226070a943131a34a867af86c51ddb9403d2cec7480542678d21181cbb45",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T16:09:45.139Z",
+      "magnet": "magnet:?xt=urn:btih:ef1be746531ed782e229abe4e4145483eaaaf758&xt=urn:btmh:12208530226070a943131a34a867af86c51ddb9403d2cec7480542678d21181cbb45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhyxgwy%2Fddpm-butterflies-128%2F42aad880cbcbe4e31bc8a9ec627dea402ea397ae%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ef1be746531ed782e229abe4e4145483eaaaf758&xt=urn:btmh:12208530226070a943131a34a867af86c51ddb9403d2cec7480542678d21181cbb45&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhyxgwy%2Fddpm-butterflies-128%2F42aad880cbcbe4e31bc8a9ec627dea402ea397ae%2F"
+  ],
+  "torrents": []
+}

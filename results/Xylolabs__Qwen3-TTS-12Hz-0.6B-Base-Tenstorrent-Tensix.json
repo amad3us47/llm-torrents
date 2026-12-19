@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-TTS-12Hz-0.6B-Base-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:12:35.469032+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-TTS-12Hz-0.6B-Base-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "cc0954bf-4ff0-49ad-80e7-42bc91f2276d",
+      "revision": "3c744ecbb381ffdcd2d545d6900925c04b511476",
+      "magnet": "magnet:?xt=urn:btih:600f590015154a1fe530171db9ec09ffcee4753b&xt=urn:btmh:1220966d678d76b0f02f49477e085ad98f90c645b39e1f54689bd2d83faf4362bb77&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-TTS-12Hz-0.6B-Base-Tenstorrent-Tensix%2F3c744ecbb381ffdcd2d545d6900925c04b511476%2F",
+      "infohash": "600f590015154a1fe530171db9ec09ffcee4753b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:00:58.691Z",
+      "infohashV2": "966d678d76b0f02f49477e085ad98f90c645b39e1f54689bd2d83faf4362bb77",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3c744ecbb381ffdcd2d545d6900925c04b511476",
+      "infohash": "600f590015154a1fe530171db9ec09ffcee4753b",
+      "infohash_v2": "966d678d76b0f02f49477e085ad98f90c645b39e1f54689bd2d83faf4362bb77",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:00:58.691Z",
+      "magnet": "magnet:?xt=urn:btih:600f590015154a1fe530171db9ec09ffcee4753b&xt=urn:btmh:1220966d678d76b0f02f49477e085ad98f90c645b39e1f54689bd2d83faf4362bb77&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-TTS-12Hz-0.6B-Base-Tenstorrent-Tensix%2F3c744ecbb381ffdcd2d545d6900925c04b511476%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:600f590015154a1fe530171db9ec09ffcee4753b&xt=urn:btmh:1220966d678d76b0f02f49477e085ad98f90c645b39e1f54689bd2d83faf4362bb77&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-TTS-12Hz-0.6B-Base-Tenstorrent-Tensix%2F3c744ecbb381ffdcd2d545d6900925c04b511476%2F"
+  ],
+  "torrents": []
+}

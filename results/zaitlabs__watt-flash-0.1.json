@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zaitlabs/watt-flash-0.1",
+  "fetched_at": "2026-12-19T08:56:25.117093+00:00",
+  "owner": "zaitlabs",
+  "model": "watt-flash-0.1",
+  "swarms": [
+    {
+      "id": "a442c27e-0b7e-435d-8371-49ab77c44ba7",
+      "revision": "d49a3a880b0201b325f2d2299d4c36ffc8735477",
+      "magnet": "magnet:?xt=urn:btih:4d05acea7b86deed9d5d8cfe3675b5f098c321a3&xt=urn:btmh:12206e437f7182e95362949ee1d4ed18dc39116a2451f6997052cad97d0ef70dc7ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaitlabs%2Fwatt-flash-0.1%2Fd49a3a880b0201b325f2d2299d4c36ffc8735477%2F",
+      "infohash": "4d05acea7b86deed9d5d8cfe3675b5f098c321a3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-11T02:42:05.253Z",
+      "infohashV2": "6e437f7182e95362949ee1d4ed18dc39116a2451f6997052cad97d0ef70dc7ef",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d49a3a880b0201b325f2d2299d4c36ffc8735477",
+      "infohash": "4d05acea7b86deed9d5d8cfe3675b5f098c321a3",
+      "infohash_v2": "6e437f7182e95362949ee1d4ed18dc39116a2451f6997052cad97d0ef70dc7ef",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-11T02:42:05.253Z",
+      "magnet": "magnet:?xt=urn:btih:4d05acea7b86deed9d5d8cfe3675b5f098c321a3&xt=urn:btmh:12206e437f7182e95362949ee1d4ed18dc39116a2451f6997052cad97d0ef70dc7ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaitlabs%2Fwatt-flash-0.1%2Fd49a3a880b0201b325f2d2299d4c36ffc8735477%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4d05acea7b86deed9d5d8cfe3675b5f098c321a3&xt=urn:btmh:12206e437f7182e95362949ee1d4ed18dc39116a2451f6997052cad97d0ef70dc7ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzaitlabs%2Fwatt-flash-0.1%2Fd49a3a880b0201b325f2d2299d4c36ffc8735477%2F"
+  ],
+  "torrents": []
+}

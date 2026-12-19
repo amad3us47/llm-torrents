@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yukiworks/gemma-4-12B-it-heretic-NSFW",
+  "fetched_at": "2026-12-19T08:32:02.655240+00:00",
+  "owner": "yukiworks",
+  "model": "gemma-4-12B-it-heretic-NSFW",
+  "swarms": [
+    {
+      "id": "5c560453-3abd-40de-8042-8e893c1722be",
+      "revision": "995f1f9b24dbe9001f07554440c73be394a78976",
+      "magnet": "magnet:?xt=urn:btih:3796c83d60ebb201aa37be088867520c1f66aa5c&xt=urn:btmh:12208e48d6f9e7313ae1155bca16a916d8fd7627fd6c8351228d3c38fa1c0b580764&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2Fgemma-4-12B-it-heretic-NSFW%2F995f1f9b24dbe9001f07554440c73be394a78976%2F",
+      "infohash": "3796c83d60ebb201aa37be088867520c1f66aa5c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T01:37:00.697Z",
+      "infohashV2": "8e48d6f9e7313ae1155bca16a916d8fd7627fd6c8351228d3c38fa1c0b580764",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "995f1f9b24dbe9001f07554440c73be394a78976",
+      "infohash": "3796c83d60ebb201aa37be088867520c1f66aa5c",
+      "infohash_v2": "8e48d6f9e7313ae1155bca16a916d8fd7627fd6c8351228d3c38fa1c0b580764",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T01:37:00.697Z",
+      "magnet": "magnet:?xt=urn:btih:3796c83d60ebb201aa37be088867520c1f66aa5c&xt=urn:btmh:12208e48d6f9e7313ae1155bca16a916d8fd7627fd6c8351228d3c38fa1c0b580764&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2Fgemma-4-12B-it-heretic-NSFW%2F995f1f9b24dbe9001f07554440c73be394a78976%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3796c83d60ebb201aa37be088867520c1f66aa5c&xt=urn:btmh:12208e48d6f9e7313ae1155bca16a916d8fd7627fd6c8351228d3c38fa1c0b580764&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2Fgemma-4-12B-it-heretic-NSFW%2F995f1f9b24dbe9001f07554440c73be394a78976%2F"
+  ],
+  "torrents": []
+}

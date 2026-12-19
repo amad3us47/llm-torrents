@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yadavkapil7155/Qwen3.5-4B-GGUF",
+  "fetched_at": "2026-12-19T06:23:16.184754+00:00",
+  "owner": "yadavkapil7155",
+  "model": "Qwen3.5-4B-GGUF",
+  "swarms": [
+    {
+      "id": "0d2eee71-01f4-4de0-9fd8-9f2ba071432a",
+      "revision": "364e842496ef06b73d81fa5ba674566e35f0fa6f",
+      "magnet": "magnet:?xt=urn:btih:8c22dd005a4dc525cdef9440071f0b86da0dc747&xt=urn:btmh:122077f1deeb7fbd9b43ee0ca1f40e1a7623de83fe58d187e2074b59fafd2ab32ab2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyadavkapil7155%2FQwen3.5-4B-GGUF%2F364e842496ef06b73d81fa5ba674566e35f0fa6f%2F",
+      "infohash": "8c22dd005a4dc525cdef9440071f0b86da0dc747",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T12:08:53.658Z",
+      "infohashV2": "77f1deeb7fbd9b43ee0ca1f40e1a7623de83fe58d187e2074b59fafd2ab32ab2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "364e842496ef06b73d81fa5ba674566e35f0fa6f",
+      "infohash": "8c22dd005a4dc525cdef9440071f0b86da0dc747",
+      "infohash_v2": "77f1deeb7fbd9b43ee0ca1f40e1a7623de83fe58d187e2074b59fafd2ab32ab2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T12:08:53.658Z",
+      "magnet": "magnet:?xt=urn:btih:8c22dd005a4dc525cdef9440071f0b86da0dc747&xt=urn:btmh:122077f1deeb7fbd9b43ee0ca1f40e1a7623de83fe58d187e2074b59fafd2ab32ab2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyadavkapil7155%2FQwen3.5-4B-GGUF%2F364e842496ef06b73d81fa5ba674566e35f0fa6f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8c22dd005a4dc525cdef9440071f0b86da0dc747&xt=urn:btmh:122077f1deeb7fbd9b43ee0ca1f40e1a7623de83fe58d187e2074b59fafd2ab32ab2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyadavkapil7155%2FQwen3.5-4B-GGUF%2F364e842496ef06b73d81fa5ba674566e35f0fa6f%2F"
+  ],
+  "torrents": []
+}

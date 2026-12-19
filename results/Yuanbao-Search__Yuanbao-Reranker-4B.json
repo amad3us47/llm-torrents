@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuanbao-Search/Yuanbao-Reranker-4B",
+  "fetched_at": "2026-12-19T08:21:53.459672+00:00",
+  "owner": "Yuanbao-Search",
+  "model": "Yuanbao-Reranker-4B",
+  "swarms": [
+    {
+      "id": "aabb225c-d8ee-4496-b3e7-af9f2bb0d048",
+      "revision": "e33855cb450ab0101d0b405b333758569fe9a56e",
+      "magnet": "magnet:?xt=urn:btih:60351ab1e5b982f081ad891659d488741381d8d2&xt=urn:btmh:1220a8df472ebd461fdbb5e64637845b3328bb698897a95b633937f94446e861488a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanbao-Search%2FYuanbao-Reranker-4B%2Fe33855cb450ab0101d0b405b333758569fe9a56e%2F",
+      "infohash": "60351ab1e5b982f081ad891659d488741381d8d2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T00:45:50.096Z",
+      "infohashV2": "a8df472ebd461fdbb5e64637845b3328bb698897a95b633937f94446e861488a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e33855cb450ab0101d0b405b333758569fe9a56e",
+      "infohash": "60351ab1e5b982f081ad891659d488741381d8d2",
+      "infohash_v2": "a8df472ebd461fdbb5e64637845b3328bb698897a95b633937f94446e861488a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T00:45:50.096Z",
+      "magnet": "magnet:?xt=urn:btih:60351ab1e5b982f081ad891659d488741381d8d2&xt=urn:btmh:1220a8df472ebd461fdbb5e64637845b3328bb698897a95b633937f94446e861488a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanbao-Search%2FYuanbao-Reranker-4B%2Fe33855cb450ab0101d0b405b333758569fe9a56e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:60351ab1e5b982f081ad891659d488741381d8d2&xt=urn:btmh:1220a8df472ebd461fdbb5e64637845b3328bb698897a95b633937f94446e861488a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuanbao-Search%2FYuanbao-Reranker-4B%2Fe33855cb450ab0101d0b405b333758569fe9a56e%2F"
+  ],
+  "torrents": []
+}

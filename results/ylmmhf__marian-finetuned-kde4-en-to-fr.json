@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ylmmhf/marian-finetuned-kde4-en-to-fr",
+  "fetched_at": "2026-12-19T07:29:46.715450+00:00",
+  "owner": "ylmmhf",
+  "model": "marian-finetuned-kde4-en-to-fr",
+  "swarms": [
+    {
+      "id": "b48e441b-c070-4da4-a1b7-1aed92478421",
+      "revision": "8a53e095e716a98d4101231f452a8f137d9c58c8",
+      "magnet": "magnet:?xt=urn:btih:e14a200957b6a6e03a68f503ee36cb719dee12d1&xt=urn:btmh:122014535f961696caba32430533cc7c8113d1343410545e8f85578ec8aa8efa1194&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylmmhf%2Fmarian-finetuned-kde4-en-to-fr%2F8a53e095e716a98d4101231f452a8f137d9c58c8%2F",
+      "infohash": "e14a200957b6a6e03a68f503ee36cb719dee12d1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T01:24:17.322Z",
+      "infohashV2": "14535f961696caba32430533cc7c8113d1343410545e8f85578ec8aa8efa1194",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8a53e095e716a98d4101231f452a8f137d9c58c8",
+      "infohash": "e14a200957b6a6e03a68f503ee36cb719dee12d1",
+      "infohash_v2": "14535f961696caba32430533cc7c8113d1343410545e8f85578ec8aa8efa1194",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T01:24:17.322Z",
+      "magnet": "magnet:?xt=urn:btih:e14a200957b6a6e03a68f503ee36cb719dee12d1&xt=urn:btmh:122014535f961696caba32430533cc7c8113d1343410545e8f85578ec8aa8efa1194&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylmmhf%2Fmarian-finetuned-kde4-en-to-fr%2F8a53e095e716a98d4101231f452a8f137d9c58c8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e14a200957b6a6e03a68f503ee36cb719dee12d1&xt=urn:btmh:122014535f961696caba32430533cc7c8113d1343410545e8f85578ec8aa8efa1194&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylmmhf%2Fmarian-finetuned-kde4-en-to-fr%2F8a53e095e716a98d4101231f452a8f137d9c58c8%2F"
+  ],
+  "torrents": []
+}

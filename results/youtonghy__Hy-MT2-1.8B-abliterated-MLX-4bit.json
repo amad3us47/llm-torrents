@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/youtonghy/Hy-MT2-1.8B-abliterated-MLX-4bit",
+  "fetched_at": "2026-12-19T08:04:37.016157+00:00",
+  "owner": "youtonghy",
+  "model": "Hy-MT2-1.8B-abliterated-MLX-4bit",
+  "swarms": [
+    {
+      "id": "41d9c82f-3d25-4ca5-9fb0-a93e002d06d2",
+      "revision": "c441def4c06a8d8aaea5bd9d4649952874d382d7",
+      "magnet": "magnet:?xt=urn:btih:a21bd4d073cdede7a6753dfd7b25dc279827e98c&xt=urn:btmh:12206b9b9caa6498085808bc24849b2477ddd8d2a232a27381053398bb30f033f63c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoutonghy%2FHy-MT2-1.8B-abliterated-MLX-4bit%2Fc441def4c06a8d8aaea5bd9d4649952874d382d7%2F",
+      "infohash": "a21bd4d073cdede7a6753dfd7b25dc279827e98c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:49:37.156Z",
+      "infohashV2": "6b9b9caa6498085808bc24849b2477ddd8d2a232a27381053398bb30f033f63c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c441def4c06a8d8aaea5bd9d4649952874d382d7",
+      "infohash": "a21bd4d073cdede7a6753dfd7b25dc279827e98c",
+      "infohash_v2": "6b9b9caa6498085808bc24849b2477ddd8d2a232a27381053398bb30f033f63c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:49:37.156Z",
+      "magnet": "magnet:?xt=urn:btih:a21bd4d073cdede7a6753dfd7b25dc279827e98c&xt=urn:btmh:12206b9b9caa6498085808bc24849b2477ddd8d2a232a27381053398bb30f033f63c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoutonghy%2FHy-MT2-1.8B-abliterated-MLX-4bit%2Fc441def4c06a8d8aaea5bd9d4649952874d382d7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a21bd4d073cdede7a6753dfd7b25dc279827e98c&xt=urn:btmh:12206b9b9caa6498085808bc24849b2477ddd8d2a232a27381053398bb30f033f63c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoutonghy%2FHy-MT2-1.8B-abliterated-MLX-4bit%2Fc441def4c06a8d8aaea5bd9d4649952874d382d7%2F"
+  ],
+  "torrents": []
+}

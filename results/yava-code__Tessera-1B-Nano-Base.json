@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yava-code/Tessera-1B-Nano-Base",
+  "fetched_at": "2026-12-19T06:56:22.739092+00:00",
+  "owner": "yava-code",
+  "model": "Tessera-1B-Nano-Base",
+  "swarms": [
+    {
+      "id": "d64bd140-5466-4511-bda9-581c236c490e",
+      "revision": "69f2f65306b6e27c0e606d7d7f1063bd895a53ab",
+      "magnet": "magnet:?xt=urn:btih:ebb1147582c5ed21dabf08c474ef2f1842d5a5d7&xt=urn:btmh:1220313ce4734ea5152775449d9fcb0df6cc63bf8ab06942b3de5e2643690981469a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyava-code%2FTessera-1B-Nano-Base%2F69f2f65306b6e27c0e606d7d7f1063bd895a53ab%2F",
+      "infohash": "ebb1147582c5ed21dabf08c474ef2f1842d5a5d7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T01:11:38.311Z",
+      "infohashV2": "313ce4734ea5152775449d9fcb0df6cc63bf8ab06942b3de5e2643690981469a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "69f2f65306b6e27c0e606d7d7f1063bd895a53ab",
+      "infohash": "ebb1147582c5ed21dabf08c474ef2f1842d5a5d7",
+      "infohash_v2": "313ce4734ea5152775449d9fcb0df6cc63bf8ab06942b3de5e2643690981469a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T01:11:38.311Z",
+      "magnet": "magnet:?xt=urn:btih:ebb1147582c5ed21dabf08c474ef2f1842d5a5d7&xt=urn:btmh:1220313ce4734ea5152775449d9fcb0df6cc63bf8ab06942b3de5e2643690981469a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyava-code%2FTessera-1B-Nano-Base%2F69f2f65306b6e27c0e606d7d7f1063bd895a53ab%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ebb1147582c5ed21dabf08c474ef2f1842d5a5d7&xt=urn:btmh:1220313ce4734ea5152775449d9fcb0df6cc63bf8ab06942b3de5e2643690981469a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyava-code%2FTessera-1B-Nano-Base%2F69f2f65306b6e27c0e606d7d7f1063bd895a53ab%2F"
+  ],
+  "torrents": []
+}

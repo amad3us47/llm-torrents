@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuweiiizz/whisper-small-taiwanese-lora",
+  "fetched_at": "2026-12-19T08:43:28.058484+00:00",
+  "owner": "yuweiiizz",
+  "model": "whisper-small-taiwanese-lora",
+  "swarms": [
+    {
+      "id": "e707ee65-7c82-4ba0-8539-11e9ea16d2f4",
+      "revision": "170eaa15cc6390681d827230ea0ae69414cfe560",
+      "magnet": "magnet:?xt=urn:btih:664a4bd9048922c4e98ccc7244704bc5413dc170&xt=urn:btmh:12202a80392a06a10b2935cac31c0b8a71c42d97d735724610fb3fa9138243080f69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuweiiizz%2Fwhisper-small-taiwanese-lora%2F170eaa15cc6390681d827230ea0ae69414cfe560%2F",
+      "infohash": "664a4bd9048922c4e98ccc7244704bc5413dc170",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T19:29:37.497Z",
+      "infohashV2": "2a80392a06a10b2935cac31c0b8a71c42d97d735724610fb3fa9138243080f69",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "170eaa15cc6390681d827230ea0ae69414cfe560",
+      "infohash": "664a4bd9048922c4e98ccc7244704bc5413dc170",
+      "infohash_v2": "2a80392a06a10b2935cac31c0b8a71c42d97d735724610fb3fa9138243080f69",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T19:29:37.497Z",
+      "magnet": "magnet:?xt=urn:btih:664a4bd9048922c4e98ccc7244704bc5413dc170&xt=urn:btmh:12202a80392a06a10b2935cac31c0b8a71c42d97d735724610fb3fa9138243080f69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuweiiizz%2Fwhisper-small-taiwanese-lora%2F170eaa15cc6390681d827230ea0ae69414cfe560%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:664a4bd9048922c4e98ccc7244704bc5413dc170&xt=urn:btmh:12202a80392a06a10b2935cac31c0b8a71c42d97d735724610fb3fa9138243080f69&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuweiiizz%2Fwhisper-small-taiwanese-lora%2F170eaa15cc6390681d827230ea0ae69414cfe560%2F"
+  ],
+  "torrents": []
+}

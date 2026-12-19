@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yasminekaced/gemma270-medical-dapt",
+  "fetched_at": "2026-12-19T06:52:49.903646+00:00",
+  "owner": "yasminekaced",
+  "model": "gemma270-medical-dapt",
+  "swarms": [
+    {
+      "id": "1d3f1552-c7e5-4f80-9ef1-407973459f60",
+      "revision": "6905a0f703fbd70dd8ad4599939932fcca4f84ba",
+      "magnet": "",
+      "infohash": "1ad78caaa9d5a28a4113273a4f93e684021b774e",
+      "license": "gemma",
+      "reviewedAt": "2026-12-08T11:53:40.581Z",
+      "infohashV2": "2f2b03eb6c21b67e2b6eabb14154b83f0655ff03fa3a11de3a34197259e7f847",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6905a0f703fbd70dd8ad4599939932fcca4f84ba",
+      "infohash": "1ad78caaa9d5a28a4113273a4f93e684021b774e",
+      "infohash_v2": "2f2b03eb6c21b67e2b6eabb14154b83f0655ff03fa3a11de3a34197259e7f847",
+      "license": "gemma",
+      "reviewed_at": "2026-12-08T11:53:40.581Z",
+      "magnet": "magnet:?xt=urn:btih:1ad78caaa9d5a28a4113273a4f93e684021b774e&dn=gemma270-medical-dapt"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1ad78caaa9d5a28a4113273a4f93e684021b774e&dn=gemma270-medical-dapt"
+  ],
+  "torrents": []
+}

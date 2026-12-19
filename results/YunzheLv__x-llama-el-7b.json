@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YunzheLv/x-llama-el-7b",
+  "fetched_at": "2026-12-19T08:35:59.792182+00:00",
+  "owner": "YunzheLv",
+  "model": "x-llama-el-7b",
+  "swarms": [
+    {
+      "id": "d095d2ac-65bc-4a3f-980e-3256154fe723",
+      "revision": "9f93e88cd4f4aed4909caa6712b9998ac47e55ff",
+      "magnet": "magnet:?xt=urn:btih:e2873ef71be589a3b46b299bb0a3728ca9543da9&xt=urn:btmh:1220df034d80717811a8ba73b177cfd4709f06b6c0de27ff754c38635e63e303887f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunzheLv%2Fx-llama-el-7b%2F9f93e88cd4f4aed4909caa6712b9998ac47e55ff%2F",
+      "infohash": "e2873ef71be589a3b46b299bb0a3728ca9543da9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T14:29:05.553Z",
+      "infohashV2": "df034d80717811a8ba73b177cfd4709f06b6c0de27ff754c38635e63e303887f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9f93e88cd4f4aed4909caa6712b9998ac47e55ff",
+      "infohash": "e2873ef71be589a3b46b299bb0a3728ca9543da9",
+      "infohash_v2": "df034d80717811a8ba73b177cfd4709f06b6c0de27ff754c38635e63e303887f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T14:29:05.553Z",
+      "magnet": "magnet:?xt=urn:btih:e2873ef71be589a3b46b299bb0a3728ca9543da9&xt=urn:btmh:1220df034d80717811a8ba73b177cfd4709f06b6c0de27ff754c38635e63e303887f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunzheLv%2Fx-llama-el-7b%2F9f93e88cd4f4aed4909caa6712b9998ac47e55ff%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e2873ef71be589a3b46b299bb0a3728ca9543da9&xt=urn:btmh:1220df034d80717811a8ba73b177cfd4709f06b6c0de27ff754c38635e63e303887f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYunzheLv%2Fx-llama-el-7b%2F9f93e88cd4f4aed4909caa6712b9998ac47e55ff%2F"
+  ],
+  "torrents": []
+}

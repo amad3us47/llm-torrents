@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YOYO-AI/ZYH-LLM-Qwen2.5-14B-V3",
+  "fetched_at": "2026-12-19T08:06:38.341313+00:00",
+  "owner": "YOYO-AI",
+  "model": "ZYH-LLM-Qwen2.5-14B-V3",
+  "swarms": [
+    {
+      "id": "90785d14-9d21-4e61-84ba-90b26ca54631",
+      "revision": "d443652b6a06c063c6826a5101defadd2e1b0dbb",
+      "magnet": "magnet:?xt=urn:btih:e98407758c0d7e9ee323efe8afd0cb1598608f2b&xt=urn:btmh:12208f60e59ed3d18b13aeb73f6c32a0d0b516d26d95086c829c5d7607dfeb822c5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FZYH-LLM-Qwen2.5-14B-V3%2Fd443652b6a06c063c6826a5101defadd2e1b0dbb%2F",
+      "infohash": "e98407758c0d7e9ee323efe8afd0cb1598608f2b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:39:43.344Z",
+      "infohashV2": "8f60e59ed3d18b13aeb73f6c32a0d0b516d26d95086c829c5d7607dfeb822c5b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d443652b6a06c063c6826a5101defadd2e1b0dbb",
+      "infohash": "e98407758c0d7e9ee323efe8afd0cb1598608f2b",
+      "infohash_v2": "8f60e59ed3d18b13aeb73f6c32a0d0b516d26d95086c829c5d7607dfeb822c5b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:39:43.344Z",
+      "magnet": "magnet:?xt=urn:btih:e98407758c0d7e9ee323efe8afd0cb1598608f2b&xt=urn:btmh:12208f60e59ed3d18b13aeb73f6c32a0d0b516d26d95086c829c5d7607dfeb822c5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FZYH-LLM-Qwen2.5-14B-V3%2Fd443652b6a06c063c6826a5101defadd2e1b0dbb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e98407758c0d7e9ee323efe8afd0cb1598608f2b&xt=urn:btmh:12208f60e59ed3d18b13aeb73f6c32a0d0b516d26d95086c829c5d7607dfeb822c5b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYOYO-AI%2FZYH-LLM-Qwen2.5-14B-V3%2Fd443652b6a06c063c6826a5101defadd2e1b0dbb%2F"
+  ],
+  "torrents": []
+}

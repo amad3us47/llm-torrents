@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-VL-32B-Instruct-NVFP4",
+  "fetched_at": "2026-12-19T06:12:57.733602+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-VL-32B-Instruct-NVFP4",
+  "swarms": [
+    {
+      "id": "f40874fb-1115-454c-8a36-9cd3bedc9005",
+      "revision": "a8ebdde2a2783300d97b282aebc96cd0bcf3ef7b",
+      "magnet": "magnet:?xt=urn:btih:3fb4ec27ff31f3c4bdf54a5623f3d2eac74f8c07&xt=urn:btmh:1220186541ee1ddb4f203430eca198cf58e4eb1b884edecaa83fd897e6313c1ae264&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-32B-Instruct-NVFP4%2Fa8ebdde2a2783300d97b282aebc96cd0bcf3ef7b%2F",
+      "infohash": "3fb4ec27ff31f3c4bdf54a5623f3d2eac74f8c07",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T20:00:24.605Z",
+      "infohashV2": "186541ee1ddb4f203430eca198cf58e4eb1b884edecaa83fd897e6313c1ae264",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a8ebdde2a2783300d97b282aebc96cd0bcf3ef7b",
+      "infohash": "3fb4ec27ff31f3c4bdf54a5623f3d2eac74f8c07",
+      "infohash_v2": "186541ee1ddb4f203430eca198cf58e4eb1b884edecaa83fd897e6313c1ae264",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T20:00:24.605Z",
+      "magnet": "magnet:?xt=urn:btih:3fb4ec27ff31f3c4bdf54a5623f3d2eac74f8c07&xt=urn:btmh:1220186541ee1ddb4f203430eca198cf58e4eb1b884edecaa83fd897e6313c1ae264&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-32B-Instruct-NVFP4%2Fa8ebdde2a2783300d97b282aebc96cd0bcf3ef7b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3fb4ec27ff31f3c4bdf54a5623f3d2eac74f8c07&xt=urn:btmh:1220186541ee1ddb4f203430eca198cf58e4eb1b884edecaa83fd897e6313c1ae264&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-VL-32B-Instruct-NVFP4%2Fa8ebdde2a2783300d97b282aebc96cd0bcf3ef7b%2F"
+  ],
+  "torrents": []
+}

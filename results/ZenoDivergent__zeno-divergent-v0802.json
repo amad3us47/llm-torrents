@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZenoDivergent/zeno-divergent-v0802",
+  "fetched_at": "2026-12-19T09:16:22.475483+00:00",
+  "owner": "ZenoDivergent",
+  "model": "zeno-divergent-v0802",
+  "swarms": [
+    {
+      "id": "1ca47bbe-4ed2-4722-9531-144df408542b",
+      "revision": "94cf7060ae560a84a1bbda6df9867dc402ed99ae",
+      "magnet": "magnet:?xt=urn:btih:de1dbcc916d5b02c93bc6270cbcfb74c5bc3b415&xt=urn:btmh:122078bea62e5d65ede03cf80863bbbb59a1ae5292901f364f901271fd868ca41d81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-v0802%2F94cf7060ae560a84a1bbda6df9867dc402ed99ae%2F",
+      "infohash": "de1dbcc916d5b02c93bc6270cbcfb74c5bc3b415",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T15:57:09.032Z",
+      "infohashV2": "78bea62e5d65ede03cf80863bbbb59a1ae5292901f364f901271fd868ca41d81",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "94cf7060ae560a84a1bbda6df9867dc402ed99ae",
+      "infohash": "de1dbcc916d5b02c93bc6270cbcfb74c5bc3b415",
+      "infohash_v2": "78bea62e5d65ede03cf80863bbbb59a1ae5292901f364f901271fd868ca41d81",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T15:57:09.032Z",
+      "magnet": "magnet:?xt=urn:btih:de1dbcc916d5b02c93bc6270cbcfb74c5bc3b415&xt=urn:btmh:122078bea62e5d65ede03cf80863bbbb59a1ae5292901f364f901271fd868ca41d81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-v0802%2F94cf7060ae560a84a1bbda6df9867dc402ed99ae%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:de1dbcc916d5b02c93bc6270cbcfb74c5bc3b415&xt=urn:btmh:122078bea62e5d65ede03cf80863bbbb59a1ae5292901f364f901271fd868ca41d81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenoDivergent%2Fzeno-divergent-v0802%2F94cf7060ae560a84a1bbda6df9867dc402ed99ae%2F"
+  ],
+  "torrents": []
+}

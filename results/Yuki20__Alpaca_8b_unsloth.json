@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuki20/Alpaca_8b_unsloth",
+  "fetched_at": "2026-12-19T08:30:55.666206+00:00",
+  "owner": "Yuki20",
+  "model": "Alpaca_8b_unsloth",
+  "swarms": [
+    {
+      "id": "99fca2e2-dbb7-4f32-9cd9-d2a2ec5c0f40",
+      "revision": "d010b3e6b1cd23663a882fe0b406ff285618049b",
+      "magnet": "magnet:?xt=urn:btih:8540bee19f1ad42204e2376644c41bd99f3c4f6c&xt=urn:btmh:122050d920f4ef99ae0736e24c5a0102ad2653363864b38de851e4b00932e4a6dff2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2FAlpaca_8b_unsloth%2Fd010b3e6b1cd23663a882fe0b406ff285618049b%2F",
+      "infohash": "8540bee19f1ad42204e2376644c41bd99f3c4f6c",
+      "license": "mit",
+      "reviewedAt": "2026-12-05T14:47:11.002Z",
+      "infohashV2": "50d920f4ef99ae0736e24c5a0102ad2653363864b38de851e4b00932e4a6dff2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d010b3e6b1cd23663a882fe0b406ff285618049b",
+      "infohash": "8540bee19f1ad42204e2376644c41bd99f3c4f6c",
+      "infohash_v2": "50d920f4ef99ae0736e24c5a0102ad2653363864b38de851e4b00932e4a6dff2",
+      "license": "mit",
+      "reviewed_at": "2026-12-05T14:47:11.002Z",
+      "magnet": "magnet:?xt=urn:btih:8540bee19f1ad42204e2376644c41bd99f3c4f6c&xt=urn:btmh:122050d920f4ef99ae0736e24c5a0102ad2653363864b38de851e4b00932e4a6dff2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2FAlpaca_8b_unsloth%2Fd010b3e6b1cd23663a882fe0b406ff285618049b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8540bee19f1ad42204e2376644c41bd99f3c4f6c&xt=urn:btmh:122050d920f4ef99ae0736e24c5a0102ad2653363864b38de851e4b00932e4a6dff2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2FAlpaca_8b_unsloth%2Fd010b3e6b1cd23663a882fe0b406ff285618049b%2F"
+  ],
+  "torrents": []
+}

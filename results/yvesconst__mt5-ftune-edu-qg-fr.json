@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yvesconst/mt5-ftune-edu-qg-fr",
+  "fetched_at": "2026-12-19T08:45:56.407390+00:00",
+  "owner": "yvesconst",
+  "model": "mt5-ftune-edu-qg-fr",
+  "swarms": [
+    {
+      "id": "acc36eea-ef63-4edb-a0ab-aa175e7dd7a1",
+      "revision": "b42763e959c98fc97b8365af98774425a6278c30",
+      "magnet": "magnet:?xt=urn:btih:5f8b05a84f7c2d584ee66cb9e50cef801df84685&xt=urn:btmh:1220534f0a74e4ddce34b9fb6617454a8f05ff70e0534dfc561f50bf1bd6c4207014&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvesconst%2Fmt5-ftune-edu-qg-fr%2Fb42763e959c98fc97b8365af98774425a6278c30%2F",
+      "infohash": "5f8b05a84f7c2d584ee66cb9e50cef801df84685",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T23:11:16.453Z",
+      "infohashV2": "534f0a74e4ddce34b9fb6617454a8f05ff70e0534dfc561f50bf1bd6c4207014",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b42763e959c98fc97b8365af98774425a6278c30",
+      "infohash": "5f8b05a84f7c2d584ee66cb9e50cef801df84685",
+      "infohash_v2": "534f0a74e4ddce34b9fb6617454a8f05ff70e0534dfc561f50bf1bd6c4207014",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T23:11:16.453Z",
+      "magnet": "magnet:?xt=urn:btih:5f8b05a84f7c2d584ee66cb9e50cef801df84685&xt=urn:btmh:1220534f0a74e4ddce34b9fb6617454a8f05ff70e0534dfc561f50bf1bd6c4207014&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvesconst%2Fmt5-ftune-edu-qg-fr%2Fb42763e959c98fc97b8365af98774425a6278c30%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5f8b05a84f7c2d584ee66cb9e50cef801df84685&xt=urn:btmh:1220534f0a74e4ddce34b9fb6617454a8f05ff70e0534dfc561f50bf1bd6c4207014&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyvesconst%2Fmt5-ftune-edu-qg-fr%2Fb42763e959c98fc97b8365af98774425a6278c30%2F"
+  ],
+  "torrents": []
+}

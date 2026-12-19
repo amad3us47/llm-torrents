@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Nanbeige4.3-3B-QCS6490",
+  "fetched_at": "2026-12-19T06:04:01.727145+00:00",
+  "owner": "Xylolabs",
+  "model": "Nanbeige4.3-3B-QCS6490",
+  "swarms": [
+    {
+      "id": "387fa8c6-d15a-4fed-be9f-c79b2409f070",
+      "revision": "d474b352f71569d8d1de5dfcc2c4537dabdf7de0",
+      "magnet": "magnet:?xt=urn:btih:3c264a176a42252dc3ce0c0abd595dfb0458b40f&xt=urn:btmh:12206ef7a35ca053f925d61737b0b76dee48ae5a2d417ac77cb6ae5c3f4532483477&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-3B-QCS6490%2Fd474b352f71569d8d1de5dfcc2c4537dabdf7de0%2F",
+      "infohash": "3c264a176a42252dc3ce0c0abd595dfb0458b40f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T15:50:15.629Z",
+      "infohashV2": "6ef7a35ca053f925d61737b0b76dee48ae5a2d417ac77cb6ae5c3f4532483477",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d474b352f71569d8d1de5dfcc2c4537dabdf7de0",
+      "infohash": "3c264a176a42252dc3ce0c0abd595dfb0458b40f",
+      "infohash_v2": "6ef7a35ca053f925d61737b0b76dee48ae5a2d417ac77cb6ae5c3f4532483477",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T15:50:15.629Z",
+      "magnet": "magnet:?xt=urn:btih:3c264a176a42252dc3ce0c0abd595dfb0458b40f&xt=urn:btmh:12206ef7a35ca053f925d61737b0b76dee48ae5a2d417ac77cb6ae5c3f4532483477&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-3B-QCS6490%2Fd474b352f71569d8d1de5dfcc2c4537dabdf7de0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3c264a176a42252dc3ce0c0abd595dfb0458b40f&xt=urn:btmh:12206ef7a35ca053f925d61737b0b76dee48ae5a2d417ac77cb6ae5c3f4532483477&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FNanbeige4.3-3B-QCS6490%2Fd474b352f71569d8d1de5dfcc2c4537dabdf7de0%2F"
+  ],
+  "torrents": []
+}

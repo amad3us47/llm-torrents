@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yigit-Karaman/Oguz-MoE-354M-Base-V2",
+  "fetched_at": "2026-12-19T07:16:29.411447+00:00",
+  "owner": "Yigit-Karaman",
+  "model": "Oguz-MoE-354M-Base-V2",
+  "swarms": [
+    {
+      "id": "fbe5fd49-48be-4619-afaf-7480839f36c1",
+      "revision": "5ff3cd0bffdbd07d9730cd3e1377122736696773",
+      "magnet": "magnet:?xt=urn:btih:948ea34e84da265f8ee4e313e3548192fc41fcde&xt=urn:btmh:1220f86d61d6e0e22c1e4540a147cf46fc84347f80d4858541cddfe51eddb75dbe1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYigit-Karaman%2FOguz-MoE-354M-Base-V2%2F5ff3cd0bffdbd07d9730cd3e1377122736696773%2F",
+      "infohash": "948ea34e84da265f8ee4e313e3548192fc41fcde",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T02:29:59.438Z",
+      "infohashV2": "f86d61d6e0e22c1e4540a147cf46fc84347f80d4858541cddfe51eddb75dbe1b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5ff3cd0bffdbd07d9730cd3e1377122736696773",
+      "infohash": "948ea34e84da265f8ee4e313e3548192fc41fcde",
+      "infohash_v2": "f86d61d6e0e22c1e4540a147cf46fc84347f80d4858541cddfe51eddb75dbe1b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T02:29:59.438Z",
+      "magnet": "magnet:?xt=urn:btih:948ea34e84da265f8ee4e313e3548192fc41fcde&xt=urn:btmh:1220f86d61d6e0e22c1e4540a147cf46fc84347f80d4858541cddfe51eddb75dbe1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYigit-Karaman%2FOguz-MoE-354M-Base-V2%2F5ff3cd0bffdbd07d9730cd3e1377122736696773%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:948ea34e84da265f8ee4e313e3548192fc41fcde&xt=urn:btmh:1220f86d61d6e0e22c1e4540a147cf46fc84347f80d4858541cddfe51eddb75dbe1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYigit-Karaman%2FOguz-MoE-354M-Base-V2%2F5ff3cd0bffdbd07d9730cd3e1377122736696773%2F"
+  ],
+  "torrents": []
+}

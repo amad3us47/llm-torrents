@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zecanard/gemma-4-31B-it-uncensored-abliterix-MLX-5bit-int5-affine",
+  "fetched_at": "2026-12-19T09:04:38.938148+00:00",
+  "owner": "zecanard",
+  "model": "gemma-4-31B-it-uncensored-abliterix-MLX-5bit-int5-affine",
+  "swarms": [
+    {
+      "id": "21af0afb-e9ef-4dcb-819f-71c90df88824",
+      "revision": "e7a72b73667b3b67341d8475725412fe6ab39c8a",
+      "magnet": "",
+      "infohash": "9988ae9690f843b5c54bd468449bd208fe1da927",
+      "license": "gemma",
+      "reviewedAt": "2026-12-08T12:58:54.499Z",
+      "infohashV2": "a100924efec782a094176d779d69fc09cb16b9bc1302deefb238cc8aa16d719f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e7a72b73667b3b67341d8475725412fe6ab39c8a",
+      "infohash": "9988ae9690f843b5c54bd468449bd208fe1da927",
+      "infohash_v2": "a100924efec782a094176d779d69fc09cb16b9bc1302deefb238cc8aa16d719f",
+      "license": "gemma",
+      "reviewed_at": "2026-12-08T12:58:54.499Z",
+      "magnet": "magnet:?xt=urn:btih:9988ae9690f843b5c54bd468449bd208fe1da927&dn=gemma-4-31B-it-uncensored-abliterix-MLX-5bit-int5-affine"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9988ae9690f843b5c54bd468449bd208fe1da927&dn=gemma-4-31B-it-uncensored-abliterix-MLX-5bit-int5-affine"
+  ],
+  "torrents": []
+}

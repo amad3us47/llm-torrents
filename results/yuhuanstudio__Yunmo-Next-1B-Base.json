@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuhuanstudio/Yunmo-Next-1B-Base",
+  "fetched_at": "2026-12-19T08:28:08.003048+00:00",
+  "owner": "yuhuanstudio",
+  "model": "Yunmo-Next-1B-Base",
+  "swarms": [
+    {
+      "id": "11797214-5629-402f-adc0-30fd544204a9",
+      "revision": "c5039c1679195a5df213ca1eb635dc932565ce21",
+      "magnet": "magnet:?xt=urn:btih:68c391f52aa342e23a7962424bb434ac8d8ac822&xt=urn:btmh:12208b82e487fe40856ed04b7e5afc0b72ba1464c1ef6bf5b69b52f7330cc04f7c3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Base%2Fc5039c1679195a5df213ca1eb635dc932565ce21%2F",
+      "infohash": "68c391f52aa342e23a7962424bb434ac8d8ac822",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T14:25:09.243Z",
+      "infohashV2": "8b82e487fe40856ed04b7e5afc0b72ba1464c1ef6bf5b69b52f7330cc04f7c3c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c5039c1679195a5df213ca1eb635dc932565ce21",
+      "infohash": "68c391f52aa342e23a7962424bb434ac8d8ac822",
+      "infohash_v2": "8b82e487fe40856ed04b7e5afc0b72ba1464c1ef6bf5b69b52f7330cc04f7c3c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T14:25:09.243Z",
+      "magnet": "magnet:?xt=urn:btih:68c391f52aa342e23a7962424bb434ac8d8ac822&xt=urn:btmh:12208b82e487fe40856ed04b7e5afc0b72ba1464c1ef6bf5b69b52f7330cc04f7c3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Base%2Fc5039c1679195a5df213ca1eb635dc932565ce21%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:68c391f52aa342e23a7962424bb434ac8d8ac822&xt=urn:btmh:12208b82e487fe40856ed04b7e5afc0b72ba1464c1ef6bf5b69b52f7330cc04f7c3c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuanstudio%2FYunmo-Next-1B-Base%2Fc5039c1679195a5df213ca1eb635dc932565ce21%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yilin98/whisper-small-hi",
+  "fetched_at": "2026-12-19T07:17:45.983293+00:00",
+  "owner": "Yilin98",
+  "model": "whisper-small-hi",
+  "swarms": [
+    {
+      "id": "806febbf-1b16-4407-b6ac-cd8085872842",
+      "revision": "600aa83236a75bd04f1a2ea478d90b3276981e09",
+      "magnet": "magnet:?xt=urn:btih:d5f7a27bd6fb476adced2325d8e4059163bfcdc7&xt=urn:btmh:122077c7106bc4c552196ff847427f4dada0ff1f1bbbe8fae3b59ca3a54ac0a02875&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYilin98%2Fwhisper-small-hi%2F600aa83236a75bd04f1a2ea478d90b3276981e09%2F",
+      "infohash": "d5f7a27bd6fb476adced2325d8e4059163bfcdc7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-06T04:20:26.642Z",
+      "infohashV2": "77c7106bc4c552196ff847427f4dada0ff1f1bbbe8fae3b59ca3a54ac0a02875",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "600aa83236a75bd04f1a2ea478d90b3276981e09",
+      "infohash": "d5f7a27bd6fb476adced2325d8e4059163bfcdc7",
+      "infohash_v2": "77c7106bc4c552196ff847427f4dada0ff1f1bbbe8fae3b59ca3a54ac0a02875",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-06T04:20:26.642Z",
+      "magnet": "magnet:?xt=urn:btih:d5f7a27bd6fb476adced2325d8e4059163bfcdc7&xt=urn:btmh:122077c7106bc4c552196ff847427f4dada0ff1f1bbbe8fae3b59ca3a54ac0a02875&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYilin98%2Fwhisper-small-hi%2F600aa83236a75bd04f1a2ea478d90b3276981e09%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d5f7a27bd6fb476adced2325d8e4059163bfcdc7&xt=urn:btmh:122077c7106bc4c552196ff847427f4dada0ff1f1bbbe8fae3b59ca3a54ac0a02875&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYilin98%2Fwhisper-small-hi%2F600aa83236a75bd04f1a2ea478d90b3276981e09%2F"
+  ],
+  "torrents": []
+}

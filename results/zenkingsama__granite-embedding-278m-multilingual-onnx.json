@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenkingsama/granite-embedding-278m-multilingual-onnx",
+  "fetched_at": "2026-12-19T09:14:20.154494+00:00",
+  "owner": "zenkingsama",
+  "model": "granite-embedding-278m-multilingual-onnx",
+  "swarms": [
+    {
+      "id": "b15aebfc-ff7d-474a-b709-fac7e6ace797",
+      "revision": "97bbb3b4f19fa06a0997f766fd8b30a2c336ef63",
+      "magnet": "magnet:?xt=urn:btih:2d8d901de8092309fc5af6a5bed4ec87fb384183&xt=urn:btmh:122037f3fbd50a8d968a15a300d43190201afaaaf1e458c4cebf27423beb5e3f2901&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenkingsama%2Fgranite-embedding-278m-multilingual-onnx%2F97bbb3b4f19fa06a0997f766fd8b30a2c336ef63%2F",
+      "infohash": "2d8d901de8092309fc5af6a5bed4ec87fb384183",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T18:30:10.515Z",
+      "infohashV2": "37f3fbd50a8d968a15a300d43190201afaaaf1e458c4cebf27423beb5e3f2901",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "97bbb3b4f19fa06a0997f766fd8b30a2c336ef63",
+      "infohash": "2d8d901de8092309fc5af6a5bed4ec87fb384183",
+      "infohash_v2": "37f3fbd50a8d968a15a300d43190201afaaaf1e458c4cebf27423beb5e3f2901",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T18:30:10.515Z",
+      "magnet": "magnet:?xt=urn:btih:2d8d901de8092309fc5af6a5bed4ec87fb384183&xt=urn:btmh:122037f3fbd50a8d968a15a300d43190201afaaaf1e458c4cebf27423beb5e3f2901&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenkingsama%2Fgranite-embedding-278m-multilingual-onnx%2F97bbb3b4f19fa06a0997f766fd8b30a2c336ef63%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2d8d901de8092309fc5af6a5bed4ec87fb384183&xt=urn:btmh:122037f3fbd50a8d968a15a300d43190201afaaaf1e458c4cebf27423beb5e3f2901&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenkingsama%2Fgranite-embedding-278m-multilingual-onnx%2F97bbb3b4f19fa06a0997f766fd8b30a2c336ef63%2F"
+  ],
+  "torrents": []
+}

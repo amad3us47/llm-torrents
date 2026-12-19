@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZCYDarren/bert_uncased_L-2_H-128_A-2",
+  "fetched_at": "2026-12-19T09:01:51.886301+00:00",
+  "owner": "ZCYDarren",
+  "model": "bert_uncased_L-2_H-128_A-2",
+  "swarms": [
+    {
+      "id": "f960e62d-4b29-4eb7-8245-5e2cc4c1a95f",
+      "revision": "bb3087e191c08a48c26bb61bd2f9bc011c398978",
+      "magnet": "magnet:?xt=urn:btih:e1374a81d613673e52564cd0586fbdb6329ea021&xt=urn:btmh:1220c33f042b9e8c56c2da39752f4ed3c32a0bfb61126836d78f6bdd2e5f5f592d52&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZCYDarren%2Fbert_uncased_L-2_H-128_A-2%2Fbb3087e191c08a48c26bb61bd2f9bc011c398978%2F",
+      "infohash": "e1374a81d613673e52564cd0586fbdb6329ea021",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-07T15:09:31.812Z",
+      "infohashV2": "c33f042b9e8c56c2da39752f4ed3c32a0bfb61126836d78f6bdd2e5f5f592d52",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bb3087e191c08a48c26bb61bd2f9bc011c398978",
+      "infohash": "e1374a81d613673e52564cd0586fbdb6329ea021",
+      "infohash_v2": "c33f042b9e8c56c2da39752f4ed3c32a0bfb61126836d78f6bdd2e5f5f592d52",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-07T15:09:31.812Z",
+      "magnet": "magnet:?xt=urn:btih:e1374a81d613673e52564cd0586fbdb6329ea021&xt=urn:btmh:1220c33f042b9e8c56c2da39752f4ed3c32a0bfb61126836d78f6bdd2e5f5f592d52&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZCYDarren%2Fbert_uncased_L-2_H-128_A-2%2Fbb3087e191c08a48c26bb61bd2f9bc011c398978%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e1374a81d613673e52564cd0586fbdb6329ea021&xt=urn:btmh:1220c33f042b9e8c56c2da39752f4ed3c32a0bfb61126836d78f6bdd2e5f5f592d52&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZCYDarren%2Fbert_uncased_L-2_H-128_A-2%2Fbb3087e191c08a48c26bb61bd2f9bc011c398978%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/X-Zhang/StreamTalk",
+  "fetched_at": "2026-12-19T06:20:51.520655+00:00",
+  "owner": "X-Zhang",
+  "model": "StreamTalk",
+  "swarms": [
+    {
+      "id": "2d0d5936-93de-459e-9f70-17915bf60f90",
+      "revision": "35a40bc4ddd968afefc79bec23aff2331ef539dc",
+      "magnet": "magnet:?xt=urn:btih:b9c72e9b8df35d28e9236f20e41b4246146bfa5d&xt=urn:btmh:1220d20a018acbb871790c8340ec037c17fdcccefa85bef4f2080edd0fe50cea0990&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FX-Zhang%2FStreamTalk%2F35a40bc4ddd968afefc79bec23aff2331ef539dc%2F",
+      "infohash": "b9c72e9b8df35d28e9236f20e41b4246146bfa5d",
+      "license": "mit",
+      "reviewedAt": "2026-10-11T01:16:59.275Z",
+      "infohashV2": "d20a018acbb871790c8340ec037c17fdcccefa85bef4f2080edd0fe50cea0990",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "35a40bc4ddd968afefc79bec23aff2331ef539dc",
+      "infohash": "b9c72e9b8df35d28e9236f20e41b4246146bfa5d",
+      "infohash_v2": "d20a018acbb871790c8340ec037c17fdcccefa85bef4f2080edd0fe50cea0990",
+      "license": "mit",
+      "reviewed_at": "2026-10-11T01:16:59.275Z",
+      "magnet": "magnet:?xt=urn:btih:b9c72e9b8df35d28e9236f20e41b4246146bfa5d&xt=urn:btmh:1220d20a018acbb871790c8340ec037c17fdcccefa85bef4f2080edd0fe50cea0990&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FX-Zhang%2FStreamTalk%2F35a40bc4ddd968afefc79bec23aff2331ef539dc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b9c72e9b8df35d28e9236f20e41b4246146bfa5d&xt=urn:btmh:1220d20a018acbb871790c8340ec037c17fdcccefa85bef4f2080edd0fe50cea0990&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FX-Zhang%2FStreamTalk%2F35a40bc4ddd968afefc79bec23aff2331ef539dc%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YTan2000/Ornith-1.0-35B-TQ3_4S",
+  "fetched_at": "2026-12-19T08:16:17.043561+00:00",
+  "owner": "YTan2000",
+  "model": "Ornith-1.0-35B-TQ3_4S",
+  "swarms": [
+    {
+      "id": "11acbf3c-6fdf-4cf1-adb2-0c9dba77cdea",
+      "revision": "c5a10ae7063a44c8f41b0b4fbc39054424c42b86",
+      "magnet": "magnet:?xt=urn:btih:4793c3e9e42fbf9ace20f669335609179b5a8dff&xt=urn:btmh:12203d0d51622529de6f52736963abf8045bfe44c1c656b31c6d1909433228856e83&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FOrnith-1.0-35B-TQ3_4S%2Fc5a10ae7063a44c8f41b0b4fbc39054424c42b86%2F",
+      "infohash": "4793c3e9e42fbf9ace20f669335609179b5a8dff",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T12:53:09.568Z",
+      "infohashV2": "3d0d51622529de6f52736963abf8045bfe44c1c656b31c6d1909433228856e83",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c5a10ae7063a44c8f41b0b4fbc39054424c42b86",
+      "infohash": "4793c3e9e42fbf9ace20f669335609179b5a8dff",
+      "infohash_v2": "3d0d51622529de6f52736963abf8045bfe44c1c656b31c6d1909433228856e83",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T12:53:09.568Z",
+      "magnet": "magnet:?xt=urn:btih:4793c3e9e42fbf9ace20f669335609179b5a8dff&xt=urn:btmh:12203d0d51622529de6f52736963abf8045bfe44c1c656b31c6d1909433228856e83&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FOrnith-1.0-35B-TQ3_4S%2Fc5a10ae7063a44c8f41b0b4fbc39054424c42b86%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4793c3e9e42fbf9ace20f669335609179b5a8dff&xt=urn:btmh:12203d0d51622529de6f52736963abf8045bfe44c1c656b31c6d1909433228856e83&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYTan2000%2FOrnith-1.0-35B-TQ3_4S%2Fc5a10ae7063a44c8f41b0b4fbc39054424c42b86%2F"
+  ],
+  "torrents": []
+}

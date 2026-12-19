@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/rtdetr-x-ONNX",
+  "fetched_at": "2026-12-19T07:56:10.074550+00:00",
+  "owner": "Younicorn",
+  "model": "rtdetr-x-ONNX",
+  "swarms": [
+    {
+      "id": "906cd508-39c1-4343-9599-1b34b19ac933",
+      "revision": "939a222a593c96ab1bcd1bb86224ea96fb76c347",
+      "magnet": "magnet:?xt=urn:btih:9f3ef9bc7bc348a9db24240392397e8a84625b3d&xt=urn:btmh:1220bec6eae2649b1f7299639ccef769dbd5364e2d3fb165383eb5236ef6ce9ef2af&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frtdetr-x-ONNX%2F939a222a593c96ab1bcd1bb86224ea96fb76c347%2F",
+      "infohash": "9f3ef9bc7bc348a9db24240392397e8a84625b3d",
+      "license": "agpl-3.0",
+      "reviewedAt": "2026-12-12T02:42:06.419Z",
+      "infohashV2": "bec6eae2649b1f7299639ccef769dbd5364e2d3fb165383eb5236ef6ce9ef2af",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "939a222a593c96ab1bcd1bb86224ea96fb76c347",
+      "infohash": "9f3ef9bc7bc348a9db24240392397e8a84625b3d",
+      "infohash_v2": "bec6eae2649b1f7299639ccef769dbd5364e2d3fb165383eb5236ef6ce9ef2af",
+      "license": "agpl-3.0",
+      "reviewed_at": "2026-12-12T02:42:06.419Z",
+      "magnet": "magnet:?xt=urn:btih:9f3ef9bc7bc348a9db24240392397e8a84625b3d&xt=urn:btmh:1220bec6eae2649b1f7299639ccef769dbd5364e2d3fb165383eb5236ef6ce9ef2af&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frtdetr-x-ONNX%2F939a222a593c96ab1bcd1bb86224ea96fb76c347%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9f3ef9bc7bc348a9db24240392397e8a84625b3d&xt=urn:btmh:1220bec6eae2649b1f7299639ccef769dbd5364e2d3fb165383eb5236ef6ce9ef2af&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Frtdetr-x-ONNX%2F939a222a593c96ab1bcd1bb86224ea96fb76c347%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuhuili/EAGLE-LLaMA3.1-Instruct-8B",
+  "fetched_at": "2026-12-19T08:28:49.391905+00:00",
+  "owner": "yuhuili",
+  "model": "EAGLE-LLaMA3.1-Instruct-8B",
+  "swarms": [
+    {
+      "id": "70982764-624d-4263-9255-11667385ddbc",
+      "revision": "d0e4a2087339ece9fc619b7773846e329e995768",
+      "magnet": "magnet:?xt=urn:btih:a5fada0dd7adde6df7dad8cef1772bb20561a877&xt=urn:btmh:122084fb0ad7b8115c0bf320c5b45fb8bdc142579a35b90077cb906fbec370ca4978&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE-LLaMA3.1-Instruct-8B%2Fd0e4a2087339ece9fc619b7773846e329e995768%2F",
+      "infohash": "a5fada0dd7adde6df7dad8cef1772bb20561a877",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T05:56:26.628Z",
+      "infohashV2": "84fb0ad7b8115c0bf320c5b45fb8bdc142579a35b90077cb906fbec370ca4978",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d0e4a2087339ece9fc619b7773846e329e995768",
+      "infohash": "a5fada0dd7adde6df7dad8cef1772bb20561a877",
+      "infohash_v2": "84fb0ad7b8115c0bf320c5b45fb8bdc142579a35b90077cb906fbec370ca4978",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T05:56:26.628Z",
+      "magnet": "magnet:?xt=urn:btih:a5fada0dd7adde6df7dad8cef1772bb20561a877&xt=urn:btmh:122084fb0ad7b8115c0bf320c5b45fb8bdc142579a35b90077cb906fbec370ca4978&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE-LLaMA3.1-Instruct-8B%2Fd0e4a2087339ece9fc619b7773846e329e995768%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a5fada0dd7adde6df7dad8cef1772bb20561a877&xt=urn:btmh:122084fb0ad7b8115c0bf320c5b45fb8bdc142579a35b90077cb906fbec370ca4978&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuhuili%2FEAGLE-LLaMA3.1-Instruct-8B%2Fd0e4a2087339ece9fc619b7773846e329e995768%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yaoyueduzhen/RAG-R1-sq-7b",
+  "fetched_at": "2026-12-19T06:49:15.506372+00:00",
+  "owner": "yaoyueduzhen",
+  "model": "RAG-R1-sq-7b",
+  "swarms": [
+    {
+      "id": "81322d1a-3476-4423-82fd-d1d482f3752b",
+      "revision": "d6d601c083d5da37b63138a88a35b613f996ae1b",
+      "magnet": "magnet:?xt=urn:btih:3759662d0958128872c0b1075c38f0fe5ba5f735&xt=urn:btmh:1220f199c144b46a742fa8b88877ea53b8242b32cc006c1d627f95d3274cdd8052a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaoyueduzhen%2FRAG-R1-sq-7b%2Fd6d601c083d5da37b63138a88a35b613f996ae1b%2F",
+      "infohash": "3759662d0958128872c0b1075c38f0fe5ba5f735",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T12:52:15.429Z",
+      "infohashV2": "f199c144b46a742fa8b88877ea53b8242b32cc006c1d627f95d3274cdd8052a5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d6d601c083d5da37b63138a88a35b613f996ae1b",
+      "infohash": "3759662d0958128872c0b1075c38f0fe5ba5f735",
+      "infohash_v2": "f199c144b46a742fa8b88877ea53b8242b32cc006c1d627f95d3274cdd8052a5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T12:52:15.429Z",
+      "magnet": "magnet:?xt=urn:btih:3759662d0958128872c0b1075c38f0fe5ba5f735&xt=urn:btmh:1220f199c144b46a742fa8b88877ea53b8242b32cc006c1d627f95d3274cdd8052a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaoyueduzhen%2FRAG-R1-sq-7b%2Fd6d601c083d5da37b63138a88a35b613f996ae1b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3759662d0958128872c0b1075c38f0fe5ba5f735&xt=urn:btmh:1220f199c144b46a742fa8b88877ea53b8242b32cc006c1d627f95d3274cdd8052a5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaoyueduzhen%2FRAG-R1-sq-7b%2Fd6d601c083d5da37b63138a88a35b613f996ae1b%2F"
+  ],
+  "torrents": []
+}

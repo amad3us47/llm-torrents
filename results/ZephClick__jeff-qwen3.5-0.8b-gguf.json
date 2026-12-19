@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZephClick/jeff-qwen3.5-0.8b-gguf",
+  "fetched_at": "2026-12-19T09:18:36.450186+00:00",
+  "owner": "ZephClick",
+  "model": "jeff-qwen3.5-0.8b-gguf",
+  "swarms": [
+    {
+      "id": "2965a15b-0683-4f56-a4bb-1abea0a64bce",
+      "revision": "81404da37ca093bff824ce210b71c6c7094ef5c2",
+      "magnet": "magnet:?xt=urn:btih:324a0e953d9c14e6253d8c4212bc54b42d86284d&xt=urn:btmh:12205a460475685cd7c361423bca4c1a773397ea4c9c81190f4eb3700e7886c0dfa8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZephClick%2Fjeff-qwen3.5-0.8b-gguf%2F81404da37ca093bff824ce210b71c6c7094ef5c2%2F",
+      "infohash": "324a0e953d9c14e6253d8c4212bc54b42d86284d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T22:03:07.138Z",
+      "infohashV2": "5a460475685cd7c361423bca4c1a773397ea4c9c81190f4eb3700e7886c0dfa8",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "81404da37ca093bff824ce210b71c6c7094ef5c2",
+      "infohash": "324a0e953d9c14e6253d8c4212bc54b42d86284d",
+      "infohash_v2": "5a460475685cd7c361423bca4c1a773397ea4c9c81190f4eb3700e7886c0dfa8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T22:03:07.138Z",
+      "magnet": "magnet:?xt=urn:btih:324a0e953d9c14e6253d8c4212bc54b42d86284d&xt=urn:btmh:12205a460475685cd7c361423bca4c1a773397ea4c9c81190f4eb3700e7886c0dfa8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZephClick%2Fjeff-qwen3.5-0.8b-gguf%2F81404da37ca093bff824ce210b71c6c7094ef5c2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:324a0e953d9c14e6253d8c4212bc54b42d86284d&xt=urn:btmh:12205a460475685cd7c361423bca4c1a773397ea4c9c81190f4eb3700e7886c0dfa8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZephClick%2Fjeff-qwen3.5-0.8b-gguf%2F81404da37ca093bff824ce210b71c6c7094ef5c2%2F"
+  ],
+  "torrents": []
+}

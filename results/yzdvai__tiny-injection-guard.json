@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yzdvai/tiny-injection-guard",
+  "fetched_at": "2026-12-19T08:47:53.144520+00:00",
+  "owner": "yzdvai",
+  "model": "tiny-injection-guard",
+  "swarms": [
+    {
+      "id": "a4a3aaa3-3fc6-4035-af44-5494a2a3e97f",
+      "revision": "f84892e9329e268d0b957ead7fe2efed072c5348",
+      "magnet": "magnet:?xt=urn:btih:3eda46ca616982d9ad36e7cc7292c31bad7c6110&xt=urn:btmh:1220eaa79fc6f9053be3716a9f0fe6689b338a7f5ed8f01f9f1fc705d509ecdbd227&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzdvai%2Ftiny-injection-guard%2Ff84892e9329e268d0b957ead7fe2efed072c5348%2F",
+      "infohash": "3eda46ca616982d9ad36e7cc7292c31bad7c6110",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T08:24:39.903Z",
+      "infohashV2": "eaa79fc6f9053be3716a9f0fe6689b338a7f5ed8f01f9f1fc705d509ecdbd227",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f84892e9329e268d0b957ead7fe2efed072c5348",
+      "infohash": "3eda46ca616982d9ad36e7cc7292c31bad7c6110",
+      "infohash_v2": "eaa79fc6f9053be3716a9f0fe6689b338a7f5ed8f01f9f1fc705d509ecdbd227",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T08:24:39.903Z",
+      "magnet": "magnet:?xt=urn:btih:3eda46ca616982d9ad36e7cc7292c31bad7c6110&xt=urn:btmh:1220eaa79fc6f9053be3716a9f0fe6689b338a7f5ed8f01f9f1fc705d509ecdbd227&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzdvai%2Ftiny-injection-guard%2Ff84892e9329e268d0b957ead7fe2efed072c5348%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3eda46ca616982d9ad36e7cc7292c31bad7c6110&xt=urn:btmh:1220eaa79fc6f9053be3716a9f0fe6689b338a7f5ed8f01f9f1fc705d509ecdbd227&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyzdvai%2Ftiny-injection-guard%2Ff84892e9329e268d0b957ead7fe2efed072c5348%2F"
+  ],
+  "torrents": []
+}

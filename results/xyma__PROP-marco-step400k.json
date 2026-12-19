@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xyma/PROP-marco-step400k",
+  "fetched_at": "2026-12-19T06:19:36.445391+00:00",
+  "owner": "xyma",
+  "model": "PROP-marco-step400k",
+  "swarms": [
+    {
+      "id": "46f996c0-5e7f-4526-b5c4-f33302a3d7c9",
+      "revision": "eec1e74b6905227b2ba89988fa765d76c0df79d1",
+      "magnet": "magnet:?xt=urn:btih:918b1149ab830bb05acfa6d8ef249ae7a83f8c1b&xt=urn:btmh:1220b2d59c032051a97117c06bd1398a61e9da96214e75073708457ac7119c214399&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyma%2FPROP-marco-step400k%2Feec1e74b6905227b2ba89988fa765d76c0df79d1%2F",
+      "infohash": "918b1149ab830bb05acfa6d8ef249ae7a83f8c1b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T19:25:37.189Z",
+      "infohashV2": "b2d59c032051a97117c06bd1398a61e9da96214e75073708457ac7119c214399",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eec1e74b6905227b2ba89988fa765d76c0df79d1",
+      "infohash": "918b1149ab830bb05acfa6d8ef249ae7a83f8c1b",
+      "infohash_v2": "b2d59c032051a97117c06bd1398a61e9da96214e75073708457ac7119c214399",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T19:25:37.189Z",
+      "magnet": "magnet:?xt=urn:btih:918b1149ab830bb05acfa6d8ef249ae7a83f8c1b&xt=urn:btmh:1220b2d59c032051a97117c06bd1398a61e9da96214e75073708457ac7119c214399&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyma%2FPROP-marco-step400k%2Feec1e74b6905227b2ba89988fa765d76c0df79d1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:918b1149ab830bb05acfa6d8ef249ae7a83f8c1b&xt=urn:btmh:1220b2d59c032051a97117c06bd1398a61e9da96214e75073708457ac7119c214399&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyma%2FPROP-marco-step400k%2Feec1e74b6905227b2ba89988fa765d76c0df79d1%2F"
+  ],
+  "torrents": []
+}

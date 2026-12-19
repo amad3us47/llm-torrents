@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen6-nano",
+  "fetched_at": "2026-12-19T09:14:42.354528+00:00",
+  "owner": "zenlm",
+  "model": "zen6-nano",
+  "swarms": [
+    {
+      "id": "58c9ad4a-c2b4-45f6-ac08-c5852a5eefdb",
+      "revision": "07d3a593b482ad631cbf1724abd08d99c24010f5",
+      "magnet": "magnet:?xt=urn:btih:045981185ddfaf6f3d66a339ba77a50299c1681a&xt=urn:btmh:122024e64160e94c7fa80995a73a04c0d1253cbbe9880082d7863f9c191ce737ad19&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen6-nano%2F07d3a593b482ad631cbf1724abd08d99c24010f5%2F",
+      "infohash": "045981185ddfaf6f3d66a339ba77a50299c1681a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T20:40:43.497Z",
+      "infohashV2": "24e64160e94c7fa80995a73a04c0d1253cbbe9880082d7863f9c191ce737ad19",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "07d3a593b482ad631cbf1724abd08d99c24010f5",
+      "infohash": "045981185ddfaf6f3d66a339ba77a50299c1681a",
+      "infohash_v2": "24e64160e94c7fa80995a73a04c0d1253cbbe9880082d7863f9c191ce737ad19",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T20:40:43.497Z",
+      "magnet": "magnet:?xt=urn:btih:045981185ddfaf6f3d66a339ba77a50299c1681a&xt=urn:btmh:122024e64160e94c7fa80995a73a04c0d1253cbbe9880082d7863f9c191ce737ad19&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen6-nano%2F07d3a593b482ad631cbf1724abd08d99c24010f5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:045981185ddfaf6f3d66a339ba77a50299c1681a&xt=urn:btmh:122024e64160e94c7fa80995a73a04c0d1253cbbe9880082d7863f9c191ce737ad19&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen6-nano%2F07d3a593b482ad631cbf1724abd08d99c24010f5%2F"
+  ],
+  "torrents": []
+}

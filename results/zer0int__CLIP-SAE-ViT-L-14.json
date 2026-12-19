@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zer0int/CLIP-SAE-ViT-L-14",
+  "fetched_at": "2026-12-19T09:19:22.816580+00:00",
+  "owner": "zer0int",
+  "model": "CLIP-SAE-ViT-L-14",
+  "swarms": [
+    {
+      "id": "0957021e-907e-430b-8cdd-a26195de628d",
+      "revision": "acd29db306c3a1c81b9adb87292aa788ca2cb4dc",
+      "magnet": "magnet:?xt=urn:btih:5204c69714405c5d10192ddd17562c4a81d9da5d&xt=urn:btmh:12204b32eec47ea6c5f47a521202edbbd8366af6be0738bfd4b7b5310cf32ee4fefe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2FCLIP-SAE-ViT-L-14%2Facd29db306c3a1c81b9adb87292aa788ca2cb4dc%2F",
+      "infohash": "5204c69714405c5d10192ddd17562c4a81d9da5d",
+      "license": "mit",
+      "reviewedAt": "2026-11-30T08:47:30.707Z",
+      "infohashV2": "4b32eec47ea6c5f47a521202edbbd8366af6be0738bfd4b7b5310cf32ee4fefe",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "acd29db306c3a1c81b9adb87292aa788ca2cb4dc",
+      "infohash": "5204c69714405c5d10192ddd17562c4a81d9da5d",
+      "infohash_v2": "4b32eec47ea6c5f47a521202edbbd8366af6be0738bfd4b7b5310cf32ee4fefe",
+      "license": "mit",
+      "reviewed_at": "2026-11-30T08:47:30.707Z",
+      "magnet": "magnet:?xt=urn:btih:5204c69714405c5d10192ddd17562c4a81d9da5d&xt=urn:btmh:12204b32eec47ea6c5f47a521202edbbd8366af6be0738bfd4b7b5310cf32ee4fefe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2FCLIP-SAE-ViT-L-14%2Facd29db306c3a1c81b9adb87292aa788ca2cb4dc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5204c69714405c5d10192ddd17562c4a81d9da5d&xt=urn:btmh:12204b32eec47ea6c5f47a521202edbbd8366af6be0738bfd4b7b5310cf32ee4fefe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2FCLIP-SAE-ViT-L-14%2Facd29db306c3a1c81b9adb87292aa788ca2cb4dc%2F"
+  ],
+  "torrents": []
+}

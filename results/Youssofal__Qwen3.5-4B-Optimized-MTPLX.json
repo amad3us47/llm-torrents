@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Youssofal/Qwen3.5-4B-Optimized-MTPLX",
+  "fetched_at": "2026-12-19T08:03:07.952546+00:00",
+  "owner": "Youssofal",
+  "model": "Qwen3.5-4B-Optimized-MTPLX",
+  "swarms": [
+    {
+      "id": "292c6aa3-875d-4072-86be-6c369e73456d",
+      "revision": "90267a28dc61b831b41e0d668179ef9717466b18",
+      "magnet": "magnet:?xt=urn:btih:a60f9df522f26bc2f4d752cf00ebc6230a46d22b&xt=urn:btmh:1220ed3a5bc346f2d96bbc40f049a3e2543302a5b85f1969ab8a1a73e70db298f811&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussofal%2FQwen3.5-4B-Optimized-MTPLX%2F90267a28dc61b831b41e0d668179ef9717466b18%2F",
+      "infohash": "a60f9df522f26bc2f4d752cf00ebc6230a46d22b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:44:34.541Z",
+      "infohashV2": "ed3a5bc346f2d96bbc40f049a3e2543302a5b85f1969ab8a1a73e70db298f811",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "90267a28dc61b831b41e0d668179ef9717466b18",
+      "infohash": "a60f9df522f26bc2f4d752cf00ebc6230a46d22b",
+      "infohash_v2": "ed3a5bc346f2d96bbc40f049a3e2543302a5b85f1969ab8a1a73e70db298f811",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:44:34.541Z",
+      "magnet": "magnet:?xt=urn:btih:a60f9df522f26bc2f4d752cf00ebc6230a46d22b&xt=urn:btmh:1220ed3a5bc346f2d96bbc40f049a3e2543302a5b85f1969ab8a1a73e70db298f811&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussofal%2FQwen3.5-4B-Optimized-MTPLX%2F90267a28dc61b831b41e0d668179ef9717466b18%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a60f9df522f26bc2f4d752cf00ebc6230a46d22b&xt=urn:btmh:1220ed3a5bc346f2d96bbc40f049a3e2543302a5b85f1969ab8a1a73e70db298f811&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYoussofal%2FQwen3.5-4B-Optimized-MTPLX%2F90267a28dc61b831b41e0d668179ef9717466b18%2F"
+  ],
+  "torrents": []
+}

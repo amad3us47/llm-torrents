@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zekunli/t5-base-extraction-cnndm_fs0.01-all",
+  "fetched_at": "2026-12-19T09:09:01.287211+00:00",
+  "owner": "Zekunli",
+  "model": "t5-base-extraction-cnndm_fs0.01-all",
+  "swarms": [
+    {
+      "id": "731c0acc-d056-4c23-aaf4-a82617636694",
+      "revision": "d66e78ca3f90ddc9bd29eb7c81d01bccb7dfb10b",
+      "magnet": "magnet:?xt=urn:btih:38dbfd7b1eaecff2a6278917289e908524ebb237&xt=urn:btmh:12201f0381b35da08e1a8b723dcd40968e483734c96bda1677c832acda01c216e2bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Ft5-base-extraction-cnndm_fs0.01-all%2Fd66e78ca3f90ddc9bd29eb7c81d01bccb7dfb10b%2F",
+      "infohash": "38dbfd7b1eaecff2a6278917289e908524ebb237",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T03:20:59.845Z",
+      "infohashV2": "1f0381b35da08e1a8b723dcd40968e483734c96bda1677c832acda01c216e2bd",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d66e78ca3f90ddc9bd29eb7c81d01bccb7dfb10b",
+      "infohash": "38dbfd7b1eaecff2a6278917289e908524ebb237",
+      "infohash_v2": "1f0381b35da08e1a8b723dcd40968e483734c96bda1677c832acda01c216e2bd",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T03:20:59.845Z",
+      "magnet": "magnet:?xt=urn:btih:38dbfd7b1eaecff2a6278917289e908524ebb237&xt=urn:btmh:12201f0381b35da08e1a8b723dcd40968e483734c96bda1677c832acda01c216e2bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Ft5-base-extraction-cnndm_fs0.01-all%2Fd66e78ca3f90ddc9bd29eb7c81d01bccb7dfb10b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:38dbfd7b1eaecff2a6278917289e908524ebb237&xt=urn:btmh:12201f0381b35da08e1a8b723dcd40968e483734c96bda1677c832acda01c216e2bd&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZekunli%2Ft5-base-extraction-cnndm_fs0.01-all%2Fd66e78ca3f90ddc9bd29eb7c81d01bccb7dfb10b%2F"
+  ],
+  "torrents": []
+}

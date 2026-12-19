@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/z-dickson/BART_political_event_detection",
+  "fetched_at": "2026-12-19T09:02:23.510052+00:00",
+  "owner": "z-dickson",
+  "model": "BART_political_event_detection",
+  "swarms": [
+    {
+      "id": "073b7399-47a2-455b-b741-8177cb178874",
+      "revision": "7a4929ac5f2aeb44b60201d9742521e9cf17d444",
+      "magnet": "magnet:?xt=urn:btih:a4523e7861540753cd3126c5f3191f1a2ce03ada&xt=urn:btmh:12201e11b8b79886f55c3c31b2e89e0ace9cc60b20d78d60d369424f0f6e11f1bff2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fz-dickson%2FBART_political_event_detection%2F7a4929ac5f2aeb44b60201d9742521e9cf17d444%2F",
+      "infohash": "a4523e7861540753cd3126c5f3191f1a2ce03ada",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T07:34:11.133Z",
+      "infohashV2": "1e11b8b79886f55c3c31b2e89e0ace9cc60b20d78d60d369424f0f6e11f1bff2",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7a4929ac5f2aeb44b60201d9742521e9cf17d444",
+      "infohash": "a4523e7861540753cd3126c5f3191f1a2ce03ada",
+      "infohash_v2": "1e11b8b79886f55c3c31b2e89e0ace9cc60b20d78d60d369424f0f6e11f1bff2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T07:34:11.133Z",
+      "magnet": "magnet:?xt=urn:btih:a4523e7861540753cd3126c5f3191f1a2ce03ada&xt=urn:btmh:12201e11b8b79886f55c3c31b2e89e0ace9cc60b20d78d60d369424f0f6e11f1bff2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fz-dickson%2FBART_political_event_detection%2F7a4929ac5f2aeb44b60201d9742521e9cf17d444%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a4523e7861540753cd3126c5f3191f1a2ce03ada&xt=urn:btmh:12201e11b8b79886f55c3c31b2e89e0ace9cc60b20d78d60d369424f0f6e11f1bff2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fz-dickson%2FBART_political_event_detection%2F7a4929ac5f2aeb44b60201d9742521e9cf17d444%2F"
+  ],
+  "torrents": []
+}

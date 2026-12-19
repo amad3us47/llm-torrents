@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ychafiqui/whisper-small-darija",
+  "fetched_at": "2026-12-19T06:59:52.034945+00:00",
+  "owner": "ychafiqui",
+  "model": "whisper-small-darija",
+  "swarms": [
+    {
+      "id": "944b23a6-e962-4d5a-ae8b-eda18a857728",
+      "revision": "427dad2dcf36bc84e89f08d23bb0f22137c69676",
+      "magnet": "magnet:?xt=urn:btih:e74e6fbd8980598a56d74493d6b08113eee0cc5b&xt=urn:btmh:1220b3ccedd5e6290c6f69b9ef0784b7d8ee0e85cb62242b68a7ad84567e606763ea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fychafiqui%2Fwhisper-small-darija%2F427dad2dcf36bc84e89f08d23bb0f22137c69676%2F",
+      "infohash": "e74e6fbd8980598a56d74493d6b08113eee0cc5b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T23:28:46.518Z",
+      "infohashV2": "b3ccedd5e6290c6f69b9ef0784b7d8ee0e85cb62242b68a7ad84567e606763ea",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "427dad2dcf36bc84e89f08d23bb0f22137c69676",
+      "infohash": "e74e6fbd8980598a56d74493d6b08113eee0cc5b",
+      "infohash_v2": "b3ccedd5e6290c6f69b9ef0784b7d8ee0e85cb62242b68a7ad84567e606763ea",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T23:28:46.518Z",
+      "magnet": "magnet:?xt=urn:btih:e74e6fbd8980598a56d74493d6b08113eee0cc5b&xt=urn:btmh:1220b3ccedd5e6290c6f69b9ef0784b7d8ee0e85cb62242b68a7ad84567e606763ea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fychafiqui%2Fwhisper-small-darija%2F427dad2dcf36bc84e89f08d23bb0f22137c69676%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e74e6fbd8980598a56d74493d6b08113eee0cc5b&xt=urn:btmh:1220b3ccedd5e6290c6f69b9ef0784b7d8ee0e85cb62242b68a7ad84567e606763ea&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fychafiqui%2Fwhisper-small-darija%2F427dad2dcf36bc84e89f08d23bb0f22137c69676%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zephel01/Qwen4-35B-A3B-ja-clean-GGUF",
+  "fetched_at": "2026-12-19T09:18:55.922851+00:00",
+  "owner": "zephel01",
+  "model": "Qwen4-35B-A3B-ja-clean-GGUF",
+  "swarms": [
+    {
+      "id": "bb4f28b3-57f5-4006-ab21-f977235fdefc",
+      "revision": "407c66ee91a39f210e7440f48e9e0cb77e6a0af4",
+      "magnet": "magnet:?xt=urn:btih:36a6bdeab5b7c2c61d112464047fba6553883a2e&xt=urn:btmh:1220721c45823c88a74b57b64949069e275cdc2f321b825aac6db04184a88a22a868&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FQwen4-35B-A3B-ja-clean-GGUF%2F407c66ee91a39f210e7440f48e9e0cb77e6a0af4%2F",
+      "infohash": "36a6bdeab5b7c2c61d112464047fba6553883a2e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T06:14:06.107Z",
+      "infohashV2": "721c45823c88a74b57b64949069e275cdc2f321b825aac6db04184a88a22a868",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "407c66ee91a39f210e7440f48e9e0cb77e6a0af4",
+      "infohash": "36a6bdeab5b7c2c61d112464047fba6553883a2e",
+      "infohash_v2": "721c45823c88a74b57b64949069e275cdc2f321b825aac6db04184a88a22a868",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T06:14:06.107Z",
+      "magnet": "magnet:?xt=urn:btih:36a6bdeab5b7c2c61d112464047fba6553883a2e&xt=urn:btmh:1220721c45823c88a74b57b64949069e275cdc2f321b825aac6db04184a88a22a868&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FQwen4-35B-A3B-ja-clean-GGUF%2F407c66ee91a39f210e7440f48e9e0cb77e6a0af4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:36a6bdeab5b7c2c61d112464047fba6553883a2e&xt=urn:btmh:1220721c45823c88a74b57b64949069e275cdc2f321b825aac6db04184a88a22a868&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzephel01%2FQwen4-35B-A3B-ja-clean-GGUF%2F407c66ee91a39f210e7440f48e9e0cb77e6a0af4%2F"
+  ],
+  "torrents": []
+}

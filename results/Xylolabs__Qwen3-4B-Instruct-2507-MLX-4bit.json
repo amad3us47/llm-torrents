@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-4B-Instruct-2507-MLX-4bit",
+  "fetched_at": "2026-12-19T06:08:23.537998+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-4B-Instruct-2507-MLX-4bit",
+  "swarms": [
+    {
+      "id": "46645981-2f6a-464f-9c78-52fccce4c482",
+      "revision": "7ccf74eb0a9dfae7ec40eaeb562bcc5c971341de",
+      "magnet": "magnet:?xt=urn:btih:3dcedb1c4cb39a0926be3256806146e931e35852&xt=urn:btmh:12206809a0e5e93e9c8ba87da22f5700233dfe5a15acccb7821b497108211397fd9b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Instruct-2507-MLX-4bit%2F7ccf74eb0a9dfae7ec40eaeb562bcc5c971341de%2F",
+      "infohash": "3dcedb1c4cb39a0926be3256806146e931e35852",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T14:04:51.989Z",
+      "infohashV2": "6809a0e5e93e9c8ba87da22f5700233dfe5a15acccb7821b497108211397fd9b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7ccf74eb0a9dfae7ec40eaeb562bcc5c971341de",
+      "infohash": "3dcedb1c4cb39a0926be3256806146e931e35852",
+      "infohash_v2": "6809a0e5e93e9c8ba87da22f5700233dfe5a15acccb7821b497108211397fd9b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T14:04:51.989Z",
+      "magnet": "magnet:?xt=urn:btih:3dcedb1c4cb39a0926be3256806146e931e35852&xt=urn:btmh:12206809a0e5e93e9c8ba87da22f5700233dfe5a15acccb7821b497108211397fd9b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Instruct-2507-MLX-4bit%2F7ccf74eb0a9dfae7ec40eaeb562bcc5c971341de%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3dcedb1c4cb39a0926be3256806146e931e35852&xt=urn:btmh:12206809a0e5e93e9c8ba87da22f5700233dfe5a15acccb7821b497108211397fd9b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-4B-Instruct-2507-MLX-4bit%2F7ccf74eb0a9dfae7ec40eaeb562bcc5c971341de%2F"
+  ],
+  "torrents": []
+}

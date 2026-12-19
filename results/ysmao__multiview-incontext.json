@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysmao/multiview-incontext",
+  "fetched_at": "2026-12-19T08:12:10.881276+00:00",
+  "owner": "ysmao",
+  "model": "multiview-incontext",
+  "swarms": [
+    {
+      "id": "9ac299db-b706-4867-ae7d-904d27e5d187",
+      "revision": "f9559220bec7d2af68926c86ade3257addc05fda",
+      "magnet": "magnet:?xt=urn:btih:8508c081c843f718898f8bf60bcd2b93ffa45949&xt=urn:btmh:1220ae8c1fefdc4d7fd580091100c49e149ee509c8b0d0bfd0fcb1cbd39a6c6b0e0b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysmao%2Fmultiview-incontext%2Ff9559220bec7d2af68926c86ade3257addc05fda%2F",
+      "infohash": "8508c081c843f718898f8bf60bcd2b93ffa45949",
+      "license": "mit",
+      "reviewedAt": "2026-12-01T04:00:59.914Z",
+      "infohashV2": "ae8c1fefdc4d7fd580091100c49e149ee509c8b0d0bfd0fcb1cbd39a6c6b0e0b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f9559220bec7d2af68926c86ade3257addc05fda",
+      "infohash": "8508c081c843f718898f8bf60bcd2b93ffa45949",
+      "infohash_v2": "ae8c1fefdc4d7fd580091100c49e149ee509c8b0d0bfd0fcb1cbd39a6c6b0e0b",
+      "license": "mit",
+      "reviewed_at": "2026-12-01T04:00:59.914Z",
+      "magnet": "magnet:?xt=urn:btih:8508c081c843f718898f8bf60bcd2b93ffa45949&xt=urn:btmh:1220ae8c1fefdc4d7fd580091100c49e149ee509c8b0d0bfd0fcb1cbd39a6c6b0e0b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysmao%2Fmultiview-incontext%2Ff9559220bec7d2af68926c86ade3257addc05fda%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8508c081c843f718898f8bf60bcd2b93ffa45949&xt=urn:btmh:1220ae8c1fefdc4d7fd580091100c49e149ee509c8b0d0bfd0fcb1cbd39a6c6b0e0b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysmao%2Fmultiview-incontext%2Ff9559220bec7d2af68926c86ade3257addc05fda%2F"
+  ],
+  "torrents": []
+}

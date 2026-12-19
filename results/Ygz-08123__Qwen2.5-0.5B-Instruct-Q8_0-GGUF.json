@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Ygz-08123/Qwen2.5-0.5B-Instruct-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T07:12:49.978994+00:00",
+  "owner": "Ygz-08123",
+  "model": "Qwen2.5-0.5B-Instruct-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "bc4a7786-d11b-451b-a833-69f0110a520c",
+      "revision": "c5d4246ad8a099ffa62f616b407b87709d7e271a",
+      "magnet": "magnet:?xt=urn:btih:d10d06cb0bfbadca0a48a0dd5cbd8e8a3572f403&xt=urn:btmh:122083f9cc692f7a23073b3b17df4da5de950791dfdc475ea714fc37c168269a37c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYgz-08123%2FQwen2.5-0.5B-Instruct-Q8_0-GGUF%2Fc5d4246ad8a099ffa62f616b407b87709d7e271a%2F",
+      "infohash": "d10d06cb0bfbadca0a48a0dd5cbd8e8a3572f403",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T17:56:11.267Z",
+      "infohashV2": "83f9cc692f7a23073b3b17df4da5de950791dfdc475ea714fc37c168269a37c0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c5d4246ad8a099ffa62f616b407b87709d7e271a",
+      "infohash": "d10d06cb0bfbadca0a48a0dd5cbd8e8a3572f403",
+      "infohash_v2": "83f9cc692f7a23073b3b17df4da5de950791dfdc475ea714fc37c168269a37c0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T17:56:11.267Z",
+      "magnet": "magnet:?xt=urn:btih:d10d06cb0bfbadca0a48a0dd5cbd8e8a3572f403&xt=urn:btmh:122083f9cc692f7a23073b3b17df4da5de950791dfdc475ea714fc37c168269a37c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYgz-08123%2FQwen2.5-0.5B-Instruct-Q8_0-GGUF%2Fc5d4246ad8a099ffa62f616b407b87709d7e271a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d10d06cb0bfbadca0a48a0dd5cbd8e8a3572f403&xt=urn:btmh:122083f9cc692f7a23073b3b17df4da5de950791dfdc475ea714fc37c168269a37c0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYgz-08123%2FQwen2.5-0.5B-Instruct-Q8_0-GGUF%2Fc5d4246ad8a099ffa62f616b407b87709d7e271a%2F"
+  ],
+  "torrents": []
+}

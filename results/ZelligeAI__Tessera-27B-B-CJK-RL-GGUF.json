@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZelligeAI/Tessera-27B-B-CJK-RL-GGUF",
+  "fetched_at": "2026-12-19T09:10:45.874302+00:00",
+  "owner": "ZelligeAI",
+  "model": "Tessera-27B-B-CJK-RL-GGUF",
+  "swarms": [
+    {
+      "id": "f058ba05-016e-49ef-9c5c-f119a52fbe2c",
+      "revision": "616c2bafcd42edd3c936d8180ba6a82610cae093",
+      "magnet": "magnet:?xt=urn:btih:9efc70eddca87e53aaeebbf8ed0215d3dd59e18c&xt=urn:btmh:1220e340db6bf43ff62675c9a18747bfef90825e538009249c527eeb79b446039e64&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZelligeAI%2FTessera-27B-B-CJK-RL-GGUF%2F616c2bafcd42edd3c936d8180ba6a82610cae093%2F",
+      "infohash": "9efc70eddca87e53aaeebbf8ed0215d3dd59e18c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T17:11:14.665Z",
+      "infohashV2": "e340db6bf43ff62675c9a18747bfef90825e538009249c527eeb79b446039e64",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "616c2bafcd42edd3c936d8180ba6a82610cae093",
+      "infohash": "9efc70eddca87e53aaeebbf8ed0215d3dd59e18c",
+      "infohash_v2": "e340db6bf43ff62675c9a18747bfef90825e538009249c527eeb79b446039e64",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T17:11:14.665Z",
+      "magnet": "magnet:?xt=urn:btih:9efc70eddca87e53aaeebbf8ed0215d3dd59e18c&xt=urn:btmh:1220e340db6bf43ff62675c9a18747bfef90825e538009249c527eeb79b446039e64&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZelligeAI%2FTessera-27B-B-CJK-RL-GGUF%2F616c2bafcd42edd3c936d8180ba6a82610cae093%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9efc70eddca87e53aaeebbf8ed0215d3dd59e18c&xt=urn:btmh:1220e340db6bf43ff62675c9a18747bfef90825e538009249c527eeb79b446039e64&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZelligeAI%2FTessera-27B-B-CJK-RL-GGUF%2F616c2bafcd42edd3c936d8180ba6a82610cae093%2F"
+  ],
+  "torrents": []
+}

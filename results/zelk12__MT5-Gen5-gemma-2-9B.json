@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zelk12/MT5-Gen5-gemma-2-9B",
+  "fetched_at": "2026-12-19T09:10:13.789979+00:00",
+  "owner": "zelk12",
+  "model": "MT5-Gen5-gemma-2-9B",
+  "swarms": [
+    {
+      "id": "bfcb645e-33d6-48b4-932f-1d411ec2738b",
+      "revision": "d1f68652d7dda810da8207a371d26376c6a6e847",
+      "magnet": "",
+      "infohash": "91f5b55fed24bbc461953656183d6bf8cbfb0d81",
+      "license": "gemma",
+      "reviewedAt": "2026-12-15T06:25:05.896Z",
+      "infohashV2": "ec4cbc009ac7d8351bc71c0118e4dd1c3496fcc92ee6d41fa8f9b245306a418e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d1f68652d7dda810da8207a371d26376c6a6e847",
+      "infohash": "91f5b55fed24bbc461953656183d6bf8cbfb0d81",
+      "infohash_v2": "ec4cbc009ac7d8351bc71c0118e4dd1c3496fcc92ee6d41fa8f9b245306a418e",
+      "license": "gemma",
+      "reviewed_at": "2026-12-15T06:25:05.896Z",
+      "magnet": "magnet:?xt=urn:btih:91f5b55fed24bbc461953656183d6bf8cbfb0d81&dn=MT5-Gen5-gemma-2-9B"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:91f5b55fed24bbc461953656183d6bf8cbfb0d81&dn=MT5-Gen5-gemma-2-9B"
+  ],
+  "torrents": []
+}

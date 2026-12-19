@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ytu-ce-cosmos/turkish-tiny-bert-uncased",
+  "fetched_at": "2026-12-19T08:19:54.213920+00:00",
+  "owner": "ytu-ce-cosmos",
+  "model": "turkish-tiny-bert-uncased",
+  "swarms": [
+    {
+      "id": "f828225a-ec77-4ce0-b883-8c61838a80a6",
+      "revision": "208794046047fc7445f7a4179636423802691268",
+      "magnet": "magnet:?xt=urn:btih:0d9e787b93af501ea7e6bdb405e89ef16dd03c81&xt=urn:btmh:1220211d92cfbcef343a1a8a3ed026f399da75e1bfae212d417e8aacf0ddd5323756&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-tiny-bert-uncased%2F208794046047fc7445f7a4179636423802691268%2F",
+      "infohash": "0d9e787b93af501ea7e6bdb405e89ef16dd03c81",
+      "license": "mit",
+      "reviewedAt": "2026-10-11T08:38:30.725Z",
+      "infohashV2": "211d92cfbcef343a1a8a3ed026f399da75e1bfae212d417e8aacf0ddd5323756",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "208794046047fc7445f7a4179636423802691268",
+      "infohash": "0d9e787b93af501ea7e6bdb405e89ef16dd03c81",
+      "infohash_v2": "211d92cfbcef343a1a8a3ed026f399da75e1bfae212d417e8aacf0ddd5323756",
+      "license": "mit",
+      "reviewed_at": "2026-10-11T08:38:30.725Z",
+      "magnet": "magnet:?xt=urn:btih:0d9e787b93af501ea7e6bdb405e89ef16dd03c81&xt=urn:btmh:1220211d92cfbcef343a1a8a3ed026f399da75e1bfae212d417e8aacf0ddd5323756&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-tiny-bert-uncased%2F208794046047fc7445f7a4179636423802691268%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0d9e787b93af501ea7e6bdb405e89ef16dd03c81&xt=urn:btmh:1220211d92cfbcef343a1a8a3ed026f399da75e1bfae212d417e8aacf0ddd5323756&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fytu-ce-cosmos%2Fturkish-tiny-bert-uncased%2F208794046047fc7445f7a4179636423802691268%2F"
+  ],
+  "torrents": []
+}

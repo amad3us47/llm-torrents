@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yhavinga/dmbert-144m-mc4",
+  "fetched_at": "2026-12-19T07:13:00.510771+00:00",
+  "owner": "yhavinga",
+  "model": "dmbert-144m-mc4",
+  "swarms": [
+    {
+      "id": "652bccc5-5648-4907-af6e-7c639e8aaaf7",
+      "revision": "2378feb8f07b62910e9fd790424de38899b97028",
+      "magnet": "magnet:?xt=urn:btih:52ea0cdaaa853c1a440e1d7b70f7f4909ffac7a1&xt=urn:btmh:1220f4275de9bb2404ff2ec8a1c9bd9b338d4259592c029c6128f9d6901d546ca0ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Fdmbert-144m-mc4%2F2378feb8f07b62910e9fd790424de38899b97028%2F",
+      "infohash": "52ea0cdaaa853c1a440e1d7b70f7f4909ffac7a1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T02:24:42.175Z",
+      "infohashV2": "f4275de9bb2404ff2ec8a1c9bd9b338d4259592c029c6128f9d6901d546ca0ad",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2378feb8f07b62910e9fd790424de38899b97028",
+      "infohash": "52ea0cdaaa853c1a440e1d7b70f7f4909ffac7a1",
+      "infohash_v2": "f4275de9bb2404ff2ec8a1c9bd9b338d4259592c029c6128f9d6901d546ca0ad",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T02:24:42.175Z",
+      "magnet": "magnet:?xt=urn:btih:52ea0cdaaa853c1a440e1d7b70f7f4909ffac7a1&xt=urn:btmh:1220f4275de9bb2404ff2ec8a1c9bd9b338d4259592c029c6128f9d6901d546ca0ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Fdmbert-144m-mc4%2F2378feb8f07b62910e9fd790424de38899b97028%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:52ea0cdaaa853c1a440e1d7b70f7f4909ffac7a1&xt=urn:btmh:1220f4275de9bb2404ff2ec8a1c9bd9b338d4259592c029c6128f9d6901d546ca0ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyhavinga%2Fdmbert-144m-mc4%2F2378feb8f07b62910e9fd790424de38899b97028%2F"
+  ],
+  "torrents": []
+}

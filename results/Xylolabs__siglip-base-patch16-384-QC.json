@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/siglip-base-patch16-384-QC",
+  "fetched_at": "2026-12-19T06:16:15.849638+00:00",
+  "owner": "Xylolabs",
+  "model": "siglip-base-patch16-384-QC",
+  "swarms": [
+    {
+      "id": "71bfa7f2-c81e-4093-a4dd-295828892d47",
+      "revision": "0b6ee2fba0694e948f491d7fb59873daaddd9a69",
+      "magnet": "magnet:?xt=urn:btih:ce9899433fb74bf19bcba60435fd2f0f222b13fd&xt=urn:btmh:1220ecffe76b49b005248d74d89fb41c3d7ff24973e040acd25214bd97ad22098e3b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fsiglip-base-patch16-384-QC%2F0b6ee2fba0694e948f491d7fb59873daaddd9a69%2F",
+      "infohash": "ce9899433fb74bf19bcba60435fd2f0f222b13fd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T22:14:48.734Z",
+      "infohashV2": "ecffe76b49b005248d74d89fb41c3d7ff24973e040acd25214bd97ad22098e3b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0b6ee2fba0694e948f491d7fb59873daaddd9a69",
+      "infohash": "ce9899433fb74bf19bcba60435fd2f0f222b13fd",
+      "infohash_v2": "ecffe76b49b005248d74d89fb41c3d7ff24973e040acd25214bd97ad22098e3b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T22:14:48.734Z",
+      "magnet": "magnet:?xt=urn:btih:ce9899433fb74bf19bcba60435fd2f0f222b13fd&xt=urn:btmh:1220ecffe76b49b005248d74d89fb41c3d7ff24973e040acd25214bd97ad22098e3b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fsiglip-base-patch16-384-QC%2F0b6ee2fba0694e948f491d7fb59873daaddd9a69%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ce9899433fb74bf19bcba60435fd2f0f222b13fd&xt=urn:btmh:1220ecffe76b49b005248d74d89fb41c3d7ff24973e040acd25214bd97ad22098e3b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fsiglip-base-patch16-384-QC%2F0b6ee2fba0694e948f491d7fb59873daaddd9a69%2F"
+  ],
+  "torrents": []
+}

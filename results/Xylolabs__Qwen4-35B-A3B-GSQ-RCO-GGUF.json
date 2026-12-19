@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "fetched_at": "2026-12-19T06:13:40.934067+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "swarms": [
+    {
+      "id": "c39a739a-54e2-4cd8-9e27-dac03354930b",
+      "revision": "fe7c9af270411b282940b182bea23dc01e0b8233",
+      "magnet": "magnet:?xt=urn:btih:3cab0111cffa89beb33ec75f8b28f7d5135bf456&xt=urn:btmh:12200268a56399f34d46768b20f93694d71bf1f841ae8a0befbc694c7e9c1439e030&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen4-35B-A3B-GSQ-RCO-GGUF%2Ffe7c9af270411b282940b182bea23dc01e0b8233%2F",
+      "infohash": "3cab0111cffa89beb33ec75f8b28f7d5135bf456",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-17T12:35:29.465Z",
+      "infohashV2": "0268a56399f34d46768b20f93694d71bf1f841ae8a0befbc694c7e9c1439e030",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fe7c9af270411b282940b182bea23dc01e0b8233",
+      "infohash": "3cab0111cffa89beb33ec75f8b28f7d5135bf456",
+      "infohash_v2": "0268a56399f34d46768b20f93694d71bf1f841ae8a0befbc694c7e9c1439e030",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-17T12:35:29.465Z",
+      "magnet": "magnet:?xt=urn:btih:3cab0111cffa89beb33ec75f8b28f7d5135bf456&xt=urn:btmh:12200268a56399f34d46768b20f93694d71bf1f841ae8a0befbc694c7e9c1439e030&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen4-35B-A3B-GSQ-RCO-GGUF%2Ffe7c9af270411b282940b182bea23dc01e0b8233%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3cab0111cffa89beb33ec75f8b28f7d5135bf456&xt=urn:btmh:12200268a56399f34d46768b20f93694d71bf1f841ae8a0befbc694c7e9c1439e030&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen4-35B-A3B-GSQ-RCO-GGUF%2Ffe7c9af270411b282940b182bea23dc01e0b8233%2F"
+  ],
+  "torrents": []
+}

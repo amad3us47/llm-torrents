@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeroAgency/Mistral-Small-3.1-24B-Instruct-2503-hf",
+  "fetched_at": "2026-12-19T09:20:47.063149+00:00",
+  "owner": "ZeroAgency",
+  "model": "Mistral-Small-3.1-24B-Instruct-2503-hf",
+  "swarms": [
+    {
+      "id": "384332a6-3890-44a3-9ece-7a95a3ae1ecb",
+      "revision": "8f787190232922ae904ec5f387f2347ad99e12be",
+      "magnet": "magnet:?xt=urn:btih:9c7fa8d1fcaf5e2b163da4d90a86dcb441d0c7b6&xt=urn:btmh:1220711a2942a31c5aae7a942d13d85dacc77f76230a47f20b85289d7266b50a9cc8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2FMistral-Small-3.1-24B-Instruct-2503-hf%2F8f787190232922ae904ec5f387f2347ad99e12be%2F",
+      "infohash": "9c7fa8d1fcaf5e2b163da4d90a86dcb441d0c7b6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T11:31:42.790Z",
+      "infohashV2": "711a2942a31c5aae7a942d13d85dacc77f76230a47f20b85289d7266b50a9cc8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8f787190232922ae904ec5f387f2347ad99e12be",
+      "infohash": "9c7fa8d1fcaf5e2b163da4d90a86dcb441d0c7b6",
+      "infohash_v2": "711a2942a31c5aae7a942d13d85dacc77f76230a47f20b85289d7266b50a9cc8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T11:31:42.790Z",
+      "magnet": "magnet:?xt=urn:btih:9c7fa8d1fcaf5e2b163da4d90a86dcb441d0c7b6&xt=urn:btmh:1220711a2942a31c5aae7a942d13d85dacc77f76230a47f20b85289d7266b50a9cc8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2FMistral-Small-3.1-24B-Instruct-2503-hf%2F8f787190232922ae904ec5f387f2347ad99e12be%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9c7fa8d1fcaf5e2b163da4d90a86dcb441d0c7b6&xt=urn:btmh:1220711a2942a31c5aae7a942d13d85dacc77f76230a47f20b85289d7266b50a9cc8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroAgency%2FMistral-Small-3.1-24B-Instruct-2503-hf%2F8f787190232922ae904ec5f387f2347ad99e12be%2F"
+  ],
+  "torrents": []
+}

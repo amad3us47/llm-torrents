@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yukiworks/gemma-4-31B-it-heretic-NSFW",
+  "fetched_at": "2026-12-19T08:32:08.403560+00:00",
+  "owner": "yukiworks",
+  "model": "gemma-4-31B-it-heretic-NSFW",
+  "swarms": [
+    {
+      "id": "fb42b2b0-f787-473a-85e7-a3c4dcc8acf4",
+      "revision": "62e15059180460db302d82d50403fb842297ff91",
+      "magnet": "magnet:?xt=urn:btih:679087e730541b05f2ceee4202486face60014f4&xt=urn:btmh:12203058ebc16c66a6183650bf9434d4c7b9a9d37de1c7e5ef266262cf915f015494&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2Fgemma-4-31B-it-heretic-NSFW%2F62e15059180460db302d82d50403fb842297ff91%2F",
+      "infohash": "679087e730541b05f2ceee4202486face60014f4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T22:54:27.718Z",
+      "infohashV2": "3058ebc16c66a6183650bf9434d4c7b9a9d37de1c7e5ef266262cf915f015494",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "62e15059180460db302d82d50403fb842297ff91",
+      "infohash": "679087e730541b05f2ceee4202486face60014f4",
+      "infohash_v2": "3058ebc16c66a6183650bf9434d4c7b9a9d37de1c7e5ef266262cf915f015494",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T22:54:27.718Z",
+      "magnet": "magnet:?xt=urn:btih:679087e730541b05f2ceee4202486face60014f4&xt=urn:btmh:12203058ebc16c66a6183650bf9434d4c7b9a9d37de1c7e5ef266262cf915f015494&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2Fgemma-4-31B-it-heretic-NSFW%2F62e15059180460db302d82d50403fb842297ff91%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:679087e730541b05f2ceee4202486face60014f4&xt=urn:btmh:12203058ebc16c66a6183650bf9434d4c7b9a9d37de1c7e5ef266262cf915f015494&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyukiworks%2Fgemma-4-31B-it-heretic-NSFW%2F62e15059180460db302d82d50403fb842297ff91%2F"
+  ],
+  "torrents": []
+}

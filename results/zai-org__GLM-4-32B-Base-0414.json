@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/GLM-4-32B-Base-0414",
+  "fetched_at": "2026-12-19T08:53:55.855128+00:00",
+  "owner": "zai-org",
+  "model": "GLM-4-32B-Base-0414",
+  "swarms": [
+    {
+      "id": "f246bc15-32b7-46a9-9136-1f9759ffe019",
+      "revision": "7675abea82951aaaedeb19014bab4e8f88c2d7a5",
+      "magnet": "magnet:?xt=urn:btih:df79a831cc8e88a29354e82d071abfc27563f068&xt=urn:btmh:122006e8369c8fc9daca3244e55aa57ac39fa5aeb2b96c9045cb6f56abb9949dffac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4-32B-Base-0414%2F7675abea82951aaaedeb19014bab4e8f88c2d7a5%2F",
+      "infohash": "df79a831cc8e88a29354e82d071abfc27563f068",
+      "license": "mit",
+      "reviewedAt": "2026-11-30T05:07:41.606Z",
+      "infohashV2": "06e8369c8fc9daca3244e55aa57ac39fa5aeb2b96c9045cb6f56abb9949dffac",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7675abea82951aaaedeb19014bab4e8f88c2d7a5",
+      "infohash": "df79a831cc8e88a29354e82d071abfc27563f068",
+      "infohash_v2": "06e8369c8fc9daca3244e55aa57ac39fa5aeb2b96c9045cb6f56abb9949dffac",
+      "license": "mit",
+      "reviewed_at": "2026-11-30T05:07:41.606Z",
+      "magnet": "magnet:?xt=urn:btih:df79a831cc8e88a29354e82d071abfc27563f068&xt=urn:btmh:122006e8369c8fc9daca3244e55aa57ac39fa5aeb2b96c9045cb6f56abb9949dffac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4-32B-Base-0414%2F7675abea82951aaaedeb19014bab4e8f88c2d7a5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:df79a831cc8e88a29354e82d071abfc27563f068&xt=urn:btmh:122006e8369c8fc9daca3244e55aa57ac39fa5aeb2b96c9045cb6f56abb9949dffac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzai-org%2FGLM-4-32B-Base-0414%2F7675abea82951aaaedeb19014bab4e8f88c2d7a5%2F"
+  ],
+  "torrents": []
+}

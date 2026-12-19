@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosefw/modernbert-medium-amharic-50k",
+  "fetched_at": "2026-12-19T07:45:15.325184+00:00",
+  "owner": "yosefw",
+  "model": "modernbert-medium-amharic-50k",
+  "swarms": [
+    {
+      "id": "28b9c47a-3dbf-4a0f-bdfa-1234ccddfff7",
+      "revision": "10f05770742d4971a8f99f6c9834213a9c90b5e0",
+      "magnet": "magnet:?xt=urn:btih:21f41de33e52d2892ea1e11ff8264449806202a6&xt=urn:btmh:12200bd0886c2ce486005ee960e7576415b87dd56d83f68da4db1c8a59238f10483e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Fmodernbert-medium-amharic-50k%2F10f05770742d4971a8f99f6c9834213a9c90b5e0%2F",
+      "infohash": "21f41de33e52d2892ea1e11ff8264449806202a6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T09:19:35.578Z",
+      "infohashV2": "0bd0886c2ce486005ee960e7576415b87dd56d83f68da4db1c8a59238f10483e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "10f05770742d4971a8f99f6c9834213a9c90b5e0",
+      "infohash": "21f41de33e52d2892ea1e11ff8264449806202a6",
+      "infohash_v2": "0bd0886c2ce486005ee960e7576415b87dd56d83f68da4db1c8a59238f10483e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T09:19:35.578Z",
+      "magnet": "magnet:?xt=urn:btih:21f41de33e52d2892ea1e11ff8264449806202a6&xt=urn:btmh:12200bd0886c2ce486005ee960e7576415b87dd56d83f68da4db1c8a59238f10483e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Fmodernbert-medium-amharic-50k%2F10f05770742d4971a8f99f6c9834213a9c90b5e0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:21f41de33e52d2892ea1e11ff8264449806202a6&xt=urn:btmh:12200bd0886c2ce486005ee960e7576415b87dd56d83f68da4db1c8a59238f10483e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Fmodernbert-medium-amharic-50k%2F10f05770742d4971a8f99f6c9834213a9c90b5e0%2F"
+  ],
+  "torrents": []
+}

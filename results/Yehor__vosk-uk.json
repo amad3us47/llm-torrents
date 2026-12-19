@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yehor/vosk-uk",
+  "fetched_at": "2026-12-19T07:03:32.766731+00:00",
+  "owner": "Yehor",
+  "model": "vosk-uk",
+  "swarms": [
+    {
+      "id": "6aeeee5b-af06-4384-a509-1e7d48bed6fd",
+      "revision": "0e2831bbe2b2c76c7d153da5e3fd68f5f65008ba",
+      "magnet": "magnet:?xt=urn:btih:0c18729cbe48eb7aedfac43821cfedd83b064198&xt=urn:btmh:12206aa931056ee89cc6a240848feb49d12c0ba9fef615a4e09abe95b96d60e905b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYehor%2Fvosk-uk%2F0e2831bbe2b2c76c7d153da5e3fd68f5f65008ba%2F",
+      "infohash": "0c18729cbe48eb7aedfac43821cfedd83b064198",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:30:11.780Z",
+      "infohashV2": "6aa931056ee89cc6a240848feb49d12c0ba9fef615a4e09abe95b96d60e905b2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0e2831bbe2b2c76c7d153da5e3fd68f5f65008ba",
+      "infohash": "0c18729cbe48eb7aedfac43821cfedd83b064198",
+      "infohash_v2": "6aa931056ee89cc6a240848feb49d12c0ba9fef615a4e09abe95b96d60e905b2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:30:11.780Z",
+      "magnet": "magnet:?xt=urn:btih:0c18729cbe48eb7aedfac43821cfedd83b064198&xt=urn:btmh:12206aa931056ee89cc6a240848feb49d12c0ba9fef615a4e09abe95b96d60e905b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYehor%2Fvosk-uk%2F0e2831bbe2b2c76c7d153da5e3fd68f5f65008ba%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0c18729cbe48eb7aedfac43821cfedd83b064198&xt=urn:btmh:12206aa931056ee89cc6a240848feb49d12c0ba9fef615a4e09abe95b96d60e905b2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYehor%2Fvosk-uk%2F0e2831bbe2b2c76c7d153da5e3fd68f5f65008ba%2F"
+  ],
+  "torrents": []
+}

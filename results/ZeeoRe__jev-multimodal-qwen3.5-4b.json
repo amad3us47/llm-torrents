@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeeoRe/jev-multimodal-qwen3.5-4b",
+  "fetched_at": "2026-12-19T09:07:33.725662+00:00",
+  "owner": "ZeeoRe",
+  "model": "jev-multimodal-qwen3.5-4b",
+  "swarms": [
+    {
+      "id": "28acaa70-b36d-4ae9-9a04-618f8c0d7fd6",
+      "revision": "f123ea8f42f7c704224fc5e96cd3a50f680d2216",
+      "magnet": "magnet:?xt=urn:btih:2f3bb9032ff9af464ef2b3667d05131e0dc9196f&xt=urn:btmh:12202a288956232c1de1f3e6a0eff3efea18b71e24ba0f8ff1152bcbe24cec239812&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeeoRe%2Fjev-multimodal-qwen3.5-4b%2Ff123ea8f42f7c704224fc5e96cd3a50f680d2216%2F",
+      "infohash": "2f3bb9032ff9af464ef2b3667d05131e0dc9196f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T15:05:40.200Z",
+      "infohashV2": "2a288956232c1de1f3e6a0eff3efea18b71e24ba0f8ff1152bcbe24cec239812",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f123ea8f42f7c704224fc5e96cd3a50f680d2216",
+      "infohash": "2f3bb9032ff9af464ef2b3667d05131e0dc9196f",
+      "infohash_v2": "2a288956232c1de1f3e6a0eff3efea18b71e24ba0f8ff1152bcbe24cec239812",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T15:05:40.200Z",
+      "magnet": "magnet:?xt=urn:btih:2f3bb9032ff9af464ef2b3667d05131e0dc9196f&xt=urn:btmh:12202a288956232c1de1f3e6a0eff3efea18b71e24ba0f8ff1152bcbe24cec239812&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeeoRe%2Fjev-multimodal-qwen3.5-4b%2Ff123ea8f42f7c704224fc5e96cd3a50f680d2216%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2f3bb9032ff9af464ef2b3667d05131e0dc9196f&xt=urn:btmh:12202a288956232c1de1f3e6a0eff3efea18b71e24ba0f8ff1152bcbe24cec239812&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeeoRe%2Fjev-multimodal-qwen3.5-4b%2Ff123ea8f42f7c704224fc5e96cd3a50f680d2216%2F"
+  ],
+  "torrents": []
+}

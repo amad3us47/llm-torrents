@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuashi/voiceassistant-intent-distilbert-clinc150",
+  "fetched_at": "2026-12-19T08:23:35.795773+00:00",
+  "owner": "yuashi",
+  "model": "voiceassistant-intent-distilbert-clinc150",
+  "swarms": [
+    {
+      "id": "5dd87aee-b763-491a-8d0b-0e92e85f30f4",
+      "revision": "0d070a6ae41337dd9db2db1a5d4c000024bbe7bc",
+      "magnet": "magnet:?xt=urn:btih:50f552b3e7c78fed30c9f85dc3a74a834ecda68a&xt=urn:btmh:122003a6a02d43ad7d842633bf162a67975cbb2b4c000b9995e4543651d41c126d82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuashi%2Fvoiceassistant-intent-distilbert-clinc150%2F0d070a6ae41337dd9db2db1a5d4c000024bbe7bc%2F",
+      "infohash": "50f552b3e7c78fed30c9f85dc3a74a834ecda68a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T02:25:33.526Z",
+      "infohashV2": "03a6a02d43ad7d842633bf162a67975cbb2b4c000b9995e4543651d41c126d82",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0d070a6ae41337dd9db2db1a5d4c000024bbe7bc",
+      "infohash": "50f552b3e7c78fed30c9f85dc3a74a834ecda68a",
+      "infohash_v2": "03a6a02d43ad7d842633bf162a67975cbb2b4c000b9995e4543651d41c126d82",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T02:25:33.526Z",
+      "magnet": "magnet:?xt=urn:btih:50f552b3e7c78fed30c9f85dc3a74a834ecda68a&xt=urn:btmh:122003a6a02d43ad7d842633bf162a67975cbb2b4c000b9995e4543651d41c126d82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuashi%2Fvoiceassistant-intent-distilbert-clinc150%2F0d070a6ae41337dd9db2db1a5d4c000024bbe7bc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:50f552b3e7c78fed30c9f85dc3a74a834ecda68a&xt=urn:btmh:122003a6a02d43ad7d842633bf162a67975cbb2b4c000b9995e4543651d41c126d82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuashi%2Fvoiceassistant-intent-distilbert-clinc150%2F0d070a6ae41337dd9db2db1a5d4c000024bbe7bc%2F"
+  ],
+  "torrents": []
+}

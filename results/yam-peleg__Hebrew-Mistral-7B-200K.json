@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yam-peleg/Hebrew-Mistral-7B-200K",
+  "fetched_at": "2026-12-19T06:38:27.611583+00:00",
+  "owner": "yam-peleg",
+  "model": "Hebrew-Mistral-7B-200K",
+  "swarms": [
+    {
+      "id": "70856343-592b-41a6-8830-6e1ea4ad334c",
+      "revision": "7b51c7b31e3d9e29ea964c579a45233cfad255fe",
+      "magnet": "magnet:?xt=urn:btih:d2c7ac9303aef131132f24b4acd2da8d5ae52c2f&xt=urn:btmh:1220149ce019d5ce593e91c91428aea3e4dde2d283f35c343b3820037e8f13882887&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyam-peleg%2FHebrew-Mistral-7B-200K%2F7b51c7b31e3d9e29ea964c579a45233cfad255fe%2F",
+      "infohash": "d2c7ac9303aef131132f24b4acd2da8d5ae52c2f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T01:01:48.288Z",
+      "infohashV2": "149ce019d5ce593e91c91428aea3e4dde2d283f35c343b3820037e8f13882887",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7b51c7b31e3d9e29ea964c579a45233cfad255fe",
+      "infohash": "d2c7ac9303aef131132f24b4acd2da8d5ae52c2f",
+      "infohash_v2": "149ce019d5ce593e91c91428aea3e4dde2d283f35c343b3820037e8f13882887",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T01:01:48.288Z",
+      "magnet": "magnet:?xt=urn:btih:d2c7ac9303aef131132f24b4acd2da8d5ae52c2f&xt=urn:btmh:1220149ce019d5ce593e91c91428aea3e4dde2d283f35c343b3820037e8f13882887&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyam-peleg%2FHebrew-Mistral-7B-200K%2F7b51c7b31e3d9e29ea964c579a45233cfad255fe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d2c7ac9303aef131132f24b4acd2da8d5ae52c2f&xt=urn:btmh:1220149ce019d5ce593e91c91428aea3e4dde2d283f35c343b3820037e8f13882887&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyam-peleg%2FHebrew-Mistral-7B-200K%2F7b51c7b31e3d9e29ea964c579a45233cfad255fe%2F"
+  ],
+  "torrents": []
+}

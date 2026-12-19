@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yosefw/gte-multilingual-base-finetuned-amharic",
+  "fetched_at": "2026-12-19T07:45:06.822800+00:00",
+  "owner": "yosefw",
+  "model": "gte-multilingual-base-finetuned-amharic",
+  "swarms": [
+    {
+      "id": "d339ee84-07b0-4303-bc00-a8eac62cb9e6",
+      "revision": "9163bd072feb87e523676bf0b3052ff37ac7877c",
+      "magnet": "magnet:?xt=urn:btih:a1a925ce56e00200abfa007e4db7afc557e88ff3&xt=urn:btmh:1220ddf7b71756c6dbc00eb618315a26e76d4f824c0e34c0b90b2892fa920eff31bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Fgte-multilingual-base-finetuned-amharic%2F9163bd072feb87e523676bf0b3052ff37ac7877c%2F",
+      "infohash": "a1a925ce56e00200abfa007e4db7afc557e88ff3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:15:18.109Z",
+      "infohashV2": "ddf7b71756c6dbc00eb618315a26e76d4f824c0e34c0b90b2892fa920eff31bf",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9163bd072feb87e523676bf0b3052ff37ac7877c",
+      "infohash": "a1a925ce56e00200abfa007e4db7afc557e88ff3",
+      "infohash_v2": "ddf7b71756c6dbc00eb618315a26e76d4f824c0e34c0b90b2892fa920eff31bf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:15:18.109Z",
+      "magnet": "magnet:?xt=urn:btih:a1a925ce56e00200abfa007e4db7afc557e88ff3&xt=urn:btmh:1220ddf7b71756c6dbc00eb618315a26e76d4f824c0e34c0b90b2892fa920eff31bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Fgte-multilingual-base-finetuned-amharic%2F9163bd072feb87e523676bf0b3052ff37ac7877c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a1a925ce56e00200abfa007e4db7afc557e88ff3&xt=urn:btmh:1220ddf7b71756c6dbc00eb618315a26e76d4f824c0e34c0b90b2892fa920eff31bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyosefw%2Fgte-multilingual-base-finetuned-amharic%2F9163bd072feb87e523676bf0b3052ff37ac7877c%2F"
+  ],
+  "torrents": []
+}

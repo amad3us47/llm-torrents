@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yunseokj/ddpm-butterflies-128",
+  "fetched_at": "2026-12-19T08:34:43.532125+00:00",
+  "owner": "yunseokj",
+  "model": "ddpm-butterflies-128",
+  "swarms": [
+    {
+      "id": "1c501cd2-3302-4c2b-903c-93c78579df63",
+      "revision": "a006a7687cfacb09e3176b691db11ffe7abba4c0",
+      "magnet": "magnet:?xt=urn:btih:5cb48869671dcfaa4c1e1daf2f4c1e9d6fb4a90e&xt=urn:btmh:12203c1759ecdcad8f4d971376bf6250ac2aea4ad3461e15c7c860c33f190936dcb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunseokj%2Fddpm-butterflies-128%2Fa006a7687cfacb09e3176b691db11ffe7abba4c0%2F",
+      "infohash": "5cb48869671dcfaa4c1e1daf2f4c1e9d6fb4a90e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T23:34:34.006Z",
+      "infohashV2": "3c1759ecdcad8f4d971376bf6250ac2aea4ad3461e15c7c860c33f190936dcb1",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a006a7687cfacb09e3176b691db11ffe7abba4c0",
+      "infohash": "5cb48869671dcfaa4c1e1daf2f4c1e9d6fb4a90e",
+      "infohash_v2": "3c1759ecdcad8f4d971376bf6250ac2aea4ad3461e15c7c860c33f190936dcb1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T23:34:34.006Z",
+      "magnet": "magnet:?xt=urn:btih:5cb48869671dcfaa4c1e1daf2f4c1e9d6fb4a90e&xt=urn:btmh:12203c1759ecdcad8f4d971376bf6250ac2aea4ad3461e15c7c860c33f190936dcb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunseokj%2Fddpm-butterflies-128%2Fa006a7687cfacb09e3176b691db11ffe7abba4c0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5cb48869671dcfaa4c1e1daf2f4c1e9d6fb4a90e&xt=urn:btmh:12203c1759ecdcad8f4d971376bf6250ac2aea4ad3461e15c7c860c33f190936dcb1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyunseokj%2Fddpm-butterflies-128%2Fa006a7687cfacb09e3176b691db11ffe7abba4c0%2F"
+  ],
+  "torrents": []
+}

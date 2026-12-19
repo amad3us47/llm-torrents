@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuiseki/tinyllama-ja-wikipedia-1.5T-v0.1",
+  "fetched_at": "2026-12-19T08:29:41.259398+00:00",
+  "owner": "yuiseki",
+  "model": "tinyllama-ja-wikipedia-1.5T-v0.1",
+  "swarms": [
+    {
+      "id": "07f8bfea-1da4-4faf-bcb7-e298dcf90071",
+      "revision": "e09370c5afe8e9de61a56d92ecfc5e6f120989c1",
+      "magnet": "magnet:?xt=urn:btih:4aa152208e8b4cebb5c857335531f86cdd72555a&xt=urn:btmh:12208ace1ce33278a637446d5dd97bcecca31072a4fbd48d681d7364364550eecaf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Ftinyllama-ja-wikipedia-1.5T-v0.1%2Fe09370c5afe8e9de61a56d92ecfc5e6f120989c1%2F",
+      "infohash": "4aa152208e8b4cebb5c857335531f86cdd72555a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T21:38:35.617Z",
+      "infohashV2": "8ace1ce33278a637446d5dd97bcecca31072a4fbd48d681d7364364550eecaf9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e09370c5afe8e9de61a56d92ecfc5e6f120989c1",
+      "infohash": "4aa152208e8b4cebb5c857335531f86cdd72555a",
+      "infohash_v2": "8ace1ce33278a637446d5dd97bcecca31072a4fbd48d681d7364364550eecaf9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T21:38:35.617Z",
+      "magnet": "magnet:?xt=urn:btih:4aa152208e8b4cebb5c857335531f86cdd72555a&xt=urn:btmh:12208ace1ce33278a637446d5dd97bcecca31072a4fbd48d681d7364364550eecaf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Ftinyllama-ja-wikipedia-1.5T-v0.1%2Fe09370c5afe8e9de61a56d92ecfc5e6f120989c1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4aa152208e8b4cebb5c857335531f86cdd72555a&xt=urn:btmh:12208ace1ce33278a637446d5dd97bcecca31072a4fbd48d681d7364364550eecaf9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuiseki%2Ftinyllama-ja-wikipedia-1.5T-v0.1%2Fe09370c5afe8e9de61a56d92ecfc5e6f120989c1%2F"
+  ],
+  "torrents": []
+}

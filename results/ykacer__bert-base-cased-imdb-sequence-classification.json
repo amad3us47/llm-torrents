@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykacer/bert-base-cased-imdb-sequence-classification",
+  "fetched_at": "2026-12-19T07:26:06.656857+00:00",
+  "owner": "ykacer",
+  "model": "bert-base-cased-imdb-sequence-classification",
+  "swarms": [
+    {
+      "id": "8afcc123-4940-4746-b7a1-54ea6a6e58ba",
+      "revision": "05012cac18df27f33acd2c512f16a48542108c2f",
+      "magnet": "magnet:?xt=urn:btih:b8b24772aecf9eeeef53d6e6acc2ad5d54f6a01f&xt=urn:btmh:1220da893e16e741f7d8a112646772af1c0fb67167ecaf99c63e276291fb025e524d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykacer%2Fbert-base-cased-imdb-sequence-classification%2F05012cac18df27f33acd2c512f16a48542108c2f%2F",
+      "infohash": "b8b24772aecf9eeeef53d6e6acc2ad5d54f6a01f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T13:07:50.072Z",
+      "infohashV2": "da893e16e741f7d8a112646772af1c0fb67167ecaf99c63e276291fb025e524d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "05012cac18df27f33acd2c512f16a48542108c2f",
+      "infohash": "b8b24772aecf9eeeef53d6e6acc2ad5d54f6a01f",
+      "infohash_v2": "da893e16e741f7d8a112646772af1c0fb67167ecaf99c63e276291fb025e524d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T13:07:50.072Z",
+      "magnet": "magnet:?xt=urn:btih:b8b24772aecf9eeeef53d6e6acc2ad5d54f6a01f&xt=urn:btmh:1220da893e16e741f7d8a112646772af1c0fb67167ecaf99c63e276291fb025e524d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykacer%2Fbert-base-cased-imdb-sequence-classification%2F05012cac18df27f33acd2c512f16a48542108c2f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b8b24772aecf9eeeef53d6e6acc2ad5d54f6a01f&xt=urn:btmh:1220da893e16e741f7d8a112646772af1c0fb67167ecaf99c63e276291fb025e524d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykacer%2Fbert-base-cased-imdb-sequence-classification%2F05012cac18df27f33acd2c512f16a48542108c2f%2F"
+  ],
+  "torrents": []
+}

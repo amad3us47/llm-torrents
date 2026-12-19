@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YiPz/qwen3-4b-pokerbench-grpo-gguf",
+  "fetched_at": "2026-12-19T07:21:22.852163+00:00",
+  "owner": "YiPz",
+  "model": "qwen3-4b-pokerbench-grpo-gguf",
+  "swarms": [
+    {
+      "id": "236941e0-4389-4bbe-9f8e-f601330cae1f",
+      "revision": "d1f0d6810cee565f16a0fa005d7fc91e45025973",
+      "magnet": "magnet:?xt=urn:btih:e03ff411b1830191a8c20001f315d85ae3a55f02&xt=urn:btmh:1220412b8ef0f68c890630da08ce0cec4c063569544932739ebd99d4266521c5d947&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiPz%2Fqwen3-4b-pokerbench-grpo-gguf%2Fd1f0d6810cee565f16a0fa005d7fc91e45025973%2F",
+      "infohash": "e03ff411b1830191a8c20001f315d85ae3a55f02",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-07T10:26:36.252Z",
+      "infohashV2": "412b8ef0f68c890630da08ce0cec4c063569544932739ebd99d4266521c5d947",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d1f0d6810cee565f16a0fa005d7fc91e45025973",
+      "infohash": "e03ff411b1830191a8c20001f315d85ae3a55f02",
+      "infohash_v2": "412b8ef0f68c890630da08ce0cec4c063569544932739ebd99d4266521c5d947",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-07T10:26:36.252Z",
+      "magnet": "magnet:?xt=urn:btih:e03ff411b1830191a8c20001f315d85ae3a55f02&xt=urn:btmh:1220412b8ef0f68c890630da08ce0cec4c063569544932739ebd99d4266521c5d947&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiPz%2Fqwen3-4b-pokerbench-grpo-gguf%2Fd1f0d6810cee565f16a0fa005d7fc91e45025973%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e03ff411b1830191a8c20001f315d85ae3a55f02&xt=urn:btmh:1220412b8ef0f68c890630da08ce0cec4c063569544932739ebd99d4266521c5d947&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiPz%2Fqwen3-4b-pokerbench-grpo-gguf%2Fd1f0d6810cee565f16a0fa005d7fc91e45025973%2F"
+  ],
+  "torrents": []
+}

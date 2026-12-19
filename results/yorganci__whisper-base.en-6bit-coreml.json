@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yorganci/whisper-base.en-6bit-coreml",
+  "fetched_at": "2026-12-19T07:43:19.643556+00:00",
+  "owner": "yorganci",
+  "model": "whisper-base.en-6bit-coreml",
+  "swarms": [
+    {
+      "id": "0cc56bc0-2756-47ee-a516-503418ba9242",
+      "revision": "7c6688f4ab922f96811a40315cc7e29ab138018a",
+      "magnet": "magnet:?xt=urn:btih:77b2ad23b5b4861fb7f88eb780a83122af9523eb&xt=urn:btmh:12200de370508faf946f97eefa7a7746e16c4456d9d13a3b3bc1370dae12c996075b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyorganci%2Fwhisper-base.en-6bit-coreml%2F7c6688f4ab922f96811a40315cc7e29ab138018a%2F",
+      "infohash": "77b2ad23b5b4861fb7f88eb780a83122af9523eb",
+      "license": "mit",
+      "reviewedAt": "2026-11-26T04:53:02.057Z",
+      "infohashV2": "0de370508faf946f97eefa7a7746e16c4456d9d13a3b3bc1370dae12c996075b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7c6688f4ab922f96811a40315cc7e29ab138018a",
+      "infohash": "77b2ad23b5b4861fb7f88eb780a83122af9523eb",
+      "infohash_v2": "0de370508faf946f97eefa7a7746e16c4456d9d13a3b3bc1370dae12c996075b",
+      "license": "mit",
+      "reviewed_at": "2026-11-26T04:53:02.057Z",
+      "magnet": "magnet:?xt=urn:btih:77b2ad23b5b4861fb7f88eb780a83122af9523eb&xt=urn:btmh:12200de370508faf946f97eefa7a7746e16c4456d9d13a3b3bc1370dae12c996075b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyorganci%2Fwhisper-base.en-6bit-coreml%2F7c6688f4ab922f96811a40315cc7e29ab138018a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:77b2ad23b5b4861fb7f88eb780a83122af9523eb&xt=urn:btmh:12200de370508faf946f97eefa7a7746e16c4456d9d13a3b3bc1370dae12c996075b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyorganci%2Fwhisper-base.en-6bit-coreml%2F7c6688f4ab922f96811a40315cc7e29ab138018a%2F"
+  ],
+  "torrents": []
+}

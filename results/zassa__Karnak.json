@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zassa/Karnak",
+  "fetched_at": "2026-12-19T08:59:56.414179+00:00",
+  "owner": "zassa",
+  "model": "Karnak",
+  "swarms": [
+    {
+      "id": "2c4f22ec-c012-4d7f-8294-6f961358df1a",
+      "revision": "84ed5d2dabb2c1a6d2acc318d31c4c2506db1a74",
+      "magnet": "magnet:?xt=urn:btih:dc76434870f505511e390c55912a74a239a282cc&xt=urn:btmh:1220386715b02f9c8c14ca1e97a81199257ceb32c3d353ad12d008663be5f72bd801&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzassa%2FKarnak%2F84ed5d2dabb2c1a6d2acc318d31c4c2506db1a74%2F",
+      "infohash": "dc76434870f505511e390c55912a74a239a282cc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T23:55:15.090Z",
+      "infohashV2": "386715b02f9c8c14ca1e97a81199257ceb32c3d353ad12d008663be5f72bd801",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "84ed5d2dabb2c1a6d2acc318d31c4c2506db1a74",
+      "infohash": "dc76434870f505511e390c55912a74a239a282cc",
+      "infohash_v2": "386715b02f9c8c14ca1e97a81199257ceb32c3d353ad12d008663be5f72bd801",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T23:55:15.090Z",
+      "magnet": "magnet:?xt=urn:btih:dc76434870f505511e390c55912a74a239a282cc&xt=urn:btmh:1220386715b02f9c8c14ca1e97a81199257ceb32c3d353ad12d008663be5f72bd801&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzassa%2FKarnak%2F84ed5d2dabb2c1a6d2acc318d31c4c2506db1a74%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dc76434870f505511e390c55912a74a239a282cc&xt=urn:btmh:1220386715b02f9c8c14ca1e97a81199257ceb32c3d353ad12d008663be5f72bd801&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzassa%2FKarnak%2F84ed5d2dabb2c1a6d2acc318d31c4c2506db1a74%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeasah/Qwen3.8-27B-exl3",
+  "fetched_at": "2026-12-19T07:01:49.454231+00:00",
+  "owner": "yeasah",
+  "model": "Qwen3.8-27B-exl3",
+  "swarms": [
+    {
+      "id": "d8e955fe-b8c5-4f7f-a8ff-a56bf463606d",
+      "revision": "e891110d1ba07d5220d99fce3b69cedfe4b34877",
+      "magnet": "magnet:?xt=urn:btih:f4533f4bbca9e7df4fa40fd4d57f21aa0605b32c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FQwen3.8-27B-exl3%2Fe891110d1ba07d5220d99fce3b69cedfe4b34877%2F",
+      "infohash": "f4533f4bbca9e7df4fa40fd4d57f21aa0605b32c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-30T23:34:26.665Z",
+      "infohashV2": null,
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e891110d1ba07d5220d99fce3b69cedfe4b34877",
+      "infohash": "f4533f4bbca9e7df4fa40fd4d57f21aa0605b32c",
+      "infohash_v2": null,
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-30T23:34:26.665Z",
+      "magnet": "magnet:?xt=urn:btih:f4533f4bbca9e7df4fa40fd4d57f21aa0605b32c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FQwen3.8-27B-exl3%2Fe891110d1ba07d5220d99fce3b69cedfe4b34877%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f4533f4bbca9e7df4fa40fd4d57f21aa0605b32c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeasah%2FQwen3.8-27B-exl3%2Fe891110d1ba07d5220d99fce3b69cedfe4b34877%2F"
+  ],
+  "torrents": []
+}

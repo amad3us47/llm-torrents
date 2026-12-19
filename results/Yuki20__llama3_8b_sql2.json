@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuki20/llama3_8b_sql2",
+  "fetched_at": "2026-12-19T08:31:18.041882+00:00",
+  "owner": "Yuki20",
+  "model": "llama3_8b_sql2",
+  "swarms": [
+    {
+      "id": "29bdf361-3673-48f3-8f5e-d454a0476116",
+      "revision": "ed17104d0a7d08e5f95c4fec926069723d2421ca",
+      "magnet": "magnet:?xt=urn:btih:f4c9bdb232d5eaeb5ac1169b7f2ef14b123950f7&xt=urn:btmh:1220ff57d4cadbb5a19a774a34839b635b35f9ab28c650d952377efd9616f01debd8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_sql2%2Fed17104d0a7d08e5f95c4fec926069723d2421ca%2F",
+      "infohash": "f4c9bdb232d5eaeb5ac1169b7f2ef14b123950f7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:48:49.431Z",
+      "infohashV2": "ff57d4cadbb5a19a774a34839b635b35f9ab28c650d952377efd9616f01debd8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ed17104d0a7d08e5f95c4fec926069723d2421ca",
+      "infohash": "f4c9bdb232d5eaeb5ac1169b7f2ef14b123950f7",
+      "infohash_v2": "ff57d4cadbb5a19a774a34839b635b35f9ab28c650d952377efd9616f01debd8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:48:49.431Z",
+      "magnet": "magnet:?xt=urn:btih:f4c9bdb232d5eaeb5ac1169b7f2ef14b123950f7&xt=urn:btmh:1220ff57d4cadbb5a19a774a34839b635b35f9ab28c650d952377efd9616f01debd8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_sql2%2Fed17104d0a7d08e5f95c4fec926069723d2421ca%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f4c9bdb232d5eaeb5ac1169b7f2ef14b123950f7&xt=urn:btmh:1220ff57d4cadbb5a19a774a34839b635b35f9ab28c650d952377efd9616f01debd8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuki20%2Fllama3_8b_sql2%2Fed17104d0a7d08e5f95c4fec926069723d2421ca%2F"
+  ],
+  "torrents": []
+}

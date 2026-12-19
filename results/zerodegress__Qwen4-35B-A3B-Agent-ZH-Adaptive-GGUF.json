@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zerodegress/Qwen4-35B-A3B-Agent-ZH-Adaptive-GGUF",
+  "fetched_at": "2026-12-19T09:21:42.290099+00:00",
+  "owner": "zerodegress",
+  "model": "Qwen4-35B-A3B-Agent-ZH-Adaptive-GGUF",
+  "swarms": [
+    {
+      "id": "9e67f4a6-a22d-4f5a-9f2b-d3f275666f12",
+      "revision": "76e8960c2e4b5c1c5874e75ead0c266104cb8dd2",
+      "magnet": "magnet:?xt=urn:btih:6cae6e0ff0668d8f63a2f70ce5319cc5a21bae4f&xt=urn:btmh:122084b302bd06faa6c2fae6ee27735a19fb978dd22bcbd6ca6ad5bde008a07c794b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2FQwen4-35B-A3B-Agent-ZH-Adaptive-GGUF%2F76e8960c2e4b5c1c5874e75ead0c266104cb8dd2%2F",
+      "infohash": "6cae6e0ff0668d8f63a2f70ce5319cc5a21bae4f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T07:53:48.888Z",
+      "infohashV2": "84b302bd06faa6c2fae6ee27735a19fb978dd22bcbd6ca6ad5bde008a07c794b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "76e8960c2e4b5c1c5874e75ead0c266104cb8dd2",
+      "infohash": "6cae6e0ff0668d8f63a2f70ce5319cc5a21bae4f",
+      "infohash_v2": "84b302bd06faa6c2fae6ee27735a19fb978dd22bcbd6ca6ad5bde008a07c794b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T07:53:48.888Z",
+      "magnet": "magnet:?xt=urn:btih:6cae6e0ff0668d8f63a2f70ce5319cc5a21bae4f&xt=urn:btmh:122084b302bd06faa6c2fae6ee27735a19fb978dd22bcbd6ca6ad5bde008a07c794b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2FQwen4-35B-A3B-Agent-ZH-Adaptive-GGUF%2F76e8960c2e4b5c1c5874e75ead0c266104cb8dd2%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6cae6e0ff0668d8f63a2f70ce5319cc5a21bae4f&xt=urn:btmh:122084b302bd06faa6c2fae6ee27735a19fb978dd22bcbd6ca6ad5bde008a07c794b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzerodegress%2FQwen4-35B-A3B-Agent-ZH-Adaptive-GGUF%2F76e8960c2e4b5c1c5874e75ead0c266104cb8dd2%2F"
+  ],
+  "torrents": []
+}

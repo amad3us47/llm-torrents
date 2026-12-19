@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Z3NN001/Gemma-video-classifier-1-mlx-vlm",
+  "fetched_at": "2026-12-19T08:48:49.785476+00:00",
+  "owner": "Z3NN001",
+  "model": "Gemma-video-classifier-1-mlx-vlm",
+  "swarms": [
+    {
+      "id": "c836fdfb-303f-4af9-97aa-211ac8f1a9d1",
+      "revision": "58b427b160e0878dc3ce0f64d40cdd22549579dc",
+      "magnet": "magnet:?xt=urn:btih:940390f495d759d0a6e9c992ff89078a0c0745e8&xt=urn:btmh:1220c312682a2bf10e3cdedcc9cc05e62039cc6fa75de1d429b1978fc99b4f340cf0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ3NN001%2FGemma-video-classifier-1-mlx-vlm%2F58b427b160e0878dc3ce0f64d40cdd22549579dc%2F",
+      "infohash": "940390f495d759d0a6e9c992ff89078a0c0745e8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T19:06:38.719Z",
+      "infohashV2": "c312682a2bf10e3cdedcc9cc05e62039cc6fa75de1d429b1978fc99b4f340cf0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "58b427b160e0878dc3ce0f64d40cdd22549579dc",
+      "infohash": "940390f495d759d0a6e9c992ff89078a0c0745e8",
+      "infohash_v2": "c312682a2bf10e3cdedcc9cc05e62039cc6fa75de1d429b1978fc99b4f340cf0",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T19:06:38.719Z",
+      "magnet": "magnet:?xt=urn:btih:940390f495d759d0a6e9c992ff89078a0c0745e8&xt=urn:btmh:1220c312682a2bf10e3cdedcc9cc05e62039cc6fa75de1d429b1978fc99b4f340cf0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ3NN001%2FGemma-video-classifier-1-mlx-vlm%2F58b427b160e0878dc3ce0f64d40cdd22549579dc%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:940390f495d759d0a6e9c992ff89078a0c0745e8&xt=urn:btmh:1220c312682a2bf10e3cdedcc9cc05e62039cc6fa75de1d429b1978fc99b4f340cf0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZ3NN001%2FGemma-video-classifier-1-mlx-vlm%2F58b427b160e0878dc3ce0f64d40cdd22549579dc%2F"
+  ],
+  "torrents": []
+}

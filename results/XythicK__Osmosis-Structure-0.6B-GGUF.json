@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/XythicK/Osmosis-Structure-0.6B-GGUF",
+  "fetched_at": "2026-12-19T06:20:13.885137+00:00",
+  "owner": "XythicK",
+  "model": "Osmosis-Structure-0.6B-GGUF",
+  "swarms": [
+    {
+      "id": "4de57993-2d90-4abb-a128-e4dae06599f6",
+      "revision": "0406d165ba0676e5359b4c43bf3c50115df8c19f",
+      "magnet": "magnet:?xt=urn:btih:3253f03b034118c0623093f1df67bc5b365425a6&xt=urn:btmh:12206404060b070b0d1586d71aed811f0745f62c6bab9e10be034062d5a0b0b9b440&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXythicK%2FOsmosis-Structure-0.6B-GGUF%2F0406d165ba0676e5359b4c43bf3c50115df8c19f%2F",
+      "infohash": "3253f03b034118c0623093f1df67bc5b365425a6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T18:02:55.915Z",
+      "infohashV2": "6404060b070b0d1586d71aed811f0745f62c6bab9e10be034062d5a0b0b9b440",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0406d165ba0676e5359b4c43bf3c50115df8c19f",
+      "infohash": "3253f03b034118c0623093f1df67bc5b365425a6",
+      "infohash_v2": "6404060b070b0d1586d71aed811f0745f62c6bab9e10be034062d5a0b0b9b440",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T18:02:55.915Z",
+      "magnet": "magnet:?xt=urn:btih:3253f03b034118c0623093f1df67bc5b365425a6&xt=urn:btmh:12206404060b070b0d1586d71aed811f0745f62c6bab9e10be034062d5a0b0b9b440&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXythicK%2FOsmosis-Structure-0.6B-GGUF%2F0406d165ba0676e5359b4c43bf3c50115df8c19f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3253f03b034118c0623093f1df67bc5b365425a6&xt=urn:btmh:12206404060b070b0d1586d71aed811f0745f62c6bab9e10be034062d5a0b0b9b440&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXythicK%2FOsmosis-Structure-0.6B-GGUF%2F0406d165ba0676e5359b4c43bf3c50115df8c19f%2F"
+  ],
+  "torrents": []
+}

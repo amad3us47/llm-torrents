@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/y05uk/wav2vec2-base-timit-demo-google-colab",
+  "fetched_at": "2026-12-19T06:21:09.051609+00:00",
+  "owner": "y05uk",
+  "model": "wav2vec2-base-timit-demo-google-colab",
+  "swarms": [
+    {
+      "id": "719cea63-737a-41c3-92f4-1e1b4a9971dc",
+      "revision": "3682a11fbbfa342aeeeefd26648df677d2c9ebe1",
+      "magnet": "magnet:?xt=urn:btih:7f5f22b090713976936a99af3fa4d065ee686f94&xt=urn:btmh:1220585ef89259b4f14b00d85f0debe6b51ba1cdd6c8ae0be8a15af02f666ddf96b4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy05uk%2Fwav2vec2-base-timit-demo-google-colab%2F3682a11fbbfa342aeeeefd26648df677d2c9ebe1%2F",
+      "infohash": "7f5f22b090713976936a99af3fa4d065ee686f94",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T09:49:14.471Z",
+      "infohashV2": "585ef89259b4f14b00d85f0debe6b51ba1cdd6c8ae0be8a15af02f666ddf96b4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3682a11fbbfa342aeeeefd26648df677d2c9ebe1",
+      "infohash": "7f5f22b090713976936a99af3fa4d065ee686f94",
+      "infohash_v2": "585ef89259b4f14b00d85f0debe6b51ba1cdd6c8ae0be8a15af02f666ddf96b4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T09:49:14.471Z",
+      "magnet": "magnet:?xt=urn:btih:7f5f22b090713976936a99af3fa4d065ee686f94&xt=urn:btmh:1220585ef89259b4f14b00d85f0debe6b51ba1cdd6c8ae0be8a15af02f666ddf96b4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy05uk%2Fwav2vec2-base-timit-demo-google-colab%2F3682a11fbbfa342aeeeefd26648df677d2c9ebe1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7f5f22b090713976936a99af3fa4d065ee686f94&xt=urn:btmh:1220585ef89259b4f14b00d85f0debe6b51ba1cdd6c8ae0be8a15af02f666ddf96b4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fy05uk%2Fwav2vec2-base-timit-demo-google-colab%2F3682a11fbbfa342aeeeefd26648df677d2c9ebe1%2F"
+  ],
+  "torrents": []
+}

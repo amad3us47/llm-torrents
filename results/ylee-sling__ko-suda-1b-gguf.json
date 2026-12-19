@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ylee-sling/ko-suda-1b-gguf",
+  "fetched_at": "2026-12-19T07:29:32.112726+00:00",
+  "owner": "ylee-sling",
+  "model": "ko-suda-1b-gguf",
+  "swarms": [
+    {
+      "id": "dfd07b4f-4acb-4d0d-9d76-293db3b55c50",
+      "revision": "b6cae45f918c004d3af1543639cdc0ffc377e37d",
+      "magnet": "",
+      "infohash": "3fd6b9a61d6754140813c3c17ad9ebed4ac70bbc",
+      "license": "gemma",
+      "reviewedAt": "2026-12-09T11:21:46.819Z",
+      "infohashV2": "31ab4ff9a6ddf28d0b910e783316d8a644a861f6079003c78cb83ec5d6b1a39e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b6cae45f918c004d3af1543639cdc0ffc377e37d",
+      "infohash": "3fd6b9a61d6754140813c3c17ad9ebed4ac70bbc",
+      "infohash_v2": "31ab4ff9a6ddf28d0b910e783316d8a644a861f6079003c78cb83ec5d6b1a39e",
+      "license": "gemma",
+      "reviewed_at": "2026-12-09T11:21:46.819Z",
+      "magnet": "magnet:?xt=urn:btih:3fd6b9a61d6754140813c3c17ad9ebed4ac70bbc&dn=ko-suda-1b-gguf"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3fd6b9a61d6754140813c3c17ad9ebed4ac70bbc&dn=ko-suda-1b-gguf"
+  ],
+  "torrents": []
+}

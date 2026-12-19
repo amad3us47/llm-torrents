@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ylankgz/kani-tts-370m-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T07:29:27.115918+00:00",
+  "owner": "ylankgz",
+  "model": "kani-tts-370m-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "ee499a97-fbc6-410d-8fad-5bef84c99d0d",
+      "revision": "c11b3dc0930ad3dd316982f2f0e69560d9bd5f09",
+      "magnet": "magnet:?xt=urn:btih:4e6028e468f7b7f037396c251e823fea7d62254a&xt=urn:btmh:12204e3f6d4b3bfd685996a20e263c457479d5f16fd7a56b2c848ead5dd2ded7be2b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylankgz%2Fkani-tts-370m-Q4_K_M-GGUF%2Fc11b3dc0930ad3dd316982f2f0e69560d9bd5f09%2F",
+      "infohash": "4e6028e468f7b7f037396c251e823fea7d62254a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:04:25.720Z",
+      "infohashV2": "4e3f6d4b3bfd685996a20e263c457479d5f16fd7a56b2c848ead5dd2ded7be2b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c11b3dc0930ad3dd316982f2f0e69560d9bd5f09",
+      "infohash": "4e6028e468f7b7f037396c251e823fea7d62254a",
+      "infohash_v2": "4e3f6d4b3bfd685996a20e263c457479d5f16fd7a56b2c848ead5dd2ded7be2b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:04:25.720Z",
+      "magnet": "magnet:?xt=urn:btih:4e6028e468f7b7f037396c251e823fea7d62254a&xt=urn:btmh:12204e3f6d4b3bfd685996a20e263c457479d5f16fd7a56b2c848ead5dd2ded7be2b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylankgz%2Fkani-tts-370m-Q4_K_M-GGUF%2Fc11b3dc0930ad3dd316982f2f0e69560d9bd5f09%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4e6028e468f7b7f037396c251e823fea7d62254a&xt=urn:btmh:12204e3f6d4b3bfd685996a20e263c457479d5f16fd7a56b2c848ead5dd2ded7be2b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fylankgz%2Fkani-tts-370m-Q4_K_M-GGUF%2Fc11b3dc0930ad3dd316982f2f0e69560d9bd5f09%2F"
+  ],
+  "torrents": []
+}

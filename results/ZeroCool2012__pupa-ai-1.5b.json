@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZeroCool2012/pupa-ai-1.5b",
+  "fetched_at": "2026-12-19T09:21:12.197161+00:00",
+  "owner": "ZeroCool2012",
+  "model": "pupa-ai-1.5b",
+  "swarms": [
+    {
+      "id": "ed7d5574-a9c7-42b9-899d-943ef7bdea4d",
+      "revision": "4a68f53eb501aa9b418efaedaded64d44c43fb69",
+      "magnet": "magnet:?xt=urn:btih:aa74b350acd24d539fae75a530ddd16cb59bb628&xt=urn:btmh:122013925d8901990cb23e01a35b65eb467c28b3d00e1903f3f20c803a230a3eeb18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroCool2012%2Fpupa-ai-1.5b%2F4a68f53eb501aa9b418efaedaded64d44c43fb69%2F",
+      "infohash": "aa74b350acd24d539fae75a530ddd16cb59bb628",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T23:01:32.825Z",
+      "infohashV2": "13925d8901990cb23e01a35b65eb467c28b3d00e1903f3f20c803a230a3eeb18",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4a68f53eb501aa9b418efaedaded64d44c43fb69",
+      "infohash": "aa74b350acd24d539fae75a530ddd16cb59bb628",
+      "infohash_v2": "13925d8901990cb23e01a35b65eb467c28b3d00e1903f3f20c803a230a3eeb18",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T23:01:32.825Z",
+      "magnet": "magnet:?xt=urn:btih:aa74b350acd24d539fae75a530ddd16cb59bb628&xt=urn:btmh:122013925d8901990cb23e01a35b65eb467c28b3d00e1903f3f20c803a230a3eeb18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroCool2012%2Fpupa-ai-1.5b%2F4a68f53eb501aa9b418efaedaded64d44c43fb69%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:aa74b350acd24d539fae75a530ddd16cb59bb628&xt=urn:btmh:122013925d8901990cb23e01a35b65eb467c28b3d00e1903f3f20c803a230a3eeb18&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZeroCool2012%2Fpupa-ai-1.5b%2F4a68f53eb501aa9b418efaedaded64d44c43fb69%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/bert-base-multilingual-cased-ner-hrl-ONNX",
+  "fetched_at": "2026-12-19T07:52:24.143708+00:00",
+  "owner": "Younicorn",
+  "model": "bert-base-multilingual-cased-ner-hrl-ONNX",
+  "swarms": [
+    {
+      "id": "ecae646d-0c99-417c-bba5-bbdb18656b42",
+      "revision": "eceb7b95b34301185369f4bb9593cea4e5879627",
+      "magnet": "magnet:?xt=urn:btih:a4fb67a60361236a49b4adb9b6c76bc8b531c9d4&xt=urn:btmh:1220efde5e6ba5b0a763b5b59dd5b3ea9a9d0e2942e05b03aeb8f3f91b6185de8bcf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fbert-base-multilingual-cased-ner-hrl-ONNX%2Feceb7b95b34301185369f4bb9593cea4e5879627%2F",
+      "infohash": "a4fb67a60361236a49b4adb9b6c76bc8b531c9d4",
+      "license": "afl-3.0",
+      "reviewedAt": "2026-12-12T03:44:26.910Z",
+      "infohashV2": "efde5e6ba5b0a763b5b59dd5b3ea9a9d0e2942e05b03aeb8f3f91b6185de8bcf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "eceb7b95b34301185369f4bb9593cea4e5879627",
+      "infohash": "a4fb67a60361236a49b4adb9b6c76bc8b531c9d4",
+      "infohash_v2": "efde5e6ba5b0a763b5b59dd5b3ea9a9d0e2942e05b03aeb8f3f91b6185de8bcf",
+      "license": "afl-3.0",
+      "reviewed_at": "2026-12-12T03:44:26.910Z",
+      "magnet": "magnet:?xt=urn:btih:a4fb67a60361236a49b4adb9b6c76bc8b531c9d4&xt=urn:btmh:1220efde5e6ba5b0a763b5b59dd5b3ea9a9d0e2942e05b03aeb8f3f91b6185de8bcf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fbert-base-multilingual-cased-ner-hrl-ONNX%2Feceb7b95b34301185369f4bb9593cea4e5879627%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a4fb67a60361236a49b4adb9b6c76bc8b531c9d4&xt=urn:btmh:1220efde5e6ba5b0a763b5b59dd5b3ea9a9d0e2942e05b03aeb8f3f91b6185de8bcf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fbert-base-multilingual-cased-ner-hrl-ONNX%2Feceb7b95b34301185369f4bb9593cea4e5879627%2F"
+  ],
+  "torrents": []
+}

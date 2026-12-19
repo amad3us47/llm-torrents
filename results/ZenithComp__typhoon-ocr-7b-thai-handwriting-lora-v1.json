@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZenithComp/typhoon-ocr-7b-thai-handwriting-lora-v1",
+  "fetched_at": "2026-12-19T09:14:12.027194+00:00",
+  "owner": "ZenithComp",
+  "model": "typhoon-ocr-7b-thai-handwriting-lora-v1",
+  "swarms": [
+    {
+      "id": "fb8c45cd-8cec-4d08-9286-8dcf847ed485",
+      "revision": "fee344ee4716186a71dc51a42d79c6506d774c3e",
+      "magnet": "magnet:?xt=urn:btih:1771e039e71a6f45d349af25c532d8b566d37bf1&xt=urn:btmh:12208b347f58c5858deddf09038a285c7cb6ae0604245f04fd063c8e0b09ada0591d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenithComp%2Ftyphoon-ocr-7b-thai-handwriting-lora-v1%2Ffee344ee4716186a71dc51a42d79c6506d774c3e%2F",
+      "infohash": "1771e039e71a6f45d349af25c532d8b566d37bf1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T07:53:00.469Z",
+      "infohashV2": "8b347f58c5858deddf09038a285c7cb6ae0604245f04fd063c8e0b09ada0591d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fee344ee4716186a71dc51a42d79c6506d774c3e",
+      "infohash": "1771e039e71a6f45d349af25c532d8b566d37bf1",
+      "infohash_v2": "8b347f58c5858deddf09038a285c7cb6ae0604245f04fd063c8e0b09ada0591d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T07:53:00.469Z",
+      "magnet": "magnet:?xt=urn:btih:1771e039e71a6f45d349af25c532d8b566d37bf1&xt=urn:btmh:12208b347f58c5858deddf09038a285c7cb6ae0604245f04fd063c8e0b09ada0591d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenithComp%2Ftyphoon-ocr-7b-thai-handwriting-lora-v1%2Ffee344ee4716186a71dc51a42d79c6506d774c3e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1771e039e71a6f45d349af25c532d8b566d37bf1&xt=urn:btmh:12208b347f58c5858deddf09038a285c7cb6ae0604245f04fd063c8e0b09ada0591d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenithComp%2Ftyphoon-ocr-7b-thai-handwriting-lora-v1%2Ffee344ee4716186a71dc51a42d79c6506d774c3e%2F"
+  ],
+  "torrents": []
+}

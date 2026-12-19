@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yajatpawar/bert-finetuned-ner",
+  "fetched_at": "2026-12-19T06:25:40.821447+00:00",
+  "owner": "yajatpawar",
+  "model": "bert-finetuned-ner",
+  "swarms": [
+    {
+      "id": "3e13813e-1ded-468c-b235-44fbbb1f0055",
+      "revision": "74d15a0a1f3293558824d2016d0455b24ac3e2d7",
+      "magnet": "magnet:?xt=urn:btih:3b2e19b3d6b7e5f90ae2cdb42eff2eb939a06c60&xt=urn:btmh:122099e861e1cb1243dc5354d952bec35646c2182d610ec755001ed8527a68fce946&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fbert-finetuned-ner%2F74d15a0a1f3293558824d2016d0455b24ac3e2d7%2F",
+      "infohash": "3b2e19b3d6b7e5f90ae2cdb42eff2eb939a06c60",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:50:17.568Z",
+      "infohashV2": "99e861e1cb1243dc5354d952bec35646c2182d610ec755001ed8527a68fce946",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "74d15a0a1f3293558824d2016d0455b24ac3e2d7",
+      "infohash": "3b2e19b3d6b7e5f90ae2cdb42eff2eb939a06c60",
+      "infohash_v2": "99e861e1cb1243dc5354d952bec35646c2182d610ec755001ed8527a68fce946",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:50:17.568Z",
+      "magnet": "magnet:?xt=urn:btih:3b2e19b3d6b7e5f90ae2cdb42eff2eb939a06c60&xt=urn:btmh:122099e861e1cb1243dc5354d952bec35646c2182d610ec755001ed8527a68fce946&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fbert-finetuned-ner%2F74d15a0a1f3293558824d2016d0455b24ac3e2d7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3b2e19b3d6b7e5f90ae2cdb42eff2eb939a06c60&xt=urn:btmh:122099e861e1cb1243dc5354d952bec35646c2182d610ec755001ed8527a68fce946&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyajatpawar%2Fbert-finetuned-ner%2F74d15a0a1f3293558824d2016d0455b24ac3e2d7%2F"
+  ],
+  "torrents": []
+}

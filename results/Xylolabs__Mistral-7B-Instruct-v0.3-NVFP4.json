@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Mistral-7B-Instruct-v0.3-NVFP4",
+  "fetched_at": "2026-12-19T06:02:45.202904+00:00",
+  "owner": "Xylolabs",
+  "model": "Mistral-7B-Instruct-v0.3-NVFP4",
+  "swarms": [
+    {
+      "id": "a282bbcd-ca3b-451d-a4fa-c4967e673704",
+      "revision": "005d65553e0d4454e6ef68690cb698916cbbfa1b",
+      "magnet": "magnet:?xt=urn:btih:a7f367251948f290995b368401b52be56a55843a&xt=urn:btmh:1220c49c55311678b0095ddc50302d7840a0d364e41a6276ad1a6c074ca91425c653&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-Instruct-v0.3-NVFP4%2F005d65553e0d4454e6ef68690cb698916cbbfa1b%2F",
+      "infohash": "a7f367251948f290995b368401b52be56a55843a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T13:20:30.483Z",
+      "infohashV2": "c49c55311678b0095ddc50302d7840a0d364e41a6276ad1a6c074ca91425c653",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "005d65553e0d4454e6ef68690cb698916cbbfa1b",
+      "infohash": "a7f367251948f290995b368401b52be56a55843a",
+      "infohash_v2": "c49c55311678b0095ddc50302d7840a0d364e41a6276ad1a6c074ca91425c653",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T13:20:30.483Z",
+      "magnet": "magnet:?xt=urn:btih:a7f367251948f290995b368401b52be56a55843a&xt=urn:btmh:1220c49c55311678b0095ddc50302d7840a0d364e41a6276ad1a6c074ca91425c653&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-Instruct-v0.3-NVFP4%2F005d65553e0d4454e6ef68690cb698916cbbfa1b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a7f367251948f290995b368401b52be56a55843a&xt=urn:btmh:1220c49c55311678b0095ddc50302d7840a0d364e41a6276ad1a6c074ca91425c653&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMistral-7B-Instruct-v0.3-NVFP4%2F005d65553e0d4454e6ef68690cb698916cbbfa1b%2F"
+  ],
+  "torrents": []
+}

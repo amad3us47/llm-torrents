@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Muse-Glimmer-30B-MLX-8bit",
+  "fetched_at": "2026-12-19T06:03:31.314229+00:00",
+  "owner": "Xylolabs",
+  "model": "Muse-Glimmer-30B-MLX-8bit",
+  "swarms": [
+    {
+      "id": "a6919b83-efc4-409a-af67-3f897b8ccfbd",
+      "revision": "69b0f70eef39a5edca32327408307621cbf6f67e",
+      "magnet": "magnet:?xt=urn:btih:ede588669ae8e668b1e32a45add37694523e229f&xt=urn:btmh:122077e03fa9d8f75e65f3fa615c327c36540a45fd32d0bfaa57c7650b0dd7a21752&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMuse-Glimmer-30B-MLX-8bit%2F69b0f70eef39a5edca32327408307621cbf6f67e%2F",
+      "infohash": "ede588669ae8e668b1e32a45add37694523e229f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:37:42.490Z",
+      "infohashV2": "77e03fa9d8f75e65f3fa615c327c36540a45fd32d0bfaa57c7650b0dd7a21752",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "69b0f70eef39a5edca32327408307621cbf6f67e",
+      "infohash": "ede588669ae8e668b1e32a45add37694523e229f",
+      "infohash_v2": "77e03fa9d8f75e65f3fa615c327c36540a45fd32d0bfaa57c7650b0dd7a21752",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:37:42.490Z",
+      "magnet": "magnet:?xt=urn:btih:ede588669ae8e668b1e32a45add37694523e229f&xt=urn:btmh:122077e03fa9d8f75e65f3fa615c327c36540a45fd32d0bfaa57c7650b0dd7a21752&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMuse-Glimmer-30B-MLX-8bit%2F69b0f70eef39a5edca32327408307621cbf6f67e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ede588669ae8e668b1e32a45add37694523e229f&xt=urn:btmh:122077e03fa9d8f75e65f3fa615c327c36540a45fd32d0bfaa57c7650b0dd7a21752&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FMuse-Glimmer-30B-MLX-8bit%2F69b0f70eef39a5edca32327408307621cbf6f67e%2F"
+  ],
+  "torrents": []
+}

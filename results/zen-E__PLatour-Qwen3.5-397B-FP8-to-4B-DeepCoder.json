@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zen-E/PLatour-Qwen3.5-397B-FP8-to-4B-DeepCoder",
+  "fetched_at": "2026-12-19T09:13:07.815798+00:00",
+  "owner": "zen-E",
+  "model": "PLatour-Qwen3.5-397B-FP8-to-4B-DeepCoder",
+  "swarms": [
+    {
+      "id": "fbf6adab-d8cc-4566-9a66-7209424ac706",
+      "revision": "c4b409edce2a6bd246a17c49d18fdd3526431f95",
+      "magnet": "magnet:?xt=urn:btih:53375ea0e3140deea77df474c815e904d365b18b&xt=urn:btmh:122020fbf2325bd1f1edd0ffd56306072660ad687c9659828fa2c3e0f36b12c69675&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-Qwen3.5-397B-FP8-to-4B-DeepCoder%2Fc4b409edce2a6bd246a17c49d18fdd3526431f95%2F",
+      "infohash": "53375ea0e3140deea77df474c815e904d365b18b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T03:55:00.554Z",
+      "infohashV2": "20fbf2325bd1f1edd0ffd56306072660ad687c9659828fa2c3e0f36b12c69675",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c4b409edce2a6bd246a17c49d18fdd3526431f95",
+      "infohash": "53375ea0e3140deea77df474c815e904d365b18b",
+      "infohash_v2": "20fbf2325bd1f1edd0ffd56306072660ad687c9659828fa2c3e0f36b12c69675",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T03:55:00.554Z",
+      "magnet": "magnet:?xt=urn:btih:53375ea0e3140deea77df474c815e904d365b18b&xt=urn:btmh:122020fbf2325bd1f1edd0ffd56306072660ad687c9659828fa2c3e0f36b12c69675&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-Qwen3.5-397B-FP8-to-4B-DeepCoder%2Fc4b409edce2a6bd246a17c49d18fdd3526431f95%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:53375ea0e3140deea77df474c815e904d365b18b&xt=urn:btmh:122020fbf2325bd1f1edd0ffd56306072660ad687c9659828fa2c3e0f36b12c69675&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzen-E%2FPLatour-Qwen3.5-397B-FP8-to-4B-DeepCoder%2Fc4b409edce2a6bd246a17c49d18fdd3526431f95%2F"
+  ],
+  "torrents": []
+}

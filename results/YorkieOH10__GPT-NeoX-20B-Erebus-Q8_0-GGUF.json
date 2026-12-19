@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YorkieOH10/GPT-NeoX-20B-Erebus-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T07:43:43.085220+00:00",
+  "owner": "YorkieOH10",
+  "model": "GPT-NeoX-20B-Erebus-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "0d85f8ba-7d14-4f8d-abac-0ba218205adb",
+      "revision": "41b6f9d04a5505fc2ba793df509b672cd65c413e",
+      "magnet": "magnet:?xt=urn:btih:759ad06449659b93b2a9a454a6ad0bf167f47301&xt=urn:btmh:1220e56fff3a87a849a96ab2b0900fe25dbb70facc68f13852178a883b187732ba12&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FGPT-NeoX-20B-Erebus-Q8_0-GGUF%2F41b6f9d04a5505fc2ba793df509b672cd65c413e%2F",
+      "infohash": "759ad06449659b93b2a9a454a6ad0bf167f47301",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T17:16:22.040Z",
+      "infohashV2": "e56fff3a87a849a96ab2b0900fe25dbb70facc68f13852178a883b187732ba12",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "41b6f9d04a5505fc2ba793df509b672cd65c413e",
+      "infohash": "759ad06449659b93b2a9a454a6ad0bf167f47301",
+      "infohash_v2": "e56fff3a87a849a96ab2b0900fe25dbb70facc68f13852178a883b187732ba12",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T17:16:22.040Z",
+      "magnet": "magnet:?xt=urn:btih:759ad06449659b93b2a9a454a6ad0bf167f47301&xt=urn:btmh:1220e56fff3a87a849a96ab2b0900fe25dbb70facc68f13852178a883b187732ba12&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FGPT-NeoX-20B-Erebus-Q8_0-GGUF%2F41b6f9d04a5505fc2ba793df509b672cd65c413e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:759ad06449659b93b2a9a454a6ad0bf167f47301&xt=urn:btmh:1220e56fff3a87a849a96ab2b0900fe25dbb70facc68f13852178a883b187732ba12&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYorkieOH10%2FGPT-NeoX-20B-Erebus-Q8_0-GGUF%2F41b6f9d04a5505fc2ba793df509b672cd65c413e%2F"
+  ],
+  "torrents": []
+}

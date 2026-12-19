@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanshi-robotics/so101-pi05-sort-en3-v2-96ep-20261130",
+  "fetched_at": "2026-12-19T06:47:49.368701+00:00",
+  "owner": "yanshi-robotics",
+  "model": "so101-pi05-sort-en3-v2-96ep-20261130",
+  "swarms": [
+    {
+      "id": "09ac7e49-40e2-4e45-ad35-88a97a5518ce",
+      "revision": "980aa4bb20b1e1f97ff874ea625d92abc264e8ea",
+      "magnet": "magnet:?xt=urn:btih:12271744a22133b6547667a84abcf981f3a9348c&xt=urn:btmh:1220fe31c22dc8a1c8f95768b633035522d4c84ee7a1fbd76e43ad94695a64b9711f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanshi-robotics%2Fso101-pi05-sort-en3-v2-96ep-20261130%2F980aa4bb20b1e1f97ff874ea625d92abc264e8ea%2F",
+      "infohash": "12271744a22133b6547667a84abcf981f3a9348c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T06:54:05.611Z",
+      "infohashV2": "fe31c22dc8a1c8f95768b633035522d4c84ee7a1fbd76e43ad94695a64b9711f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "980aa4bb20b1e1f97ff874ea625d92abc264e8ea",
+      "infohash": "12271744a22133b6547667a84abcf981f3a9348c",
+      "infohash_v2": "fe31c22dc8a1c8f95768b633035522d4c84ee7a1fbd76e43ad94695a64b9711f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T06:54:05.611Z",
+      "magnet": "magnet:?xt=urn:btih:12271744a22133b6547667a84abcf981f3a9348c&xt=urn:btmh:1220fe31c22dc8a1c8f95768b633035522d4c84ee7a1fbd76e43ad94695a64b9711f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanshi-robotics%2Fso101-pi05-sort-en3-v2-96ep-20261130%2F980aa4bb20b1e1f97ff874ea625d92abc264e8ea%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:12271744a22133b6547667a84abcf981f3a9348c&xt=urn:btmh:1220fe31c22dc8a1c8f95768b633035522d4c84ee7a1fbd76e43ad94695a64b9711f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyanshi-robotics%2Fso101-pi05-sort-en3-v2-96ep-20261130%2F980aa4bb20b1e1f97ff874ea625d92abc264e8ea%2F"
+  ],
+  "torrents": []
+}

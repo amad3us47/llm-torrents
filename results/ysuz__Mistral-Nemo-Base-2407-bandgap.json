@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysuz/Mistral-Nemo-Base-2407-bandgap",
+  "fetched_at": "2026-12-19T08:15:41.378382+00:00",
+  "owner": "ysuz",
+  "model": "Mistral-Nemo-Base-2407-bandgap",
+  "swarms": [
+    {
+      "id": "e761788a-80dd-4d28-b220-38b2fc06b0b7",
+      "revision": "adc9d2b5b6b85bc3ae361dc2d9ca08e61f83cadd",
+      "magnet": "magnet:?xt=urn:btih:f16c50b103cc2050cd168ec94da5d5de8c3aaa49&xt=urn:btmh:122054cf80488e689414bc034be501e4e618a25ba28c0faf9bd91939ae8dd9d04cbb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysuz%2FMistral-Nemo-Base-2407-bandgap%2Fadc9d2b5b6b85bc3ae361dc2d9ca08e61f83cadd%2F",
+      "infohash": "f16c50b103cc2050cd168ec94da5d5de8c3aaa49",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-19T00:44:09.005Z",
+      "infohashV2": "54cf80488e689414bc034be501e4e618a25ba28c0faf9bd91939ae8dd9d04cbb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "adc9d2b5b6b85bc3ae361dc2d9ca08e61f83cadd",
+      "infohash": "f16c50b103cc2050cd168ec94da5d5de8c3aaa49",
+      "infohash_v2": "54cf80488e689414bc034be501e4e618a25ba28c0faf9bd91939ae8dd9d04cbb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-19T00:44:09.005Z",
+      "magnet": "magnet:?xt=urn:btih:f16c50b103cc2050cd168ec94da5d5de8c3aaa49&xt=urn:btmh:122054cf80488e689414bc034be501e4e618a25ba28c0faf9bd91939ae8dd9d04cbb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysuz%2FMistral-Nemo-Base-2407-bandgap%2Fadc9d2b5b6b85bc3ae361dc2d9ca08e61f83cadd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f16c50b103cc2050cd168ec94da5d5de8c3aaa49&xt=urn:btmh:122054cf80488e689414bc034be501e4e618a25ba28c0faf9bd91939ae8dd9d04cbb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysuz%2FMistral-Nemo-Base-2407-bandgap%2Fadc9d2b5b6b85bc3ae361dc2d9ca08e61f83cadd%2F"
+  ],
+  "torrents": []
+}

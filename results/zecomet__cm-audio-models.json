@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zecomet/cm-audio-models",
+  "fetched_at": "2026-12-19T09:06:50.045972+00:00",
+  "owner": "zecomet",
+  "model": "cm-audio-models",
+  "swarms": [
+    {
+      "id": "7673fe9c-f054-4468-98e9-91ad164bce6e",
+      "revision": "d48c5b024b88a3deaa63f89481f85d08dae2f503",
+      "magnet": "magnet:?xt=urn:btih:6a6b61a5c83704702cb0c88ae285395db222590d&xt=urn:btmh:12202cf3ec54594cec417d18289b383dab1ea4361bb4267d62180b42f54f39961463&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecomet%2Fcm-audio-models%2Fd48c5b024b88a3deaa63f89481f85d08dae2f503%2F",
+      "infohash": "6a6b61a5c83704702cb0c88ae285395db222590d",
+      "license": "mit",
+      "reviewedAt": "2026-11-27T12:17:18.111Z",
+      "infohashV2": "2cf3ec54594cec417d18289b383dab1ea4361bb4267d62180b42f54f39961463",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "d48c5b024b88a3deaa63f89481f85d08dae2f503",
+      "infohash": "6a6b61a5c83704702cb0c88ae285395db222590d",
+      "infohash_v2": "2cf3ec54594cec417d18289b383dab1ea4361bb4267d62180b42f54f39961463",
+      "license": "mit",
+      "reviewed_at": "2026-11-27T12:17:18.111Z",
+      "magnet": "magnet:?xt=urn:btih:6a6b61a5c83704702cb0c88ae285395db222590d&xt=urn:btmh:12202cf3ec54594cec417d18289b383dab1ea4361bb4267d62180b42f54f39961463&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecomet%2Fcm-audio-models%2Fd48c5b024b88a3deaa63f89481f85d08dae2f503%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6a6b61a5c83704702cb0c88ae285395db222590d&xt=urn:btmh:12202cf3ec54594cec417d18289b383dab1ea4361bb4267d62180b42f54f39961463&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzecomet%2Fcm-audio-models%2Fd48c5b024b88a3deaa63f89481f85d08dae2f503%2F"
+  ],
+  "torrents": []
+}

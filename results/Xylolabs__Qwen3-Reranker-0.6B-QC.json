@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Qwen3-Reranker-0.6B-QC",
+  "fetched_at": "2026-12-19T06:12:32.267239+00:00",
+  "owner": "Xylolabs",
+  "model": "Qwen3-Reranker-0.6B-QC",
+  "swarms": [
+    {
+      "id": "57e32e79-4ea3-4eb3-8abf-dc18f68ac50e",
+      "revision": "3349c81ec30b6d01ef6b6aefedcd0c0b0a260071",
+      "magnet": "magnet:?xt=urn:btih:38f9e54460f10c69cb045922a11245dfe29ef85a&xt=urn:btmh:1220c0fc6e52492f658527b43bcdb4d78fc19c2412b95f61a1b59027517283d535fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-Reranker-0.6B-QC%2F3349c81ec30b6d01ef6b6aefedcd0c0b0a260071%2F",
+      "infohash": "38f9e54460f10c69cb045922a11245dfe29ef85a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-15T12:30:25.289Z",
+      "infohashV2": "c0fc6e52492f658527b43bcdb4d78fc19c2412b95f61a1b59027517283d535fe",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3349c81ec30b6d01ef6b6aefedcd0c0b0a260071",
+      "infohash": "38f9e54460f10c69cb045922a11245dfe29ef85a",
+      "infohash_v2": "c0fc6e52492f658527b43bcdb4d78fc19c2412b95f61a1b59027517283d535fe",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-15T12:30:25.289Z",
+      "magnet": "magnet:?xt=urn:btih:38f9e54460f10c69cb045922a11245dfe29ef85a&xt=urn:btmh:1220c0fc6e52492f658527b43bcdb4d78fc19c2412b95f61a1b59027517283d535fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-Reranker-0.6B-QC%2F3349c81ec30b6d01ef6b6aefedcd0c0b0a260071%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:38f9e54460f10c69cb045922a11245dfe29ef85a&xt=urn:btmh:1220c0fc6e52492f658527b43bcdb4d78fc19c2412b95f61a1b59027517283d535fe&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FQwen3-Reranker-0.6B-QC%2F3349c81ec30b6d01ef6b6aefedcd0c0b0a260071%2F"
+  ],
+  "torrents": []
+}

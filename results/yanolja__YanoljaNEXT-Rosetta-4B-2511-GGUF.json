@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yanolja/YanoljaNEXT-Rosetta-4B-2511-GGUF",
+  "fetched_at": "2026-12-19T06:47:13.106301+00:00",
+  "owner": "yanolja",
+  "model": "YanoljaNEXT-Rosetta-4B-2511-GGUF",
+  "swarms": [
+    {
+      "id": "37facd17-5289-446a-89ba-8b4279082df9",
+      "revision": "0e48d9b04e4c497bc2dc73b5a941c9247039d28b",
+      "magnet": "",
+      "infohash": "1315c26176fd5bbbbb499947064df6ad64d15e84",
+      "license": "gemma",
+      "reviewedAt": "2026-12-13T21:01:39.375Z",
+      "infohashV2": "1be2fb299e18c73e25505b51036f00e95f38c15f510edb4828e1a18008206bb0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0e48d9b04e4c497bc2dc73b5a941c9247039d28b",
+      "infohash": "1315c26176fd5bbbbb499947064df6ad64d15e84",
+      "infohash_v2": "1be2fb299e18c73e25505b51036f00e95f38c15f510edb4828e1a18008206bb0",
+      "license": "gemma",
+      "reviewed_at": "2026-12-13T21:01:39.375Z",
+      "magnet": "magnet:?xt=urn:btih:1315c26176fd5bbbbb499947064df6ad64d15e84&dn=YanoljaNEXT-Rosetta-4B-2511-GGUF"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1315c26176fd5bbbbb499947064df6ad64d15e84&dn=YanoljaNEXT-Rosetta-4B-2511-GGUF"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YKXBCi/vit-base-patch16-224-in21k-euroSat",
+  "fetched_at": "2026-12-19T07:28:45.353491+00:00",
+  "owner": "YKXBCi",
+  "model": "vit-base-patch16-224-in21k-euroSat",
+  "swarms": [
+    {
+      "id": "9b33e6e9-8b41-4a75-8638-85734718d619",
+      "revision": "6166958f39addd2768d30c21a5b48fc2effaa337",
+      "magnet": "magnet:?xt=urn:btih:ab325b31fd18ba8193f9afe2eb2e9b91ea70e0a7&xt=urn:btmh:1220b710690fcdf1bee0dea36bc99748ee589749e264523086f0f5fa40f7345eff28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYKXBCi%2Fvit-base-patch16-224-in21k-euroSat%2F6166958f39addd2768d30c21a5b48fc2effaa337%2F",
+      "infohash": "ab325b31fd18ba8193f9afe2eb2e9b91ea70e0a7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T16:22:27.157Z",
+      "infohashV2": "b710690fcdf1bee0dea36bc99748ee589749e264523086f0f5fa40f7345eff28",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6166958f39addd2768d30c21a5b48fc2effaa337",
+      "infohash": "ab325b31fd18ba8193f9afe2eb2e9b91ea70e0a7",
+      "infohash_v2": "b710690fcdf1bee0dea36bc99748ee589749e264523086f0f5fa40f7345eff28",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T16:22:27.157Z",
+      "magnet": "magnet:?xt=urn:btih:ab325b31fd18ba8193f9afe2eb2e9b91ea70e0a7&xt=urn:btmh:1220b710690fcdf1bee0dea36bc99748ee589749e264523086f0f5fa40f7345eff28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYKXBCi%2Fvit-base-patch16-224-in21k-euroSat%2F6166958f39addd2768d30c21a5b48fc2effaa337%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ab325b31fd18ba8193f9afe2eb2e9b91ea70e0a7&xt=urn:btmh:1220b710690fcdf1bee0dea36bc99748ee589749e264523086f0f5fa40f7345eff28&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYKXBCi%2Fvit-base-patch16-224-in21k-euroSat%2F6166958f39addd2768d30c21a5b48fc2effaa337%2F"
+  ],
+  "torrents": []
+}

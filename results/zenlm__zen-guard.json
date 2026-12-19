@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zenlm/zen-guard",
+  "fetched_at": "2026-12-19T09:15:36.892363+00:00",
+  "owner": "zenlm",
+  "model": "zen-guard",
+  "swarms": [
+    {
+      "id": "9887a025-a56a-4871-b3f9-f1333e359ee1",
+      "revision": "2c47b8aa60703d8348ad53a94e65ef08da01efa5",
+      "magnet": "magnet:?xt=urn:btih:5950369cd2d1708e7762c4dd3c407428707d6606&xt=urn:btmh:122012460265dbe073e51c5a323422280ebfabaa75993617cc48c4d8b40f7c058ab4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-guard%2F2c47b8aa60703d8348ad53a94e65ef08da01efa5%2F",
+      "infohash": "5950369cd2d1708e7762c4dd3c407428707d6606",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:50:39.272Z",
+      "infohashV2": "12460265dbe073e51c5a323422280ebfabaa75993617cc48c4d8b40f7c058ab4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2c47b8aa60703d8348ad53a94e65ef08da01efa5",
+      "infohash": "5950369cd2d1708e7762c4dd3c407428707d6606",
+      "infohash_v2": "12460265dbe073e51c5a323422280ebfabaa75993617cc48c4d8b40f7c058ab4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:50:39.272Z",
+      "magnet": "magnet:?xt=urn:btih:5950369cd2d1708e7762c4dd3c407428707d6606&xt=urn:btmh:122012460265dbe073e51c5a323422280ebfabaa75993617cc48c4d8b40f7c058ab4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-guard%2F2c47b8aa60703d8348ad53a94e65ef08da01efa5%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5950369cd2d1708e7762c4dd3c407428707d6606&xt=urn:btmh:122012460265dbe073e51c5a323422280ebfabaa75993617cc48c4d8b40f7c058ab4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzenlm%2Fzen-guard%2F2c47b8aa60703d8348ad53a94e65ef08da01efa5%2F"
+  ],
+  "torrents": []
+}

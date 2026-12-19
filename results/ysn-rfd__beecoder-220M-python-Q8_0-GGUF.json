@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysn-rfd/beecoder-220M-python-Q8_0-GGUF",
+  "fetched_at": "2026-12-19T08:12:34.191519+00:00",
+  "owner": "ysn-rfd",
+  "model": "beecoder-220M-python-Q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "cc2932b9-ccd4-48f9-b110-f0e9295c6be9",
+      "revision": "b4be6dd983ec2e40505fe6f1e74570da6f7c462e",
+      "magnet": "magnet:?xt=urn:btih:4b4d7e97f46afaaa881258da8739914d008a035d&xt=urn:btmh:1220b0c7257096d2d25dfed657825ae8756b2022d51d1369b6ebe3b62d1c506dd488&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fbeecoder-220M-python-Q8_0-GGUF%2Fb4be6dd983ec2e40505fe6f1e74570da6f7c462e%2F",
+      "infohash": "4b4d7e97f46afaaa881258da8739914d008a035d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T05:45:35.256Z",
+      "infohashV2": "b0c7257096d2d25dfed657825ae8756b2022d51d1369b6ebe3b62d1c506dd488",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b4be6dd983ec2e40505fe6f1e74570da6f7c462e",
+      "infohash": "4b4d7e97f46afaaa881258da8739914d008a035d",
+      "infohash_v2": "b0c7257096d2d25dfed657825ae8756b2022d51d1369b6ebe3b62d1c506dd488",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T05:45:35.256Z",
+      "magnet": "magnet:?xt=urn:btih:4b4d7e97f46afaaa881258da8739914d008a035d&xt=urn:btmh:1220b0c7257096d2d25dfed657825ae8756b2022d51d1369b6ebe3b62d1c506dd488&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fbeecoder-220M-python-Q8_0-GGUF%2Fb4be6dd983ec2e40505fe6f1e74570da6f7c462e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4b4d7e97f46afaaa881258da8739914d008a035d&xt=urn:btmh:1220b0c7257096d2d25dfed657825ae8756b2022d51d1369b6ebe3b62d1c506dd488&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysn-rfd%2Fbeecoder-220M-python-Q8_0-GGUF%2Fb4be6dd983ec2e40505fe6f1e74570da6f7c462e%2F"
+  ],
+  "torrents": []
+}

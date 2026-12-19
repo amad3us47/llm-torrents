@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeromodels/all-mpnet-base-v2",
+  "fetched_at": "2026-12-19T09:24:01.496262+00:00",
+  "owner": "zeromodels",
+  "model": "all-mpnet-base-v2",
+  "swarms": [
+    {
+      "id": "d954fcf8-34f3-48eb-8359-42c1efd4604f",
+      "revision": "22e76a67fdad633f9c71c3f17e790bdfd7dd528a",
+      "magnet": "magnet:?xt=urn:btih:479b3158fddb31d1da79ac3ce9bd176f7b9e83dc&xt=urn:btmh:1220126149449c636f68c2e9ee930503d7f84ab4325cdadb06c6cb9c80e5df14cb76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeromodels%2Fall-mpnet-base-v2%2F22e76a67fdad633f9c71c3f17e790bdfd7dd528a%2F",
+      "infohash": "479b3158fddb31d1da79ac3ce9bd176f7b9e83dc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:50:51.410Z",
+      "infohashV2": "126149449c636f68c2e9ee930503d7f84ab4325cdadb06c6cb9c80e5df14cb76",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "22e76a67fdad633f9c71c3f17e790bdfd7dd528a",
+      "infohash": "479b3158fddb31d1da79ac3ce9bd176f7b9e83dc",
+      "infohash_v2": "126149449c636f68c2e9ee930503d7f84ab4325cdadb06c6cb9c80e5df14cb76",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:50:51.410Z",
+      "magnet": "magnet:?xt=urn:btih:479b3158fddb31d1da79ac3ce9bd176f7b9e83dc&xt=urn:btmh:1220126149449c636f68c2e9ee930503d7f84ab4325cdadb06c6cb9c80e5df14cb76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeromodels%2Fall-mpnet-base-v2%2F22e76a67fdad633f9c71c3f17e790bdfd7dd528a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:479b3158fddb31d1da79ac3ce9bd176f7b9e83dc&xt=urn:btmh:1220126149449c636f68c2e9ee930503d7f84ab4325cdadb06c6cb9c80e5df14cb76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeromodels%2Fall-mpnet-base-v2%2F22e76a67fdad633f9c71c3f17e790bdfd7dd528a%2F"
+  ],
+  "torrents": []
+}

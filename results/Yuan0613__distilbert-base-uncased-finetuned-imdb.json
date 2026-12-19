@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yuan0613/distilbert-base-uncased-finetuned-imdb",
+  "fetched_at": "2026-12-19T08:20:25.455400+00:00",
+  "owner": "Yuan0613",
+  "model": "distilbert-base-uncased-finetuned-imdb",
+  "swarms": [
+    {
+      "id": "cef2455c-a96d-405d-9e13-f4120025b64a",
+      "revision": "c9d1e520c97e45f615b14960a1beeeb6f3b03b72",
+      "magnet": "magnet:?xt=urn:btih:0ea4d39568d07449e473a385da66c8922cbc1273&xt=urn:btmh:1220985f7e249bb251c03e5a8885b52ed4211148fdf88e8512e146eff8b0735b5165&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuan0613%2Fdistilbert-base-uncased-finetuned-imdb%2Fc9d1e520c97e45f615b14960a1beeeb6f3b03b72%2F",
+      "infohash": "0ea4d39568d07449e473a385da66c8922cbc1273",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T05:39:14.141Z",
+      "infohashV2": "985f7e249bb251c03e5a8885b52ed4211148fdf88e8512e146eff8b0735b5165",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c9d1e520c97e45f615b14960a1beeeb6f3b03b72",
+      "infohash": "0ea4d39568d07449e473a385da66c8922cbc1273",
+      "infohash_v2": "985f7e249bb251c03e5a8885b52ed4211148fdf88e8512e146eff8b0735b5165",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T05:39:14.141Z",
+      "magnet": "magnet:?xt=urn:btih:0ea4d39568d07449e473a385da66c8922cbc1273&xt=urn:btmh:1220985f7e249bb251c03e5a8885b52ed4211148fdf88e8512e146eff8b0735b5165&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuan0613%2Fdistilbert-base-uncased-finetuned-imdb%2Fc9d1e520c97e45f615b14960a1beeeb6f3b03b72%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0ea4d39568d07449e473a385da66c8922cbc1273&xt=urn:btmh:1220985f7e249bb251c03e5a8885b52ed4211148fdf88e8512e146eff8b0735b5165&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuan0613%2Fdistilbert-base-uncased-finetuned-imdb%2Fc9d1e520c97e45f615b14960a1beeeb6f3b03b72%2F"
+  ],
+  "torrents": []
+}

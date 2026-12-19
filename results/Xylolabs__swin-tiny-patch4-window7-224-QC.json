@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/swin-tiny-patch4-window7-224-QC",
+  "fetched_at": "2026-12-19T06:17:51.994994+00:00",
+  "owner": "Xylolabs",
+  "model": "swin-tiny-patch4-window7-224-QC",
+  "swarms": [
+    {
+      "id": "9a0bd2d6-3d76-4e04-b8ff-eb7a8b065875",
+      "revision": "c1fc94cbba5de1760f296d752affe6d99d969774",
+      "magnet": "magnet:?xt=urn:btih:ed2cef0fc1508244ad61d8ecfa14b89635da6c4d&xt=urn:btmh:12202c99e5dd306ebec414150eb635719af610d40eca43f21c9db18c98bb2fd27669&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fswin-tiny-patch4-window7-224-QC%2Fc1fc94cbba5de1760f296d752affe6d99d969774%2F",
+      "infohash": "ed2cef0fc1508244ad61d8ecfa14b89635da6c4d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-16T15:09:36.767Z",
+      "infohashV2": "2c99e5dd306ebec414150eb635719af610d40eca43f21c9db18c98bb2fd27669",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c1fc94cbba5de1760f296d752affe6d99d969774",
+      "infohash": "ed2cef0fc1508244ad61d8ecfa14b89635da6c4d",
+      "infohash_v2": "2c99e5dd306ebec414150eb635719af610d40eca43f21c9db18c98bb2fd27669",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-16T15:09:36.767Z",
+      "magnet": "magnet:?xt=urn:btih:ed2cef0fc1508244ad61d8ecfa14b89635da6c4d&xt=urn:btmh:12202c99e5dd306ebec414150eb635719af610d40eca43f21c9db18c98bb2fd27669&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fswin-tiny-patch4-window7-224-QC%2Fc1fc94cbba5de1760f296d752affe6d99d969774%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ed2cef0fc1508244ad61d8ecfa14b89635da6c4d&xt=urn:btmh:12202c99e5dd306ebec414150eb635719af610d40eca43f21c9db18c98bb2fd27669&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fswin-tiny-patch4-window7-224-QC%2Fc1fc94cbba5de1760f296d752affe6d99d969774%2F"
+  ],
+  "torrents": []
+}

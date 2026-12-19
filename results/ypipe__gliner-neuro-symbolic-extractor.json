@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ypipe/gliner-neuro-symbolic-extractor",
+  "fetched_at": "2026-12-19T08:07:15.767418+00:00",
+  "owner": "ypipe",
+  "model": "gliner-neuro-symbolic-extractor",
+  "swarms": [
+    {
+      "id": "89870fe7-cf36-437b-ae6e-58bcd60826c2",
+      "revision": "1d79771ac6d8448de36946371ee395634d670766",
+      "magnet": "magnet:?xt=urn:btih:ae34ec97868abb4aa5bbf500fc735b9f5b15d8cc&xt=urn:btmh:1220cba568d70e2077afcfee44332d44e8bfd0243c3a827be4b9ce22fc6c8dd4a327&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fypipe%2Fgliner-neuro-symbolic-extractor%2F1d79771ac6d8448de36946371ee395634d670766%2F",
+      "infohash": "ae34ec97868abb4aa5bbf500fc735b9f5b15d8cc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T13:09:38.884Z",
+      "infohashV2": "cba568d70e2077afcfee44332d44e8bfd0243c3a827be4b9ce22fc6c8dd4a327",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1d79771ac6d8448de36946371ee395634d670766",
+      "infohash": "ae34ec97868abb4aa5bbf500fc735b9f5b15d8cc",
+      "infohash_v2": "cba568d70e2077afcfee44332d44e8bfd0243c3a827be4b9ce22fc6c8dd4a327",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T13:09:38.884Z",
+      "magnet": "magnet:?xt=urn:btih:ae34ec97868abb4aa5bbf500fc735b9f5b15d8cc&xt=urn:btmh:1220cba568d70e2077afcfee44332d44e8bfd0243c3a827be4b9ce22fc6c8dd4a327&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fypipe%2Fgliner-neuro-symbolic-extractor%2F1d79771ac6d8448de36946371ee395634d670766%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ae34ec97868abb4aa5bbf500fc735b9f5b15d8cc&xt=urn:btmh:1220cba568d70e2077afcfee44332d44e8bfd0243c3a827be4b9ce22fc6c8dd4a327&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fypipe%2Fgliner-neuro-symbolic-extractor%2F1d79771ac6d8448de36946371ee395634d670766%2F"
+  ],
+  "torrents": []
+}

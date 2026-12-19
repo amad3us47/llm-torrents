@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zai-org/GLM-5.3-BF16",
+  "fetched_at": "2026-12-19T08:55:21.587920+00:00",
+  "owner": "zai-org",
+  "model": "GLM-5.3-BF16",
+  "swarms": [
+    {
+      "id": "92d94c85-71f4-4b3f-820e-17a3fdadfc20",
+      "revision": "abf42e6c0e53bc29a875511301e7b7fcd220315b",
+      "magnet": "",
+      "infohash": "e443642782b18c70eeb73a19ea32e7cfa661b358",
+      "license": "glm-5.3",
+      "reviewedAt": "2026-11-19T16:25:45.937Z",
+      "infohashV2": "d5fe7b7f95baa4ac56a7a785914d7a32492e67491e8918b7ff99b72d5317e173",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "abf42e6c0e53bc29a875511301e7b7fcd220315b",
+      "infohash": "e443642782b18c70eeb73a19ea32e7cfa661b358",
+      "infohash_v2": "d5fe7b7f95baa4ac56a7a785914d7a32492e67491e8918b7ff99b72d5317e173",
+      "license": "glm-5.3",
+      "reviewed_at": "2026-11-19T16:25:45.937Z",
+      "magnet": "magnet:?xt=urn:btih:e443642782b18c70eeb73a19ea32e7cfa661b358&dn=GLM-5.3-BF16"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e443642782b18c70eeb73a19ea32e7cfa661b358&dn=GLM-5.3-BF16"
+  ],
+  "torrents": []
+}

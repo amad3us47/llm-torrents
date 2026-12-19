@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YuHaibo-HF/kronos-predictor-finetuned",
+  "fetched_at": "2026-12-19T08:27:51.870776+00:00",
+  "owner": "YuHaibo-HF",
+  "model": "kronos-predictor-finetuned",
+  "swarms": [
+    {
+      "id": "eafe8d26-79de-4a0f-b8f0-458204a6be45",
+      "revision": "ca9dcd4f646fac8130096a672c3544f60f8b52d9",
+      "magnet": "magnet:?xt=urn:btih:95bc0eac8dd30af55c2aa59e2f703750001f4cbc&xt=urn:btmh:12203fe7b4c2af5ae77b7dfe063f0cf9bb2ba7f498f564bec1a0fc88f97770cdcc13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuHaibo-HF%2Fkronos-predictor-finetuned%2Fca9dcd4f646fac8130096a672c3544f60f8b52d9%2F",
+      "infohash": "95bc0eac8dd30af55c2aa59e2f703750001f4cbc",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T06:51:51.082Z",
+      "infohashV2": "3fe7b4c2af5ae77b7dfe063f0cf9bb2ba7f498f564bec1a0fc88f97770cdcc13",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ca9dcd4f646fac8130096a672c3544f60f8b52d9",
+      "infohash": "95bc0eac8dd30af55c2aa59e2f703750001f4cbc",
+      "infohash_v2": "3fe7b4c2af5ae77b7dfe063f0cf9bb2ba7f498f564bec1a0fc88f97770cdcc13",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T06:51:51.082Z",
+      "magnet": "magnet:?xt=urn:btih:95bc0eac8dd30af55c2aa59e2f703750001f4cbc&xt=urn:btmh:12203fe7b4c2af5ae77b7dfe063f0cf9bb2ba7f498f564bec1a0fc88f97770cdcc13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuHaibo-HF%2Fkronos-predictor-finetuned%2Fca9dcd4f646fac8130096a672c3544f60f8b52d9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:95bc0eac8dd30af55c2aa59e2f703750001f4cbc&xt=urn:btmh:12203fe7b4c2af5ae77b7dfe063f0cf9bb2ba7f498f564bec1a0fc88f97770cdcc13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYuHaibo-HF%2Fkronos-predictor-finetuned%2Fca9dcd4f646fac8130096a672c3544f60f8b52d9%2F"
+  ],
+  "torrents": []
+}

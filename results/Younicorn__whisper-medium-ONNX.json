@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/whisper-medium-ONNX",
+  "fetched_at": "2026-12-19T07:56:40.669479+00:00",
+  "owner": "Younicorn",
+  "model": "whisper-medium-ONNX",
+  "swarms": [
+    {
+      "id": "51f66539-899d-4c7b-b7b7-5dc0684e4820",
+      "revision": "259756453284b8ed70102a7612c37b1e184634f3",
+      "magnet": "magnet:?xt=urn:btih:edf677f1e408d70ebccb67665dcc0cd81cd7d497&xt=urn:btmh:122065dea3e7015b5464a4e2f3f0207bc0a79a451782721dcfd3920d60f11e91b584&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-medium-ONNX%2F259756453284b8ed70102a7612c37b1e184634f3%2F",
+      "infohash": "edf677f1e408d70ebccb67665dcc0cd81cd7d497",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T05:12:24.083Z",
+      "infohashV2": "65dea3e7015b5464a4e2f3f0207bc0a79a451782721dcfd3920d60f11e91b584",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "259756453284b8ed70102a7612c37b1e184634f3",
+      "infohash": "edf677f1e408d70ebccb67665dcc0cd81cd7d497",
+      "infohash_v2": "65dea3e7015b5464a4e2f3f0207bc0a79a451782721dcfd3920d60f11e91b584",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T05:12:24.083Z",
+      "magnet": "magnet:?xt=urn:btih:edf677f1e408d70ebccb67665dcc0cd81cd7d497&xt=urn:btmh:122065dea3e7015b5464a4e2f3f0207bc0a79a451782721dcfd3920d60f11e91b584&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-medium-ONNX%2F259756453284b8ed70102a7612c37b1e184634f3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:edf677f1e408d70ebccb67665dcc0cd81cd7d497&xt=urn:btmh:122065dea3e7015b5464a4e2f3f0207bc0a79a451782721dcfd3920d60f11e91b584&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fwhisper-medium-ONNX%2F259756453284b8ed70102a7612c37b1e184634f3%2F"
+  ],
+  "torrents": []
+}

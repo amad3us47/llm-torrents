@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zera09/gemma_summarizer_2",
+  "fetched_at": "2026-12-19T09:19:53.064322+00:00",
+  "owner": "zera09",
+  "model": "gemma_summarizer_2",
+  "swarms": [
+    {
+      "id": "dac279b7-d6b5-428c-87d2-af6685cbcc2f",
+      "revision": "964716dfefac7ec6337d2a3444d8a904d8415251",
+      "magnet": "",
+      "infohash": "0647cf65bcbb92af7990220f768f982c711a5ed1",
+      "license": "gemma",
+      "reviewedAt": "2026-12-08T12:45:54.738Z",
+      "infohashV2": "70e1669c986476f12aa03737ffd947f8d3fedf1279de1d73073d46e089075b3b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "964716dfefac7ec6337d2a3444d8a904d8415251",
+      "infohash": "0647cf65bcbb92af7990220f768f982c711a5ed1",
+      "infohash_v2": "70e1669c986476f12aa03737ffd947f8d3fedf1279de1d73073d46e089075b3b",
+      "license": "gemma",
+      "reviewed_at": "2026-12-08T12:45:54.738Z",
+      "magnet": "magnet:?xt=urn:btih:0647cf65bcbb92af7990220f768f982c711a5ed1&dn=gemma_summarizer_2"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0647cf65bcbb92af7990220f768f982c711a5ed1&dn=gemma_summarizer_2"
+  ],
+  "torrents": []
+}

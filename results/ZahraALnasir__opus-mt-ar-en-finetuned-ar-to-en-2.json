@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ZahraALnasir/opus-mt-ar-en-finetuned-ar-to-en-2",
+  "fetched_at": "2026-12-19T08:51:51.935959+00:00",
+  "owner": "ZahraALnasir",
+  "model": "opus-mt-ar-en-finetuned-ar-to-en-2",
+  "swarms": [
+    {
+      "id": "ed7fa009-e376-4f0d-9cc5-616b9d108a2c",
+      "revision": "24299d6a3204658a902f051f798b81f4328fab47",
+      "magnet": "magnet:?xt=urn:btih:9c6c1c64057692fbf5c26c891d0ab922654b1efc&xt=urn:btmh:1220d4d488e53597a68a8e6e6152b5234dcb0b8a8ee4916a1abdfecd14c52fc2cc81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZahraALnasir%2Fopus-mt-ar-en-finetuned-ar-to-en-2%2F24299d6a3204658a902f051f798b81f4328fab47%2F",
+      "infohash": "9c6c1c64057692fbf5c26c891d0ab922654b1efc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T01:09:35.765Z",
+      "infohashV2": "d4d488e53597a68a8e6e6152b5234dcb0b8a8ee4916a1abdfecd14c52fc2cc81",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "24299d6a3204658a902f051f798b81f4328fab47",
+      "infohash": "9c6c1c64057692fbf5c26c891d0ab922654b1efc",
+      "infohash_v2": "d4d488e53597a68a8e6e6152b5234dcb0b8a8ee4916a1abdfecd14c52fc2cc81",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T01:09:35.765Z",
+      "magnet": "magnet:?xt=urn:btih:9c6c1c64057692fbf5c26c891d0ab922654b1efc&xt=urn:btmh:1220d4d488e53597a68a8e6e6152b5234dcb0b8a8ee4916a1abdfecd14c52fc2cc81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZahraALnasir%2Fopus-mt-ar-en-finetuned-ar-to-en-2%2F24299d6a3204658a902f051f798b81f4328fab47%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9c6c1c64057692fbf5c26c891d0ab922654b1efc&xt=urn:btmh:1220d4d488e53597a68a8e6e6152b5234dcb0b8a8ee4916a1abdfecd14c52fc2cc81&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZahraALnasir%2Fopus-mt-ar-en-finetuned-ar-to-en-2%2F24299d6a3204658a902f051f798b81f4328fab47%2F"
+  ],
+  "torrents": []
+}

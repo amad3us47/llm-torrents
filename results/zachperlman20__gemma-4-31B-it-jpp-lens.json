@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zachperlman20/gemma-4-31B-it-jpp-lens",
+  "fetched_at": "2026-12-19T08:50:35.948483+00:00",
+  "owner": "zachperlman20",
+  "model": "gemma-4-31B-it-jpp-lens",
+  "swarms": [
+    {
+      "id": "da50d0aa-54cf-436e-b6ea-c6207f46ccca",
+      "revision": "c3c4340e81e249f1ad7bc71b5db710cc0349cd76",
+      "magnet": "magnet:?xt=urn:btih:2a8db1548272c1a7c8a5708cee02de8b5d1fbe46&xt=urn:btmh:1220ad852651f4f8f343174c09fb84b9da70a4059b3289cb45f2d619f72cfd9f8311&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachperlman20%2Fgemma-4-31B-it-jpp-lens%2Fc3c4340e81e249f1ad7bc71b5db710cc0349cd76%2F",
+      "infohash": "2a8db1548272c1a7c8a5708cee02de8b5d1fbe46",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T21:30:50.518Z",
+      "infohashV2": "ad852651f4f8f343174c09fb84b9da70a4059b3289cb45f2d619f72cfd9f8311",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c3c4340e81e249f1ad7bc71b5db710cc0349cd76",
+      "infohash": "2a8db1548272c1a7c8a5708cee02de8b5d1fbe46",
+      "infohash_v2": "ad852651f4f8f343174c09fb84b9da70a4059b3289cb45f2d619f72cfd9f8311",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T21:30:50.518Z",
+      "magnet": "magnet:?xt=urn:btih:2a8db1548272c1a7c8a5708cee02de8b5d1fbe46&xt=urn:btmh:1220ad852651f4f8f343174c09fb84b9da70a4059b3289cb45f2d619f72cfd9f8311&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachperlman20%2Fgemma-4-31B-it-jpp-lens%2Fc3c4340e81e249f1ad7bc71b5db710cc0349cd76%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2a8db1548272c1a7c8a5708cee02de8b5d1fbe46&xt=urn:btmh:1220ad852651f4f8f343174c09fb84b9da70a4059b3289cb45f2d619f72cfd9f8311&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzachperlman20%2Fgemma-4-31B-it-jpp-lens%2Fc3c4340e81e249f1ad7bc71b5db710cc0349cd76%2F"
+  ],
+  "torrents": []
+}

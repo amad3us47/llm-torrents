@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeromodels/all-MiniLM-L12-v2",
+  "fetched_at": "2026-12-19T09:23:57.735701+00:00",
+  "owner": "zeromodels",
+  "model": "all-MiniLM-L12-v2",
+  "swarms": [
+    {
+      "id": "2cb703e1-5413-47ba-87f6-6a02757d0bfb",
+      "revision": "380d9c5233e6ce5b6c0a1558bc6c045b7ca9f3ca",
+      "magnet": "magnet:?xt=urn:btih:ffd0be4a3c56ab87880576bec5acb5102b0ee9b1&xt=urn:btmh:1220f9a05b0c14b4dea4c5e15bbba93853a57f8fa8880b1a3547b57f1f751fea7a6d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeromodels%2Fall-MiniLM-L12-v2%2F380d9c5233e6ce5b6c0a1558bc6c045b7ca9f3ca%2F",
+      "infohash": "ffd0be4a3c56ab87880576bec5acb5102b0ee9b1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:50:42.965Z",
+      "infohashV2": "f9a05b0c14b4dea4c5e15bbba93853a57f8fa8880b1a3547b57f1f751fea7a6d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "380d9c5233e6ce5b6c0a1558bc6c045b7ca9f3ca",
+      "infohash": "ffd0be4a3c56ab87880576bec5acb5102b0ee9b1",
+      "infohash_v2": "f9a05b0c14b4dea4c5e15bbba93853a57f8fa8880b1a3547b57f1f751fea7a6d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:50:42.965Z",
+      "magnet": "magnet:?xt=urn:btih:ffd0be4a3c56ab87880576bec5acb5102b0ee9b1&xt=urn:btmh:1220f9a05b0c14b4dea4c5e15bbba93853a57f8fa8880b1a3547b57f1f751fea7a6d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeromodels%2Fall-MiniLM-L12-v2%2F380d9c5233e6ce5b6c0a1558bc6c045b7ca9f3ca%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ffd0be4a3c56ab87880576bec5acb5102b0ee9b1&xt=urn:btmh:1220f9a05b0c14b4dea4c5e15bbba93853a57f8fa8880b1a3547b57f1f751fea7a6d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeromodels%2Fall-MiniLM-L12-v2%2F380d9c5233e6ce5b6c0a1558bc6c045b7ca9f3ca%2F"
+  ],
+  "torrents": []
+}

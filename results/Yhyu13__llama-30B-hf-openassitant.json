@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yhyu13/llama-30B-hf-openassitant",
+  "fetched_at": "2026-12-19T07:14:22.594970+00:00",
+  "owner": "Yhyu13",
+  "model": "llama-30B-hf-openassitant",
+  "swarms": [
+    {
+      "id": "bd257ef6-113c-4bca-b1d5-c63653af02ca",
+      "revision": "fba493af11a73cf5a2ee7857dd7aecb98c659dc4",
+      "magnet": "magnet:?xt=urn:btih:a94c22aebf3c5a91a23c288d1011f90979cd6d8b&xt=urn:btmh:1220e621d5d3657c5e9665e1d1d49984ffcf29992f5c8f26276dd8feda90daff5ec9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fllama-30B-hf-openassitant%2Ffba493af11a73cf5a2ee7857dd7aecb98c659dc4%2F",
+      "infohash": "a94c22aebf3c5a91a23c288d1011f90979cd6d8b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T09:18:55.292Z",
+      "infohashV2": "e621d5d3657c5e9665e1d1d49984ffcf29992f5c8f26276dd8feda90daff5ec9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fba493af11a73cf5a2ee7857dd7aecb98c659dc4",
+      "infohash": "a94c22aebf3c5a91a23c288d1011f90979cd6d8b",
+      "infohash_v2": "e621d5d3657c5e9665e1d1d49984ffcf29992f5c8f26276dd8feda90daff5ec9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T09:18:55.292Z",
+      "magnet": "magnet:?xt=urn:btih:a94c22aebf3c5a91a23c288d1011f90979cd6d8b&xt=urn:btmh:1220e621d5d3657c5e9665e1d1d49984ffcf29992f5c8f26276dd8feda90daff5ec9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fllama-30B-hf-openassitant%2Ffba493af11a73cf5a2ee7857dd7aecb98c659dc4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a94c22aebf3c5a91a23c288d1011f90979cd6d8b&xt=urn:btmh:1220e621d5d3657c5e9665e1d1d49984ffcf29992f5c8f26276dd8feda90daff5ec9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fllama-30B-hf-openassitant%2Ffba493af11a73cf5a2ee7857dd7aecb98c659dc4%2F"
+  ],
+  "torrents": []
+}

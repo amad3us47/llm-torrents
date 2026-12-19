@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YanZhanPKU/dLLM-PRM-Gap-causal-meanpool-dream7b",
+  "fetched_at": "2026-12-19T06:48:29.561111+00:00",
+  "owner": "YanZhanPKU",
+  "model": "dLLM-PRM-Gap-causal-meanpool-dream7b",
+  "swarms": [
+    {
+      "id": "26d0448f-d229-41b0-9632-7e314aec1365",
+      "revision": "2d558e86373f33d0b53667506863fb2d3780eea4",
+      "magnet": "magnet:?xt=urn:btih:dabe8bd784635c24dcdad40a77716d84dd8abdf2&xt=urn:btmh:12201ee5e19ec39ba32e8d4db6b35492f26d0c4aa67480c7dc9c4eb26e24f9d94735&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanZhanPKU%2FdLLM-PRM-Gap-causal-meanpool-dream7b%2F2d558e86373f33d0b53667506863fb2d3780eea4%2F",
+      "infohash": "dabe8bd784635c24dcdad40a77716d84dd8abdf2",
+      "license": "mit",
+      "reviewedAt": "2026-12-05T14:26:32.425Z",
+      "infohashV2": "1ee5e19ec39ba32e8d4db6b35492f26d0c4aa67480c7dc9c4eb26e24f9d94735",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2d558e86373f33d0b53667506863fb2d3780eea4",
+      "infohash": "dabe8bd784635c24dcdad40a77716d84dd8abdf2",
+      "infohash_v2": "1ee5e19ec39ba32e8d4db6b35492f26d0c4aa67480c7dc9c4eb26e24f9d94735",
+      "license": "mit",
+      "reviewed_at": "2026-12-05T14:26:32.425Z",
+      "magnet": "magnet:?xt=urn:btih:dabe8bd784635c24dcdad40a77716d84dd8abdf2&xt=urn:btmh:12201ee5e19ec39ba32e8d4db6b35492f26d0c4aa67480c7dc9c4eb26e24f9d94735&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanZhanPKU%2FdLLM-PRM-Gap-causal-meanpool-dream7b%2F2d558e86373f33d0b53667506863fb2d3780eea4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:dabe8bd784635c24dcdad40a77716d84dd8abdf2&xt=urn:btmh:12201ee5e19ec39ba32e8d4db6b35492f26d0c4aa67480c7dc9c4eb26e24f9d94735&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYanZhanPKU%2FdLLM-PRM-Gap-causal-meanpool-dream7b%2F2d558e86373f33d0b53667506863fb2d3780eea4%2F"
+  ],
+  "torrents": []
+}

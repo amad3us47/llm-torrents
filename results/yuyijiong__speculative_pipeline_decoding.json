@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuyijiong/speculative_pipeline_decoding",
+  "fetched_at": "2026-12-19T08:45:01.270351+00:00",
+  "owner": "yuyijiong",
+  "model": "speculative_pipeline_decoding",
+  "swarms": [
+    {
+      "id": "fe9d849b-ca87-4d8f-8d6d-a48ed82b4c43",
+      "revision": "1482293e6628b14aef277d415427db14fb9732b6",
+      "magnet": "magnet:?xt=urn:btih:b75a4d40da9e97d92eb4d38444bccffb405c9536&xt=urn:btmh:1220f0d5898caa12d83a89d4cf18d901e5171aeb80e80bac4df820fb141797f2e347&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyijiong%2Fspeculative_pipeline_decoding%2F1482293e6628b14aef277d415427db14fb9732b6%2F",
+      "infohash": "b75a4d40da9e97d92eb4d38444bccffb405c9536",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T21:57:03.118Z",
+      "infohashV2": "f0d5898caa12d83a89d4cf18d901e5171aeb80e80bac4df820fb141797f2e347",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1482293e6628b14aef277d415427db14fb9732b6",
+      "infohash": "b75a4d40da9e97d92eb4d38444bccffb405c9536",
+      "infohash_v2": "f0d5898caa12d83a89d4cf18d901e5171aeb80e80bac4df820fb141797f2e347",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T21:57:03.118Z",
+      "magnet": "magnet:?xt=urn:btih:b75a4d40da9e97d92eb4d38444bccffb405c9536&xt=urn:btmh:1220f0d5898caa12d83a89d4cf18d901e5171aeb80e80bac4df820fb141797f2e347&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyijiong%2Fspeculative_pipeline_decoding%2F1482293e6628b14aef277d415427db14fb9732b6%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b75a4d40da9e97d92eb4d38444bccffb405c9536&xt=urn:btmh:1220f0d5898caa12d83a89d4cf18d901e5171aeb80e80bac4df820fb141797f2e347&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuyijiong%2Fspeculative_pipeline_decoding%2F1482293e6628b14aef277d415427db14fb9732b6%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ybelkada/segment-anything",
+  "fetched_at": "2026-12-19T06:58:54.930418+00:00",
+  "owner": "ybelkada",
+  "model": "segment-anything",
+  "swarms": [
+    {
+      "id": "90396375-8cfa-4eb6-a74b-d97a939276c3",
+      "revision": "7790786db131bcdc639f24a915d9f2c331d843ee",
+      "magnet": "magnet:?xt=urn:btih:7ad7cb663e39c118e51e87fb925ac2c4a07e6be6&xt=urn:btmh:122077fd73390f6b791e33d2796b85d54ab49a47ca048fb2ff945bb23b86f2a68eec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2Fsegment-anything%2F7790786db131bcdc639f24a915d9f2c331d843ee%2F",
+      "infohash": "7ad7cb663e39c118e51e87fb925ac2c4a07e6be6",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-29T10:19:35.517Z",
+      "infohashV2": "77fd73390f6b791e33d2796b85d54ab49a47ca048fb2ff945bb23b86f2a68eec",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7790786db131bcdc639f24a915d9f2c331d843ee",
+      "infohash": "7ad7cb663e39c118e51e87fb925ac2c4a07e6be6",
+      "infohash_v2": "77fd73390f6b791e33d2796b85d54ab49a47ca048fb2ff945bb23b86f2a68eec",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-29T10:19:35.517Z",
+      "magnet": "magnet:?xt=urn:btih:7ad7cb663e39c118e51e87fb925ac2c4a07e6be6&xt=urn:btmh:122077fd73390f6b791e33d2796b85d54ab49a47ca048fb2ff945bb23b86f2a68eec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2Fsegment-anything%2F7790786db131bcdc639f24a915d9f2c331d843ee%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7ad7cb663e39c118e51e87fb925ac2c4a07e6be6&xt=urn:btmh:122077fd73390f6b791e33d2796b85d54ab49a47ca048fb2ff945bb23b86f2a68eec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fybelkada%2Fsegment-anything%2F7790786db131bcdc639f24a915d9f2c331d843ee%2F"
+  ],
+  "torrents": []
+}

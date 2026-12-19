@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zanish-labs/Hy-MT2-1.8B-1.25Bit-GGUF",
+  "fetched_at": "2026-12-19T08:58:20.596813+00:00",
+  "owner": "zanish-labs",
+  "model": "Hy-MT2-1.8B-1.25Bit-GGUF",
+  "swarms": [
+    {
+      "id": "5d0e36f6-a979-4e26-b528-fb8bc6cc38b7",
+      "revision": "3d1cf92dc4dac144458e0f8d7c3a1b11a0e55059",
+      "magnet": "magnet:?xt=urn:btih:b4c5f2acd557cbe90c101a0deb2d0f0c3dddfdd5&xt=urn:btmh:12206394d7612f4736d1dbf74223dfdb0aebd1b73d93bdee944f4e1b38a007a10f37&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanish-labs%2FHy-MT2-1.8B-1.25Bit-GGUF%2F3d1cf92dc4dac144458e0f8d7c3a1b11a0e55059%2F",
+      "infohash": "b4c5f2acd557cbe90c101a0deb2d0f0c3dddfdd5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T07:31:42.126Z",
+      "infohashV2": "6394d7612f4736d1dbf74223dfdb0aebd1b73d93bdee944f4e1b38a007a10f37",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3d1cf92dc4dac144458e0f8d7c3a1b11a0e55059",
+      "infohash": "b4c5f2acd557cbe90c101a0deb2d0f0c3dddfdd5",
+      "infohash_v2": "6394d7612f4736d1dbf74223dfdb0aebd1b73d93bdee944f4e1b38a007a10f37",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T07:31:42.126Z",
+      "magnet": "magnet:?xt=urn:btih:b4c5f2acd557cbe90c101a0deb2d0f0c3dddfdd5&xt=urn:btmh:12206394d7612f4736d1dbf74223dfdb0aebd1b73d93bdee944f4e1b38a007a10f37&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanish-labs%2FHy-MT2-1.8B-1.25Bit-GGUF%2F3d1cf92dc4dac144458e0f8d7c3a1b11a0e55059%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b4c5f2acd557cbe90c101a0deb2d0f0c3dddfdd5&xt=urn:btmh:12206394d7612f4736d1dbf74223dfdb0aebd1b73d93bdee944f4e1b38a007a10f37&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzanish-labs%2FHy-MT2-1.8B-1.25Bit-GGUF%2F3d1cf92dc4dac144458e0f8d7c3a1b11a0e55059%2F"
+  ],
+  "torrents": []
+}

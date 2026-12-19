@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yusufbaykaloglu/qwen3.5-4b-turkish-sft-gguf",
+  "fetched_at": "2026-12-19T08:39:32.311029+00:00",
+  "owner": "yusufbaykaloglu",
+  "model": "qwen3.5-4b-turkish-sft-gguf",
+  "swarms": [
+    {
+      "id": "f807c19c-e090-4334-ac83-a4e5d2c1c805",
+      "revision": "3e5ecee1a658ba27d58f45948d3f73ca32b49fc0",
+      "magnet": "magnet:?xt=urn:btih:8f2b5708d0af38058661d0750ded594643a1b870&xt=urn:btmh:122005cba22f9c64aa6458835d713d3ddc2477a817bfd9113704fab0ff9af9a0528c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusufbaykaloglu%2Fqwen3.5-4b-turkish-sft-gguf%2F3e5ecee1a658ba27d58f45948d3f73ca32b49fc0%2F",
+      "infohash": "8f2b5708d0af38058661d0750ded594643a1b870",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T09:49:11.505Z",
+      "infohashV2": "05cba22f9c64aa6458835d713d3ddc2477a817bfd9113704fab0ff9af9a0528c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3e5ecee1a658ba27d58f45948d3f73ca32b49fc0",
+      "infohash": "8f2b5708d0af38058661d0750ded594643a1b870",
+      "infohash_v2": "05cba22f9c64aa6458835d713d3ddc2477a817bfd9113704fab0ff9af9a0528c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T09:49:11.505Z",
+      "magnet": "magnet:?xt=urn:btih:8f2b5708d0af38058661d0750ded594643a1b870&xt=urn:btmh:122005cba22f9c64aa6458835d713d3ddc2477a817bfd9113704fab0ff9af9a0528c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusufbaykaloglu%2Fqwen3.5-4b-turkish-sft-gguf%2F3e5ecee1a658ba27d58f45948d3f73ca32b49fc0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8f2b5708d0af38058661d0750ded594643a1b870&xt=urn:btmh:122005cba22f9c64aa6458835d713d3ddc2477a817bfd9113704fab0ff9af9a0528c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyusufbaykaloglu%2Fqwen3.5-4b-turkish-sft-gguf%2F3e5ecee1a658ba27d58f45948d3f73ca32b49fc0%2F"
+  ],
+  "torrents": []
+}

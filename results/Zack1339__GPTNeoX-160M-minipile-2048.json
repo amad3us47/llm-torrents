@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zack1339/GPTNeoX-160M-minipile-2048",
+  "fetched_at": "2026-12-19T08:50:50.794016+00:00",
+  "owner": "Zack1339",
+  "model": "GPTNeoX-160M-minipile-2048",
+  "swarms": [
+    {
+      "id": "d50b08a6-acf3-43fd-a35b-b5d46ad234ef",
+      "revision": "025991b2a7b25d579c5f490fdf6c3990bd0ef5b7",
+      "magnet": "magnet:?xt=urn:btih:6b6f69688d27a5cbc7b9924b1b8531024e336f2c&xt=urn:btmh:12207bf58bf28e8cfb9a650fdd884edc8742a7543fd001e712800d80a6f561c5aaba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZack1339%2FGPTNeoX-160M-minipile-2048%2F025991b2a7b25d579c5f490fdf6c3990bd0ef5b7%2F",
+      "infohash": "6b6f69688d27a5cbc7b9924b1b8531024e336f2c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T14:56:10.958Z",
+      "infohashV2": "7bf58bf28e8cfb9a650fdd884edc8742a7543fd001e712800d80a6f561c5aaba",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "025991b2a7b25d579c5f490fdf6c3990bd0ef5b7",
+      "infohash": "6b6f69688d27a5cbc7b9924b1b8531024e336f2c",
+      "infohash_v2": "7bf58bf28e8cfb9a650fdd884edc8742a7543fd001e712800d80a6f561c5aaba",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T14:56:10.958Z",
+      "magnet": "magnet:?xt=urn:btih:6b6f69688d27a5cbc7b9924b1b8531024e336f2c&xt=urn:btmh:12207bf58bf28e8cfb9a650fdd884edc8742a7543fd001e712800d80a6f561c5aaba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZack1339%2FGPTNeoX-160M-minipile-2048%2F025991b2a7b25d579c5f490fdf6c3990bd0ef5b7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6b6f69688d27a5cbc7b9924b1b8531024e336f2c&xt=urn:btmh:12207bf58bf28e8cfb9a650fdd884edc8742a7543fd001e712800d80a6f561c5aaba&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZack1339%2FGPTNeoX-160M-minipile-2048%2F025991b2a7b25d579c5f490fdf6c3990bd0ef5b7%2F"
+  ],
+  "torrents": []
+}

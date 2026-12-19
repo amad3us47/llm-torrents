@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Spark-X2.6-4B-Base-MLX-4bit",
+  "fetched_at": "2026-12-19T06:17:20.934949+00:00",
+  "owner": "Xylolabs",
+  "model": "Spark-X2.6-4B-Base-MLX-4bit",
+  "swarms": [
+    {
+      "id": "af3e24fe-a990-497b-a231-9807e297353d",
+      "revision": "1d9a8897702be36600647bcb349e3c06e6288b46",
+      "magnet": "magnet:?xt=urn:btih:6f7c89ec0f89b09de5b325964552be037717d528&xt=urn:btmh:1220a12e85d0d21e05f15bc897e6b397d344f3bf046e0cd209169966850bbd9467db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-Base-MLX-4bit%2F1d9a8897702be36600647bcb349e3c06e6288b46%2F",
+      "infohash": "6f7c89ec0f89b09de5b325964552be037717d528",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:31:42.013Z",
+      "infohashV2": "a12e85d0d21e05f15bc897e6b397d344f3bf046e0cd209169966850bbd9467db",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1d9a8897702be36600647bcb349e3c06e6288b46",
+      "infohash": "6f7c89ec0f89b09de5b325964552be037717d528",
+      "infohash_v2": "a12e85d0d21e05f15bc897e6b397d344f3bf046e0cd209169966850bbd9467db",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:31:42.013Z",
+      "magnet": "magnet:?xt=urn:btih:6f7c89ec0f89b09de5b325964552be037717d528&xt=urn:btmh:1220a12e85d0d21e05f15bc897e6b397d344f3bf046e0cd209169966850bbd9467db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-Base-MLX-4bit%2F1d9a8897702be36600647bcb349e3c06e6288b46%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6f7c89ec0f89b09de5b325964552be037717d528&xt=urn:btmh:1220a12e85d0d21e05f15bc897e6b397d344f3bf046e0cd209169966850bbd9467db&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-Base-MLX-4bit%2F1d9a8897702be36600647bcb349e3c06e6288b46%2F"
+  ],
+  "torrents": []
+}

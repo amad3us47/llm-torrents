@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ysrdevs/cohere-transcribe-2.0-nano-coreml",
+  "fetched_at": "2026-12-19T08:15:26.009794+00:00",
+  "owner": "ysrdevs",
+  "model": "cohere-transcribe-2.0-nano-coreml",
+  "swarms": [
+    {
+      "id": "9b20c6ac-3b76-4a6b-9689-9724a237be9a",
+      "revision": "2d0db9d13823c480db586af5573563d920684fb7",
+      "magnet": "magnet:?xt=urn:btih:1c73193a3aba682ef8ae55be3ee2aaf117fc6676&xt=urn:btmh:12204f0209e675ccc8e714b464b62487788ea55e871a47acb9d3d20b6ff4526f95f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysrdevs%2Fcohere-transcribe-2.0-nano-coreml%2F2d0db9d13823c480db586af5573563d920684fb7%2F",
+      "infohash": "1c73193a3aba682ef8ae55be3ee2aaf117fc6676",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T19:01:09.004Z",
+      "infohashV2": "4f0209e675ccc8e714b464b62487788ea55e871a47acb9d3d20b6ff4526f95f4",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2d0db9d13823c480db586af5573563d920684fb7",
+      "infohash": "1c73193a3aba682ef8ae55be3ee2aaf117fc6676",
+      "infohash_v2": "4f0209e675ccc8e714b464b62487788ea55e871a47acb9d3d20b6ff4526f95f4",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T19:01:09.004Z",
+      "magnet": "magnet:?xt=urn:btih:1c73193a3aba682ef8ae55be3ee2aaf117fc6676&xt=urn:btmh:12204f0209e675ccc8e714b464b62487788ea55e871a47acb9d3d20b6ff4526f95f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysrdevs%2Fcohere-transcribe-2.0-nano-coreml%2F2d0db9d13823c480db586af5573563d920684fb7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1c73193a3aba682ef8ae55be3ee2aaf117fc6676&xt=urn:btmh:12204f0209e675ccc8e714b464b62487788ea55e871a47acb9d3d20b6ff4526f95f4&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fysrdevs%2Fcohere-transcribe-2.0-nano-coreml%2F2d0db9d13823c480db586af5573563d920684fb7%2F"
+  ],
+  "torrents": []
+}

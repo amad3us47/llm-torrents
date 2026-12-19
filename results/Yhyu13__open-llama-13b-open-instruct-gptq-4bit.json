@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yhyu13/open-llama-13b-open-instruct-gptq-4bit",
+  "fetched_at": "2026-12-19T07:14:32.445179+00:00",
+  "owner": "Yhyu13",
+  "model": "open-llama-13b-open-instruct-gptq-4bit",
+  "swarms": [
+    {
+      "id": "a5f6edae-3a22-419e-b9d2-b7a74eca18eb",
+      "revision": "25dccb04e3f7bdaa4c571222842a538aa58b9d3f",
+      "magnet": "magnet:?xt=urn:btih:786f3afb5d4eb83feeb3567e1c3dff4766c5b4a9&xt=urn:btmh:1220075efa5e38bc43d5d119d6ba721eca58e184234a9037231561893c10da4da761&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fopen-llama-13b-open-instruct-gptq-4bit%2F25dccb04e3f7bdaa4c571222842a538aa58b9d3f%2F",
+      "infohash": "786f3afb5d4eb83feeb3567e1c3dff4766c5b4a9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T08:08:50.723Z",
+      "infohashV2": "075efa5e38bc43d5d119d6ba721eca58e184234a9037231561893c10da4da761",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "25dccb04e3f7bdaa4c571222842a538aa58b9d3f",
+      "infohash": "786f3afb5d4eb83feeb3567e1c3dff4766c5b4a9",
+      "infohash_v2": "075efa5e38bc43d5d119d6ba721eca58e184234a9037231561893c10da4da761",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T08:08:50.723Z",
+      "magnet": "magnet:?xt=urn:btih:786f3afb5d4eb83feeb3567e1c3dff4766c5b4a9&xt=urn:btmh:1220075efa5e38bc43d5d119d6ba721eca58e184234a9037231561893c10da4da761&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fopen-llama-13b-open-instruct-gptq-4bit%2F25dccb04e3f7bdaa4c571222842a538aa58b9d3f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:786f3afb5d4eb83feeb3567e1c3dff4766c5b4a9&xt=urn:btmh:1220075efa5e38bc43d5d119d6ba721eca58e184234a9037231561893c10da4da761&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYhyu13%2Fopen-llama-13b-open-instruct-gptq-4bit%2F25dccb04e3f7bdaa4c571222842a538aa58b9d3f%2F"
+  ],
+  "torrents": []
+}

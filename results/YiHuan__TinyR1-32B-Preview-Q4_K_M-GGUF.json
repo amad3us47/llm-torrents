@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/YiHuan/TinyR1-32B-Preview-Q4_K_M-GGUF",
+  "fetched_at": "2026-12-19T07:17:05.813933+00:00",
+  "owner": "YiHuan",
+  "model": "TinyR1-32B-Preview-Q4_K_M-GGUF",
+  "swarms": [
+    {
+      "id": "8fd1ccce-cf0d-46cd-abf1-704bd1dc1a4a",
+      "revision": "ff3f9717bfab9b416b78cac6c4373d9099f8a787",
+      "magnet": "magnet:?xt=urn:btih:ed649c9b36c0ddf6fae018acc0c7fc6534371683&xt=urn:btmh:12203a535bd62af8935c0997e741f80a1d2f6dc1cf1896e6e4381f39627c184d795e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiHuan%2FTinyR1-32B-Preview-Q4_K_M-GGUF%2Fff3f9717bfab9b416b78cac6c4373d9099f8a787%2F",
+      "infohash": "ed649c9b36c0ddf6fae018acc0c7fc6534371683",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-14T05:32:22.504Z",
+      "infohashV2": "3a535bd62af8935c0997e741f80a1d2f6dc1cf1896e6e4381f39627c184d795e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ff3f9717bfab9b416b78cac6c4373d9099f8a787",
+      "infohash": "ed649c9b36c0ddf6fae018acc0c7fc6534371683",
+      "infohash_v2": "3a535bd62af8935c0997e741f80a1d2f6dc1cf1896e6e4381f39627c184d795e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-14T05:32:22.504Z",
+      "magnet": "magnet:?xt=urn:btih:ed649c9b36c0ddf6fae018acc0c7fc6534371683&xt=urn:btmh:12203a535bd62af8935c0997e741f80a1d2f6dc1cf1896e6e4381f39627c184d795e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiHuan%2FTinyR1-32B-Preview-Q4_K_M-GGUF%2Fff3f9717bfab9b416b78cac6c4373d9099f8a787%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ed649c9b36c0ddf6fae018acc0c7fc6534371683&xt=urn:btmh:12203a535bd62af8935c0997e741f80a1d2f6dc1cf1896e6e4381f39627c184d795e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYiHuan%2FTinyR1-32B-Preview-Q4_K_M-GGUF%2Fff3f9717bfab9b416b78cac6c4373d9099f8a787%2F"
+  ],
+  "torrents": []
+}

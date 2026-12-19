@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yychai/homie-r2v-wan2.1",
+  "fetched_at": "2026-12-19T08:47:04.336501+00:00",
+  "owner": "yychai",
+  "model": "homie-r2v-wan2.1",
+  "swarms": [
+    {
+      "id": "631d4071-8914-4ae5-aeb7-ee833df66ef8",
+      "revision": "0c1d6316605fb6ca4463749ed43f3ea9aa101c45",
+      "magnet": "magnet:?xt=urn:btih:01e144e1775ba7985eca510d9165a6e332576c34&xt=urn:btmh:1220424382cfcd9bb3333f1b47e6a24a8b243568717cc34083d950870329fb9fcf75&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyychai%2Fhomie-r2v-wan2.1%2F0c1d6316605fb6ca4463749ed43f3ea9aa101c45%2F",
+      "infohash": "01e144e1775ba7985eca510d9165a6e332576c34",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T02:04:05.545Z",
+      "infohashV2": "424382cfcd9bb3333f1b47e6a24a8b243568717cc34083d950870329fb9fcf75",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0c1d6316605fb6ca4463749ed43f3ea9aa101c45",
+      "infohash": "01e144e1775ba7985eca510d9165a6e332576c34",
+      "infohash_v2": "424382cfcd9bb3333f1b47e6a24a8b243568717cc34083d950870329fb9fcf75",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T02:04:05.545Z",
+      "magnet": "magnet:?xt=urn:btih:01e144e1775ba7985eca510d9165a6e332576c34&xt=urn:btmh:1220424382cfcd9bb3333f1b47e6a24a8b243568717cc34083d950870329fb9fcf75&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyychai%2Fhomie-r2v-wan2.1%2F0c1d6316605fb6ca4463749ed43f3ea9aa101c45%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:01e144e1775ba7985eca510d9165a6e332576c34&xt=urn:btmh:1220424382cfcd9bb3333f1b47e6a24a8b243568717cc34083d950870329fb9fcf75&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyychai%2Fhomie-r2v-wan2.1%2F0c1d6316605fb6ca4463749ed43f3ea9aa101c45%2F"
+  ],
+  "torrents": []
+}

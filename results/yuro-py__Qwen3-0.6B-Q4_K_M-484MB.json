@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yuro-py/Qwen3-0.6B-Q4_K_M-484MB",
+  "fetched_at": "2026-12-19T08:37:59.832895+00:00",
+  "owner": "yuro-py",
+  "model": "Qwen3-0.6B-Q4_K_M-484MB",
+  "swarms": [
+    {
+      "id": "8699c582-7261-47c6-8afa-554ca3292579",
+      "revision": "ec6b2e56bc37e25e64774a6d4273efa487f8ede3",
+      "magnet": "magnet:?xt=urn:btih:650c0dfeb990076fde644432ad6a26e0c67cc8c3&xt=urn:btmh:12209e61a0f99ef44c5404787d809d65e83988a4cab868fa6dc6fd201948ea5ec9ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuro-py%2FQwen3-0.6B-Q4_K_M-484MB%2Fec6b2e56bc37e25e64774a6d4273efa487f8ede3%2F",
+      "infohash": "650c0dfeb990076fde644432ad6a26e0c67cc8c3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T00:41:27.644Z",
+      "infohashV2": "9e61a0f99ef44c5404787d809d65e83988a4cab868fa6dc6fd201948ea5ec9ec",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ec6b2e56bc37e25e64774a6d4273efa487f8ede3",
+      "infohash": "650c0dfeb990076fde644432ad6a26e0c67cc8c3",
+      "infohash_v2": "9e61a0f99ef44c5404787d809d65e83988a4cab868fa6dc6fd201948ea5ec9ec",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T00:41:27.644Z",
+      "magnet": "magnet:?xt=urn:btih:650c0dfeb990076fde644432ad6a26e0c67cc8c3&xt=urn:btmh:12209e61a0f99ef44c5404787d809d65e83988a4cab868fa6dc6fd201948ea5ec9ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuro-py%2FQwen3-0.6B-Q4_K_M-484MB%2Fec6b2e56bc37e25e64774a6d4273efa487f8ede3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:650c0dfeb990076fde644432ad6a26e0c67cc8c3&xt=urn:btmh:12209e61a0f99ef44c5404787d809d65e83988a4cab868fa6dc6fd201948ea5ec9ec&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyuro-py%2FQwen3-0.6B-Q4_K_M-484MB%2Fec6b2e56bc37e25e64774a6d4273efa487f8ede3%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Yusin/ReTokenGS-stream",
+  "fetched_at": "2026-12-19T08:39:08.905441+00:00",
+  "owner": "Yusin",
+  "model": "ReTokenGS-stream",
+  "swarms": [
+    {
+      "id": "bc0fcec6-ec18-4607-8620-4870e27634fe",
+      "revision": "57a9f4ce0f93db99446247d044ae63b2ec472ce9",
+      "magnet": "magnet:?xt=urn:btih:90337644afe415db6271a15e2bc9295cdb4a5142&xt=urn:btmh:122072ae18dff594947a3331317fd045fb25579f074d8694885196a9b37ba15d558b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYusin%2FReTokenGS-stream%2F57a9f4ce0f93db99446247d044ae63b2ec472ce9%2F",
+      "infohash": "90337644afe415db6271a15e2bc9295cdb4a5142",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:51:37.848Z",
+      "infohashV2": "72ae18dff594947a3331317fd045fb25579f074d8694885196a9b37ba15d558b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "57a9f4ce0f93db99446247d044ae63b2ec472ce9",
+      "infohash": "90337644afe415db6271a15e2bc9295cdb4a5142",
+      "infohash_v2": "72ae18dff594947a3331317fd045fb25579f074d8694885196a9b37ba15d558b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:51:37.848Z",
+      "magnet": "magnet:?xt=urn:btih:90337644afe415db6271a15e2bc9295cdb4a5142&xt=urn:btmh:122072ae18dff594947a3331317fd045fb25579f074d8694885196a9b37ba15d558b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYusin%2FReTokenGS-stream%2F57a9f4ce0f93db99446247d044ae63b2ec472ce9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:90337644afe415db6271a15e2bc9295cdb4a5142&xt=urn:btmh:122072ae18dff594947a3331317fd045fb25579f074d8694885196a9b37ba15d558b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYusin%2FReTokenGS-stream%2F57a9f4ce0f93db99446247d044ae63b2ec472ce9%2F"
+  ],
+  "torrents": []
+}

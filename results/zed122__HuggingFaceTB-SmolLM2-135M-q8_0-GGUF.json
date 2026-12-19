@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zed122/HuggingFaceTB-SmolLM2-135M-q8_0-GGUF",
+  "fetched_at": "2026-12-19T09:07:00.976814+00:00",
+  "owner": "zed122",
+  "model": "HuggingFaceTB-SmolLM2-135M-q8_0-GGUF",
+  "swarms": [
+    {
+      "id": "81c26ca0-61c1-40df-8b01-c359d3174ee6",
+      "revision": "3d020dbf757f31d29d3ecfd75239010f02055842",
+      "magnet": "magnet:?xt=urn:btih:8e9341608727f3d2a7f9edee12491a43d34e689f&xt=urn:btmh:1220eb12e0f2f91b7d7e62a944505a6f52265a1914eb1096fabce9af1d7029917dc2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2FHuggingFaceTB-SmolLM2-135M-q8_0-GGUF%2F3d020dbf757f31d29d3ecfd75239010f02055842%2F",
+      "infohash": "8e9341608727f3d2a7f9edee12491a43d34e689f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-15T09:23:42.950Z",
+      "infohashV2": "eb12e0f2f91b7d7e62a944505a6f52265a1914eb1096fabce9af1d7029917dc2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3d020dbf757f31d29d3ecfd75239010f02055842",
+      "infohash": "8e9341608727f3d2a7f9edee12491a43d34e689f",
+      "infohash_v2": "eb12e0f2f91b7d7e62a944505a6f52265a1914eb1096fabce9af1d7029917dc2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-15T09:23:42.950Z",
+      "magnet": "magnet:?xt=urn:btih:8e9341608727f3d2a7f9edee12491a43d34e689f&xt=urn:btmh:1220eb12e0f2f91b7d7e62a944505a6f52265a1914eb1096fabce9af1d7029917dc2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2FHuggingFaceTB-SmolLM2-135M-q8_0-GGUF%2F3d020dbf757f31d29d3ecfd75239010f02055842%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8e9341608727f3d2a7f9edee12491a43d34e689f&xt=urn:btmh:1220eb12e0f2f91b7d7e62a944505a6f52265a1914eb1096fabce9af1d7029917dc2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzed122%2FHuggingFaceTB-SmolLM2-135M-q8_0-GGUF%2F3d020dbf757f31d29d3ecfd75239010f02055842%2F"
+  ],
+  "torrents": []
+}

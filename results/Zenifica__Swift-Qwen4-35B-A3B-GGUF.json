@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Zenifica/Swift-Qwen4-35B-A3B-GGUF",
+  "fetched_at": "2026-12-19T09:14:04.060620+00:00",
+  "owner": "Zenifica",
+  "model": "Swift-Qwen4-35B-A3B-GGUF",
+  "swarms": [
+    {
+      "id": "74f49cc4-437b-4290-81f6-c241c3b85620",
+      "revision": "f73f3119f7646189bd55cb4bc61d1d67b81eac0f",
+      "magnet": "magnet:?xt=urn:btih:a3fa1b9171a27928df85c2437ff6054079ebb87d&xt=urn:btmh:1220f5b6911cf6e78bae93521146139fe2e591b8d06fc580b0c5ce0e18dade3c550f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenifica%2FSwift-Qwen4-35B-A3B-GGUF%2Ff73f3119f7646189bd55cb4bc61d1d67b81eac0f%2F",
+      "infohash": "a3fa1b9171a27928df85c2437ff6054079ebb87d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-18T23:04:18.045Z",
+      "infohashV2": "f5b6911cf6e78bae93521146139fe2e591b8d06fc580b0c5ce0e18dade3c550f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f73f3119f7646189bd55cb4bc61d1d67b81eac0f",
+      "infohash": "a3fa1b9171a27928df85c2437ff6054079ebb87d",
+      "infohash_v2": "f5b6911cf6e78bae93521146139fe2e591b8d06fc580b0c5ce0e18dade3c550f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-18T23:04:18.045Z",
+      "magnet": "magnet:?xt=urn:btih:a3fa1b9171a27928df85c2437ff6054079ebb87d&xt=urn:btmh:1220f5b6911cf6e78bae93521146139fe2e591b8d06fc580b0c5ce0e18dade3c550f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenifica%2FSwift-Qwen4-35B-A3B-GGUF%2Ff73f3119f7646189bd55cb4bc61d1d67b81eac0f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a3fa1b9171a27928df85c2437ff6054079ebb87d&xt=urn:btmh:1220f5b6911cf6e78bae93521146139fe2e591b8d06fc580b0c5ce0e18dade3c550f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FZenifica%2FSwift-Qwen4-35B-A3B-GGUF%2Ff73f3119f7646189bd55cb4bc61d1d67b81eac0f%2F"
+  ],
+  "torrents": []
+}

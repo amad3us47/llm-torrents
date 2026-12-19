@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yoshitomo-matsubara/bert-large-uncased-cola",
+  "fetched_at": "2026-12-19T07:46:57.054011+00:00",
+  "owner": "yoshitomo-matsubara",
+  "model": "bert-large-uncased-cola",
+  "swarms": [
+    {
+      "id": "fa7074cc-f3a6-48a5-b6c2-f813b31ac0b9",
+      "revision": "f3efa5fd672b875cc53b1ac6df0c2d08428e5bde",
+      "magnet": "magnet:?xt=urn:btih:7805e79879d8eedd60199c9aa62aca4fa6d68126&xt=urn:btmh:1220308f7901551c26aad12ac5f83db41fe191cee67adc265d9c28cb367f3f5d35bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-large-uncased-cola%2Ff3efa5fd672b875cc53b1ac6df0c2d08428e5bde%2F",
+      "infohash": "7805e79879d8eedd60199c9aa62aca4fa6d68126",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T05:54:38.545Z",
+      "infohashV2": "308f7901551c26aad12ac5f83db41fe191cee67adc265d9c28cb367f3f5d35bf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f3efa5fd672b875cc53b1ac6df0c2d08428e5bde",
+      "infohash": "7805e79879d8eedd60199c9aa62aca4fa6d68126",
+      "infohash_v2": "308f7901551c26aad12ac5f83db41fe191cee67adc265d9c28cb367f3f5d35bf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T05:54:38.545Z",
+      "magnet": "magnet:?xt=urn:btih:7805e79879d8eedd60199c9aa62aca4fa6d68126&xt=urn:btmh:1220308f7901551c26aad12ac5f83db41fe191cee67adc265d9c28cb367f3f5d35bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-large-uncased-cola%2Ff3efa5fd672b875cc53b1ac6df0c2d08428e5bde%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7805e79879d8eedd60199c9aa62aca4fa6d68126&xt=urn:btmh:1220308f7901551c26aad12ac5f83db41fe191cee67adc265d9c28cb367f3f5d35bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyoshitomo-matsubara%2Fbert-large-uncased-cola%2Ff3efa5fd672b875cc53b1ac6df0c2d08428e5bde%2F"
+  ],
+  "torrents": []
+}

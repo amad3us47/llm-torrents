@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Younicorn/jina-clip-v1-ONNX",
+  "fetched_at": "2026-12-19T07:53:44.531821+00:00",
+  "owner": "Younicorn",
+  "model": "jina-clip-v1-ONNX",
+  "swarms": [
+    {
+      "id": "709db0a7-7619-457f-b0d8-6603fd7c8782",
+      "revision": "642d64fbea49440a0d669f8fdd2464d236497158",
+      "magnet": "magnet:?xt=urn:btih:ec011eb73ef7e4cc39645c4834f178d5c4a487e3&xt=urn:btmh:1220278605de70765345649318ec2852b1181e3085872d97e0610ed4d85b3131b852&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fjina-clip-v1-ONNX%2F642d64fbea49440a0d669f8fdd2464d236497158%2F",
+      "infohash": "ec011eb73ef7e4cc39645c4834f178d5c4a487e3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T07:27:44.019Z",
+      "infohashV2": "278605de70765345649318ec2852b1181e3085872d97e0610ed4d85b3131b852",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "642d64fbea49440a0d669f8fdd2464d236497158",
+      "infohash": "ec011eb73ef7e4cc39645c4834f178d5c4a487e3",
+      "infohash_v2": "278605de70765345649318ec2852b1181e3085872d97e0610ed4d85b3131b852",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T07:27:44.019Z",
+      "magnet": "magnet:?xt=urn:btih:ec011eb73ef7e4cc39645c4834f178d5c4a487e3&xt=urn:btmh:1220278605de70765345649318ec2852b1181e3085872d97e0610ed4d85b3131b852&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fjina-clip-v1-ONNX%2F642d64fbea49440a0d669f8fdd2464d236497158%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ec011eb73ef7e4cc39645c4834f178d5c4a487e3&xt=urn:btmh:1220278605de70765345649318ec2852b1181e3085872d97e0610ed4d85b3131b852&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FYounicorn%2Fjina-clip-v1-ONNX%2F642d64fbea49440a0d669f8fdd2464d236497158%2F"
+  ],
+  "torrents": []
+}

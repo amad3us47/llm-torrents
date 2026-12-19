@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Spark-X2.6-4B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T06:17:35.414720+00:00",
+  "owner": "Xylolabs",
+  "model": "Spark-X2.6-4B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "d448b837-d7ae-4ef8-bba0-8a7c6d401fbb",
+      "revision": "4de072c69013b9ec66238acd0582ee58f6f12d4c",
+      "magnet": "magnet:?xt=urn:btih:b1eabd0671fedfc033d686471569172a68084512&xt=urn:btmh:122099adf83171d721b2b6f36fbff79fd9838801ba9ff5afecf15d8284a33ebc0c30&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-Tenstorrent-Tensix%2F4de072c69013b9ec66238acd0582ee58f6f12d4c%2F",
+      "infohash": "b1eabd0671fedfc033d686471569172a68084512",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:15:31.269Z",
+      "infohashV2": "99adf83171d721b2b6f36fbff79fd9838801ba9ff5afecf15d8284a33ebc0c30",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4de072c69013b9ec66238acd0582ee58f6f12d4c",
+      "infohash": "b1eabd0671fedfc033d686471569172a68084512",
+      "infohash_v2": "99adf83171d721b2b6f36fbff79fd9838801ba9ff5afecf15d8284a33ebc0c30",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:15:31.269Z",
+      "magnet": "magnet:?xt=urn:btih:b1eabd0671fedfc033d686471569172a68084512&xt=urn:btmh:122099adf83171d721b2b6f36fbff79fd9838801ba9ff5afecf15d8284a33ebc0c30&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-Tenstorrent-Tensix%2F4de072c69013b9ec66238acd0582ee58f6f12d4c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:b1eabd0671fedfc033d686471569172a68084512&xt=urn:btmh:122099adf83171d721b2b6f36fbff79fd9838801ba9ff5afecf15d8284a33ebc0c30&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FSpark-X2.6-4B-Tenstorrent-Tensix%2F4de072c69013b9ec66238acd0582ee58f6f12d4c%2F"
+  ],
+  "torrents": []
+}

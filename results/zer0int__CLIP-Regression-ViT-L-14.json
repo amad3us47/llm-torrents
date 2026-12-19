@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zer0int/CLIP-Regression-ViT-L-14",
+  "fetched_at": "2026-12-19T09:19:20.469472+00:00",
+  "owner": "zer0int",
+  "model": "CLIP-Regression-ViT-L-14",
+  "swarms": [
+    {
+      "id": "d25b6f2f-a4fc-42b6-9890-3896cc0c869b",
+      "revision": "0b8910290c3907ff0b1fb771683344e00f3aa918",
+      "magnet": "magnet:?xt=urn:btih:573d02a931b694422d57e7426705065019ab7911&xt=urn:btmh:1220dc257c2e2a41a1a3daf93c2536e66995d2fe13a0b094fc4013e75efd3f40539b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2FCLIP-Regression-ViT-L-14%2F0b8910290c3907ff0b1fb771683344e00f3aa918%2F",
+      "infohash": "573d02a931b694422d57e7426705065019ab7911",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T12:45:00.604Z",
+      "infohashV2": "dc257c2e2a41a1a3daf93c2536e66995d2fe13a0b094fc4013e75efd3f40539b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0b8910290c3907ff0b1fb771683344e00f3aa918",
+      "infohash": "573d02a931b694422d57e7426705065019ab7911",
+      "infohash_v2": "dc257c2e2a41a1a3daf93c2536e66995d2fe13a0b094fc4013e75efd3f40539b",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T12:45:00.604Z",
+      "magnet": "magnet:?xt=urn:btih:573d02a931b694422d57e7426705065019ab7911&xt=urn:btmh:1220dc257c2e2a41a1a3daf93c2536e66995d2fe13a0b094fc4013e75efd3f40539b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2FCLIP-Regression-ViT-L-14%2F0b8910290c3907ff0b1fb771683344e00f3aa918%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:573d02a931b694422d57e7426705065019ab7911&xt=urn:btmh:1220dc257c2e2a41a1a3daf93c2536e66995d2fe13a0b094fc4013e75efd3f40539b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzer0int%2FCLIP-Regression-ViT-L-14%2F0b8910290c3907ff0b1fb771683344e00f3aa918%2F"
+  ],
+  "torrents": []
+}

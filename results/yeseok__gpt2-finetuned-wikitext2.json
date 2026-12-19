@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yeseok/gpt2-finetuned-wikitext2",
+  "fetched_at": "2026-12-19T07:09:48.706468+00:00",
+  "owner": "yeseok",
+  "model": "gpt2-finetuned-wikitext2",
+  "swarms": [
+    {
+      "id": "6b73e587-0ac6-4ad2-9fe5-639f83f04761",
+      "revision": "df116bc721228cd13cac0d5ee1cb9762836c050e",
+      "magnet": "magnet:?xt=urn:btih:19baa4db326ebde74a8d381824803bb608ad2cc6&xt=urn:btmh:1220d0d7a1b16899503f132ee4a5d991ef59ad8b63c0e4a56f3da4641fb8abe74083&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeseok%2Fgpt2-finetuned-wikitext2%2Fdf116bc721228cd13cac0d5ee1cb9762836c050e%2F",
+      "infohash": "19baa4db326ebde74a8d381824803bb608ad2cc6",
+      "license": "mit",
+      "reviewedAt": "2026-11-28T06:37:56.418Z",
+      "infohashV2": "d0d7a1b16899503f132ee4a5d991ef59ad8b63c0e4a56f3da4641fb8abe74083",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "df116bc721228cd13cac0d5ee1cb9762836c050e",
+      "infohash": "19baa4db326ebde74a8d381824803bb608ad2cc6",
+      "infohash_v2": "d0d7a1b16899503f132ee4a5d991ef59ad8b63c0e4a56f3da4641fb8abe74083",
+      "license": "mit",
+      "reviewed_at": "2026-11-28T06:37:56.418Z",
+      "magnet": "magnet:?xt=urn:btih:19baa4db326ebde74a8d381824803bb608ad2cc6&xt=urn:btmh:1220d0d7a1b16899503f132ee4a5d991ef59ad8b63c0e4a56f3da4641fb8abe74083&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeseok%2Fgpt2-finetuned-wikitext2%2Fdf116bc721228cd13cac0d5ee1cb9762836c050e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:19baa4db326ebde74a8d381824803bb608ad2cc6&xt=urn:btmh:1220d0d7a1b16899503f132ee4a5d991ef59ad8b63c0e4a56f3da4641fb8abe74083&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyeseok%2Fgpt2-finetuned-wikitext2%2Fdf116bc721228cd13cac0d5ee1cb9762836c050e%2F"
+  ],
+  "torrents": []
+}

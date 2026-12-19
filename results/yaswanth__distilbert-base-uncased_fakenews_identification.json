@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yaswanth/distilbert-base-uncased_fakenews_identification",
+  "fetched_at": "2026-12-19T06:55:29.451461+00:00",
+  "owner": "yaswanth",
+  "model": "distilbert-base-uncased_fakenews_identification",
+  "swarms": [
+    {
+      "id": "a28f87f7-c0e7-44e8-a985-1dd3065c33ee",
+      "revision": "2e1209d7c6797c68cfb2f62c9078e959145ae13d",
+      "magnet": "magnet:?xt=urn:btih:bcefb5ded1435855bcd97c37889a092b0e945be1&xt=urn:btmh:12200ab4d8b8f84bb70335589fc3f222f5857d926b82b3444b82fc606b2e69ea8507&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaswanth%2Fdistilbert-base-uncased_fakenews_identification%2F2e1209d7c6797c68cfb2f62c9078e959145ae13d%2F",
+      "infohash": "bcefb5ded1435855bcd97c37889a092b0e945be1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T11:48:14.668Z",
+      "infohashV2": "0ab4d8b8f84bb70335589fc3f222f5857d926b82b3444b82fc606b2e69ea8507",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2e1209d7c6797c68cfb2f62c9078e959145ae13d",
+      "infohash": "bcefb5ded1435855bcd97c37889a092b0e945be1",
+      "infohash_v2": "0ab4d8b8f84bb70335589fc3f222f5857d926b82b3444b82fc606b2e69ea8507",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T11:48:14.668Z",
+      "magnet": "magnet:?xt=urn:btih:bcefb5ded1435855bcd97c37889a092b0e945be1&xt=urn:btmh:12200ab4d8b8f84bb70335589fc3f222f5857d926b82b3444b82fc606b2e69ea8507&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaswanth%2Fdistilbert-base-uncased_fakenews_identification%2F2e1209d7c6797c68cfb2f62c9078e959145ae13d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bcefb5ded1435855bcd97c37889a092b0e945be1&xt=urn:btmh:12200ab4d8b8f84bb70335589fc3f222f5857d926b82b3444b82fc606b2e69ea8507&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyaswanth%2Fdistilbert-base-uncased_fakenews_identification%2F2e1209d7c6797c68cfb2f62c9078e959145ae13d%2F"
+  ],
+  "torrents": []
+}

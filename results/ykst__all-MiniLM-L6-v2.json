@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/ykst/all-MiniLM-L6-v2",
+  "fetched_at": "2026-12-19T07:28:35.169501+00:00",
+  "owner": "ykst",
+  "model": "all-MiniLM-L6-v2",
+  "swarms": [
+    {
+      "id": "f5c0ca18-a05a-493f-8c51-074444470550",
+      "revision": "3f9b62af65ddd028b7a4874bb20b0bbba8554da4",
+      "magnet": "magnet:?xt=urn:btih:d9e3ab72c87bfde826e0c5f6410d25e4b95add85&xt=urn:btmh:12202287505f4f4cb2882371407a799703f9017d864c6572e4975470f89e61e6f770&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykst%2Fall-MiniLM-L6-v2%2F3f9b62af65ddd028b7a4874bb20b0bbba8554da4%2F",
+      "infohash": "d9e3ab72c87bfde826e0c5f6410d25e4b95add85",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-31T22:20:07.068Z",
+      "infohashV2": "2287505f4f4cb2882371407a799703f9017d864c6572e4975470f89e61e6f770",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3f9b62af65ddd028b7a4874bb20b0bbba8554da4",
+      "infohash": "d9e3ab72c87bfde826e0c5f6410d25e4b95add85",
+      "infohash_v2": "2287505f4f4cb2882371407a799703f9017d864c6572e4975470f89e61e6f770",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-31T22:20:07.068Z",
+      "magnet": "magnet:?xt=urn:btih:d9e3ab72c87bfde826e0c5f6410d25e4b95add85&xt=urn:btmh:12202287505f4f4cb2882371407a799703f9017d864c6572e4975470f89e61e6f770&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykst%2Fall-MiniLM-L6-v2%2F3f9b62af65ddd028b7a4874bb20b0bbba8554da4%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d9e3ab72c87bfde826e0c5f6410d25e4b95add85&xt=urn:btmh:12202287505f4f4cb2882371407a799703f9017d864c6572e4975470f89e61e6f770&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fykst%2Fall-MiniLM-L6-v2%2F3f9b62af65ddd028b7a4874bb20b0bbba8554da4%2F"
+  ],
+  "torrents": []
+}

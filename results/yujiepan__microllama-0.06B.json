@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/yujiepan/microllama-0.06B",
+  "fetched_at": "2026-12-19T08:30:14.049789+00:00",
+  "owner": "yujiepan",
+  "model": "microllama-0.06B",
+  "swarms": [
+    {
+      "id": "f3e0349f-6654-4626-93fd-2344093c68df",
+      "revision": "9871009f137252ccbff43dfd610c952cfc3a3dd0",
+      "magnet": "magnet:?xt=urn:btih:3f754e23ab5b48a9c328d9acfcd11e7a89c4666e&xt=urn:btmh:12205e2f9eaf8b749c24e9ebbdb9e68fb863865a9fe77313c728b627995d804b2cd8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Fmicrollama-0.06B%2F9871009f137252ccbff43dfd610c952cfc3a3dd0%2F",
+      "infohash": "3f754e23ab5b48a9c328d9acfcd11e7a89c4666e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:19:20.152Z",
+      "infohashV2": "5e2f9eaf8b749c24e9ebbdb9e68fb863865a9fe77313c728b627995d804b2cd8",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9871009f137252ccbff43dfd610c952cfc3a3dd0",
+      "infohash": "3f754e23ab5b48a9c328d9acfcd11e7a89c4666e",
+      "infohash_v2": "5e2f9eaf8b749c24e9ebbdb9e68fb863865a9fe77313c728b627995d804b2cd8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:19:20.152Z",
+      "magnet": "magnet:?xt=urn:btih:3f754e23ab5b48a9c328d9acfcd11e7a89c4666e&xt=urn:btmh:12205e2f9eaf8b749c24e9ebbdb9e68fb863865a9fe77313c728b627995d804b2cd8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Fmicrollama-0.06B%2F9871009f137252ccbff43dfd610c952cfc3a3dd0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3f754e23ab5b48a9c328d9acfcd11e7a89c4666e&xt=urn:btmh:12205e2f9eaf8b749c24e9ebbdb9e68fb863865a9fe77313c728b627995d804b2cd8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fyujiepan%2Fmicrollama-0.06B%2F9871009f137252ccbff43dfd610c952cfc3a3dd0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/zeroentropy/zembed-1-embedding",
+  "fetched_at": "2026-12-19T09:22:06.720907+00:00",
+  "owner": "zeroentropy",
+  "model": "zembed-1-embedding",
+  "swarms": [
+    {
+      "id": "a801983d-d49b-48e3-87b5-66c2b314a095",
+      "revision": "cf13c81f3274394053d166740294f7eea4586f7a",
+      "magnet": "magnet:?xt=urn:btih:d0fd366a2ed7ff5058f7ae97cb97ade96e7f382e&xt=urn:btmh:12206b231f73f02bfffdbc57511456b4768b2b891640ebb808197953ad0cd0d7d2c7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeroentropy%2Fzembed-1-embedding%2Fcf13c81f3274394053d166740294f7eea4586f7a%2F",
+      "infohash": "d0fd366a2ed7ff5058f7ae97cb97ade96e7f382e",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T21:14:43.241Z",
+      "infohashV2": "6b231f73f02bfffdbc57511456b4768b2b891640ebb808197953ad0cd0d7d2c7",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cf13c81f3274394053d166740294f7eea4586f7a",
+      "infohash": "d0fd366a2ed7ff5058f7ae97cb97ade96e7f382e",
+      "infohash_v2": "6b231f73f02bfffdbc57511456b4768b2b891640ebb808197953ad0cd0d7d2c7",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T21:14:43.241Z",
+      "magnet": "magnet:?xt=urn:btih:d0fd366a2ed7ff5058f7ae97cb97ade96e7f382e&xt=urn:btmh:12206b231f73f02bfffdbc57511456b4768b2b891640ebb808197953ad0cd0d7d2c7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeroentropy%2Fzembed-1-embedding%2Fcf13c81f3274394053d166740294f7eea4586f7a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d0fd366a2ed7ff5058f7ae97cb97ade96e7f382e&xt=urn:btmh:12206b231f73f02bfffdbc57511456b4768b2b891640ebb808197953ad0cd0d7d2c7&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fzeroentropy%2Fzembed-1-embedding%2Fcf13c81f3274394053d166740294f7eea4586f7a%2F"
+  ],
+  "torrents": []
+}

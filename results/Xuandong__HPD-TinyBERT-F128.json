@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xuandong/HPD-TinyBERT-F128",
+  "fetched_at": "2026-12-19T05:02:51.344155+00:00",
+  "owner": "Xuandong",
+  "model": "HPD-TinyBERT-F128",
+  "swarms": [
+    {
+      "id": "0768277e-2811-4314-b949-0e134f99a546",
+      "revision": "28e49638354a308425ba4c2ad1b1fe678dfff07d",
+      "magnet": "magnet:?xt=urn:btih:208848008088429bcfeb61bc137fdcaf5aab79db&xt=urn:btmh:122066a56b12ae0485fe8e7184f7016de886db1bb7536907ea853152eb76de4793ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXuandong%2FHPD-TinyBERT-F128%2F28e49638354a308425ba4c2ad1b1fe678dfff07d%2F",
+      "infohash": "208848008088429bcfeb61bc137fdcaf5aab79db",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-10-31T23:20:48.212Z",
+      "infohashV2": "66a56b12ae0485fe8e7184f7016de886db1bb7536907ea853152eb76de4793ef",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "28e49638354a308425ba4c2ad1b1fe678dfff07d",
+      "infohash": "208848008088429bcfeb61bc137fdcaf5aab79db",
+      "infohash_v2": "66a56b12ae0485fe8e7184f7016de886db1bb7536907ea853152eb76de4793ef",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-10-31T23:20:48.212Z",
+      "magnet": "magnet:?xt=urn:btih:208848008088429bcfeb61bc137fdcaf5aab79db&xt=urn:btmh:122066a56b12ae0485fe8e7184f7016de886db1bb7536907ea853152eb76de4793ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXuandong%2FHPD-TinyBERT-F128%2F28e49638354a308425ba4c2ad1b1fe678dfff07d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:208848008088429bcfeb61bc137fdcaf5aab79db&xt=urn:btmh:122066a56b12ae0485fe8e7184f7016de886db1bb7536907ea853152eb76de4793ef&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXuandong%2FHPD-TinyBERT-F128%2F28e49638354a308425ba4c2ad1b1fe678dfff07d%2F"
+  ],
+  "torrents": []
+}

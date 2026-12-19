@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/Ministral-3-3B-Qwen3.8-Max-Reasoning-Distilled",
+  "fetched_at": "2026-12-19T05:00:05.819020+00:00",
+  "owner": "xtools-at",
+  "model": "Ministral-3-3B-Qwen3.8-Max-Reasoning-Distilled",
+  "swarms": [
+    {
+      "id": "f89afe14-ea2e-4d09-9e25-aad65e31f20b",
+      "revision": "fe28b72c3b0a246cc461078970107bbabe736527",
+      "magnet": "magnet:?xt=urn:btih:a7ff081f1c37bd36dc581ee10193e02d1b3ddbd7&xt=urn:btmh:122003941a514fea8180ee4c2000bd678963b3e26db9d9e97a0091466e87688ec743&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FMinistral-3-3B-Qwen3.8-Max-Reasoning-Distilled%2Ffe28b72c3b0a246cc461078970107bbabe736527%2F",
+      "infohash": "a7ff081f1c37bd36dc581ee10193e02d1b3ddbd7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:35:08.768Z",
+      "infohashV2": "03941a514fea8180ee4c2000bd678963b3e26db9d9e97a0091466e87688ec743",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fe28b72c3b0a246cc461078970107bbabe736527",
+      "infohash": "a7ff081f1c37bd36dc581ee10193e02d1b3ddbd7",
+      "infohash_v2": "03941a514fea8180ee4c2000bd678963b3e26db9d9e97a0091466e87688ec743",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:35:08.768Z",
+      "magnet": "magnet:?xt=urn:btih:a7ff081f1c37bd36dc581ee10193e02d1b3ddbd7&xt=urn:btmh:122003941a514fea8180ee4c2000bd678963b3e26db9d9e97a0091466e87688ec743&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FMinistral-3-3B-Qwen3.8-Max-Reasoning-Distilled%2Ffe28b72c3b0a246cc461078970107bbabe736527%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a7ff081f1c37bd36dc581ee10193e02d1b3ddbd7&xt=urn:btmh:122003941a514fea8180ee4c2000bd678963b3e26db9d9e97a0091466e87688ec743&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FMinistral-3-3B-Qwen3.8-Max-Reasoning-Distilled%2Ffe28b72c3b0a246cc461078970107bbabe736527%2F"
+  ],
+  "torrents": []
+}

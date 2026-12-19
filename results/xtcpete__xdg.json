@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtcpete/xdg",
+  "fetched_at": "2026-12-19T04:58:56.102526+00:00",
+  "owner": "xtcpete",
+  "model": "xdg",
+  "swarms": [
+    {
+      "id": "d9578189-2873-4bcd-802e-972aff55a9ed",
+      "revision": "0d7703d9da5afb6b7a9d0c7178f4a5ee8e83b388",
+      "magnet": "magnet:?xt=urn:btih:8fada06298af6b9da056515c6e56513bd8c308b8&xt=urn:btmh:12200fad196769748d4a311c389be8c89e74b6260f23904dc00ba18c98ce2404e987&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtcpete%2Fxdg%2F0d7703d9da5afb6b7a9d0c7178f4a5ee8e83b388%2F",
+      "infohash": "8fada06298af6b9da056515c6e56513bd8c308b8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-28T14:52:21.896Z",
+      "infohashV2": "0fad196769748d4a311c389be8c89e74b6260f23904dc00ba18c98ce2404e987",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0d7703d9da5afb6b7a9d0c7178f4a5ee8e83b388",
+      "infohash": "8fada06298af6b9da056515c6e56513bd8c308b8",
+      "infohash_v2": "0fad196769748d4a311c389be8c89e74b6260f23904dc00ba18c98ce2404e987",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-28T14:52:21.896Z",
+      "magnet": "magnet:?xt=urn:btih:8fada06298af6b9da056515c6e56513bd8c308b8&xt=urn:btmh:12200fad196769748d4a311c389be8c89e74b6260f23904dc00ba18c98ce2404e987&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtcpete%2Fxdg%2F0d7703d9da5afb6b7a9d0c7178f4a5ee8e83b388%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8fada06298af6b9da056515c6e56513bd8c308b8&xt=urn:btmh:12200fad196769748d4a311c389be8c89e74b6260f23904dc00ba18c98ce2404e987&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtcpete%2Fxdg%2F0d7703d9da5afb6b7a9d0c7178f4a5ee8e83b388%2F"
+  ],
+  "torrents": []
+}

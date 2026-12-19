@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/K2-Horizon-3.7B-Claude-Opus-Reasoning-Distilled-GGUF",
+  "fetched_at": "2026-12-19T04:59:42.329243+00:00",
+  "owner": "xtools-at",
+  "model": "K2-Horizon-3.7B-Claude-Opus-Reasoning-Distilled-GGUF",
+  "swarms": [
+    {
+      "id": "1e59893d-2f3b-4f23-843c-810c8f88796d",
+      "revision": "7d7583408924c418554ca348d62cb372b907b9a7",
+      "magnet": "magnet:?xt=urn:btih:ae9e24dc5312e68eedac7c4fa36e2968d0b4db48&xt=urn:btmh:12201c47267ee884e7a7f6f8f24ca04f34358e304dcf9bb1b610e48cf3f13ed792a3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FK2-Horizon-3.7B-Claude-Opus-Reasoning-Distilled-GGUF%2F7d7583408924c418554ca348d62cb372b907b9a7%2F",
+      "infohash": "ae9e24dc5312e68eedac7c4fa36e2968d0b4db48",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T09:56:49.941Z",
+      "infohashV2": "1c47267ee884e7a7f6f8f24ca04f34358e304dcf9bb1b610e48cf3f13ed792a3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7d7583408924c418554ca348d62cb372b907b9a7",
+      "infohash": "ae9e24dc5312e68eedac7c4fa36e2968d0b4db48",
+      "infohash_v2": "1c47267ee884e7a7f6f8f24ca04f34358e304dcf9bb1b610e48cf3f13ed792a3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T09:56:49.941Z",
+      "magnet": "magnet:?xt=urn:btih:ae9e24dc5312e68eedac7c4fa36e2968d0b4db48&xt=urn:btmh:12201c47267ee884e7a7f6f8f24ca04f34358e304dcf9bb1b610e48cf3f13ed792a3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FK2-Horizon-3.7B-Claude-Opus-Reasoning-Distilled-GGUF%2F7d7583408924c418554ca348d62cb372b907b9a7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ae9e24dc5312e68eedac7c4fa36e2968d0b4db48&xt=urn:btmh:12201c47267ee884e7a7f6f8f24ca04f34358e304dcf9bb1b610e48cf3f13ed792a3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FK2-Horizon-3.7B-Claude-Opus-Reasoning-Distilled-GGUF%2F7d7583408924c418554ca348d62cb372b907b9a7%2F"
+  ],
+  "torrents": []
+}

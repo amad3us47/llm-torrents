@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/ETA0-preview-27B-1204-GGUF",
+  "fetched_at": "2026-12-19T05:13:28.230230+00:00",
+  "owner": "Xylolabs",
+  "model": "ETA0-preview-27B-1204-GGUF",
+  "swarms": [
+    {
+      "id": "1bf6d2c7-b52d-4705-977d-9a0aa66d9a12",
+      "revision": "89207d7770fd7a1cce46131d19ff312eaa39ac1c",
+      "magnet": "magnet:?xt=urn:btih:afa282f23b689f3f224fa9a9aaa8b7033eb75fe0&xt=urn:btmh:1220340f24730f5390fbbeab90b64928a8faae5b9d10ad7507f9e65e7878ea748f9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FETA0-preview-27B-1204-GGUF%2F89207d7770fd7a1cce46131d19ff312eaa39ac1c%2F",
+      "infohash": "afa282f23b689f3f224fa9a9aaa8b7033eb75fe0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T00:12:56.472Z",
+      "infohashV2": "340f24730f5390fbbeab90b64928a8faae5b9d10ad7507f9e65e7878ea748f9c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "89207d7770fd7a1cce46131d19ff312eaa39ac1c",
+      "infohash": "afa282f23b689f3f224fa9a9aaa8b7033eb75fe0",
+      "infohash_v2": "340f24730f5390fbbeab90b64928a8faae5b9d10ad7507f9e65e7878ea748f9c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T00:12:56.472Z",
+      "magnet": "magnet:?xt=urn:btih:afa282f23b689f3f224fa9a9aaa8b7033eb75fe0&xt=urn:btmh:1220340f24730f5390fbbeab90b64928a8faae5b9d10ad7507f9e65e7878ea748f9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FETA0-preview-27B-1204-GGUF%2F89207d7770fd7a1cce46131d19ff312eaa39ac1c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:afa282f23b689f3f224fa9a9aaa8b7033eb75fe0&xt=urn:btmh:1220340f24730f5390fbbeab90b64928a8faae5b9d10ad7507f9e65e7878ea748f9c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FETA0-preview-27B-1204-GGUF%2F89207d7770fd7a1cce46131d19ff312eaa39ac1c%2F"
+  ],
+  "torrents": []
+}

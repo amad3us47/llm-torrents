@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Arete-27B-MLX-8bit",
+  "fetched_at": "2026-12-19T05:12:02.996521+00:00",
+  "owner": "Xylolabs",
+  "model": "Arete-27B-MLX-8bit",
+  "swarms": [
+    {
+      "id": "2ed185ec-a0b3-4d4e-be0b-cf8be255c01a",
+      "revision": "88b815175b9ed0afadc6906d34004b6038632a33",
+      "magnet": "magnet:?xt=urn:btih:1dee1d3c77fa0ad6d488248cdc26a1f36c9d149b&xt=urn:btmh:12202dbb22962c850dd1df6ef0262e68cb0e308e356387c554f62f74c86fef1103fb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FArete-27B-MLX-8bit%2F88b815175b9ed0afadc6906d34004b6038632a33%2F",
+      "infohash": "1dee1d3c77fa0ad6d488248cdc26a1f36c9d149b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:43:01.417Z",
+      "infohashV2": "2dbb22962c850dd1df6ef0262e68cb0e308e356387c554f62f74c86fef1103fb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "88b815175b9ed0afadc6906d34004b6038632a33",
+      "infohash": "1dee1d3c77fa0ad6d488248cdc26a1f36c9d149b",
+      "infohash_v2": "2dbb22962c850dd1df6ef0262e68cb0e308e356387c554f62f74c86fef1103fb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:43:01.417Z",
+      "magnet": "magnet:?xt=urn:btih:1dee1d3c77fa0ad6d488248cdc26a1f36c9d149b&xt=urn:btmh:12202dbb22962c850dd1df6ef0262e68cb0e308e356387c554f62f74c86fef1103fb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FArete-27B-MLX-8bit%2F88b815175b9ed0afadc6906d34004b6038632a33%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:1dee1d3c77fa0ad6d488248cdc26a1f36c9d149b&xt=urn:btmh:12202dbb22962c850dd1df6ef0262e68cb0e308e356387c554f62f74c86fef1103fb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FArete-27B-MLX-8bit%2F88b815175b9ed0afadc6906d34004b6038632a33%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xwen-team/Xwen-7B-Chat",
+  "fetched_at": "2026-12-19T05:07:59.946657+00:00",
+  "owner": "xwen-team",
+  "model": "Xwen-7B-Chat",
+  "swarms": [
+    {
+      "id": "f44d65b7-1df3-440c-bc84-a84de6c26b7c",
+      "revision": "b61134b25cc4ab7111a2e7d559e7a7c245069c0b",
+      "magnet": "magnet:?xt=urn:btih:7b823d594275a6ea0482c6e19c95735d64abc3cd&xt=urn:btmh:1220c29b1316b0bec62c80c2965a1bb68bedf2a9f742930ef6359ce28e9a6973e409&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxwen-team%2FXwen-7B-Chat%2Fb61134b25cc4ab7111a2e7d559e7a7c245069c0b%2F",
+      "infohash": "7b823d594275a6ea0482c6e19c95735d64abc3cd",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-30T09:50:36.628Z",
+      "infohashV2": "c29b1316b0bec62c80c2965a1bb68bedf2a9f742930ef6359ce28e9a6973e409",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b61134b25cc4ab7111a2e7d559e7a7c245069c0b",
+      "infohash": "7b823d594275a6ea0482c6e19c95735d64abc3cd",
+      "infohash_v2": "c29b1316b0bec62c80c2965a1bb68bedf2a9f742930ef6359ce28e9a6973e409",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-30T09:50:36.628Z",
+      "magnet": "magnet:?xt=urn:btih:7b823d594275a6ea0482c6e19c95735d64abc3cd&xt=urn:btmh:1220c29b1316b0bec62c80c2965a1bb68bedf2a9f742930ef6359ce28e9a6973e409&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxwen-team%2FXwen-7B-Chat%2Fb61134b25cc4ab7111a2e7d559e7a7c245069c0b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7b823d594275a6ea0482c6e19c95735d64abc3cd&xt=urn:btmh:1220c29b1316b0bec62c80c2965a1bb68bedf2a9f742930ef6359ce28e9a6973e409&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxwen-team%2FXwen-7B-Chat%2Fb61134b25cc4ab7111a2e7d559e7a7c245069c0b%2F"
+  ],
+  "torrents": []
+}

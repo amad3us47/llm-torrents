@@ -1,31 +1,32 @@
 {
   "source_url": "https://pirateface.co/XleMobileManipulationMemoryBenchMark/pi05_none_carry_the_code_40k",
-  "fetched_at": "2026-12-13T15:19:44.844179+00:00",
+  "fetched_at": "2026-12-19T04:51:48.296311+00:00",
   "owner": "XleMobileManipulationMemoryBenchMark",
   "model": "pi05_none_carry_the_code_40k",
   "swarms": [
     {
-      "id": "00e63412-6757-42a3-878e-cae18e8c18da",
+      "id": "56f6384c-2e5d-4945-af7c-ab30770e33ef",
       "revision": "6acd3350f6dc68929260e3e3766f3efc00a4e778",
       "magnet": "",
-      "infohash": "f2f24d1a2ed7aa43aafd20bb75564880c72fe1c9",
+      "infohash": "d3c994cb243400ee12e4f97a22fbe49604070d46",
       "license": "gemma",
       "reviewedAt": "2026-12-08T17:44:07.426Z",
-      "infohashV2": "a74a3826309109da37e2dba9be3674bfae3cbd3e6ccc7e40a4ddaad97f0a5c47"
+      "infohashV2": "7f1cd1297a755a63000aa18267b4548dca2a68c10357f0df9811d6e4d7f7f61e",
+      "servedSpec": "v1.1"
     }
   ],
   "swarm_details": [
     {
       "revision": "6acd3350f6dc68929260e3e3766f3efc00a4e778",
-      "infohash": "f2f24d1a2ed7aa43aafd20bb75564880c72fe1c9",
-      "infohash_v2": "a74a3826309109da37e2dba9be3674bfae3cbd3e6ccc7e40a4ddaad97f0a5c47",
+      "infohash": "d3c994cb243400ee12e4f97a22fbe49604070d46",
+      "infohash_v2": "7f1cd1297a755a63000aa18267b4548dca2a68c10357f0df9811d6e4d7f7f61e",
       "license": "gemma",
       "reviewed_at": "2026-12-08T17:44:07.426Z",
-      "magnet": "magnet:?xt=urn:btih:f2f24d1a2ed7aa43aafd20bb75564880c72fe1c9&dn=pi05_none_carry_the_code_40k"
+      "magnet": "magnet:?xt=urn:btih:d3c994cb243400ee12e4f97a22fbe49604070d46&dn=pi05_none_carry_the_code_40k"
     }
   ],
   "magnets": [
-    "magnet:?xt=urn:btih:f2f24d1a2ed7aa43aafd20bb75564880c72fe1c9&dn=pi05_none_carry_the_code_40k"
+    "magnet:?xt=urn:btih:d3c994cb243400ee12e4f97a22fbe49604070d46&dn=pi05_none_carry_the_code_40k"
   ],
   "torrents": []
 }

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/granite-4.2-8b-GGUF",
+  "fetched_at": "2026-12-19T05:18:01.457137+00:00",
+  "owner": "Xylolabs",
+  "model": "granite-4.2-8b-GGUF",
+  "swarms": [
+    {
+      "id": "ed9a0326-5a35-4d47-ba3b-fef2c147e332",
+      "revision": "c0313c1fe3e99337861737cce72e54c0be564c64",
+      "magnet": "magnet:?xt=urn:btih:89d26691b317fc47981cfa8e3b45571bbf4d5e2d&xt=urn:btmh:122036b1540848f1dae3ebec26d8f100ea99202f1e08a6bf70a6af3818437570d6cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-4.2-8b-GGUF%2Fc0313c1fe3e99337861737cce72e54c0be564c64%2F",
+      "infohash": "89d26691b317fc47981cfa8e3b45571bbf4d5e2d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T22:57:55.140Z",
+      "infohashV2": "36b1540848f1dae3ebec26d8f100ea99202f1e08a6bf70a6af3818437570d6cc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c0313c1fe3e99337861737cce72e54c0be564c64",
+      "infohash": "89d26691b317fc47981cfa8e3b45571bbf4d5e2d",
+      "infohash_v2": "36b1540848f1dae3ebec26d8f100ea99202f1e08a6bf70a6af3818437570d6cc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T22:57:55.140Z",
+      "magnet": "magnet:?xt=urn:btih:89d26691b317fc47981cfa8e3b45571bbf4d5e2d&xt=urn:btmh:122036b1540848f1dae3ebec26d8f100ea99202f1e08a6bf70a6af3818437570d6cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-4.2-8b-GGUF%2Fc0313c1fe3e99337861737cce72e54c0be564c64%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:89d26691b317fc47981cfa8e3b45571bbf4d5e2d&xt=urn:btmh:122036b1540848f1dae3ebec26d8f100ea99202f1e08a6bf70a6af3818437570d6cc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-4.2-8b-GGUF%2Fc0313c1fe3e99337861737cce72e54c0be564c64%2F"
+  ],
+  "torrents": []
+}

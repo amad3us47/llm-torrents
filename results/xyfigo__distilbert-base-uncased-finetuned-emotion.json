@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xyfigo/distilbert-base-uncased-finetuned-emotion",
+  "fetched_at": "2026-12-19T05:11:27.389898+00:00",
+  "owner": "xyfigo",
+  "model": "distilbert-base-uncased-finetuned-emotion",
+  "swarms": [
+    {
+      "id": "8a416d63-f738-4470-b307-65926071a35b",
+      "revision": "0d33d1944d30a6f621ff82cfb98042d87283b23f",
+      "magnet": "magnet:?xt=urn:btih:f78081d919f9574364fecd2945a72a64ba47d10d&xt=urn:btmh:122091f53fbfd3c8bf5802688683f0f4bf51a73bfe64c1fe2337e402c23d59de93f1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyfigo%2Fdistilbert-base-uncased-finetuned-emotion%2F0d33d1944d30a6f621ff82cfb98042d87283b23f%2F",
+      "infohash": "f78081d919f9574364fecd2945a72a64ba47d10d",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T09:17:46.858Z",
+      "infohashV2": "91f53fbfd3c8bf5802688683f0f4bf51a73bfe64c1fe2337e402c23d59de93f1",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0d33d1944d30a6f621ff82cfb98042d87283b23f",
+      "infohash": "f78081d919f9574364fecd2945a72a64ba47d10d",
+      "infohash_v2": "91f53fbfd3c8bf5802688683f0f4bf51a73bfe64c1fe2337e402c23d59de93f1",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T09:17:46.858Z",
+      "magnet": "magnet:?xt=urn:btih:f78081d919f9574364fecd2945a72a64ba47d10d&xt=urn:btmh:122091f53fbfd3c8bf5802688683f0f4bf51a73bfe64c1fe2337e402c23d59de93f1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyfigo%2Fdistilbert-base-uncased-finetuned-emotion%2F0d33d1944d30a6f621ff82cfb98042d87283b23f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f78081d919f9574364fecd2945a72a64ba47d10d&xt=urn:btmh:122091f53fbfd3c8bf5802688683f0f4bf51a73bfe64c1fe2337e402c23d59de93f1&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyfigo%2Fdistilbert-base-uncased-finetuned-emotion%2F0d33d1944d30a6f621ff82cfb98042d87283b23f%2F"
+  ],
+  "torrents": []
+}

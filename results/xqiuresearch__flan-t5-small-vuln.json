@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xqiuresearch/flan-t5-small-vuln",
+  "fetched_at": "2026-12-19T04:56:18.716171+00:00",
+  "owner": "xqiuresearch",
+  "model": "flan-t5-small-vuln",
+  "swarms": [
+    {
+      "id": "c1584abf-ac1c-40ae-9776-42ec021fc372",
+      "revision": "2d7f268c110c84a944d5073d730f2450c520c7ca",
+      "magnet": "magnet:?xt=urn:btih:68cac60f6cedb00829cdb0cecdfd7436eb09e4d9&xt=urn:btmh:12207f52e01dbe63fe0818bcff1fdc292162b430eb30145cf331f61ed2e47b33851b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxqiuresearch%2Fflan-t5-small-vuln%2F2d7f268c110c84a944d5073d730f2450c520c7ca%2F",
+      "infohash": "68cac60f6cedb00829cdb0cecdfd7436eb09e4d9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-16T13:02:48.655Z",
+      "infohashV2": "7f52e01dbe63fe0818bcff1fdc292162b430eb30145cf331f61ed2e47b33851b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2d7f268c110c84a944d5073d730f2450c520c7ca",
+      "infohash": "68cac60f6cedb00829cdb0cecdfd7436eb09e4d9",
+      "infohash_v2": "7f52e01dbe63fe0818bcff1fdc292162b430eb30145cf331f61ed2e47b33851b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-16T13:02:48.655Z",
+      "magnet": "magnet:?xt=urn:btih:68cac60f6cedb00829cdb0cecdfd7436eb09e4d9&xt=urn:btmh:12207f52e01dbe63fe0818bcff1fdc292162b430eb30145cf331f61ed2e47b33851b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxqiuresearch%2Fflan-t5-small-vuln%2F2d7f268c110c84a944d5073d730f2450c520c7ca%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:68cac60f6cedb00829cdb0cecdfd7436eb09e4d9&xt=urn:btmh:12207f52e01dbe63fe0818bcff1fdc292162b430eb30145cf331f61ed2e47b33851b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxqiuresearch%2Fflan-t5-small-vuln%2F2d7f268c110c84a944d5073d730f2450c520c7ca%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xmutly/OmniMed-Jev-4B",
+  "fetched_at": "2026-12-19T04:53:11.766383+00:00",
+  "owner": "xmutly",
+  "model": "OmniMed-Jev-4B",
+  "swarms": [
+    {
+      "id": "d3a3bceb-37e8-43c6-808f-d64d37af5634",
+      "revision": "3b933ab3fff893e2727c94b63e2ab4cd6e156ac3",
+      "magnet": "magnet:?xt=urn:btih:9aa63a4276ffd06b81884f775c19cf7cabdeb112&xt=urn:btmh:12206d19263d9858b3742a52aa103f62f041fbdb24575a17a78067d02cd2e2cb712b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxmutly%2FOmniMed-Jev-4B%2F3b933ab3fff893e2727c94b63e2ab4cd6e156ac3%2F",
+      "infohash": "9aa63a4276ffd06b81884f775c19cf7cabdeb112",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-20T03:28:42.869Z",
+      "infohashV2": "6d19263d9858b3742a52aa103f62f041fbdb24575a17a78067d02cd2e2cb712b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3b933ab3fff893e2727c94b63e2ab4cd6e156ac3",
+      "infohash": "9aa63a4276ffd06b81884f775c19cf7cabdeb112",
+      "infohash_v2": "6d19263d9858b3742a52aa103f62f041fbdb24575a17a78067d02cd2e2cb712b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-20T03:28:42.869Z",
+      "magnet": "magnet:?xt=urn:btih:9aa63a4276ffd06b81884f775c19cf7cabdeb112&xt=urn:btmh:12206d19263d9858b3742a52aa103f62f041fbdb24575a17a78067d02cd2e2cb712b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxmutly%2FOmniMed-Jev-4B%2F3b933ab3fff893e2727c94b63e2ab4cd6e156ac3%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9aa63a4276ffd06b81884f775c19cf7cabdeb112&xt=urn:btmh:12206d19263d9858b3742a52aa103f62f041fbdb24575a17a78067d02cd2e2cb712b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxmutly%2FOmniMed-Jev-4B%2F3b933ab3fff893e2727c94b63e2ab4cd6e156ac3%2F"
+  ],
+  "torrents": []
+}

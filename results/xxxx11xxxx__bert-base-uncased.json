@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xxxx11xxxx/bert-base-uncased",
+  "fetched_at": "2026-12-19T05:10:51.975017+00:00",
+  "owner": "xxxx11xxxx",
+  "model": "bert-base-uncased",
+  "swarms": [
+    {
+      "id": "2b524ff5-fefb-4d58-a110-8ce234ecbfa8",
+      "revision": "b9fe454c8c7c67b1f1d9597fef021fcb2900215a",
+      "magnet": "magnet:?xt=urn:btih:fd610791d05472de79a12578251f54b9d176a28f&xt=urn:btmh:1220a55e2d599c8d786c53e30cc6254d5f9836f6d600c14a4b0f7bb235aa87d89f1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxxx11xxxx%2Fbert-base-uncased%2Fb9fe454c8c7c67b1f1d9597fef021fcb2900215a%2F",
+      "infohash": "fd610791d05472de79a12578251f54b9d176a28f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T06:38:37.418Z",
+      "infohashV2": "a55e2d599c8d786c53e30cc6254d5f9836f6d600c14a4b0f7bb235aa87d89f1b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b9fe454c8c7c67b1f1d9597fef021fcb2900215a",
+      "infohash": "fd610791d05472de79a12578251f54b9d176a28f",
+      "infohash_v2": "a55e2d599c8d786c53e30cc6254d5f9836f6d600c14a4b0f7bb235aa87d89f1b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T06:38:37.418Z",
+      "magnet": "magnet:?xt=urn:btih:fd610791d05472de79a12578251f54b9d176a28f&xt=urn:btmh:1220a55e2d599c8d786c53e30cc6254d5f9836f6d600c14a4b0f7bb235aa87d89f1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxxx11xxxx%2Fbert-base-uncased%2Fb9fe454c8c7c67b1f1d9597fef021fcb2900215a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fd610791d05472de79a12578251f54b9d176a28f&xt=urn:btmh:1220a55e2d599c8d786c53e30cc6254d5f9836f6d600c14a4b0f7bb235aa87d89f1b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxxx11xxxx%2Fbert-base-uncased%2Fb9fe454c8c7c67b1f1d9597fef021fcb2900215a%2F"
+  ],
+  "torrents": []
+}

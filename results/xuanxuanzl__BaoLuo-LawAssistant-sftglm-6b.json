@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xuanxuanzl/BaoLuo-LawAssistant-sftglm-6b",
+  "fetched_at": "2026-12-19T05:03:25.514861+00:00",
+  "owner": "xuanxuanzl",
+  "model": "BaoLuo-LawAssistant-sftglm-6b",
+  "swarms": [
+    {
+      "id": "c5e2ff72-84d2-4a46-a9e3-9bd28ea055fb",
+      "revision": "822acfc4f5ca399eb46b398279905f4d9be55208",
+      "magnet": "magnet:?xt=urn:btih:fda0099552e1e997670d0cbc6afec0e26d715751&xt=urn:btmh:12207d762e1e89662228010555b54ae38304353b2c6ecd6189cbb41b5347ba9bf62a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxuanxuanzl%2FBaoLuo-LawAssistant-sftglm-6b%2F822acfc4f5ca399eb46b398279905f4d9be55208%2F",
+      "infohash": "fda0099552e1e997670d0cbc6afec0e26d715751",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T00:23:18.167Z",
+      "infohashV2": "7d762e1e89662228010555b54ae38304353b2c6ecd6189cbb41b5347ba9bf62a",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "822acfc4f5ca399eb46b398279905f4d9be55208",
+      "infohash": "fda0099552e1e997670d0cbc6afec0e26d715751",
+      "infohash_v2": "7d762e1e89662228010555b54ae38304353b2c6ecd6189cbb41b5347ba9bf62a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T00:23:18.167Z",
+      "magnet": "magnet:?xt=urn:btih:fda0099552e1e997670d0cbc6afec0e26d715751&xt=urn:btmh:12207d762e1e89662228010555b54ae38304353b2c6ecd6189cbb41b5347ba9bf62a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxuanxuanzl%2FBaoLuo-LawAssistant-sftglm-6b%2F822acfc4f5ca399eb46b398279905f4d9be55208%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fda0099552e1e997670d0cbc6afec0e26d715751&xt=urn:btmh:12207d762e1e89662228010555b54ae38304353b2c6ecd6189cbb41b5347ba9bf62a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxuanxuanzl%2FBaoLuo-LawAssistant-sftglm-6b%2F822acfc4f5ca399eb46b398279905f4d9be55208%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xthor/Qwen3-Embedding-0.6B-GraphQL",
+  "fetched_at": "2026-12-19T04:59:13.937553+00:00",
+  "owner": "xthor",
+  "model": "Qwen3-Embedding-0.6B-GraphQL",
+  "swarms": [
+    {
+      "id": "e8af4565-6cfd-4298-a6ea-bcd109dbc541",
+      "revision": "728ac823c1c7736c00f0aff95fca2a421dacf6a9",
+      "magnet": "magnet:?xt=urn:btih:8997e3558f979e8250169b225277eb225ce0fd97&xt=urn:btmh:1220709034463a48672401d7c99d0a40a7fa5aef43a69f0123fca5749c6d2ad256d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxthor%2FQwen3-Embedding-0.6B-GraphQL%2F728ac823c1c7736c00f0aff95fca2a421dacf6a9%2F",
+      "infohash": "8997e3558f979e8250169b225277eb225ce0fd97",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-14T09:41:21.316Z",
+      "infohashV2": "709034463a48672401d7c99d0a40a7fa5aef43a69f0123fca5749c6d2ad256d6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "728ac823c1c7736c00f0aff95fca2a421dacf6a9",
+      "infohash": "8997e3558f979e8250169b225277eb225ce0fd97",
+      "infohash_v2": "709034463a48672401d7c99d0a40a7fa5aef43a69f0123fca5749c6d2ad256d6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-14T09:41:21.316Z",
+      "magnet": "magnet:?xt=urn:btih:8997e3558f979e8250169b225277eb225ce0fd97&xt=urn:btmh:1220709034463a48672401d7c99d0a40a7fa5aef43a69f0123fca5749c6d2ad256d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxthor%2FQwen3-Embedding-0.6B-GraphQL%2F728ac823c1c7736c00f0aff95fca2a421dacf6a9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8997e3558f979e8250169b225277eb225ce0fd97&xt=urn:btmh:1220709034463a48672401d7c99d0a40a7fa5aef43a69f0123fca5749c6d2ad256d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxthor%2FQwen3-Embedding-0.6B-GraphQL%2F728ac823c1c7736c00f0aff95fca2a421dacf6a9%2F"
+  ],
+  "torrents": []
+}

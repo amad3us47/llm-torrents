@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xxhama/roberta-base-phishing",
+  "fetched_at": "2026-12-19T05:09:13.611688+00:00",
+  "owner": "xxhama",
+  "model": "roberta-base-phishing",
+  "swarms": [
+    {
+      "id": "ede7b8e0-551b-477f-8175-d7922f4165c1",
+      "revision": "c7ff5d32a4e1f16784559985c165d2dc09dec695",
+      "magnet": "magnet:?xt=urn:btih:3d790a0b5d2d3ac4c58fd34c1035ad7933e08670&xt=urn:btmh:1220cc43d971f0b09c5a1bbe49f558fed1810b06064c1ad18d947d1cfdfb8817602b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Froberta-base-phishing%2Fc7ff5d32a4e1f16784559985c165d2dc09dec695%2F",
+      "infohash": "3d790a0b5d2d3ac4c58fd34c1035ad7933e08670",
+      "license": "mit",
+      "reviewedAt": "2026-12-11T17:04:58.520Z",
+      "infohashV2": "cc43d971f0b09c5a1bbe49f558fed1810b06064c1ad18d947d1cfdfb8817602b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c7ff5d32a4e1f16784559985c165d2dc09dec695",
+      "infohash": "3d790a0b5d2d3ac4c58fd34c1035ad7933e08670",
+      "infohash_v2": "cc43d971f0b09c5a1bbe49f558fed1810b06064c1ad18d947d1cfdfb8817602b",
+      "license": "mit",
+      "reviewed_at": "2026-12-11T17:04:58.520Z",
+      "magnet": "magnet:?xt=urn:btih:3d790a0b5d2d3ac4c58fd34c1035ad7933e08670&xt=urn:btmh:1220cc43d971f0b09c5a1bbe49f558fed1810b06064c1ad18d947d1cfdfb8817602b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Froberta-base-phishing%2Fc7ff5d32a4e1f16784559985c165d2dc09dec695%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3d790a0b5d2d3ac4c58fd34c1035ad7933e08670&xt=urn:btmh:1220cc43d971f0b09c5a1bbe49f558fed1810b06064c1ad18d947d1cfdfb8817602b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Froberta-base-phishing%2Fc7ff5d32a4e1f16784559985c165d2dc09dec695%2F"
+  ],
+  "torrents": []
+}

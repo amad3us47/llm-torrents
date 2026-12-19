@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xqiuresearch/flan-t5-small",
+  "fetched_at": "2026-12-19T04:56:15.266677+00:00",
+  "owner": "xqiuresearch",
+  "model": "flan-t5-small",
+  "swarms": [
+    {
+      "id": "928ba53e-49af-4292-8dbe-9fc4ea65a9fc",
+      "revision": "0082c1614232a4df16bd791922be9bf0ab0c5e94",
+      "magnet": "magnet:?xt=urn:btih:2a5570b88a9d4cbb081644792f30a449849f6897&xt=urn:btmh:12203959e9b20dec42f349053f888ab9673f308125d04a59112a67b66594b828ae98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxqiuresearch%2Fflan-t5-small%2F0082c1614232a4df16bd791922be9bf0ab0c5e94%2F",
+      "infohash": "2a5570b88a9d4cbb081644792f30a449849f6897",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-04T06:23:34.088Z",
+      "infohashV2": "3959e9b20dec42f349053f888ab9673f308125d04a59112a67b66594b828ae98",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0082c1614232a4df16bd791922be9bf0ab0c5e94",
+      "infohash": "2a5570b88a9d4cbb081644792f30a449849f6897",
+      "infohash_v2": "3959e9b20dec42f349053f888ab9673f308125d04a59112a67b66594b828ae98",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-04T06:23:34.088Z",
+      "magnet": "magnet:?xt=urn:btih:2a5570b88a9d4cbb081644792f30a449849f6897&xt=urn:btmh:12203959e9b20dec42f349053f888ab9673f308125d04a59112a67b66594b828ae98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxqiuresearch%2Fflan-t5-small%2F0082c1614232a4df16bd791922be9bf0ab0c5e94%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2a5570b88a9d4cbb081644792f30a449849f6897&xt=urn:btmh:12203959e9b20dec42f349053f888ab9673f308125d04a59112a67b66594b828ae98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxqiuresearch%2Fflan-t5-small%2F0082c1614232a4df16bd791922be9bf0ab0c5e94%2F"
+  ],
+  "torrents": []
+}

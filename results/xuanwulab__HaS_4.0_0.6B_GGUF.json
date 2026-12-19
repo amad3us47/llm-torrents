@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xuanwulab/HaS_4.0_0.6B_GGUF",
+  "fetched_at": "2026-12-19T05:03:12.008560+00:00",
+  "owner": "xuanwulab",
+  "model": "HaS_4.0_0.6B_GGUF",
+  "swarms": [
+    {
+      "id": "ef112e12-9e00-4dd9-9263-8e066b13ee1c",
+      "revision": "39a643aa8f19ad6c324fe96dacb1fc292fbe6095",
+      "magnet": "magnet:?xt=urn:btih:18a947828b4c7d4449f55bc08c7ed37278050c02&xt=urn:btmh:1220bbf60389cd14d8867e285d691886f50dc20d3afbf53bda1f66b79d4112325001&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxuanwulab%2FHaS_4.0_0.6B_GGUF%2F39a643aa8f19ad6c324fe96dacb1fc292fbe6095%2F",
+      "infohash": "18a947828b4c7d4449f55bc08c7ed37278050c02",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T05:23:08.607Z",
+      "infohashV2": "bbf60389cd14d8867e285d691886f50dc20d3afbf53bda1f66b79d4112325001",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "39a643aa8f19ad6c324fe96dacb1fc292fbe6095",
+      "infohash": "18a947828b4c7d4449f55bc08c7ed37278050c02",
+      "infohash_v2": "bbf60389cd14d8867e285d691886f50dc20d3afbf53bda1f66b79d4112325001",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T05:23:08.607Z",
+      "magnet": "magnet:?xt=urn:btih:18a947828b4c7d4449f55bc08c7ed37278050c02&xt=urn:btmh:1220bbf60389cd14d8867e285d691886f50dc20d3afbf53bda1f66b79d4112325001&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxuanwulab%2FHaS_4.0_0.6B_GGUF%2F39a643aa8f19ad6c324fe96dacb1fc292fbe6095%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:18a947828b4c7d4449f55bc08c7ed37278050c02&xt=urn:btmh:1220bbf60389cd14d8867e285d691886f50dc20d3afbf53bda1f66b79d4112325001&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxuanwulab%2FHaS_4.0_0.6B_GGUF%2F39a643aa8f19ad6c324fe96dacb1fc292fbe6095%2F"
+  ],
+  "torrents": []
+}

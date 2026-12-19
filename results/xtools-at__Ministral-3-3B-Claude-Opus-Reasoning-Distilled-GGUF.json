@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/Ministral-3-3B-Claude-Opus-Reasoning-Distilled-GGUF",
+  "fetched_at": "2026-12-19T04:59:47.250354+00:00",
+  "owner": "xtools-at",
+  "model": "Ministral-3-3B-Claude-Opus-Reasoning-Distilled-GGUF",
+  "swarms": [
+    {
+      "id": "fb8cb7bd-1a07-4f4a-9d49-7cb5b3750a53",
+      "revision": "4f0a2c943080ad27d154ed4c05a769bc0c2c5286",
+      "magnet": "magnet:?xt=urn:btih:32874534efb358b924df0ff499b9f3a1e4bd9a3c&xt=urn:btmh:1220fee9883c072228c529ea738af65ed47af46ddd612ef7d158f4b69d33212c13bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FMinistral-3-3B-Claude-Opus-Reasoning-Distilled-GGUF%2F4f0a2c943080ad27d154ed4c05a769bc0c2c5286%2F",
+      "infohash": "32874534efb358b924df0ff499b9f3a1e4bd9a3c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-06T10:19:17.231Z",
+      "infohashV2": "fee9883c072228c529ea738af65ed47af46ddd612ef7d158f4b69d33212c13bf",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4f0a2c943080ad27d154ed4c05a769bc0c2c5286",
+      "infohash": "32874534efb358b924df0ff499b9f3a1e4bd9a3c",
+      "infohash_v2": "fee9883c072228c529ea738af65ed47af46ddd612ef7d158f4b69d33212c13bf",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-06T10:19:17.231Z",
+      "magnet": "magnet:?xt=urn:btih:32874534efb358b924df0ff499b9f3a1e4bd9a3c&xt=urn:btmh:1220fee9883c072228c529ea738af65ed47af46ddd612ef7d158f4b69d33212c13bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FMinistral-3-3B-Claude-Opus-Reasoning-Distilled-GGUF%2F4f0a2c943080ad27d154ed4c05a769bc0c2c5286%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:32874534efb358b924df0ff499b9f3a1e4bd9a3c&xt=urn:btmh:1220fee9883c072228c529ea738af65ed47af46ddd612ef7d158f4b69d33212c13bf&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FMinistral-3-3B-Claude-Opus-Reasoning-Distilled-GGUF%2F4f0a2c943080ad27d154ed4c05a769bc0c2c5286%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/Qwen3.5-2B-Medical-Reasoning-GGUF",
+  "fetched_at": "2026-12-19T05:00:24.956436+00:00",
+  "owner": "xtools-at",
+  "model": "Qwen3.5-2B-Medical-Reasoning-GGUF",
+  "swarms": [
+    {
+      "id": "8c35ff07-80dd-4319-9f7c-95c16b523f10",
+      "revision": "f1dbd6ba22bee494a6101318c4875419faea66ab",
+      "magnet": "magnet:?xt=urn:btih:d34ce5ba4ada7fb5efe9119d885490170c3bb178&xt=urn:btmh:122034982bd8045eab73359893ebd1cc4f5bd6fc9c74bda82bf665cdca271eeede95&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-2B-Medical-Reasoning-GGUF%2Ff1dbd6ba22bee494a6101318c4875419faea66ab%2F",
+      "infohash": "d34ce5ba4ada7fb5efe9119d885490170c3bb178",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:44:54.944Z",
+      "infohashV2": "34982bd8045eab73359893ebd1cc4f5bd6fc9c74bda82bf665cdca271eeede95",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f1dbd6ba22bee494a6101318c4875419faea66ab",
+      "infohash": "d34ce5ba4ada7fb5efe9119d885490170c3bb178",
+      "infohash_v2": "34982bd8045eab73359893ebd1cc4f5bd6fc9c74bda82bf665cdca271eeede95",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:44:54.944Z",
+      "magnet": "magnet:?xt=urn:btih:d34ce5ba4ada7fb5efe9119d885490170c3bb178&xt=urn:btmh:122034982bd8045eab73359893ebd1cc4f5bd6fc9c74bda82bf665cdca271eeede95&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-2B-Medical-Reasoning-GGUF%2Ff1dbd6ba22bee494a6101318c4875419faea66ab%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d34ce5ba4ada7fb5efe9119d885490170c3bb178&xt=urn:btmh:122034982bd8045eab73359893ebd1cc4f5bd6fc9c74bda82bf665cdca271eeede95&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-2B-Medical-Reasoning-GGUF%2Ff1dbd6ba22bee494a6101318c4875419faea66ab%2F"
+  ],
+  "torrents": []
+}

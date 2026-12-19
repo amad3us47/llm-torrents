@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/ETA0-preview-27B-1204-MLX-6bit",
+  "fetched_at": "2026-12-19T05:13:34.940288+00:00",
+  "owner": "Xylolabs",
+  "model": "ETA0-preview-27B-1204-MLX-6bit",
+  "swarms": [
+    {
+      "id": "d67e617b-cf48-4f18-9536-1bb0c0956788",
+      "revision": "cf106138fae85388e90a8704db82e5f2b82b0a4c",
+      "magnet": "magnet:?xt=urn:btih:019e5876e270d9ca73747bbdc82fe523f0de2a33&xt=urn:btmh:122019786e6c9c02bcf19cb7dc28c793cf35819df5807dfcc4b67cb8f7b93b09b6c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FETA0-preview-27B-1204-MLX-6bit%2Fcf106138fae85388e90a8704db82e5f2b82b0a4c%2F",
+      "infohash": "019e5876e270d9ca73747bbdc82fe523f0de2a33",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T20:04:13.603Z",
+      "infohashV2": "19786e6c9c02bcf19cb7dc28c793cf35819df5807dfcc4b67cb8f7b93b09b6c5",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cf106138fae85388e90a8704db82e5f2b82b0a4c",
+      "infohash": "019e5876e270d9ca73747bbdc82fe523f0de2a33",
+      "infohash_v2": "19786e6c9c02bcf19cb7dc28c793cf35819df5807dfcc4b67cb8f7b93b09b6c5",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T20:04:13.603Z",
+      "magnet": "magnet:?xt=urn:btih:019e5876e270d9ca73747bbdc82fe523f0de2a33&xt=urn:btmh:122019786e6c9c02bcf19cb7dc28c793cf35819df5807dfcc4b67cb8f7b93b09b6c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FETA0-preview-27B-1204-MLX-6bit%2Fcf106138fae85388e90a8704db82e5f2b82b0a4c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:019e5876e270d9ca73747bbdc82fe523f0de2a33&xt=urn:btmh:122019786e6c9c02bcf19cb7dc28c793cf35819df5807dfcc4b67cb8f7b93b09b6c5&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FETA0-preview-27B-1204-MLX-6bit%2Fcf106138fae85388e90a8704db82e5f2b82b0a4c%2F"
+  ],
+  "torrents": []
+}

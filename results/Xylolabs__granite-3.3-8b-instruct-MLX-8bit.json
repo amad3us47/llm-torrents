@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/granite-3.3-8b-instruct-MLX-8bit",
+  "fetched_at": "2026-12-19T05:17:47.917999+00:00",
+  "owner": "Xylolabs",
+  "model": "granite-3.3-8b-instruct-MLX-8bit",
+  "swarms": [
+    {
+      "id": "8bfc8c71-bbaa-46c7-a72b-8b456254fc6c",
+      "revision": "b510373491c6584d734d1aa5d9f6dc1d277956f9",
+      "magnet": "magnet:?xt=urn:btih:98a618c0bf84391d81327ee9f079e83737a94d4b&xt=urn:btmh:12201b92e6c97a39e15a48b66710d16d26ad1788e0cd0429561d02dae6bcc0a081e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-3.3-8b-instruct-MLX-8bit%2Fb510373491c6584d734d1aa5d9f6dc1d277956f9%2F",
+      "infohash": "98a618c0bf84391d81327ee9f079e83737a94d4b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T09:44:55.173Z",
+      "infohashV2": "1b92e6c97a39e15a48b66710d16d26ad1788e0cd0429561d02dae6bcc0a081e6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b510373491c6584d734d1aa5d9f6dc1d277956f9",
+      "infohash": "98a618c0bf84391d81327ee9f079e83737a94d4b",
+      "infohash_v2": "1b92e6c97a39e15a48b66710d16d26ad1788e0cd0429561d02dae6bcc0a081e6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T09:44:55.173Z",
+      "magnet": "magnet:?xt=urn:btih:98a618c0bf84391d81327ee9f079e83737a94d4b&xt=urn:btmh:12201b92e6c97a39e15a48b66710d16d26ad1788e0cd0429561d02dae6bcc0a081e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-3.3-8b-instruct-MLX-8bit%2Fb510373491c6584d734d1aa5d9f6dc1d277956f9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:98a618c0bf84391d81327ee9f079e83737a94d4b&xt=urn:btmh:12201b92e6c97a39e15a48b66710d16d26ad1788e0cd0429561d02dae6bcc0a081e6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-3.3-8b-instruct-MLX-8bit%2Fb510373491c6584d734d1aa5d9f6dc1d277956f9%2F"
+  ],
+  "torrents": []
+}

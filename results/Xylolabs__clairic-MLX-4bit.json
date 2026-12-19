@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/clairic-MLX-4bit",
+  "fetched_at": "2026-12-19T05:12:45.152955+00:00",
+  "owner": "Xylolabs",
+  "model": "clairic-MLX-4bit",
+  "swarms": [
+    {
+      "id": "92f1d22e-7d20-4e6c-a5a7-6fb1b10e9c4a",
+      "revision": "536191e46816e0c6d34f5ffcd6911c53b9d7445e",
+      "magnet": "magnet:?xt=urn:btih:741e63c619e16ab15acaf1ea3f7989b8ad634cb2&xt=urn:btmh:1220a78130c4edaae95966ba292677f5fbfd5efd3cba431973ff2d95c8e03a818ecc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-MLX-4bit%2F536191e46816e0c6d34f5ffcd6911c53b9d7445e%2F",
+      "infohash": "741e63c619e16ab15acaf1ea3f7989b8ad634cb2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T01:48:57.402Z",
+      "infohashV2": "a78130c4edaae95966ba292677f5fbfd5efd3cba431973ff2d95c8e03a818ecc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "536191e46816e0c6d34f5ffcd6911c53b9d7445e",
+      "infohash": "741e63c619e16ab15acaf1ea3f7989b8ad634cb2",
+      "infohash_v2": "a78130c4edaae95966ba292677f5fbfd5efd3cba431973ff2d95c8e03a818ecc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T01:48:57.402Z",
+      "magnet": "magnet:?xt=urn:btih:741e63c619e16ab15acaf1ea3f7989b8ad634cb2&xt=urn:btmh:1220a78130c4edaae95966ba292677f5fbfd5efd3cba431973ff2d95c8e03a818ecc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-MLX-4bit%2F536191e46816e0c6d34f5ffcd6911c53b9d7445e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:741e63c619e16ab15acaf1ea3f7989b8ad634cb2&xt=urn:btmh:1220a78130c4edaae95966ba292677f5fbfd5efd3cba431973ff2d95c8e03a818ecc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-MLX-4bit%2F536191e46816e0c6d34f5ffcd6911c53b9d7445e%2F"
+  ],
+  "torrents": []
+}

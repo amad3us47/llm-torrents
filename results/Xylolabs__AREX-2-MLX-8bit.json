@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/AREX-2-MLX-8bit",
+  "fetched_at": "2026-12-19T05:12:11.359524+00:00",
+  "owner": "Xylolabs",
+  "model": "AREX-2-MLX-8bit",
+  "swarms": [
+    {
+      "id": "5b8ce3c1-65c8-4bbf-85ce-b68d0e0789b9",
+      "revision": "94d24d276ad226f1164eff8104661dbaf0117c38",
+      "magnet": "magnet:?xt=urn:btih:a08aa9c9fbca7a1a63c00436c7b20110e62c4511&xt=urn:btmh:12208ef4fcabcf554d832662d3cdca0ea0e391be069e9041f41b2c04813e56d00398&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FAREX-2-MLX-8bit%2F94d24d276ad226f1164eff8104661dbaf0117c38%2F",
+      "infohash": "a08aa9c9fbca7a1a63c00436c7b20110e62c4511",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:43:11.597Z",
+      "infohashV2": "8ef4fcabcf554d832662d3cdca0ea0e391be069e9041f41b2c04813e56d00398",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "94d24d276ad226f1164eff8104661dbaf0117c38",
+      "infohash": "a08aa9c9fbca7a1a63c00436c7b20110e62c4511",
+      "infohash_v2": "8ef4fcabcf554d832662d3cdca0ea0e391be069e9041f41b2c04813e56d00398",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:43:11.597Z",
+      "magnet": "magnet:?xt=urn:btih:a08aa9c9fbca7a1a63c00436c7b20110e62c4511&xt=urn:btmh:12208ef4fcabcf554d832662d3cdca0ea0e391be069e9041f41b2c04813e56d00398&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FAREX-2-MLX-8bit%2F94d24d276ad226f1164eff8104661dbaf0117c38%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a08aa9c9fbca7a1a63c00436c7b20110e62c4511&xt=urn:btmh:12208ef4fcabcf554d832662d3cdca0ea0e391be069e9041f41b2c04813e56d00398&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FAREX-2-MLX-8bit%2F94d24d276ad226f1164eff8104661dbaf0117c38%2F"
+  ],
+  "torrents": []
+}

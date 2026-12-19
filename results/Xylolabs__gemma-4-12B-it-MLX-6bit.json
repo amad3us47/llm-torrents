@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/gemma-4-12B-it-MLX-6bit",
+  "fetched_at": "2026-12-19T05:14:06.662334+00:00",
+  "owner": "Xylolabs",
+  "model": "gemma-4-12B-it-MLX-6bit",
+  "swarms": [
+    {
+      "id": "38b67376-bca1-4cd3-b2af-5758d1302545",
+      "revision": "489ddb2ebf15a191a366ab9ae92294d349f62307",
+      "magnet": "magnet:?xt=urn:btih:49f714a2a10ac92be1e1aeb1d27ac1166c441003&xt=urn:btmh:1220679fb5dec3e7ee442f492df936fd4985ba5148d5590e83a28bb388603750cc85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-12B-it-MLX-6bit%2F489ddb2ebf15a191a366ab9ae92294d349f62307%2F",
+      "infohash": "49f714a2a10ac92be1e1aeb1d27ac1166c441003",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T04:48:55.520Z",
+      "infohashV2": "679fb5dec3e7ee442f492df936fd4985ba5148d5590e83a28bb388603750cc85",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "489ddb2ebf15a191a366ab9ae92294d349f62307",
+      "infohash": "49f714a2a10ac92be1e1aeb1d27ac1166c441003",
+      "infohash_v2": "679fb5dec3e7ee442f492df936fd4985ba5148d5590e83a28bb388603750cc85",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T04:48:55.520Z",
+      "magnet": "magnet:?xt=urn:btih:49f714a2a10ac92be1e1aeb1d27ac1166c441003&xt=urn:btmh:1220679fb5dec3e7ee442f492df936fd4985ba5148d5590e83a28bb388603750cc85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-12B-it-MLX-6bit%2F489ddb2ebf15a191a366ab9ae92294d349f62307%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:49f714a2a10ac92be1e1aeb1d27ac1166c441003&xt=urn:btmh:1220679fb5dec3e7ee442f492df936fd4985ba5148d5590e83a28bb388603750cc85&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-12B-it-MLX-6bit%2F489ddb2ebf15a191a366ab9ae92294d349f62307%2F"
+  ],
+  "torrents": []
+}

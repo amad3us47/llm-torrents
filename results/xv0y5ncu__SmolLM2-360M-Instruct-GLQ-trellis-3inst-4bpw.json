@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xv0y5ncu/SmolLM2-360M-Instruct-GLQ-trellis-3inst-4bpw",
+  "fetched_at": "2026-12-19T05:06:48.875710+00:00",
+  "owner": "xv0y5ncu",
+  "model": "SmolLM2-360M-Instruct-GLQ-trellis-3inst-4bpw",
+  "swarms": [
+    {
+      "id": "8e14c3a0-5f23-4207-88e2-b07d5b3f976f",
+      "revision": "cef589e79706847561a94fd5d75c6d2e024e5a07",
+      "magnet": "magnet:?xt=urn:btih:74e55839cabf4cd526a92f920a7d8340ca28f6f2&xt=urn:btmh:12201e84637f65b2a6066d054cdd2a5dee0f9962d8e0c8cf71e1febc267e77ef0197&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxv0y5ncu%2FSmolLM2-360M-Instruct-GLQ-trellis-3inst-4bpw%2Fcef589e79706847561a94fd5d75c6d2e024e5a07%2F",
+      "infohash": "74e55839cabf4cd526a92f920a7d8340ca28f6f2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-17T17:01:43.232Z",
+      "infohashV2": "1e84637f65b2a6066d054cdd2a5dee0f9962d8e0c8cf71e1febc267e77ef0197",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "cef589e79706847561a94fd5d75c6d2e024e5a07",
+      "infohash": "74e55839cabf4cd526a92f920a7d8340ca28f6f2",
+      "infohash_v2": "1e84637f65b2a6066d054cdd2a5dee0f9962d8e0c8cf71e1febc267e77ef0197",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-17T17:01:43.232Z",
+      "magnet": "magnet:?xt=urn:btih:74e55839cabf4cd526a92f920a7d8340ca28f6f2&xt=urn:btmh:12201e84637f65b2a6066d054cdd2a5dee0f9962d8e0c8cf71e1febc267e77ef0197&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxv0y5ncu%2FSmolLM2-360M-Instruct-GLQ-trellis-3inst-4bpw%2Fcef589e79706847561a94fd5d75c6d2e024e5a07%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:74e55839cabf4cd526a92f920a7d8340ca28f6f2&xt=urn:btmh:12201e84637f65b2a6066d054cdd2a5dee0f9962d8e0c8cf71e1febc267e77ef0197&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxv0y5ncu%2FSmolLM2-360M-Instruct-GLQ-trellis-3inst-4bpw%2Fcef589e79706847561a94fd5d75c6d2e024e5a07%2F"
+  ],
+  "torrents": []
+}

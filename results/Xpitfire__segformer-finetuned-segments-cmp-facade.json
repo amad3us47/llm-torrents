@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xpitfire/segformer-finetuned-segments-cmp-facade",
+  "fetched_at": "2026-12-19T04:55:40.159448+00:00",
+  "owner": "Xpitfire",
+  "model": "segformer-finetuned-segments-cmp-facade",
+  "swarms": [
+    {
+      "id": "ad43d388-4ef5-43d2-a605-322981a4582f",
+      "revision": "6e03abf6605f6b99f54f79e484cddca840b72e2b",
+      "magnet": "magnet:?xt=urn:btih:9753e580f7dcf15d3ff39e46fa591e274127b5c7&xt=urn:btmh:1220f8bc342be5e477cb06145c323d0da4c3cb02627e3cfcee97aace0a78e9d60a71&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXpitfire%2Fsegformer-finetuned-segments-cmp-facade%2F6e03abf6605f6b99f54f79e484cddca840b72e2b%2F",
+      "infohash": "9753e580f7dcf15d3ff39e46fa591e274127b5c7",
+      "license": "mit",
+      "reviewedAt": "2026-11-15T07:05:19.892Z",
+      "infohashV2": "f8bc342be5e477cb06145c323d0da4c3cb02627e3cfcee97aace0a78e9d60a71",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6e03abf6605f6b99f54f79e484cddca840b72e2b",
+      "infohash": "9753e580f7dcf15d3ff39e46fa591e274127b5c7",
+      "infohash_v2": "f8bc342be5e477cb06145c323d0da4c3cb02627e3cfcee97aace0a78e9d60a71",
+      "license": "mit",
+      "reviewed_at": "2026-11-15T07:05:19.892Z",
+      "magnet": "magnet:?xt=urn:btih:9753e580f7dcf15d3ff39e46fa591e274127b5c7&xt=urn:btmh:1220f8bc342be5e477cb06145c323d0da4c3cb02627e3cfcee97aace0a78e9d60a71&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXpitfire%2Fsegformer-finetuned-segments-cmp-facade%2F6e03abf6605f6b99f54f79e484cddca840b72e2b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9753e580f7dcf15d3ff39e46fa591e274127b5c7&xt=urn:btmh:1220f8bc342be5e477cb06145c323d0da4c3cb02627e3cfcee97aace0a78e9d60a71&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXpitfire%2Fsegformer-finetuned-segments-cmp-facade%2F6e03abf6605f6b99f54f79e484cddca840b72e2b%2F"
+  ],
+  "torrents": []
+}

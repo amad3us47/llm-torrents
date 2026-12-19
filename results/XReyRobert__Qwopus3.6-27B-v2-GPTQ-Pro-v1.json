@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/XReyRobert/Qwopus3.6-27B-v2-GPTQ-Pro-v1",
+  "fetched_at": "2026-12-19T04:56:48.697361+00:00",
+  "owner": "XReyRobert",
+  "model": "Qwopus3.6-27B-v2-GPTQ-Pro-v1",
+  "swarms": [
+    {
+      "id": "1e480c7e-ea52-4196-b13f-c3e7af582b13",
+      "revision": "bc6dee6704bc172429149926d0a30fd7c6ac2b1e",
+      "magnet": "magnet:?xt=urn:btih:70d50ae38961a7bf6257c697eeab6ffc4f4dfe2b&xt=urn:btmh:12207baee31b91c1dd8f5ba8c6ae745b0d3b07b251e856b7306f9cd2f44bad37916d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXReyRobert%2FQwopus3.6-27B-v2-GPTQ-Pro-v1%2Fbc6dee6704bc172429149926d0a30fd7c6ac2b1e%2F",
+      "infohash": "70d50ae38961a7bf6257c697eeab6ffc4f4dfe2b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T18:08:41.325Z",
+      "infohashV2": "7baee31b91c1dd8f5ba8c6ae745b0d3b07b251e856b7306f9cd2f44bad37916d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bc6dee6704bc172429149926d0a30fd7c6ac2b1e",
+      "infohash": "70d50ae38961a7bf6257c697eeab6ffc4f4dfe2b",
+      "infohash_v2": "7baee31b91c1dd8f5ba8c6ae745b0d3b07b251e856b7306f9cd2f44bad37916d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T18:08:41.325Z",
+      "magnet": "magnet:?xt=urn:btih:70d50ae38961a7bf6257c697eeab6ffc4f4dfe2b&xt=urn:btmh:12207baee31b91c1dd8f5ba8c6ae745b0d3b07b251e856b7306f9cd2f44bad37916d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXReyRobert%2FQwopus3.6-27B-v2-GPTQ-Pro-v1%2Fbc6dee6704bc172429149926d0a30fd7c6ac2b1e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:70d50ae38961a7bf6257c697eeab6ffc4f4dfe2b&xt=urn:btmh:12207baee31b91c1dd8f5ba8c6ae745b0d3b07b251e856b7306f9cd2f44bad37916d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXReyRobert%2FQwopus3.6-27B-v2-GPTQ-Pro-v1%2Fbc6dee6704bc172429149926d0a30fd7c6ac2b1e%2F"
+  ],
+  "torrents": []
+}

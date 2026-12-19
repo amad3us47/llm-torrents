@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xThr45hx/Bonsai-27B-Tensor_G6",
+  "fetched_at": "2026-12-19T04:59:17.788252+00:00",
+  "owner": "xThr45hx",
+  "model": "Bonsai-27B-Tensor_G6",
+  "swarms": [
+    {
+      "id": "7d05bda4-b557-41fa-b3d6-d24bb52079c2",
+      "revision": "f3aa97607fb5841ddad2df38867fd42d528f022f",
+      "magnet": "magnet:?xt=urn:btih:6924649edb70743dde942bc83cacfe079699a28b&xt=urn:btmh:12208dd0dfd24421bef865633e76ff5de53a2a2eb91b7d3b033e61d7a032f63906c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FxThr45hx%2FBonsai-27B-Tensor_G6%2Ff3aa97607fb5841ddad2df38867fd42d528f022f%2F",
+      "infohash": "6924649edb70743dde942bc83cacfe079699a28b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:34:28.823Z",
+      "infohashV2": "8dd0dfd24421bef865633e76ff5de53a2a2eb91b7d3b033e61d7a032f63906c9",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f3aa97607fb5841ddad2df38867fd42d528f022f",
+      "infohash": "6924649edb70743dde942bc83cacfe079699a28b",
+      "infohash_v2": "8dd0dfd24421bef865633e76ff5de53a2a2eb91b7d3b033e61d7a032f63906c9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:34:28.823Z",
+      "magnet": "magnet:?xt=urn:btih:6924649edb70743dde942bc83cacfe079699a28b&xt=urn:btmh:12208dd0dfd24421bef865633e76ff5de53a2a2eb91b7d3b033e61d7a032f63906c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FxThr45hx%2FBonsai-27B-Tensor_G6%2Ff3aa97607fb5841ddad2df38867fd42d528f022f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6924649edb70743dde942bc83cacfe079699a28b&xt=urn:btmh:12208dd0dfd24421bef865633e76ff5de53a2a2eb91b7d3b033e61d7a032f63906c9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FxThr45hx%2FBonsai-27B-Tensor_G6%2Ff3aa97607fb5841ddad2df38867fd42d528f022f%2F"
+  ],
+  "torrents": []
+}

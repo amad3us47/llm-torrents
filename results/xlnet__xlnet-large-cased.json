@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xlnet/xlnet-large-cased",
+  "fetched_at": "2026-12-19T04:52:07.968618+00:00",
+  "owner": "xlnet",
+  "model": "xlnet-large-cased",
+  "swarms": [
+    {
+      "id": "d9ce07f4-99e4-405d-b4da-ae0d07ee4b1b",
+      "revision": "37658b4f179eaf971d127d16bfbd9ca676a93034",
+      "magnet": "magnet:?xt=urn:btih:a6c3851083199e5bb871dcbce5363d2585bfe6d2&xt=urn:btmh:12206b374429ac988d9110fdd55addedd0d35de06162b5449432c4a14d1637b7393c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxlnet%2Fxlnet-large-cased%2F37658b4f179eaf971d127d16bfbd9ca676a93034%2F",
+      "infohash": "a6c3851083199e5bb871dcbce5363d2585bfe6d2",
+      "license": "mit",
+      "reviewedAt": "2026-10-14T09:47:39.733Z",
+      "infohashV2": "6b374429ac988d9110fdd55addedd0d35de06162b5449432c4a14d1637b7393c",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "37658b4f179eaf971d127d16bfbd9ca676a93034",
+      "infohash": "a6c3851083199e5bb871dcbce5363d2585bfe6d2",
+      "infohash_v2": "6b374429ac988d9110fdd55addedd0d35de06162b5449432c4a14d1637b7393c",
+      "license": "mit",
+      "reviewed_at": "2026-10-14T09:47:39.733Z",
+      "magnet": "magnet:?xt=urn:btih:a6c3851083199e5bb871dcbce5363d2585bfe6d2&xt=urn:btmh:12206b374429ac988d9110fdd55addedd0d35de06162b5449432c4a14d1637b7393c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxlnet%2Fxlnet-large-cased%2F37658b4f179eaf971d127d16bfbd9ca676a93034%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a6c3851083199e5bb871dcbce5363d2585bfe6d2&xt=urn:btmh:12206b374429ac988d9110fdd55addedd0d35de06162b5449432c4a14d1637b7393c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxlnet%2Fxlnet-large-cased%2F37658b4f179eaf971d127d16bfbd9ca676a93034%2F"
+  ],
+  "torrents": []
+}

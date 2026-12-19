@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/Qwen3.5-4B-Claude-3xMerge-Jackrong-GGUF",
+  "fetched_at": "2026-12-19T05:00:45.456908+00:00",
+  "owner": "xtools-at",
+  "model": "Qwen3.5-4B-Claude-3xMerge-Jackrong-GGUF",
+  "swarms": [
+    {
+      "id": "f91ea9a9-4187-4332-9f43-5ca36dcab0e6",
+      "revision": "f6d987bd734173b72283284f940340f8f1802f4b",
+      "magnet": "magnet:?xt=urn:btih:0660cce70c3f1f16fbeb0523924fa5f5de5cdb16&xt=urn:btmh:122062bdcfc9753ed0c57ade8ef79333796195f092f006dac3dbcfc382d635b7de3e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-Claude-3xMerge-Jackrong-GGUF%2Ff6d987bd734173b72283284f940340f8f1802f4b%2F",
+      "infohash": "0660cce70c3f1f16fbeb0523924fa5f5de5cdb16",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:44:02.874Z",
+      "infohashV2": "62bdcfc9753ed0c57ade8ef79333796195f092f006dac3dbcfc382d635b7de3e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f6d987bd734173b72283284f940340f8f1802f4b",
+      "infohash": "0660cce70c3f1f16fbeb0523924fa5f5de5cdb16",
+      "infohash_v2": "62bdcfc9753ed0c57ade8ef79333796195f092f006dac3dbcfc382d635b7de3e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:44:02.874Z",
+      "magnet": "magnet:?xt=urn:btih:0660cce70c3f1f16fbeb0523924fa5f5de5cdb16&xt=urn:btmh:122062bdcfc9753ed0c57ade8ef79333796195f092f006dac3dbcfc382d635b7de3e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-Claude-3xMerge-Jackrong-GGUF%2Ff6d987bd734173b72283284f940340f8f1802f4b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0660cce70c3f1f16fbeb0523924fa5f5de5cdb16&xt=urn:btmh:122062bdcfc9753ed0c57ade8ef79333796195f092f006dac3dbcfc382d635b7de3e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-Claude-3xMerge-Jackrong-GGUF%2Ff6d987bd734173b72283284f940340f8f1802f4b%2F"
+  ],
+  "torrents": []
+}

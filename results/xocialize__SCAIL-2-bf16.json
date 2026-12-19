@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xocialize/SCAIL-2-bf16",
+  "fetched_at": "2026-12-19T04:54:07.007545+00:00",
+  "owner": "xocialize",
+  "model": "SCAIL-2-bf16",
+  "swarms": [
+    {
+      "id": "12cbe909-1bf5-4e41-a1f3-6acc50aab946",
+      "revision": "fe54a4b75200ad8aea41cffdc7d5ab56dec4df00",
+      "magnet": "magnet:?xt=urn:btih:a9dd88e8b01e30d3782f4d8aafe41f92edc02159&xt=urn:btmh:12204f7a868f0ab99b5103c0c39860906facc009405a1bb052ec728c8c55aec88766&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2FSCAIL-2-bf16%2Ffe54a4b75200ad8aea41cffdc7d5ab56dec4df00%2F",
+      "infohash": "a9dd88e8b01e30d3782f4d8aafe41f92edc02159",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T12:00:23.154Z",
+      "infohashV2": "4f7a868f0ab99b5103c0c39860906facc009405a1bb052ec728c8c55aec88766",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "fe54a4b75200ad8aea41cffdc7d5ab56dec4df00",
+      "infohash": "a9dd88e8b01e30d3782f4d8aafe41f92edc02159",
+      "infohash_v2": "4f7a868f0ab99b5103c0c39860906facc009405a1bb052ec728c8c55aec88766",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T12:00:23.154Z",
+      "magnet": "magnet:?xt=urn:btih:a9dd88e8b01e30d3782f4d8aafe41f92edc02159&xt=urn:btmh:12204f7a868f0ab99b5103c0c39860906facc009405a1bb052ec728c8c55aec88766&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2FSCAIL-2-bf16%2Ffe54a4b75200ad8aea41cffdc7d5ab56dec4df00%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a9dd88e8b01e30d3782f4d8aafe41f92edc02159&xt=urn:btmh:12204f7a868f0ab99b5103c0c39860906facc009405a1bb052ec728c8c55aec88766&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2FSCAIL-2-bf16%2Ffe54a4b75200ad8aea41cffdc7d5ab56dec4df00%2F"
+  ],
+  "torrents": []
+}

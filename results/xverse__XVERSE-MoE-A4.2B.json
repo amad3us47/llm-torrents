@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xverse/XVERSE-MoE-A4.2B",
+  "fetched_at": "2026-12-19T05:07:32.290954+00:00",
+  "owner": "xverse",
+  "model": "XVERSE-MoE-A4.2B",
+  "swarms": [
+    {
+      "id": "b5852926-0d67-4cfa-a2bf-a812583bfe14",
+      "revision": "3dc97ca598fd5b8325589eee134ff1bb620bddda",
+      "magnet": "magnet:?xt=urn:btih:3d1b2a6d18ed7f45e63f990de2e69faa0c63ace8&xt=urn:btmh:1220fc86c61cd6eb3629137b3385a6aeab87cd7209ec94decbc2892a7208b8a1748d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxverse%2FXVERSE-MoE-A4.2B%2F3dc97ca598fd5b8325589eee134ff1bb620bddda%2F",
+      "infohash": "3d1b2a6d18ed7f45e63f990de2e69faa0c63ace8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T02:49:13.590Z",
+      "infohashV2": "fc86c61cd6eb3629137b3385a6aeab87cd7209ec94decbc2892a7208b8a1748d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3dc97ca598fd5b8325589eee134ff1bb620bddda",
+      "infohash": "3d1b2a6d18ed7f45e63f990de2e69faa0c63ace8",
+      "infohash_v2": "fc86c61cd6eb3629137b3385a6aeab87cd7209ec94decbc2892a7208b8a1748d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T02:49:13.590Z",
+      "magnet": "magnet:?xt=urn:btih:3d1b2a6d18ed7f45e63f990de2e69faa0c63ace8&xt=urn:btmh:1220fc86c61cd6eb3629137b3385a6aeab87cd7209ec94decbc2892a7208b8a1748d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxverse%2FXVERSE-MoE-A4.2B%2F3dc97ca598fd5b8325589eee134ff1bb620bddda%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3d1b2a6d18ed7f45e63f990de2e69faa0c63ace8&xt=urn:btmh:1220fc86c61cd6eb3629137b3385a6aeab87cd7209ec94decbc2892a7208b8a1748d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxverse%2FXVERSE-MoE-A4.2B%2F3dc97ca598fd5b8325589eee134ff1bb620bddda%2F"
+  ],
+  "torrents": []
+}

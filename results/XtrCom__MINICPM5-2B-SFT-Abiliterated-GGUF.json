@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/XtrCom/MINICPM5-2B-SFT-Abiliterated-GGUF",
+  "fetched_at": "2026-12-19T05:02:23.046833+00:00",
+  "owner": "XtrCom",
+  "model": "MINICPM5-2B-SFT-Abiliterated-GGUF",
+  "swarms": [
+    {
+      "id": "4a35505d-6ac1-4c7a-a89c-df0edaa3e105",
+      "revision": "36d898d1d8b5508435c7bc4e81c1f080445b92ae",
+      "magnet": "magnet:?xt=urn:btih:23e5d7e8ff164849e7a5d29d9f504d5c6a536301&xt=urn:btmh:1220e8e7629aebbd7590e607796935677f4f3655c04005290b952375b7427fc1f346&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXtrCom%2FMINICPM5-2B-SFT-Abiliterated-GGUF%2F36d898d1d8b5508435c7bc4e81c1f080445b92ae%2F",
+      "infohash": "23e5d7e8ff164849e7a5d29d9f504d5c6a536301",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T14:37:36.233Z",
+      "infohashV2": "e8e7629aebbd7590e607796935677f4f3655c04005290b952375b7427fc1f346",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "36d898d1d8b5508435c7bc4e81c1f080445b92ae",
+      "infohash": "23e5d7e8ff164849e7a5d29d9f504d5c6a536301",
+      "infohash_v2": "e8e7629aebbd7590e607796935677f4f3655c04005290b952375b7427fc1f346",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T14:37:36.233Z",
+      "magnet": "magnet:?xt=urn:btih:23e5d7e8ff164849e7a5d29d9f504d5c6a536301&xt=urn:btmh:1220e8e7629aebbd7590e607796935677f4f3655c04005290b952375b7427fc1f346&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXtrCom%2FMINICPM5-2B-SFT-Abiliterated-GGUF%2F36d898d1d8b5508435c7bc4e81c1f080445b92ae%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:23e5d7e8ff164849e7a5d29d9f504d5c6a536301&xt=urn:btmh:1220e8e7629aebbd7590e607796935677f4f3655c04005290b952375b7427fc1f346&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXtrCom%2FMINICPM5-2B-SFT-Abiliterated-GGUF%2F36d898d1d8b5508435c7bc4e81c1f080445b92ae%2F"
+  ],
+  "torrents": []
+}

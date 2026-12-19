@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/gemma-4-26B-A4B-it-qat-q4_0-unquantized-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T05:14:57.004737+00:00",
+  "owner": "Xylolabs",
+  "model": "gemma-4-26B-A4B-it-qat-q4_0-unquantized-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "5f196b37-fb0f-4b90-b6d3-5d4a0056fe23",
+      "revision": "7946a43d48be9e13a8754f0f18b6128a2c730dd9",
+      "magnet": "magnet:?xt=urn:btih:78f24473890ba481cfd7007a78989144de3ccd88&xt=urn:btmh:12209668607f07adfdadfe45e3585f9515a43ef2f257972550eed642c4e16eff986f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-26B-A4B-it-qat-q4_0-unquantized-Tenstorrent-Tensix%2F7946a43d48be9e13a8754f0f18b6128a2c730dd9%2F",
+      "infohash": "78f24473890ba481cfd7007a78989144de3ccd88",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:22:16.650Z",
+      "infohashV2": "9668607f07adfdadfe45e3585f9515a43ef2f257972550eed642c4e16eff986f",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7946a43d48be9e13a8754f0f18b6128a2c730dd9",
+      "infohash": "78f24473890ba481cfd7007a78989144de3ccd88",
+      "infohash_v2": "9668607f07adfdadfe45e3585f9515a43ef2f257972550eed642c4e16eff986f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:22:16.650Z",
+      "magnet": "magnet:?xt=urn:btih:78f24473890ba481cfd7007a78989144de3ccd88&xt=urn:btmh:12209668607f07adfdadfe45e3585f9515a43ef2f257972550eed642c4e16eff986f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-26B-A4B-it-qat-q4_0-unquantized-Tenstorrent-Tensix%2F7946a43d48be9e13a8754f0f18b6128a2c730dd9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:78f24473890ba481cfd7007a78989144de3ccd88&xt=urn:btmh:12209668607f07adfdadfe45e3585f9515a43ef2f257972550eed642c4e16eff986f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-26B-A4B-it-qat-q4_0-unquantized-Tenstorrent-Tensix%2F7946a43d48be9e13a8754f0f18b6128a2c730dd9%2F"
+  ],
+  "torrents": []
+}

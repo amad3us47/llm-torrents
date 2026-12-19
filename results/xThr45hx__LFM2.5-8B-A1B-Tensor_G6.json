@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xThr45hx/LFM2.5-8B-A1B-Tensor_G6",
+  "fetched_at": "2026-12-19T04:59:22.188320+00:00",
+  "owner": "xThr45hx",
+  "model": "LFM2.5-8B-A1B-Tensor_G6",
+  "swarms": [
+    {
+      "id": "d22a55fe-e387-4c5f-a38c-9a1388f81807",
+      "revision": "bf652804ec2be7300704055ea55399f44651f7d3",
+      "magnet": "",
+      "infohash": "7e52472e6fdc143a55910aca41fcc34621fbee40",
+      "license": "lfm1.0",
+      "reviewedAt": "2026-12-09T04:38:11.694Z",
+      "infohashV2": "f5b3f929a3d5d373e1583fdcd2ca80188f5098e6d4fc1e1c678292876bebac6b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "bf652804ec2be7300704055ea55399f44651f7d3",
+      "infohash": "7e52472e6fdc143a55910aca41fcc34621fbee40",
+      "infohash_v2": "f5b3f929a3d5d373e1583fdcd2ca80188f5098e6d4fc1e1c678292876bebac6b",
+      "license": "lfm1.0",
+      "reviewed_at": "2026-12-09T04:38:11.694Z",
+      "magnet": "magnet:?xt=urn:btih:7e52472e6fdc143a55910aca41fcc34621fbee40&dn=LFM2.5-8B-A1B-Tensor_G6"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:7e52472e6fdc143a55910aca41fcc34621fbee40&dn=LFM2.5-8B-A1B-Tensor_G6"
+  ],
+  "torrents": []
+}

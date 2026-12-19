@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/x-striker-x/cifar10-robustness-models",
+  "fetched_at": "2026-12-19T04:58:32.667584+00:00",
+  "owner": "x-striker-x",
+  "model": "cifar10-robustness-models",
+  "swarms": [
+    {
+      "id": "5f7935eb-cc35-4248-a0c8-b79ab0ef6dab",
+      "revision": "4fc85da1e430060a745c13ab89f277c4bcc2fc67",
+      "magnet": "magnet:?xt=urn:btih:287605d7e823d010751385af65e520b689733799&xt=urn:btmh:122035e9c8afabe56921fc4ffec79744a2cddd128e9c36a6c69acc774546f2637005&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fx-striker-x%2Fcifar10-robustness-models%2F4fc85da1e430060a745c13ab89f277c4bcc2fc67%2F",
+      "infohash": "287605d7e823d010751385af65e520b689733799",
+      "license": "mit",
+      "reviewedAt": "2026-11-19T02:18:05.377Z",
+      "infohashV2": "35e9c8afabe56921fc4ffec79744a2cddd128e9c36a6c69acc774546f2637005",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "4fc85da1e430060a745c13ab89f277c4bcc2fc67",
+      "infohash": "287605d7e823d010751385af65e520b689733799",
+      "infohash_v2": "35e9c8afabe56921fc4ffec79744a2cddd128e9c36a6c69acc774546f2637005",
+      "license": "mit",
+      "reviewed_at": "2026-11-19T02:18:05.377Z",
+      "magnet": "magnet:?xt=urn:btih:287605d7e823d010751385af65e520b689733799&xt=urn:btmh:122035e9c8afabe56921fc4ffec79744a2cddd128e9c36a6c69acc774546f2637005&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fx-striker-x%2Fcifar10-robustness-models%2F4fc85da1e430060a745c13ab89f277c4bcc2fc67%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:287605d7e823d010751385af65e520b689733799&xt=urn:btmh:122035e9c8afabe56921fc4ffec79744a2cddd128e9c36a6c69acc774546f2637005&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fx-striker-x%2Fcifar10-robustness-models%2F4fc85da1e430060a745c13ab89f277c4bcc2fc67%2F"
+  ],
+  "torrents": []
+}

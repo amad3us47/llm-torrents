@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xunkutech-ai/Qwythos-9B-v2-MLX-oQ8-mtp",
+  "fetched_at": "2026-12-19T05:05:37.164542+00:00",
+  "owner": "xunkutech-ai",
+  "model": "Qwythos-9B-v2-MLX-oQ8-mtp",
+  "swarms": [
+    {
+      "id": "1cae7c73-3886-4f90-b30f-ae0f5af38f0d",
+      "revision": "a9ecd1ea7e138578e64f054aa915324d9d4fac65",
+      "magnet": "magnet:?xt=urn:btih:346521599466650da50a58a85dc43ddc93552f45&xt=urn:btmh:122096c4b120b1d0bb40c06d8742972df599fb28af6b5a8c404793f18a4cd71d8ef9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxunkutech-ai%2FQwythos-9B-v2-MLX-oQ8-mtp%2Fa9ecd1ea7e138578e64f054aa915324d9d4fac65%2F",
+      "infohash": "346521599466650da50a58a85dc43ddc93552f45",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:55:38.422Z",
+      "infohashV2": "96c4b120b1d0bb40c06d8742972df599fb28af6b5a8c404793f18a4cd71d8ef9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a9ecd1ea7e138578e64f054aa915324d9d4fac65",
+      "infohash": "346521599466650da50a58a85dc43ddc93552f45",
+      "infohash_v2": "96c4b120b1d0bb40c06d8742972df599fb28af6b5a8c404793f18a4cd71d8ef9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:55:38.422Z",
+      "magnet": "magnet:?xt=urn:btih:346521599466650da50a58a85dc43ddc93552f45&xt=urn:btmh:122096c4b120b1d0bb40c06d8742972df599fb28af6b5a8c404793f18a4cd71d8ef9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxunkutech-ai%2FQwythos-9B-v2-MLX-oQ8-mtp%2Fa9ecd1ea7e138578e64f054aa915324d9d4fac65%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:346521599466650da50a58a85dc43ddc93552f45&xt=urn:btmh:122096c4b120b1d0bb40c06d8742972df599fb28af6b5a8c404793f18a4cd71d8ef9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxunkutech-ai%2FQwythos-9B-v2-MLX-oQ8-mtp%2Fa9ecd1ea7e138578e64f054aa915324d9d4fac65%2F"
+  ],
+  "torrents": []
+}

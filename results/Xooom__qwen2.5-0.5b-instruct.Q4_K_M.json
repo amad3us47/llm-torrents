@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xooom/qwen2.5-0.5b-instruct.Q4_K_M",
+  "fetched_at": "2026-12-19T04:54:40.947772+00:00",
+  "owner": "Xooom",
+  "model": "qwen2.5-0.5b-instruct.Q4_K_M",
+  "swarms": [
+    {
+      "id": "ffd91976-be05-4cb6-9839-fc08c9d1941a",
+      "revision": "ac832cd5e1dc80b05ed9976c91420925ebd7c3b8",
+      "magnet": "magnet:?xt=urn:btih:00ff9db86a74273e49f9ec66b908542288fe7dd2&xt=urn:btmh:1220c388f6ecc5072f8052ee7ce65eb4bcf4053c5d0f8cf34b880dff3848e4b55a76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXooom%2Fqwen2.5-0.5b-instruct.Q4_K_M%2Fac832cd5e1dc80b05ed9976c91420925ebd7c3b8%2F",
+      "infohash": "00ff9db86a74273e49f9ec66b908542288fe7dd2",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T08:24:37.527Z",
+      "infohashV2": "c388f6ecc5072f8052ee7ce65eb4bcf4053c5d0f8cf34b880dff3848e4b55a76",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ac832cd5e1dc80b05ed9976c91420925ebd7c3b8",
+      "infohash": "00ff9db86a74273e49f9ec66b908542288fe7dd2",
+      "infohash_v2": "c388f6ecc5072f8052ee7ce65eb4bcf4053c5d0f8cf34b880dff3848e4b55a76",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T08:24:37.527Z",
+      "magnet": "magnet:?xt=urn:btih:00ff9db86a74273e49f9ec66b908542288fe7dd2&xt=urn:btmh:1220c388f6ecc5072f8052ee7ce65eb4bcf4053c5d0f8cf34b880dff3848e4b55a76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXooom%2Fqwen2.5-0.5b-instruct.Q4_K_M%2Fac832cd5e1dc80b05ed9976c91420925ebd7c3b8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:00ff9db86a74273e49f9ec66b908542288fe7dd2&xt=urn:btmh:1220c388f6ecc5072f8052ee7ce65eb4bcf4053c5d0f8cf34b880dff3848e4b55a76&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXooom%2Fqwen2.5-0.5b-instruct.Q4_K_M%2Fac832cd5e1dc80b05ed9976c91420925ebd7c3b8%2F"
+  ],
+  "torrents": []
+}

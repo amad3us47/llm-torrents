@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/SmolLM3-3B-Instruct-heretic-GGUF",
+  "fetched_at": "2026-12-19T05:01:55.127889+00:00",
+  "owner": "xtools-at",
+  "model": "SmolLM3-3B-Instruct-heretic-GGUF",
+  "swarms": [
+    {
+      "id": "fb98f48b-74ba-49c2-bd9d-37182d481e0a",
+      "revision": "889bb2f81dff62ec244323de69d3a8ab61883eca",
+      "magnet": "magnet:?xt=urn:btih:3586cc444b097fab6ed080a1b821859fc16bdf76&xt=urn:btmh:1220900c71e4785c0ff0be889d963d5822890ddcb475589c57cf3adf59774b318d78&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FSmolLM3-3B-Instruct-heretic-GGUF%2F889bb2f81dff62ec244323de69d3a8ab61883eca%2F",
+      "infohash": "3586cc444b097fab6ed080a1b821859fc16bdf76",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T09:21:36.985Z",
+      "infohashV2": "900c71e4785c0ff0be889d963d5822890ddcb475589c57cf3adf59774b318d78",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "889bb2f81dff62ec244323de69d3a8ab61883eca",
+      "infohash": "3586cc444b097fab6ed080a1b821859fc16bdf76",
+      "infohash_v2": "900c71e4785c0ff0be889d963d5822890ddcb475589c57cf3adf59774b318d78",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T09:21:36.985Z",
+      "magnet": "magnet:?xt=urn:btih:3586cc444b097fab6ed080a1b821859fc16bdf76&xt=urn:btmh:1220900c71e4785c0ff0be889d963d5822890ddcb475589c57cf3adf59774b318d78&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FSmolLM3-3B-Instruct-heretic-GGUF%2F889bb2f81dff62ec244323de69d3a8ab61883eca%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3586cc444b097fab6ed080a1b821859fc16bdf76&xt=urn:btmh:1220900c71e4785c0ff0be889d963d5822890ddcb475589c57cf3adf59774b318d78&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FSmolLM3-3B-Instruct-heretic-GGUF%2F889bb2f81dff62ec244323de69d3a8ab61883eca%2F"
+  ],
+  "torrents": []
+}

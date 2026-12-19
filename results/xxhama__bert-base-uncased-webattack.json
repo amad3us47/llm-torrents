@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xxhama/bert-base-uncased-webattack",
+  "fetched_at": "2026-12-19T05:09:04.044787+00:00",
+  "owner": "xxhama",
+  "model": "bert-base-uncased-webattack",
+  "swarms": [
+    {
+      "id": "9a0e5911-7321-4565-a4f6-7a5c1289513b",
+      "revision": "f6c3c3157213fbabeb1af4a762f29d2a0eeb11d0",
+      "magnet": "magnet:?xt=urn:btih:f285dcf365f47aa4fd2679d7133651e214180693&xt=urn:btmh:1220d9c5797ce63b3e015f562e4579e91dab054ac7e6aea106198d3efa79e7606fa9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Fbert-base-uncased-webattack%2Ff6c3c3157213fbabeb1af4a762f29d2a0eeb11d0%2F",
+      "infohash": "f285dcf365f47aa4fd2679d7133651e214180693",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T17:46:43.792Z",
+      "infohashV2": "d9c5797ce63b3e015f562e4579e91dab054ac7e6aea106198d3efa79e7606fa9",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f6c3c3157213fbabeb1af4a762f29d2a0eeb11d0",
+      "infohash": "f285dcf365f47aa4fd2679d7133651e214180693",
+      "infohash_v2": "d9c5797ce63b3e015f562e4579e91dab054ac7e6aea106198d3efa79e7606fa9",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T17:46:43.792Z",
+      "magnet": "magnet:?xt=urn:btih:f285dcf365f47aa4fd2679d7133651e214180693&xt=urn:btmh:1220d9c5797ce63b3e015f562e4579e91dab054ac7e6aea106198d3efa79e7606fa9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Fbert-base-uncased-webattack%2Ff6c3c3157213fbabeb1af4a762f29d2a0eeb11d0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f285dcf365f47aa4fd2679d7133651e214180693&xt=urn:btmh:1220d9c5797ce63b3e015f562e4579e91dab054ac7e6aea106198d3efa79e7606fa9&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Fbert-base-uncased-webattack%2Ff6c3c3157213fbabeb1af4a762f29d2a0eeb11d0%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xnohat/bge-m3-m2v-distilled-768",
+  "fetched_at": "2026-12-19T04:53:32.279144+00:00",
+  "owner": "xnohat",
+  "model": "bge-m3-m2v-distilled-768",
+  "swarms": [
+    {
+      "id": "4bccaa02-1a9c-4e83-9911-4f837ba1b62a",
+      "revision": "dcabebbeb6b5b8e2fd463111191e2ebe122fcded",
+      "magnet": "magnet:?xt=urn:btih:5bb272c99078ee55510f809eb67d3b81f885d998&xt=urn:btmh:1220c3e2eb87824a8b4b0662b8a28ed39f96ac5d2345c9e2be6761c3b030e03b7aca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxnohat%2Fbge-m3-m2v-distilled-768%2Fdcabebbeb6b5b8e2fd463111191e2ebe122fcded%2F",
+      "infohash": "5bb272c99078ee55510f809eb67d3b81f885d998",
+      "license": "mit",
+      "reviewedAt": "2026-11-06T03:54:33.689Z",
+      "infohashV2": "c3e2eb87824a8b4b0662b8a28ed39f96ac5d2345c9e2be6761c3b030e03b7aca",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dcabebbeb6b5b8e2fd463111191e2ebe122fcded",
+      "infohash": "5bb272c99078ee55510f809eb67d3b81f885d998",
+      "infohash_v2": "c3e2eb87824a8b4b0662b8a28ed39f96ac5d2345c9e2be6761c3b030e03b7aca",
+      "license": "mit",
+      "reviewed_at": "2026-11-06T03:54:33.689Z",
+      "magnet": "magnet:?xt=urn:btih:5bb272c99078ee55510f809eb67d3b81f885d998&xt=urn:btmh:1220c3e2eb87824a8b4b0662b8a28ed39f96ac5d2345c9e2be6761c3b030e03b7aca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxnohat%2Fbge-m3-m2v-distilled-768%2Fdcabebbeb6b5b8e2fd463111191e2ebe122fcded%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5bb272c99078ee55510f809eb67d3b81f885d998&xt=urn:btmh:1220c3e2eb87824a8b4b0662b8a28ed39f96ac5d2345c9e2be6761c3b030e03b7aca&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxnohat%2Fbge-m3-m2v-distilled-768%2Fdcabebbeb6b5b8e2fd463111191e2ebe122fcded%2F"
+  ],
+  "torrents": []
+}

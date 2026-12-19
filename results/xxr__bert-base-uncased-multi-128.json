@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xxr/bert-base-uncased-multi-128",
+  "fetched_at": "2026-12-19T05:09:54.458950+00:00",
+  "owner": "xxr",
+  "model": "bert-base-uncased-multi-128",
+  "swarms": [
+    {
+      "id": "a7390314-107c-4ede-88be-d17cf6e42dbd",
+      "revision": "786be7bd7d38087ac619e87d0ec793ff0c6fb6e1",
+      "magnet": "magnet:?xt=urn:btih:45d8e91c5e8b2ab4eac98498226ff5b5fcc7a56b&xt=urn:btmh:1220c700909a1b963e315e50a3fc9367a259f87f321faa1c7948b6bfac8288c2d0e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxr%2Fbert-base-uncased-multi-128%2F786be7bd7d38087ac619e87d0ec793ff0c6fb6e1%2F",
+      "infohash": "45d8e91c5e8b2ab4eac98498226ff5b5fcc7a56b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T12:05:26.353Z",
+      "infohashV2": "c700909a1b963e315e50a3fc9367a259f87f321faa1c7948b6bfac8288c2d0e8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "786be7bd7d38087ac619e87d0ec793ff0c6fb6e1",
+      "infohash": "45d8e91c5e8b2ab4eac98498226ff5b5fcc7a56b",
+      "infohash_v2": "c700909a1b963e315e50a3fc9367a259f87f321faa1c7948b6bfac8288c2d0e8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T12:05:26.353Z",
+      "magnet": "magnet:?xt=urn:btih:45d8e91c5e8b2ab4eac98498226ff5b5fcc7a56b&xt=urn:btmh:1220c700909a1b963e315e50a3fc9367a259f87f321faa1c7948b6bfac8288c2d0e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxr%2Fbert-base-uncased-multi-128%2F786be7bd7d38087ac619e87d0ec793ff0c6fb6e1%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:45d8e91c5e8b2ab4eac98498226ff5b5fcc7a56b&xt=urn:btmh:1220c700909a1b963e315e50a3fc9367a259f87f321faa1c7948b6bfac8288c2d0e8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxr%2Fbert-base-uncased-multi-128%2F786be7bd7d38087ac619e87d0ec793ff0c6fb6e1%2F"
+  ],
+  "torrents": []
+}

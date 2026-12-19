@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xriminact/SmolLM-360M-Instruct-GGUF",
+  "fetched_at": "2026-12-19T04:57:19.313998+00:00",
+  "owner": "xriminact",
+  "model": "SmolLM-360M-Instruct-GGUF",
+  "swarms": [
+    {
+      "id": "f34140ef-fe46-489f-8a59-fa842b2ae93b",
+      "revision": "604dce5b57dae13c687c9c50e5291024b0ffa902",
+      "magnet": "magnet:?xt=urn:btih:9b6f96b848069f37c5c65b677a7b72a1ccd5e242&xt=urn:btmh:12204cf8dd86d173a141587658f1a36a410cb66c3b1edfe8dd4d17bf8fc000c2b919&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxriminact%2FSmolLM-360M-Instruct-GGUF%2F604dce5b57dae13c687c9c50e5291024b0ffa902%2F",
+      "infohash": "9b6f96b848069f37c5c65b677a7b72a1ccd5e242",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-26T12:52:47.169Z",
+      "infohashV2": "4cf8dd86d173a141587658f1a36a410cb66c3b1edfe8dd4d17bf8fc000c2b919",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "604dce5b57dae13c687c9c50e5291024b0ffa902",
+      "infohash": "9b6f96b848069f37c5c65b677a7b72a1ccd5e242",
+      "infohash_v2": "4cf8dd86d173a141587658f1a36a410cb66c3b1edfe8dd4d17bf8fc000c2b919",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-26T12:52:47.169Z",
+      "magnet": "magnet:?xt=urn:btih:9b6f96b848069f37c5c65b677a7b72a1ccd5e242&xt=urn:btmh:12204cf8dd86d173a141587658f1a36a410cb66c3b1edfe8dd4d17bf8fc000c2b919&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxriminact%2FSmolLM-360M-Instruct-GGUF%2F604dce5b57dae13c687c9c50e5291024b0ffa902%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:9b6f96b848069f37c5c65b677a7b72a1ccd5e242&xt=urn:btmh:12204cf8dd86d173a141587658f1a36a410cb66c3b1edfe8dd4d17bf8fc000c2b919&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxriminact%2FSmolLM-360M-Instruct-GGUF%2F604dce5b57dae13c687c9c50e5291024b0ffa902%2F"
+  ],
+  "torrents": []
+}

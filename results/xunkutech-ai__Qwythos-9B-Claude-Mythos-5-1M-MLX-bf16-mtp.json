@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xunkutech-ai/Qwythos-9B-Claude-Mythos-5-1M-MLX-bf16-mtp",
+  "fetched_at": "2026-12-19T05:05:16.482598+00:00",
+  "owner": "xunkutech-ai",
+  "model": "Qwythos-9B-Claude-Mythos-5-1M-MLX-bf16-mtp",
+  "swarms": [
+    {
+      "id": "7aa51452-782c-4707-a9de-875231c581d4",
+      "revision": "db34a5ca78aa9719946bb97156b125071b2de03f",
+      "magnet": "magnet:?xt=urn:btih:51d06bc6e3fc8b9968614b199e3328fa73d182d0&xt=urn:btmh:12207947c7c9490435583a2596e5a00879e34c042567a480cbd58a3ca965c17b7cd2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxunkutech-ai%2FQwythos-9B-Claude-Mythos-5-1M-MLX-bf16-mtp%2Fdb34a5ca78aa9719946bb97156b125071b2de03f%2F",
+      "infohash": "51d06bc6e3fc8b9968614b199e3328fa73d182d0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-18T18:27:23.225Z",
+      "infohashV2": "7947c7c9490435583a2596e5a00879e34c042567a480cbd58a3ca965c17b7cd2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "db34a5ca78aa9719946bb97156b125071b2de03f",
+      "infohash": "51d06bc6e3fc8b9968614b199e3328fa73d182d0",
+      "infohash_v2": "7947c7c9490435583a2596e5a00879e34c042567a480cbd58a3ca965c17b7cd2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-18T18:27:23.225Z",
+      "magnet": "magnet:?xt=urn:btih:51d06bc6e3fc8b9968614b199e3328fa73d182d0&xt=urn:btmh:12207947c7c9490435583a2596e5a00879e34c042567a480cbd58a3ca965c17b7cd2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxunkutech-ai%2FQwythos-9B-Claude-Mythos-5-1M-MLX-bf16-mtp%2Fdb34a5ca78aa9719946bb97156b125071b2de03f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:51d06bc6e3fc8b9968614b199e3328fa73d182d0&xt=urn:btmh:12207947c7c9490435583a2596e5a00879e34c042567a480cbd58a3ca965c17b7cd2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxunkutech-ai%2FQwythos-9B-Claude-Mythos-5-1M-MLX-bf16-mtp%2Fdb34a5ca78aa9719946bb97156b125071b2de03f%2F"
+  ],
+  "torrents": []
+}

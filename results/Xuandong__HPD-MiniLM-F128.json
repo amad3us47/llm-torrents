@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xuandong/HPD-MiniLM-F128",
+  "fetched_at": "2026-12-19T05:02:46.201697+00:00",
+  "owner": "Xuandong",
+  "model": "HPD-MiniLM-F128",
+  "swarms": [
+    {
+      "id": "ef931e86-099a-402b-9fbc-e1c81780a2ff",
+      "revision": "a24b508e4920ccd4907d1d51f333cceac3f88338",
+      "magnet": "magnet:?xt=urn:btih:54dbf4fde3739ea0eee8116b4d21b09feaaf86a0&xt=urn:btmh:1220d975993a11adb209922bd00172f13d97f9e083c09f4a54be7c44c453241175a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXuandong%2FHPD-MiniLM-F128%2Fa24b508e4920ccd4907d1d51f333cceac3f88338%2F",
+      "infohash": "54dbf4fde3739ea0eee8116b4d21b09feaaf86a0",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-05T22:47:11.748Z",
+      "infohashV2": "d975993a11adb209922bd00172f13d97f9e083c09f4a54be7c44c453241175a8",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "a24b508e4920ccd4907d1d51f333cceac3f88338",
+      "infohash": "54dbf4fde3739ea0eee8116b4d21b09feaaf86a0",
+      "infohash_v2": "d975993a11adb209922bd00172f13d97f9e083c09f4a54be7c44c453241175a8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-05T22:47:11.748Z",
+      "magnet": "magnet:?xt=urn:btih:54dbf4fde3739ea0eee8116b4d21b09feaaf86a0&xt=urn:btmh:1220d975993a11adb209922bd00172f13d97f9e083c09f4a54be7c44c453241175a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXuandong%2FHPD-MiniLM-F128%2Fa24b508e4920ccd4907d1d51f333cceac3f88338%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:54dbf4fde3739ea0eee8116b4d21b09feaaf86a0&xt=urn:btmh:1220d975993a11adb209922bd00172f13d97f9e083c09f4a54be7c44c453241175a8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXuandong%2FHPD-MiniLM-F128%2Fa24b508e4920ccd4907d1d51f333cceac3f88338%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/Qwen3.5-2B-MultiDistill-Megamix-6xMerge-GGUF",
+  "fetched_at": "2026-12-19T05:00:32.816542+00:00",
+  "owner": "xtools-at",
+  "model": "Qwen3.5-2B-MultiDistill-Megamix-6xMerge-GGUF",
+  "swarms": [
+    {
+      "id": "26b7fdbe-6e65-4ba1-b1c3-9b3c80784198",
+      "revision": "c892fc435c4cbd4a2b37d53703cee11dd51beb16",
+      "magnet": "magnet:?xt=urn:btih:d86b7d4dff4ba219c52f30e1abc4db78198afaf1&xt=urn:btmh:1220efbddd5a67499811271b3659194a92cd464c3ec8232e8dadbf23b7ef3ab4a9ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-2B-MultiDistill-Megamix-6xMerge-GGUF%2Fc892fc435c4cbd4a2b37d53703cee11dd51beb16%2F",
+      "infohash": "d86b7d4dff4ba219c52f30e1abc4db78198afaf1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T08:53:16.170Z",
+      "infohashV2": "efbddd5a67499811271b3659194a92cd464c3ec8232e8dadbf23b7ef3ab4a9ad",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c892fc435c4cbd4a2b37d53703cee11dd51beb16",
+      "infohash": "d86b7d4dff4ba219c52f30e1abc4db78198afaf1",
+      "infohash_v2": "efbddd5a67499811271b3659194a92cd464c3ec8232e8dadbf23b7ef3ab4a9ad",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T08:53:16.170Z",
+      "magnet": "magnet:?xt=urn:btih:d86b7d4dff4ba219c52f30e1abc4db78198afaf1&xt=urn:btmh:1220efbddd5a67499811271b3659194a92cd464c3ec8232e8dadbf23b7ef3ab4a9ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-2B-MultiDistill-Megamix-6xMerge-GGUF%2Fc892fc435c4cbd4a2b37d53703cee11dd51beb16%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d86b7d4dff4ba219c52f30e1abc4db78198afaf1&xt=urn:btmh:1220efbddd5a67499811271b3659194a92cd464c3ec8232e8dadbf23b7ef3ab4a9ad&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-2B-MultiDistill-Megamix-6xMerge-GGUF%2Fc892fc435c4cbd4a2b37d53703cee11dd51beb16%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/Qwen3.5-9B-DeepThought-STEM",
+  "fetched_at": "2026-12-19T05:01:32.340035+00:00",
+  "owner": "xtools-at",
+  "model": "Qwen3.5-9B-DeepThought-STEM",
+  "swarms": [
+    {
+      "id": "cadbafdd-7e2c-4b2f-853f-25ff8808bdd8",
+      "revision": "e1f9066d91a207c1ae4f7a31fac604b2917d669c",
+      "magnet": "magnet:?xt=urn:btih:f0958b604fa15f12945f01947e24ba93f6e2a044&xt=urn:btmh:1220b6f9c0a8f88ec9d5fcf20747e049497b9b76143929b6d47ab12a5111cedc4825&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-9B-DeepThought-STEM%2Fe1f9066d91a207c1ae4f7a31fac604b2917d669c%2F",
+      "infohash": "f0958b604fa15f12945f01947e24ba93f6e2a044",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-17T09:56:56.582Z",
+      "infohashV2": "b6f9c0a8f88ec9d5fcf20747e049497b9b76143929b6d47ab12a5111cedc4825",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e1f9066d91a207c1ae4f7a31fac604b2917d669c",
+      "infohash": "f0958b604fa15f12945f01947e24ba93f6e2a044",
+      "infohash_v2": "b6f9c0a8f88ec9d5fcf20747e049497b9b76143929b6d47ab12a5111cedc4825",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-17T09:56:56.582Z",
+      "magnet": "magnet:?xt=urn:btih:f0958b604fa15f12945f01947e24ba93f6e2a044&xt=urn:btmh:1220b6f9c0a8f88ec9d5fcf20747e049497b9b76143929b6d47ab12a5111cedc4825&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-9B-DeepThought-STEM%2Fe1f9066d91a207c1ae4f7a31fac604b2917d669c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:f0958b604fa15f12945f01947e24ba93f6e2a044&xt=urn:btmh:1220b6f9c0a8f88ec9d5fcf20747e049497b9b76143929b6d47ab12a5111cedc4825&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-9B-DeepThought-STEM%2Fe1f9066d91a207c1ae4f7a31fac604b2917d669c%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/granite-4.2-8b-MLX-4bit",
+  "fetched_at": "2026-12-19T05:18:04.004100+00:00",
+  "owner": "Xylolabs",
+  "model": "granite-4.2-8b-MLX-4bit",
+  "swarms": [
+    {
+      "id": "eb6a6b88-a145-494a-904a-d989285f72fa",
+      "revision": "3ef3b373c2409c9dd574e93e03b1d7677f6134d7",
+      "magnet": "magnet:?xt=urn:btih:17e3f63a0ff54d9fbb7f95e249d5b1b8d8794726&xt=urn:btmh:1220f625a7d04c79b21a9c92c9061cdf79434fbd4c6265b13fc01c9f825fc1e62c29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-4.2-8b-MLX-4bit%2F3ef3b373c2409c9dd574e93e03b1d7677f6134d7%2F",
+      "infohash": "17e3f63a0ff54d9fbb7f95e249d5b1b8d8794726",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T09:49:25.463Z",
+      "infohashV2": "f625a7d04c79b21a9c92c9061cdf79434fbd4c6265b13fc01c9f825fc1e62c29",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3ef3b373c2409c9dd574e93e03b1d7677f6134d7",
+      "infohash": "17e3f63a0ff54d9fbb7f95e249d5b1b8d8794726",
+      "infohash_v2": "f625a7d04c79b21a9c92c9061cdf79434fbd4c6265b13fc01c9f825fc1e62c29",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T09:49:25.463Z",
+      "magnet": "magnet:?xt=urn:btih:17e3f63a0ff54d9fbb7f95e249d5b1b8d8794726&xt=urn:btmh:1220f625a7d04c79b21a9c92c9061cdf79434fbd4c6265b13fc01c9f825fc1e62c29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-4.2-8b-MLX-4bit%2F3ef3b373c2409c9dd574e93e03b1d7677f6134d7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:17e3f63a0ff54d9fbb7f95e249d5b1b8d8794726&xt=urn:btmh:1220f625a7d04c79b21a9c92c9061cdf79434fbd4c6265b13fc01c9f825fc1e62c29&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-4.2-8b-MLX-4bit%2F3ef3b373c2409c9dd574e93e03b1d7677f6134d7%2F"
+  ],
+  "torrents": []
+}

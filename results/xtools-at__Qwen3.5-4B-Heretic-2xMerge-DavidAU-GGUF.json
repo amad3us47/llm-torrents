@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/Qwen3.5-4B-Heretic-2xMerge-DavidAU-GGUF",
+  "fetched_at": "2026-12-19T05:00:55.778082+00:00",
+  "owner": "xtools-at",
+  "model": "Qwen3.5-4B-Heretic-2xMerge-DavidAU-GGUF",
+  "swarms": [
+    {
+      "id": "78e2b9b4-3842-45b7-8058-864bd38d9028",
+      "revision": "7f7557dfcd94add00014cdc76921bc364861f340",
+      "magnet": "magnet:?xt=urn:btih:58eb7177d6cdf9dcc70c08b94f6180ec57ef81c9&xt=urn:btmh:1220ff46d2309fab87f83c3167b50cb1ecdd6dfe8f47d0c589a52e4157922f1b004c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-Heretic-2xMerge-DavidAU-GGUF%2F7f7557dfcd94add00014cdc76921bc364861f340%2F",
+      "infohash": "58eb7177d6cdf9dcc70c08b94f6180ec57ef81c9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:44:49.860Z",
+      "infohashV2": "ff46d2309fab87f83c3167b50cb1ecdd6dfe8f47d0c589a52e4157922f1b004c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7f7557dfcd94add00014cdc76921bc364861f340",
+      "infohash": "58eb7177d6cdf9dcc70c08b94f6180ec57ef81c9",
+      "infohash_v2": "ff46d2309fab87f83c3167b50cb1ecdd6dfe8f47d0c589a52e4157922f1b004c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:44:49.860Z",
+      "magnet": "magnet:?xt=urn:btih:58eb7177d6cdf9dcc70c08b94f6180ec57ef81c9&xt=urn:btmh:1220ff46d2309fab87f83c3167b50cb1ecdd6dfe8f47d0c589a52e4157922f1b004c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-Heretic-2xMerge-DavidAU-GGUF%2F7f7557dfcd94add00014cdc76921bc364861f340%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:58eb7177d6cdf9dcc70c08b94f6180ec57ef81c9&xt=urn:btmh:1220ff46d2309fab87f83c3167b50cb1ecdd6dfe8f47d0c589a52e4157922f1b004c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-Heretic-2xMerge-DavidAU-GGUF%2F7f7557dfcd94add00014cdc76921bc364861f340%2F"
+  ],
+  "torrents": []
+}

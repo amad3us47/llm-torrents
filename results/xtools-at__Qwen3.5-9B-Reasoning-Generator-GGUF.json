@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/Qwen3.5-9B-Reasoning-Generator-GGUF",
+  "fetched_at": "2026-12-19T05:01:41.295226+00:00",
+  "owner": "xtools-at",
+  "model": "Qwen3.5-9B-Reasoning-Generator-GGUF",
+  "swarms": [
+    {
+      "id": "6448c0dd-9830-4d91-9998-79eb524e9e86",
+      "revision": "648c31b81ba8e76e9c13a9b468aa6a36205b96b7",
+      "magnet": "magnet:?xt=urn:btih:690c8e0e0611bc15017375c37329cbc1c1e69ee7&xt=urn:btmh:1220a0a77473ffce5aee5da1a8c69cffce6d69aaacbe1276f80a99f25c067f3cf72c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-9B-Reasoning-Generator-GGUF%2F648c31b81ba8e76e9c13a9b468aa6a36205b96b7%2F",
+      "infohash": "690c8e0e0611bc15017375c37329cbc1c1e69ee7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:54:03.128Z",
+      "infohashV2": "a0a77473ffce5aee5da1a8c69cffce6d69aaacbe1276f80a99f25c067f3cf72c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "648c31b81ba8e76e9c13a9b468aa6a36205b96b7",
+      "infohash": "690c8e0e0611bc15017375c37329cbc1c1e69ee7",
+      "infohash_v2": "a0a77473ffce5aee5da1a8c69cffce6d69aaacbe1276f80a99f25c067f3cf72c",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:54:03.128Z",
+      "magnet": "magnet:?xt=urn:btih:690c8e0e0611bc15017375c37329cbc1c1e69ee7&xt=urn:btmh:1220a0a77473ffce5aee5da1a8c69cffce6d69aaacbe1276f80a99f25c067f3cf72c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-9B-Reasoning-Generator-GGUF%2F648c31b81ba8e76e9c13a9b468aa6a36205b96b7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:690c8e0e0611bc15017375c37329cbc1c1e69ee7&xt=urn:btmh:1220a0a77473ffce5aee5da1a8c69cffce6d69aaacbe1276f80a99f25c067f3cf72c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-9B-Reasoning-Generator-GGUF%2F648c31b81ba8e76e9c13a9b468aa6a36205b96b7%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/clairic-flash-NVFP4",
+  "fetched_at": "2026-12-19T05:12:39.699570+00:00",
+  "owner": "Xylolabs",
+  "model": "clairic-flash-NVFP4",
+  "swarms": [
+    {
+      "id": "18a1f469-2631-4163-998e-9bfafe4641ae",
+      "revision": "c9fe694e339e3924853c8d259fd5c6a898411c03",
+      "magnet": "magnet:?xt=urn:btih:4bd16029ab8f452630918b882893904d5b341795&xt=urn:btmh:12204eba48cdf262693cf192865e2f55484e05c6dc961ccb0182e781be4e34f36d3d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-flash-NVFP4%2Fc9fe694e339e3924853c8d259fd5c6a898411c03%2F",
+      "infohash": "4bd16029ab8f452630918b882893904d5b341795",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T04:46:38.893Z",
+      "infohashV2": "4eba48cdf262693cf192865e2f55484e05c6dc961ccb0182e781be4e34f36d3d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c9fe694e339e3924853c8d259fd5c6a898411c03",
+      "infohash": "4bd16029ab8f452630918b882893904d5b341795",
+      "infohash_v2": "4eba48cdf262693cf192865e2f55484e05c6dc961ccb0182e781be4e34f36d3d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T04:46:38.893Z",
+      "magnet": "magnet:?xt=urn:btih:4bd16029ab8f452630918b882893904d5b341795&xt=urn:btmh:12204eba48cdf262693cf192865e2f55484e05c6dc961ccb0182e781be4e34f36d3d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-flash-NVFP4%2Fc9fe694e339e3924853c8d259fd5c6a898411c03%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4bd16029ab8f452630918b882893904d5b341795&xt=urn:btmh:12204eba48cdf262693cf192865e2f55484e05c6dc961ccb0182e781be4e34f36d3d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-flash-NVFP4%2Fc9fe694e339e3924853c8d259fd5c6a898411c03%2F"
+  ],
+  "torrents": []
+}

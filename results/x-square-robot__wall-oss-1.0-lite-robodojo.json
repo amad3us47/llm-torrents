@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/x-square-robot/wall-oss-1.0-lite-robodojo",
+  "fetched_at": "2026-12-19T04:58:25.705698+00:00",
+  "owner": "x-square-robot",
+  "model": "wall-oss-1.0-lite-robodojo",
+  "swarms": [
+    {
+      "id": "d633df0c-4abf-4d3e-8a1e-2664af8f9343",
+      "revision": "9b20e7051e60d9a9cf9da085a93874ea5f55f9e0",
+      "magnet": "magnet:?xt=urn:btih:228fccd2526d597b51243583191aa9f8f3c47c1b&xt=urn:btmh:122025f6d35be200c6fb28ca8aec2405c59d01d4c149c6d69903db99eb1280bbf9f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fx-square-robot%2Fwall-oss-1.0-lite-robodojo%2F9b20e7051e60d9a9cf9da085a93874ea5f55f9e0%2F",
+      "infohash": "228fccd2526d597b51243583191aa9f8f3c47c1b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-19T07:16:18.824Z",
+      "infohashV2": "25f6d35be200c6fb28ca8aec2405c59d01d4c149c6d69903db99eb1280bbf9f8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "9b20e7051e60d9a9cf9da085a93874ea5f55f9e0",
+      "infohash": "228fccd2526d597b51243583191aa9f8f3c47c1b",
+      "infohash_v2": "25f6d35be200c6fb28ca8aec2405c59d01d4c149c6d69903db99eb1280bbf9f8",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-19T07:16:18.824Z",
+      "magnet": "magnet:?xt=urn:btih:228fccd2526d597b51243583191aa9f8f3c47c1b&xt=urn:btmh:122025f6d35be200c6fb28ca8aec2405c59d01d4c149c6d69903db99eb1280bbf9f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fx-square-robot%2Fwall-oss-1.0-lite-robodojo%2F9b20e7051e60d9a9cf9da085a93874ea5f55f9e0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:228fccd2526d597b51243583191aa9f8f3c47c1b&xt=urn:btmh:122025f6d35be200c6fb28ca8aec2405c59d01d4c149c6d69903db99eb1280bbf9f8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fx-square-robot%2Fwall-oss-1.0-lite-robodojo%2F9b20e7051e60d9a9cf9da085a93874ea5f55f9e0%2F"
+  ],
+  "torrents": []
+}

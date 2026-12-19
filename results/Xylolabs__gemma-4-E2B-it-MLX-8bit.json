@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/gemma-4-E2B-it-MLX-8bit",
+  "fetched_at": "2026-12-19T05:15:52.468768+00:00",
+  "owner": "Xylolabs",
+  "model": "gemma-4-E2B-it-MLX-8bit",
+  "swarms": [
+    {
+      "id": "b02c3096-fd3f-4213-8248-373fed95a07f",
+      "revision": "94d8852726616559da2cb5354968636ae8786eed",
+      "magnet": "magnet:?xt=urn:btih:bba1e2a5cc19118543f04b6357de5898995c4424&xt=urn:btmh:1220bdee0df7e9de822663ffc19ad7ec5ed1af0bc573f8577dd68556d378d2c35b82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-E2B-it-MLX-8bit%2F94d8852726616559da2cb5354968636ae8786eed%2F",
+      "infohash": "bba1e2a5cc19118543f04b6357de5898995c4424",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T09:49:23.172Z",
+      "infohashV2": "bdee0df7e9de822663ffc19ad7ec5ed1af0bc573f8577dd68556d378d2c35b82",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "94d8852726616559da2cb5354968636ae8786eed",
+      "infohash": "bba1e2a5cc19118543f04b6357de5898995c4424",
+      "infohash_v2": "bdee0df7e9de822663ffc19ad7ec5ed1af0bc573f8577dd68556d378d2c35b82",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T09:49:23.172Z",
+      "magnet": "magnet:?xt=urn:btih:bba1e2a5cc19118543f04b6357de5898995c4424&xt=urn:btmh:1220bdee0df7e9de822663ffc19ad7ec5ed1af0bc573f8577dd68556d378d2c35b82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-E2B-it-MLX-8bit%2F94d8852726616559da2cb5354968636ae8786eed%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bba1e2a5cc19118543f04b6357de5898995c4424&xt=urn:btmh:1220bdee0df7e9de822663ffc19ad7ec5ed1af0bc573f8577dd68556d378d2c35b82&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-E2B-it-MLX-8bit%2F94d8852726616559da2cb5354968636ae8786eed%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/SmolMed3-3B",
+  "fetched_at": "2026-12-19T05:02:02.274855+00:00",
+  "owner": "xtools-at",
+  "model": "SmolMed3-3B",
+  "swarms": [
+    {
+      "id": "33b44439-300f-4727-9ede-a5e3b9b174c1",
+      "revision": "5818cf11832e69aee6f5c6483b9326725f091d40",
+      "magnet": "magnet:?xt=urn:btih:92500c83ec3093db7557a3911731b0e5107fcd0b&xt=urn:btmh:1220dc0638d047f1482d095dc8b7cb60157f61d0237e1aecbba985871577a09ec95a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FSmolMed3-3B%2F5818cf11832e69aee6f5c6483b9326725f091d40%2F",
+      "infohash": "92500c83ec3093db7557a3911731b0e5107fcd0b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:40:29.118Z",
+      "infohashV2": "dc0638d047f1482d095dc8b7cb60157f61d0237e1aecbba985871577a09ec95a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "5818cf11832e69aee6f5c6483b9326725f091d40",
+      "infohash": "92500c83ec3093db7557a3911731b0e5107fcd0b",
+      "infohash_v2": "dc0638d047f1482d095dc8b7cb60157f61d0237e1aecbba985871577a09ec95a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:40:29.118Z",
+      "magnet": "magnet:?xt=urn:btih:92500c83ec3093db7557a3911731b0e5107fcd0b&xt=urn:btmh:1220dc0638d047f1482d095dc8b7cb60157f61d0237e1aecbba985871577a09ec95a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FSmolMed3-3B%2F5818cf11832e69aee6f5c6483b9326725f091d40%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:92500c83ec3093db7557a3911731b0e5107fcd0b&xt=urn:btmh:1220dc0638d047f1482d095dc8b7cb60157f61d0237e1aecbba985871577a09ec95a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FSmolMed3-3B%2F5818cf11832e69aee6f5c6483b9326725f091d40%2F"
+  ],
+  "torrents": []
+}

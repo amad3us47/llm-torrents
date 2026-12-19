@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xu-AI4Science/mechflow-ckpts",
+  "fetched_at": "2026-12-19T05:02:38.279059+00:00",
+  "owner": "Xu-AI4Science",
+  "model": "mechflow-ckpts",
+  "swarms": [
+    {
+      "id": "df801fb5-a8b3-464f-a2c8-c03c8230181b",
+      "revision": "247d81d56f1b6fcdb13ec1022680b3ad42d251c9",
+      "magnet": "magnet:?xt=urn:btih:ad2e976397cef96c1baaab96006a14ca0d15df22&xt=urn:btmh:1220d804d430a155f42b4269836615c122328da3a79809ef60edc63b39fbcdd50dc0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXu-AI4Science%2Fmechflow-ckpts%2F247d81d56f1b6fcdb13ec1022680b3ad42d251c9%2F",
+      "infohash": "ad2e976397cef96c1baaab96006a14ca0d15df22",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T00:43:15.688Z",
+      "infohashV2": "d804d430a155f42b4269836615c122328da3a79809ef60edc63b39fbcdd50dc0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "247d81d56f1b6fcdb13ec1022680b3ad42d251c9",
+      "infohash": "ad2e976397cef96c1baaab96006a14ca0d15df22",
+      "infohash_v2": "d804d430a155f42b4269836615c122328da3a79809ef60edc63b39fbcdd50dc0",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T00:43:15.688Z",
+      "magnet": "magnet:?xt=urn:btih:ad2e976397cef96c1baaab96006a14ca0d15df22&xt=urn:btmh:1220d804d430a155f42b4269836615c122328da3a79809ef60edc63b39fbcdd50dc0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXu-AI4Science%2Fmechflow-ckpts%2F247d81d56f1b6fcdb13ec1022680b3ad42d251c9%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ad2e976397cef96c1baaab96006a14ca0d15df22&xt=urn:btmh:1220d804d430a155f42b4269836615c122328da3a79809ef60edc63b39fbcdd50dc0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXu-AI4Science%2Fmechflow-ckpts%2F247d81d56f1b6fcdb13ec1022680b3ad42d251c9%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/gpt-oss-20b-MLX-3bit",
+  "fetched_at": "2026-12-19T05:17:00.879066+00:00",
+  "owner": "Xylolabs",
+  "model": "gpt-oss-20b-MLX-3bit",
+  "swarms": [
+    {
+      "id": "b45fdbb7-c1a7-494b-a16c-52d0a4a1ad84",
+      "revision": "ea370842389e320ad1aef1c6e16d24a636e47ecb",
+      "magnet": "magnet:?xt=urn:btih:6c77d53f07770fb0361c473a37a0fa9124a5e302&xt=urn:btmh:1220318cc3fa6bc1eab909692b9939544c53f577b1cd1fa93772a6d5f71cf7448b98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgpt-oss-20b-MLX-3bit%2Fea370842389e320ad1aef1c6e16d24a636e47ecb%2F",
+      "infohash": "6c77d53f07770fb0361c473a37a0fa9124a5e302",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T02:44:20.627Z",
+      "infohashV2": "318cc3fa6bc1eab909692b9939544c53f577b1cd1fa93772a6d5f71cf7448b98",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ea370842389e320ad1aef1c6e16d24a636e47ecb",
+      "infohash": "6c77d53f07770fb0361c473a37a0fa9124a5e302",
+      "infohash_v2": "318cc3fa6bc1eab909692b9939544c53f577b1cd1fa93772a6d5f71cf7448b98",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T02:44:20.627Z",
+      "magnet": "magnet:?xt=urn:btih:6c77d53f07770fb0361c473a37a0fa9124a5e302&xt=urn:btmh:1220318cc3fa6bc1eab909692b9939544c53f577b1cd1fa93772a6d5f71cf7448b98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgpt-oss-20b-MLX-3bit%2Fea370842389e320ad1aef1c6e16d24a636e47ecb%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6c77d53f07770fb0361c473a37a0fa9124a5e302&xt=urn:btmh:1220318cc3fa6bc1eab909692b9939544c53f577b1cd1fa93772a6d5f71cf7448b98&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgpt-oss-20b-MLX-3bit%2Fea370842389e320ad1aef1c6e16d24a636e47ecb%2F"
+  ],
+  "torrents": []
+}

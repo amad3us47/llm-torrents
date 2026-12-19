@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xocialize/refcontrol-FLUX.2-klein-4B-pose-lora",
+  "fetched_at": "2026-12-19T04:54:05.143116+00:00",
+  "owner": "xocialize",
+  "model": "refcontrol-FLUX.2-klein-4B-pose-lora",
+  "swarms": [
+    {
+      "id": "1558e1d6-4e58-495a-8d72-ce3e7a0fbb38",
+      "revision": "b2b0edf2622f2abd980bf868441149d71b3eb7b0",
+      "magnet": "magnet:?xt=urn:btih:4e7b10632358aea5ee35fde62de75c46b904e3c9&xt=urn:btmh:12203d04fb333a6efee379cf3d88f30ebc5953dfc4dadcdb7360860bd7ce3199bc0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2Frefcontrol-FLUX.2-klein-4B-pose-lora%2Fb2b0edf2622f2abd980bf868441149d71b3eb7b0%2F",
+      "infohash": "4e7b10632358aea5ee35fde62de75c46b904e3c9",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T20:05:47.556Z",
+      "infohashV2": "3d04fb333a6efee379cf3d88f30ebc5953dfc4dadcdb7360860bd7ce3199bc0e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b2b0edf2622f2abd980bf868441149d71b3eb7b0",
+      "infohash": "4e7b10632358aea5ee35fde62de75c46b904e3c9",
+      "infohash_v2": "3d04fb333a6efee379cf3d88f30ebc5953dfc4dadcdb7360860bd7ce3199bc0e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T20:05:47.556Z",
+      "magnet": "magnet:?xt=urn:btih:4e7b10632358aea5ee35fde62de75c46b904e3c9&xt=urn:btmh:12203d04fb333a6efee379cf3d88f30ebc5953dfc4dadcdb7360860bd7ce3199bc0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2Frefcontrol-FLUX.2-klein-4B-pose-lora%2Fb2b0edf2622f2abd980bf868441149d71b3eb7b0%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4e7b10632358aea5ee35fde62de75c46b904e3c9&xt=urn:btmh:12203d04fb333a6efee379cf3d88f30ebc5953dfc4dadcdb7360860bd7ce3199bc0e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2Frefcontrol-FLUX.2-klein-4B-pose-lora%2Fb2b0edf2622f2abd980bf868441149d71b3eb7b0%2F"
+  ],
+  "torrents": []
+}

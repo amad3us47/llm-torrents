@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/gemma-4-12B-it-NVFP4",
+  "fetched_at": "2026-12-19T05:14:14.050684+00:00",
+  "owner": "Xylolabs",
+  "model": "gemma-4-12B-it-NVFP4",
+  "swarms": [
+    {
+      "id": "ca7a66e4-96e4-4afa-b0cc-c682daf40379",
+      "revision": "0ab4cb90c6abc7b63bb45fca5a9ae4721ddce173",
+      "magnet": "magnet:?xt=urn:btih:8d04e51c0557d9063e3657274e63b693259ba413&xt=urn:btmh:12207699981db8e4a32ee07307b03cba6bcc3aff1b691d83fb07117f84c885340fcc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-12B-it-NVFP4%2F0ab4cb90c6abc7b63bb45fca5a9ae4721ddce173%2F",
+      "infohash": "8d04e51c0557d9063e3657274e63b693259ba413",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:38:02.079Z",
+      "infohashV2": "7699981db8e4a32ee07307b03cba6bcc3aff1b691d83fb07117f84c885340fcc",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0ab4cb90c6abc7b63bb45fca5a9ae4721ddce173",
+      "infohash": "8d04e51c0557d9063e3657274e63b693259ba413",
+      "infohash_v2": "7699981db8e4a32ee07307b03cba6bcc3aff1b691d83fb07117f84c885340fcc",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:38:02.079Z",
+      "magnet": "magnet:?xt=urn:btih:8d04e51c0557d9063e3657274e63b693259ba413&xt=urn:btmh:12207699981db8e4a32ee07307b03cba6bcc3aff1b691d83fb07117f84c885340fcc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-12B-it-NVFP4%2F0ab4cb90c6abc7b63bb45fca5a9ae4721ddce173%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8d04e51c0557d9063e3657274e63b693259ba413&xt=urn:btmh:12207699981db8e4a32ee07307b03cba6bcc3aff1b691d83fb07117f84c885340fcc&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-12B-it-NVFP4%2F0ab4cb90c6abc7b63bb45fca5a9ae4721ddce173%2F"
+  ],
+  "torrents": []
+}

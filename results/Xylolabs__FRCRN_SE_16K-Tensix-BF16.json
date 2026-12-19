@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/FRCRN_SE_16K-Tensix-BF16",
+  "fetched_at": "2026-12-19T05:13:42.597239+00:00",
+  "owner": "Xylolabs",
+  "model": "FRCRN_SE_16K-Tensix-BF16",
+  "swarms": [
+    {
+      "id": "9184cd4f-87aa-4e0d-9bed-564aec244966",
+      "revision": "e37e55fb9bf9757ce19a364e1974c14d32aabe5f",
+      "magnet": "magnet:?xt=urn:btih:a47b96b4e4b9331e889085b61dea943cb426c7dc&xt=urn:btmh:1220c07fc15fb3f2bff2d797861978030ae21bb590a2e398f2865e2d84353d65c25b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FFRCRN_SE_16K-Tensix-BF16%2Fe37e55fb9bf9757ce19a364e1974c14d32aabe5f%2F",
+      "infohash": "a47b96b4e4b9331e889085b61dea943cb426c7dc",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-12T01:51:45.600Z",
+      "infohashV2": "c07fc15fb3f2bff2d797861978030ae21bb590a2e398f2865e2d84353d65c25b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "e37e55fb9bf9757ce19a364e1974c14d32aabe5f",
+      "infohash": "a47b96b4e4b9331e889085b61dea943cb426c7dc",
+      "infohash_v2": "c07fc15fb3f2bff2d797861978030ae21bb590a2e398f2865e2d84353d65c25b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-12T01:51:45.600Z",
+      "magnet": "magnet:?xt=urn:btih:a47b96b4e4b9331e889085b61dea943cb426c7dc&xt=urn:btmh:1220c07fc15fb3f2bff2d797861978030ae21bb590a2e398f2865e2d84353d65c25b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FFRCRN_SE_16K-Tensix-BF16%2Fe37e55fb9bf9757ce19a364e1974c14d32aabe5f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a47b96b4e4b9331e889085b61dea943cb426c7dc&xt=urn:btmh:1220c07fc15fb3f2bff2d797861978030ae21bb590a2e398f2865e2d84353d65c25b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FFRCRN_SE_16K-Tensix-BF16%2Fe37e55fb9bf9757ce19a364e1974c14d32aabe5f%2F"
+  ],
+  "torrents": []
+}

@@ -1,6 +1,6 @@
 {
   "source_url": "https://pirateface.co/xlelords/orbis-coder",
-  "fetched_at": "2026-12-13T15:19:27.636219+00:00",
+  "fetched_at": "2026-12-19T04:51:37.547858+00:00",
   "owner": "xlelords",
   "model": "orbis-coder",
   "swarms": [
@@ -11,7 +11,8 @@
       "infohash": "ba7255e3f9e5bf6717beb0e35193433bcb5e0efa",
       "license": "apache-2.0",
       "reviewedAt": "2026-11-26T03:47:14.901Z",
-      "infohashV2": "394022984925e3749370c0fdd51ed2d66fb193e434ff35994ef91b5819d48390"
+      "infohashV2": "394022984925e3749370c0fdd51ed2d66fb193e434ff35994ef91b5819d48390",
+      "servedSpec": "v1.0"
     }
   ],
   "swarm_details": [

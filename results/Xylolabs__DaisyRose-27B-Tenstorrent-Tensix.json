@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/DaisyRose-27B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T05:13:13.159557+00:00",
+  "owner": "Xylolabs",
+  "model": "DaisyRose-27B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "2df5f224-0a92-4eee-90dd-e903d30c0ac7",
+      "revision": "0bc13a3ce8083221f4a847612537407f9db088c8",
+      "magnet": "magnet:?xt=urn:btih:fb6616269e2d301afe8045f2cca02b781d7ccacf&xt=urn:btmh:1220cfd989c4ca3cd6afe3d8fd31c5675b72c40a8bf8b2932187122d3d76d229c228&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FDaisyRose-27B-Tenstorrent-Tensix%2F0bc13a3ce8083221f4a847612537407f9db088c8%2F",
+      "infohash": "fb6616269e2d301afe8045f2cca02b781d7ccacf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:50:10.847Z",
+      "infohashV2": "cfd989c4ca3cd6afe3d8fd31c5675b72c40a8bf8b2932187122d3d76d229c228",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "0bc13a3ce8083221f4a847612537407f9db088c8",
+      "infohash": "fb6616269e2d301afe8045f2cca02b781d7ccacf",
+      "infohash_v2": "cfd989c4ca3cd6afe3d8fd31c5675b72c40a8bf8b2932187122d3d76d229c228",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:50:10.847Z",
+      "magnet": "magnet:?xt=urn:btih:fb6616269e2d301afe8045f2cca02b781d7ccacf&xt=urn:btmh:1220cfd989c4ca3cd6afe3d8fd31c5675b72c40a8bf8b2932187122d3d76d229c228&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FDaisyRose-27B-Tenstorrent-Tensix%2F0bc13a3ce8083221f4a847612537407f9db088c8%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:fb6616269e2d301afe8045f2cca02b781d7ccacf&xt=urn:btmh:1220cfd989c4ca3cd6afe3d8fd31c5675b72c40a8bf8b2932187122d3d76d229c228&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FDaisyRose-27B-Tenstorrent-Tensix%2F0bc13a3ce8083221f4a847612537407f9db088c8%2F"
+  ],
+  "torrents": []
+}

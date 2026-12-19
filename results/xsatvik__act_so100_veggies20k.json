@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xsatvik/act_so100_veggies20k",
+  "fetched_at": "2026-12-19T04:57:47.292623+00:00",
+  "owner": "xsatvik",
+  "model": "act_so100_veggies20k",
+  "swarms": [
+    {
+      "id": "58e55230-4073-4b2d-b13a-3065acb9298e",
+      "revision": "43690fc500db165f0318f5956ddb12b967bb7638",
+      "magnet": "magnet:?xt=urn:btih:670317e2badf36ddbe42080e1fd033803e9f1d85&xt=urn:btmh:1220ddc25072f5248aaeccab594f89d109211f7217d44cf2da9b574ec6f456456423&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxsatvik%2Fact_so100_veggies20k%2F43690fc500db165f0318f5956ddb12b967bb7638%2F",
+      "infohash": "670317e2badf36ddbe42080e1fd033803e9f1d85",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-12T07:22:25.082Z",
+      "infohashV2": "ddc25072f5248aaeccab594f89d109211f7217d44cf2da9b574ec6f456456423",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "43690fc500db165f0318f5956ddb12b967bb7638",
+      "infohash": "670317e2badf36ddbe42080e1fd033803e9f1d85",
+      "infohash_v2": "ddc25072f5248aaeccab594f89d109211f7217d44cf2da9b574ec6f456456423",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-12T07:22:25.082Z",
+      "magnet": "magnet:?xt=urn:btih:670317e2badf36ddbe42080e1fd033803e9f1d85&xt=urn:btmh:1220ddc25072f5248aaeccab594f89d109211f7217d44cf2da9b574ec6f456456423&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxsatvik%2Fact_so100_veggies20k%2F43690fc500db165f0318f5956ddb12b967bb7638%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:670317e2badf36ddbe42080e1fd033803e9f1d85&xt=urn:btmh:1220ddc25072f5248aaeccab594f89d109211f7217d44cf2da9b574ec6f456456423&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxsatvik%2Fact_so100_veggies20k%2F43690fc500db165f0318f5956ddb12b967bb7638%2F"
+  ],
+  "torrents": []
+}

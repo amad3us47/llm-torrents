@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/gemma-4-31B-it-GGUF",
+  "fetched_at": "2026-12-19T05:15:13.296261+00:00",
+  "owner": "Xylolabs",
+  "model": "gemma-4-31B-it-GGUF",
+  "swarms": [
+    {
+      "id": "d13608ba-e190-43e5-a333-d26c5a3fff61",
+      "revision": "79c7229a09437b790b72fb01141bafaf199693ee",
+      "magnet": "magnet:?xt=urn:btih:6d3bd2c7cf69d93f2dcc0f41d5689614116d26a5&xt=urn:btmh:122088fb5cd7bae167d289b717e8610bec9fbb3b54ce7de2c49ec8b9a4958d627e03&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-31B-it-GGUF%2F79c7229a09437b790b72fb01141bafaf199693ee%2F",
+      "infohash": "6d3bd2c7cf69d93f2dcc0f41d5689614116d26a5",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T10:09:03.302Z",
+      "infohashV2": "88fb5cd7bae167d289b717e8610bec9fbb3b54ce7de2c49ec8b9a4958d627e03",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "79c7229a09437b790b72fb01141bafaf199693ee",
+      "infohash": "6d3bd2c7cf69d93f2dcc0f41d5689614116d26a5",
+      "infohash_v2": "88fb5cd7bae167d289b717e8610bec9fbb3b54ce7de2c49ec8b9a4958d627e03",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T10:09:03.302Z",
+      "magnet": "magnet:?xt=urn:btih:6d3bd2c7cf69d93f2dcc0f41d5689614116d26a5&xt=urn:btmh:122088fb5cd7bae167d289b717e8610bec9fbb3b54ce7de2c49ec8b9a4958d627e03&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-31B-it-GGUF%2F79c7229a09437b790b72fb01141bafaf199693ee%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:6d3bd2c7cf69d93f2dcc0f41d5689614116d26a5&xt=urn:btmh:122088fb5cd7bae167d289b717e8610bec9fbb3b54ce7de2c49ec8b9a4958d627e03&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-31B-it-GGUF%2F79c7229a09437b790b72fb01141bafaf199693ee%2F"
+  ],
+  "torrents": []
+}

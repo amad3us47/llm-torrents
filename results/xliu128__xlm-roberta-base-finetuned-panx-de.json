@@ -1,31 +1,32 @@
 {
   "source_url": "https://pirateface.co/xliu128/xlm-roberta-base-finetuned-panx-de",
-  "fetched_at": "2026-12-13T15:20:01.736478+00:00",
+  "fetched_at": "2026-12-19T04:51:59.357413+00:00",
   "owner": "xliu128",
   "model": "xlm-roberta-base-finetuned-panx-de",
   "swarms": [
     {
-      "id": "eba272b8-1938-4b6b-8333-ce38ca495bda",
+      "id": "9f4f415c-f082-4d7e-81c4-4a8553d3de83",
       "revision": "b4fdfeb5942fa395fce58ff164a55c7e1df31ca0",
-      "magnet": "magnet:?xt=urn:btih:2b63c211f8b0598ba1814bc5bff00dd3e7510f63&xt=urn:btmh:1220bfc97b6f5e5c01594546cd4516a8256b6ace3273c0d6adebaaf2541664c67708&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fxlm-roberta-base-finetuned-panx-de%2Fb4fdfeb5942fa395fce58ff164a55c7e1df31ca0%2F",
-      "infohash": "2b63c211f8b0598ba1814bc5bff00dd3e7510f63",
+      "magnet": "magnet:?xt=urn:btih:65be2d15f68260ef7169be5e64cc567a00d5a930&xt=urn:btmh:122060f5bc832235bb241696bc4780c212710a74d1c644fad691dd1072e80fc5b30b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fxlm-roberta-base-finetuned-panx-de%2Fb4fdfeb5942fa395fce58ff164a55c7e1df31ca0%2F",
+      "infohash": "65be2d15f68260ef7169be5e64cc567a00d5a930",
       "license": "mit",
       "reviewedAt": "2026-11-23T02:29:51.936Z",
-      "infohashV2": "bfc97b6f5e5c01594546cd4516a8256b6ace3273c0d6adebaaf2541664c67708"
+      "infohashV2": "60f5bc832235bb241696bc4780c212710a74d1c644fad691dd1072e80fc5b30b",
+      "servedSpec": "v1.1"
     }
   ],
   "swarm_details": [
     {
       "revision": "b4fdfeb5942fa395fce58ff164a55c7e1df31ca0",
-      "infohash": "2b63c211f8b0598ba1814bc5bff00dd3e7510f63",
-      "infohash_v2": "bfc97b6f5e5c01594546cd4516a8256b6ace3273c0d6adebaaf2541664c67708",
+      "infohash": "65be2d15f68260ef7169be5e64cc567a00d5a930",
+      "infohash_v2": "60f5bc832235bb241696bc4780c212710a74d1c644fad691dd1072e80fc5b30b",
       "license": "mit",
       "reviewed_at": "2026-11-23T02:29:51.936Z",
-      "magnet": "magnet:?xt=urn:btih:2b63c211f8b0598ba1814bc5bff00dd3e7510f63&xt=urn:btmh:1220bfc97b6f5e5c01594546cd4516a8256b6ace3273c0d6adebaaf2541664c67708&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fxlm-roberta-base-finetuned-panx-de%2Fb4fdfeb5942fa395fce58ff164a55c7e1df31ca0%2F"
+      "magnet": "magnet:?xt=urn:btih:65be2d15f68260ef7169be5e64cc567a00d5a930&xt=urn:btmh:122060f5bc832235bb241696bc4780c212710a74d1c644fad691dd1072e80fc5b30b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fxlm-roberta-base-finetuned-panx-de%2Fb4fdfeb5942fa395fce58ff164a55c7e1df31ca0%2F"
     }
   ],
   "magnets": [
-    "magnet:?xt=urn:btih:2b63c211f8b0598ba1814bc5bff00dd3e7510f63&xt=urn:btmh:1220bfc97b6f5e5c01594546cd4516a8256b6ace3273c0d6adebaaf2541664c67708&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fxlm-roberta-base-finetuned-panx-de%2Fb4fdfeb5942fa395fce58ff164a55c7e1df31ca0%2F"
+    "magnet:?xt=urn:btih:65be2d15f68260ef7169be5e64cc567a00d5a930&xt=urn:btmh:122060f5bc832235bb241696bc4780c212710a74d1c644fad691dd1072e80fc5b30b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fxlm-roberta-base-finetuned-panx-de%2Fb4fdfeb5942fa395fce58ff164a55c7e1df31ca0%2F"
   ],
   "torrents": []
 }

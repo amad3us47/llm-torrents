@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xocialize/consistence-edit-FLUX.2-klein-4B-lora",
+  "fetched_at": "2026-12-19T04:53:42.838683+00:00",
+  "owner": "xocialize",
+  "model": "consistence-edit-FLUX.2-klein-4B-lora",
+  "swarms": [
+    {
+      "id": "fe3cc161-d487-4b22-85c7-93ef2296bd79",
+      "revision": "f043b846a356529a6b0c269945f0888522064490",
+      "magnet": "magnet:?xt=urn:btih:719d0beb07c0f8bdac4c1c990f0280916e8eeb6b&xt=urn:btmh:1220bbedc53e55096cf2b67dbb50ace99184bda2281147bfa0110f89ff39a9b770fb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2Fconsistence-edit-FLUX.2-klein-4B-lora%2Ff043b846a356529a6b0c269945f0888522064490%2F",
+      "infohash": "719d0beb07c0f8bdac4c1c990f0280916e8eeb6b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T08:59:43.707Z",
+      "infohashV2": "bbedc53e55096cf2b67dbb50ace99184bda2281147bfa0110f89ff39a9b770fb",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f043b846a356529a6b0c269945f0888522064490",
+      "infohash": "719d0beb07c0f8bdac4c1c990f0280916e8eeb6b",
+      "infohash_v2": "bbedc53e55096cf2b67dbb50ace99184bda2281147bfa0110f89ff39a9b770fb",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T08:59:43.707Z",
+      "magnet": "magnet:?xt=urn:btih:719d0beb07c0f8bdac4c1c990f0280916e8eeb6b&xt=urn:btmh:1220bbedc53e55096cf2b67dbb50ace99184bda2281147bfa0110f89ff39a9b770fb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2Fconsistence-edit-FLUX.2-klein-4B-lora%2Ff043b846a356529a6b0c269945f0888522064490%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:719d0beb07c0f8bdac4c1c990f0280916e8eeb6b&xt=urn:btmh:1220bbedc53e55096cf2b67dbb50ace99184bda2281147bfa0110f89ff39a9b770fb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2Fconsistence-edit-FLUX.2-klein-4B-lora%2Ff043b846a356529a6b0c269945f0888522064490%2F"
+  ],
+  "torrents": []
+}

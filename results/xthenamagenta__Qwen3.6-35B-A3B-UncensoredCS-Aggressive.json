@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xthenamagenta/Qwen3.6-35B-A3B-UncensoredCS-Aggressive",
+  "fetched_at": "2026-12-19T04:59:06.755740+00:00",
+  "owner": "xthenamagenta",
+  "model": "Qwen3.6-35B-A3B-UncensoredCS-Aggressive",
+  "swarms": [
+    {
+      "id": "1469d91c-a2be-4254-9165-45f8b22d3d32",
+      "revision": "302aad58ed0264af0256833421a07c8811072c79",
+      "magnet": "magnet:?xt=urn:btih:e46cca84f1ab35f6c61019ceb08b63053b8fb292&xt=urn:btmh:1220ebca5aca4a09aa989a71dd58da819d7bccc20064e6d050330108d4cb30144345&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxthenamagenta%2FQwen3.6-35B-A3B-UncensoredCS-Aggressive%2F302aad58ed0264af0256833421a07c8811072c79%2F",
+      "infohash": "e46cca84f1ab35f6c61019ceb08b63053b8fb292",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-05T03:21:32.027Z",
+      "infohashV2": "ebca5aca4a09aa989a71dd58da819d7bccc20064e6d050330108d4cb30144345",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "302aad58ed0264af0256833421a07c8811072c79",
+      "infohash": "e46cca84f1ab35f6c61019ceb08b63053b8fb292",
+      "infohash_v2": "ebca5aca4a09aa989a71dd58da819d7bccc20064e6d050330108d4cb30144345",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-05T03:21:32.027Z",
+      "magnet": "magnet:?xt=urn:btih:e46cca84f1ab35f6c61019ceb08b63053b8fb292&xt=urn:btmh:1220ebca5aca4a09aa989a71dd58da819d7bccc20064e6d050330108d4cb30144345&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxthenamagenta%2FQwen3.6-35B-A3B-UncensoredCS-Aggressive%2F302aad58ed0264af0256833421a07c8811072c79%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:e46cca84f1ab35f6c61019ceb08b63053b8fb292&xt=urn:btmh:1220ebca5aca4a09aa989a71dd58da819d7bccc20064e6d050330108d4cb30144345&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxthenamagenta%2FQwen3.6-35B-A3B-UncensoredCS-Aggressive%2F302aad58ed0264af0256833421a07c8811072c79%2F"
+  ],
+  "torrents": []
+}

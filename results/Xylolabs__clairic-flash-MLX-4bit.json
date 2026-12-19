@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/clairic-flash-MLX-4bit",
+  "fetched_at": "2026-12-19T05:12:35.632420+00:00",
+  "owner": "Xylolabs",
+  "model": "clairic-flash-MLX-4bit",
+  "swarms": [
+    {
+      "id": "1838f293-a1f9-47c4-bf9c-17ead4fc58de",
+      "revision": "934773bd8ce243a08c9931adb9b7aecf40466c29",
+      "magnet": "magnet:?xt=urn:btih:95722b618b7b05b721ee28e9d6685733de8c7dab&xt=urn:btmh:1220ce626b99d0fc4bb04a18f099b97daad60d4450c8417d65b4a78a13a3f43b5e99&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-flash-MLX-4bit%2F934773bd8ce243a08c9931adb9b7aecf40466c29%2F",
+      "infohash": "95722b618b7b05b721ee28e9d6685733de8c7dab",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-03T04:27:24.367Z",
+      "infohashV2": "ce626b99d0fc4bb04a18f099b97daad60d4450c8417d65b4a78a13a3f43b5e99",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "934773bd8ce243a08c9931adb9b7aecf40466c29",
+      "infohash": "95722b618b7b05b721ee28e9d6685733de8c7dab",
+      "infohash_v2": "ce626b99d0fc4bb04a18f099b97daad60d4450c8417d65b4a78a13a3f43b5e99",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-03T04:27:24.367Z",
+      "magnet": "magnet:?xt=urn:btih:95722b618b7b05b721ee28e9d6685733de8c7dab&xt=urn:btmh:1220ce626b99d0fc4bb04a18f099b97daad60d4450c8417d65b4a78a13a3f43b5e99&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-flash-MLX-4bit%2F934773bd8ce243a08c9931adb9b7aecf40466c29%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:95722b618b7b05b721ee28e9d6685733de8c7dab&xt=urn:btmh:1220ce626b99d0fc4bb04a18f099b97daad60d4450c8417d65b4a78a13a3f43b5e99&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-flash-MLX-4bit%2F934773bd8ce243a08c9931adb9b7aecf40466c29%2F"
+  ],
+  "torrents": []
+}

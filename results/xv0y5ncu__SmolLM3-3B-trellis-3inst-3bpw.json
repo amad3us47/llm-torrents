@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xv0y5ncu/SmolLM3-3B-trellis-3inst-3bpw",
+  "fetched_at": "2026-12-19T05:06:56.530695+00:00",
+  "owner": "xv0y5ncu",
+  "model": "SmolLM3-3B-trellis-3inst-3bpw",
+  "swarms": [
+    {
+      "id": "f86cb752-815a-43a5-9c6d-79983d9891a4",
+      "revision": "56eae710025a1df618b714b65d36aa7e78ac68c7",
+      "magnet": "magnet:?xt=urn:btih:5386a85900e5db8060c86b58afba22c674f2e0b8&xt=urn:btmh:1220a31b529ab6d922839743328a3d7a6adbabed285ee3eedef1fbd2037aa84c30d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxv0y5ncu%2FSmolLM3-3B-trellis-3inst-3bpw%2F56eae710025a1df618b714b65d36aa7e78ac68c7%2F",
+      "infohash": "5386a85900e5db8060c86b58afba22c674f2e0b8",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-17T17:06:39.626Z",
+      "infohashV2": "a31b529ab6d922839743328a3d7a6adbabed285ee3eedef1fbd2037aa84c30d3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "56eae710025a1df618b714b65d36aa7e78ac68c7",
+      "infohash": "5386a85900e5db8060c86b58afba22c674f2e0b8",
+      "infohash_v2": "a31b529ab6d922839743328a3d7a6adbabed285ee3eedef1fbd2037aa84c30d3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-17T17:06:39.626Z",
+      "magnet": "magnet:?xt=urn:btih:5386a85900e5db8060c86b58afba22c674f2e0b8&xt=urn:btmh:1220a31b529ab6d922839743328a3d7a6adbabed285ee3eedef1fbd2037aa84c30d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxv0y5ncu%2FSmolLM3-3B-trellis-3inst-3bpw%2F56eae710025a1df618b714b65d36aa7e78ac68c7%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5386a85900e5db8060c86b58afba22c674f2e0b8&xt=urn:btmh:1220a31b529ab6d922839743328a3d7a6adbabed285ee3eedef1fbd2037aa84c30d3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxv0y5ncu%2FSmolLM3-3B-trellis-3inst-3bpw%2F56eae710025a1df618b714b65d36aa7e78ac68c7%2F"
+  ],
+  "torrents": []
+}

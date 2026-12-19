@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xTimeCrystal/MiniModel-200M-Base",
+  "fetched_at": "2026-12-19T04:59:24.011083+00:00",
+  "owner": "xTimeCrystal",
+  "model": "MiniModel-200M-Base",
+  "swarms": [
+    {
+      "id": "58e44bf8-f75e-4509-aa4c-bdcb96359177",
+      "revision": "1753816cd8b0ecc2fb75c247ee363a907dfd8946",
+      "magnet": "magnet:?xt=urn:btih:51ad26a2f08b348d46411df4b8f79b27ad39c7a1&xt=urn:btmh:12203efc4eee478fb262d5079a7b0e3f791606a88480e536ac7f1429a8ed07273177&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FxTimeCrystal%2FMiniModel-200M-Base%2F1753816cd8b0ecc2fb75c247ee363a907dfd8946%2F",
+      "infohash": "51ad26a2f08b348d46411df4b8f79b27ad39c7a1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-25T02:14:13.339Z",
+      "infohashV2": "3efc4eee478fb262d5079a7b0e3f791606a88480e536ac7f1429a8ed07273177",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "1753816cd8b0ecc2fb75c247ee363a907dfd8946",
+      "infohash": "51ad26a2f08b348d46411df4b8f79b27ad39c7a1",
+      "infohash_v2": "3efc4eee478fb262d5079a7b0e3f791606a88480e536ac7f1429a8ed07273177",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-25T02:14:13.339Z",
+      "magnet": "magnet:?xt=urn:btih:51ad26a2f08b348d46411df4b8f79b27ad39c7a1&xt=urn:btmh:12203efc4eee478fb262d5079a7b0e3f791606a88480e536ac7f1429a8ed07273177&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FxTimeCrystal%2FMiniModel-200M-Base%2F1753816cd8b0ecc2fb75c247ee363a907dfd8946%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:51ad26a2f08b348d46411df4b8f79b27ad39c7a1&xt=urn:btmh:12203efc4eee478fb262d5079a7b0e3f791606a88480e536ac7f1429a8ed07273177&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FxTimeCrystal%2FMiniModel-200M-Base%2F1753816cd8b0ecc2fb75c247ee363a907dfd8946%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/granite-4.2-8b-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T05:18:09.177838+00:00",
+  "owner": "Xylolabs",
+  "model": "granite-4.2-8b-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "1cbf39b1-7937-41db-b997-83445fcc2b3c",
+      "revision": "dfa83923ae2d29b6e5efd8cac18567892eeca82a",
+      "magnet": "magnet:?xt=urn:btih:eaecc33dc31932c72db38d6ba93b7f6486e5054c&xt=urn:btmh:122090a4ae3f8abbe25f1932e447abb78ab5e58f20e967503b6ed956aaaf681a4a44&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-4.2-8b-Tenstorrent-Tensix%2Fdfa83923ae2d29b6e5efd8cac18567892eeca82a%2F",
+      "infohash": "eaecc33dc31932c72db38d6ba93b7f6486e5054c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:23:38.642Z",
+      "infohashV2": "90a4ae3f8abbe25f1932e447abb78ab5e58f20e967503b6ed956aaaf681a4a44",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dfa83923ae2d29b6e5efd8cac18567892eeca82a",
+      "infohash": "eaecc33dc31932c72db38d6ba93b7f6486e5054c",
+      "infohash_v2": "90a4ae3f8abbe25f1932e447abb78ab5e58f20e967503b6ed956aaaf681a4a44",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:23:38.642Z",
+      "magnet": "magnet:?xt=urn:btih:eaecc33dc31932c72db38d6ba93b7f6486e5054c&xt=urn:btmh:122090a4ae3f8abbe25f1932e447abb78ab5e58f20e967503b6ed956aaaf681a4a44&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-4.2-8b-Tenstorrent-Tensix%2Fdfa83923ae2d29b6e5efd8cac18567892eeca82a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:eaecc33dc31932c72db38d6ba93b7f6486e5054c&xt=urn:btmh:122090a4ae3f8abbe25f1932e447abb78ab5e58f20e967503b6ed956aaaf681a4a44&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-4.2-8b-Tenstorrent-Tensix%2Fdfa83923ae2d29b6e5efd8cac18567892eeca82a%2F"
+  ],
+  "torrents": []
+}

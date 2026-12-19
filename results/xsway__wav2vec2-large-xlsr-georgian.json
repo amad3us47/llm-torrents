@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xsway/wav2vec2-large-xlsr-georgian",
+  "fetched_at": "2026-12-19T04:58:36.157572+00:00",
+  "owner": "xsway",
+  "model": "wav2vec2-large-xlsr-georgian",
+  "swarms": [
+    {
+      "id": "f4fe6d58-6608-439e-9da6-9723d447ba76",
+      "revision": "b29b81945f5fa2e35fbb05da5256815d8cc71e20",
+      "magnet": "magnet:?xt=urn:btih:2da2a6f3c6bae2c509d5222546f6e919b371026c&xt=urn:btmh:1220122f0d2989a8c63c680800fd9c638bb428f602a972adbecd144cc352385f3fac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxsway%2Fwav2vec2-large-xlsr-georgian%2Fb29b81945f5fa2e35fbb05da5256815d8cc71e20%2F",
+      "infohash": "2da2a6f3c6bae2c509d5222546f6e919b371026c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-09-26T06:05:23.061Z",
+      "infohashV2": "122f0d2989a8c63c680800fd9c638bb428f602a972adbecd144cc352385f3fac",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "b29b81945f5fa2e35fbb05da5256815d8cc71e20",
+      "infohash": "2da2a6f3c6bae2c509d5222546f6e919b371026c",
+      "infohash_v2": "122f0d2989a8c63c680800fd9c638bb428f602a972adbecd144cc352385f3fac",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-09-26T06:05:23.061Z",
+      "magnet": "magnet:?xt=urn:btih:2da2a6f3c6bae2c509d5222546f6e919b371026c&xt=urn:btmh:1220122f0d2989a8c63c680800fd9c638bb428f602a972adbecd144cc352385f3fac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxsway%2Fwav2vec2-large-xlsr-georgian%2Fb29b81945f5fa2e35fbb05da5256815d8cc71e20%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2da2a6f3c6bae2c509d5222546f6e919b371026c&xt=urn:btmh:1220122f0d2989a8c63c680800fd9c638bb428f602a972adbecd144cc352385f3fac&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxsway%2Fwav2vec2-large-xlsr-georgian%2Fb29b81945f5fa2e35fbb05da5256815d8cc71e20%2F"
+  ],
+  "torrents": []
+}

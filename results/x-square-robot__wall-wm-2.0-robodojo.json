@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/x-square-robot/wall-wm-2.0-robodojo",
+  "fetched_at": "2026-12-19T04:58:29.121240+00:00",
+  "owner": "x-square-robot",
+  "model": "wall-wm-2.0-robodojo",
+  "swarms": [
+    {
+      "id": "76b98bc2-d71c-4e58-ad3b-0809d1d8e353",
+      "revision": "6d085debdff151dd0e249a019e02f3df64db979b",
+      "magnet": "magnet:?xt=urn:btih:5d039132492ac3d6d1c30b4a157e784e0343955b&xt=urn:btmh:1220dd0e052e583d0479ece5a0d24ae795d0aa70c7c00f70aa6bd37d28c8f1f30055&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fx-square-robot%2Fwall-wm-2.0-robodojo%2F6d085debdff151dd0e249a019e02f3df64db979b%2F",
+      "infohash": "5d039132492ac3d6d1c30b4a157e784e0343955b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-22T03:16:27.273Z",
+      "infohashV2": "dd0e052e583d0479ece5a0d24ae795d0aa70c7c00f70aa6bd37d28c8f1f30055",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "6d085debdff151dd0e249a019e02f3df64db979b",
+      "infohash": "5d039132492ac3d6d1c30b4a157e784e0343955b",
+      "infohash_v2": "dd0e052e583d0479ece5a0d24ae795d0aa70c7c00f70aa6bd37d28c8f1f30055",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-22T03:16:27.273Z",
+      "magnet": "magnet:?xt=urn:btih:5d039132492ac3d6d1c30b4a157e784e0343955b&xt=urn:btmh:1220dd0e052e583d0479ece5a0d24ae795d0aa70c7c00f70aa6bd37d28c8f1f30055&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fx-square-robot%2Fwall-wm-2.0-robodojo%2F6d085debdff151dd0e249a019e02f3df64db979b%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:5d039132492ac3d6d1c30b4a157e784e0343955b&xt=urn:btmh:1220dd0e052e583d0479ece5a0d24ae795d0aa70c7c00f70aa6bd37d28c8f1f30055&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fx-square-robot%2Fwall-wm-2.0-robodojo%2F6d085debdff151dd0e249a019e02f3df64db979b%2F"
+  ],
+  "torrents": []
+}

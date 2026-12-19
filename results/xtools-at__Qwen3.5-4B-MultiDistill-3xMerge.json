@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/Qwen3.5-4B-MultiDistill-3xMerge",
+  "fetched_at": "2026-12-19T05:01:02.088159+00:00",
+  "owner": "xtools-at",
+  "model": "Qwen3.5-4B-MultiDistill-3xMerge",
+  "swarms": [
+    {
+      "id": "3913bc9f-a288-470c-b62b-b47aa58aa3f7",
+      "revision": "120c6deafa8dd9d899fc179f13fe6386f1ae9c26",
+      "magnet": "magnet:?xt=urn:btih:0d5056269f53ec6cf280a2efc7f20f93528df5cf&xt=urn:btmh:1220dac94d037e4b3b2859d09faee20476446fe06d0b93622ff76d7c38af5fc8f993&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-MultiDistill-3xMerge%2F120c6deafa8dd9d899fc179f13fe6386f1ae9c26%2F",
+      "infohash": "0d5056269f53ec6cf280a2efc7f20f93528df5cf",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:39:55.594Z",
+      "infohashV2": "dac94d037e4b3b2859d09faee20476446fe06d0b93622ff76d7c38af5fc8f993",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "120c6deafa8dd9d899fc179f13fe6386f1ae9c26",
+      "infohash": "0d5056269f53ec6cf280a2efc7f20f93528df5cf",
+      "infohash_v2": "dac94d037e4b3b2859d09faee20476446fe06d0b93622ff76d7c38af5fc8f993",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:39:55.594Z",
+      "magnet": "magnet:?xt=urn:btih:0d5056269f53ec6cf280a2efc7f20f93528df5cf&xt=urn:btmh:1220dac94d037e4b3b2859d09faee20476446fe06d0b93622ff76d7c38af5fc8f993&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-MultiDistill-3xMerge%2F120c6deafa8dd9d899fc179f13fe6386f1ae9c26%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0d5056269f53ec6cf280a2efc7f20f93528df5cf&xt=urn:btmh:1220dac94d037e4b3b2859d09faee20476446fe06d0b93622ff76d7c38af5fc8f993&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-MultiDistill-3xMerge%2F120c6deafa8dd9d899fc179f13fe6386f1ae9c26%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/gemma-4-E2B-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T05:16:10.998686+00:00",
+  "owner": "Xylolabs",
+  "model": "gemma-4-E2B-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "2fa08fa6-970f-4fbd-b75b-46947912984b",
+      "revision": "ff93fb84490b9aec40e16604e45ff29d888c1bde",
+      "magnet": "magnet:?xt=urn:btih:135501914a43efe397855171f608808e01badcd7&xt=urn:btmh:12208894f4a0795cbd4f52ebbd2115c776bb6a30c46b8c7a5b46f66dfef02c078930&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-E2B-Tenstorrent-Tensix%2Fff93fb84490b9aec40e16604e45ff29d888c1bde%2F",
+      "infohash": "135501914a43efe397855171f608808e01badcd7",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T04:17:26.537Z",
+      "infohashV2": "8894f4a0795cbd4f52ebbd2115c776bb6a30c46b8c7a5b46f66dfef02c078930",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ff93fb84490b9aec40e16604e45ff29d888c1bde",
+      "infohash": "135501914a43efe397855171f608808e01badcd7",
+      "infohash_v2": "8894f4a0795cbd4f52ebbd2115c776bb6a30c46b8c7a5b46f66dfef02c078930",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T04:17:26.537Z",
+      "magnet": "magnet:?xt=urn:btih:135501914a43efe397855171f608808e01badcd7&xt=urn:btmh:12208894f4a0795cbd4f52ebbd2115c776bb6a30c46b8c7a5b46f66dfef02c078930&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-E2B-Tenstorrent-Tensix%2Fff93fb84490b9aec40e16604e45ff29d888c1bde%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:135501914a43efe397855171f608808e01badcd7&xt=urn:btmh:12208894f4a0795cbd4f52ebbd2115c776bb6a30c46b8c7a5b46f66dfef02c078930&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgemma-4-E2B-Tenstorrent-Tensix%2Fff93fb84490b9aec40e16604e45ff29d888c1bde%2F"
+  ],
+  "torrents": []
+}

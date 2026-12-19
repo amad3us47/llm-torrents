@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Arete-27B-MLX-4bit",
+  "fetched_at": "2026-12-19T05:12:00.466107+00:00",
+  "owner": "Xylolabs",
+  "model": "Arete-27B-MLX-4bit",
+  "swarms": [
+    {
+      "id": "0ccfee78-cebd-4387-b87e-0155f54ab6bf",
+      "revision": "15875ba85e1867f591ecf337ed35ba2e84bb0f0a",
+      "magnet": "magnet:?xt=urn:btih:65f4047229f4d20d8c1d0488f70afd1c0d9490ef&xt=urn:btmh:122036daca8c28d8d18f06bf8cbbd460ce31e09eafe6feae6a60fae65cf33634031e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FArete-27B-MLX-4bit%2F15875ba85e1867f591ecf337ed35ba2e84bb0f0a%2F",
+      "infohash": "65f4047229f4d20d8c1d0488f70afd1c0d9490ef",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T10:14:38.832Z",
+      "infohashV2": "36daca8c28d8d18f06bf8cbbd460ce31e09eafe6feae6a60fae65cf33634031e",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "15875ba85e1867f591ecf337ed35ba2e84bb0f0a",
+      "infohash": "65f4047229f4d20d8c1d0488f70afd1c0d9490ef",
+      "infohash_v2": "36daca8c28d8d18f06bf8cbbd460ce31e09eafe6feae6a60fae65cf33634031e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T10:14:38.832Z",
+      "magnet": "magnet:?xt=urn:btih:65f4047229f4d20d8c1d0488f70afd1c0d9490ef&xt=urn:btmh:122036daca8c28d8d18f06bf8cbbd460ce31e09eafe6feae6a60fae65cf33634031e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FArete-27B-MLX-4bit%2F15875ba85e1867f591ecf337ed35ba2e84bb0f0a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:65f4047229f4d20d8c1d0488f70afd1c0d9490ef&xt=urn:btmh:122036daca8c28d8d18f06bf8cbbd460ce31e09eafe6feae6a60fae65cf33634031e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FArete-27B-MLX-4bit%2F15875ba85e1867f591ecf337ed35ba2e84bb0f0a%2F"
+  ],
+  "torrents": []
+}

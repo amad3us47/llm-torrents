@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xybytz/qwen2.5-1.5b-humanized",
+  "fetched_at": "2026-12-19T05:11:19.602335+00:00",
+  "owner": "xybytz",
+  "model": "qwen2.5-1.5b-humanized",
+  "swarms": [
+    {
+      "id": "162a149f-2d32-4692-bbdb-98e4262b7dcf",
+      "revision": "f4d6d0a205eda91d32ef893094809b8b7d2ed098",
+      "magnet": "magnet:?xt=urn:btih:41969bef2f6977d0c6933f8d3f88314fcf69d922&xt=urn:btmh:12209a469d62cf208e7ccde7233c68baa05111171bcd5e103c997be936c037a9d1e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxybytz%2Fqwen2.5-1.5b-humanized%2Ff4d6d0a205eda91d32ef893094809b8b7d2ed098%2F",
+      "infohash": "41969bef2f6977d0c6933f8d3f88314fcf69d922",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-08T11:50:24.586Z",
+      "infohashV2": "9a469d62cf208e7ccde7233c68baa05111171bcd5e103c997be936c037a9d1e3",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f4d6d0a205eda91d32ef893094809b8b7d2ed098",
+      "infohash": "41969bef2f6977d0c6933f8d3f88314fcf69d922",
+      "infohash_v2": "9a469d62cf208e7ccde7233c68baa05111171bcd5e103c997be936c037a9d1e3",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-08T11:50:24.586Z",
+      "magnet": "magnet:?xt=urn:btih:41969bef2f6977d0c6933f8d3f88314fcf69d922&xt=urn:btmh:12209a469d62cf208e7ccde7233c68baa05111171bcd5e103c997be936c037a9d1e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxybytz%2Fqwen2.5-1.5b-humanized%2Ff4d6d0a205eda91d32ef893094809b8b7d2ed098%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:41969bef2f6977d0c6933f8d3f88314fcf69d922&xt=urn:btmh:12209a469d62cf208e7ccde7233c68baa05111171bcd5e103c997be936c037a9d1e3&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxybytz%2Fqwen2.5-1.5b-humanized%2Ff4d6d0a205eda91d32ef893094809b8b7d2ed098%2F"
+  ],
+  "torrents": []
+}

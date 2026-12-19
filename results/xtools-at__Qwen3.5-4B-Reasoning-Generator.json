@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xtools-at/Qwen3.5-4B-Reasoning-Generator",
+  "fetched_at": "2026-12-19T05:01:19.883331+00:00",
+  "owner": "xtools-at",
+  "model": "Qwen3.5-4B-Reasoning-Generator",
+  "swarms": [
+    {
+      "id": "af8c0f8c-466f-47fd-8120-dd2863307b39",
+      "revision": "ce15353314d233e08be2f3f9a159e18850c2a657",
+      "magnet": "magnet:?xt=urn:btih:abaf3bf4473c97f1c0f787a9ab58777fad7a4277&xt=urn:btmh:12209ad0d9d53c61777dcaf1a0df09747cf16499c517c21a8c27204a21be10d2c29a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-Reasoning-Generator%2Fce15353314d233e08be2f3f9a159e18850c2a657%2F",
+      "infohash": "abaf3bf4473c97f1c0f787a9ab58777fad7a4277",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-21T19:42:58.882Z",
+      "infohashV2": "9ad0d9d53c61777dcaf1a0df09747cf16499c517c21a8c27204a21be10d2c29a",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ce15353314d233e08be2f3f9a159e18850c2a657",
+      "infohash": "abaf3bf4473c97f1c0f787a9ab58777fad7a4277",
+      "infohash_v2": "9ad0d9d53c61777dcaf1a0df09747cf16499c517c21a8c27204a21be10d2c29a",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-21T19:42:58.882Z",
+      "magnet": "magnet:?xt=urn:btih:abaf3bf4473c97f1c0f787a9ab58777fad7a4277&xt=urn:btmh:12209ad0d9d53c61777dcaf1a0df09747cf16499c517c21a8c27204a21be10d2c29a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-Reasoning-Generator%2Fce15353314d233e08be2f3f9a159e18850c2a657%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:abaf3bf4473c97f1c0f787a9ab58777fad7a4277&xt=urn:btmh:12209ad0d9d53c61777dcaf1a0df09747cf16499c517c21a8c27204a21be10d2c29a&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxtools-at%2FQwen3.5-4B-Reasoning-Generator%2Fce15353314d233e08be2f3f9a159e18850c2a657%2F"
+  ],
+  "torrents": []
+}

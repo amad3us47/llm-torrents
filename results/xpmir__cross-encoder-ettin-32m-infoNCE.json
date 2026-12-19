@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xpmir/cross-encoder-ettin-32m-infoNCE",
+  "fetched_at": "2026-12-19T04:55:58.945173+00:00",
+  "owner": "xpmir",
+  "model": "cross-encoder-ettin-32m-infoNCE",
+  "swarms": [
+    {
+      "id": "24f93a68-cd14-407f-b0b6-c6a5ec917e43",
+      "revision": "ea2df02739e2477caaf019c4b7c56a8f91a58709",
+      "magnet": "magnet:?xt=urn:btih:92b879107918495df8b28ba06add0bb0a331de0c&xt=urn:btmh:12205e1a5ed19e895d136c2c3e2c20133761a5305b361673b5605079580e6b54227e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxpmir%2Fcross-encoder-ettin-32m-infoNCE%2Fea2df02739e2477caaf019c4b7c56a8f91a58709%2F",
+      "infohash": "92b879107918495df8b28ba06add0bb0a331de0c",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-14T20:31:31.528Z",
+      "infohashV2": "5e1a5ed19e895d136c2c3e2c20133761a5305b361673b5605079580e6b54227e",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ea2df02739e2477caaf019c4b7c56a8f91a58709",
+      "infohash": "92b879107918495df8b28ba06add0bb0a331de0c",
+      "infohash_v2": "5e1a5ed19e895d136c2c3e2c20133761a5305b361673b5605079580e6b54227e",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-14T20:31:31.528Z",
+      "magnet": "magnet:?xt=urn:btih:92b879107918495df8b28ba06add0bb0a331de0c&xt=urn:btmh:12205e1a5ed19e895d136c2c3e2c20133761a5305b361673b5605079580e6b54227e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxpmir%2Fcross-encoder-ettin-32m-infoNCE%2Fea2df02739e2477caaf019c4b7c56a8f91a58709%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:92b879107918495df8b28ba06add0bb0a331de0c&xt=urn:btmh:12205e1a5ed19e895d136c2c3e2c20133761a5305b361673b5605079580e6b54227e&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxpmir%2Fcross-encoder-ettin-32m-infoNCE%2Fea2df02739e2477caaf019c4b7c56a8f91a58709%2F"
+  ],
+  "torrents": []
+}

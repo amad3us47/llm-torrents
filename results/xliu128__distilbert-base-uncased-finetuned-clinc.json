@@ -1,31 +1,32 @@
 {
   "source_url": "https://pirateface.co/xliu128/distilbert-base-uncased-finetuned-clinc",
-  "fetched_at": "2026-12-13T15:19:53.135158+00:00",
+  "fetched_at": "2026-12-19T04:51:53.821371+00:00",
   "owner": "xliu128",
   "model": "distilbert-base-uncased-finetuned-clinc",
   "swarms": [
     {
-      "id": "cb70771c-c631-4afd-aedf-df9c69b1a579",
+      "id": "a262540a-6d56-4aee-9a00-e5990b82db0a",
       "revision": "e067720b347954c0bcbdb0b0a86156291e84e6c1",
-      "magnet": "magnet:?xt=urn:btih:471c056cbe390c963ee3bdbb057c6d8e792810af&xt=urn:btmh:12208925e66296366909309ff2d6c6eec9038319d0f9e883cacb6b1d2c6a553505bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-clinc%2Fe067720b347954c0bcbdb0b0a86156291e84e6c1%2F",
-      "infohash": "471c056cbe390c963ee3bdbb057c6d8e792810af",
+      "magnet": "magnet:?xt=urn:btih:a8992d83a3ffe2c086c165baa2205502645f123d&xt=urn:btmh:122020024f4f530c448a57c4541f1a11009194cc7ed9c1b97d85f425e4cfbe8d8c04&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-clinc%2Fe067720b347954c0bcbdb0b0a86156291e84e6c1%2F",
+      "infohash": "a8992d83a3ffe2c086c165baa2205502645f123d",
       "license": "apache-2.0",
       "reviewedAt": "2026-11-23T19:47:08.596Z",
-      "infohashV2": "8925e66296366909309ff2d6c6eec9038319d0f9e883cacb6b1d2c6a553505bb"
+      "infohashV2": "20024f4f530c448a57c4541f1a11009194cc7ed9c1b97d85f425e4cfbe8d8c04",
+      "servedSpec": "v1.1"
     }
   ],
   "swarm_details": [
     {
       "revision": "e067720b347954c0bcbdb0b0a86156291e84e6c1",
-      "infohash": "471c056cbe390c963ee3bdbb057c6d8e792810af",
-      "infohash_v2": "8925e66296366909309ff2d6c6eec9038319d0f9e883cacb6b1d2c6a553505bb",
+      "infohash": "a8992d83a3ffe2c086c165baa2205502645f123d",
+      "infohash_v2": "20024f4f530c448a57c4541f1a11009194cc7ed9c1b97d85f425e4cfbe8d8c04",
       "license": "apache-2.0",
       "reviewed_at": "2026-11-23T19:47:08.596Z",
-      "magnet": "magnet:?xt=urn:btih:471c056cbe390c963ee3bdbb057c6d8e792810af&xt=urn:btmh:12208925e66296366909309ff2d6c6eec9038319d0f9e883cacb6b1d2c6a553505bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-clinc%2Fe067720b347954c0bcbdb0b0a86156291e84e6c1%2F"
+      "magnet": "magnet:?xt=urn:btih:a8992d83a3ffe2c086c165baa2205502645f123d&xt=urn:btmh:122020024f4f530c448a57c4541f1a11009194cc7ed9c1b97d85f425e4cfbe8d8c04&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-clinc%2Fe067720b347954c0bcbdb0b0a86156291e84e6c1%2F"
     }
   ],
   "magnets": [
-    "magnet:?xt=urn:btih:471c056cbe390c963ee3bdbb057c6d8e792810af&xt=urn:btmh:12208925e66296366909309ff2d6c6eec9038319d0f9e883cacb6b1d2c6a553505bb&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-clinc%2Fe067720b347954c0bcbdb0b0a86156291e84e6c1%2F"
+    "magnet:?xt=urn:btih:a8992d83a3ffe2c086c165baa2205502645f123d&xt=urn:btmh:122020024f4f530c448a57c4541f1a11009194cc7ed9c1b97d85f425e4cfbe8d8c04&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxliu128%2Fdistilbert-base-uncased-finetuned-clinc%2Fe067720b347954c0bcbdb0b0a86156291e84e6c1%2F"
   ],
   "torrents": []
 }

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/clairic-flash-GGUF",
+  "fetched_at": "2026-12-19T05:12:32.689606+00:00",
+  "owner": "Xylolabs",
+  "model": "clairic-flash-GGUF",
+  "swarms": [
+    {
+      "id": "1be634cc-2c15-4eba-ba57-7a162e262474",
+      "revision": "c39f8f88e8dabe89fb6173bb4bf486c543c0dffe",
+      "magnet": "magnet:?xt=urn:btih:bb4344a4f342fb89e592dbbaeb081ddb9492c988&xt=urn:btmh:1220d32c13f8e79a2183bf677485dbd14dd243acbdcba1638d240ff8add9156cc6d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-flash-GGUF%2Fc39f8f88e8dabe89fb6173bb4bf486c543c0dffe%2F",
+      "infohash": "bb4344a4f342fb89e592dbbaeb081ddb9492c988",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-23T09:28:36.747Z",
+      "infohashV2": "d32c13f8e79a2183bf677485dbd14dd243acbdcba1638d240ff8add9156cc6d6",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "c39f8f88e8dabe89fb6173bb4bf486c543c0dffe",
+      "infohash": "bb4344a4f342fb89e592dbbaeb081ddb9492c988",
+      "infohash_v2": "d32c13f8e79a2183bf677485dbd14dd243acbdcba1638d240ff8add9156cc6d6",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-23T09:28:36.747Z",
+      "magnet": "magnet:?xt=urn:btih:bb4344a4f342fb89e592dbbaeb081ddb9492c988&xt=urn:btmh:1220d32c13f8e79a2183bf677485dbd14dd243acbdcba1638d240ff8add9156cc6d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-flash-GGUF%2Fc39f8f88e8dabe89fb6173bb4bf486c543c0dffe%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:bb4344a4f342fb89e592dbbaeb081ddb9492c988&xt=urn:btmh:1220d32c13f8e79a2183bf677485dbd14dd243acbdcba1638d240ff8add9156cc6d6&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fclairic-flash-GGUF%2Fc39f8f88e8dabe89fb6173bb4bf486c543c0dffe%2F"
+  ],
+  "torrents": []
+}

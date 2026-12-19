@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/granite-3.3-8b-instruct-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T05:17:50.828790+00:00",
+  "owner": "Xylolabs",
+  "model": "granite-3.3-8b-instruct-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "5b6dbd27-528a-4c98-929e-9ed111a8648c",
+      "revision": "7af86df84932ecd0284d52db364e3449d1714e5c",
+      "magnet": "magnet:?xt=urn:btih:4e95816dec1116ecfbeca1770c337e1d8aeae5f3&xt=urn:btmh:12200c47f1ee8fb95baad7a340022709ed075601743fb4915f7e756f34dd711b9e31&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-3.3-8b-instruct-Tenstorrent-Tensix%2F7af86df84932ecd0284d52db364e3449d1714e5c%2F",
+      "infohash": "4e95816dec1116ecfbeca1770c337e1d8aeae5f3",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:08:39.268Z",
+      "infohashV2": "0c47f1ee8fb95baad7a340022709ed075601743fb4915f7e756f34dd711b9e31",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "7af86df84932ecd0284d52db364e3449d1714e5c",
+      "infohash": "4e95816dec1116ecfbeca1770c337e1d8aeae5f3",
+      "infohash_v2": "0c47f1ee8fb95baad7a340022709ed075601743fb4915f7e756f34dd711b9e31",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:08:39.268Z",
+      "magnet": "magnet:?xt=urn:btih:4e95816dec1116ecfbeca1770c337e1d8aeae5f3&xt=urn:btmh:12200c47f1ee8fb95baad7a340022709ed075601743fb4915f7e756f34dd711b9e31&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-3.3-8b-instruct-Tenstorrent-Tensix%2F7af86df84932ecd0284d52db364e3449d1714e5c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:4e95816dec1116ecfbeca1770c337e1d8aeae5f3&xt=urn:btmh:12200c47f1ee8fb95baad7a340022709ed075601743fb4915f7e756f34dd711b9e31&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2Fgranite-3.3-8b-instruct-Tenstorrent-Tensix%2F7af86df84932ecd0284d52db364e3449d1714e5c%2F"
+  ],
+  "torrents": []
+}

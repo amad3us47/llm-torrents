@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Aion-1.0-Instruct-2.3B-MLX-4bit",
+  "fetched_at": "2026-12-19T05:11:52.252612+00:00",
+  "owner": "Xylolabs",
+  "model": "Aion-1.0-Instruct-2.3B-MLX-4bit",
+  "swarms": [
+    {
+      "id": "44e60abc-14b3-4977-ba04-7c508bbeff5e",
+      "revision": "dd16c17f5edf8d6db9cabacecaff7e1d1673aa2c",
+      "magnet": "magnet:?xt=urn:btih:3fd652a5ecc5bc5341cf68881f45094315443c20&xt=urn:btmh:1220d6b24a9ae117ed89994ed3bdada544420b5b0494f774c918703b1baef101ffe8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FAion-1.0-Instruct-2.3B-MLX-4bit%2Fdd16c17f5edf8d6db9cabacecaff7e1d1673aa2c%2F",
+      "infohash": "3fd652a5ecc5bc5341cf68881f45094315443c20",
+      "license": "mit",
+      "reviewedAt": "2026-11-25T22:50:33.316Z",
+      "infohashV2": "d6b24a9ae117ed89994ed3bdada544420b5b0494f774c918703b1baef101ffe8",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "dd16c17f5edf8d6db9cabacecaff7e1d1673aa2c",
+      "infohash": "3fd652a5ecc5bc5341cf68881f45094315443c20",
+      "infohash_v2": "d6b24a9ae117ed89994ed3bdada544420b5b0494f774c918703b1baef101ffe8",
+      "license": "mit",
+      "reviewed_at": "2026-11-25T22:50:33.316Z",
+      "magnet": "magnet:?xt=urn:btih:3fd652a5ecc5bc5341cf68881f45094315443c20&xt=urn:btmh:1220d6b24a9ae117ed89994ed3bdada544420b5b0494f774c918703b1baef101ffe8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FAion-1.0-Instruct-2.3B-MLX-4bit%2Fdd16c17f5edf8d6db9cabacecaff7e1d1673aa2c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:3fd652a5ecc5bc5341cf68881f45094315443c20&xt=urn:btmh:1220d6b24a9ae117ed89994ed3bdada544420b5b0494f774c918703b1baef101ffe8&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FAion-1.0-Instruct-2.3B-MLX-4bit%2Fdd16c17f5edf8d6db9cabacecaff7e1d1673aa2c%2F"
+  ],
+  "torrents": []
+}

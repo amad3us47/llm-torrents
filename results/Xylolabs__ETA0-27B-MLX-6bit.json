@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/ETA0-27B-MLX-6bit",
+  "fetched_at": "2026-12-19T05:13:22.960309+00:00",
+  "owner": "Xylolabs",
+  "model": "ETA0-27B-MLX-6bit",
+  "swarms": [
+    {
+      "id": "e5eb65db-539c-4a23-a4c7-be38020985cc",
+      "revision": "8bf06e98e27429c3671b23e79ce52e60b355cf48",
+      "magnet": "magnet:?xt=urn:btih:a099588a7a6f6f9a1dd400d57ad8ce61fd25bb8b&xt=urn:btmh:122043c6c47b310049a37ae6ddbca1d6f10a5a6ed77f9a169abaca7808f023b26b59&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FETA0-27B-MLX-6bit%2F8bf06e98e27429c3671b23e79ce52e60b355cf48%2F",
+      "infohash": "a099588a7a6f6f9a1dd400d57ad8ce61fd25bb8b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-13T08:56:22.886Z",
+      "infohashV2": "43c6c47b310049a37ae6ddbca1d6f10a5a6ed77f9a169abaca7808f023b26b59",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8bf06e98e27429c3671b23e79ce52e60b355cf48",
+      "infohash": "a099588a7a6f6f9a1dd400d57ad8ce61fd25bb8b",
+      "infohash_v2": "43c6c47b310049a37ae6ddbca1d6f10a5a6ed77f9a169abaca7808f023b26b59",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-13T08:56:22.886Z",
+      "magnet": "magnet:?xt=urn:btih:a099588a7a6f6f9a1dd400d57ad8ce61fd25bb8b&xt=urn:btmh:122043c6c47b310049a37ae6ddbca1d6f10a5a6ed77f9a169abaca7808f023b26b59&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FETA0-27B-MLX-6bit%2F8bf06e98e27429c3671b23e79ce52e60b355cf48%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:a099588a7a6f6f9a1dd400d57ad8ce61fd25bb8b&xt=urn:btmh:122043c6c47b310049a37ae6ddbca1d6f10a5a6ed77f9a169abaca7808f023b26b59&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FETA0-27B-MLX-6bit%2F8bf06e98e27429c3671b23e79ce52e60b355cf48%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xyfigo/xlm-roberta-base-finetuned-panx-de",
+  "fetched_at": "2026-12-19T05:11:30.965996+00:00",
+  "owner": "xyfigo",
+  "model": "xlm-roberta-base-finetuned-panx-de",
+  "swarms": [
+    {
+      "id": "dce6f63e-0251-4d27-acb6-dca7c7a6c0c0",
+      "revision": "3b30cb949cc3c423b04d97c1ef9525e0b824d4cd",
+      "magnet": "magnet:?xt=urn:btih:ba576a1715c86bd0bdb172d5eb4ffb6914072ba8&xt=urn:btmh:1220c5dc891698296715edd771efb708b1e36b4b724aaa7f564c49e61966b8a1126f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyfigo%2Fxlm-roberta-base-finetuned-panx-de%2F3b30cb949cc3c423b04d97c1ef9525e0b824d4cd%2F",
+      "infohash": "ba576a1715c86bd0bdb172d5eb4ffb6914072ba8",
+      "license": "mit",
+      "reviewedAt": "2026-11-21T21:32:46.215Z",
+      "infohashV2": "c5dc891698296715edd771efb708b1e36b4b724aaa7f564c49e61966b8a1126f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "3b30cb949cc3c423b04d97c1ef9525e0b824d4cd",
+      "infohash": "ba576a1715c86bd0bdb172d5eb4ffb6914072ba8",
+      "infohash_v2": "c5dc891698296715edd771efb708b1e36b4b724aaa7f564c49e61966b8a1126f",
+      "license": "mit",
+      "reviewed_at": "2026-11-21T21:32:46.215Z",
+      "magnet": "magnet:?xt=urn:btih:ba576a1715c86bd0bdb172d5eb4ffb6914072ba8&xt=urn:btmh:1220c5dc891698296715edd771efb708b1e36b4b724aaa7f564c49e61966b8a1126f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyfigo%2Fxlm-roberta-base-finetuned-panx-de%2F3b30cb949cc3c423b04d97c1ef9525e0b824d4cd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ba576a1715c86bd0bdb172d5eb4ffb6914072ba8&xt=urn:btmh:1220c5dc891698296715edd771efb708b1e36b4b724aaa7f564c49e61966b8a1126f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxyfigo%2Fxlm-roberta-base-finetuned-panx-de%2F3b30cb949cc3c423b04d97c1ef9525e0b824d4cd%2F"
+  ],
+  "torrents": []
+}

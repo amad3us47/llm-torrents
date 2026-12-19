@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/GLM-4.7-Flash-MLX-8bit",
+  "fetched_at": "2026-12-19T05:16:52.677896+00:00",
+  "owner": "Xylolabs",
+  "model": "GLM-4.7-Flash-MLX-8bit",
+  "swarms": [
+    {
+      "id": "ecf80406-66e9-482b-ab2c-a17f3e9824f6",
+      "revision": "f4aec9faf8e12d68fe2c3e57d04cf23ec07d4dcd",
+      "magnet": "magnet:?xt=urn:btih:989c59fb27fc0aeb92c44f3ba170d56e8c8ecff2&xt=urn:btmh:1220e3982f1f6fee3023e1634b75d1fab8cf92c6e4f0a1af98a0b06fff1949ea341c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FGLM-4.7-Flash-MLX-8bit%2Ff4aec9faf8e12d68fe2c3e57d04cf23ec07d4dcd%2F",
+      "infohash": "989c59fb27fc0aeb92c44f3ba170d56e8c8ecff2",
+      "license": "mit",
+      "reviewedAt": "2026-12-10T10:08:25.391Z",
+      "infohashV2": "e3982f1f6fee3023e1634b75d1fab8cf92c6e4f0a1af98a0b06fff1949ea341c",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f4aec9faf8e12d68fe2c3e57d04cf23ec07d4dcd",
+      "infohash": "989c59fb27fc0aeb92c44f3ba170d56e8c8ecff2",
+      "infohash_v2": "e3982f1f6fee3023e1634b75d1fab8cf92c6e4f0a1af98a0b06fff1949ea341c",
+      "license": "mit",
+      "reviewed_at": "2026-12-10T10:08:25.391Z",
+      "magnet": "magnet:?xt=urn:btih:989c59fb27fc0aeb92c44f3ba170d56e8c8ecff2&xt=urn:btmh:1220e3982f1f6fee3023e1634b75d1fab8cf92c6e4f0a1af98a0b06fff1949ea341c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FGLM-4.7-Flash-MLX-8bit%2Ff4aec9faf8e12d68fe2c3e57d04cf23ec07d4dcd%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:989c59fb27fc0aeb92c44f3ba170d56e8c8ecff2&xt=urn:btmh:1220e3982f1f6fee3023e1634b75d1fab8cf92c6e4f0a1af98a0b06fff1949ea341c&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FGLM-4.7-Flash-MLX-8bit%2Ff4aec9faf8e12d68fe2c3e57d04cf23ec07d4dcd%2F"
+  ],
+  "torrents": []
+}

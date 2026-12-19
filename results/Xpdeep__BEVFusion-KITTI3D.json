@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xpdeep/BEVFusion-KITTI3D",
+  "fetched_at": "2026-12-19T04:55:28.866568+00:00",
+  "owner": "Xpdeep",
+  "model": "BEVFusion-KITTI3D",
+  "swarms": [
+    {
+      "id": "adab18c8-a027-4d77-953b-bf144f0f760b",
+      "revision": "41b95c7131088007729da7fee9f23c540797e01d",
+      "magnet": "magnet:?xt=urn:btih:714ea6cb6904630d4a02795132a4d21a29260916&xt=urn:btmh:1220b0493eb5dee161d462ec74c2593fd40cfbff177a994ae5c78d4b1f69b6f8ea09&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXpdeep%2FBEVFusion-KITTI3D%2F41b95c7131088007729da7fee9f23c540797e01d%2F",
+      "infohash": "714ea6cb6904630d4a02795132a4d21a29260916",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-02T15:51:24.364Z",
+      "infohashV2": "b0493eb5dee161d462ec74c2593fd40cfbff177a994ae5c78d4b1f69b6f8ea09",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "41b95c7131088007729da7fee9f23c540797e01d",
+      "infohash": "714ea6cb6904630d4a02795132a4d21a29260916",
+      "infohash_v2": "b0493eb5dee161d462ec74c2593fd40cfbff177a994ae5c78d4b1f69b6f8ea09",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-02T15:51:24.364Z",
+      "magnet": "magnet:?xt=urn:btih:714ea6cb6904630d4a02795132a4d21a29260916&xt=urn:btmh:1220b0493eb5dee161d462ec74c2593fd40cfbff177a994ae5c78d4b1f69b6f8ea09&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXpdeep%2FBEVFusion-KITTI3D%2F41b95c7131088007729da7fee9f23c540797e01d%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:714ea6cb6904630d4a02795132a4d21a29260916&xt=urn:btmh:1220b0493eb5dee161d462ec74c2593fd40cfbff177a994ae5c78d4b1f69b6f8ea09&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXpdeep%2FBEVFusion-KITTI3D%2F41b95c7131088007729da7fee9f23c540797e01d%2F"
+  ],
+  "torrents": []
+}

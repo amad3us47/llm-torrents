@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/GLM-4.7-Flash-GGUF",
+  "fetched_at": "2026-12-19T05:16:47.638756+00:00",
+  "owner": "Xylolabs",
+  "model": "GLM-4.7-Flash-GGUF",
+  "swarms": [
+    {
+      "id": "4d302f74-980f-47d5-94a1-b5ef01559889",
+      "revision": "250f4cc55cd14263df5030652cc6018055f84a9f",
+      "magnet": "magnet:?xt=urn:btih:96c9411ae73fead5295b2fb3e25de391f710b343&xt=urn:btmh:1220a5f087a9de2a74f2d138eb09dba69493179b05d0e98568c6ac552a80ea27ce07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FGLM-4.7-Flash-GGUF%2F250f4cc55cd14263df5030652cc6018055f84a9f%2F",
+      "infohash": "96c9411ae73fead5295b2fb3e25de391f710b343",
+      "license": "mit",
+      "reviewedAt": "2026-11-19T09:33:12.996Z",
+      "infohashV2": "a5f087a9de2a74f2d138eb09dba69493179b05d0e98568c6ac552a80ea27ce07",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "250f4cc55cd14263df5030652cc6018055f84a9f",
+      "infohash": "96c9411ae73fead5295b2fb3e25de391f710b343",
+      "infohash_v2": "a5f087a9de2a74f2d138eb09dba69493179b05d0e98568c6ac552a80ea27ce07",
+      "license": "mit",
+      "reviewed_at": "2026-11-19T09:33:12.996Z",
+      "magnet": "magnet:?xt=urn:btih:96c9411ae73fead5295b2fb3e25de391f710b343&xt=urn:btmh:1220a5f087a9de2a74f2d138eb09dba69493179b05d0e98568c6ac552a80ea27ce07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FGLM-4.7-Flash-GGUF%2F250f4cc55cd14263df5030652cc6018055f84a9f%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:96c9411ae73fead5295b2fb3e25de391f710b343&xt=urn:btmh:1220a5f087a9de2a74f2d138eb09dba69493179b05d0e98568c6ac552a80ea27ce07&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FGLM-4.7-Flash-GGUF%2F250f4cc55cd14263df5030652cc6018055f84a9f%2F"
+  ],
+  "torrents": []
+}

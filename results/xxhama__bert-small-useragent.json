@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xxhama/bert-small-useragent",
+  "fetched_at": "2026-12-19T05:09:08.320205+00:00",
+  "owner": "xxhama",
+  "model": "bert-small-useragent",
+  "swarms": [
+    {
+      "id": "45f7f4cb-2677-4df3-b3fd-dd6dcac961bd",
+      "revision": "67f627e7065128c6e504e93bc0230795db9f2922",
+      "magnet": "magnet:?xt=urn:btih:35a385111a5fe716e0a5b0fb9e57ad8e12133070&xt=urn:btmh:1220e2a954f67f857e45bd77ab5c771fc5cb1f649af74462e7df08dc5ba7dff99f13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Fbert-small-useragent%2F67f627e7065128c6e504e93bc0230795db9f2922%2F",
+      "infohash": "35a385111a5fe716e0a5b0fb9e57ad8e12133070",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-11T16:47:57.035Z",
+      "infohashV2": "e2a954f67f857e45bd77ab5c771fc5cb1f649af74462e7df08dc5ba7dff99f13",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "67f627e7065128c6e504e93bc0230795db9f2922",
+      "infohash": "35a385111a5fe716e0a5b0fb9e57ad8e12133070",
+      "infohash_v2": "e2a954f67f857e45bd77ab5c771fc5cb1f649af74462e7df08dc5ba7dff99f13",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-11T16:47:57.035Z",
+      "magnet": "magnet:?xt=urn:btih:35a385111a5fe716e0a5b0fb9e57ad8e12133070&xt=urn:btmh:1220e2a954f67f857e45bd77ab5c771fc5cb1f649af74462e7df08dc5ba7dff99f13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Fbert-small-useragent%2F67f627e7065128c6e504e93bc0230795db9f2922%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:35a385111a5fe716e0a5b0fb9e57ad8e12133070&xt=urn:btmh:1220e2a954f67f857e45bd77ab5c771fc5cb1f649af74462e7df08dc5ba7dff99f13&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Fbert-small-useragent%2F67f627e7065128c6e504e93bc0230795db9f2922%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xocialize/Mage-Flow-Base-mlx",
+  "fetched_at": "2026-12-19T04:53:44.599912+00:00",
+  "owner": "xocialize",
+  "model": "Mage-Flow-Base-mlx",
+  "swarms": [
+    {
+      "id": "0f91d994-26a6-49e5-b9e6-45ccdda33ad1",
+      "revision": "ef605ec45f6de1332485d6549f8dedd66db5f81e",
+      "magnet": "magnet:?xt=urn:btih:0223d4fcb45777ddcc0da1749682f845ea2fdd1d&xt=urn:btmh:122089bfbe8958b9c4cf5da9449aaf331f61e77627a70e87bc55db53090f91de7cd0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2FMage-Flow-Base-mlx%2Fef605ec45f6de1332485d6549f8dedd66db5f81e%2F",
+      "infohash": "0223d4fcb45777ddcc0da1749682f845ea2fdd1d",
+      "license": "mit",
+      "reviewedAt": "2026-12-08T11:49:48.889Z",
+      "infohashV2": "89bfbe8958b9c4cf5da9449aaf331f61e77627a70e87bc55db53090f91de7cd0",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "ef605ec45f6de1332485d6549f8dedd66db5f81e",
+      "infohash": "0223d4fcb45777ddcc0da1749682f845ea2fdd1d",
+      "infohash_v2": "89bfbe8958b9c4cf5da9449aaf331f61e77627a70e87bc55db53090f91de7cd0",
+      "license": "mit",
+      "reviewed_at": "2026-12-08T11:49:48.889Z",
+      "magnet": "magnet:?xt=urn:btih:0223d4fcb45777ddcc0da1749682f845ea2fdd1d&xt=urn:btmh:122089bfbe8958b9c4cf5da9449aaf331f61e77627a70e87bc55db53090f91de7cd0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2FMage-Flow-Base-mlx%2Fef605ec45f6de1332485d6549f8dedd66db5f81e%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:0223d4fcb45777ddcc0da1749682f845ea2fdd1d&xt=urn:btmh:122089bfbe8958b9c4cf5da9449aaf331f61e77627a70e87bc55db53090f91de7cd0&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxocialize%2FMage-Flow-Base-mlx%2Fef605ec45f6de1332485d6549f8dedd66db5f81e%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xxxsn/qwen2.5-0.5b-cluener-lora",
+  "fetched_at": "2026-12-19T05:10:37.023045+00:00",
+  "owner": "xxxsn",
+  "model": "qwen2.5-0.5b-cluener-lora",
+  "swarms": [
+    {
+      "id": "dfff2158-b4e2-4e18-9286-8029514605e6",
+      "revision": "f7e836e830f6ebb0fd967e9a10a539ebceaec15c",
+      "magnet": "magnet:?xt=urn:btih:cad8a2b54971fecb532aff3da53c7b9904946d9f&xt=urn:btmh:1220d24bdd44b24948c65edd9987ce0a79610c7b3cb9e8f0371718816e09bac64806&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxxsn%2Fqwen2.5-0.5b-cluener-lora%2Ff7e836e830f6ebb0fd967e9a10a539ebceaec15c%2F",
+      "infohash": "cad8a2b54971fecb532aff3da53c7b9904946d9f",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-24T10:41:27.968Z",
+      "infohashV2": "d24bdd44b24948c65edd9987ce0a79610c7b3cb9e8f0371718816e09bac64806",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "f7e836e830f6ebb0fd967e9a10a539ebceaec15c",
+      "infohash": "cad8a2b54971fecb532aff3da53c7b9904946d9f",
+      "infohash_v2": "d24bdd44b24948c65edd9987ce0a79610c7b3cb9e8f0371718816e09bac64806",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-24T10:41:27.968Z",
+      "magnet": "magnet:?xt=urn:btih:cad8a2b54971fecb532aff3da53c7b9904946d9f&xt=urn:btmh:1220d24bdd44b24948c65edd9987ce0a79610c7b3cb9e8f0371718816e09bac64806&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxxsn%2Fqwen2.5-0.5b-cluener-lora%2Ff7e836e830f6ebb0fd967e9a10a539ebceaec15c%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:cad8a2b54971fecb532aff3da53c7b9904946d9f&xt=urn:btmh:1220d24bdd44b24948c65edd9987ce0a79610c7b3cb9e8f0371718816e09bac64806&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxxsn%2Fqwen2.5-0.5b-cluener-lora%2Ff7e836e830f6ebb0fd967e9a10a539ebceaec15c%2F"
+  ],
+  "torrents": []
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xxhama/bert-base-uncased-sqli",
+  "fetched_at": "2026-12-19T05:08:58.842096+00:00",
+  "owner": "xxhama",
+  "model": "bert-base-uncased-sqli",
+  "swarms": [
+    {
+      "id": "bb324d47-3e3f-48ae-8419-0e18fff09f9c",
+      "revision": "8f51a1b04da888ca6dafe16d1723704dbf9fb016",
+      "magnet": "magnet:?xt=urn:btih:8f591069f27b6c71ebf4a17e04553310070fe12b&xt=urn:btmh:1220d4863b0d9780261741f73290963c706da10dbae41e9040f390ef430d3796a117&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Fbert-base-uncased-sqli%2F8f51a1b04da888ca6dafe16d1723704dbf9fb016%2F",
+      "infohash": "8f591069f27b6c71ebf4a17e04553310070fe12b",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T05:12:14.452Z",
+      "infohashV2": "d4863b0d9780261741f73290963c706da10dbae41e9040f390ef430d3796a117",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "8f51a1b04da888ca6dafe16d1723704dbf9fb016",
+      "infohash": "8f591069f27b6c71ebf4a17e04553310070fe12b",
+      "infohash_v2": "d4863b0d9780261741f73290963c706da10dbae41e9040f390ef430d3796a117",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T05:12:14.452Z",
+      "magnet": "magnet:?xt=urn:btih:8f591069f27b6c71ebf4a17e04553310070fe12b&xt=urn:btmh:1220d4863b0d9780261741f73290963c706da10dbae41e9040f390ef430d3796a117&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Fbert-base-uncased-sqli%2F8f51a1b04da888ca6dafe16d1723704dbf9fb016%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:8f591069f27b6c71ebf4a17e04553310070fe12b&xt=urn:btmh:1220d4863b0d9780261741f73290963c706da10dbae41e9040f390ef430d3796a117&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxxhama%2Fbert-base-uncased-sqli%2F8f51a1b04da888ca6dafe16d1723704dbf9fb016%2F"
+  ],
+  "torrents": []
+}

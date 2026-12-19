@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/Cohere-Transcribe-03-2026-Tenstorrent-Tensix",
+  "fetched_at": "2026-12-19T05:12:52.944946+00:00",
+  "owner": "Xylolabs",
+  "model": "Cohere-Transcribe-03-2026-Tenstorrent-Tensix",
+  "swarms": [
+    {
+      "id": "aa0cb273-3104-4310-96d9-406ce94c941f",
+      "revision": "092d82c471aa77f6dd846bcb23538388d188de78",
+      "magnet": "magnet:?xt=urn:btih:d7532362501aee2c02d30e5c327da353bbd143f1&xt=urn:btmh:1220a5163e430085d5fd4a09e34dd36f237b389047bd6de4fbcc75418c42ac98246b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FCohere-Transcribe-03-2026-Tenstorrent-Tensix%2F092d82c471aa77f6dd846bcb23538388d188de78%2F",
+      "infohash": "d7532362501aee2c02d30e5c327da353bbd143f1",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-11-27T12:46:57.639Z",
+      "infohashV2": "a5163e430085d5fd4a09e34dd36f237b389047bd6de4fbcc75418c42ac98246b",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "092d82c471aa77f6dd846bcb23538388d188de78",
+      "infohash": "d7532362501aee2c02d30e5c327da353bbd143f1",
+      "infohash_v2": "a5163e430085d5fd4a09e34dd36f237b389047bd6de4fbcc75418c42ac98246b",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-11-27T12:46:57.639Z",
+      "magnet": "magnet:?xt=urn:btih:d7532362501aee2c02d30e5c327da353bbd143f1&xt=urn:btmh:1220a5163e430085d5fd4a09e34dd36f237b389047bd6de4fbcc75418c42ac98246b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FCohere-Transcribe-03-2026-Tenstorrent-Tensix%2F092d82c471aa77f6dd846bcb23538388d188de78%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d7532362501aee2c02d30e5c327da353bbd143f1&xt=urn:btmh:1220a5163e430085d5fd4a09e34dd36f237b389047bd6de4fbcc75418c42ac98246b&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FCohere-Transcribe-03-2026-Tenstorrent-Tensix%2F092d82c471aa77f6dd846bcb23538388d188de78%2F"
+  ],
+  "torrents": []
+}

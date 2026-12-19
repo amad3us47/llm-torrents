@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xverse/XVERSE-MoE-A36B",
+  "fetched_at": "2026-12-19T05:07:30.058201+00:00",
+  "owner": "xverse",
+  "model": "XVERSE-MoE-A36B",
+  "swarms": [
+    {
+      "id": "bc3f2dc1-0e69-4a35-9f4f-68949a8b3c63",
+      "revision": "2d9a062a243cb2f6a1d30434f3136145c679f76a",
+      "magnet": "magnet:?xt=urn:btih:d4564a55ace8e2321a893db31cdc35f95735fd26&xt=urn:btmh:122040b9851182dec6c9931ca7ce7fa4be2c32ae7f06a5be777d2f66d42755f9b1a2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxverse%2FXVERSE-MoE-A36B%2F2d9a062a243cb2f6a1d30434f3136145c679f76a%2F",
+      "infohash": "d4564a55ace8e2321a893db31cdc35f95735fd26",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-01T03:33:24.739Z",
+      "infohashV2": "40b9851182dec6c9931ca7ce7fa4be2c32ae7f06a5be777d2f66d42755f9b1a2",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "2d9a062a243cb2f6a1d30434f3136145c679f76a",
+      "infohash": "d4564a55ace8e2321a893db31cdc35f95735fd26",
+      "infohash_v2": "40b9851182dec6c9931ca7ce7fa4be2c32ae7f06a5be777d2f66d42755f9b1a2",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-01T03:33:24.739Z",
+      "magnet": "magnet:?xt=urn:btih:d4564a55ace8e2321a893db31cdc35f95735fd26&xt=urn:btmh:122040b9851182dec6c9931ca7ce7fa4be2c32ae7f06a5be777d2f66d42755f9b1a2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxverse%2FXVERSE-MoE-A36B%2F2d9a062a243cb2f6a1d30434f3136145c679f76a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:d4564a55ace8e2321a893db31cdc35f95735fd26&xt=urn:btmh:122040b9851182dec6c9931ca7ce7fa4be2c32ae7f06a5be777d2f66d42755f9b1a2&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxverse%2FXVERSE-MoE-A36B%2F2d9a062a243cb2f6a1d30434f3136145c679f76a%2F"
+  ],
+  "torrents": []
+}

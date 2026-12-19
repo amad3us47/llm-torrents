@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/Xylolabs/DaisyRose-27B-MLX-8bit",
+  "fetched_at": "2026-12-19T05:13:10.500047+00:00",
+  "owner": "Xylolabs",
+  "model": "DaisyRose-27B-MLX-8bit",
+  "swarms": [
+    {
+      "id": "72cd4386-f770-4cb3-a16b-b87583e319fa",
+      "revision": "533ea492d22fc952346765eb04149ab67a21698a",
+      "magnet": "magnet:?xt=urn:btih:ac6639f6c9c2b5ffc250466f3b9738b815e3b81a&xt=urn:btmh:1220bf12a5e2530a4a997d918e8f977bc857070895c061ca6871951ba31eb7ae875f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FDaisyRose-27B-MLX-8bit%2F533ea492d22fc952346765eb04149ab67a21698a%2F",
+      "infohash": "ac6639f6c9c2b5ffc250466f3b9738b815e3b81a",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T11:25:13.727Z",
+      "infohashV2": "bf12a5e2530a4a997d918e8f977bc857070895c061ca6871951ba31eb7ae875f",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "533ea492d22fc952346765eb04149ab67a21698a",
+      "infohash": "ac6639f6c9c2b5ffc250466f3b9738b815e3b81a",
+      "infohash_v2": "bf12a5e2530a4a997d918e8f977bc857070895c061ca6871951ba31eb7ae875f",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T11:25:13.727Z",
+      "magnet": "magnet:?xt=urn:btih:ac6639f6c9c2b5ffc250466f3b9738b815e3b81a&xt=urn:btmh:1220bf12a5e2530a4a997d918e8f977bc857070895c061ca6871951ba31eb7ae875f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FDaisyRose-27B-MLX-8bit%2F533ea492d22fc952346765eb04149ab67a21698a%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:ac6639f6c9c2b5ffc250466f3b9738b815e3b81a&xt=urn:btmh:1220bf12a5e2530a4a997d918e8f977bc857070895c061ca6871951ba31eb7ae875f&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXylolabs%2FDaisyRose-27B-MLX-8bit%2F533ea492d22fc952346765eb04149ab67a21698a%2F"
+  ],
+  "torrents": []
+}

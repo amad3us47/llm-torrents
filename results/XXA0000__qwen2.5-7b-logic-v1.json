@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/XXA0000/qwen2.5-7b-logic-v1",
+  "fetched_at": "2026-12-19T05:08:23.611982+00:00",
+  "owner": "XXA0000",
+  "model": "qwen2.5-7b-logic-v1",
+  "swarms": [
+    {
+      "id": "c8ca915c-12cf-4f4c-a078-08c8cdddb7d5",
+      "revision": "63fb708490c81b6a76e0920e70b81b49541cfb11",
+      "magnet": "magnet:?xt=urn:btih:2eeb2e2b6703360c9ed9c91280b36206f3179242&xt=urn:btmh:1220064f4eb9580ab264749e1a66c66471f0fd95543314c80872db97aef205236712&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXXA0000%2Fqwen2.5-7b-logic-v1%2F63fb708490c81b6a76e0920e70b81b49541cfb11%2F",
+      "infohash": "2eeb2e2b6703360c9ed9c91280b36206f3179242",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-10T19:16:12.125Z",
+      "infohashV2": "064f4eb9580ab264749e1a66c66471f0fd95543314c80872db97aef205236712",
+      "servedSpec": "v1.0"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "63fb708490c81b6a76e0920e70b81b49541cfb11",
+      "infohash": "2eeb2e2b6703360c9ed9c91280b36206f3179242",
+      "infohash_v2": "064f4eb9580ab264749e1a66c66471f0fd95543314c80872db97aef205236712",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-10T19:16:12.125Z",
+      "magnet": "magnet:?xt=urn:btih:2eeb2e2b6703360c9ed9c91280b36206f3179242&xt=urn:btmh:1220064f4eb9580ab264749e1a66c66471f0fd95543314c80872db97aef205236712&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXXA0000%2Fqwen2.5-7b-logic-v1%2F63fb708490c81b6a76e0920e70b81b49541cfb11%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:2eeb2e2b6703360c9ed9c91280b36206f3179242&xt=urn:btmh:1220064f4eb9580ab264749e1a66c66471f0fd95543314c80872db97aef205236712&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2FXXA0000%2Fqwen2.5-7b-logic-v1%2F63fb708490c81b6a76e0920e70b81b49541cfb11%2F"
+  ],
+  "torrents": []
+}

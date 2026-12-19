@@ -1,0 +1,32 @@
+{
+  "source_url": "https://pirateface.co/xv0y5ncu/Arete-27B-GLQ-trellis-3inst-6bpw",
+  "fetched_at": "2026-12-19T05:06:36.376107+00:00",
+  "owner": "xv0y5ncu",
+  "model": "Arete-27B-GLQ-trellis-3inst-6bpw",
+  "swarms": [
+    {
+      "id": "bdb467f5-eb2b-4a96-b96d-a9e28ef4a512",
+      "revision": "24e5c36a110302c2169d8bd0bbab335c0846a358",
+      "magnet": "magnet:?xt=urn:btih:256e84b396ff0c1911fc41b49ec9772552289ae4&xt=urn:btmh:122098563b91f705046a5bca84e78c1c0b2577b86e85c802fcaeee6259925a42056d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxv0y5ncu%2FArete-27B-GLQ-trellis-3inst-6bpw%2F24e5c36a110302c2169d8bd0bbab335c0846a358%2F",
+      "infohash": "256e84b396ff0c1911fc41b49ec9772552289ae4",
+      "license": "apache-2.0",
+      "reviewedAt": "2026-12-09T22:23:59.685Z",
+      "infohashV2": "98563b91f705046a5bca84e78c1c0b2577b86e85c802fcaeee6259925a42056d",
+      "servedSpec": "v1.1"
+    }
+  ],
+  "swarm_details": [
+    {
+      "revision": "24e5c36a110302c2169d8bd0bbab335c0846a358",
+      "infohash": "256e84b396ff0c1911fc41b49ec9772552289ae4",
+      "infohash_v2": "98563b91f705046a5bca84e78c1c0b2577b86e85c802fcaeee6259925a42056d",
+      "license": "apache-2.0",
+      "reviewed_at": "2026-12-09T22:23:59.685Z",
+      "magnet": "magnet:?xt=urn:btih:256e84b396ff0c1911fc41b49ec9772552289ae4&xt=urn:btmh:122098563b91f705046a5bca84e78c1c0b2577b86e85c802fcaeee6259925a42056d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxv0y5ncu%2FArete-27B-GLQ-trellis-3inst-6bpw%2F24e5c36a110302c2169d8bd0bbab335c0846a358%2F"
+    }
+  ],
+  "magnets": [
+    "magnet:?xt=urn:btih:256e84b396ff0c1911fc41b49ec9772552289ae4&xt=urn:btmh:122098563b91f705046a5bca84e78c1c0b2577b86e85c802fcaeee6259925a42056d&tr=udp%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.pirateface.co%3A6969%2Fannounce&ws=https%3A%2F%2Fpirateface.co%2Fapi%2Fws%2Fxv0y5ncu%2FArete-27B-GLQ-trellis-3inst-6bpw%2F24e5c36a110302c2169d8bd0bbab335c0846a358%2F"
+  ],
+  "torrents": []
+}
